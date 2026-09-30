@@ -1,0 +1,521 @@
+{
+ "bibcode": "2022ApJ...939L..30B",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude Code print mode, no tools (2.1.285 (Claude Code)), effort default",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "c3a179580273f0d0061a9b9fad233de41191126b25a57c0e81efc0888addd5ea",
+  "prompt_sha256": "73433fc686c6903de5e9effb961a207cc4681d936e261dfd44e9a077ad5cd282",
+  "schema_sha256": "cf687d8f2e09479cdd7baa53a66d3b36b0413c00719b0b38b96a4576bd3924c1",
+  "sources": {
+   "markdown": {
+    "chars": 69105,
+    "sha256": "69c358df2871874fc0d37a59eff47386287bdbf5e4e8cca3daa7861349cc94d3"
+   }
+  },
+  "source_sha256": "69c358df2871874fc0d37a59eff47386287bdbf5e4e8cca3daa7861349cc94d3",
+  "started": "2026-09-30T17:26:43+00:00",
+  "finished": "2026-09-30T17:27:00+00:00",
+  "conversation_id": "7ef01f51-133a-499f-890d-aba74c40e7ea",
+  "usage": {
+   "input_tokens": 34908,
+   "output_tokens": 3257,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 3281,
+   "cache_write_tokens": 31625,
+   "total_tokens": 38165,
+   "cost_usd": 0.1597302
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T17:27:00+00:00",
+    "seconds": 17.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "7ef01f51-133a-499f-890d-aba74c40e7ea",
+    "usage": {
+     "input_tokens": 34908,
+     "output_tokens": 3257,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 3281,
+     "cache_write_tokens": 31625,
+     "total_tokens": 38165,
+     "cost_usd": 0.1597302
+    },
+    "events": {},
+    "models": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2022ApJ...939L..30B\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"ALMA Band 6 ALMAGAL serendipitous observations of eta Car; first detection of SiO, SiS, SiN, plus 13CO and 13CN in the equatorial clumpy ring. SO2 and SiC2 searched, not detected. Abundances use N(H2)=3e22.\",\"observations\":[{\"facility\":\"ALMA Band 6 (ALMAGAL)\",\"spectral_coverage\":\"217.00..218.87 and 219.08..220.95 GHz (wide windows); 218.08..218.55 and 220.38.220.85 (narrow windows)\",\"sensitivity\":\"\",\"beam\":\"0.38×0.31 arcsec (P.A.: 1.38◦ )\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"two wide windows covering the frequency ranges 217.00..218.87 and 219.08..220.95 GHz (spectral resolution ∼ 976.56 KHz), and two narrower, overlapping windows covering the ranges 218.08..218.55 and 220.38.220.85\"}}],\"records\":[{\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"J = 5 → 4\"],\"region\":\"clumpy equatorial ring (12 clumps A-L), butterfly region of the Homunculus\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6.7e-9\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"LTE MADCUBA, mean over clumps, N(H2)=3.0e22 cm-2\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.4\",\"quote\":\"we derive [SiO/H2] = 6.7×10-9 , [SiS/H2] = 1.2×10-8 and [SiN/H2] = 3.6×10-8\"}},{\"kind\":\"column_density\",\"value\":\"0.7e14 - 3.5e14\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE MADCUBA, Tex 150-200 K\",\"components\":\"clumps with detections\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"the column densities range roughly from 0.7 to 3.5 × 1014 cm-2 for SiO\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report SiO J = 5 → 4, SiS J = 12 → 11 and SiN N = 5 → 4 emission in the equatorial region of the Homunculus nebula\"}},{\"species\":\"SiS\",\"status\":\"detected\",\"transitions\":[\"J = 12 → 11\"],\"region\":\"clumps C, D, E, F, G, H, J, L of equatorial ring\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.2e-8\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"LTE MADCUBA, mean over clumps, N(H2)=3.0e22 cm-2\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.4\",\"quote\":\"we derive [SiO/H2] = 6.7×10-9 , [SiS/H2] = 1.2×10-8 and [SiN/H2] = 3.6×10-8\"}},{\"kind\":\"column_density\",\"value\":\"1.3e14 - 7.1e14\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE MADCUBA\",\"components\":\"detected clumps\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"from 1.3 to 7.1 × 1014 cm-2 for SiS\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"SiS is detected towards clumps C, D, E, F, G, H, J and L, whereas SiN is only found in positions D, F, G and H.\"}},{\"species\":\"SiN\",\"status\":\"detected\",\"transitions\":[\"N = 5 → 4, J = 9/2 → 7/2\",\"N = 5 → 4, J = 11/2 → 9/2\"],\"region\":\"clumps D, F, G, H of equatorial ring\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.6e-8\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"LTE MADCUBA, mean over clumps, N(H2)=3.0e22 cm-2\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.4\",\"quote\":\"we derive [SiO/H2] = 6.7×10-9 , [SiS/H2] = 1.2×10-8 and [SiN/H2] = 3.6×10-8\"}},{\"kind\":\"column_density\",\"value\":\"0.7e15 - 1.7e15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE MADCUBA\",\"components\":\"detected clumps\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"from 0.7 to 1.7×1015 cm-2 for SiN\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"SiS is detected towards clumps C, D, E, F, G, H, J and L, whereas SiN is only found in positions D, F, G and H.\"}},{\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J = 2 → 1\"],\"region\":\"equatorial ring clumps\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.69e17 - 3.45e17\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE MADCUBA\",\"components\":\"12 clumps, Table 2\",\"evidence\":{\"page\":7,\"location\":\"Table 2\",\"quote\":\"| A     | (+0.9, +2.6) |         154 | 0.74 (0.07)              | < 0.64                   | < 1.46                   | 0.69 (0.07)               | < 0.14                    |\"},\"evidence_max\":{\"page\":7,\"location\":\"Table 2\",\"quote\":\"| I     | (-0.3, -2.2) |         165 | 2.90 (0.33)              | < 0.40                   | < 1.58                   | 3.45 (0.32)               | < 0.25                    |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"we identified emission from five molecules, namely SiO, SiS, SiN, 13CO and 13CN.\"}},{\"species\":\"13CN\",\"status\":\"detected\",\"transitions\":[\"N = 2 → 1, J = 3/2 → 1/2\",\"N = 2 → 1, J = 5/2 → 3/2\"],\"region\":\"equatorial ring clumps\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.73e15 - 1.34e15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE MADCUBA\",\"components\":\"detected clumps, Table 2\",\"evidence\":{\"page\":7,\"location\":\"Table 2\",\"quote\":\"| E     | (+2.0, +0.4) |         179 | 1.79 (0.05)              | 3.38 (0.41)              | < 1.62                   | 1.76 (0.10)               | 0.73 (0.15)               |\"},\"evidence_max\":{\"page\":7,\"location\":\"Table 2\",\"quote\":\"| K     | (-2.3, -1.1) |         168 | 2.04 (0.16)              | < 0.53                   | < 2.02                   | 2.40 (0.15)               | 1.34 (0.20)               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"we identified emission from five molecules, namely SiO, SiS, SiN, 13CO and 13CN.\"}},{\"species\":\"SO2\",\"status\":\"not_detected\",\"transitions\":[],\"region\":\"equatorial ring\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e18\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"3σ, LTE assumptions of Sect. 3.3\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.5\",\"quote\":\"allowing us to set a 3σ upper limit column density N(SO2)<1018 cm-2 following the assumptions in Sect. 3.3\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.5\",\"quote\":\"The ALMAGAL setup covers eight transitions of SO2 spanning a wide range of EL values\"}},{\"species\":\"SiC2\",\"status\":\"not_detected\",\"transitions\":[\"100,10 → 90,9\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"the non-detection of the 100,10 → 90,9 transition of the presumably more abundant isotopologue SiC2 at 220.773 GHz\"}}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2022ApJ...939L..30B",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "ALMA Band 6 ALMAGAL serendipitous observations of eta Car; first detection of SiO, SiS, SiN, plus 13CO and 13CN in the equatorial clumpy ring. SO2 and SiC2 searched, not detected. Abundances use N(H2)=3e22.",
+  "observations": [
+   {
+    "facility": "ALMA Band 6 (ALMAGAL)",
+    "spectral_coverage": "217.00..218.87 and 219.08..220.95 GHz (wide windows); 218.08..218.55 and 220.38.220.85 (narrow windows)",
+    "sensitivity": "",
+    "beam": "0.38×0.31 arcsec (P.A.: 1.38◦ )",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "two wide windows covering the frequency ranges 217.00..218.87 and 219.08..220.95 GHz (spectral resolution ∼ 976.56 KHz), and two narrower, overlapping windows covering the ranges 218.08..218.55 and 220.38.220.85"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J = 5 → 4"
+    ],
+    "region": "clumpy equatorial ring (12 clumps A-L), butterfly region of the Homunculus",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.7e-9",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "LTE MADCUBA, mean over clumps, N(H2)=3.0e22 cm-2",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.4",
+       "quote": "we derive [SiO/H2] = 6.7×10-9 , [SiS/H2] = 1.2×10-8 and [SiN/H2] = 3.6×10-8"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "0.7e14 - 3.5e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE MADCUBA, Tex 150-200 K",
+      "components": "clumps with detections",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.3",
+       "quote": "the column densities range roughly from 0.7 to 3.5 × 1014 cm-2 for SiO"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report SiO J = 5 → 4, SiS J = 12 → 11 and SiN N = 5 → 4 emission in the equatorial region of the Homunculus nebula"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "6.7e-9",
+       "tokens": [
+        "6.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.7e14 - 3.5e14",
+       "tokens": [
+        "0.7",
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "J = 12 → 11"
+    ],
+    "region": "clumps C, D, E, F, G, H, J, L of equatorial ring",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.2e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "LTE MADCUBA, mean over clumps, N(H2)=3.0e22 cm-2",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.4",
+       "quote": "we derive [SiO/H2] = 6.7×10-9 , [SiS/H2] = 1.2×10-8 and [SiN/H2] = 3.6×10-8"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.3e14 - 7.1e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE MADCUBA",
+      "components": "detected clumps",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.3",
+       "quote": "from 1.3 to 7.1 × 1014 cm-2 for SiS"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "SiS is detected towards clumps C, D, E, F, G, H, J and L, whereas SiN is only found in positions D, F, G and H."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "1.2e-8",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e14 - 7.1e14",
+       "tokens": [
+        "1.3",
+        "7.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiN",
+    "status": "detected",
+    "transitions": [
+     "N = 5 → 4, J = 9/2 → 7/2",
+     "N = 5 → 4, J = 11/2 → 9/2"
+    ],
+    "region": "clumps D, F, G, H of equatorial ring",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.6e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "LTE MADCUBA, mean over clumps, N(H2)=3.0e22 cm-2",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.4",
+       "quote": "we derive [SiO/H2] = 6.7×10-9 , [SiS/H2] = 1.2×10-8 and [SiN/H2] = 3.6×10-8"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "0.7e15 - 1.7e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE MADCUBA",
+      "components": "detected clumps",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.3",
+       "quote": "from 0.7 to 1.7×1015 cm-2 for SiN"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "SiS is detected towards clumps C, D, E, F, G, H, J and L, whereas SiN is only found in positions D, F, G and H."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.6e-8",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.7e15 - 1.7e15",
+       "tokens": [
+        "0.7",
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "equatorial ring clumps",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.69e17 - 3.45e17",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE MADCUBA",
+      "components": "12 clumps, Table 2",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| A     | (+0.9, +2.6) |         154 | 0.74 (0.07)              | < 0.64                   | < 1.46                   | 0.69 (0.07)               | < 0.14                    |"
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| I     | (-0.3, -2.2) |         165 | 2.90 (0.33)              | < 0.40                   | < 1.58                   | 3.45 (0.32)               | < 0.25                    |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "we identified emission from five molecules, namely SiO, SiS, SiN, 13CO and 13CN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.69e17 - 3.45e17",
+       "tokens": [
+        "0.69",
+        "3.45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 7
+       }
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CN",
+    "status": "detected",
+    "transitions": [
+     "N = 2 → 1, J = 3/2 → 1/2",
+     "N = 2 → 1, J = 5/2 → 3/2"
+    ],
+    "region": "equatorial ring clumps",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.73e15 - 1.34e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE MADCUBA",
+      "components": "detected clumps, Table 2",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| E     | (+2.0, +0.4) |         179 | 1.79 (0.05)              | 3.38 (0.41)              | < 1.62                   | 1.76 (0.10)               | 0.73 (0.15)               |"
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| K     | (-2.3, -1.1) |         168 | 2.04 (0.16)              | < 0.53                   | < 2.02                   | 2.40 (0.15)               | 1.34 (0.20)               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "we identified emission from five molecules, namely SiO, SiS, SiN, 13CO and 13CN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.73e15 - 1.34e15",
+       "tokens": [
+        "0.73",
+        "1.34"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 7
+       }
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "equatorial ring",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e18",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "3σ, LTE assumptions of Sect. 3.3",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.5",
+       "quote": "allowing us to set a 3σ upper limit column density N(SO2)<1018 cm-2 following the assumptions in Sect. 3.3"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.5",
+     "quote": "The ALMAGAL setup covers eight transitions of SO2 spanning a wide range of EL values"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1e18",
+       "tokens": [
+        "1018"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiC2",
+    "status": "not_detected",
+    "transitions": [
+     "100,10 → 90,9"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "the non-detection of the 100,10 → 90,9 transition of the presumably more abundant isotopologue SiC2 at 220.773 GHz"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 7
+ }
+}

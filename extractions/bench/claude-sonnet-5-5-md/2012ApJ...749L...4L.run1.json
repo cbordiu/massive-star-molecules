@@ -1,0 +1,519 @@
+{
+ "bibcode": "2012ApJ...749L...4L",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude Code print mode, no tools (2.1.285 (Claude Code)), effort default",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "c3a179580273f0d0061a9b9fad233de41191126b25a57c0e81efc0888addd5ea",
+  "prompt_sha256": "9bb1bc02b741b997fb5ce509f9beb57d73e0b2c0ecdd89c2b366214770919277",
+  "schema_sha256": "cf687d8f2e09479cdd7baa53a66d3b36b0413c00719b0b38b96a4576bd3924c1",
+  "sources": {
+   "markdown": {
+    "chars": 24840,
+    "sha256": "60fdcba05d059d52826f16bbfd0a70b3dc7683fc5d70bb5bb5bfcfd5a778d361"
+   }
+  },
+  "source_sha256": "60fdcba05d059d52826f16bbfd0a70b3dc7683fc5d70bb5bb5bfcfd5a778d361",
+  "started": "2026-09-30T17:26:43+00:00",
+  "finished": "2026-09-30T17:26:58+00:00",
+  "conversation_id": "58fe254c-6db7-4757-a85e-1d1d9abb04db",
+  "usage": {
+   "input_tokens": 16346,
+   "output_tokens": 2858,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 3281,
+   "cache_write_tokens": 13063,
+   "total_tokens": 19204,
+   "cost_usd": 0.0814922
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T17:26:58+00:00",
+    "seconds": 15.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "58fe254c-6db7-4757-a85e-1d1d9abb04db",
+    "usage": {
+     "input_tokens": 16346,
+     "output_tokens": 2858,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 3281,
+     "cache_write_tokens": 13063,
+     "total_tokens": 19204,
+     "cost_usd": 0.0814922
+    },
+    "events": {},
+    "models": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012ApJ...749L...4L\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"APEX FLASH and CHAMP+ submm observations of eta Car detect CO, 13CO, CN, HCO+, HCN, H13CN, HNC, N2H+. Column densities from Table 2 (myXCLASS LTE). Spectral coverage ranges not stated; lines tuned listed in Table 1.\",\"observations\":[{\"facility\":\"APEX FLASH (345 and 460 GHz bands)\",\"spectral_coverage\":\"CO(3-2) 345.796, CO(4-3) 460.149, 13CO(3-2) 330.588, CN(3-2) 340.248, HCO+(4-3) 356.734, HCN(4-3) 354.505, H13CN(4-3) 345.340, HNC(4-3) 362.630, N2H+(4-3) 372.672 GHz\",\"sensitivity\":\"\",\"beam\":\"17.5\\\" (345 GHz), 13.3\\\" (460 GHz)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Two different receivers were used: a modified version of the First Light Apex Sub-millimeter Heterodyne receiver (FLASH; Heyminck et al. 2006) for transitions in the 345 and 460 GHz bands\"}},{\"facility\":\"APEX CHAMP+ (690 GHz band)\",\"spectral_coverage\":\"CO(6-5) 691.473, 13CO(6-5) 661.067 GHz\",\"sensitivity\":\"\",\"beam\":\"9.0\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"the Carbon Heterodyne Array of the MPIfR (CHAMP+; G¨usten et al. 2008) for transitions in the 690 GHz band.\"}}],\"records\":[{\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"3-2\",\"4-3\",\"6-5\"],\"region\":\"central arcsecond of the Homunculus\",\"facility\":\"APEX\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.5e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| CO        | 6.5 × 10 18 | 2.2 × 10-4  | 1          |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}},{\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"3-2\",\"6-5\"],\"region\":\"central arcsecond of the Homunculus\",\"facility\":\"APEX\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.4e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| 13 CO     | 1.4 × 10 18 | 4.7 × 10-5  | 2.2 × 10-1 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN\"}},{\"species\":\"CN\",\"status\":\"detected\",\"transitions\":[\"3-2\"],\"region\":\"central arcsecond of the Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"9.0e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| CN        | 9.0 × 10 15 | 3.0 × 10-7  | 1.4 × 10-3 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}},{\"species\":\"HCO+\",\"status\":\"detected\",\"transitions\":[\"4-3\"],\"region\":\"central arcsecond of the Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.7e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HCO+      | 1.7 × 10 15 | 5.7 × 10-8  | 2.6 × 10-4 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}},{\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"4-3\"],\"region\":\"central arcsecond of the Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"5.5e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HCN       | 5.5 × 10 15 | 1.8 × 10-7  | 8.5 × 10-4 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}},{\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[\"4-3\"],\"region\":\"central arcsecond of the Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.1e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| H 13 CN   | 3.1 × 10 15 | 1.0 × 10-7  | 4.8 × 10-4 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN\"}},{\"species\":\"HNC\",\"status\":\"detected\",\"transitions\":[\"4-3\"],\"region\":\"central arcsecond of the Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.1e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HNC       | 2.1 × 10 15 | 7.0 × 10-8  | 3.2 × 10-4 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}},{\"species\":\"N2H+\",\"status\":\"detected\",\"transitions\":[\"4-3\"],\"region\":\"central arcsecond of the Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.1e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| N2H+      | 6.1 × 10 15 | 2.0 × 10-7  | 9.4 × 10-4 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012ApJ...749L...4L",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "APEX FLASH and CHAMP+ submm observations of eta Car detect CO, 13CO, CN, HCO+, HCN, H13CN, HNC, N2H+. Column densities from Table 2 (myXCLASS LTE). Spectral coverage ranges not stated; lines tuned listed in Table 1.",
+  "observations": [
+   {
+    "facility": "APEX FLASH (345 and 460 GHz bands)",
+    "spectral_coverage": "CO(3-2) 345.796, CO(4-3) 460.149, 13CO(3-2) 330.588, CN(3-2) 340.248, HCO+(4-3) 356.734, HCN(4-3) 354.505, H13CN(4-3) 345.340, HNC(4-3) 362.630, N2H+(4-3) 372.672 GHz",
+    "sensitivity": "",
+    "beam": "17.5\" (345 GHz), 13.3\" (460 GHz)",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Two different receivers were used: a modified version of the First Light Apex Sub-millimeter Heterodyne receiver (FLASH; Heyminck et al. 2006) for transitions in the 345 and 460 GHz bands"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "facility": "APEX CHAMP+ (690 GHz band)",
+    "spectral_coverage": "CO(6-5) 691.473, 13CO(6-5) 661.067 GHz",
+    "sensitivity": "",
+    "beam": "9.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "the Carbon Heterodyne Array of the MPIfR (CHAMP+; G¨usten et al. 2008) for transitions in the 690 GHz band."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "3-2",
+     "4-3",
+     "6-5"
+    ],
+    "region": "central arcsecond of the Homunculus",
+    "facility": "APEX",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.5e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| CO        | 6.5 × 10 18 | 2.2 × 10-4  | 1          |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "6.5e18",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "3-2",
+     "6-5"
+    ],
+    "region": "central arcsecond of the Homunculus",
+    "facility": "APEX",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.4e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| 13 CO     | 1.4 × 10 18 | 4.7 × 10-5  | 2.2 × 10-1 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.4e18",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CN",
+    "status": "detected",
+    "transitions": [
+     "3-2"
+    ],
+    "region": "central arcsecond of the Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "9.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| CN        | 9.0 × 10 15 | 3.0 × 10-7  | 1.4 × 10-3 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "9.0e15",
+       "tokens": [
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCO+",
+    "status": "detected",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central arcsecond of the Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.7e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HCO+      | 1.7 × 10 15 | 5.7 × 10-8  | 2.6 × 10-4 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.7e15",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central arcsecond of the Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.5e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HCN       | 5.5 × 10 15 | 1.8 × 10-7  | 8.5 × 10-4 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "5.5e15",
+       "tokens": [
+        "5.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central arcsecond of the Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.1e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| H 13 CN   | 3.1 × 10 15 | 1.0 × 10-7  | 4.8 × 10-4 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "3.1e15",
+       "tokens": [
+        "3.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HNC",
+    "status": "detected",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central arcsecond of the Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.1e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HNC       | 2.1 × 10 15 | 7.0 × 10-8  | 3.2 × 10-4 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "2.1e15",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "N2H+",
+    "status": "detected",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central arcsecond of the Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.1e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| N2H+      | 6.1 × 10 15 | 2.0 × 10-7  | 9.4 × 10-4 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "6.1e15",
+       "tokens": [
+        "6.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 8
+ }
+}
