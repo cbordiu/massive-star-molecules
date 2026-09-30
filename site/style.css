@@ -457,3 +457,14 @@ details.paper-vals summary:hover { background: var(--surface-2); }
 details.paper-vals[open] summary { background: var(--surface-2); }
 details.paper-vals .pv-methods { max-width: 60%; text-align: right; }
 .seg[hidden], .legend [hidden] { display: none !important; }
+
+/* ---------- star list (landing page) ---------- */
+.toolbar-end { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+table.star-list tbody tr { cursor: pointer; }
+table.star-list tbody tr:hover { background: var(--surface-2); }
+table.star-list td { vertical-align: middle; }
+table.star-list th.num { text-align: right; }
+table.star-list td.num { text-align: right; }
+.star-list-name { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.star-list-species { min-width: 260px; }
+.star-list-species .famfill { margin: 0 0 8px; max-width: 320px; }

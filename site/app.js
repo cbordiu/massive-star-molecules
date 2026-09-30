@@ -151,6 +151,36 @@
     const verified = A.records.filter((r) => auditLevel(r) === "ok").length;
     const papersWith = new Set(A.records.map((r) => r.bibcode)).size;
     const sample = ["SiO", "NH3", "SO2", "HCN", "NO"].filter((k) => A.species[k]);
+    const rows = curated.map((s) => {
+      const recs = A.records.filter((r) => r.star === s.id);
+      const det = aggregate(recs).filter((x) => x.status === "detected");
+      const fams = FAMILIES.map((f) => [f, det.filter((x) => sp(x.key).family === f).length]).filter(([, n]) => n);
+      return { s, det, fams, papers: new Set(recs.map((r) => r.bibcode)).size };
+    });
+    const famfill = (fams) => `<div class="famfill" aria-hidden="true">${fams.map(([f, n]) => `<span style="flex:${n};background:${famVar(f)}"></span>`).join("")}</div>`;
+    const chipsMini = (det, max) => `<div class="chips-mini">${det.slice(0, max).map((x) => `<span>${sp(x.key).html}</span>`).join("")}${det.length > max ? `<span class="muted">+${det.length - max}</span>` : ""}</div>`;
+    const queueHTML = `<div class="eyebrow">In the curation queue</div>
+      <div class="queue">${queued.map((s) => `<span class="pill" title="${esc(s.type)}">${esc(s.name)}</span>`).join("")}</div>`;
+    const cardsHTML = () => `<div class="grid grid-3">${rows.map(({ s, det, fams, papers }) => `<a class="card pad star-card" href="#/star/${s.id}">
+            <div class="star-card-head">${starIcon(s, 40)}<div><div class="eyebrow">${esc(s.type)}</div>
+            <h3 style="margin:4px 0 2px">${esc(s.name)}</h3></div></div>
+            <div class="small muted">${det.length} species detected · ${plural(papers, "paper")}</div>
+            ${famfill(fams)}
+            ${chipsMini(det, 10)}
+          </a>`).join("")}
+          ${queued.length ? `<div class="card pad" style="background:var(--surface-2)">${queueHTML}</div>` : ""}
+        </div>`;
+    const listHTML = () => `<div class="card"><div class="table-wrap"><table class="star-list">
+          <thead><tr><th>Star</th><th>Type</th><th class="num">Detected</th><th class="num">Papers</th><th>Species detected</th></tr></thead>
+          <tbody>${rows.map(({ s, det, fams, papers }) => `<tr data-href="#/star/${s.id}">
+            <td><a class="star-list-name" href="#/star/${s.id}">${starIcon(s, 24)}<span>${esc(s.name)}</span></a></td>
+            <td class="small muted">${esc(s.type)}</td>
+            <td class="num">${det.length}</td>
+            <td class="num">${papers}</td>
+            <td class="star-list-species">${famfill(fams)}${chipsMini(det, 16)}</td>
+          </tr>`).join("")}</tbody>
+        </table></div></div>
+        ${queued.length ? `<div class="card pad" style="background:var(--surface-2);margin-top:12px">${queueHTML}</div>` : ""}`;
     app.innerHTML = `
       <div class="hero">
         <div class="eyebrow">Evolved massive stars · molecular inventories</div>
@@ -170,24 +200,13 @@
       </section>
 
       <section>
-        <div class="toolbar"><h2 style="margin:0">Curated stars</h2><a href="#/compare">Compare inventories →</a></div>
-        <div class="grid grid-3">${curated.map((s) => {
-          const a = aggregate(A.records.filter((r) => r.star === s.id));
-          const det = a.filter((x) => x.status === "detected");
-          const fams = FAMILIES.map((f) => [f, det.filter((x) => sp(x.key).family === f).length]).filter(([, n]) => n);
-          return `<a class="card pad star-card" href="#/star/${s.id}">
-            <div class="star-card-head">${starIcon(s, 40)}<div><div class="eyebrow">${esc(s.type)}</div>
-            <h3 style="margin:4px 0 2px">${esc(s.name)}</h3></div></div>
-            <div class="small muted">${det.length} species detected · ${plural(new Set(A.records.filter((r) => r.star === s.id).map((r) => r.bibcode)).size, "paper")}</div>
-            <div class="famfill" aria-hidden="true">${fams.map(([f, n]) => `<span style="flex:${n};background:${famVar(f)}"></span>`).join("")}</div>
-            <div class="chips-mini">${det.slice(0, 10).map((x) => `<span>${sp(x.key).html}</span>`).join("")}${det.length > 10 ? `<span class="muted">+${det.length - 10}</span>` : ""}</div>
-          </a>`;
-        }).join("")}
-          <div class="card pad" style="background:var(--surface-2)">
-            <div class="eyebrow">In the curation queue</div>
-            <div class="queue">${queued.map((s) => `<span class="pill" title="${esc(s.type)}">${esc(s.name)}</span>`).join("")}</div>
+        <div class="toolbar"><h2 style="margin:0">Curated stars</h2>
+          <div class="toolbar-end">
+            <div class="seg" role="group" aria-label="Layout" id="layout-seg"><button data-layout="cards">Cards</button><button data-layout="list">List</button></div>
+            <a href="#/compare">Compare inventories →</a>
           </div>
         </div>
+        <div id="star-layout"></div>
         <div class="legend small" style="margin-top:12px">${FAMILIES.map((f) => `<span><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}</span>`).join("")}</div>
       </section>
 
@@ -200,6 +219,25 @@
         </div>
       </section>`;
     wireSearch("q");
+    let layout = "cards";
+    try { if (localStorage.getItem("cse-star-layout") === "list") layout = "list"; } catch (_) {}
+    const renderLayout = () => {
+      document.getElementById("star-layout").innerHTML = layout === "list" ? listHTML() : cardsHTML();
+      app.querySelectorAll("#layout-seg button").forEach((b) => {
+        const on = b.dataset.layout === layout;
+        b.classList.toggle("on", on);
+        b.setAttribute("aria-pressed", String(on));
+      });
+      app.querySelectorAll(".star-list tbody tr").forEach((tr) => tr.addEventListener("click", (e) => {
+        if (!e.target.closest("a")) location.hash = tr.dataset.href;
+      }));
+    };
+    app.querySelectorAll("#layout-seg button").forEach((b) => b.addEventListener("click", () => {
+      layout = b.dataset.layout;
+      try { localStorage.setItem("cse-star-layout", layout); } catch (_) {}
+      renderLayout();
+    }));
+    renderLayout();
   }
 
   // Spectral bands for the coverage-aware comparison, in GHz (ALMA band edges in the millimetre).
