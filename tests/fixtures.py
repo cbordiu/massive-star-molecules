@@ -90,14 +90,16 @@ def write_year(years: Path, year: int, decisions: dict[str, str]) -> Path:
     return ydir
 
 
-def fill_check(ydir: Path, verdicts: dict[str, str], default: str = "agree") -> None:
-    """Fill human_check.md: verdicts {bibcode: agree|overturn}, the rest `default` ('' leaves it empty)."""
+def fill_check(ydir: Path, verdicts: dict[str, str], default: str = "agree", note: str = "test note") -> None:
+    """Fill human_check.md: verdicts {bibcode: agree|overturn}, the rest `default` ('' leaves it empty).
+    Overturns get `note`."""
     path = ydir / "human_check.md"
     out = []
     for line in path.read_text().splitlines():
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if len(cells) == 7 and cells[0].isdigit():
             cells[5] = verdicts.get(cells[1], default)
+            cells[6] = note if cells[5] == "overturn" else ""
             line = "| " + " | ".join(cells) + " |"
         out.append(line)
     path.write_text("\n".join(out) + "\n")

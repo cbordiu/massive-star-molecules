@@ -72,6 +72,20 @@ class Gate(unittest.TestCase):
         self.assertNotIn(incl, st["to_fulltext"])
         self.assertIn(self.excl[0], st["to_fulltext"])
 
+    def test_accept_reads_as_agree(self):
+        F.fill_check(self.ydir, {}, default="accept")
+        self.assertTrue(gate.status(self.ydir)["passed"])
+
+    def test_unknown_verdict_keeps_the_gate_closed(self):
+        F.fill_check(self.ydir, {}, default="maybe?")
+        st = gate.status(self.ydir)
+        self.assertFalse(st["passed"])
+        self.assertIn("unrecognised", st["state"])
+
+    def test_overturn_without_note_keeps_the_gate_closed(self):
+        F.fill_check(self.ydir, {self.excl[0]: "overturn"}, note="")
+        self.assertIn("needs a note", gate.status(self.ydir)["state"])
+
     def test_two_overturned_exclusions_fail_the_year(self):
         F.fill_check(self.ydir, {self.excl[0]: "overturn", self.excl[1]: "overturn"})
         st = gate.status(self.ydir)

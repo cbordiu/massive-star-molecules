@@ -3,7 +3,8 @@
 corpus/years/<Y>/human_check.md lists every paper screened `include` or `maybe`
 and a random sample of the model's exclusions (seeded with the year, so the
 draw is reproducible). The user fills the Verdict column with `agree` or
-`overturn`. The file is written once and never overwritten; only the user edits it.
+`overturn` (synonyms such as `accept` / `reject` are read the same way), with a
+note for every overturn. The file is written once and never overwritten; only the user edits it.
 
 The gate passes when every row has a verdict and at most one sampled exclusion
 is overturned. The papers that go to full text are then the screened
@@ -18,6 +19,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 YEARS = ROOT / "corpus" / "years"
 HEADER = "| # | Bibcode | Title | Screening | Quote | Verdict | Note |"
+AGREE = {"agree", "accept", "accepted", "yes", "ok"}  # read as agreement with the model
+OVERTURN = {"overturn", "overturned", "reject", "rejected", "no"}
 
 
 def screening(ydir: Path) -> dict[str, dict]:
@@ -70,7 +73,8 @@ def read_check(ydir: Path) -> dict[str, tuple[str, str]]:
         for line in path.read_text().splitlines():
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
             if len(cells) == 7 and cells[0].isdigit():
-                out[cells[1]] = (cells[5].lower(), cells[6])
+                v = cells[5].lower()
+                out[cells[1]] = ("agree" if v in AGREE else "overturn" if v in OVERTURN else v, cells[6])
     return out
 
 
@@ -87,7 +91,13 @@ def status(ydir: Path) -> dict:
             [b for b in verdicts if scr[b]["decision"] != "exclude" and filled.get(b) == "overturn"],
             "overturned_exclusions": overturned_excl}
     if len(filled) < len(verdicts):
-        return {**info, "passed": False, "state": f"pending: {len(filled)}/{len(verdicts)} rows reviewed", "to_fulltext": []}
+        odd = sorted({v for v, _ in verdicts.values() if v and v not in ("agree", "overturn")})
+        return {**info, "passed": False, "to_fulltext": [], "state": f"pending: {len(filled)}/{len(verdicts)} rows reviewed"
+                + (f" (unrecognised verdicts {odd}: use agree or overturn)" if odd else "")}
+    unnoted = [b for b, (v, note) in verdicts.items() if v == "overturn" and not note]
+    if unnoted:
+        return {**info, "passed": False, "to_fulltext": [],
+                "state": f"pending: every overturn needs a note ({', '.join(unnoted)})"}
     if len(overturned_excl) > 1:
         return {**info, "passed": False, "state": "failed: more than one exclusion overturned; fix the prompt and re-screen",
                 "to_fulltext": []}
