@@ -32,8 +32,10 @@ into every extraction's provenance. Treat an edit to either as a contract change
 Current contract (2026-09-30, protocol v3): one call per paper, Markdown input
 (`pdf_to_md.py`); the call decides eligibility (code + quote), names the
 targets, and tags every record and search with its target; stellar parameters
-are cited (paper + adopted source), not quoted; one record per species per
-target; headline values
+are cited (paper + adopted source), not quoted; a completeness pass
+(`completeness_prompt.md`) adds what the first answer left out, merged by
+script without changing it; figure text is kept in the Markdown; one record
+per species per target; headline values
 only (a summary value, or a min–max `range` with `evidence` / `evidence_max`),
 with explicit completeness rules; no per-line intensities except limits for
 non-detections; `observations` lists the searches (coverage, sensitivity, beam)

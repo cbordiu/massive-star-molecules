@@ -5,7 +5,10 @@ For every paper of a year that passed screening AND the user's human check
 hand to corpus/pdf/ is used as is), convert it to Markdown (pdf_to_md.py), and
 send the complete Markdown in one call to the model (pipeline/llm.py: no tools,
 empty workspace). The answer decides eligibility, names the targets, and holds
-the molecular records, searches and stellar parameters.
+the molecular records, searches and stellar parameters. For an included paper a
+second call (the completeness pass, completeness_prompt.md) gets the paper and
+the first answer and returns only what was left out; merge_additions adds it,
+never changing or dropping anything, and both answers are kept in provenance.
 
 A call counts as successful only if the answer validates against the schema,
 returns the bibcode we sent, used no tools, and names only its own targets in
@@ -40,6 +43,8 @@ OUT_DIR = ROOT / "extractions"
 FAILED_DIR = OUT_DIR / "failed"
 PROMPT = ROOT / "pipeline" / "prompt.md"
 SCHEMA = ROOT / "pipeline" / "schema.json"
+COMPLETENESS_PROMPT = ROOT / "pipeline" / "completeness_prompt.md"
+COMPLETENESS_BACKOFF = [0, 20, 60]
 STARS = ROOT / "pipeline" / "stars.json"
 BACKOFF = [0, 20, 60, 120, 240]  # seconds to wait before each attempt
 # llm.call runs without tools; any event it reports is an attempt to use one
@@ -110,7 +115,96 @@ def check_call(result: dict, bibcode: str, validator) -> tuple[dict | None, str 
     return extraction, None
 
 
-def extract(bibcode: str, model: str, validator, effort: str | None = None) -> dict:
+def additions_schema() -> dict:
+    """The completeness pass returns records and stellar parameters to add, in the contract's own shapes."""
+    s = json.loads(SCHEMA.read_text())
+    p = s["properties"]
+    return {"type": "object", "additionalProperties": False,
+            "required": ["bibcode", "records", "stellar_parameters", "notes"],
+            "properties": {"bibcode": p["bibcode"], "records": p["records"],
+                           "stellar_parameters": p["stellar_parameters"], "notes": {"type": "string"}}}
+
+
+def check_additions(result: dict, bibcode: str, validator, extraction: dict) -> tuple[dict | None, str | None]:
+    if result.get("status") != "SUCCESS":
+        return None, f"status {result.get('status')}: {result.get('error') or result.get('stderr', '')[-300:]}"
+    if result["events"]:
+        return None, f"model tried to use tools: {result['events']}"
+    add = result.get("structured_output")
+    if add is None:
+        return None, "no structured answer"
+    add = {k: v for k, v in add.items() if k not in ("toolAction", "toolSummary")}
+    errors = list(validator.iter_errors(add))
+    if errors:
+        return None, f"schema: {len(errors)} error(s), first: {errors[0].message[:200]}"
+    if add["bibcode"] != bibcode:
+        return None, f"bibcode mismatch: got {add['bibcode']}"
+    targets, n_obs = set(extraction["targets"]), len(extraction["observations"])
+    named = {r["target"] for r in add["records"]} | {p["target"] for p in add["stellar_parameters"]}
+    if named - targets:
+        return None, f"names not in targets: {sorted(named - targets)}"
+    if any(not 0 <= j < n_obs for r in add["records"] for j in r["observations"]):
+        return None, "observation index out of range"
+    return add, None
+
+
+def merge_additions(extraction: dict, add: dict) -> tuple[dict, list[str]]:
+    """Merge the completeness pass into the first answer: add only, never change or drop."""
+    ext = json.loads(json.dumps(extraction))
+    log = []
+    by_key = {(r["target"], r["species"]): r for r in ext["records"]}
+    for r in add["records"]:
+        old = by_key.get((r["target"], r["species"]))
+        if old is None:
+            ext["records"].append(r)
+            by_key[(r["target"], r["species"])] = r
+            log.append(f"record {r['target']} {r['species']} ({r['status']}, {len(r['quantities'])} quantities)")
+            continue
+        have = {(q["kind"], q["value"]) for q in old["quantities"]}
+        for q in r["quantities"]:
+            if (q["kind"], q["value"]) not in have:
+                old["quantities"].append(q)
+                log.append(f"quantity {r['target']} {r['species']} {q['kind']}={q['value']}")
+        for t in r["transitions"]:
+            if t not in old["transitions"]:
+                old["transitions"].append(t)
+                log.append(f"transition {r['target']} {r['species']} {t}")
+        old["observations"] = sorted(set(old["observations"]) | set(r["observations"]))
+    have_p = {(p["target"], p["param"], p["value"]) for p in ext["stellar_parameters"]}
+    for p in add["stellar_parameters"]:
+        if (p["target"], p["param"], p["value"]) not in have_p:
+            ext["stellar_parameters"].append(p)
+            log.append(f"parameter {p['target']} {p['param']}={p['value']}")
+    return ext, log
+
+
+def completeness_pass(bibcode: str, extraction: dict, model: str, effort: str | None) -> dict:
+    """Second call: paper + instructions + first answer -> what was left out (docs/status-review, fifth decision)."""
+    template = COMPLETENESS_PROMPT.read_text()
+    md = (TEXT_DIR / f"{bibcode}.md").read_text()
+    prompt = (template.replace("{bibcode}", bibcode).replace("{instructions}", PROMPT.read_text())
+              .replace("{extraction}", json.dumps(extraction, ensure_ascii=False, indent=1)).replace("{markdown}", md))
+    schema = additions_schema()
+    validator = jsonschema.Draft202012Validator(schema)
+    attempts, add, result = [], None, {}
+    for wait in COMPLETENESS_BACKOFF:
+        time.sleep(wait)
+        t0 = time.time()
+        result = llm.call(prompt, json.dumps(schema), model, effort)
+        add, reason = check_additions(result, bibcode, validator, extraction)
+        attempts.append({"at": now(), "seconds": round(time.time() - t0, 1), "ok": add is not None, "reason": reason,
+                         "conversation_id": result.get("conversation_id"), "usage": result.get("usage"),
+                         "events": result.get("events"), "models": result.get("models")})
+        if add is not None or (reason and "quota" in reason.lower()):
+            break
+    merged, log = merge_additions(extraction, add) if add else (extraction, [])
+    return {"merged": merged, "provenance": {
+        "status": "SUCCESS" if add else "FAILED (first answer kept as is)",
+        "prompt_template_sha256": sha256(template.encode()), "prompt_sha256": sha256(prompt.encode()),
+        "notes": (add or {}).get("notes", ""), "added": log, "attempts": attempts}}
+
+
+def extract(bibcode: str, model: str, validator, effort: str | None = None, completeness: bool = True) -> dict:
     template, prompt, sources = build_prompt(bibcode)
     started = now()
     attempts = []
@@ -130,6 +224,10 @@ def extract(bibcode: str, model: str, validator, effort: str | None = None) -> d
         if reason and "quota" in reason.lower():
             QUOTA_HIT.set()
             break
+    first, comp = extraction, None
+    if extraction is not None and completeness and extraction["eligibility"]["decision"] == "include":
+        comp = completeness_pass(bibcode, extraction, model, effort)
+        extraction = comp["merged"]
     return {
         "bibcode": bibcode,
         "ok": extraction is not None,
@@ -148,7 +246,9 @@ def extract(bibcode: str, model: str, validator, effort: str | None = None) -> d
             "usage": result.get("usage"),
             "status": "SUCCESS" if extraction is not None else "FAILED",
             "attempts": attempts,
+            "completeness": comp["provenance"] if comp else None,
         },
+        "first_answer": first if comp and comp["provenance"]["added"] else None,
         "raw_response": result.get("response", ""),
         "structured_output_used": result.get("structured_output") is not None,
         "extraction": extraction,
@@ -216,6 +316,12 @@ def main() -> None:
                 print(f"OK     {bibcode}: {e['eligibility']['code']}, {len(e['targets'])} target(s), "
                       f"{len(e['records'])} records, {len(e['stellar_parameters'])} parameters, attempt {n_att}, "
                       f"{u.get('total_tokens', 0):,} tokens, ${u.get('cost_usd') or 0:.2f}", flush=True)
+                c = res["provenance"].get("completeness")
+                if c:
+                    cu = [a.get("usage") or {} for a in c["attempts"]]
+                    print(f"       completeness pass: {c['status']}, {len(c['added'])} addition(s), "
+                          f"{sum(x.get('total_tokens', 0) for x in cu):,} tokens, "
+                          f"${sum(x.get('cost_usd') or 0 for x in cu):.2f}", flush=True)
             else:
                 (FAILED_DIR / f"{bibcode}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
                 print(f"FAILED {bibcode} after {n_att} attempts: {res['provenance']['attempts'][-1]['reason']}", flush=True)

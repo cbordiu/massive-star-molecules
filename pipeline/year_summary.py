@@ -73,7 +73,8 @@ def main() -> None:
     x_tok, x_usd = 0, 0.0
     for d in outcomes.values():
         if "provenance" in d:
-            t, u = usage_of(d["provenance"]["attempts"], d["provenance"]["model"])
+            atts = d["provenance"]["attempts"] + ((d["provenance"].get("completeness") or {}).get("attempts") or [])
+            t, u = usage_of(atts, d["provenance"]["model"])
             x_tok, x_usd = x_tok + t, x_usd + u
     step = ("screen the remaining hits" if unscreened else
             "fill the Verdict column of human_check.md" if not st["passed"] else

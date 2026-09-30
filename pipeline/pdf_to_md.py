@@ -6,15 +6,21 @@ copies the text layer of the PDF; it does not generate text. Output:
                              with the same `=== PAGE N ===` markers as the
                              plain-text renderings (PDF page indices, 1-based)
 
+Docling replaces figures with `<!-- image -->`, which drops text drawn inside
+them (e.g. the species labels of a spectrum). On every page with a figure, the
+lines of the PDF text layer that the Markdown lacks are appended under a
+"text inside figures" marker (add_figure_text), minus bare axis ticks and units.
 The plain-text renderings from pdf_to_text.py are kept: verify.py searches all
 renderings, so a quote is found even where the converter dropped something.
 Runs on CPU; expect a minute or more per paper. Existing files are kept.
 
 Usage:
     python pipeline/pdf_to_md.py [BIBCODE ...]     # no bibcodes: every corpus paper with a PDF
+    python pipeline/pdf_to_md.py --figures [BIBCODE ...]   # add figure text to existing Markdown files
 """
 
 import html
+import re
 import sys
 import time
 from pathlib import Path
@@ -34,16 +40,60 @@ def converter():
     return DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=opts)})
 
 
+FIGURE_MARK = "<!-- text inside figures on this page (PDF text layer; position not preserved) -->"
+# axis ticks, coordinates, units and panel letters: no information for extraction
+AXIS_WORD = re.compile(r"^(jy|mjy|beam|dec|ra|j2000|arcsec|offset|velocity|km|s|ms|kms|flux|density|intensity|"
+                       r"frequency|ghz|mhz|au|pc|kpc|deg|mag|wavelength|um|nm|a|b|c|d|e|f|log|and|of|the|in)$", re.I)
+
+
+def _worth_keeping(line: str) -> bool:
+    words = re.findall(r"[A-Za-z][A-Za-z0-9+]*", line)
+    return any(len(w) >= 2 and not AXIS_WORD.match(w) for w in words)
+
+
+def add_figure_text(md: str, pdf: Path) -> str:
+    """Append, to every page with a figure, the text-layer lines the Markdown lacks (idempotent)."""
+    import pdf_to_text
+    if FIGURE_MARK in md:
+        return md
+    squash = lambda t: re.sub(r"\s+", "", t).lower()
+    txt = pdf_to_text.pdf_to_pages(pdf, layout=False)
+    parts = re.split(r"(\n=== PAGE (\d+) ===\n)", md)
+    out = [parts[0]]
+    for i in range(1, len(parts) - 2, 3):
+        marker, page, body = parts[i], int(parts[i + 1]), parts[i + 2]
+        out += [marker, body]
+        if "<!-- image -->" in body and page <= len(txt):
+            have = squash(body)
+            extra = [l.strip() for l in txt[page - 1].splitlines()
+                     if _worth_keeping(l) and squash(l) not in have]
+            if extra:
+                out.append(f"\n{FIGURE_MARK}\n" + "\n".join(extra) + "\n")
+    return "".join(out)
+
+
 def to_markdown(conv, pdf: Path) -> str:
     doc = conv.convert(pdf).document
     pages = sorted(doc.pages)
     # Docling escapes <, > and & as HTML entities; the papers print the characters themselves
-    return "".join(f"\n=== PAGE {p} ===\n{html.unescape(doc.export_to_markdown(page_no=p))}\n" for p in pages)
+    md = "".join(f"\n=== PAGE {p} ===\n{html.unescape(doc.export_to_markdown(page_no=p))}\n" for p in pages)
+    return add_figure_text(md, pdf)
 
 
 def main() -> None:
+    args = sys.argv[1:]
+    figures_only = "--figures" in args
+    args = [a for a in args if a != "--figures"]
     conv = None
-    bibs = sys.argv[1:] or [p.stem for p in sorted(PDF_DIR.glob("*.pdf"))]
+    bibs = args or [p.stem for p in sorted(PDF_DIR.glob("*.pdf"))]
+    if figures_only:
+        for bib in bibs:
+            out = TEXT_DIR / f"{bib}.md"
+            if out.exists():
+                new = add_figure_text(out.read_text(), PDF_DIR / f"{bib}.pdf")
+                print(f"{bib}: +{len(new) - len(out.read_text()):,} chars of figure text")
+                out.write_text(new)
+        return
     for bib in bibs:
         out = TEXT_DIR / f"{bib}.md"
         if out.exists():

@@ -68,6 +68,39 @@ class CallChecks(unittest.TestCase):
         self.assertIn("does not fit", screen.check(F.result_envelope(ans), F.BIB, v)[1])
 
 
+class Completeness(unittest.TestCase):
+    def additions(self, records=(), params=()):
+        return {"bibcode": F.BIB, "records": list(records), "stellar_parameters": list(params), "notes": "n"}
+
+    def test_merge_adds_quantities_records_and_parameters_without_changing_anything(self):
+        ext = F.extraction()
+        tex = {"kind": "excitation_temperature", "value": "150", "error": "", "limit": "none", "unit": "K",
+               "method": "", "evidence": F.ev("| A1  | 2.1e17       | 150     |", 2)}
+        old_13co = next(r for r in ext["records"] if r["species"] == "13CO")
+        more = [{**old_13co, "quantities": [tex], "transitions": ["J=2-1", "J=3-2"]},
+                {**old_13co, "target": "Star A", "species": "HCN", "status": "not_detected", "quantities": []}]
+        param = {"target": "Star A", "param": "teff", "value": "3500", "unit": "K", "limit": "none",
+                 "numeric": 3500, "origin": "this_paper", "cited": "", "note": ""}
+        merged, log = extract.merge_additions(ext, self.additions(more, [param, ext["stellar_parameters"][0]]))
+        self.assertEqual(len(merged["records"]), len(ext["records"]) + 1)
+        self.assertEqual(next(r for r in merged["records"] if r["species"] == "13CO")["quantities"], [tex])
+        self.assertEqual(len(merged["stellar_parameters"]), 3)  # the duplicate parameter is not added again
+        self.assertEqual(len(log), 4)
+        self.assertEqual(ext, F.extraction())  # the first answer itself is untouched
+        self.assertEqual([e.message for e in VALIDATOR.iter_errors(merged)], [])
+
+    def test_additions_must_name_known_targets_and_searches(self):
+        v = jsonschema.Draft202012Validator(extract.additions_schema())
+        ext = F.extraction()
+        bad_target = {**ext["records"][0], "target": "Star C"}
+        self.assertIn("Star C", extract.check_additions(F.result_envelope(self.additions([bad_target])),
+                                                        F.BIB, v, ext)[1])
+        bad_obs = {**ext["records"][0], "observations": [5]}
+        self.assertIn("out of range", extract.check_additions(F.result_envelope(self.additions([bad_obs])),
+                                                              F.BIB, v, ext)[1])
+        self.assertIsNone(extract.check_additions(F.result_envelope(self.additions()), F.BIB, v, ext)[1])
+
+
 class CodexSchema(unittest.TestCase):
     def test_strict_schema_requires_every_key_and_answers_round_trip(self):
         strict = llm.strict_schema(copy.deepcopy(SCHEMA))

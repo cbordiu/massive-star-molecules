@@ -89,6 +89,22 @@ class ExtractionAudit(unittest.TestCase):
         self.assertFalse(self.audited(ext)["records"][0]["audit"]["values"][1]["in_quote"])
 
 
+class FigureText(unittest.TestCase):
+    def test_labels_inside_figures_are_appended_once_and_axis_ticks_dropped(self):
+        import pdf_to_md
+        md = "\n=== PAGE 1 ===\nSome prose about CO.\n<!-- image -->\n"
+        page = "Some prose about CO.\nNaCl,v = 1\nAlOH\n-5\n0.25\nJy/beam\nRA (arcsec)\n"
+        with mock.patch("pdf_to_text.pdf_to_pages", return_value=[page]):
+            out = pdf_to_md.add_figure_text(md, None)
+            self.assertEqual(pdf_to_md.add_figure_text(out, None), out)
+        extra = out.split(pdf_to_md.FIGURE_MARK)[1].split()
+        self.assertIn("NaCl,v", extra)
+        self.assertIn("AlOH", extra)
+        self.assertNotIn("-5", extra)
+        self.assertNotIn("Jy/beam", extra)
+        self.assertEqual(out.count("Some prose about CO."), 1)
+
+
 class ScreeningQuote(unittest.TestCase):
     hit = {"title": "CO in <SUP>12</SUP>CO-rich shells",
            "abstract": "We report <SUP>12</SUP>CO and <SUP>13</SUP>CO emission from the shell of a red supergiant."}

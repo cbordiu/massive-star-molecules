@@ -105,6 +105,27 @@ after extraction. Reason: v2 read each included paper twice and spent full-text
 effort before the screening it depended on was checked; stellar parameters
 were missing from the new pipeline.
 
+## Fifth decision: figure text and a completeness pass (2026-09-30)
+
+A review of the 2025 extractions (Codex, confirmed against the papers) found
+omissions that every quote check passed: NML Cyg had 10 records where the
+paper reports 26 isotopologues, most named only as labels inside Figure A.1;
+DFK 52 lacked its adopted CO/H₂ abundance and minimum kinetic temperature; the
+¹³CO records lacked the shared temperatures.
+
+- **Figure text.** Docling replaces figures with `<!-- image -->`, dropping
+  the text drawn in them. `pdf_to_md.py` now appends, on each page with a
+  figure, the PDF text-layer lines the Markdown lacks (bare axis ticks and
+  units filtered out), under a marked heading.
+- **Completeness pass.** For each included paper a second call gets the paper,
+  the instructions and the first answer, and returns only what was left out
+  (`pipeline/completeness_prompt.md`). `extract.merge_additions` adds it and
+  never changes or drops anything; added quantities carry their own quotes and
+  go through the same audit. The first answer and the list of additions are
+  kept in the extraction file.
+- The audit still checks accuracy, not completeness; a known-answer set is the
+  way to measure recall.
+
 ## 1. Coverage: "curated" overstates what is there
 
 | Star | Papers screened | Extracted | Pending | No full text |
