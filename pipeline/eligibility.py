@@ -78,7 +78,6 @@ def main() -> None:
     print(f"{len(passed)} passed screening, {len(decided)} decided, {len(todo)} to do with {args.model}", flush=True)
 
     template = PROMPT.read_text()
-    stars = "; ".join(f"{s['id']} ({s['name']})" for s in json.loads(screen.STARS.read_text()))
     validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
     reviewer = {"model": args.model, "prompt_template_sha256": sha256(PROMPT), "schema_sha256": sha256(SCHEMA)}
     lock = threading.Lock()
@@ -96,7 +95,7 @@ def main() -> None:
                     "note": "no PDF from arXiv or the publisher; add it to corpus/pdf/ by hand"})
             return
         text = (pdf_to_text.TEXT_DIR / f"{bib}.txt").read_text()
-        prompt = template.replace("{stars}", stars).replace("{bibcode}", bib).replace("{text}", text)
+        prompt = template.replace("{bibcode}", bib).replace("{text}", text)
         attempts, decision = [], None
         for wait in BACKOFF:
             time.sleep(wait)

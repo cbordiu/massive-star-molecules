@@ -13,7 +13,7 @@ Decide:
 Also give:
 - `quote`: a VERBATIM span (one contiguous piece, at most ~300 characters, copied character for character from the text below) that best supports the decision: for `include`, a sentence reporting the molecular detection or limit; for `exclude`, the sentence that shows why. It is string-matched automatically.
 - `page`: the N of the nearest `=== PAGE N ===` marker above the quote.
-- `targets`: the evolved massive stars with eligible molecular data, as star ids from this list when they match, otherwise the name as written: {stars}. Empty list for `exclude`.
+- `targets`: the evolved massive stars with eligible molecular data, with each name as written in the paper. Empty list for `exclude`.
 - `molecules`: the molecules the paper itself observes toward those targets, as written. Empty list if none.
 - `reason`: one sentence.
 

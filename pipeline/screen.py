@@ -30,7 +30,6 @@ ROOT = Path(__file__).resolve().parent.parent
 YEARS = ROOT / "corpus" / "years"
 PROMPT = ROOT / "pipeline" / "screen_prompt.md"
 SCHEMA = ROOT / "pipeline" / "screen_schema.json"
-STARS = ROOT / "pipeline" / "stars.json"
 BACKOFF = [0, 20, 60]
 CODE_OF = {"include": {"IN"}, "maybe": {"MAYBE"}}
 
@@ -95,13 +94,12 @@ def main() -> None:
     print(f"{len(hits)} hits, {len(done)} already screened, {len(todo)} to do with {args.model}", flush=True)
 
     template = PROMPT.read_text()
-    stars = "; ".join(f"{s['id']} ({s['name']})" for s in json.loads(STARS.read_text()))
     validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
     screener = {"model": args.model, "prompt_template_sha256": sha256(PROMPT), "schema_sha256": sha256(SCHEMA)}
     lock = threading.Lock()
 
     def run(hit: dict) -> None:
-        prompt = (template.replace("{stars}", stars).replace("{bibcode}", hit["bibcode"])
+        prompt = (template.replace("{bibcode}", hit["bibcode"])
                   .replace("{title}", hit["title"]).replace("{abstract}", hit["abstract"]))
         attempts, decision = [], None
         for wait in BACKOFF:

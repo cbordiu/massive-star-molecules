@@ -6,7 +6,9 @@ abstracts are publisher text) and corpus/years/<Y>/query.md (exact query
 strings, run date, hit counts). The result list is the audit record: ADS's
 index changes, so the same string run later can return different hits.
 
-Queries and their version live in pipeline/queries.json (docs/protocol.md).
+Phase 1 of the protocol: the class query Q1 only. No star list is an input;
+name queries (Q2) run in phase 2, for every discovered star alike. Queries and
+their version live in pipeline/queries.json (docs/protocol.md).
 Re-running a year overwrites its identification files only with --force,
 because screening decisions refer to them.
 
@@ -25,7 +27,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 YEARS = ROOT / "corpus" / "years"
 QUERIES = ROOT / "pipeline" / "queries.json"
-STARS = ROOT / "pipeline" / "stars.json"
 FIELDS = "bibcode,title,abstract,year,doi,identifier,author,pub,volume,page,doctype,citation_count"
 
 
@@ -47,11 +48,6 @@ def ads(query: str) -> list[dict]:
             return docs
 
 
-def names_clause(star: dict) -> str:
-    names = dict.fromkeys([star["ascii"], star["name"], *star.get("aliases", [])])  # ordered, unique
-    return " OR ".join(f'"{n}"' for n in names)
-
-
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--year", type=int, required=True)
@@ -64,9 +60,7 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     Q = json.loads(QUERIES.read_text())
     flt = Q["filter"].format(year=args.year)
-    queries = {"Q1": f"{flt} {Q['Q1']}"}
-    for s in json.loads(STARS.read_text()):
-        queries[f"Q2:{s['id']}"] = f"{flt} {Q['Q2'].replace('{names}', names_clause(s))}"
+    queries = {qid: f"{flt} {Q[qid]}" for qid in Q["phase1"]}
 
     run = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     hits: dict[str, dict] = {}
@@ -82,7 +76,7 @@ def main() -> None:
                 "pub": d.get("pub"), "volume": d.get("volume"), "page": (d.get("page") or [None])[0],
                 "doi": (d.get("doi") or [None])[0], "doctype": d.get("doctype"),
                 "arxiv": next((i.split(":", 1)[1] for i in d.get("identifier", []) if i.lower().startswith("arxiv:")), None),
-                "queries": [],
+                "queries": [], "phase": 1,
             })
             h["queries"].append(qid)
         print(f"{qid}: {len(docs)}", flush=True)

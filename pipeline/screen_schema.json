@@ -7,7 +7,7 @@
     "decision": {"type": "string", "enum": ["include", "maybe", "exclude"]},
     "code": {"type": "string", "enum": ["IN", "MAYBE", "EX-TARGET", "EX-THEORY", "EX-MASER", "EX-PHOT", "EX-ISM", "EX-CITED", "EX-NOMOL", "EX-TYPE"]},
     "quote": {"type": "string", "description": "Verbatim span of the title or abstract supporting the decision."},
-    "targets": {"type": "array", "items": {"type": "string"}, "description": "Star ids from the list given, else names as written."},
+    "targets": {"type": "array", "items": {"type": "string"}, "description": "Star names as written in the title or abstract."},
     "reason": {"type": "string", "description": "One sentence."}
   }
 }

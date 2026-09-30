@@ -99,8 +99,7 @@ def main() -> None:
     known = [l.split()[0] for l in (ROOT / "corpus" / "bibcodes.txt").read_text().splitlines()
              if l[:4] == str(args.year)]
     missed = [b for b in known if b not in hits]
-    stars = {s["id"] for s in json.loads((ROOT / "pipeline" / "stars.json").read_text())}
-    new_stars = Counter(t for f in included.values() for t in f["targets"] if t not in stars)
+    studied = Counter(t for f in included.values() for t in f["targets"])
     s_tok, s_usd = cost(s_rows, "screener")
     f_tok, f_usd = cost(f_rows, "reviewer")
     done = not unscreened and not pending_ft and hc["status"] == "passed"
@@ -134,10 +133,12 @@ def main() -> None:
     if out["no_fulltext"]:
         L += ["## No full text", "", *[f"- {b}: {hits[b]['title'][:80]}" for b, f in fulltext.items()
                                        if f["outcome"] == "no_fulltext"], ""]
-    L += ["## New stars", "", (", ".join(f"{t} ({n})" for t, n in new_stars.most_common())
-                               or "None: every included target is already in `stars.json`."), "",
-          "## Recall check", "",
-          (f"{len(known)} corpus papers from {args.year}; " + (f"missed: {', '.join(missed)}." if missed else "all found.")
+    L += ["## Stars discovered", "",
+          "Names as written in the included papers; they are resolved to objects, and searched by name, in phase 2.", "",
+          (", ".join(f"{t} ({n})" for t, n in studied.most_common()) or "None."), "",
+          "## Recall check (Q1 alone)", "",
+          (f"{len(known) - len(missed)} of the {len(known)} corpus papers from {args.year} are among the Q1 hits"
+           + (f"; missed: {', '.join(missed)} (cause to record: query gap, or left to phase 2)." if missed else ".")
            if known else f"No corpus papers from {args.year} to test against."), "",
           "## Human check", "",
           f"{hc['status']}" + (f": {hc['reviewed']}/{hc['sampled']} reviewed, {hc['overturned']} overturned "

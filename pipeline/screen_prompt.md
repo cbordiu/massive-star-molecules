@@ -20,7 +20,7 @@ Decide one of:
 
 Also give:
 - `quote`: a VERBATIM span of the title or abstract (one contiguous piece, at most ~200 characters, copied character for character) that supports the decision. It is string-matched automatically.
-- `targets`: the evolved massive stars the paper studies, as star ids from this list when they match, otherwise the name as written in the abstract: {stars}. Empty list if none.
+- `targets`: the evolved massive stars the paper studies, with each name as written in the title or abstract. Empty list if none.
 - `reason`: one sentence.
 
 Return ONLY the JSON object conforming to the provided schema, with `bibcode` = `{bibcode}`.
