@@ -1,0 +1,206 @@
+{
+ "bibcode": "2025A&A...700L..11S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.285 (Claude Code) print mode, no tools, effort default",
+  "target": "Stephenson 2 DFK 52 (DFK 52; Red supergiant)",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "d004bc584e55ea38878bcbb8007db0a9e10f532ba3d8fdb6a331c77d02cd91db",
+  "prompt_sha256": "5df6e1ce19203fb7154abfbf98bf78428f6b1fe9ea4ecca0ff08da48c944dbdb",
+  "schema_sha256": "cf687d8f2e09479cdd7baa53a66d3b36b0413c00719b0b38b96a4576bd3924c1",
+  "sources": {
+   "markdown": {
+    "chars": 34162,
+    "sha256": "75ab0f048de557c6e2ee8c5316e3cb9d16db6ec6039612b6fde016a4115fd23d"
+   }
+  },
+  "source_sha256": "75ab0f048de557c6e2ee8c5316e3cb9d16db6ec6039612b6fde016a4115fd23d",
+  "started": "2026-09-30T18:13:33+00:00",
+  "finished": "2026-09-30T18:13:42+00:00",
+  "conversation_id": "1901df2d-173a-414a-b961-9963e7aca75d",
+  "usage": {
+   "input_tokens": 19996,
+   "output_tokens": 1180,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 3281,
+   "cache_write_tokens": 16713,
+   "total_tokens": 21176,
+   "cost_usd": 0.0793122
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T18:13:42+00:00",
+    "seconds": 9.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "1901df2d-173a-414a-b961-9963e7aca75d",
+    "usage": {
+     "input_tokens": 19996,
+     "output_tokens": 1180,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 3281,
+     "cache_write_tokens": 16713,
+     "total_tokens": 21176,
+     "cost_usd": 0.0793122
+    },
+    "events": {},
+    "models": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2025A&A...700L..11S\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"ALMA 12m Band 6 and ACA observations of DFK 52 detect 12CO, 13CO and SiO. Records extracted for these three species; 12CO/13CO ratio given.\",\"observations\":[{\"facility\":\"ALMA 12m array Band 6\",\"spectral_coverage\":\"214 - 233GHz\",\"sensitivity\":\"1mJy/beam for spectral line data\",\"beam\":\"0.35′′ at 230GHz\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"Four spectral windows were positioned in the 214 - 233GHz range targeting 12 CO J = 2 - 1 at 230.538GHz and SiO J = 5 - 4 at 215.596GHz.\"}},{\"facility\":\"ALMA ACA\",\"spectral_coverage\":\"same line coverage as 12m data plus 13CO J = 2 - 1 at 220.399GHz\",\"sensitivity\":\"1mJy/beam for spectral line data\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"The spectral set-up for the ACA matches the resolution and line coverage of the 12m data, with the addition of the 13 CO J = 2 - 1 transition at 220.399GHz.\"}}],\"records\":[{\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"J = 2 - 1\"],\"region\":\"extended outflow, bar-like detached equatorial structure and compact central component\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"comparison of ISM-free channels\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"With a maximum radius of ∼7.5 ′′ , the integrated 12 CO emission is significantly more extended than SiO.\"}},{\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J = 2 - 1\"],\"region\":\"circumstellar envelope\",\"facility\":\"ALMA ACA\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"comparison of the 13 CO and 12 CO emission across the high signal-to-noise ratio channels free of ISM contamination leads to 12 CO/ 13 CO≈ 5 (Fig. 2b).\"}},{\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"J = 5 - 4\"],\"region\":\"unresolved, at stellar position\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape.\"}}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2025A&A...700L..11S",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "ALMA 12m Band 6 and ACA observations of DFK 52 detect 12CO, 13CO and SiO. Records extracted for these three species; 12CO/13CO ratio given.",
+  "observations": [
+   {
+    "facility": "ALMA 12m array Band 6",
+    "spectral_coverage": "214 - 233GHz",
+    "sensitivity": "1mJy/beam for spectral line data",
+    "beam": "0.35′′ at 230GHz",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "Four spectral windows were positioned in the 214 - 233GHz range targeting 12 CO J = 2 - 1 at 230.538GHz and SiO J = 5 - 4 at 215.596GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "facility": "ALMA ACA",
+    "spectral_coverage": "same line coverage as 12m data plus 13CO J = 2 - 1 at 220.399GHz",
+    "sensitivity": "1mJy/beam for spectral line data",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "The spectral set-up for the ACA matches the resolution and line coverage of the 12m data, with the addition of the 13 CO J = 2 - 1 transition at 220.399GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 - 1"
+    ],
+    "region": "extended outflow, bar-like detached equatorial structure and compact central component",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "comparison of ISM-free channels",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.2",
+     "quote": "With a maximum radius of ∼7.5 ′′ , the integrated 12 CO emission is significantly more extended than SiO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "5",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 - 1"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "ALMA ACA",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "comparison of the 13 CO and 12 CO emission across the high signal-to-noise ratio channels free of ISM contamination leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J = 5 - 4"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.2",
+     "quote": "SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "star": "stephenson-2-dfk-52",
+ "audit_summary": {
+  "exact": 3
+ }
+}

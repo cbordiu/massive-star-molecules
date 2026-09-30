@@ -1,0 +1,213 @@
+{
+ "bibcode": "2025MNRAS.541.4049K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.285 (Claude Code) print mode, no tools, effort default",
+  "target": "[WB92a] 895 (J004621.08+421308.2; LGGS J004621.08+421308.2; [AMB2011] HII 3794; [MLV92] 459351; B[e] supergiant)",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "d004bc584e55ea38878bcbb8007db0a9e10f532ba3d8fdb6a331c77d02cd91db",
+  "prompt_sha256": "416325b14602fc11a52460204ab94cf02a122f2bfc97f53cd14968a30dbd0c97",
+  "schema_sha256": "cf687d8f2e09479cdd7baa53a66d3b36b0413c00719b0b38b96a4576bd3924c1",
+  "sources": {
+   "markdown": {
+    "chars": 66884,
+    "sha256": "366878f2b6179438f0955e81e4764845734671102185d917caef2a5777148270"
+   }
+  },
+  "source_sha256": "366878f2b6179438f0955e81e4764845734671102185d917caef2a5777148270",
+  "started": "2026-09-30T18:13:42+00:00",
+  "finished": "2026-09-30T18:13:53+00:00",
+  "conversation_id": "ec7358e0-06d8-439f-8bba-1c1a683c82b8",
+  "usage": {
+   "input_tokens": 34133,
+   "output_tokens": 1160,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 3281,
+   "cache_write_tokens": 30850,
+   "total_tokens": 35293,
+   "cost_usd": 0.1356602
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T18:13:53+00:00",
+    "seconds": 11.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "ec7358e0-06d8-439f-8bba-1c1a683c82b8",
+    "usage": {
+     "input_tokens": 34133,
+     "output_tokens": 1160,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 3281,
+     "cache_write_tokens": 30850,
+     "total_tokens": 35293,
+     "cost_usd": 0.1356602
+    },
+    "events": {},
+    "models": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2025MNRAS.541.4049K\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"Gemini/GNIRS K-band spectra of six stars; for J004621.08+421308.2 ([WB92a] 895) CO first-overtone band emission detected (12CO and 13CO) and modelled with LTE Keplerian ring. Records for 12CO and 13CO.\",\"observations\":[{\"facility\":\"Gemini North GNIRS (K-band, R~5900)\",\"spectral_coverage\":\"2.2 μm - 2.4 μm\",\"sensitivity\":\"S/N 52 (J004621.08+421308.2)\",\"beam\":\"slit width 0.3\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"the 111 l/mm grating centred at 2.3 𝜇m for a wavelength coverage of 2.2 𝜇m - 2.4 𝜇m.\"}}],\"records\":[{\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"ring/disk around the star (Keplerian rotating)\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"kinetic_temperature\",\"value\":\"1500\",\"error\":\"±100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE Keplerian disk band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |\"}},{\"kind\":\"column_density\",\"value\":\"5e22\",\"error\":\"±1e22\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE Keplerian disk band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2\"}},{\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"ring/disk around the star (Keplerian rotating)\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"50\",\"error\":\"±10\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE Keplerian disk band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"Therefore, the 13 CO band heads become prominent in the observed spectrum despite the 50 times lower column density of the 13 CO gas.\"}}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2025MNRAS.541.4049K",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Gemini/GNIRS K-band spectra of six stars; for J004621.08+421308.2 ([WB92a] 895) CO first-overtone band emission detected (12CO and 13CO) and modelled with LTE Keplerian ring. Records for 12CO and 13CO.",
+  "observations": [
+   {
+    "facility": "Gemini North GNIRS (K-band, R~5900)",
+    "spectral_coverage": "2.2 μm - 2.4 μm",
+    "sensitivity": "S/N 52 (J004621.08+421308.2)",
+    "beam": "slit width 0.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the 111 l/mm grating centred at 2.3 𝜇m for a wavelength coverage of 2.2 𝜇m - 2.4 𝜇m."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "first overtone band heads"
+    ],
+    "region": "ring/disk around the star (Keplerian rotating)",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "1500",
+      "error": "±100",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE Keplerian disk band model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5e22",
+      "error": "±1e22",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE Keplerian disk band model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e22",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "first overtone band heads"
+    ],
+    "region": "ring/disk around the star (Keplerian rotating)",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "50",
+      "error": "±10",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE Keplerian disk band model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "Therefore, the 13 CO band heads become prominent in the observed spectrum despite the 50 times lower column density of the 13 CO gas."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "star": "wb92a-895",
+ "audit_summary": {
+  "exact": 2
+ }
+}

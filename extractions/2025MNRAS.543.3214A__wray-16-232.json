@@ -1,0 +1,140 @@
+{
+ "bibcode": "2025MNRAS.543.3214A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.285 (Claude Code) print mode, no tools, effort default",
+  "target": "WRAY 16-232 (VRMF 115; ESO 277-7; Hen 2-179; IRAS 16396-4555; MGE G338.9975-00.0082; PK 339+00 2; LBV candidate)",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "d004bc584e55ea38878bcbb8007db0a9e10f532ba3d8fdb6a331c77d02cd91db",
+  "prompt_sha256": "aaaaef4e99b05da87be82dff54b5ac80fda0e4f5ebe35be20f59f798f94ae80c",
+  "schema_sha256": "cf687d8f2e09479cdd7baa53a66d3b36b0413c00719b0b38b96a4576bd3924c1",
+  "sources": {
+   "markdown": {
+    "chars": 82687,
+    "sha256": "286b3a3504f33b15db4f4dc954ab382d2944752eb557ff7e494d8cb953599461"
+   }
+  },
+  "source_sha256": "286b3a3504f33b15db4f4dc954ab382d2944752eb557ff7e494d8cb953599461",
+  "started": "2026-09-30T18:13:49+00:00",
+  "finished": "2026-09-30T18:13:59+00:00",
+  "conversation_id": "e2fb8577-1dfd-4a75-a632-6ec36462d027",
+  "usage": {
+   "input_tokens": 39555,
+   "output_tokens": 1293,
+   "thinking_tokens": 471,
+   "cache_read_tokens": 3281,
+   "cache_write_tokens": 36272,
+   "total_tokens": 40848,
+   "cost_usd": 0.1586782
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T18:13:59+00:00",
+    "seconds": 10.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "e2fb8577-1dfd-4a75-a632-6ec36462d027",
+    "usage": {
+     "input_tokens": 39555,
+     "output_tokens": 1293,
+     "thinking_tokens": 471,
+     "cache_read_tokens": 3281,
+     "cache_write_tokens": 36272,
+     "total_tokens": 40848,
+     "cost_usd": 0.1586782
+    },
+    "events": {},
+    "models": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2025MNRAS.543.3214A\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"Archival Spitzer IRS LR spectra (three pointings) reveal C60 bands at 17.4 and 18.9 µm and H2 rotational lines in the WRAY 16-232 shell. No column densities or abundances are derived. PAHs and atomic lines are not recorded.\",\"observations\":[{\"facility\":\"Spitzer IRS low-resolution (LR) mode, archival CASSIS\",\"spectral_coverage\":\"7.8-35 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1.2\",\"quote\":\"The spectra were acquired using the low-resolution (LR) mode of the IRS instrument, covering the wavelength range of 7.8-35 𝜇m.\"}}],\"records\":[{\"species\":\"C60\",\"status\":\"detected\",\"transitions\":[\"17.4 µm\",\"18.9 µm\"],\"region\":\"northern and southern parts of the envelope (shell); not seen toward the central source\",\"facility\":\"Spitzer IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2 (v)\",\"quote\":\"the envelope spectra of WRAY 16-232 reveal distinct C60 features at 17.4 𝜇m and 18.9 𝜇m, whereas we did not notice these lines in the central source.\"}},{\"species\":\"H2\",\"status\":\"detected\",\"transitions\":[\"S(0) 28.22 µm\",\"S(2) 12.28 µm\",\"S(3) 9.66 µm\"],\"region\":\"envelope pointings (S(0), S(3)); S(2) in central pointing\",\"facility\":\"Spitzer IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2 (iv)\",\"quote\":\"Both envelope pointings exhibit H2 rotational lines, including S(0) at 28.22 𝜇m and S(3) at 9.66 𝜇m.\"}}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2025MNRAS.543.3214A",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Archival Spitzer IRS LR spectra (three pointings) reveal C60 bands at 17.4 and 18.9 µm and H2 rotational lines in the WRAY 16-232 shell. No column densities or abundances are derived. PAHs and atomic lines are not recorded.",
+  "observations": [
+   {
+    "facility": "Spitzer IRS low-resolution (LR) mode, archival CASSIS",
+    "spectral_coverage": "7.8-35 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1.2",
+     "quote": "The spectra were acquired using the low-resolution (LR) mode of the IRS instrument, covering the wavelength range of 7.8-35 𝜇m."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "species": "C60",
+    "status": "detected",
+    "transitions": [
+     "17.4 µm",
+     "18.9 µm"
+    ],
+    "region": "northern and southern parts of the envelope (shell); not seen toward the central source",
+    "facility": "Spitzer IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2 (v)",
+     "quote": "the envelope spectra of WRAY 16-232 reveal distinct C60 features at 17.4 𝜇m and 18.9 𝜇m, whereas we did not notice these lines in the central source."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "H2",
+    "status": "detected",
+    "transitions": [
+     "S(0) 28.22 µm",
+     "S(2) 12.28 µm",
+     "S(3) 9.66 µm"
+    ],
+    "region": "envelope pointings (S(0), S(3)); S(2) in central pointing",
+    "facility": "Spitzer IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2 (iv)",
+     "quote": "Both envelope pointings exhibit H2 rotational lines, including S(0) at 28.22 𝜇m and S(3) at 9.66 𝜇m."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "star": "wray-16-232",
+ "audit_summary": {
+  "exact": 2
+ }
+}

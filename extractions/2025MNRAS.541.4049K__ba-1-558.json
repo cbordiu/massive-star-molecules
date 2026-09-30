@@ -1,0 +1,211 @@
+{
+ "bibcode": "2025MNRAS.541.4049K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.285 (Claude Code) print mode, no tools, effort default",
+  "target": "BA 1-558 (J004320.97+414039.6; LGGS J004320.97+414039.6; [AMB2011] HII 2097; [MLV92] 383221; [PAV78] 644; [WB92a] 114A; B[e] supergiant)",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "d004bc584e55ea38878bcbb8007db0a9e10f532ba3d8fdb6a331c77d02cd91db",
+  "prompt_sha256": "910fb9956309a12b6b68b0031025c0d4aaa17cd3ec7a70292286359052b7c87c",
+  "schema_sha256": "cf687d8f2e09479cdd7baa53a66d3b36b0413c00719b0b38b96a4576bd3924c1",
+  "sources": {
+   "markdown": {
+    "chars": 66884,
+    "sha256": "366878f2b6179438f0955e81e4764845734671102185d917caef2a5777148270"
+   }
+  },
+  "source_sha256": "366878f2b6179438f0955e81e4764845734671102185d917caef2a5777148270",
+  "started": "2026-09-30T18:13:41+00:00",
+  "finished": "2026-09-30T18:13:49+00:00",
+  "conversation_id": "5e7dd39c-f3bb-4354-bff9-ed3b7b8810a4",
+  "usage": {
+   "input_tokens": 34202,
+   "output_tokens": 1143,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 3281,
+   "cache_write_tokens": 30919,
+   "total_tokens": 35345,
+   "cost_usd": 0.1357662
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T18:13:49+00:00",
+    "seconds": 8.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "5e7dd39c-f3bb-4354-bff9-ed3b7b8810a4",
+    "usage": {
+     "input_tokens": 34202,
+     "output_tokens": 1143,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 3281,
+     "cache_write_tokens": 30919,
+     "total_tokens": 35345,
+     "cost_usd": 0.1357662
+    },
+    "events": {},
+    "models": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2025MNRAS.541.4049K\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"GNIRS K-band spectra of six evolved massive stars; CO first-overtone band emission detected and modelled (LTE) for BA 1-558 (J004320.97+414039.6). Records for 12CO and 13CO.\",\"observations\":[{\"facility\":\"Gemini North GNIRS K-band\",\"spectral_coverage\":\"2.2 μm - 2.4 μm\",\"sensitivity\":\"S/N 16 (J004320.97+414039.6)\",\"beam\":\"slit width 0.3\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"a slit width of 0. ′′ 3, and the 111 l/mm grating centred at 2.3 𝜇m for a wavelength coverage of 2.2 𝜇m - 2.4 𝜇m.\"}}],\"records\":[{\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"circumstellar ring/disk (Keplerian rotation)\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3e21\",\"error\":\"1e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE Keplerian disk model of CO band emission (total CO)\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"2200\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE CO band model (T_CO)\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"3\",\"error\":\"1\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE CO band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2\"}},{\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"circumstellar ring/disk (Keplerian rotation)\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"Nevertheless, the high enrichment in 13 CO in the spectrum of this object appears to be real\"}}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2025MNRAS.541.4049K",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "GNIRS K-band spectra of six evolved massive stars; CO first-overtone band emission detected and modelled (LTE) for BA 1-558 (J004320.97+414039.6). Records for 12CO and 13CO.",
+  "observations": [
+   {
+    "facility": "Gemini North GNIRS K-band",
+    "spectral_coverage": "2.2 μm - 2.4 μm",
+    "sensitivity": "S/N 16 (J004320.97+414039.6)",
+    "beam": "slit width 0.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "a slit width of 0. ′′ 3, and the 111 l/mm grating centred at 2.3 𝜇m for a wavelength coverage of 2.2 𝜇m - 2.4 𝜇m."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "first overtone band heads"
+    ],
+    "region": "circumstellar ring/disk (Keplerian rotation)",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e21",
+      "error": "1e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE Keplerian disk model of CO band emission (total CO)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2200",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE CO band model (T_CO)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3",
+      "error": "1",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3e21",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2200",
+       "tokens": [
+        "2200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "first overtone band heads"
+    ],
+    "region": "circumstellar ring/disk (Keplerian rotation)",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "Nevertheless, the high enrichment in 13 CO in the spectrum of this object appears to be real"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "star": "ba-1-558",
+ "audit_summary": {
+  "exact": 2
+ }
+}
