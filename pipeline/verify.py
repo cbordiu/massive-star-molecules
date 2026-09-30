@@ -6,8 +6,8 @@ For every record it checks:
              (for a range across components: the minimum in `evidence`, the maximum in `evidence_max`)
   * observations — does the quote describing each search occur in the text?
 
-Quotes may come from either rendering of the paper (reading order or layout);
-both are searched page by page.
+Quotes may come from any rendering of the paper (reading order, layout, and
+Markdown when pdf_to_md.py has made one); all are searched page by page.
 
 Nothing here uses a model. The outcome is stored per record as `audit` and is
 shown on the website next to each value.
@@ -49,8 +49,11 @@ def normalize(s: str) -> str:
 
 def load_pages(bibcode: str) -> dict[int, list[str]]:
     pages: dict[int, list[str]] = {}
-    for suffix in (".txt", ".layout.txt"):
-        text = (TEXT_DIR / f"{bibcode}{suffix}").read_text()
+    for suffix in (".txt", ".layout.txt", ".md"):
+        path = TEXT_DIR / f"{bibcode}{suffix}"
+        if not path.exists():  # the Markdown rendering (pdf_to_md.py) is optional
+            continue
+        text = path.read_text()
         parts = re.split(r"\n=== PAGE (\d+) ===\n", text)
         for i in range(1, len(parts) - 1, 2):
             pages.setdefault(int(parts[i]), []).append(normalize(parts[i + 1]))
