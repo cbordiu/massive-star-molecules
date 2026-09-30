@@ -16,7 +16,7 @@ Runs on CPU; expect a minute or more per paper. Existing files are kept.
 
 Usage:
     python pipeline/pdf_to_md.py [BIBCODE ...]     # no bibcodes: every corpus paper with a PDF
-    python pipeline/pdf_to_md.py --figures [BIBCODE ...]   # add figure text to existing Markdown files
+    python pipeline/pdf_to_md.py --figures [BIBCODE ...]   # update existing files: glyph fix, figure text
 """
 
 import html
@@ -72,11 +72,19 @@ def add_figure_text(md: str, pdf: Path) -> str:
     return "".join(out)
 
 
+def fix_glyphs(text: str) -> str:
+    """Docling writes math-alphanumeric glyphs it cannot map as their code point ('u1D447' for 𝑇)."""
+    # at a word start, or right after another math glyph (𝐾u1D460), never inside a word ('menu1D4...')
+    return re.sub(r"(?:(?<![0-9A-Za-z])|(?<=[\U0001D400-\U0001D7FF]))u(1D[4-7][0-9A-F]{2})",
+                  lambda m: chr(int(m.group(1), 16)), text)
+
+
 def to_markdown(conv, pdf: Path) -> str:
     doc = conv.convert(pdf).document
     pages = sorted(doc.pages)
     # Docling escapes <, > and & as HTML entities; the papers print the characters themselves
-    md = "".join(f"\n=== PAGE {p} ===\n{html.unescape(doc.export_to_markdown(page_no=p))}\n" for p in pages)
+    md = "".join(f"\n=== PAGE {p} ===\n{fix_glyphs(html.unescape(doc.export_to_markdown(page_no=p)))}\n"
+                 for p in pages)
     return add_figure_text(md, pdf)
 
 
@@ -90,7 +98,7 @@ def main() -> None:
         for bib in bibs:
             out = TEXT_DIR / f"{bib}.md"
             if out.exists():
-                new = add_figure_text(out.read_text(), PDF_DIR / f"{bib}.pdf")
+                new = add_figure_text(fix_glyphs(out.read_text()), PDF_DIR / f"{bib}.pdf")
                 print(f"{bib}: +{len(new) - len(out.read_text()):,} chars of figure text")
                 out.write_text(new)
         return

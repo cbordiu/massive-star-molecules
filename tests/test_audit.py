@@ -105,6 +105,12 @@ class FigureText(unittest.TestCase):
         self.assertEqual(out.count("Some prose about CO."), 1)
 
 
+class Glyphs(unittest.TestCase):
+    def test_docling_code_points_decoded(self):
+        import pdf_to_md
+        self.assertEqual(pdf_to_md.fix_glyphs("| u1D447CO u1D441CO | 𝐾u1D460 | menu1D4"), "| 𝑇CO 𝑁CO | 𝐾𝑠 | menu1D4")
+
+
 class ScreeningQuote(unittest.TestCase):
     hit = {"title": "CO in <SUP>12</SUP>CO-rich shells",
            "abstract": "We report <SUP>12</SUP>CO and <SUP>13</SUP>CO emission from the shell of a red supergiant."}
