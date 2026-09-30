@@ -1,0 +1,912 @@
+{
+ "bibcode": "2025A&A...698A.179D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
+  "prompt_sha256": "db0c42677908ae0306da22a3ec5e52490189facaeb3f7668f0cd7a5fd488df2b",
+  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "sources": {
+   "markdown": {
+    "chars": 84690,
+    "sha256": "e2ec51cf2f417b0c82f784ee9057007fd6dbd0d61a8ec803602083f1733b2177"
+   }
+  },
+  "source_sha256": "e2ec51cf2f417b0c82f784ee9057007fd6dbd0d61a8ec803602083f1733b2177",
+  "started": "2026-09-30T19:46:10+00:00",
+  "finished": "2026-09-30T19:46:33+00:00",
+  "conversation_id": "dc4edf1a-c980-4b06-8636-448ef3786d0e",
+  "usage": {
+   "input_tokens": 42488,
+   "output_tokens": 2761,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 4600,
+   "cache_write_tokens": 37886,
+   "total_tokens": 45249,
+   "cost_usd": 0.18007800000000002
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T19:46:26+00:00",
+    "seconds": 15.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "dc4edf1a-c980-4b06-8636-448ef3786d0e",
+    "usage": {
+     "input_tokens": 42488,
+     "output_tokens": 2761,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 4600,
+     "cache_write_tokens": 37886,
+     "total_tokens": 45249,
+     "cost_usd": 0.18007800000000002
+    },
+    "events": {},
+    "models": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
+   "prompt_sha256": "34879a11be2a83810000f4d3669d83e89b10dd1718c01d3099f4c4b669279b43",
+   "notes": "Added K37Cl, 29SiO, 29SiS records and age and mass-loss rate stellar parameters.",
+   "added": [
+    "record NML Cyg K37Cl (detected, 0 quantities)",
+    "record NML Cyg 29SiO (detected, 0 quantities)",
+    "record NML Cyg 29SiS (detected, 0 quantities)",
+    "parameter NML Cyg age=8",
+    "parameter NML Cyg mass_loss_rate=a few 10^-4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-09-30T19:46:33+00:00",
+     "seconds": 7.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "ba29c382-a24c-4b04-b7b2-7ae8f8d9d129",
+     "usage": {
+      "input_tokens": 78627,
+      "output_tokens": 792,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 3112,
+      "cache_write_tokens": 75513,
+      "total_tokens": 79419,
+      "cost_usd": 0.3105984
+     },
+     "events": {},
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2025A&A...698A.179D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New NOEMA 230 GHz observations of thermal molecular lines in the circumstellar envelope of the red supergiant NML Cyg.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 4",
+    "quote": "We detected 72 spectral features of which we identified 67 to pertain to 26 different isotopologues."
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "NOEMA Band 3 observations of NML Cyg: continuum dust components and thermal lines (CO, SiO, SO, SO2, H2S, etc.). Records extracted for species explicitly named in the text; no column densities were derived.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "NOEMA Band 3 (with IRAM 30m short spacings for CO, 13CO, SO2, SO)",
+    "spectral_coverage": "LSB 214.4 - 222.6 GHz and USB 229.6 - 237.8 GHz",
+    "sensitivity": "rms 2 mJy at 3 km/s resolution (0.4'' aperture spectra)",
+    "beam": "420 × 310 mas (LSB), 384 × 274 mas (USB)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations were obtained with a local oscillator frequency of 226.013GHz resulting in measurements of the lower sideband (LSB) at 214.4 - 222.6GHz and the upper sideband (USB) at 229.6 - 237.8 GHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "extended outflow, arcs, shells, SW blob",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4.1",
+     "quote": "We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4.1",
+     "quote": "We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "C18O",
+    "status": "detected",
+    "transitions": [],
+    "region": "outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4.1",
+     "quote": "We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=5-4",
+     "v=1 J=5-4"
+    ],
+    "region": "inner outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.3",
+     "quote": "The SiO v = 0, J = 5 - 4 emission is seen across the range [-62; 55] kms -1 , whereas the SiO v = 1, J = 5 - 4 emission is limited to the range [-37; 46] kms -1 ."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=12-11",
+     "v=1 J=12-11"
+    ],
+    "region": "inner outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.3",
+     "quote": "We find SiS v = 0, J = 12 - 11 emission across [-53, 46] kms -1 and SiS v = 1, J = 12 - 11 emission across [-32, 26] kms -1 ."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "111,11-100,10"
+    ],
+    "region": "outflow, ring-like structure",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2.1",
+     "quote": "We observe that the detected SO2 emission shows a diverse range of behaviour"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "56-45"
+    ],
+    "region": "shell-like outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.1",
+     "quote": "We note that asymmetries, with a predominant SE-NW orientation, are also seen in the red-shifted SO and SO2 emission."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "transitions": [
+     "22,0-11,1"
+    ],
+    "region": "correlated with continuum components A and B",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.1",
+     "quote": "We find that the H2S emitting region is strongly correlated with the continuum emission presented in Sect. 3"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PN",
+    "status": "detected",
+    "transitions": [
+     "5-4"
+    ],
+    "region": "towards components A and B",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2.1",
+     "quote": "We find a lack of emission and even find absorption features in CO, SiO, SO, SO2, H2S, and PN"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "KCl",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4",
+     "quote": "Here, KCl and its isotopologue K 37 Cl are have been identified for the first time around an M-type (carbon-poor) supergiant."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "22,0-11,1"
+    ],
+    "region": "near star",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1.1",
+     "quote": "SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012b",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "2.7 × 10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.43,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012b",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012b",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012b",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2025A&A...698A.179D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New NOEMA 230 GHz observations of thermal molecular lines in the circumstellar envelope of the red supergiant NML Cyg.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 4\",\"quote\":\"We detected 72 spectral features of which we identified 67 to pertain to 26 different isotopologues.\"}},\"targets\":[\"NML Cyg\"],\"paper_notes\":\"NOEMA Band 3 observations of NML Cyg: continuum dust components and thermal lines (CO, SiO, SO, SO2, H2S, etc.). Records extracted for species explicitly named in the text; no column densities were derived.\",\"observations\":[{\"targets\":[\"NML Cyg\"],\"facility\":\"NOEMA Band 3 (with IRAM 30m short spacings for CO, 13CO, SO2, SO)\",\"spectral_coverage\":\"LSB 214.4 - 222.6 GHz and USB 229.6 - 237.8 GHz\",\"sensitivity\":\"rms 2 mJy at 3 km/s resolution (0.4'' aperture spectra)\",\"beam\":\"420 × 310 mas (LSB), 384 × 274 mas (USB)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The observations were obtained with a local oscillator frequency of 226.013GHz resulting in measurements of the lower sideband (LSB) at 214.4 - 222.6GHz and the upper sideband (USB) at 229.6 - 237.8 GHz.\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\"],\"region\":\"extended outflow, arcs, shells, SW blob\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 4.1\",\"quote\":\"We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg.\"}},{\"target\":\"NML Cyg\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\"],\"region\":\"outflow\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 4.1\",\"quote\":\"We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg.\"}},{\"target\":\"NML Cyg\",\"species\":\"C18O\",\"status\":\"detected\",\"transitions\":[],\"region\":\"outflow\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":5,\"location\":\"Sect. 4.1\",\"quote\":\"We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg.\"}},{\"target\":\"NML Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"v=0 J=5-4\",\"v=1 J=5-4\"],\"region\":\"inner outflow\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4.3\",\"quote\":\"The SiO v = 0, J = 5 - 4 emission is seen across the range [-62; 55] kms -1 , whereas the SiO v = 1, J = 5 - 4 emission is limited to the range [-37; 46] kms -1 .\"}},{\"target\":\"NML Cyg\",\"species\":\"SiS\",\"status\":\"detected\",\"transitions\":[\"v=0 J=12-11\",\"v=1 J=12-11\"],\"region\":\"inner outflow\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4.3\",\"quote\":\"We find SiS v = 0, J = 12 - 11 emission across [-53, 46] kms -1 and SiS v = 1, J = 12 - 11 emission across [-32, 26] kms -1 .\"}},{\"target\":\"NML Cyg\",\"species\":\"SO2\",\"status\":\"detected\",\"transitions\":[\"111,11-100,10\"],\"region\":\"outflow, ring-like structure\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2.1\",\"quote\":\"We observe that the detected SO2 emission shows a diverse range of behaviour\"}},{\"target\":\"NML Cyg\",\"species\":\"SO\",\"status\":\"detected\",\"transitions\":[\"56-45\"],\"region\":\"shell-like outflow\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"We note that asymmetries, with a predominant SE-NW orientation, are also seen in the red-shifted SO and SO2 emission.\"}},{\"target\":\"NML Cyg\",\"species\":\"H2S\",\"status\":\"detected\",\"transitions\":[\"22,0-11,1\"],\"region\":\"correlated with continuum components A and B\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"We find that the H2S emitting region is strongly correlated with the continuum emission presented in Sect. 3\"}},{\"target\":\"NML Cyg\",\"species\":\"PN\",\"status\":\"detected\",\"transitions\":[\"5-4\"],\"region\":\"towards components A and B\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2.1\",\"quote\":\"We find a lack of emission and even find absorption features in CO, SiO, SO, SO2, H2S, and PN\"}},{\"target\":\"NML Cyg\",\"species\":\"KCl\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":5,\"location\":\"Sect. 4\",\"quote\":\"Here, KCl and its isotopologue K 37 Cl are have been identified for the first time around an M-type (carbon-poor) supergiant.\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"transitions\":[\"22,0-11,1\"],\"region\":\"near star\",\"facility\":\"NOEMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1.1\",\"quote\":\"SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1.6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.6,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012b\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"luminosity\",\"value\":\"2.7 × 10^5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.43,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012b\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"teff\",\"value\":\"2500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012b\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012b\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2025A&A...698A.179D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New NOEMA 230 GHz observations of thermal molecular lines in the circumstellar envelope of the red supergiant NML Cyg.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 4",
+    "quote": "We detected 72 spectral features of which we identified 67 to pertain to 26 different isotopologues."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "NOEMA Band 3 observations of NML Cyg: continuum dust components and thermal lines (CO, SiO, SO, SO2, H2S, etc.). Records extracted for species explicitly named in the text; no column densities were derived.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "NOEMA Band 3 (with IRAM 30m short spacings for CO, 13CO, SO2, SO)",
+    "spectral_coverage": "LSB 214.4 - 222.6 GHz and USB 229.6 - 237.8 GHz",
+    "sensitivity": "rms 2 mJy at 3 km/s resolution (0.4'' aperture spectra)",
+    "beam": "420 × 310 mas (LSB), 384 × 274 mas (USB)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations were obtained with a local oscillator frequency of 226.013GHz resulting in measurements of the lower sideband (LSB) at 214.4 - 222.6GHz and the upper sideband (USB) at 229.6 - 237.8 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "extended outflow, arcs, shells, SW blob",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4.1",
+     "quote": "We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4.1",
+     "quote": "We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "C18O",
+    "status": "detected",
+    "transitions": [],
+    "region": "outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4.1",
+     "quote": "We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=5-4",
+     "v=1 J=5-4"
+    ],
+    "region": "inner outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.3",
+     "quote": "The SiO v = 0, J = 5 - 4 emission is seen across the range [-62; 55] kms -1 , whereas the SiO v = 1, J = 5 - 4 emission is limited to the range [-37; 46] kms -1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=12-11",
+     "v=1 J=12-11"
+    ],
+    "region": "inner outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.3",
+     "quote": "We find SiS v = 0, J = 12 - 11 emission across [-53, 46] kms -1 and SiS v = 1, J = 12 - 11 emission across [-32, 26] kms -1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "111,11-100,10"
+    ],
+    "region": "outflow, ring-like structure",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2.1",
+     "quote": "We observe that the detected SO2 emission shows a diverse range of behaviour"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "56-45"
+    ],
+    "region": "shell-like outflow",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.1",
+     "quote": "We note that asymmetries, with a predominant SE-NW orientation, are also seen in the red-shifted SO and SO2 emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "transitions": [
+     "22,0-11,1"
+    ],
+    "region": "correlated with continuum components A and B",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.1",
+     "quote": "We find that the H2S emitting region is strongly correlated with the continuum emission presented in Sect. 3"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PN",
+    "status": "detected",
+    "transitions": [
+     "5-4"
+    ],
+    "region": "towards components A and B",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2.1",
+     "quote": "We find a lack of emission and even find absorption features in CO, SiO, SO, SO2, H2S, and PN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "KCl",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4",
+     "quote": "Here, KCl and its isotopologue K 37 Cl are have been identified for the first time around an M-type (carbon-poor) supergiant."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "22,0-11,1"
+    ],
+    "region": "near star",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1.1",
+     "quote": "SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "K37Cl",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4",
+     "quote": "Here, KCl and its isotopologue K 37 Cl are have been identified for the first time around an M-type (carbon-poor) supergiant."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [],
+    "region": "near star",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1.1",
+     "quote": "SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiS",
+    "status": "detected",
+    "transitions": [],
+    "region": "near star",
+    "facility": "NOEMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1.1",
+     "quote": "SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012b",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "2.7 × 10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.43,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012b",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.7",
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012b",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012b",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "age",
+    "value": "8",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012b",
+    "note": "for assumed 25 Msun initial mass",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "a few 10^-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Andrews et al. 2022",
+    "note": "average gas mass-loss rate",
+    "audit": {
+     "tokens": [
+      "10",
+      "4"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 14
+ }
+}
