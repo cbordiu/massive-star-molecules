@@ -1,0 +1,347 @@
+{
+ "bibcode": "2022ApJ...939L..30B",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude Code print mode, no tools (2.1.285 (Claude Code)), effort default",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "full text inline, no files, tool use rejected",
+  "prompt_template_sha256": "f9c51ffdc9d5728f7ebc53ffe6903312dc3e1b1436372dddc760fbbd725f6fd4",
+  "prompt_sha256": "a9f1df3b605ea62cfcb5b245115171285e0cfbf8e3885f5a0ac7c251fa3a037a",
+  "schema_sha256": "cf687d8f2e09479cdd7baa53a66d3b36b0413c00719b0b38b96a4576bd3924c1",
+  "sources": {
+   "reading_order": {
+    "chars": 59861,
+    "sha256": "7ac8b03c94e36823e61a9fed9f33ff7fe40cddf92515812ce71adea297cc4785"
+   },
+   "layout": {
+    "chars": 87152,
+    "sha256": "65347b42cea540abf6cd7de1ea57b2f9e5ed33d4098681248c296ba250a30163"
+   }
+  },
+  "source_sha256": "7ac8b03c94e36823e61a9fed9f33ff7fe40cddf92515812ce71adea297cc4785",
+  "started": "2026-09-30T16:57:48+00:00",
+  "finished": "2026-09-30T16:58:00+00:00",
+  "conversation_id": "026fb2e4-35ee-442d-8352-97ce40fd7958",
+  "usage": {
+   "input_tokens": 62966,
+   "output_tokens": 1862,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 62964,
+   "total_tokens": 64828,
+   "cost_usd": 0.27048
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T16:58:00+00:00",
+    "seconds": 12.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "026fb2e4-35ee-442d-8352-97ce40fd7958",
+    "usage": {
+     "input_tokens": 62966,
+     "output_tokens": 1862,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 62964,
+     "total_tokens": 64828,
+     "cost_usd": 0.27048
+    },
+    "events": {},
+    "models": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2022ApJ...939L..30B\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"ALMA Band 6 ALMAGAL serendipitous data toward eta Car; first detection of SiO, SiS, SiN, plus 13CO and 13CN; SO2 upper limit and SiC2 non-detection noted.\",\"observations\":[{\"facility\":\"ALMA Band 6 (ALMAGAL)\",\"spectral_coverage\":\"217.00..218.87 and 219.08..220.95 GHz (wide windows); 218.08..218.55 and 220.38.220.85 GHz (narrow windows)\",\"sensitivity\":\"\",\"beam\":\"0.38 × 0.31 arcsec\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"two wide windows covering the frequency ranges\\n217.00..218.87 and 219.08..220.95 GHz (spectral resolution ∼ 976.56 KHz)\"}}],\"records\":[{\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"J=5-4\"],\"region\":\"clumpy equatorial ring of the Homunculus (12 clumps A-L)\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6.7e-9\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"average column density over clumps, N(H2)=3.0e22 cm-2 (Smith 2006)\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.4\",\"quote\":\"rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"we identified emission from five molecules, namely SiO, SiS, SiN,\"}},{\"species\":\"SiS\",\"status\":\"detected\",\"transitions\":[\"J=12-11\"],\"region\":\"clumpy equatorial ring (clumps C, D, E, F, G, H, J, L)\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.2e-8\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"average column density over clumps, N(H2)=3.0e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.4\",\"quote\":\"rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"SiS is detected towards clumps\"}},{\"species\":\"SiN\",\"status\":\"detected\",\"transitions\":[\"N=5-4, J=9/2-7/2\",\"N=5-4, J=11/2-9/2\"],\"region\":\"equatorial ring clumps D, F, G, H (H tentative)\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.6e-8\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"average column density over clumps, N(H2)=3.0e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.4\",\"quote\":\"[SiN/H2 ] = 3.6×10−8 .\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"whereas SiN is only found\\nin positions D, F, G and H.\"}},{\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\"],\"region\":\"clumpy equatorial ring\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"we identified emission from five molecules, namely SiO, SiS, SiN,\"}},{\"species\":\"13CN\",\"status\":\"detected\",\"transitions\":[\"N=2-1, J=3/2-1/2\",\"N=2-1, J=5/2-3/2\"],\"region\":\"equatorial ring clumps D, E, F, H, K, L\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"we identified emission from five molecules, namely SiO, SiS, SiN,\"}},{\"species\":\"SO2\",\"status\":\"not_detected\",\"transitions\":[],\"region\":\"equatorial ring\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e18\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"3σ, eight transitions, LTE assumptions of Sect. 3.3\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.5\",\"quote\":\"N (SO2 )<1018 cm−2 following the assumptions\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.5\",\"quote\":\"has not yet been detected towards η Car.\"}}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2022ApJ...939L..30B",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "ALMA Band 6 ALMAGAL serendipitous data toward eta Car; first detection of SiO, SiS, SiN, plus 13CO and 13CN; SO2 upper limit and SiC2 non-detection noted.",
+  "observations": [
+   {
+    "facility": "ALMA Band 6 (ALMAGAL)",
+    "spectral_coverage": "217.00..218.87 and 219.08..220.95 GHz (wide windows); 218.08..218.55 and 220.38.220.85 GHz (narrow windows)",
+    "sensitivity": "",
+    "beam": "0.38 × 0.31 arcsec",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "two wide windows covering the frequency ranges\n217.00..218.87 and 219.08..220.95 GHz (spectral resolution ∼ 976.56 KHz)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "clumpy equatorial ring of the Homunculus (12 clumps A-L)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.7e-9",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "average column density over clumps, N(H2)=3.0e22 cm-2 (Smith 2006)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "we identified emission from five molecules, namely SiO, SiS, SiN,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "6.7e-9",
+       "tokens": [
+        "6.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "J=12-11"
+    ],
+    "region": "clumpy equatorial ring (clumps C, D, E, F, G, H, J, L)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.2e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "average column density over clumps, N(H2)=3.0e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "SiS is detected towards clumps"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "1.2e-8",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiN",
+    "status": "detected",
+    "transitions": [
+     "N=5-4, J=9/2-7/2",
+     "N=5-4, J=11/2-9/2"
+    ],
+    "region": "equatorial ring clumps D, F, G, H (H tentative)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.6e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "average column density over clumps, N(H2)=3.0e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "[SiN/H2 ] = 3.6×10−8 ."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "whereas SiN is only found\nin positions D, F, G and H."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.6e-8",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "clumpy equatorial ring",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "we identified emission from five molecules, namely SiO, SiS, SiN,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "13CN",
+    "status": "detected",
+    "transitions": [
+     "N=2-1, J=3/2-1/2",
+     "N=2-1, J=5/2-3/2"
+    ],
+    "region": "equatorial ring clumps D, E, F, H, K, L",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "we identified emission from five molecules, namely SiO, SiS, SiN,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "equatorial ring",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e18",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "3σ, eight transitions, LTE assumptions of Sect. 3.3",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.5",
+       "quote": "N (SO2 )<1018 cm−2 following the assumptions"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.5",
+     "quote": "has not yet been detected towards η Car."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1e18",
+       "tokens": [
+        "1018"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 6
+ }
+}

@@ -1,0 +1,789 @@
+{
+ "bibcode": "2012ApJ...749L...4L",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude Code print mode, no tools (2.1.285 (Claude Code)), effort default",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "full text inline, no files, tool use rejected",
+  "prompt_template_sha256": "f9c51ffdc9d5728f7ebc53ffe6903312dc3e1b1436372dddc760fbbd725f6fd4",
+  "prompt_sha256": "f45a8a19a6565c95e21c0aa1f7481c4d9416a5fae7952782fcb5c0da317c6ebe",
+  "schema_sha256": "cf687d8f2e09479cdd7baa53a66d3b36b0413c00719b0b38b96a4576bd3924c1",
+  "sources": {
+   "reading_order": {
+    "chars": 24658,
+    "sha256": "5cb48498c22d488d9866d179e70bc3a616c5d03e4b367864474897bea64d1c5e"
+   },
+   "layout": {
+    "chars": 28331,
+    "sha256": "601f37161a8e10f4abe8a5d566b85664c88a4ecd7e7c96844ed0590205e0a92d"
+   }
+  },
+  "source_sha256": "5cb48498c22d488d9866d179e70bc3a616c5d03e4b367864474897bea64d1c5e",
+  "started": "2026-09-30T16:57:48+00:00",
+  "finished": "2026-09-30T16:58:15+00:00",
+  "conversation_id": "a691311c-367c-4efb-a2d6-3f73b83b757f",
+  "usage": {
+   "input_tokens": 27103,
+   "output_tokens": 4889,
+   "thinking_tokens": 992,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 27101,
+   "total_tokens": 31992,
+   "cost_usd": 0.157298
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T16:58:15+00:00",
+    "seconds": 27.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a691311c-367c-4efb-a2d6-3f73b83b757f",
+    "usage": {
+     "input_tokens": 27103,
+     "output_tokens": 4889,
+     "thinking_tokens": 992,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 27101,
+     "total_tokens": 31992,
+     "cost_usd": 0.157298
+    },
+    "events": {},
+    "models": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012ApJ...749L...4L\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"APEX FLASH and CHAMP+ submillimetre observations of eta Car detect CO, 13CO, CN, HCO+, HCN, H13CN, HNC and N2H+ from the central Homunculus. LTE column densities and abundances are taken from Table 2. No noise levels or frequency ranges are given, so the tuned lines are used as coverage.\",\"observations\":[{\"facility\":\"APEX FLASH (345 and 460 GHz bands)\",\"spectral_coverage\":\"CO(3-2) 345795.9899 MHz; CO(4-3) 460148.8125 MHz; 13CO(3-2) 330587.9653 MHz; CN(3-2), HCO+(4-3), HCN(4-3), H13CN(4-3), HNC(4-3), N2H+(4-3) at 340-373 GHz\",\"sensitivity\":\"\",\"beam\":\"17.5\\\" (345 GHz), 13.3\\\" (460 GHz)\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"CO(3-2)        345795.9899              FLASH        17.5     0.73    24.0 ± 3.6\"}},{\"facility\":\"APEX CHAMP+ (690 GHz band)\",\"spectral_coverage\":\"CO(6-5) 691473.0763 MHz; 13CO(6-5) 661067.2766 MHz\",\"sensitivity\":\"\",\"beam\":\"9.0\\\"\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"CO(6-5)        691473.0763             CHAMP+         9.0     0.48    73.5 ± 11.0\"}}],\"records\":[{\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=3-2\",\"J=4-3\",\"J=6-5\"],\"region\":\"dense, possibly clumpy central ~1 arcsec of the Homunculus\",\"facility\":\"APEX FLASH and CHAMP+\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.5e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, myXCLASS, four velocity components\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"CO        6.5 × 1018 2.2 × 10−4              1\"}},{\"kind\":\"abundance\",\"value\":\"2.2e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assuming N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"CO        6.5 × 1018 2.2 × 10−4              1\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"CO and 13CO lines, source size ~1 arcsec\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"excitation temperature of order 70 K\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"[CO]/[13CO]\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"ratio is of order 5.\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+ ,\"}},{\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J=3-2\",\"J=6-5\"],\"region\":\"central ~1 arcsec of the Homunculus\",\"facility\":\"APEX FLASH and CHAMP+\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.4e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, myXCLASS\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1\"}},{\"kind\":\"abundance\",\"value\":\"4.7e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assuming N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"13 CO\"}},{\"species\":\"CN\",\"status\":\"detected\",\"transitions\":[\"N=3-2\"],\"region\":\"central Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"9.0e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, myXCLASS\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3\"}},{\"kind\":\"abundance\",\"value\":\"3.0e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assuming N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Table 1 note d\",\"quote\":\"CN(3-2) was not specifically targeted, but happened to be detected near the edge of one of the observed bands.\"}},{\"species\":\"HCO+\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"],\"region\":\"central Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.7e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, myXCLASS\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4\"}},{\"kind\":\"abundance\",\"value\":\"5.7e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assuming N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"All the targeted lines were detected toward the source (Figure 1)\"}},{\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"],\"region\":\"central Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"5.5e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, myXCLASS\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4\"}},{\"kind\":\"abundance\",\"value\":\"1.8e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assuming N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"2\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"[HCN]/[H13CN]\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"The [HCN]/[H13 CN] ratio is estimated to be about 2\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"All the targeted lines were detected toward the source (Figure 1)\"}},{\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"],\"region\":\"central Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.1e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, myXCLASS\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4\"}},{\"kind\":\"abundance\",\"value\":\"1.0e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assuming N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"All the targeted lines were detected toward the source (Figure 1)\"}},{\"species\":\"HNC\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"],\"region\":\"central Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.1e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, myXCLASS\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4\"}},{\"kind\":\"abundance\",\"value\":\"7.0e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assuming N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"All the targeted lines were detected toward the source (Figure 1)\"}},{\"species\":\"N2H+\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"],\"region\":\"central Homunculus\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.1e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, myXCLASS\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4\"}},{\"kind\":\"abundance\",\"value\":\"2.0e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assuming N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"All the targeted lines were detected toward the source (Figure 1)\"}}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012ApJ...749L...4L",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "APEX FLASH and CHAMP+ submillimetre observations of eta Car detect CO, 13CO, CN, HCO+, HCN, H13CN, HNC and N2H+ from the central Homunculus. LTE column densities and abundances are taken from Table 2. No noise levels or frequency ranges are given, so the tuned lines are used as coverage.",
+  "observations": [
+   {
+    "facility": "APEX FLASH (345 and 460 GHz bands)",
+    "spectral_coverage": "CO(3-2) 345795.9899 MHz; CO(4-3) 460148.8125 MHz; 13CO(3-2) 330587.9653 MHz; CN(3-2), HCO+(4-3), HCN(4-3), H13CN(4-3), HNC(4-3), N2H+(4-3) at 340-373 GHz",
+    "sensitivity": "",
+    "beam": "17.5\" (345 GHz), 13.3\" (460 GHz)",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "CO(3-2)        345795.9899              FLASH        17.5     0.73    24.0 ± 3.6"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "facility": "APEX CHAMP+ (690 GHz band)",
+    "spectral_coverage": "CO(6-5) 691473.0763 MHz; 13CO(6-5) 661067.2766 MHz",
+    "sensitivity": "",
+    "beam": "9.0\"",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "CO(6-5)        691473.0763             CHAMP+         9.0     0.48    73.5 ± 11.0"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=3-2",
+     "J=4-3",
+     "J=6-5"
+    ],
+    "region": "dense, possibly clumpy central ~1 arcsec of the Homunculus",
+    "facility": "APEX FLASH and CHAMP+",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.5e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, myXCLASS, four velocity components",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "CO        6.5 × 1018 2.2 × 10−4              1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.2e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assuming N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "CO        6.5 × 1018 2.2 × 10−4              1"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO and 13CO lines, source size ~1 arcsec",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "excitation temperature of order 70 K"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "",
+      "limit": "none",
+      "unit": "[CO]/[13CO]",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4",
+       "quote": "ratio is of order 5."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+ ,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "6.5e18",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2e-4",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=3-2",
+     "J=6-5"
+    ],
+    "region": "central ~1 arcsec of the Homunculus",
+    "facility": "APEX FLASH and CHAMP+",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.4e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, myXCLASS",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.7e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assuming N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "13 CO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "not_found",
+      "page": 1,
+      "note": "quote too short"
+     },
+     "values": [
+      {
+       "value": "1.4e18",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.7e-5",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CN",
+    "status": "detected",
+    "transitions": [
+     "N=3-2"
+    ],
+    "region": "central Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "9.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, myXCLASS",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assuming N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Table 1 note d",
+     "quote": "CN(3-2) was not specifically targeted, but happened to be detected near the edge of one of the observed bands."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "9.0e15",
+       "tokens": [
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.0e-7",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCO+",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "central Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.7e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, myXCLASS",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.7e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assuming N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "All the targeted lines were detected toward the source (Figure 1)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "1.7e15",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.7e-8",
+       "tokens": [
+        "5.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "central Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.5e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, myXCLASS",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.8e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assuming N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "2",
+      "error": "",
+      "limit": "none",
+      "unit": "[HCN]/[H13CN]",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4",
+       "quote": "The [HCN]/[H13 CN] ratio is estimated to be about 2"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "All the targeted lines were detected toward the source (Figure 1)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "5.5e15",
+       "tokens": [
+        "5.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.8e-7",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "central Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.1e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, myXCLASS",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assuming N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "All the targeted lines were detected toward the source (Figure 1)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3.1e15",
+       "tokens": [
+        "3.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0e-7",
+       "tokens": [
+        "10-7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HNC",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "central Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.1e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, myXCLASS",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assuming N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "All the targeted lines were detected toward the source (Figure 1)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2.1e15",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.0e-8",
+       "tokens": [
+        "7.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "N2H+",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "central Homunculus",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.1e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, myXCLASS",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assuming N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "All the targeted lines were detected toward the source (Figure 1)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "6.1e15",
+       "tokens": [
+        "6.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0e-7",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 7,
+  "not_found": 1
+ }
+}
