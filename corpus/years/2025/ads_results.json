@@ -1,0 +1,1329 @@
+{
+ "year": 2025,
+ "query_version": 1,
+ "protocol": "docs/protocol.md, version 1 (2026-09-30)",
+ "run": "2026-09-30T10:20:40+00:00",
+ "counts": {
+  "Q1": 61,
+  "Q2:eta-car": 3,
+  "Q2:ag-car": 0,
+  "Q2:g79-29": 1,
+  "Q2:hd-87643": 0,
+  "Q2:hr-5171a": 0,
+  "Q2:irc-10420": 0,
+  "Q2:afgl-2343": 0,
+  "Q2:vy-cma": 4,
+  "Q2:alf-ori": 0,
+  "Q2:afgl-2298": 0
+ },
+ "hits": [
+  {
+   "bibcode": "2025A&A...693A.163T",
+   "title": "MAGIS (Measuring Abundances of red super Giants with Infrared Spectroscopy) project: I. Establishment of an abundance analysis procedure for red supergiants and its evaluation with nearby stars",
+   "year": 2025,
+   "authors": [
+    "Taniguchi, Daisuke",
+    "Matsunaga, Noriyuki",
+    "Kobayashi, Naoto"
+   ],
+   "n_authors": 14,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "693",
+   "page": "A163",
+   "doi": "10.1051/0004-6361/202452392",
+   "doctype": "article",
+   "arxiv": "2501.10502",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...693A.180C",
+   "title": "The formation and stability of a cold disc made out of stellar winds in the Galactic centre",
+   "year": 2025,
+   "authors": [
+    "Calderón, Diego",
+    "Cuadra, Jorge",
+    "Russell, Christopher M. P."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "693",
+   "page": "A180",
+   "doi": "10.1051/0004-6361/202452800",
+   "doctype": "article",
+   "arxiv": "2411.00100",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...693A.260Z",
+   "title": "Multi-wavelength study of 1eRASS J085039.9−421151 with eROSITA, NuSTAR, and X-shooter",
+   "year": 2025,
+   "authors": [
+    "Zainab, A.",
+    "Avakyan, A.",
+    "Doroshenko, V."
+   ],
+   "n_authors": 26,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "693",
+   "page": "A260",
+   "doi": "10.1051/0004-6361/202348708",
+   "doctype": "article",
+   "arxiv": "2411.02655",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...694A.152Z",
+   "title": "Searching for Galactic red supergiants with Gaia RVS spectra",
+   "year": 2025,
+   "authors": [
+    "Zhang, Zehao",
+    "Jiang, Biwei",
+    "Ren, Yi"
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "694",
+   "page": "A152",
+   "doi": "10.1051/0004-6361/202452920",
+   "doctype": "article",
+   "arxiv": "2412.17393",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...695A..73M",
+   "title": "A multi-ion non-equilibrium solver for ionised astrophysical plasmas with arbitrary elemental abundances",
+   "year": 2025,
+   "authors": [
+    "Mathew, Arun",
+    "Mackey, Jonathan",
+    "Celeste, Maggie"
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "695",
+   "page": "A73",
+   "doi": "10.1051/0004-6361/202452373",
+   "doctype": "article",
+   "arxiv": "2409.18904",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...695A.199K",
+   "title": "Wolf─Rayet─compact object binaries as progenitors of binary compact objects",
+   "year": 2025,
+   "authors": [
+    "Korb, Erika",
+    "Mapelli, Michela",
+    "Iorio, Giuliano"
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "695",
+   "page": "A199",
+   "doi": "10.1051/0004-6361/202452585",
+   "doctype": "article",
+   "arxiv": "2410.08965",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...695A.221D",
+   "title": "Impact of accretion-induced chemically homogeneous evolution on stellar and compact binary populations",
+   "year": 2025,
+   "authors": [
+    "Dall'Amico, Marco",
+    "Mapelli, Michela",
+    "Iorio, Giuliano"
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "695",
+   "page": "A221",
+   "doi": "10.1051/0004-6361/202453543",
+   "doctype": "article",
+   "arxiv": "2501.04778",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...696A..21Z",
+   "title": "Physical properties of circumnuclear ionising clusters: II. NGC 7469",
+   "year": 2025,
+   "authors": [
+    "Zamora, S.",
+    "Díaz, A. I."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "696",
+   "page": "A21",
+   "doi": "10.1051/0004-6361/202346960",
+   "doctype": "article",
+   "arxiv": "2310.12895",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...696A..72G",
+   "title": "Evolution of stars with 60 and 200 M<SUB>⊙</SUB>: predictions for WNh stars in the Milky Way",
+   "year": 2025,
+   "authors": [
+    "Gormaz-Matamala, A. C.",
+    "Romagnolo, A.",
+    "Belczynski, K."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "696",
+   "page": "A72",
+   "doi": "10.1051/0004-6361/202451565",
+   "doctype": "article",
+   "arxiv": "2407.14165",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...696A.200S",
+   "title": "A new mass estimate method with hydrodynamical atmospheres for very massive WNh stars",
+   "year": 2025,
+   "authors": [
+    "Sabhahit, Gautham N.",
+    "Vink, Jorick S.",
+    "Sander, Andreas A. C."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "696",
+   "page": "A200",
+   "doi": "10.1051/0004-6361/202453447",
+   "doctype": "article",
+   "arxiv": "2502.14957",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...697L...3D",
+   "title": "The jet and circumstellar environment of the young binary DF Tau",
+   "year": 2025,
+   "authors": [
+    "Dodin, A. V.",
+    "Burlak, M. A.",
+    "Kiryukhina, V. A."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "697",
+   "page": "L3",
+   "doi": "10.1051/0004-6361/202554711",
+   "doctype": "article",
+   "arxiv": "2504.16050",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...698A..16C",
+   "title": "The Sunburst Arc with JWST: II. Observations of an Eta Carinae analog at z = 2.37",
+   "year": 2025,
+   "authors": [
+    "Choe, S.",
+    "Emil Rivera-Thorsen, T.",
+    "Dahle, H."
+   ],
+   "n_authors": 14,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "698",
+   "page": "A16",
+   "doi": "10.1051/0004-6361/202450685",
+   "doctype": "article",
+   "arxiv": "2405.06953",
+   "queries": [
+    "Q2:eta-car"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...698A..23B",
+   "title": "Radio study of the colliding-wind binary HD 93129A near periastron and its surroundings",
+   "year": 2025,
+   "authors": [
+    "Benaglia, P.",
+    "del Palacio, S.",
+    "Saponara, J."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "698",
+   "page": "A23",
+   "doi": "10.1051/0004-6361/202453422",
+   "doctype": "article",
+   "arxiv": "2503.11776",
+   "queries": [
+    "Q2:eta-car"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...698A..37R",
+   "title": "Comprehensive UV and optical spectral analysis of Cygnus X-1: Stellar and wind parameters, abundances, and evolutionary implications",
+   "year": 2025,
+   "authors": [
+    "Ramachandran, V.",
+    "Sander, A. A. C.",
+    "Oskinova, L. M."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "698",
+   "page": "A37",
+   "doi": "10.1051/0004-6361/202554184",
+   "doctype": "article",
+   "arxiv": "2504.05885",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...698A.179D",
+   "title": "The circumstellar environment around the extreme Galactic red supergiant NML Cygni: Dense, dusty, and asymmetric",
+   "year": 2025,
+   "authors": [
+    "De Beck, E.",
+    "Andrews, H.",
+    "Quintana-Lacaci, G."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "698",
+   "page": "A179",
+   "doi": "10.1051/0004-6361/202554748",
+   "doctype": "article",
+   "arxiv": "2505.02643",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...700A..20M",
+   "title": "Explodability criteria for the neutrino-driven supernova mechanism",
+   "year": 2025,
+   "authors": [
+    "Maltsev, K.",
+    "Schneider, F. R. N.",
+    "Mandel, I."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "700",
+   "page": "A20",
+   "doi": "10.1051/0004-6361/202554931",
+   "doctype": "article",
+   "arxiv": "2503.23856",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...700A..74O",
+   "title": "Strömgren photometric metallicity map of the Magellanic Cloud stars using Gaia DR3─XP spectra",
+   "year": 2025,
+   "authors": [
+    "Omkumar, Abinaya O.",
+    "Cioni, Maria-Rosa L.",
+    "Subramanian, Smitha"
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "700",
+   "page": "A74",
+   "doi": "10.1051/0004-6361/202452510",
+   "doctype": "article",
+   "arxiv": "2506.10749",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...700A.245F",
+   "title": "CHemical Evolution in MassIve star-forming COres (CHEMICO): I. Evolution of the temperature structure",
+   "year": 2025,
+   "authors": [
+    "Fontani, F.",
+    "Rivilla, V. M.",
+    "Roueff, E."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "700",
+   "page": "A245",
+   "doi": "10.1051/0004-6361/202555901",
+   "doctype": "article",
+   "arxiv": "2507.01519",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...700A.253S",
+   "title": "Supernovae from stellar mergers and accretors of binary mass transfer: Implications for Type IIP, 1987A-like and interacting supernovae",
+   "year": 2025,
+   "authors": [
+    "Schneider, F. R. N.",
+    "Laplace, E.",
+    "Podsiadlowski, Ph."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "700",
+   "page": "A253",
+   "doi": "10.1051/0004-6361/202554362",
+   "doctype": "article",
+   "arxiv": "2507.06391",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...700L..11S",
+   "title": "Stephenson 2 DFK 52: Discovery of an exotic red supergiant in the massive stellar cluster RSGC2",
+   "year": 2025,
+   "authors": [
+    "Siebert, M. A.",
+    "De Beck, E.",
+    "Quintana-Lacaci, G."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "700",
+   "page": "L11",
+   "doi": "10.1051/0004-6361/202555975",
+   "doctype": "article",
+   "arxiv": "2507.11609",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...702A..86D",
+   "title": "The advanced evolution of massive stars: I. New reaction rates for carbon and oxygen nuclear reactions",
+   "year": 2025,
+   "authors": [
+    "Dumont, T.",
+    "Bonhomme, A.",
+    "Griffiths, A."
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "702",
+   "page": "A86",
+   "doi": "10.1051/0004-6361/202555326",
+   "doctype": "article",
+   "arxiv": "2507.10377",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...702A.233L",
+   "title": "Compact stellar systems hosting an intermediate-mass black hole: Magnetohydrodynamic study of inflow-outflow dynamics",
+   "year": 2025,
+   "authors": [
+    "Labaj, Matúš",
+    "Ressler, Sean M.",
+    "Zajaček, Michal"
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "702",
+   "page": "A233",
+   "doi": "10.1051/0004-6361/202554982",
+   "doctype": "article",
+   "arxiv": "2504.21640",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...703A..40S",
+   "title": "Minimum and maximum mass-luminosity relations for stripped stars",
+   "year": 2025,
+   "authors": [
+    "Sabhahit, Gautham N.",
+    "Vink, Jorick S.",
+    "Sander, Andreas A. C."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "703",
+   "page": "A40",
+   "doi": "10.1051/0004-6361/202554852",
+   "doctype": "article",
+   "arxiv": "2508.14161",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...703A.111H",
+   "title": "Deciphering the gamma-ray emission in the Cygnus region",
+   "year": 2025,
+   "authors": [
+    "Härer, L.",
+    "Vieu, T.",
+    "Schulze, F."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "703",
+   "page": "A111",
+   "doi": "10.1051/0004-6361/202555531",
+   "doctype": "article",
+   "arxiv": "2508.21644",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...703A.131S",
+   "title": "Low-metallicity massive single stars with rotation: III. Source of ionization and C IV emission in I Zw 18",
+   "year": 2025,
+   "authors": [
+    "Szécsi, Dorottya",
+    "Tramper, Frank",
+    "Kubátová, Brankica"
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "703",
+   "page": "A131",
+   "doi": "10.1051/0004-6361/202452483",
+   "doctype": "article",
+   "arxiv": "2506.21442",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...703A.186R",
+   "title": "Millimetre continuum from luminous blue variable stars and their environs: NIKA2 observations and Virtual Observatory data",
+   "year": 2025,
+   "authors": [
+    "Rizzo, J. R.",
+    "Bordiu, C.",
+    "Ritacco, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "703",
+   "page": "A186",
+   "doi": "10.1051/0004-6361/202555449",
+   "doctype": "article",
+   "arxiv": "2509.05861",
+   "queries": [
+    "Q2:g79-29"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...703A.287D",
+   "title": "Infrared diagnostics of late-time core-collapse supernova spectra",
+   "year": 2025,
+   "authors": [
+    "Dessart, Luc"
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "703",
+   "page": "A287",
+   "doi": "10.1051/0004-6361/202555664",
+   "doctype": "article",
+   "arxiv": "2505.19818",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...704A.341D",
+   "title": "ATOMIUM: Continuum emission and evidence of dust enhancement from binary motion",
+   "year": 2025,
+   "authors": [
+    "Danilovich, T.",
+    "Samaratunge, N.",
+    "Mori, Y. L."
+   ],
+   "n_authors": 38,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "704",
+   "page": "A341",
+   "doi": "10.1051/0004-6361/202554878",
+   "doctype": "article",
+   "arxiv": "2504.00517",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025A&A...704L...6D",
+   "title": "An optical-to-infrared study of type II SN 2024ggi at nebular times",
+   "year": 2025,
+   "authors": [
+    "Dessart, Luc",
+    "Kotak, Rubina",
+    "Jacobson-Galán, Wynn"
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "704",
+   "page": "L6",
+   "doi": "10.1051/0004-6361/202556304",
+   "doctype": "article",
+   "arxiv": "2507.05803",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025AJ....169..230H",
+   "title": "The Infrared-bright SW Knots in the Complex Ejecta of VY CMa",
+   "year": 2025,
+   "authors": [
+    "Humphreys, Roberta M.",
+    "Jones, Terry J.",
+    "Davidson, Kris"
+   ],
+   "n_authors": 7,
+   "pub": "The Astronomical Journal",
+   "volume": "169",
+   "page": "230",
+   "doi": "10.3847/1538-3881/adbbf1",
+   "doctype": "article",
+   "arxiv": "2503.01995",
+   "queries": [
+    "Q2:vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2025AJ....169..236R",
+   "title": "JWST/MIRI Study of the Enigmatic Mid-infrared Rings in the Planetary Nebula NGC 1514",
+   "year": 2025,
+   "authors": [
+    "Ressler, Michael E.",
+    "Aller, Alba",
+    "Jones, David"
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "169",
+   "page": "236",
+   "doi": "10.3847/1538-3881/adbbcf",
+   "doctype": "article",
+   "arxiv": "2502.21281",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025AJ....169..271T",
+   "title": "Simulating Chemical Abundances in the Circumstellar Nebula of the Late Stage Binary RY Scuti",
+   "year": 2025,
+   "authors": [
+    "Taft, Sarah H.",
+    "Gehrz, Robert D.",
+    "Woodward, Charles E."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "169",
+   "page": "271",
+   "doi": "10.3847/1538-3881/adc251",
+   "doctype": "article",
+   "arxiv": "2503.15602",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025AJ....170..349Z",
+   "title": "Optical Design of a Near-infrared Spectrograph Prototype for LAMOST",
+   "year": 2025,
+   "authors": [
+    "Zhang, Xiaojie",
+    "Hou, Yonghui",
+    "Li, Jun"
+   ],
+   "n_authors": 5,
+   "pub": "The Astronomical Journal",
+   "volume": "170",
+   "page": "349",
+   "doi": "10.3847/1538-3881/ae14f8",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025Ap.....68..490C",
+   "title": "Rate Coefficients for Collisional Transitions Between a Large Number of Rotational Levels of Disilicon Carbide (SiCSi) Colliding with Para-H<SUB>2</SUB> (j = 0)",
+   "year": 2025,
+   "authors": [
+    "Chandra, S."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics",
+   "volume": "68",
+   "page": "490",
+   "doi": "10.1007/s10511-025-09891-0",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...978...22F",
+   "title": "VLA 22 GHz Imaging of Massive Star Formation in Local Wolf─Rayet Galaxies",
+   "year": 2025,
+   "authors": [
+    "Ferraro, Nicholas G.",
+    "Turner, Jean L.",
+    "Beck, Sara C."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "978",
+   "page": "22",
+   "doi": "10.3847/1538-4357/ad8918",
+   "doctype": "article",
+   "arxiv": "2411.06300",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...980...33W",
+   "title": "The Sunburst Arc with JWST. III. An Abundance of Direct Chemical Abundances",
+   "year": 2025,
+   "authors": [
+    "Welch, Brian",
+    "Rivera-Thorsen, T. Emil",
+    "Rigby, Jane R."
+   ],
+   "n_authors": 14,
+   "pub": "The Astrophysical Journal",
+   "volume": "980",
+   "page": "33",
+   "doi": "10.3847/1538-4357/ada76c",
+   "doctype": "article",
+   "arxiv": "2405.06631",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...980L..14R",
+   "title": "Investigating the Electron-capture Supernova Candidate AT 2019abn with JWST Spectroscopy",
+   "year": 2025,
+   "authors": [
+    "Rose, Sam",
+    "Lau, Ryan M.",
+    "Jencson, Jacob E."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "980",
+   "page": "L14",
+   "doi": "10.3847/2041-8213/adad61",
+   "doctype": "article",
+   "arxiv": "2407.20430",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...981...46K",
+   "title": "The Structure of the Molecular Envelope of the Ring Nebula (NGC 6720)",
+   "year": 2025,
+   "authors": [
+    "Kastner, Joel H.",
+    "Wilner, David J.",
+    "Ryder, Diana"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "981",
+   "page": "46",
+   "doi": "10.3847/1538-4357/adace1",
+   "doctype": "article",
+   "arxiv": "2501.12223",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...981...84S",
+   "title": "Neutrinos from Carbon-burning Red Supergiants and Their Detectability",
+   "year": 2025,
+   "authors": [
+    "Seong, Gwangeon",
+    "Kwak, Kyujin",
+    "Ryu, Dongsu"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "981",
+   "page": "84",
+   "doi": "10.3847/1538-4357/adb41f",
+   "doctype": "article",
+   "arxiv": "2502.05404",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...981...88G",
+   "title": "Discovery of Weak CN Stars in the Large Magellanic Cloud and Comparison to Stellar Models",
+   "year": 2025,
+   "authors": [
+    "Grion Filho, Douglas",
+    "Guhathakurta, Puragra",
+    "Rinehart, Stanley M."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "981",
+   "page": "88",
+   "doi": "10.3847/1538-4357/adb030",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...985..101S",
+   "title": "JWST Observations of the Ring Nebula (NGC 6720). III. A Dusty Disk around Its Central Star",
+   "year": 2025,
+   "authors": [
+    "Sahai, Raghvendra",
+    "Van de Steene, Griet",
+    "van Hoof, Peter A. M."
+   ],
+   "n_authors": 19,
+   "pub": "The Astrophysical Journal",
+   "volume": "985",
+   "page": "101",
+   "doi": "10.3847/1538-4357/adc91c",
+   "doctype": "article",
+   "arxiv": "2504.01188",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...985..186B",
+   "title": "The Magnetic Keys to Massive Star Formation: The Western η Carinae Giant Molecular Cloud",
+   "year": 2025,
+   "authors": [
+    "Barnes, Peter J.",
+    "Ryder, Stuart D.",
+    "Novak, Giles"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "985",
+   "page": "186",
+   "doi": "10.3847/1538-4357/adcedf",
+   "doctype": "article",
+   "arxiv": "2504.17842",
+   "queries": [
+    "Q2:eta-car"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...987..203G",
+   "title": "Discovery of a Weak CN Spectral Absorption Feature in Red Supergiant Stars in the Andromeda (M31) and Triangulum (M33) Galaxies",
+   "year": 2025,
+   "authors": [
+    "Guhathakurta, Puragra",
+    "Grion Filho, Douglas",
+    "Bhattacharya, Antara R."
+   ],
+   "n_authors": 17,
+   "pub": "The Astrophysical Journal",
+   "volume": "987",
+   "page": "203",
+   "doi": "10.3847/1538-4357/adcc2c",
+   "doctype": "article",
+   "arxiv": "2504.04291",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...990..207L",
+   "title": "Revisiting the Perseus Cluster. I. Resolving the Si/S/Ar/Ca Ratios by Stellar Convection",
+   "year": 2025,
+   "authors": [
+    "Leung, Shing-Chi",
+    "Nomoto, Ken'ichi",
+    "Simionescu, Aurora"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "990",
+   "page": "207",
+   "doi": "10.3847/1538-4357/adf430",
+   "doctype": "article",
+   "arxiv": "2507.21032",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...991L...7Y",
+   "title": "A Magnetic White Dwarf Formed through a Binary Merger within 35 Million Yr",
+   "year": 2025,
+   "authors": [
+    "Yan, Huahui",
+    "Lin, Jiamao",
+    "Zheng, Rizhong"
+   ],
+   "n_authors": 18,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "991",
+   "page": "L7",
+   "doi": "10.3847/2041-8213/adfec2",
+   "doctype": "article",
+   "arxiv": "2509.01069",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...992....8P",
+   "title": "A Tale of Two Sightlines: Comparison of Hydrocarbon Dust Absorption Bands toward Cygnus OB2-12 and the Galactic Center",
+   "year": 2025,
+   "authors": [
+    "Pendleton, Yvonne J.",
+    "Geballe, T. R.",
+    "Chu, Laurie E. U."
+   ],
+   "n_authors": 17,
+   "pub": "The Astrophysical Journal",
+   "volume": "992",
+   "page": "8",
+   "doi": "10.3847/1538-4357/adfc3d",
+   "doctype": "article",
+   "arxiv": "2508.12601",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...994L..11N",
+   "title": "1000─10,000 M<SUB>⊙</SUB> Primordial Stars Created the Nitrogen Excess in GS 3073 at z = 5.55",
+   "year": 2025,
+   "authors": [
+    "Nandal, Devesh",
+    "Whalen, Daniel J.",
+    "Latif, Muhammad A."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "994",
+   "page": "L11",
+   "doi": "10.3847/2041-8213/ae1a63",
+   "doctype": "article",
+   "arxiv": "2502.04435",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025ApJ...995..155K",
+   "title": "The Origin of the Mg-rich Supernova Remnant J0550─6823 and the Frequency of Similar Events in the Large Magellanic Cloud",
+   "year": 2025,
+   "authors": [
+    "Kuboike, Yui",
+    "Sato, Toshiki",
+    "Suzuki, Hiromasa"
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "995",
+   "page": "155",
+   "doi": "10.3847/1538-4357/ae201e",
+   "doctype": "article",
+   "arxiv": "2511.14126",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025FrASS..1257875Z",
+   "title": "The unique chemistry in the envelopes of massive stars",
+   "year": 2025,
+   "authors": [
+    "Ziurys, Lucy M."
+   ],
+   "n_authors": 1,
+   "pub": "Frontiers in Astronomy and Space Sciences",
+   "volume": "12",
+   "page": "1657875",
+   "doi": "10.3389/fspas.2025.1657875",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1",
+    "Q2:vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2025Galax..13...82Z",
+   "title": "Molecules and Chemistry in Red Supergiants",
+   "year": 2025,
+   "authors": [
+    "Ziurys, Lucy M.",
+    "Richards, Anita M. S."
+   ],
+   "n_authors": 2,
+   "pub": "Galaxies",
+   "volume": "13",
+   "page": "82",
+   "doi": "10.3390/galaxies13040082",
+   "doctype": "article",
+   "arxiv": "2507.15968",
+   "queries": [
+    "Q1",
+    "Q2:vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.537..186M",
+   "title": "Material mixing in pulsar wind nebulae of massive runaway stars",
+   "year": 2025,
+   "authors": [
+    "Meyer, D. M.-A.",
+    "Torres, D. F."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "537",
+   "page": "186",
+   "doi": "10.1093/mnras/stae2628",
+   "doctype": "article",
+   "arxiv": "2411.16202",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.538.3177M",
+   "title": "Fluorine abundances in CEMP stars at the lowest metallicity: hints on the nature of the first stars",
+   "year": 2025,
+   "authors": [
+    "Mura-Guzmán, Aldo",
+    "Yong, David",
+    "Kobayashi, Chiaki"
+   ],
+   "n_authors": 9,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "538",
+   "page": "3177",
+   "doi": "10.1093/mnras/staf464",
+   "doctype": "article",
+   "arxiv": "2504.05999",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.540.3906Z",
+   "title": "Understanding the mechanisms behind the distribution of galactic metals",
+   "year": 2025,
+   "authors": [
+    "Zhang, Chuhan",
+    "Li, Zefeng",
+    "Hu, Zipeng"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "540",
+   "page": "3906",
+   "doi": "10.1093/mnras/staf194",
+   "doctype": "article",
+   "arxiv": "2411.01518",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.540L..28K",
+   "title": "HD 144812: a transition-phase massive star in a binary system",
+   "year": 2025,
+   "authors": [
+    "Kourniotis, Michalis",
+    "Kraus, Michaela",
+    "Arias, Maria Laura"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "540",
+   "page": "L28",
+   "doi": "10.1093/mnrasl/slaf028",
+   "doctype": "article",
+   "arxiv": "2503.19961",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.541.1628B",
+   "title": "Dissecting NGC 3132: tracing the mass-loss history of the southern ring planetary nebula",
+   "year": 2025,
+   "authors": [
+    "Bouvis, K.",
+    "Akras, S.",
+    "Monteiro, H."
+   ],
+   "n_authors": 10,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "541",
+   "page": "1628",
+   "doi": "10.1093/mnras/staf1042",
+   "doctype": "article",
+   "arxiv": "2507.08079",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.541.3913Y",
+   "title": "Chemical abundances and small-scale gas kinematics in the local star-forming galaxy NGC 2366",
+   "year": 2025,
+   "authors": [
+    "Yarovova, Anastasiya D.",
+    "Gerasimov, Ivan S.",
+    "Egorov, Oleg V."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "541",
+   "page": "3913",
+   "doi": "10.1093/mnras/staf1152",
+   "doctype": "article",
+   "arxiv": "2507.08651",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.541.4049K",
+   "title": "Near-infrared characterization of evolved massive stars in M31 and M33",
+   "year": 2025,
+   "authors": [
+    "Kraus, Michaela",
+    "Arias, María Laura",
+    "Kourniotis, Michalis"
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "541",
+   "page": "4049",
+   "doi": "10.1093/mnras/staf1240",
+   "doctype": "article",
+   "arxiv": "2507.19249",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.543.1158A",
+   "title": "Runaway status and origins of Galactic Wolf─Rayet stars ─ I. Late-type WN stars",
+   "year": 2025,
+   "authors": [
+    "Arthur, S. Jane"
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "543",
+   "page": "1158",
+   "doi": "10.1093/mnras/staf1520",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.543.3172G",
+   "title": "JADES NIRSpec spectroscopy of GN-z11: evidence for Wolf─Rayet contribution to stellar populations at 430 Myr after big bang?",
+   "year": 2025,
+   "authors": [
+    "Gunawardhana, M. L. P.",
+    "Brinchmann, J.",
+    "Croom, S."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "543",
+   "page": "3172",
+   "doi": "10.1093/mnras/staf1620",
+   "doctype": "article",
+   "arxiv": "2504.12584",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.543.3214A",
+   "title": "Discovery of fullerenes in the shell of candidate luminous blue variable WRAY 16-232",
+   "year": 2025,
+   "authors": [
+    "Arun, R.",
+    "Prasoon, S. A.",
+    "Mathew, Blesson"
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "543",
+   "page": "3214",
+   "doi": "10.1093/mnras/staf1676",
+   "doctype": "article",
+   "arxiv": "2509.23264",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.544.2860D",
+   "title": "Radiative association formation of AlO, a candidate seed of dust nucleation",
+   "year": 2025,
+   "authors": [
+    "Di Genova, Gabriella",
+    "Šimsová née Zámečníková, Martina",
+    "Giani, Lisa"
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "544",
+   "page": "2860",
+   "doi": "10.1093/mnras/staf1796",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025MNRAS.544L..83P",
+   "title": "Empirical correlation between masses of black holes and Wolf─Rayet stars derived from their mass distributions in spectroscopic binaries",
+   "year": 2025,
+   "authors": [
+    "Postnov, K. A.",
+    "Shaposhnikov, I. A.",
+    "Cherepashchuk, A. M."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "544",
+   "page": "L83",
+   "doi": "10.1093/mnrasl/slaf103",
+   "doctype": "article",
+   "arxiv": "2509.19981",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025PASJ...77..459S",
+   "title": "First VLBI imaging of SiO v = 0, J = 1→0 masers in VY Canis Majoris",
+   "year": 2025,
+   "authors": [
+    "Shinnaga, Hiroko",
+    "Oyadomari, Miyako",
+    "Imai, Hiroshi"
+   ],
+   "n_authors": 11,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "77",
+   "page": "459",
+   "doi": "10.1093/pasj/psaf013",
+   "doctype": "article",
+   "arxiv": "2503.05250",
+   "queries": [
+    "Q1",
+    "Q2:vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2025PASJ...77..733T",
+   "title": "Nuclear stellar disk-like nature in the kinematics of SiO maser stars around Sagittarius A*",
+   "year": 2025,
+   "authors": [
+    "Tsuboi, Masato",
+    "Tsutsumi, Takahiro",
+    "Miyawaki, Ryosuke"
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "77",
+   "page": "733",
+   "doi": "10.1093/pasj/psaf039",
+   "doctype": "article",
+   "arxiv": "2502.03024",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025RAA....25d5012K",
+   "title": "Study of Extragalactic H II Regions with Échelle Spectroscopy: The A2 Region in the Irregular Galaxy IC 4662",
+   "year": 2025,
+   "authors": [
+    "Kniazev, Alexei Y."
+   ],
+   "n_authors": 1,
+   "pub": "Research in Astronomy and Astrophysics",
+   "volume": "25",
+   "page": "045012",
+   "doi": "10.1088/1674-4527/adc64d",
+   "doctype": "article",
+   "arxiv": "2503.20551",
+   "queries": [
+    "Q1"
+   ]
+  },
+  {
+   "bibcode": "2025TJAA....6S.189K",
+   "title": "The Effect of Supermassive Stars on the Chemical Structure in Galactic and Global Clusters",
+   "year": 2025,
+   "authors": [
+    "Koçak, Dolunay"
+   ],
+   "n_authors": 1,
+   "pub": "Turkish Journal of Astronomy and Astrophysics",
+   "volume": "6",
+   "page": "189",
+   "doi": "10.55064/tjaa.1597822",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ]
+  }
+ ]
+}
