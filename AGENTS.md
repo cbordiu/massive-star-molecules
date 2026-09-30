@@ -26,8 +26,11 @@ into every extraction's provenance. Treat an edit to either as a contract change
    `verify.audit_file`), and confirm re-auditing copies of existing extractions
    gives unchanged results.
 
-Current contract (2026-09-30, third revision): the paper goes in as its Markdown
-rendering (`pdf_to_md.py`); one record per species per paper; headline values
+Current contract (2026-09-30, protocol v3): one call per paper, Markdown input
+(`pdf_to_md.py`); the call decides eligibility (code + quote), names the
+targets, and tags every record and search with its target; stellar parameters
+are cited (paper + adopted source), not quoted; one record per species per
+target; headline values
 only (a summary value, or a min–max `range` with `evidence` / `evidence_max`),
 with explicit completeness rules; no per-line intensities except limits for
 non-detections; `observations` lists the searches (coverage, sensitivity, beam)
@@ -38,9 +41,13 @@ and records point to them.
 - Every extraction run spends money or subscription quota. Ask the user before
   running `extract.py`, `benchmark.py` or any model call, and report the usage
   afterwards (tokens and cost per paper, failed attempts included).
-- File names: `extractions/<bibcode>__<star-id>.json`, star ids from
-  `pipeline/stars.json`. `<bibcode>.json` without a suffix is the legacy η Car
-  form, read by `build_site.py` as `eta-car`.
+- One file per paper: `extractions/<bibcode>.json` (eligibility, targets as
+  written, records, searches, cited stellar parameters). `promote.py` maps
+  target names to star ids; `build_site.py` splits by star. Files named
+  `<bibcode>__<star-id>.json` are the older per-star contract.
+- The human check is a gate (`pipeline/gate.py`, docs/protocol.md): never
+  read full texts or run `extract.py` for a year whose `human_check.md` has
+  not passed, and never fill in verdicts yourself; they are the user's.
 - The top level of `extractions/` is the atlas. Experiments go in
   `extractions/bench/<model>/`, failures in `extractions/failed/`, superseded
   contracts in `extractions/v1/`, `v2/`. Only the top level is audited and built.

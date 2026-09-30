@@ -585,7 +585,9 @@
     const m = +(n / 10 ** e).toPrecision(2);
     return `${m === 1 ? "" : `${m} × `}10<sup>${String(e).replace("-", "−")}</sup>`;
   }
-  const paramOk = (p) => p.audit && ["exact", "exact_moved"].includes(p.audit.quote?.verdict) && p.audit.in_quote;
+  // stellar parameters are cited, not quoted: the audit only checks that the number appears in the paper
+  // (prototype entries carried a quote, checked as before)
+  const paramOk = (p) => p.audit && (p.evidence ? ["exact", "exact_moved"].includes(p.audit.quote?.verdict) && p.audit.in_quote : p.audit.in_paper !== false);
   const firstNum = (s, key) => (s.params || []).find((p) => p.param === key && typeof p.numeric === "number");
 
   const FACT_MAIN = ["spectral_type", "teff", "luminosity", "distance", "current_mass", "initial_mass", "mass_loss_rate", "expansion_velocity", "shell_mass", "binarity"];
@@ -611,11 +613,12 @@
       </summary>
       <div class="f-body">${entries.map((p) => {
         const paper = paperOf[p.bibcode];
-        const page = p.audit?.quote?.page ?? p.evidence.page;
+        const ads = `https://ui.adsabs.harvard.edu/abs/${encodeURIComponent(p.bibcode)}`;
+        const origin = p.origin === "adopted" ? `adopted${p.cited ? ` from ${esc(p.cited)}` : ""}` : p.origin === "this_paper" ? "derived in this paper" : "";
         return `<div class="f-entry">
-          <div><b>${factValue(key, p)}</b> <span class="muted small">· ${esc(paper?.label || p.bibcode)}${paper?.pdf_url ? ` · <a href="${esc(paper.pdf_url)}#page=${esc(page)}" target="_blank" rel="noopener">p. ${esc(page)} ↗</a>` : ""}</span></div>
+          <div><b>${factValue(key, p)}</b> <span class="muted small">· <a href="${ads}" target="_blank" rel="noopener">${esc(paper?.label || p.bibcode)} ↗</a>${origin ? ` · ${origin}` : ""}${paramOk(p) ? "" : ` · <span class="badge warn">${ICON.warn}number not found in paper</span>`}</span></div>
           ${p.note ? `<div class="small muted">${esc(p.note)}</div>` : ""}
-          <blockquote class="quote small-quote">${esc(p.evidence.quote)}</blockquote>
+          ${p.evidence ? `<blockquote class="quote small-quote">${esc(p.evidence.quote)}</blockquote>` : ""}
         </div>`;
       }).join("")}</div>
     </details>`;

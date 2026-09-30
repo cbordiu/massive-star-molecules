@@ -1,10 +1,20 @@
 # Literature search and screening protocol
 
-Version 2, 2026-09-30. Any change to this document is dated and versioned
+Version 3, 2026-09-30. Any change to this document is dated and versioned
 here; each year's records name the protocol and query version they were made
 under.
 
 Changes:
+- **v3 (2026-09-30):** the human check follows screening directly and is an
+  enforced gate: nothing reads a full text for a year whose check has not
+  passed. Eligibility and extraction are one full-text read per paper, not
+  two: the extraction call decides eligibility (with code and quote), names
+  the targets, and extracts molecules, searches and the stellar parameters the
+  paper states. Stellar parameters carry a citation (paper, and the work they
+  are adopted from), not a quote. Stars are resolved in SIMBAD after
+  extraction. The human check also lists the included papers. Reason: v2 read
+  each paper twice and spent full-text effort before the screening it depends
+  on was checked.
 - **v2 (2026-09-30):** no starting set of stars. Phase 1 searches every year with
   the class query only, and the star list is derived from the included papers.
   Name queries run in phase 2, for every discovered star alike. Screening and
@@ -22,9 +32,10 @@ identification → screening (title and abstract) → eligibility (full text) �
 inclusion. It runs in two phases:
 
 1. **Discovery.** One publication year at a time, from 2025 backwards, with the
-   class query Q1 only, so it can stop and resume at any year boundary. A year
-   is **done** when every hit has a final decision, the human check has passed
-   and its summary is generated.
+   class query Q1 only, so it can stop and resume at any year boundary. Per
+   year: search → screening → **human check (gate)** → full-text extraction →
+   audit → star resolution. A year is **done** when its human check has passed
+   and every paper that passed screening has a full-text outcome.
 2. **Completion.** Once discovery is done for every year, every star studied by
    an included paper gets a name query Q2 over the whole year range, and the
    reference lists of all included papers are checked. New hits go through the
@@ -140,22 +151,42 @@ Exclusion reason codes:
 | `EX-ISM` | Molecular gas attributed to unrelated interstellar or foreground material |
 | `EX-TYPE` | Not a research article (erratum, thesis, catalogue note, conference abstract) |
 
-**Human check:** the user reviews a sample of each year's model exclusions: all
-of them in years with 30 hits or fewer, otherwise at least 10% (minimum 10),
-drawn at random with a recorded seed. Disagreements are recorded; if more than
-one in the sample is overturned, the year is re-screened after the criteria
-or prompt are fixed.
+## Human check (gate)
 
-## Eligibility (full text)
+Right after screening, the user reviews, in `human_check.md`:
+- every paper screened *include* or *maybe* (confirm or overturn), and
+- a sample of the model's exclusions: all of them in years with 30 hits or
+  fewer, otherwise 10% (minimum 10), drawn at random with a recorded seed.
 
-Only *include* and *maybe* papers are fetched. Outcomes:
-- **included**, with its target stars and the molecules observed; this is what enters extraction;
-- **excluded**, with one of the codes above and a verbatim quote from the full text;
-- **no full text**: an outcome, not an exclusion. The paper stays listed until a
-  PDF is added by hand to `corpus/pdf/`.
+Each row gets `agree` or `overturn`, with a note for every overturn. An
+overturned inclusion is dropped; an overturned exclusion is sent to full text.
+If more than one sampled exclusion is overturned, the criteria or prompt are
+fixed and the year is re-screened. `extract.py` refuses a year whose check
+has not passed.
 
-The stars named by included papers form the **discovered star list**, with
-the papers each was found in. It feeds phase 2 and the site's curation queue.
+## Full-text extraction (eligibility included)
+
+Papers that passed screening and the human check are fetched (arXiv, else the
+publisher; a PDF added by hand to `corpus/pdf/` is used as is) and converted to
+Markdown. One model call per paper, following the extraction contract
+(`pipeline/prompt.md`, `pipeline/schema.json`), returns:
+- **eligibility**: included, or excluded with one of the codes above, with a
+  verbatim quote and page;
+- **targets**: the evolved massive stars with eligible molecular data, as written;
+- the molecular **records** and **searches**, each tagged with its target, every
+  value with its own verbatim quote (see the contract);
+- **stellar parameters** of each target that the paper states (distance,
+  luminosity, T_eff, masses, mass-loss rate…), each with its citation: this
+  paper, and the work it is adopted from when the paper cites one. No quote;
+  a deterministic check flags a value whose number does not appear in the paper.
+
+A paper with no retrievable full text is recorded as **no full text**: an
+outcome, not an exclusion, retried when a PDF is added.
+
+The targets of included papers are resolved to stars in SIMBAD
+(`pipeline/promote.py`, deterministic; hand fixes with reasons in
+`pipeline/star_overrides.json`). They form the **discovered star list**, which
+feeds phase 2 and the site.
 
 ## Recall check
 
@@ -177,14 +208,18 @@ corpus/years/<Y>/
   ads_results.json  # raw ADS results: bibcode, title, metadata, queries that returned it
   abstracts.json    # the abstracts screened (local only, gitignored: publisher text)
   screening.jsonl   # one line per hit: decision, code, quote, targets, screener
-  fulltext.jsonl    # one line per paper sent to full text: outcome, code, quote, targets
-  summary.md        # generated: flow counts, exclusions by code, recall check, human-check result
+  human_check.md    # the user's verdicts: all inclusions and a sample of exclusions
+  summary.md        # generated: flow counts, exclusions by code, recall check, gate status
+```
+and one file per paper that reached full text:
+```
+extractions/<bibcode>.json   # eligibility, targets, records, searches, stellar parameters, audit, provenance
 ```
 
-`corpus/bibcodes.txt` (the extraction input) is generated from the included
-papers of all done years; it is not edited by hand. The screening decisions
-made before this protocol stay in `corpus/ads_query.txt` as history. The papers
-concerned are re-screened under this protocol when their year is processed.
+`corpus/papers.json`, `corpus/bibcodes.txt` and `pipeline/stars.json` are
+generated from the included papers; they are not edited by hand. The
+hand-selected prototype corpus is archived in `archive/prototype-2026-09-30/`,
+where it serves as the known-item recall test.
 
 ## Order of work
 

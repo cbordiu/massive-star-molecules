@@ -2,20 +2,28 @@ You are extracting data for the Atlas of Circumstellar Chemistry, a curated, aud
 
 Below is the COMPLETE text of a refereed paper (bibcode `{bibcode}`) in Markdown, with explicit `=== PAGE N ===` markers: prose in reading order, tables as Markdown tables with their column headers.
 
-Everything you need is in this message. Do NOT use any tools, do not run commands and do not open files: answer directly from the text below. Read all of it, including tables and appendices near the end. The target star is **{star}**.
+Everything you need is in this message. Do NOT use any tools, do not run commands and do not open files: answer directly from the text below. Read all of it, including tables and appendices near the end.
+
+Eligibility — decide first whether the paper belongs in the atlas: it must report THEIR OWN observations (new data, or a reanalysis of existing data) of MOLECULES (detections, tentative detections or upper limits) in the CIRCUMSTELLAR ENVIRONMENT of an EVOLVED MASSIVE STAR.
+- Evolved massive stars: luminous blue variables and candidates, yellow hypergiants and post-red supergiants, red supergiants, B[e] supergiants, Wolf-Rayet stars, and other evolved massive stars. Galactic or extragalactic.
+- Circumstellar environment: winds, shells, ejecta, discs and tori, extended molecular atmospheres ("MOLspheres"), and molecular gas in Wolf-Rayet wind bubbles, ring nebulae and swept-up shells associated with the star.
+- Papers reporting maser lines together with thermal molecular lines are eligible (extract the thermal lines); maser-only papers are not.
+- `eligibility.decision` is `include` (code `IN`) or `exclude` with the FIRST matching code: `EX-TARGET` (not an evolved massive star, or only a comparison), `EX-THEORY` (no new or reanalysed observations of the star), `EX-MASER` (maser lines only), `EX-PHOT` (photospheric bands only), `EX-ISM` (gas attributed to unrelated interstellar or foreground material), `EX-CITED` (molecules only cited from other works), `EX-NOMOL` (no molecular data), `EX-TYPE` (not a research article). Its `evidence` quotes the sentence that best supports the decision.
+- `targets` lists every evolved massive star with eligible molecular data, each name as written in the paper. For `exclude`, `targets`, `observations`, `records` and `stellar_parameters` are empty lists.
+- Every search and record names its target (a name from `targets`); a search may cover several targets.
 
 The atlas records WHAT each paper found for each molecule, WHAT it searched, and its HEADLINE physical results, not every number in the paper. Molecular inventories are the comparable product; quantities are kept as reported, with their method, and are not compared across papers. Readers who need component-by-component or line-by-line values follow the evidence to the paper.
 
 Observations — what the paper searched, so that inventories can be compared fairly (a species missing from one star may simply not have been covered):
-- `observations` lists each observational setup the paper itself uses toward {star} to detect or search for molecules: one entry per facility and band or tuning (e.g. two ALMA Band 6 spectral setups are two entries if the paper describes them separately). Do not list observations the paper only cites.
+- `observations` lists each observational setup the paper itself uses toward its targets to detect or search for molecules: one entry per facility and band or tuning (e.g. two ALMA Band 6 spectral setups are two entries if the paper describes them separately). Do not list observations the paper only cites.
 - For each: `facility`; `spectral_coverage` as written (frequency or wavelength range; if no range is given, the lines tuned); `sensitivity` as written (rms with channel width and temperature scale, or the limit the paper quotes); `beam` (beam size or angular resolution). Use an empty string for anything not stated.
 - Its `evidence` quote must contain the coverage or the sensitivity as printed (often an observations section or a table of setups).
 - Each record's `observations` gives the 0-based indices of the setups in which that species was detected or searched for.
 
-Records — one per molecular species or isotopologue that the paper itself reports for the circumstellar environment of {star}:
+Records — one per molecular species or isotopologue and target that the paper itself reports for the circumstellar environment of that target:
 - detections, tentative detections, and explicit non-detections / upper limits;
 - molecules and molecular ions only (e.g. CO, 13CO, H2, NH3, HCN, HNC, HCO+, N2H+, SiO, SiS, CH, OH, H2O, CH3OH). NOT atoms, atomic ions, forbidden lines, recombination lines or dust;
-- ONE record per species per paper. Split a species into several records only when the paper assigns the components a different ORIGIN (e.g. stellar ejecta vs swept-up interstellar gas) or treats them as separate ejection episodes / outflows (e.g. "inner shell" and "outer shell" with separate mass-loss histories). Clumps, positions, velocity components, apertures or pixels of the same structure are NOT separate records; describe them in `region`.
+- ONE record per species per target. Split a species into several records only when the paper assigns the components a different ORIGIN (e.g. stellar ejecta vs swept-up interstellar gas) or treats them as separate ejection episodes / outflows (e.g. "inner shell" and "outer shell" with separate mass-loss histories). Clumps, positions, velocity components, apertures or pixels of the same structure are NOT separate records; describe them in `region`.
 - `transitions` lists every transition of the species the paper detects or searches for. This is the only per-line information kept.
 
 Quantities — attach only the headline physical results for that species:
@@ -34,8 +42,13 @@ Completeness — the most common error is leaving out what the paper does report
 - A ratio between two species or isotopologues stated anywhere in the text or tables (e.g. "[SiO/SiS] ratio has an average value of 0.6", 12C/13C, [HCN]/[HNC]) is an `abundance_ratio` or `isotopic_ratio` of the record of the numerator species. Only numeric ratios; a ratio "of the order of a few" is not extracted.
 - Every species the paper says it searched for and did not detect is a `not_detected` record, with its limit if one is given and without quantities if not — including lines whose non-detection is used to rule out a line identification.
 
+Stellar parameters — for each target, the stellar parameters the paper states: spectral type, effective temperature, luminosity, distance, initial and current mass, mass-loss rate, expansion and systemic velocity, shell mass and size, radius, age, binarity.
+- One entry per value the paper gives or adopts, with `value`, `unit` and `limit` as printed and a plot-ready `numeric`.
+- `origin` is `this_paper` when the paper derives or measures it, `adopted` when it takes it from other work; `cited` names that work as printed (e.g. "Zhang et al. 2012"), empty if the paper gives none.
+- No quote is needed: these are cited, not audited quote by quote. Copy the number exactly as printed.
+
 Do NOT extract:
-- molecules in the surrounding interstellar medium, the Carina Nebula, foreground clouds, or Earth's atmosphere (telluric), unless the paper attributes them to {star}'s ejecta;
+- molecules in the surrounding interstellar medium, foreground clouds, or Earth's atmosphere (telluric), unless the paper attributes them to the star's ejecta or wind;
 - detections that the paper only cites from other works (keep only what this paper measures, models or reanalyses);
 - anything you infer rather than read.
 
@@ -48,7 +61,7 @@ Evidence rules (critical — every quote is string-matched against the source au
 - `page` is the N of the nearest `=== PAGE N ===` marker ABOVE the quote.
 - If the paper contains no qualifying molecular data, return an empty `records` list and explain why in `paper_notes`.
 
-Return ONLY the JSON object conforming to the provided schema, with `bibcode` = `{bibcode}`.
+Return ONLY the JSON object conforming to the provided schema, with `bibcode` = `{bibcode}`. `paper_notes`: one or two sentences on what the paper observes and why records were or were not extracted.
 
 <<<PAPER>>>
 {markdown}

@@ -91,6 +91,20 @@ tables from their column headers.
   Sonnet left shared temperatures out; gpt-6.1-sol filed a T_ex column as kinetic.
   Sonnet 5.5 is the extraction model (precise; its errors are omissions).
 
+## Fourth decision: one full-text read per paper, check before full text (2026-09-30)
+
+Protocol v3 (`docs/protocol.md`). The human check now follows screening and is
+enforced (`pipeline/gate.py`); it covers every inclusion as well as a sample of
+exclusions. The separate full-text eligibility step is gone: one extraction call
+per paper decides eligibility (with code and quote), names the targets as
+written, tags each record and search with its target, and returns the stellar
+parameters the paper states, cited (paper, and the work they are adopted from)
+rather than quoted. `verify.py` checks the eligibility quote and that each
+stellar-parameter number appears in the paper. Stars are resolved in SIMBAD
+after extraction. Reason: v2 read each included paper twice and spent full-text
+effort before the screening it depended on was checked; stellar parameters
+were missing from the new pipeline.
+
 ## 1. Coverage: "curated" overstates what is there
 
 | Star | Papers screened | Extracted | Pending | No full text |

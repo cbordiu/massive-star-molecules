@@ -238,37 +238,56 @@ def main() -> None:
              f"Q1: {Q['filter'].replace('{year}', 'Y')} {Q['Q1']}")
     species: dict[str, dict] = {}
     records = []
+    stellar_params: dict[str, list] = {}  # star id -> cited parameters from the per-paper extractions
     for p in papers:
         p["label"] = author_label(p)
         p["pdf_url"] = f"https://arxiv.org/pdf/{p['arxiv']}" if p["arxiv"] else None
         p["fulltext"] = (ROOT / "corpus" / "text" / f"{p['bibcode']}.txt").exists()
         p.setdefault("stars", [])
         p["by_star"] = {}
+        # protocol v3: one extraction per paper, records tagged with their target name
+        # (resolved to a star id by promote.py); older contracts: one file per paper and star
+        paper_file = EXTRACTIONS / f"{p['bibcode']}.json"
+        paper_data = json.loads(paper_file.read_text()) if paper_file.exists() else None
         for star in p["stars"]:
-            # multi-star papers are extracted once per star; the original eta Car runs use <bibcode>.json
-            path = EXTRACTIONS / f"{p['bibcode']}__{star}.json"
-            if not path.exists() and star == "eta-car":
-                path = EXTRACTIONS / f"{p['bibcode']}.json"
-            if not p["fulltext"]:
+            data, split = paper_data, bool(paper_data and "eligibility" in (paper_data.get("extraction") or {}))
+            if not split:
+                path = EXTRACTIONS / f"{p['bibcode']}__{star}.json"
+                data = json.loads(path.read_text()) if path.exists() else (paper_data if star == "eta-car" else None)
+            if not p["fulltext"] and not data:
                 p["by_star"][star] = {"status": "no_fulltext"}
                 continue
-            data = json.loads(path.read_text()) if path.exists() else None
             if not data or not data.get("ok", True) or not data.get("extraction"):
                 p["by_star"][star] = {"status": "pending"}
                 continue
             ext, prov = data["extraction"], data["provenance"]
+            obs_all, recs, params = ext.get("observations", []), ext.get("records", []), []
+            if split:
+                mine = {n for n, sid in p.get("target_ids", {}).items() if sid == star}
+                # keep only this star's searches, and renumber the records' pointers to them
+                keep = [k for k, o in enumerate(obs_all) if mine & set(o.get("targets", []))]
+                renum = {k: n for n, k in enumerate(keep)}
+                obs_all = [obs_all[k] for k in keep]
+                recs = [{**r, "observations": [renum[k] for k in r.get("observations", []) if k in renum]}
+                        for r in recs if r.get("target") in mine]
+                params = [{**sp, "bibcode": p["bibcode"]} for sp in ext.get("stellar_parameters", []) if sp["target"] in mine]
+                stellar_params.setdefault(star, []).extend(params)
             # the searches behind the records; absent from extractions made before 2026-09-30
-            observations = [{**o, "ghz": coverage_ghz(o.get("spectral_coverage", ""))} for o in ext.get("observations", [])]
+            observations = [{**o, "ghz": coverage_ghz(o.get("spectral_coverage", ""))} for o in obs_all]
+            summary = {}
+            for r in recs:
+                v = (r.get("audit") or {}).get("quote", {}).get("verdict")
+                summary[v] = summary.get(v, 0) + 1
             p["by_star"][star] = {
                 "status": "done",
                 "observations": observations,
                 "has_coverage": "observations" in ext,
-                "n_records": len(ext.get("records", [])),
+                "n_records": len(recs),
                 "notes": ext.get("paper_notes", ""),
-                "audit_summary": data.get("audit_summary", {}),
+                "audit_summary": summary if split else data.get("audit_summary", {}),
                 "provenance": {k: prov.get(k) for k in ("extractor", "model", "prompt_sha256", "prompt_template_sha256", "schema_sha256", "source_sha256", "finished", "conversation_id")},
             }
-            for i, rec in enumerate(ext.get("records", [])):
+            for i, rec in enumerate(recs):
                 key, parent, variant = canonical(rec["species"])
                 species.setdefault(key, {
                     "key": key, "parent": parent, "html": formula_html(key),
@@ -295,8 +314,7 @@ def main() -> None:
         # a discovered star is shown as curated once any of its papers has records
         s["status"] = "curated" if s["id"] in with_records else "queued"
         f = ROOT / "star_params" / f"{s['id']}.json"
-        if f.exists():
-            s["params"] = json.loads(f.read_text())["parameters"]
+        s["params"] = (json.loads(f.read_text())["parameters"] if f.exists() else []) + stellar_params.get(s["id"], [])
     atlas = {
         "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "corpus_query": query,

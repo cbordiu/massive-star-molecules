@@ -3,18 +3,86 @@
   "additionalProperties": false,
   "required": [
     "bibcode",
-    "has_circumstellar_molecules",
+    "eligibility",
+    "targets",
     "paper_notes",
     "observations",
-    "records"
+    "records",
+    "stellar_parameters"
   ],
   "properties": {
     "bibcode": {
       "type": "string"
     },
-    "has_circumstellar_molecules": {
-      "type": "boolean",
-      "description": "True if the paper reports its own observations (detections, tentative detections or upper limits) of molecules in the circumstellar environment of the target star."
+    "eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision",
+        "code",
+        "reason",
+        "evidence"
+      ],
+      "description": "Does the paper report its own molecular observations of an evolved massive star's circumstellar environment? (docs/protocol.md)",
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": [
+            "include",
+            "exclude"
+          ]
+        },
+        "code": {
+          "type": "string",
+          "enum": [
+            "IN",
+            "EX-TARGET",
+            "EX-THEORY",
+            "EX-MASER",
+            "EX-PHOT",
+            "EX-ISM",
+            "EX-CITED",
+            "EX-NOMOL",
+            "EX-TYPE"
+          ],
+          "description": "IN for include; for exclude, the first matching exclusion code."
+        },
+        "reason": {
+          "type": "string",
+          "description": "One sentence."
+        },
+        "evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "page",
+            "location",
+            "quote"
+          ],
+          "properties": {
+            "page": {
+              "type": "integer",
+              "description": "Number N from the '=== PAGE N ===' marker preceding the quote."
+            },
+            "location": {
+              "type": "string",
+              "description": "Section, table or figure, e.g. 'Table 2', 'Sect. 3.1', 'Fig. 4 caption'."
+            },
+            "quote": {
+              "type": "string",
+              "description": "A verbatim span copied character-for-character from the text (max ~300 characters) that supports the record. Do not paraphrase, do not fix typos, do not merge non-contiguous text."
+            }
+          },
+          "description": "The sentence that best supports the decision: for include, one reporting a molecular detection or limit; for exclude, one showing why."
+        }
+      }
+    },
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "The evolved massive stars with eligible molecular data, each name as written in the paper. Empty for exclude."
     },
     "paper_notes": {
       "type": "string",
@@ -27,6 +95,7 @@
         "type": "object",
         "additionalProperties": false,
         "required": [
+          "targets",
           "facility",
           "spectral_coverage",
           "sensitivity",
@@ -34,6 +103,13 @@
           "evidence"
         ],
         "properties": {
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The targets (names as in `targets`) observed with this setup."
+          },
           "facility": {
             "type": "string",
             "description": "Telescope/instrument and band, e.g. 'ALMA Band 6', 'APEX SEPIA660', 'Herschel PACS'."
@@ -83,6 +159,7 @@
         "type": "object",
         "additionalProperties": false,
         "required": [
+          "target",
           "species",
           "status",
           "transitions",
@@ -94,6 +171,10 @@
           "evidence"
         ],
         "properties": {
+          "target": {
+            "type": "string",
+            "description": "The target (a name from `targets`) this record is about."
+          },
           "species": {
             "type": "string",
             "description": "Molecule exactly as written in the paper, one isotopologue per record, e.g. 12CO, 13CO, HCN, NH3, SiO, H2."
@@ -271,6 +352,91 @@
         }
       },
       "description": "One record per species (isotopologue) per paper; split only for components with a different origin or ejection episode."
+    },
+    "stellar_parameters": {
+      "type": "array",
+      "description": "Parameters of the targets that the paper states, measured or adopted. Cited, not quoted.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target",
+          "param",
+          "value",
+          "unit",
+          "limit",
+          "numeric",
+          "origin",
+          "cited",
+          "note"
+        ],
+        "properties": {
+          "target": {
+            "type": "string",
+            "description": "A name from `targets`."
+          },
+          "param": {
+            "type": "string",
+            "enum": [
+              "spectral_type",
+              "teff",
+              "luminosity",
+              "distance",
+              "initial_mass",
+              "current_mass",
+              "mass_loss_rate",
+              "expansion_velocity",
+              "systemic_velocity",
+              "shell_mass",
+              "shell_size",
+              "radius",
+              "age",
+              "binarity"
+            ]
+          },
+          "value": {
+            "type": "string",
+            "description": "As printed, in plain notation, e.g. '1.6', '5e5', '3500-3800', 'M7-8 I'. For binarity: short text."
+          },
+          "unit": {
+            "type": "string",
+            "description": "As printed, e.g. 'kpc', 'K', 'L_sun', 'log L/L_sun', 'M_sun', 'M_sun yr-1', 'km s-1'."
+          },
+          "limit": {
+            "type": "string",
+            "enum": [
+              "none",
+              "upper",
+              "lower",
+              "range",
+              "approx"
+            ]
+          },
+          "numeric": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Plot-ready number: teff in K (midpoint of a range), luminosity as log10(L/L_sun), distance in kpc, masses in M_sun, mass-loss in M_sun/yr, velocities in km/s. null if not numeric."
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "this_paper",
+              "adopted"
+            ],
+            "description": "this_paper: derived or measured in this paper; adopted: taken from other work."
+          },
+          "cited": {
+            "type": "string",
+            "description": "For adopted values, the work cited as printed, e.g. 'Zhang et al. 2012'; empty string if none is given or origin is this_paper."
+          },
+          "note": {
+            "type": "string",
+            "description": "Context if needed (epoch, assumption); empty string otherwise."
+          }
+        }
+      }
     }
   }
 }

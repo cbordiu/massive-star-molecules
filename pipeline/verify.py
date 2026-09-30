@@ -5,6 +5,8 @@ For every record it checks:
   * values — does each quantity's own quote occur in the text, and does it contain the number?
              (for a range across components: the minimum in `evidence`, the maximum in `evidence_max`)
   * observations — does the quote describing each search occur in the text?
+  * eligibility  — does the quote supporting the include/exclude decision occur in the text?
+  * stellar parameters — cited, not quoted: does each number appear somewhere in the paper?
 
 Quotes may come from any rendering of the paper (reading order, layout, and
 Markdown when pdf_to_md.py has made one); all are searched page by page.
@@ -154,6 +156,15 @@ def audit_file(path: Path) -> dict:
     # the searches behind the records (contract of 2026-09-30 onwards)
     for obs in ext.get("observations", []):
         obs["audit"] = check_quote(obs["evidence"]["quote"], obs["evidence"]["page"], pages)
+    # per-paper contract (protocol v3): the eligibility decision is quoted like a record
+    if "eligibility" in ext:
+        ev = ext["eligibility"]["evidence"]
+        ext["eligibility"]["audit"] = check_quote(ev["quote"], ev["page"], pages)
+    # stellar parameters are cited, not quoted: check only that each number appears in the paper
+    whole = "\n".join(t for texts in pages.values() for t in texts)
+    for sp in ext.get("stellar_parameters", []):
+        tokens = [] if sp["param"] in ("spectral_type", "binarity") else value_tokens(sp["value"])
+        sp["audit"] = {"tokens": tokens, "in_paper": all(in_text(t, whole) for t in tokens)}
     data["audit_summary"] = counts
     path.write_text(json.dumps(data, indent=1, ensure_ascii=False))
     return counts

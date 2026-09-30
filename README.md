@@ -82,7 +82,8 @@ ADS query ─► corpus/bibcodes.txt ─► fetch_corpus.py ─► corpus/pdf/*.
 
 ```bash
 make corpus    # needs an ADS token in ~/.ads/dev_key
-make year Y=2025   # literature search, screening and full-text check (docs/protocol.md)
+make year Y=2025          # literature search and screening; stops for your check (docs/protocol.md)
+make extract-year Y=2025  # after the check: full-text extraction, audit, SIMBAD star resolution
 make extract   # needs Claude Code logged in (runs on the subscription)
 make site      # audit + build data
 make serve     # http://localhost:8765
@@ -94,33 +95,45 @@ The site is plain HTML/CSS/JS with no build step. You can also open
 ### Literature search, one year at a time
 
 The corpus is built by the protocol in `docs/protocol.md`: an ADS class query
-per publication year, screening on title and abstract, then a full-text check,
-with every decision recorded and quoted. Years run from 2025 backwards, and
-each run resumes where it stopped.
+per publication year, screening on title and abstract, **your check of the
+screening**, then one full-text read per paper that decides eligibility and
+extracts everything, with every decision recorded and quoted. Years run from
+2025 backwards, and each run resumes where it stopped.
 
 **Requirements:** an ADS token in `~/.ads/dev_key`, Claude Code installed and
 logged in (the model calls run on your Claude subscription, not a paid API
 key), and the environment from `make venv`.
 
-**Run a year:**
+**1. Search and screen a year:**
 
 ```bash
 make year Y=2025
 ```
 
-This searches ADS, screens every hit, fetches and checks the full texts of the
-papers that pass, and writes the year's summary. If it is interrupted (a usage
-limit, a closed laptop), run the same command again; failed calls are retried
-and finished decisions are kept. Use `tmux` or `screen` for long runs.
+This searches ADS, screens every hit on its title and abstract, and writes
+`corpus/years/<Y>/summary.md` and `human_check.md`, then stops. If it is
+interrupted (a usage limit, a closed laptop), run the same command again;
+failed calls are retried and finished decisions are kept.
 
-**Finish the year:**
+**2. Check the screening (you):** in `corpus/years/<Y>/human_check.md`, fill
+the Verdict column with `agree` or `overturn` for every paper that passed
+screening and for the random sample of exclusions. Nothing of the year is read
+in full text until every row has a verdict; `extract.py` refuses otherwise.
 
-1. Fill the Verdict column of `corpus/years/<Y>/human_check.md` with `agree`
-   or `overturn` (a random sample of the model's exclusions).
-2. Regenerate the summary: `.venv/bin/python pipeline/year_summary.py --year <Y>`.
-   The year is done when its status reads DONE.
-3. Commit the year as data, authored by the model:
-   `git add corpus/years/<Y> && git commit --author "Claude Sonnet 5.5 <noreply@anthropic.com>" -m "Search and screening, <Y>"`.
+**3. Extract the year:**
+
+```bash
+make extract-year Y=2025
+```
+
+One full-text read per paper that passed your check: it decides eligibility,
+names the target stars, and extracts molecules, searches and stellar
+parameters. Then the audit, SIMBAD resolution of the stars, and the summary.
+The year is done when the summary's status reads DONE. `make site` rebuilds the
+website.
+
+**4. Commit** screening and extraction as data, authored by the model, and any
+code change separately (AGENTS.md).
 
 **How the model calls are contained** (`pipeline/llm.py`): each decision is one
 `claude -p` call with no tools at all, so the model cannot read or write files,
