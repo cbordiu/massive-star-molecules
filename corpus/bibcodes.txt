@@ -2,5 +2,5 @@
 2025A&A...698A.179D  nml-cyg                                  # The circumstellar environment around the extreme Galactic red supergia
 2025A&A...700L..11S  stephenson-2-dfk-52                      # Stephenson 2 DFK 52: Discovery of an exotic red supergiant in the mass
 2025MNRAS.540L..28K  hd-144812                                # HD 144812: a transition-phase massive star in a binary system
-2025MNRAS.541.4049K  ba-1-558,wb92a-895                       # Near-infrared characterization of evolved massive stars in M31 and M33
+2025MNRAS.541.4049K  ba-1-558,wb92a-895,lggs-j004229-87+410551-8,ba-1-621 # Near-infrared characterization of evolved massive stars in M31 and M33
 2025MNRAS.543.3214A  wray-16-232                              # Discovery of fullerenes in the shell of candidate luminous blue variab

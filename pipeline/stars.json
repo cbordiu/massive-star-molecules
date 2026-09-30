@@ -40,6 +40,40 @@
   "ascii": "BA 1-558"
  },
  {
+  "id": "ba-1-621",
+  "status": "queued",
+  "names_seen": [
+   "J004415.00+420156.2"
+  ],
+  "found_in": [
+   "2025MNRAS.541.4049K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "BA 1-621",
+  "resolved_by": "LGGS J004415.00+420156.2",
+  "name": "BA 1-621",
+  "otype": "s*b",
+  "type": "Blue supergiant",
+  "ra": "00 44 14.98",
+  "dec": "+42 01 56.1",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=BA%201-621",
+  "aliases": [
+   "2MASS J00441499+4201563",
+   "AP J00441500+4201562",
+   "BA 1-621",
+   "Gaia DR3 387314962432997120",
+   "LGGS J004415.00+420156.2",
+   "MLA 953",
+   "TIC 191466413",
+   "[AMB2011] HII 2747",
+   "[MMD2006] 93",
+   "[PAV78] 843"
+  ],
+  "ascii": "BA 1-621"
+ },
+ {
   "id": "hd-144812",
   "status": "queued",
   "names_seen": [
@@ -77,6 +111,35 @@
    "RAVE J160959.1-483428"
   ],
   "ascii": "HD 144812"
+ },
+ {
+  "id": "lggs-j004229-87+410551-8",
+  "status": "queued",
+  "names_seen": [
+   "J004229.87+410551.8"
+  ],
+  "found_in": [
+   "2025MNRAS.541.4049K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "LGGS J004229.87+410551.8",
+  "resolved_by": "LGGS J004229.87+410551.8",
+  "name": "LGGS J004229.87+410551.8",
+  "otype": "s*b",
+  "type": "Blue supergiant",
+  "ra": "00 42 29.86",
+  "dec": "+41 05 51.7",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LGGS%20J004229.87%2B410551.8",
+  "aliases": [
+   "AP J00422987+4105518",
+   "LGGS J004229.87+410551.8",
+   "M31GC J004230+410551",
+   "[PAV78] 360",
+   "[V62] 234"
+  ],
+  "ascii": "LGGS J004229.87+410551.8"
  },
  {
   "id": "nml-cyg",

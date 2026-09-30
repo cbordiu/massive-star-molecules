@@ -6,63 +6,246 @@
   "model": "claude-sonnet-5-5",
   "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
   "prompt_template_sha256": "8993b446eb4b767d4e543cb21b5d1126ebbf4af7cc51ae5573efc4bd2fbe650f",
-  "prompt_sha256": "e20171e483202c40f3558c6ff35967a8cd502165da1f103961bb0efa2f69b5c7",
+  "prompt_sha256": "ecb6ea32cfd69c4840c70e262167404b9b60f0fdf7aaf5f8176b06e363fca7cd",
   "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
   "sources": {
    "markdown": {
-    "chars": 34456,
-    "sha256": "0a4de9d4e4664aa9caaee3acba7841f1e9e920badcf7dfe0c741c48c219b1c98"
+    "chars": 37724,
+    "sha256": "00100c392008ab467b6ccc78869fc74dd8c37ff17cafa22c4647588a5dfeb75e"
    }
   },
-  "source_sha256": "0a4de9d4e4664aa9caaee3acba7841f1e9e920badcf7dfe0c741c48c219b1c98",
-  "started": "2026-09-30T18:52:57+00:00",
-  "finished": "2026-09-30T18:53:10+00:00",
-  "conversation_id": "846815c2-8312-4a6c-9d00-b2b0306a2899",
+  "source_sha256": "00100c392008ab467b6ccc78869fc74dd8c37ff17cafa22c4647588a5dfeb75e",
+  "started": "2026-09-30T19:11:03+00:00",
+  "finished": "2026-09-30T19:11:19+00:00",
+  "conversation_id": "44aa4472-4434-4dc8-b256-6379223599b9",
   "usage": {
-   "input_tokens": 22382,
-   "output_tokens": 2085,
-   "thinking_tokens": 476,
-   "cache_read_tokens": 0,
-   "cache_write_tokens": 22380,
-   "total_tokens": 24467,
-   "cost_usd": 0.110374
+   "input_tokens": 23842,
+   "output_tokens": 1679,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 4600,
+   "cache_write_tokens": 19240,
+   "total_tokens": 25521,
+   "cost_usd": 0.09467400000000001
   },
   "status": "SUCCESS",
   "attempts": [
    {
-    "at": "2026-09-30T18:53:10+00:00",
-    "seconds": 13.2,
+    "at": "2026-09-30T19:11:13+00:00",
+    "seconds": 10.0,
     "ok": true,
     "reason": null,
-    "conversation_id": "846815c2-8312-4a6c-9d00-b2b0306a2899",
+    "conversation_id": "44aa4472-4434-4dc8-b256-6379223599b9",
     "usage": {
-     "input_tokens": 22382,
-     "output_tokens": 2085,
-     "thinking_tokens": 476,
-     "cache_read_tokens": 0,
-     "cache_write_tokens": 22380,
-     "total_tokens": 24467,
-     "cost_usd": 0.110374
+     "input_tokens": 23842,
+     "output_tokens": 1679,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 4600,
+     "cache_write_tokens": 19240,
+     "total_tokens": 25521,
+     "cost_usd": 0.09467400000000001
     },
     "events": {},
     "models": [
      "claude-sonnet-5-5"
     ]
    }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "9afb8b81551f50c3fb21368fea86f0fd6424a4943a28923cf099c49923bbd4ae",
+   "prompt_sha256": "1b8c470c11cb128c5f3dedb36710f99d9deece42f360ff24780c6af5a5eec936",
+   "notes": "Added the shared CO temperature to the 13CO record and a RAVE radial velocity as a stellar parameter.",
+   "added": [
+    "quantity HD144812 13CO kinetic_temperature=3500",
+    "parameter HD144812 systemic_velocity=-7"
+   ],
+   "attempts": [
+    {
+     "at": "2026-09-30T19:11:19+00:00",
+     "seconds": 5.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "342297fa-ab41-4f6e-b5d7-4faeac27f94e",
+     "usage": {
+      "input_tokens": 40027,
+      "output_tokens": 556,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 40025,
+      "total_tokens": 40583,
+      "cost_usd": 0.16566399999999998
+     },
+     "events": {},
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2025MNRAS.540L..28K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "IGRINS K-band CO first-overtone emission from a circumstellar disk/ring of a post-RSG yellow supergiant is modeled.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3.3",
+    "quote": "The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)."
+   }
+  },
+  "targets": [
+   "HD144812"
+  ],
+  "paper_notes": "IGRINS H/K-band spectroscopy of HD144812; CO first-overtone band head emission (12CO, 13CO) modeled as a disk/ring. Records extracted for 12CO and 13CO.",
+  "observations": [
+   {
+    "targets": [
+     "HD144812"
+    ],
+    "facility": "Gemini South IGRINS",
+    "spectral_coverage": "1.45 - 2.45 μm",
+    "sensitivity": "mean S/N of 150",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The instrument delivers high-resolution (R∼45000) echelle spectra over the 𝐻- and 𝐾-band (1.45 - 2.45 𝜇m)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD144812",
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "circumstellar/binary disk or ring of ejected gas",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "3500",
+      "error": "200 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE disk/ring model of CO emission",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1",
+       "quote": "| 𝑇CO 𝑁CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "8e20",
+      "error": "2e20",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE disk/ring model",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1",
+       "quote": "| 𝑇CO 𝑁CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)."
+    }
+   },
+   {
+    "target": "HD144812",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "circumstellar/binary disk or ring of ejected gas",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "2.5",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE disk/ring model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "inferred from the low carbon isotope ratio 12 C/ 13 C = 2.5±0.5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD144812",
+    "param": "spectral_type",
+    "value": "F3Iae",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Houk 1978",
+    "note": ""
+   },
+   {
+    "target": "HD144812",
+    "param": "teff",
+    "value": "6400",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fit MARCS model"
+   },
+   {
+    "target": "HD144812",
+    "param": "distance",
+    "value": "1336",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.336,
+    "origin": "adopted",
+    "cited": "Bailer-Jones et al. 2021",
+    "note": "Gaia"
+   }
   ]
  },
- "raw_response": "{\"bibcode\":\"2025MNRAS.540L..28K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New IGRINS spectra of the post-RSG star HD 144812 show CO first-overtone band emission from a circumstellar disk/ring, modeled for T, N and 12C/13C.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"The most pronounced feature in the u1D43E-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1).\"}},\"targets\":[\"HD144812\"],\"paper_notes\":\"IGRINS H/K-band spectroscopy of HD 144812; CO (12CO and 13CO) band-head emission modeled as a circumstellar/binary disk. Records extracted for both CO isotopologues.\",\"observations\":[{\"targets\":[\"HD144812\"],\"facility\":\"Gemini South IGRINS (H and K band)\",\"spectral_coverage\":\"1.45 - 2.45 μm\",\"sensitivity\":\"mean S/N of 150\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The instrument delivers high-resolution (R∼45000) echelle spectra over the u1D43B- and u1D43E-band (1.45 - 2.45 u1D707m).\"}}],\"records\":[{\"target\":\"HD144812\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"first-overtone band heads (v=2-0 etc.)\"],\"region\":\"circumstellar/binary disk or ring of ejected gas\",\"facility\":\"Gemini South IGRINS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"3500\",\"error\":\"200\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE disk/ring model of CO band heads\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| u1D447CO u1D441CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |\"}},{\"kind\":\"column_density\",\"value\":\"8e20\",\"error\":\"2e20\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE disk/ring model of CO band heads\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| u1D447CO u1D441CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"2.5\",\"error\":\"0.5\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"LTE disk/ring model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"low carbon isotope ratio 12 C/ 13 C = 2.5±0.5\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)\"}},{\"target\":\"HD144812\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"first-overtone band heads\"],\"region\":\"circumstellar/binary disk or ring of ejected gas\",\"facility\":\"Gemini South IGRINS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)\"}}],\"stellar_parameters\":[{\"target\":\"HD144812\",\"param\":\"spectral_type\",\"value\":\"F3Iae\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Houk 1978\",\"note\":\"\"},{\"target\":\"HD144812\",\"param\":\"teff\",\"value\":\"6400\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":6400,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best-fit MARCS model\"},{\"target\":\"HD144812\",\"param\":\"distance\",\"value\":\"1336\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.336,\"origin\":\"adopted\",\"cited\":\"Bailer-Jones et al. 2021\",\"note\":\"Gaia\"}]}",
+ "raw_response": "{\"bibcode\":\"2025MNRAS.540L..28K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"IGRINS K-band CO first-overtone emission from a circumstellar disk/ring of a post-RSG yellow supergiant is modeled.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1).\"}},\"targets\":[\"HD144812\"],\"paper_notes\":\"IGRINS H/K-band spectroscopy of HD144812; CO first-overtone band head emission (12CO, 13CO) modeled as a disk/ring. Records extracted for 12CO and 13CO.\",\"observations\":[{\"targets\":[\"HD144812\"],\"facility\":\"Gemini South IGRINS\",\"spectral_coverage\":\"1.45 - 2.45 μm\",\"sensitivity\":\"mean S/N of 150\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The instrument delivers high-resolution (R∼45000) echelle spectra over the 𝐻- and 𝐾-band (1.45 - 2.45 𝜇m).\"}}],\"records\":[{\"target\":\"HD144812\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"first-overtone band heads\"],\"region\":\"circumstellar/binary disk or ring of ejected gas\",\"facility\":\"Gemini South IGRINS\",\"observations\":[0],\"quantities\":[{\"kind\":\"kinetic_temperature\",\"value\":\"3500\",\"error\":\"200 K\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE disk/ring model of CO emission\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| 𝑇CO 𝑁CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |\"}},{\"kind\":\"column_density\",\"value\":\"8e20\",\"error\":\"2e20\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE disk/ring model\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| 𝑇CO 𝑁CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1).\"}},{\"target\":\"HD144812\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"first-overtone band heads\"],\"region\":\"circumstellar/binary disk or ring of ejected gas\",\"facility\":\"Gemini South IGRINS\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"2.5\",\"error\":\"0.5\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"LTE disk/ring model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"inferred from the low carbon isotope ratio 12 C/ 13 C = 2.5±0.5\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1).\"}}],\"stellar_parameters\":[{\"target\":\"HD144812\",\"param\":\"spectral_type\",\"value\":\"F3Iae\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Houk 1978\",\"note\":\"\"},{\"target\":\"HD144812\",\"param\":\"teff\",\"value\":\"6400\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":6400,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best-fit MARCS model\"},{\"target\":\"HD144812\",\"param\":\"distance\",\"value\":\"1336\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.336,\"origin\":\"adopted\",\"cited\":\"Bailer-Jones et al. 2021\",\"note\":\"Gaia\"}]}",
  "structured_output_used": true,
  "extraction": {
   "bibcode": "2025MNRAS.540L..28K",
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "New IGRINS spectra of the post-RSG star HD 144812 show CO first-overtone band emission from a circumstellar disk/ring, modeled for T, N and 12C/13C.",
+   "reason": "IGRINS K-band CO first-overtone emission from a circumstellar disk/ring of a post-RSG yellow supergiant is modeled.",
    "evidence": {
     "page": 3,
     "location": "Sect. 3.3",
-    "quote": "The most pronounced feature in the u1D43E-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)."
+    "quote": "The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)."
    },
    "audit": {
     "verdict": "exact",
@@ -72,20 +255,20 @@
   "targets": [
    "HD144812"
   ],
-  "paper_notes": "IGRINS H/K-band spectroscopy of HD 144812; CO (12CO and 13CO) band-head emission modeled as a circumstellar/binary disk. Records extracted for both CO isotopologues.",
+  "paper_notes": "IGRINS H/K-band spectroscopy of HD144812; CO first-overtone band head emission (12CO, 13CO) modeled as a disk/ring. Records extracted for 12CO and 13CO.",
   "observations": [
    {
     "targets": [
      "HD144812"
     ],
-    "facility": "Gemini South IGRINS (H and K band)",
+    "facility": "Gemini South IGRINS",
     "spectral_coverage": "1.45 - 2.45 μm",
     "sensitivity": "mean S/N of 150",
     "beam": "",
     "evidence": {
      "page": 2,
      "location": "Sect. 2",
-     "quote": "The instrument delivers high-resolution (R∼45000) echelle spectra over the u1D43B- and u1D43E-band (1.45 - 2.45 u1D707m)."
+     "quote": "The instrument delivers high-resolution (R∼45000) echelle spectra over the 𝐻- and 𝐾-band (1.45 - 2.45 𝜇m)."
     },
     "audit": {
      "verdict": "exact",
@@ -99,7 +282,7 @@
     "species": "12CO",
     "status": "detected",
     "transitions": [
-     "first-overtone band heads (v=2-0 etc.)"
+     "first-overtone band heads"
     ],
     "region": "circumstellar/binary disk or ring of ejected gas",
     "facility": "Gemini South IGRINS",
@@ -108,16 +291,16 @@
     ],
     "quantities": [
      {
-      "kind": "excitation_temperature",
+      "kind": "kinetic_temperature",
       "value": "3500",
-      "error": "200",
+      "error": "200 K",
       "limit": "none",
       "unit": "K",
-      "method": "LTE disk/ring model of CO band heads",
+      "method": "LTE disk/ring model of CO emission",
       "evidence": {
        "page": 3,
        "location": "Table 1",
-       "quote": "| u1D447CO u1D441CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |"
+       "quote": "| 𝑇CO 𝑁CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |"
       }
      },
      {
@@ -126,24 +309,11 @@
       "error": "2e20",
       "limit": "none",
       "unit": "cm-2",
-      "method": "LTE disk/ring model of CO band heads",
-      "evidence": {
-       "page": 3,
-       "location": "Table 1",
-       "quote": "| u1D447CO u1D441CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |"
-      }
-     },
-     {
-      "kind": "isotopic_ratio",
-      "value": "2.5",
-      "error": "0.5",
-      "limit": "none",
-      "unit": "12C/13C",
       "method": "LTE disk/ring model",
       "evidence": {
        "page": 3,
-       "location": "Sect. 3.3",
-       "quote": "low carbon isotope ratio 12 C/ 13 C = 2.5±0.5"
+       "location": "Table 1",
+       "quote": "| 𝑇CO 𝑁CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |"
       }
      }
     ],
@@ -151,7 +321,7 @@
     "evidence": {
      "page": 3,
      "location": "Sect. 3.3",
-     "quote": "with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)"
+     "quote": "The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)."
     },
     "audit": {
      "quote": {
@@ -180,17 +350,6 @@
         "page": 3
        },
        "in_quote": true
-      },
-      {
-       "value": "2.5",
-       "tokens": [
-        "2.5"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 3
-       },
-       "in_quote": true
       }
      ]
     }
@@ -207,19 +366,69 @@
     "observations": [
      0
     ],
-    "quantities": [],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "2.5",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE disk/ring model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "inferred from the low carbon isotope ratio 12 C/ 13 C = 2.5±0.5"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "3500",
+      "error": "200 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE disk/ring model of CO emission",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1",
+       "quote": "| 𝑇CO 𝑁CO 12 C/ 13 C | 3500 ± 200 K 8 ± 2 × 10 20 cm -2 2.5 ± 0.5 |"
+      }
+     }
+    ],
     "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 3.3",
-     "quote": "with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)"
+     "quote": "The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)."
     },
     "audit": {
      "quote": {
       "verdict": "exact",
       "page": 3
      },
-     "values": []
+     "values": [
+      {
+       "value": "2.5",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3500",
+       "tokens": [
+        "3500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
     }
    }
   ],
@@ -269,6 +478,23 @@
     "audit": {
      "tokens": [
       "1336"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD144812",
+    "param": "systemic_velocity",
+    "value": "-7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -7,
+    "origin": "adopted",
+    "cited": "Steinmetz et al. 2020",
+    "note": "RAVE radial velocity 30 May 2004",
+    "audit": {
+     "tokens": [
+      "7"
      ],
      "in_paper": true
     }
