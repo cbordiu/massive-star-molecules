@@ -16,6 +16,7 @@ import difflib
 import datetime as dt
 import hashlib
 import json
+import re
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -40,7 +41,9 @@ def sha256(path: Path) -> str:
 
 
 def quote_check(quote: str, hit: dict) -> str:
-    q, text = verify.normalize(quote), verify.normalize(f"{hit['title']}\n{hit['abstract']}")
+    # ADS titles and abstracts carry HTML markup (<SUP>12</SUP>CO); quotes usually drop it
+    strip = lambda t: re.sub(r"</?(?:SUP|SUB|I|B|EM|STRONG|BR|P)\s*/?>", "", t, flags=re.I)
+    q, text = verify.normalize(strip(quote)), verify.normalize(strip(f"{hit['title']}\n{hit['abstract']}"))
     if len(q) < 8:
         return "not_found"
     if q in text:

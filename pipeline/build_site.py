@@ -290,7 +290,10 @@ def main() -> None:
                                   "done" if all(s == "done" for s in states) else
                                   "pending" if all(s == "pending" for s in states) else "partial")
         p["n_records"] = sum(v.get("n_records", 0) for v in p["by_star"].values())
+    with_records = {r["star"] for r in records}
     for s in STARS:
+        # a discovered star is shown as curated once any of its papers has records
+        s["status"] = "curated" if s["id"] in with_records else "queued"
         f = ROOT / "star_params" / f"{s['id']}.json"
         if f.exists():
             s["params"] = json.loads(f.read_text())["parameters"]

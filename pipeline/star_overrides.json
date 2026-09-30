@@ -1,0 +1,19 @@
+{
+  "_doc": "Hand fixes for pipeline/promote.py, keyed by the target name as written in a paper. simbad_query: the string that resolves the name in SIMBAD. type: the class to show, when the paper is more specific than SIMBAD's object type. Every entry gives its reason.",
+  "DFK 52": {
+    "simbad_query": "Cl* Stephenson 2 DFK 52",
+    "reason": "SIMBAD needs the cluster prefix; 2025A&A...700L..11S calls it Stephenson 2 DFK 52."
+  },
+  "J004320.97+414039.6": {
+    "type": "B[e] supergiant",
+    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+  },
+  "J004621.08+421308.2": {
+    "type": "B[e] supergiant",
+    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+  },
+  "WRAY 16-232": {
+    "type": "LBV candidate",
+    "reason": "2025MNRAS.543.3214A: 'candidate luminous blue variable WRAY 16-232' (title); SIMBAD lists a Be star."
+  }
+}

@@ -41,7 +41,16 @@ OUT_DIR = ROOT / "extractions"
 FAILED_DIR = OUT_DIR / "failed"
 PROMPT = ROOT / "pipeline" / "prompt.md"
 SCHEMA = ROOT / "pipeline" / "schema.json"
-STAR = "eta Car (η Carinae)"
+STAR = "eta Car (η Carinae)"  # target of the legacy pilot papers (benchmark.py)
+STARS = ROOT / "pipeline" / "stars.json"
+
+
+def star_label(star: dict) -> str:
+    """How the target is named in the prompt: name, a few other names, class."""
+    survey = ("Gaia ", "TIC ", "GEN#", "GSC ", "CPC ", "AAVSO ", "2MASS ", "DENIS ", "WISE", "UCAC", "TYC ")
+    names = [*star.get("names_seen", []), *[a for a in star.get("aliases", []) if not a.startswith(survey)]]
+    others = [n for n in dict.fromkeys(names) if n != star["name"]][:6]
+    return f"{star['name']} ({'; '.join(others + [star.get('type', '')])})" if others else star["name"]
 BACKOFF = [0, 20, 60, 120, 240]  # seconds to wait before each attempt
 # llm.call runs without tools; any event it reports is an attempt to use one
 # Set when the subscription quota is exhausted: retrying is pointless, so the
@@ -67,13 +76,14 @@ def parse_json_response(text: str) -> dict:
     return json.loads(text[start : end + 1])
 
 
-def build_prompt(bibcode: str) -> tuple[str, str, dict]:
-    """The paper goes in as its Markdown rendering (pdf_to_md.py; contract of 2026-09-30, second revision)."""
+def build_prompt(bibcode: str, star: str = STAR) -> tuple[str, str, dict]:
+    """The paper goes in as its Markdown rendering (pdf_to_md.py), made here if missing."""
     md_path = TEXT_DIR / f"{bibcode}.md"
     if not md_path.exists():
-        raise FileNotFoundError(f"{md_path} missing: run pipeline/pdf_to_md.py {bibcode}")
+        import pdf_to_md
+        md_path.write_text(pdf_to_md.to_markdown(pdf_to_md.converter(), pdf_to_md.PDF_DIR / f"{bibcode}.pdf"))
     template, md = PROMPT.read_text(), md_path.read_text()
-    prompt = template.replace("{bibcode}", bibcode).replace("{star}", STAR).replace("{markdown}", md)
+    prompt = template.replace("{bibcode}", bibcode).replace("{star}", star).replace("{markdown}", md)
     return template, prompt, {"markdown": {"chars": len(md), "sha256": sha256(md.encode())}}
 
 
@@ -102,8 +112,8 @@ def check_call(result: dict, bibcode: str, validator) -> tuple[dict | None, str 
     return extraction, None
 
 
-def extract(bibcode: str, model: str, validator, effort: str | None = None) -> dict:
-    template, prompt, sources = build_prompt(bibcode)
+def extract(bibcode: str, model: str, validator, effort: str | None = None, star: str = STAR) -> dict:
+    template, prompt, sources = build_prompt(bibcode, star)
     started = now()
     attempts = []
     extraction, result = None, {}
@@ -126,7 +136,8 @@ def extract(bibcode: str, model: str, validator, effort: str | None = None) -> d
         "bibcode": bibcode,
         "ok": extraction is not None,
         "provenance": {
-            "extractor": f"Claude Code print mode, no tools ({result.get('cli', '')}), effort {effort or 'default'}",
+            "extractor": f"{result.get('cli', '')} print mode, no tools, effort {effort or 'default'}",
+            "target": star,
             "model": model,
             "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
             "prompt_template_sha256": sha256(template.encode()),
@@ -147,70 +158,64 @@ def extract(bibcode: str, model: str, validator, effort: str | None = None) -> d
     }
 
 
-def has_valid(bibcode: str) -> bool:
-    path = OUT_DIR / f"{bibcode}.json"
+def out_path(bibcode: str, star_id: str, failed: bool = False) -> Path:
+    return (FAILED_DIR if failed else OUT_DIR) / f"{bibcode}__{star_id}.json"
+
+
+def has_valid(bibcode: str, star_id: str) -> bool:
+    path = out_path(bibcode, star_id)
     return path.exists() and json.loads(path.read_text()).get("ok", False)
-
-
-def coverage(papers: list[dict]) -> list[str]:
-    """Print coverage and return the bibcodes without a valid extraction."""
-    missing = []
-    for p in papers:
-        b = p["bibcode"]
-        if has_valid(b):
-            n = len(json.loads((OUT_DIR / f"{b}.json").read_text())["extraction"]["records"])
-            print(f"  OK   {b}  {n} records")
-        else:
-            print(f"  MISS {b}")
-            missing.append(b)
-    return missing
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=llm.DEFAULT_MODEL)
     ap.add_argument("--effort", choices=["low", "medium", "high", "xhigh", "max"])
-    ap.add_argument("--only", nargs="*")
-    ap.add_argument("--force", action="store_true", help="re-extract papers that already have a valid extraction")
+    ap.add_argument("--only", nargs="*", help="bibcodes")
+    ap.add_argument("--force", action="store_true", help="re-extract pairs that already have a valid extraction")
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--check", action="store_true", help="only report coverage")
     args = ap.parse_args()
 
+    # one job per (included paper, resolved target): corpus/papers.json and pipeline/stars.json (promote.py)
     papers = json.loads((ROOT / "corpus" / "papers.json").read_text())
+    stars = {s["id"]: s for s in json.loads(STARS.read_text())}
+    jobs = [(p["bibcode"], sid) for p in papers for sid in p["stars"] if not args.only or p["bibcode"] in args.only]
     if not args.check:
         OUT_DIR.mkdir(exist_ok=True)
         FAILED_DIR.mkdir(exist_ok=True)
         validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
-        todo = [p["bibcode"] for p in papers
-                if (not args.only or p["bibcode"] in args.only) and (args.force or not has_valid(p["bibcode"]))]
-        print(f"extracting {len(todo)} paper(s) with {args.model}", flush=True)
+        todo = [j for j in jobs if args.force or not has_valid(*j)]
+        print(f"extracting {len(todo)} paper-star pair(s) with {args.model}", flush=True)
 
-        def run(bibcode: str) -> None:
+        def run(job: tuple[str, str]) -> None:
+            bibcode, sid = job
             if QUOTA_HIT.is_set():
-                print(f"SKIP   {bibcode}: quota exhausted", flush=True)
+                print(f"SKIP   {bibcode} {sid}: quota exhausted", flush=True)
                 return
-            res = extract(bibcode, args.model, validator, args.effort)
+            res = extract(bibcode, args.model, validator, args.effort, star_label(stars[sid]))
+            res["star"] = sid
             n_att = len(res["provenance"]["attempts"])
             if res["ok"]:
-                (OUT_DIR / f"{bibcode}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
-                (FAILED_DIR / f"{bibcode}.json").unlink(missing_ok=True)
-                print(f"OK     {bibcode}: {len(res['extraction']['records'])} records, attempt {n_att}", flush=True)
+                out_path(bibcode, sid).write_text(json.dumps(res, indent=1, ensure_ascii=False))
+                out_path(bibcode, sid, failed=True).unlink(missing_ok=True)
+                u = res["provenance"]["usage"] or {}
+                print(f"OK     {bibcode} {sid}: {len(res['extraction']['records'])} records, attempt {n_att}, "
+                      f"{u.get('total_tokens', 0):,} tokens, ${u.get('cost_usd') or 0:.2f}", flush=True)
             else:
-                (FAILED_DIR / f"{bibcode}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
-                last = res["provenance"]["attempts"][-1]["reason"]
-                print(f"FAILED {bibcode} after {n_att} attempts: {last}", flush=True)
+                out_path(bibcode, sid, failed=True).write_text(json.dumps(res, indent=1, ensure_ascii=False))
+                print(f"FAILED {bibcode} {sid} after {n_att} attempts: {res['provenance']['attempts'][-1]['reason']}", flush=True)
 
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             list(pool.map(run, todo))
 
     if QUOTA_HIT.is_set():
         print("QUOTA EXHAUSTED: batch stopped early; re-run the same command after the reset.")
-    print("coverage:")
-    missing = coverage(papers)
+    missing = [j for j in jobs if not has_valid(*j)]
+    print(f"coverage: {len(jobs) - len(missing)}/{len(jobs)} paper-star pairs extracted")
     if missing:
-        print(f"{len(missing)} paper(s) without a valid extraction: {' '.join(missing)}")
+        print("missing: " + " ".join(f"{b}__{s}" for b, s in missing))
         sys.exit(1)
-    print("all papers have a valid extraction")
 
 
 if __name__ == "__main__":

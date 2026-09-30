@@ -147,7 +147,7 @@ def main() -> None:
           "## Cost", "",
           f"Screening: {s_tok:,} tokens, ${s_usd:.2f}. Full text: {f_tok:,} tokens, ${f_usd:.2f}. "
           f"Per paper screened: ${s_usd / max(1, len(screening)):.4f}; per full-text decision: "
-          f"${f_usd / max(1, len(fulltext)):.4f}. Gemini API list prices, failed attempts included.", ""]
+          f"${f_usd / max(1, len(fulltext)):.4f}. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed), failed attempts included.", ""]
     (ydir / "summary.md").write_text("\n".join(L))
     print("\n".join(L[:14]))
 
