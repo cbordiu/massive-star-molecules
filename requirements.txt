@@ -1,1 +1,2 @@
-jsonschema>=4
+# Core pipeline (search, screening, audit, site build). Exact pins: see requirements.lock for the full set.
+jsonschema==4.26.0

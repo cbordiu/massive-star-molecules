@@ -1,0 +1,104 @@
+"""verify.py and the screening quote check: the deterministic trust model."""
+
+import json
+import unittest
+from unittest import mock
+
+import fixtures as F
+
+import screen
+import verify
+
+
+class QuoteAudit(unittest.TestCase):
+    def setUp(self):
+        self.text_dir = F.tempdir() / "text"
+        F.write_texts(self.text_dir)
+        patcher = mock.patch.object(verify, "TEXT_DIR", self.text_dir)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        self.pages = verify.load_pages(F.BIB)
+
+    def test_exact_on_claimed_page(self):
+        self.assertEqual(verify.check_quote("We detect CO and 13CO emission", 1, self.pages)["verdict"], "exact")
+
+    def test_exact_on_other_page_is_moved(self):
+        a = verify.check_quote("We searched for SiO without detecting it.", 1, self.pages)
+        self.assertEqual((a["verdict"], a["page"], a["claimed_page"]), ("exact_moved", 2, 1))
+
+    def test_near_verbatim_is_fuzzy(self):
+        self.assertEqual(verify.check_quote("We detect CO and 13CO emision towards Star A and Star B", 1,
+                                            self.pages)["verdict"], "fuzzy")
+
+    def test_invented_quote_not_found(self):
+        self.assertEqual(verify.check_quote("An entirely invented sentence about HCN in Star C.", 1,
+                                            self.pages)["verdict"], "not_found")
+
+    def test_too_short_quote_rejected(self):
+        self.assertEqual(verify.check_quote("13 CO", 1, self.pages)["verdict"], "not_found")
+
+    def test_normalization(self):
+        self.assertEqual(verify.normalize("2.1 × 10−3  molec-\nular “CO”"), '2.1 x 10-3 molecular "co"')
+
+    def test_value_tokens(self):
+        self.assertEqual(verify.value_tokens("3.4e14"), ["3.4"])
+        self.assertEqual(verify.value_tokens("1e18"), ["1018"])
+        self.assertEqual(verify.value_tokens("0.74e14 - 2.75e14"), ["0.74", "2.75"])
+
+
+class ExtractionAudit(unittest.TestCase):
+    def setUp(self):
+        tmp = F.tempdir()
+        F.write_texts(tmp / "text")
+        for target, value in ((verify, tmp / "text"),):
+            patcher = mock.patch.object(target, "TEXT_DIR", value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        self.path = tmp / f"{F.BIB}.json"
+        self.path.write_text(json.dumps({"bibcode": F.BIB, "ok": True, "extraction": F.extraction()}))
+
+    def audited(self, ext=None):
+        if ext is not None:
+            self.path.write_text(json.dumps({"bibcode": F.BIB, "ok": True, "extraction": ext}))
+        verify.audit_file(self.path)
+        return json.loads(self.path.read_text())["extraction"]
+
+    def test_every_quote_of_the_fixture_verifies(self):
+        e = self.audited()
+        self.assertEqual(e["eligibility"]["audit"]["verdict"], "exact")
+        self.assertTrue(all(o["audit"]["verdict"] == "exact" for o in e["observations"]))
+        for r in e["records"]:
+            self.assertIn(r["audit"]["quote"]["verdict"], ("exact", "exact_moved"))
+            for v in r["audit"]["values"]:
+                self.assertTrue(v["in_quote"], v)
+
+    def test_range_needs_min_in_evidence_and_max_in_evidence_max(self):
+        ext = F.extraction()
+        ext["records"][0]["quantities"][0]["value"] = "2.1e17 - 9.9e17"  # wrong maximum
+        v = self.audited(ext)["records"][0]["audit"]["values"][0]
+        self.assertFalse(v["in_quote"])
+        self.assertEqual(v["quote_max"]["verdict"], "exact")
+
+    def test_stellar_parameter_number_check(self):
+        params = {p["value"]: p["audit"]["in_paper"] for p in self.audited()["stellar_parameters"]}
+        self.assertEqual(params, {"1.6": True, "98765": False})
+
+    def test_wrong_number_in_a_good_quote_is_flagged(self):
+        ext = F.extraction()
+        ext["records"][0]["quantities"][1]["value"] = "5.7"
+        self.assertFalse(self.audited(ext)["records"][0]["audit"]["values"][1]["in_quote"])
+
+
+class ScreeningQuote(unittest.TestCase):
+    hit = {"title": "CO in <SUP>12</SUP>CO-rich shells",
+           "abstract": "We report <SUP>12</SUP>CO and <SUP>13</SUP>CO emission from the shell of a red supergiant."}
+
+    def test_ads_markup_ignored(self):
+        self.assertEqual(screen.quote_check("We report 12CO and 13CO emission from the shell", self.hit), "exact")
+
+    def test_scattered_letters_are_not_a_match(self):
+        self.assertEqual(screen.quote_check("an invented sentence not in the abstract", self.hit), "not_found")
+
+
+if __name__ == "__main__":
+    unittest.main()

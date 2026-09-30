@@ -1,1 +1,6 @@
-docling
+# Markdown rendering of the papers (pipeline/pdf_to_md.py), the extraction input. ~1.5 GB with PyTorch.
+# Install CPU-only PyTorch:  uv pip install --python .venv/bin/python --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match -r requirements-md.txt
+docling==2.131.0
+docling-core==2.99.0
+docling-ibm-models==4.0.3
+torch==2.14.1

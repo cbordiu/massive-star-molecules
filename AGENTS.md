@@ -4,8 +4,11 @@ An auditable atlas of molecular inventories around evolved massive stars. Read
 `README.md` (design principles) before changing what the atlas stores or shows;
 dated decisions and their reasons are in `docs/status-review-2026-09-30.md`.
 
-Run Python through `.venv/bin/python` (create it with `make venv`). The Makefile
-lists the pipeline steps in order.
+Run Python through `.venv/bin/python` (create it with `make venv`; exact versions
+in `requirements.lock`). The Makefile lists the pipeline steps in order. Run
+`make test` (offline: no network, no model calls) before committing a code
+change, and add a test in `tests/` when you change a check, the gate or the
+contract.
 
 ## Copyright
 

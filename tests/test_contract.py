@@ -1,0 +1,87 @@
+"""The extraction contract: schema, call checks, model-backend schema handling, prompt placeholders."""
+
+import copy
+import json
+import unittest
+
+import jsonschema
+
+import fixtures as F
+
+import extract
+import llm
+import screen
+
+SCHEMA = json.loads(extract.SCHEMA.read_text())
+VALIDATOR = jsonschema.Draft202012Validator(SCHEMA)
+
+
+class Schema(unittest.TestCase):
+    def test_fixture_validates(self):
+        self.assertEqual([e.message for e in VALIDATOR.iter_errors(F.extraction())], [])
+
+    def test_removed_kinds_rejected(self):
+        ext = F.extraction()
+        ext["records"][0]["quantities"][0]["kind"] = "line_width"
+        self.assertTrue(list(VALIDATOR.iter_errors(ext)))
+
+    def test_stellar_parameters_need_no_quote(self):
+        self.assertNotIn("evidence", SCHEMA["properties"]["stellar_parameters"]["items"]["properties"])
+
+    def test_prompt_placeholders(self):
+        prompt = extract.PROMPT.read_text()
+        self.assertIn("{bibcode}", prompt)
+        self.assertIn("{markdown}", prompt)
+        self.assertNotIn("{star}", prompt)  # v3: the paper names its own targets
+
+
+class CallChecks(unittest.TestCase):
+    def check(self, ext, events=None):
+        return extract.check_call(F.result_envelope(ext, events), F.BIB, VALIDATOR)
+
+    def test_good_call_accepted(self):
+        ext, reason = self.check(F.extraction())
+        self.assertIsNone(reason)
+        self.assertEqual(ext["bibcode"], F.BIB)
+
+    def test_tool_use_rejected(self):
+        self.assertIn("tools", self.check(F.extraction(), {"permission_denial": 1})[1])
+
+    def test_bibcode_mismatch_rejected(self):
+        ext = F.extraction()
+        ext["bibcode"] = "2099OTHER...1....1A"
+        self.assertIn("bibcode", self.check(ext)[1])
+
+    def test_code_must_fit_decision(self):
+        ext = F.extraction()
+        ext["eligibility"]["code"] = "EX-NOMOL"
+        self.assertIn("does not fit", self.check(ext)[1])
+
+    def test_record_target_must_be_a_listed_target(self):
+        ext = F.extraction()
+        ext["records"][1]["target"] = "Star C"
+        self.assertIn("Star C", self.check(ext)[1])
+
+    def test_screening_code_must_fit_decision(self):
+        v = jsonschema.Draft202012Validator(json.loads(screen.SCHEMA.read_text()))
+        ans = {"bibcode": F.BIB, "decision": "exclude", "code": "IN", "quote": "q", "targets": [], "reason": "r"}
+        self.assertIn("does not fit", screen.check(F.result_envelope(ans), F.BIB, v)[1])
+
+
+class CodexSchema(unittest.TestCase):
+    def test_strict_schema_requires_every_key_and_answers_round_trip(self):
+        strict = llm.strict_schema(copy.deepcopy(SCHEMA))
+        q = strict["properties"]["records"]["items"]["properties"]["quantities"]["items"]
+        self.assertEqual(set(q["required"]), set(q["properties"]))
+        ext = F.extraction()
+        for r in ext["records"]:
+            for qq in r["quantities"]:
+                qq.setdefault("evidence_max", None)
+                qq.setdefault("components", None)
+        back = llm.drop_nulls(ext, SCHEMA)
+        self.assertEqual([e.message for e in VALIDATOR.iter_errors(back)], [])
+        self.assertNotIn("evidence_max", back["records"][0]["quantities"][1])
+
+
+if __name__ == "__main__":
+    unittest.main()

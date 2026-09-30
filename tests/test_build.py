@@ -1,0 +1,86 @@
+"""From a per-paper extraction to the site data: splitting by star, searches, parameters, coverage."""
+
+import contextlib
+import io
+import json
+import shutil
+import unittest
+from unittest import mock
+
+import fixtures as F
+
+import build_site
+import promote
+import verify
+
+
+class Build(unittest.TestCase):
+    def setUp(self):
+        root = F.tempdir()
+        (root / "pipeline").mkdir()
+        shutil.copy(F.ROOT / "pipeline" / "queries.json", root / "pipeline" / "queries.json")
+        F.write_texts(root / "corpus" / "text")
+        (root / "extractions").mkdir()
+        path = root / "extractions" / f"{F.BIB}.json"
+        path.write_text(json.dumps({"bibcode": F.BIB, "year": 2099, "ok": True, "extraction": F.extraction(),
+                                    "provenance": {"model": "test", "attempts": []}}))
+        with mock.patch.object(verify, "TEXT_DIR", root / "corpus" / "text"):
+            verify.audit_file(path)
+        paper = {"bibcode": F.BIB, "title": "Test", "year": 2099, "first_author": "Doe, J.", "second_author": None,
+                 "n_authors": 1, "journal": "Test", "volume": "1", "page": "1", "doi": None, "arxiv": None,
+                 "stars": ["star-a", "star-b"], "target_ids": {"Star A": "star-a", "Star B": "star-b"}}
+        (root / "corpus" / "papers.json").write_text(json.dumps([paper]))
+        stars = [{"id": s, "name": s, "type": "Red supergiant", "status": "queued"} for s in ("star-a", "star-b")]
+        out = root / "site" / "data" / "atlas.js"
+        for name, value in (("ROOT", root), ("EXTRACTIONS", root / "extractions"), ("OUT", out), ("STARS", stars)):
+            patcher = mock.patch.object(build_site, name, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        with contextlib.redirect_stdout(io.StringIO()):
+            build_site.main()
+        s = out.read_text()
+        self.atlas = json.loads(s[s.index("{"): s.rindex("}") + 1])
+
+    def test_records_split_by_star(self):
+        by = {}
+        for r in self.atlas["records"]:
+            by.setdefault(r["star"], []).append(r["species"])
+        self.assertEqual({k: sorted(v) for k, v in by.items()}, {"star-a": ["CO", "SiO"], "star-b": ["13CO", "CO"]})
+
+    def test_search_shared_by_both_stars_and_pointers_renumbered(self):
+        p = self.atlas["papers"][0]
+        for star in ("star-a", "star-b"):
+            obs = p["by_star"][star]["observations"]
+            self.assertEqual(len(obs), 1)
+            self.assertEqual(obs[0]["ghz"], [[211.4, 215.2], [226.8, 230.6]])
+        self.assertTrue(all(r["observations"] == [0] for r in self.atlas["records"]))
+
+    def test_stellar_parameters_go_to_their_star_with_citation(self):
+        params = {s["id"]: s["params"] for s in self.atlas["stars"]}
+        self.assertEqual([(p["param"], p["cited"], p["audit"]["in_paper"]) for p in params["star-a"]],
+                         [("distance", "Zhang et al. 2012", True)])
+        self.assertFalse(params["star-b"][0]["audit"]["in_paper"])
+
+    def test_star_with_records_is_curated(self):
+        self.assertEqual({s["id"]: s["status"] for s in self.atlas["stars"]}, {"star-a": "curated", "star-b": "curated"})
+
+
+class Parsing(unittest.TestCase):
+    def test_coverage_ghz(self):
+        c = build_site.coverage_ghz
+        self.assertEqual(c("217.00..218.87 and 219.08..220.95 GHz"), [[217.0, 218.87], [219.08, 220.95]])
+        self.assertEqual(c("345.8 GHz"), [[345.8, 345.8]])
+        self.assertEqual(c("J=3-2 and 6-5 lines"), [])
+        self.assertAlmostEqual(c("2.29–2.45 µm")[0][0], 122364.269, places=2)
+
+    def test_species_canonical(self):
+        self.assertEqual(build_site.canonical("12CO")[0], "CO")
+        self.assertEqual(build_site.canonical("13CO")[0], "13CO")
+
+    def test_star_slug(self):
+        self.assertEqual(promote.slug("Cl* Stephenson    2    DFK      52"), "stephenson-2-dfk-52")
+        self.assertEqual(promote.slug("V* NML Cyg"), "nml-cyg")
+
+
+if __name__ == "__main__":
+    unittest.main()

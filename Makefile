@@ -1,14 +1,17 @@
 # Atlas of Circumstellar Chemistry — prototype pipeline
 PY ?= .venv/bin/python
 
-venv:          ## create the local environment
-	uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
+venv:          ## create the local environment (exact versions: requirements.lock)
+	uv venv .venv --python 3.13 && uv pip install --python .venv/bin/python -r requirements.txt
+
+venv-md:       ## add Docling for the Markdown rendering (CPU PyTorch, ~1.5 GB)
+	uv pip install --python .venv/bin/python --extra-index-url https://download.pytorch.org/whl/cpu \
+	  --index-strategy unsafe-best-match -r requirements-md.txt
 
 corpus:        ## fetch ADS metadata and PDFs, then convert to text
 	$(PY) pipeline/fetch_corpus.py
 	$(PY) pipeline/pdf_to_text.py
 	$(PY) pipeline/pdf_to_md.py    # extraction input (needs requirements-md.txt)
-
 
 year:          ## search and screen one year, then stop for the human check: make year Y=2024
 	$(PY) pipeline/search.py --year $(Y)
@@ -31,4 +34,8 @@ site: audit    ## rebuild site/data/atlas.js
 serve: site    ## serve the static site on http://localhost:8765
 	cd site && $(PY) -m http.server 8765
 
-.PHONY: corpus year extract-year audit site serve
+test:          ## offline tests of the pipeline (no network, no model calls) and a syntax check of the site
+	$(PY) -m unittest discover -s tests -t tests
+	node --check site/app.js
+
+.PHONY: corpus year extract-year audit site serve test

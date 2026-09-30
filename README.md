@@ -81,10 +81,12 @@ ADS query ─► corpus/bibcodes.txt ─► fetch_corpus.py ─► corpus/pdf/*.
 ```
 
 ```bash
+make venv venv-md   # environment; exact versions in requirements.lock
 make corpus    # needs an ADS token in ~/.ads/dev_key
 make year Y=2025          # literature search and screening; stops for your check (docs/protocol.md)
 make extract-year Y=2025  # after the check: full-text extraction, audit, SIMBAD star resolution
 make extract   # needs Claude Code logged in (runs on the subscription)
+make test      # offline tests (no network, no model calls)
 make site      # audit + build data
 make serve     # http://localhost:8765
 ```
