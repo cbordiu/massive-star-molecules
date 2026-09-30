@@ -31,6 +31,8 @@ import extract
 import verify
 
 BENCH_DIR = extract.OUT_DIR / "bench"
+# the pilot references are the prototype extractions, archived 2026-09-30
+REF_DIR = extract.ROOT / "archive" / "prototype-2026-09-30" / "extractions"
 PRICES = {  # input, cached input, output (incl. thinking)
     "gemini-3.1-pro": (2.00, 0.20, 12.00),
     "gemini-3.8-flash": (0.75, 0.075, 3.75),  # introductory, through 2026-12-31
@@ -134,7 +136,7 @@ def main() -> None:
     rows = []
     for path in sorted(BENCH_DIR.glob("*/*.run*.json")):
         run = json.loads(path.read_text())
-        ref = unamend(json.loads((extract.OUT_DIR / f"{run['bibcode']}.json").read_text()))
+        ref = unamend(json.loads((REF_DIR / f"{run['bibcode']}.json").read_text()))
         model = path.parent.name
         row = {"model": model, "bibcode": run["bibcode"], "run": path.stem.rsplit(".run", 1)[1],
                "cost": usage_of(run, model)}
@@ -143,7 +145,7 @@ def main() -> None:
         rows.append(row)
     refs = []
     for b in sorted({r["bibcode"] for r in rows}):
-        ref = json.loads((extract.OUT_DIR / f"{b}.json").read_text())
+        ref = json.loads((REF_DIR / f"{b}.json").read_text())
         model = ref["provenance"]["model"]
         refs.append({"model": model, "bibcode": b, "cost": usage_of(ref, model),
                      "audit": audit(unamend(ref)), "n_records": len(ref["extraction"]["records"])})

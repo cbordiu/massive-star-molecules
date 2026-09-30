@@ -233,14 +233,16 @@ def author_label(p: dict) -> str:
 
 def main() -> None:
     papers = json.loads((ROOT / "corpus" / "papers.json").read_text())
-    query = (ROOT / "corpus" / "ads_query.txt").read_text().strip()
+    Q = json.loads((ROOT / "pipeline" / "queries.json").read_text())
+    query = (f"Query version {Q['version']} ({Q['protocol']}), run once per publication year.\n"
+             f"Q1: {Q['filter'].replace('{year}', 'Y')} {Q['Q1']}")
     species: dict[str, dict] = {}
     records = []
     for p in papers:
         p["label"] = author_label(p)
         p["pdf_url"] = f"https://arxiv.org/pdf/{p['arxiv']}" if p["arxiv"] else None
         p["fulltext"] = (ROOT / "corpus" / "text" / f"{p['bibcode']}.txt").exists()
-        p.setdefault("stars", ["eta-car"])
+        p.setdefault("stars", [])
         p["by_star"] = {}
         for star in p["stars"]:
             # multi-star papers are extracted once per star; the original eta Car runs use <bibcode>.json

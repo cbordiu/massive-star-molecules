@@ -96,8 +96,9 @@ def main() -> None:
     included = {b: f for b, f in fulltext.items() if f["outcome"] == "included"}
     hc = human_check(ydir, args.year, hits, screening)
 
-    known = [l.split()[0] for l in (ROOT / "corpus" / "bibcodes.txt").read_text().splitlines()
-             if l[:4] == str(args.year)]
+    # known items: the hand-selected prototype corpus, found by name searches (archive/)
+    known = [l.split()[0] for l in (ROOT / "archive" / "prototype-2026-09-30" / "corpus" / "bibcodes.txt")
+             .read_text().splitlines() if l[:4] == str(args.year)]
     missed = [b for b in known if b not in hits]
     studied = Counter(t for f in included.values() for t in f["targets"])
     s_tok, s_usd = cost(s_rows, "screener")

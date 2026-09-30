@@ -6,3 +6,4 @@ __pycache__/
 *.pyc
 .venv/
 corpus/years/*/abstracts.json
+archive/*/corpus/ads_raw.json
