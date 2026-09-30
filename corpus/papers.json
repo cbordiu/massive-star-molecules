@@ -1,1 +1,93 @@
-[]
+[
+ {
+  "bibcode": "2025A&A...698A.179D",
+  "title": "The circumstellar environment around the extreme Galactic red supergiant NML Cygni: Dense, dusty, and asymmetric",
+  "year": 2025,
+  "first_author": "De Beck, E.",
+  "second_author": "Andrews, H.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "698",
+  "page": "A179",
+  "doi": "10.1051/0004-6361/202554748",
+  "arxiv": "2505.02643",
+  "citations": 8,
+  "stars": [
+   "nml-cyg"
+  ],
+  "control": false
+ },
+ {
+  "bibcode": "2025A&A...700L..11S",
+  "title": "Stephenson 2 DFK 52: Discovery of an exotic red supergiant in the massive stellar cluster RSGC2",
+  "year": 2025,
+  "first_author": "Siebert, M. A.",
+  "second_author": "De Beck, E.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "700",
+  "page": "L11",
+  "doi": "10.1051/0004-6361/202555975",
+  "arxiv": "2507.11609",
+  "citations": 1,
+  "stars": [
+   "stephenson-2-dfk-52"
+  ],
+  "control": false
+ },
+ {
+  "bibcode": "2025MNRAS.540L..28K",
+  "title": "HD 144812: a transition-phase massive star in a binary system",
+  "year": 2025,
+  "first_author": "Kourniotis, Michalis",
+  "second_author": "Kraus, Michaela",
+  "n_authors": 4,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "540",
+  "page": "L28",
+  "doi": "10.1093/mnrasl/slaf028",
+  "arxiv": "2503.19961",
+  "citations": 4,
+  "stars": [
+   "hd-144812"
+  ],
+  "control": false
+ },
+ {
+  "bibcode": "2025MNRAS.541.4049K",
+  "title": "Near-infrared characterization of evolved massive stars in M31 and M33",
+  "year": 2025,
+  "first_author": "Kraus, Michaela",
+  "second_author": "Arias, María Laura",
+  "n_authors": 6,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "541",
+  "page": "4049",
+  "doi": "10.1093/mnras/staf1240",
+  "arxiv": "2507.19249",
+  "citations": 1,
+  "stars": [
+   "ba-1-558",
+   "wb92a-895"
+  ],
+  "control": false
+ },
+ {
+  "bibcode": "2025MNRAS.543.3214A",
+  "title": "Discovery of fullerenes in the shell of candidate luminous blue variable WRAY 16-232",
+  "year": 2025,
+  "first_author": "Arun, R.",
+  "second_author": "Prasoon, S. A.",
+  "n_authors": 8,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "543",
+  "page": "3214",
+  "doi": "10.1093/mnras/staf1676",
+  "arxiv": "2509.23264",
+  "citations": 1,
+  "stars": [
+   "wray-16-232"
+  ],
+  "control": false
+ }
+]
