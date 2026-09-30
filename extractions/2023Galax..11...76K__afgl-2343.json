@@ -1,0 +1,75 @@
+{
+ "bibcode": "2023Galax..11...76K",
+ "star": "afgl-2343",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "8e32991f554fdab9db08b4644461a9f0d931086cbf7a22fe6f2e1adc01bf3e6e",
+  "source_layout_sha256": "727f290e741994bfe68a66b63b940fc81997408bd06046b07f6ead8cf5a7bae9",
+  "finished": "2026-09-29T19:44:50+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2023Galax..11...76K",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "GNIRS K-band spectra of B[e] supergiants and yellow hypergiants; for HD 179821 (2021-04-07) the paper reports first-overtone CO band absorption blue-shifted by -43 km/s, attributed to a cooler circumstellar gas shell/outflow. Earlier CO band emission epochs (1989-1991) and the CO J=1-0 outflow are cited from the literature and not extracted; CO band modelling (Table 3) covers other stars only.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "first-overtone band heads (v=2-0 etc.), in absorption"
+    ],
+    "region": "presumably cooler, blue-shifted gas shell or outflow (circumstellar)",
+    "facility": "Gemini-North GNIRS (K band, R~5900)",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-43",
+      "error": "1",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "blue-shift of CO absorption bands relative to photospheric atomic lines and circumstellar Na I emission",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 4 (HD 179821)",
+       "quote": "Support for such a scenario is provided by the fact that the CO absorption\nbands display a blue-shift of about −43 ± 1 km s−1 with respect to all other photospheric\natomic lines and the circumstellar emission lines, such as the Na I doublet."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 4 (HD 179821)",
+     "quote": "In contrast to all previous NIR observations, our data from 2021 clearly display CO\nband absorption."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": [
+      {
+       "value": "-43",
+       "tokens": [
+        "43"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

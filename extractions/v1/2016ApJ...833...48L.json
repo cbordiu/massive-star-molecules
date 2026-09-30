@@ -1,0 +1,104 @@
+{
+ "bibcode": "2016ApJ...833...48L",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "179ce11b10ea17273daa85603c2bd72a897d27cc8b996e4770f524a22a721369",
+  "schema_sha256": "65cf1c18637516da94d146d9d1c171e465ef80d208869ce2980856b9ca0006cc",
+  "source_sha256": "57caf5ed3a3e813fd27d1fa6097c3be2de816c5f5f9d661ca26d79319e6fc14b",
+  "started": "2026-09-29T17:55:49+00:00",
+  "finished": "2026-09-29T17:57:06+00:00",
+  "conversation_id": "3992e7d9-025e-46be-8bbe-81b3e9644459",
+  "usage": {
+   "input_tokens": 20670,
+   "output_tokens": 9754,
+   "thinking_tokens": 9374,
+   "cache_read_tokens": 20309,
+   "total_tokens": 30424
+  },
+  "status": "SUCCESS"
+ },
+ "raw_response": "{\"bibcode\":\"2016ApJ...833...48L\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports ATCA observations of the HCN (1-0) transition toward eta Carinae. Other molecules discussed in the text are citations to previous works or mentioned as forthcoming, so they are not extracted.\",\"records\":[{\"evidence\":{\"location\":\"Sect. 2\",\"page\":6,\"quote\":\"The peak flux of the HCN(1-0) spectrum in\\nthe ATCA observations is about 0.2 Jy (Figure 1).\"},\"facility\":\"Australia Telescope Compact Array (ATCA)\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"Jy\",\"value\":\"0.2\"},{\"error\":\"\",\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"22\"},{\"error\":\"\",\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"40\"}],\"region\":\"central few arcseconds\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"1-0\"]}],\"toolAction\":\"Finishing the task\",\"toolSummary\":\"Finish extraction\"}\n",
+ "extraction": {
+  "bibcode": "2016ApJ...833...48L",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports ATCA observations of the HCN (1-0) transition toward eta Carinae. Other molecules discussed in the text are citations to previous works or mentioned as forthcoming, so they are not extracted.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Sect. 2",
+     "page": 6,
+     "quote": "The peak flux of the HCN(1-0) spectrum in\nthe ATCA observations is about 0.2 Jy (Figure 1)."
+    },
+    "facility": "Australia Telescope Compact Array (ATCA)",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "Jy",
+      "value": "0.2"
+     },
+     {
+      "error": "",
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "22"
+     },
+     {
+      "error": "",
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "40"
+     }
+    ],
+    "region": "central few arcseconds",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "1-0"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "0.2",
+       "tokens": [
+        "0.2"
+       ],
+       "in_quote": true
+      },
+      {
+       "value": "22",
+       "tokens": [
+        "22"
+       ],
+       "in_quote": false
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "in_quote": false
+      }
+     ]
+    }
+   }
+  ],
+  "toolAction": "Finishing the task",
+  "toolSummary": "Finish extraction"
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

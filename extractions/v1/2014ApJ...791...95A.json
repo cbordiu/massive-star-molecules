@@ -1,0 +1,31 @@
+{
+ "bibcode": "2014ApJ...791...95A",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "8cca889f8d78d746273a7cdf5438ad0d365df1ca1607784c2a60f026b16beae5",
+  "schema_sha256": "65cf1c18637516da94d146d9d1c171e465ef80d208869ce2980856b9ca0006cc",
+  "source_sha256": "b053f246885c638ccd3d5e3761a59e90e578ffca5162a5540526e7adb03bd7b5",
+  "started": "2026-09-29T17:55:15+00:00",
+  "finished": "2026-09-29T17:55:49+00:00",
+  "conversation_id": "83005a20-69b3-4c1f-b09a-a9b512a68a67",
+  "usage": {
+   "input_tokens": 44391,
+   "output_tokens": 1741,
+   "thinking_tokens": 1202,
+   "cache_read_tokens": 130603,
+   "total_tokens": 46132
+  },
+  "status": "SUCCESS"
+ },
+ "raw_response": "{\"bibcode\":\"2014ApJ...791...95A\",\"has_circumstellar_molecules\":false,\"paper_notes\":\"The paper reports ALMA observations of millimeter/submillimeter continuum and hydrogen/helium recombination lines in eta Carinae, but does not report any observations of molecular species.\",\"records\":[],\"toolAction\":\"Finishing the task\",\"toolSummary\":\"Finish task\"}\n",
+ "extraction": {
+  "bibcode": "2014ApJ...791...95A",
+  "has_circumstellar_molecules": false,
+  "paper_notes": "The paper reports ALMA observations of millimeter/submillimeter continuum and hydrogen/helium recombination lines in eta Carinae, but does not report any observations of molecular species.",
+  "records": [],
+  "toolAction": "Finishing the task",
+  "toolSummary": "Finish task"
+ },
+ "audit_summary": {}
+}

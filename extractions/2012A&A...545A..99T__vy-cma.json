@@ -1,0 +1,23 @@
+{
+ "bibcode": "2012A&A...545A..99T",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "c34add3a4bd4465a39eb2528bf6e5f33f64cf59d0b9ef3b7a2d4d2a39db29dfe",
+  "source_layout_sha256": "45875407dc5bc1ef1777161bb3c27c98f7faf46410fb0b041de6494729fbf869",
+  "finished": "2026-09-29T20:31:17+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2012A&A...545A..99T",
+  "has_circumstellar_molecules": false,
+  "paper_notes": "HIFISTARS HIFI molecular inventory of NML Cyg, Betelgeuse, IRC+10420 and AFGL 2343; VY CMa is explicitly excluded from the sample (its companion observations are deferred to Alcolea et al., in prep.) and is only mentioned in passing, so no VY CMa records were extracted.",
+  "records": []
+ },
+ "audit_summary": {}
+}

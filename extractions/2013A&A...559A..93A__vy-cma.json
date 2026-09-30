@@ -1,0 +1,3422 @@
+{
+ "bibcode": "2013A&A...559A..93A",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "3cee6c86ebe43021422a0b2a06cde3d125fdd011f2183c05366542be104253e6",
+  "source_layout_sha256": "f905d37e42d163f0350c3fb8cd543d153bd4084023d5dfb4d636c07c9058be7c",
+  "finished": "2026-09-29T20:33:16+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2013A&A...559A..93A",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Herschel/HIFI HIFISTARS line inventory of VY CMa (16 settings, 555-1870 GHz): 133 lines of CO, H2O and isotopologues, NH3, H2S, OH, SiO isotopologues, SO, SO2, PO, AlO, SiS, HCN, H13CN and PN, including vibrationally excited states and masers; one record per species and vibrational state. Unassigned U-features (possible 29SiS, 33SO) not extracted.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=6-5",
+     "v=0 J=10-9",
+     "v=0 J=16-15"
+    ],
+    "region": "central component and HEVWs",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "57.6",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO v=0      J= 6– 5                 116       691.473     17 USB        13.4 (1.08)   1085      57.6        [–50;+120]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "80.6",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "J=10– 9                 304      1151.985     06 LSB        59.5 (1.04)   1554      80.6        [–60;+100]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "52.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "J=16−15                 752      1841.346     16 USB        55.5 (0.98)   1352      52.8        [–30;+80]"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "120-210",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source), central component",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.1",
+       "quote": "Data for the\nmain central component yield values between 120 and 210 K\nfor 12 CO"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "90-170",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source), HEVW components",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.1",
+       "quote": "CO, we derive lower (but not very different) temperatures, 90\nto 170 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "We detected all the v=0 lines that we observed: the\n12\nCO J=6−5, J=10−9, and J=16−15"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "57.6",
+       "tokens": [
+        "57.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "80.6",
+       "tokens": [
+        "80.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "52.8",
+       "tokens": [
+        "52.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "120-210",
+       "tokens": [
+        "120",
+        "210"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "90-170",
+       "tokens": [
+        "90",
+        "170"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CO",
+    "status": "not_detected",
+    "transitions": [
+     "v=1 J=5-4",
+     "v=1 J=15-14"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "Two vibrationally excited lines\nof 12 CO, the J=5−4 and J=15−14 of v=1 were also observed,\nbut were not detected"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=6-5",
+     "J=9-8",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "central component and HEVWs",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "5.02",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO v=0      J= 6– 5                 111       661.067     12 USB         7.8 (0.91)     85        5.02      [–45;+80]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "6.49",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "J= 9– 8                 238       991.329     09 LSB        30.5 (1.06)    131        6.49        g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "7.20",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "J=10– 9                 291      1101.350     07 LSB        22.0 (1.09)    173        7.20        g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "5.19",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "J=16−15                 719      1760.486     03 USB        78.3 (1.02)    350        5.19      [–10;+50]"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.29",
+      "error": "",
+      "limit": "none",
+      "unit": "blue-to-red HEVW intensity ratio",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.1",
+       "quote": "for 12 CO, while for 13 CO we obtain a value of 1.29."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "and the 13 CO J=6−5,\nJ=9−8, J=10−9, and J=16−15."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "5.02",
+       "tokens": [
+        "5.02"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.49",
+       "tokens": [
+        "6.49"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.20",
+       "tokens": [
+        "7.20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.19",
+       "tokens": [
+        "5.19"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.29",
+       "tokens": [
+        "1.29"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "C18O",
+    "status": "not_detected",
+    "transitions": [
+     "J=6-5"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "We did not detect the J=6−5 line of C18 O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "ortho v=0 11,0-10,1",
+     "para v=0 11,1-00,0",
+     "maser: ortho v=0 53,2-44,1 (620 GHz)",
+     "maser: para v=0 52,4-43,1 (970 GHz)"
+    ],
+    "region": "central component, red-HEVW in emission, blue-HEVW in absorption",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "49.3",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "ortho-H2 O v=0         JKa ,Kc =11,0 –10,1      27       556.936     14 LSB         6.6 (1.08)   1169      49.3        [–55;+88]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "193.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "JKa ,Kc =30,3 –21,2     163      1716.770     04 USB        64.5 (1.05)   4685     193.8        [–30;+80]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "136.5",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "para-H2 O v=0         JKa ,Kc =11,1 –00,0      53      1113.343     07 USB        22.0 (1.08)   3141     136.5        [–50;+100]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "139.4",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "JKa ,Kc =20,2 –11,1     101       987.923     09 LSB        33.1 (1.06)   3368     139.4        [–30;+75]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "39.5",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "maser line",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "JKa ,Kc =53,2 –44,1     698       620.701     13 USB         5.4 (0.97)   1716      39.5        [–55;+120]         maser"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "72.3",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "maser line",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "JKa ,Kc =52,4 –43,1     599       970.315     10 LSB        19.8 (1.08)   3188      72.3        [–30;+95]          maser"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source), central component",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "However, we can estimate a rotation temperature of about 200 K\nfor both ortho- and para-H2O."
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "100",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source), red-HEVW",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "The result\nof inspecting the rotational diagram for the red-HEVW component is less clear, but suggests a temperature as low as 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "In total we have detected\n27 water lines. Seven lines of ortho-H2O, six lines of para-H2 O,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "49.3",
+       "tokens": [
+        "49.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "193.8",
+       "tokens": [
+        "193.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "136.5",
+       "tokens": [
+        "136.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "139.4",
+       "tokens": [
+        "139.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "39.5",
+       "tokens": [
+        "39.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "72.3",
+       "tokens": [
+        "72.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100",
+       "tokens": [
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "v2=1 ortho 11,0-10,1 (658 GHz maser)",
+     "v2=1 ortho 21,2-10,1",
+     "v2=1 ortho 82,7-83,4",
+     "v2=1 para 11,1-00,0"
+    ],
+    "region": "inner envelope, central component",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "66.9",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "maser line",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "v2 =1    JKa ,Kc =11,0 –10,1    2326       658.004     12 USB         7.8 (0.91)   5654      66.9        [–30;+80]          maser"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "34.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "JKa ,Kc =21,2 –10,1    2379      1753.914     03 USB        78.3 (1.02)   1007      34.8          g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.80",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "JKa ,Kc =82,7 –83,4    3556       968.049     10 LSB        19.8 (1.08)     46       0.80         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "7.36",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "v2 =1    JKa ,Kc =11,1 –00,0    2352      1205.788     05 USB        88.8 (0.99)    244       7.36         g-fitted"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, two thermal v2=1 lines",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 3.2",
+       "quote": "we only derive an excitation temperature of 3000 K between the two thermal v2 =1 lines\nof ortho-H2O."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500-3000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational excitation between vibrationally excited states",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 3.2",
+       "quote": "we can study the relative excitation between the different vibrationally excited states, for which we derive excitation temperatures between 1500 and 3000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We were only able to identify the emission from\nseven lines, see Table 2: four lines from the v2 =1 state"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "66.9",
+       "tokens": [
+        "66.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "34.8",
+       "tokens": [
+        "34.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.80",
+       "tokens": [
+        "0.80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.36",
+       "tokens": [
+        "7.36"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1500-3000",
+       "tokens": [
+        "1500",
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "v2=2 para 21,1-20,2"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.32",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "v2 =2    JKa ,Kc =21,1 –20,2    4684      1000.853     09 USB        33.1 (1.05)    114       3.32         g-fitted"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "v2 =2    JKa ,Kc =21,1 –20,2    4684      1000.853     09 USB        33.1 (1.05)    114       3.32         g-fitted"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "3.32",
+       "tokens": [
+        "3.32"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "tentative",
+    "transitions": [
+     "v1=1 para 32,2-31,3"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "2.01",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "v1 =1    JKa ,Kc =32,2 –31,3    5552      1868.783     01 USB        90.9 (0.96)    217       2.01         g-fitted       tent. detec."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "v1 =1    JKa ,Kc =32,2 –31,3    5552      1868.783     01 USB        90.9 (0.96)    217       2.01         g-fitted       tent. detec."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "2.01",
+       "tokens": [
+        "2.01"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "tentative",
+    "transitions": [
+     "v3=1 para 63,3-62,4"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "4.79",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "v3 =1    JKa ,Kc =63,3 –62,4    6342      1718.694     04 USB        64.5 (1.05)    169       4.79         g-fitted       tent. detec."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.2",
+     "quote": "for this reason and\nthe low S/N, the detection of this latter line is considered tentative."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "4.79",
+       "tokens": [
+        "4.79"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "tentative",
+    "transitions": [
+     "v1,2=1,1 ortho 31,2-30,3",
+     "possible maser"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "2.12",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "v1,2 =1,1   JKa ,Kc =31,2 –30,3    7749      1194.829     05 LSB        88.8 (1.01)    366       2.12       [–10:+50]          maser ?"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.2",
+     "quote": "We also tentatively assigned the feature at 1194.829 GHz\n(setting 05 USB, see Fig. B.2) to the 31,2 –30,3 line of the v1,2 =1,1\nstate"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "2.12",
+       "tokens": [
+        "2.12"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H218O",
+    "status": "detected",
+    "transitions": [
+     "ortho v=0 31,2-30,3",
+     "para v=0 11,1-00,0"
+    ],
+    "region": "P-Cygni profile in 11,1-00,0",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "5.68",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "2 O v=0         JKa ,Kc =31,2 –30,3     215      1095.627     08 LSB        23.1 (1.10)    229        5.68      [–10;+100]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.53",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "2 O v=0          JKa ,Kc =11,1 –00,0       53     1101.698     07 LSB        22.0 (1.09)    161        3.53         g-fitted"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.2",
+     "quote": "we\nonly\ndetected\nlines\nfrom\ntheir\nground-vibrational"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "5.68",
+       "tokens": [
+        "5.68"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.53",
+       "tokens": [
+        "3.53"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H218O",
+    "status": "not_detected",
+    "transitions": [
+     "v2=1 ortho 11,0-10,1"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.2",
+     "quote": "Neither did we\ndetect the v2 =1 11,0 –10,1 line of ortho-H18"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "H217O",
+    "status": "detected",
+    "transitions": [
+     "ortho v=0 30,3-21,2",
+     "ortho v=0 31,2-30,3",
+     "para v=0 11,1-00,0",
+     "para v=0 20,2-11,1 (tent.)"
+    ],
+    "region": "P-Cygni profile in 11,1-00,0",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "9.59",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "2 O v=0         JKa ,Kc =30,3 –21,2     162      1718.119     04 USB        64.5 (1.05)    350        9.59         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "7.59",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "JKa ,Kc =31,2 –30,3     215      1096.414     08 LSB        23.1 (1.10)    281        7.59        [+0;+60]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.16",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "2 O v=0          JKa ,Kc =11,1 –00,0      53      1107.167     08 USB        23.1 (1.08)    169        4.16      [–20;+60]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.72",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "JKa ,Kc =20,2 –11,1     101       991.520     09 LSB        33.1 (1.06)     72        2.72        g-fitted       tent. detec."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "two lines of both ortho-H17"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "9.59",
+       "tokens": [
+        "9.59"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.59",
+       "tokens": [
+        "7.59"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.16",
+       "tokens": [
+        "4.16"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.72",
+       "tokens": [
+        "2.72"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HDO",
+    "status": "not_detected",
+    "transitions": [
+     "31,2-30,3"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "Frequencies of several HDO transitions were also within\nthe observed bands but, as expected, no HDO line was detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "ortho JK=1+0-0-0",
+     "ortho JK=3+0-2-0",
+     "para JK=3+2-2-2"
+    ],
+    "region": "central component (J=3-2); HEVWs in 1-0",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "15.5",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "ortho-NH3 v=0        JK =1+0 –0−0             27       572.498     14 USB        6.6 (1.05)    308         15.5        [–50;+65]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "68.9",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "JK =3+0 –2−0            170      1763.525     19 LSB       77.8 (1.02)   1441         68.9          g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "21.0",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "para-NH3 v=0        JK =3+2 –2−2            127      1763.821     19 LSB       77.8 (1.02)    450        21.0           g-fitted"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "55",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.3.1",
+       "quote": "Using the two\nlines detected for ortho-NH3, we derive a rotational temperature\nof 55 K for the central component"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.1",
+     "quote": "Our fitting shows that\nboth the JK =3+0 –2−0 and 3+2 –2−2 lines are well detected"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "15.5",
+       "tokens": [
+        "15.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "68.9",
+       "tokens": [
+        "68.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "21.0",
+       "tokens": [
+        "21.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "55",
+       "tokens": [
+        "55"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2S",
+    "status": "detected",
+    "transitions": [
+     "ortho 31,2-22,1",
+     "para 31,3-20,2 (tent.)",
+     "para 52,4-51,3"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "10.3",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "ortho-H2 S v=0      JKa ,Kc =31,2 –22,1     117      1196.012     05 LSB       88.8 (1.01)     177        10.3          g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.22",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "para-H2 S v=0      JKa ,Kc =31,3 –20,2     103      1002.779     09 USB       33.1 (1.05)      97         4.22         g-fitted       tent. detec."
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "11.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "JKa ,Kc =52,4 –51,3     303      1862.436     01 LSB       90.9 (0.97)     590        11.8          g-fitted"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "165",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source)",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.3.2",
+       "quote": "Assuming an ortho-to-para abundance ratio of 3:1,\nwe derive a rotational temperature of 165 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.3.2",
+     "quote": "We detected three lines of H2 S: the JKa ,Kc =31,2 –22,1 of orthoH2 S, and the 31,3 –20,2 and 52,4 –51,3 of para-H2S."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "10.3",
+       "tokens": [
+        "10.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.22",
+       "tokens": [
+        "4.22"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11.8",
+       "tokens": [
+        "11.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "165",
+       "tokens": [
+        "165"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "OH",
+    "status": "detected",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2 (1834.747 GHz)"
+    ],
+    "region": "central component plus HEVWs; co-located with H2O",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "85.5",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "OH 2 Π1/2 v=0       J=3/2–1/2               270      1834.747     16 LSB       55.5 (0.98)   1768         85.5        [–40;+90]"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.2",
+     "quote": "We detected the 2 Π1/2 J=3/2–1/2 transition of OH at\n1834.747 GHz"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "85.5",
+       "tokens": [
+        "85.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=14-13",
+     "v=0 J=16-15"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "15.5",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "SiO v=0   J=14–13                 219       607.608     13 LSB        5.4 (0.99)     370        15.5        [–40;+105]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "15.1",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "J=16–15                 283       694.294     17 USB       13.4 (1.08)     384        15.1        [–35;+85]"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "28–32",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1",
+      "method": "three-component Gaussian fit",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.4",
+       "quote": "gives FWHMs of\n28–32 km s−1 for the central component"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "we detected the only two lines\nfrom the ground-vibrational state, v=0, that we observed, the\nJ=14–13 and 16–15 transitions"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "15.5",
+       "tokens": [
+        "15.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15.1",
+       "tokens": [
+        "15.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "28–32",
+       "tokens": [
+        "28",
+        "32"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=1 J=13-12",
+     "v=1 J=15-14",
+     "v=1 J=23-22",
+     "v=1 J=27-26",
+     "v=1 J=40-39 (tent.)"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "2.13",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "v=1    J=13–12                1957       560.325     14 LSB        6.6 (1.08)      76         2.13       [–15;+67]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "5.12",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "J=23–22                2340       990.355     09 LSB       33.1 (1.06)     178         5.12         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.98",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "J=40–39                3462      1717.236     04 USB       64.5 (1.05)     160         4.98         g-fitted       tent. detec."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational excitation, v=0 vs v=1",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.4",
+       "quote": "we infer vibrational excitation temperatures of 1500 K between\nthe v=0 and v=1 rotational ladders of 28 SiO"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "300-550",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source), v=1 ladder",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.4",
+       "quote": "comparison of v=1 rotational transitions of 28 SiO, for which we\nobtain values between 300 and 550 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "We also detected all\nthe observed lines from the first and second vibrationally excited states, five v=1 transitions"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "2.13",
+       "tokens": [
+        "2.13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.12",
+       "tokens": [
+        "5.12"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.98",
+       "tokens": [
+        "4.98"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "300-550",
+       "tokens": [
+        "300",
+        "550"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=2 J=26-25",
+     "v=2 J=27-26 (possible maser)",
+     "v=2 J=28-27 (tent.)"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.43",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "v=2    J=26–25                4282      1111.235     07 USB       22.0 (1.08)     140         3.43         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "25.3",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "possible maser",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "J=27–26                4297      1153.804     06 LSB       59.5 (1.04)     925        25.3          g-fitted         maser ?"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.50",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "J=28–27                4355      1196.353     05 LSB       88.8 (1.01)      50         2.50         g-fitted       tent. detec."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational excitation, v=1 vs v=2",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.4",
+       "quote": "and of 2500 K between the v=1 and v=2 states"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "v=2 transitions J=26–25, 27–26, and 28–27, at about 4300 K\nabove the ground level, the detection of the latter one is tentative."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "3.43",
+       "tokens": [
+        "3.43"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "25.3",
+       "tokens": [
+        "25.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.50",
+       "tokens": [
+        "2.50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2500",
+       "tokens": [
+        "2500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=13-12",
+     "v=0 J=26-25"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "5.73",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "SiO v=0   J=13–12                 187       557.179     14 LSB        6.6 (1.08)     138         5.73       [–15;+75]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "7.07",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "J=26–25                 722      1112.798     07 USB       22.0 (1.08)     203         7.07         g-fitted"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "We detected all the observed rotational lines of 29 SiO and\n30\nSiO from the ground v=0 vibrational state."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "5.73",
+       "tokens": [
+        "5.73"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.07",
+       "tokens": [
+        "7.07"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=1 J=16-15"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.97",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "v=1    J=16–15                2036       680.865     17 LSB       13.4 (1.10)      35         0.97         g-fitted"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "We only detected one\nvibrationally excited line from these two rare isotopic substitutions: the v=1 J=16–15 of 29 SiO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "0.97",
+       "tokens": [
+        "0.97"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=26-25",
+     "v=0 J=42-41 (tent.)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "6.47",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "SiO v=0   J=26–25                 713      1099.708     07 LSB       22.0 (1.09)     231         6.47       [–20;+70]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.68",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "J=42–41                1832      1771.251     19 USB       77.8 (1.02)     153         3.68         g-fitted       tent. detec."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "We detected all the observed rotational lines of 29 SiO and\n30\nSiO from the ground v=0 vibrational state."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "6.47",
+       "tokens": [
+        "6.47"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.68",
+       "tokens": [
+        "3.68"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "30SiO",
+    "status": "not_detected",
+    "transitions": [
+     "v=1 J=41-40"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "We also observed, but failed to detect, the\nv=1 J=41–40 transition of 30 SiO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "v=0 JN=13-12 triplet",
+     "v=0 JN=15-14",
+     "v=0 JN=23-22 triplet"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.08",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "JN =1314 –1213       193       560.178     14 LSB         6.6 (1.08)    82        3.08        [–13;+75]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.15",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "JN =1516 –1415       253       645.875     12 LSB         7.8 (0.93)    82        3.15         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "5.21",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "JN =2324 –2223       575       988.616     09 LSB        33.1 (1.06)   156        5.21         g-fitted"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "200–250",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source), central component",
+      "evidence": {
+       "page": 17,
+       "location": "Appendix A.1",
+       "quote": "We derive a\nrotation temperature of about 200–250 K"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "35",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of central component",
+      "evidence": {
+       "page": 18,
+       "location": "Appendix A.1",
+       "quote": "ranging from 35 km s−1 for\nthe v=0 J=13–12 lines"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Appendix A.1",
+     "quote": "We detected three rotational JN –(J−1)(N−1) triplets (N=J, J–1\nand J+1) of SO, the J=13–12, 15–14 (only one component), and\n23–22"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "3.08",
+       "tokens": [
+        "3.08"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.15",
+       "tokens": [
+        "3.15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.21",
+       "tokens": [
+        "5.21"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200–250",
+       "tokens": [
+        "200",
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "35",
+       "tokens": [
+        "35"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "v=1 JN=23-22",
+     "v=1 JN=26-25 triplet",
+     "v=1 JN=27-26 triplet"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.26",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "v=1    JN =2324 –2223      2169       980.715     10 USB        19.8 (1.07)    58        1.26         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.09",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "JN =2627 –2526      2169      1108.012     08 USB        23.1 (1.08)    60        1.09         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.08",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "JN =2727 –2626      2386      1150.325     06 LSB        59.5 (1.04)    65        1.08         g-fitted"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational excitation, v=0 vs v=1",
+      "evidence": {
+       "page": 18,
+       "location": "Appendix A.1",
+       "quote": "citation temperatures of about 2000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Appendix A.1",
+     "quote": "we detected\nsome SO lines from the first vibrationally excited state v=1"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "1.26",
+       "tokens": [
+        "1.26"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.09",
+       "tokens": [
+        "1.09"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.08",
+       "tokens": [
+        "1.08"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2000",
+       "tokens": [
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "tentative",
+    "transitions": [
+     "v=0, 33 lines, e.g. 106,4-95,5",
+     "v=0 165,11-154,12"
+    ],
+    "region": "unresolved",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.50",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 19,
+       "location": "Table A.2",
+       "quote": "SO2 v=0      JKa ,Kc =106,4 – 95,5       139      753.060     11 LSB        13.6 (1.00)      34           1.50"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.26",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 19,
+       "location": "Table A.2",
+       "quote": "JKa ,Kc =167,9 –156,10      245      969.224     10 LSB        19.8 (1.08)      30           1.26"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "250–300",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "consistency check, optically thin",
+      "evidence": {
+       "page": 19,
+       "location": "Appendix A.2",
+       "quote": "ible with an unresolved, optically thin emission with a rotational excitation of about 250–300 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Appendix A.2",
+     "quote": "We tentatively detected 33 SO2 lines in our spectra"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": [
+      {
+       "value": "1.50",
+       "tokens": [
+        "1.50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.26",
+       "tokens": [
+        "1.26"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "250–300",
+       "tokens": [
+        "250",
+        "300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "tentative",
+    "transitions": [
+     "v2=1 65,1-62,4",
+     "possible maser"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.77",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 19,
+       "location": "Table A.2",
+       "quote": "v2 =1    JKa ,Kc = 65,1 – 62,4       843     1096.851     08 LSB        23.1 (1.10)      93           1.77     maser ?"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "14",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "single Gaussian fit",
+      "evidence": {
+       "page": 20,
+       "location": "Appendix A.2",
+       "quote": "The FWHM of the line is 14 km s−1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Appendix A.2",
+     "quote": "Nevertheless, the identification of the line\nis tentative"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "1.77",
+       "tokens": [
+        "1.77"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14",
+       "tokens": [
+        "14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 20
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "PO",
+    "status": "detected",
+    "transitions": [
+     "2Π3/2 J=35/2-33/2",
+     "2Π3/2 J=45/2-43/2",
+     "2Π3/2 J=51/2-49/2",
+     "2Π1/2 J=31/2-29/2"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.04",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "PO 2 Π3/2 v=0     J=35/2–33/2 l=e       338      763.121     11 USB        13.5 (0.98)     36       1.04         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.06",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "J=45/2–43/2 l=e       553      980.644     10 USB        19.8 (1.07)     78       1.06         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.38",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "Π3/2 v=0   J=51/2–49/2 l=e       707     1110.970     08 USB        23.1 (1.08)     71       2.38         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.62",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "Π1/2 v=0   J=31/2–29/2           589      680.730     17 LSB        13.4 (1.10)     15       0.62         g-fitted"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "400",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source)",
+      "evidence": {
+       "page": 20,
+       "location": "Appendix A.3",
+       "quote": "The rotational diagram suggests an excitation temperature of 400 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Appendix A.3",
+     "quote": "We clearly detected the 2 Π3/2 J=35/2–33/2, 45/2–43/2, and\n51/2–49/2 pairs"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "1.04",
+       "tokens": [
+        "1.04"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.06",
+       "tokens": [
+        "1.06"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.38",
+       "tokens": [
+        "2.38"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.62",
+       "tokens": [
+        "0.62"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "400",
+       "tokens": [
+        "400"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 20
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "AlO",
+    "status": "detected",
+    "transitions": [
+     "N=20-19",
+     "N=29-28 (tent.)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "2.63",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "AlO v=0    N=20–19               386      764.603     11 USB        13.5 (0.98)     73       2.63         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.00",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "N=29–28               798     1106.980     08 USB        23.1 (1.08)     84       1.00         g-fitted      tent. detec."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "160",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source) (very uncertain)",
+      "evidence": {
+       "page": 20,
+       "location": "Appendix A.3",
+       "quote": "we derive a value of 160 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Appendix A.3",
+     "quote": "We also detected two lines of AlO: the N=20–19 and 29–28\ntransitions"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "2.63",
+       "tokens": [
+        "2.63"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.00",
+       "tokens": [
+        "1.00"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "160",
+       "tokens": [
+        "160"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 20
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=61-60"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "2.59",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "SiS v=0    J=61–60             1168      1102.029     07 LSB        22.0 (1.09)    106       2.59         g-fitted"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Appendix A.4",
+     "quote": "We detected only one v=0 rotational line of SiS, the J=61–60 at\n1102.029 GHz."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": [
+      {
+       "value": "2.59",
+       "tokens": [
+        "2.59"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiS",
+    "status": "tentative",
+    "transitions": [
+     "v=1 J=61-60",
+     "v=1 J=62-61"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.19",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "J=61–60             2707      1096.635     08 LSB        23.1 (1.10)     44       1.19         g-fitted      tent. assig."
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.61",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "J=62–61             2760      1114.431     07 USB        22.0 (1.08)     63       1.61         g-fitted      tent. assig."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Appendix A.4",
+     "quote": "but we tentatively detected two lines from the\nv=1 levels: the J=61–60 at 1096.635 GHz, and the J=62–61 at\n1114.431 GHz"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": [
+      {
+       "value": "1.19",
+       "tokens": [
+        "1.19"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.61",
+       "tokens": [
+        "1.61"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=7-6",
+     "v=0 J=13-12",
+     "v=0 J=20-19 (tent.)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "12.1",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "HCN v=0        J= 7– 6              119       620.304     13 USB         5.4 (0.97)    261      12.1          g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "8.11",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "J=13–12              386      1151.452     06 LSB        59.5 (1.04)    266       8.11         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.85",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "J=20–19              893      1769.877     19 USB        77.8 (1.02)    145       2.85         g-fitted      tent. detec."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "90-250",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source)",
+      "evidence": {
+       "page": 21,
+       "location": "Appendix A.5",
+       "quote": "The rotational diagram for HCN shows excitation temperatures between 90 and 250 K\nfor the v=0 lines"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Appendix A.5",
+     "quote": "We detected all the observed rotational transitions of HCN from\nthe ground vibrational state: the J=7–6, 13–12, and 20–19 lines"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": [
+      {
+       "value": "12.1",
+       "tokens": [
+        "12.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.11",
+       "tokens": [
+        "8.11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.85",
+       "tokens": [
+        "2.85"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "90-250",
+       "tokens": [
+        "90",
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "v2=1 J=7-6 l=1e",
+     "v2=1 J=11-10 l=1f",
+     "v2=1 J=13-12 l=1e",
+     "v2=1 J=20-19 l=1e"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.85",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "v2 =1   J= 7– 6 l=1e        1143       620.225     13 USB         5.4 (0.97)     23       0.85         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.14",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "J=13–12 l=1e        1411      1151.297     06 LSB        59.5 (1.04)    119       4.14         g-fitted"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source)",
+      "evidence": {
+       "page": 21,
+       "location": "Appendix A.5",
+       "quote": "and of about 200 K\nfor the v2 =1 lines"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "210–350",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational excitation v=0 vs v2=1",
+      "evidence": {
+       "page": 21,
+       "location": "Appendix A.5",
+       "quote": "we obtain excitation\ntemperatures of 210–350 K between the v=0 and v2 =1 ladders"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Appendix A.5",
+     "quote": "the J=7–6, 13–12, and 20–19 l=1e transitions of the v2 =1 state,\nand the v2 =1 J=11–10 l=1 f"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": [
+      {
+       "value": "0.85",
+       "tokens": [
+        "0.85"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.14",
+       "tokens": [
+        "4.14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      },
+      {
+       "value": "210–350",
+       "tokens": [
+        "210",
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "v2=2 J=11-10 l=2e"
+    ],
+    "region": "inner envelope",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.45",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "v2 =2   J=11–10 l=2e        2334       979.554     10 USB        19.8 (1.07)     31       0.45         g-fitted"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational excitation v2=1 vs v2=2 (very tentative)",
+      "evidence": {
+       "page": 21,
+       "location": "Appendix A.5",
+       "quote": "(and of 1500 K between the v2 =1 and v2 =2 ladders, but this a\nvery tentative result)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Appendix A.5",
+     "quote": "and the v2 =1 J=11–10 l=1 f and v2 =2 J=11–10 l=2e lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": [
+      {
+       "value": "0.45",
+       "tokens": [
+        "0.45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=8-7",
+     "v=0 J=14-13 (tent.)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.19",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "H13 CN v=0       J= 8– 7               147      690.552     17 USB        13.4 (1.08)     38       1.19         g-fitted"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "90",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source) (tentative)",
+      "evidence": {
+       "page": 21,
+       "location": "Appendix A.5",
+       "quote": "We derive an excitation temperature of about 90 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Appendix A.5",
+     "quote": "We detected\nthe v=0 J=8–7 and (tentatively) the J=14–13 lines"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": [
+      {
+       "value": "1.19",
+       "tokens": [
+        "1.19"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "90",
+       "tokens": [
+        "90"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "PN",
+    "status": "detected",
+    "transitions": [
+     "N=13-12",
+     "N=16-15"
+    ],
+    "region": "inner shells",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.44",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "PN v=0    N=13–12              205       610.588     13 LSB         5.4 (0.99)     22       0.44         g-fitted"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.64",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 18,
+       "location": "Table A.1",
+       "quote": "N=16–15              307       751.311     11 LSB        13.5 (1.00)     39       0.64         g-fitted"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "220",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (optically thin, small source)",
+      "evidence": {
+       "page": 23,
+       "location": "Appendix A.6",
+       "quote": "The excitation temperature derived from the rotational diagram is about\n220 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Appendix A.6",
+     "quote": "We detected the\nonly two (ground-vibrational state) rotational lines covered by\nour observations, the N=13–12 and 16–15 multiplets"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": [
+      {
+       "value": "0.44",
+       "tokens": [
+        "0.44"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.64",
+       "tokens": [
+        "0.64"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "220",
+       "tokens": [
+        "220"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 23
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "PN",
+    "status": "not_detected",
+    "transitions": [
+     "v=1 N=12-11",
+     "v=1 N=25-24"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (WBS)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Appendix A.6",
+     "quote": "Two v=1 multiplets, the N=12–11 and 25–24 at 559.7\nand 1164.4 GHz, were also observed but were not detected"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 38
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "bibcode": "2006ApJ...644.1151S",
+ "ok": true,
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode, stream-json stdin",
+  "model": "gemini-3.1-pro-high",
+  "input_mode": "full text inline, no files, tool use rejected",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "prompt_sha256": "211b8bd91d1eac7b947fcc8a0aee55fae29cbe011a59f28ce6f42d72e4ffa1ae",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "sources": {
+   "reading_order": {
+    "chars": 69028,
+    "sha256": "3162209b30b3a429c05a0007b0ed485a29569a802baf7bb255af88dcf884fceb"
+   },
+   "layout": {
+    "chars": 74403,
+    "sha256": "a22bb14cc9485359eccef5e2a9a56265b65671e38e1a0ba9570f0bccb4976c3b"
+   }
+  },
+  "source_sha256": "3162209b30b3a429c05a0007b0ed485a29569a802baf7bb255af88dcf884fceb",
+  "started": "2026-09-29T19:08:49+00:00",
+  "finished": "2026-09-29T19:09:49+00:00",
+  "conversation_id": "c0d1d766-8341-4a3d-813b-f35dc29a05df",
+  "usage": {
+   "input_tokens": 48038,
+   "output_tokens": 7969,
+   "thinking_tokens": 7641,
+   "cache_read_tokens": 8168,
+   "total_tokens": 56007
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-29T19:09:49+00:00",
+    "seconds": 60.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c0d1d766-8341-4a3d-813b-f35dc29a05df",
+    "usage": {
+     "input_tokens": 48038,
+     "output_tokens": 7969,
+     "thinking_tokens": 7641,
+     "cache_read_tokens": 8168,
+     "total_tokens": 56007
+    },
+    "events": {
+     "user_input": 1,
+     "agent_response": 1,
+     "finish": 1
+    }
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJ...644.1151S\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports high-resolution mapping of the H2 v=1-0 S(1) line in the Homunculus Nebula around eta Carinae, modeling the 3D shape and expansion kinematics of the outer molecular shell.\",\"records\":[{\"evidence\":{\"location\":\"Sect. 3\",\"page\":4,\"quote\":\"Three distinct kinematic components can be seen in Figures 2 and 3: 1) A thin outer shell of H2 at\\\\n±600 km s−1\"},\"facility\":\"Phoenix spectrograph on Gemini South\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":4,\"quote\":\"Three distinct kinematic components can be seen in Figures 2 and 3: 1) A thin outer shell of H2 at\\\\n±600 km s−1\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"600\"}],\"region\":\"outer shell of the Homunculus\",\"species\":\"H2\",\"status\":\"detected\",\"transitions\":[\"v=1–0 S(1)\"]}],\"toolAction\":\"Extracting data\",\"toolSummary\":\"Data extraction\"}\n",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006ApJ...644.1151S",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports high-resolution mapping of the H2 v=1-0 S(1) line in the Homunculus Nebula around eta Carinae, modeling the 3D shape and expansion kinematics of the outer molecular shell.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Sect. 3",
+     "page": 4,
+     "quote": "Three distinct kinematic components can be seen in Figures 2 and 3: 1) A thin outer shell of H2 at\\n±600 km s−1"
+    },
+    "facility": "Phoenix spectrograph on Gemini South",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 4,
+       "quote": "Three distinct kinematic components can be seen in Figures 2 and 3: 1) A thin outer shell of H2 at\\n±600 km s−1"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "600"
+     }
+    ],
+    "region": "outer shell of the Homunculus",
+    "species": "H2",
+    "status": "detected",
+    "transitions": [
+     "v=1–0 S(1)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "600",
+       "tokens": [
+        "600"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "bibcode": "2022ApJ...935...76Z",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "a6168d7e4496499cb0add4190fa80ee528577406c592da30167b6cd79376ad16",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "1d98c09a71a7d8e1ef400e9f0ae41d7e4552567813c6131309330d7c7879a819",
+  "source_layout_sha256": "6779072aab04b3f6033a49776f22a049f165f795999c76afd26c509452f5d0ea",
+  "started": "2026-09-29T18:14:49+00:00",
+  "finished": "2026-09-29T18:17:11+00:00",
+  "conversation_id": "0b803b85-d61c-4907-b24b-b8a014743956",
+  "usage": {
+   "input_tokens": 39334,
+   "output_tokens": 19126,
+   "thinking_tokens": 17669,
+   "cache_read_tokens": 109962,
+   "total_tokens": 58460
+  },
+  "status": "SUCCESS",
+  "attempts": 1,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2022ApJ...935...76Z\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper presents high-resolution ALMA observations of CO(3-2) in the circumstellar environment of eta Carinae, detecting it in the Homunculus Nebula, a butterfly-shaped structure, and filaments, but not in the little Homunculus. A spectrum of H13CN(4-3) is also presented.\",\"records\":[{\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"These observations reveal much higher velocity (−300 to +270 km s−1 ) blue and redshifted molecular thermal\\\\nemission than previously reported, which we associate with the lobes of the Homunculus Nebula\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"These observations reveal much higher velocity (−300 to +270 km s−1 ) blue and redshifted molecular thermal\\\\nemission than previously reported\"},\"kind\":\"velocity\",\"limit\":\"range\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-300 to 270\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":7,\"quote\":\"We estimate a mass for the redshifted contour of the\\\\nHomunculus ∼ 0.001 M .\"},\"kind\":\"mass\",\"limit\":\"none\",\"method\":\"assuming that the CO(3−2) line emission is optically thin and in local thermodynamic equilibrium\",\"unit\":\"M_sun\",\"value\":\"0.001\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":7,\"quote\":\"Iν dv\\\\nis the average intensity integrated over velocity with a\\\\nvalue of 0.1 Jy km s−1 for the contour of redshifted side\\\\nof the Homunculus\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"average intensity integrated over velocity\",\"unit\":\"Jy km s-1\",\"value\":\"0.1\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 1 caption\",\"page\":3,\"quote\":\"The peak of the millimeter CO line emission is 0.2 Jy Beam−1 km s−1 .\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"Jy Beam-1 km s-1\",\"value\":\"0.2\"}],\"region\":\"Homunculus Nebula\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"CO(3-2)\"]},{\"evidence\":{\"location\":\"Sect. 3\",\"page\":7,\"quote\":\"Finally, we do not find evidence for a molecular counterpart of the little Homunculus reported in Ishibashi et\\\\nal. (2003).\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"little Homunculus\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"CO(3-2)\"]},{\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"On the other hand, closer to systemic velocities (±100 km s−1 ), the CO\\\\nmolecular gas traces an inner butterfly-shaped structure that is also revealed at NIR and MIR wavelengths as the region in which the shielded dust resides.\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":5,\"quote\":\"The radial\\\\n\\\\nvelocities associated with this structure are closer\\\\nto systemic in a range of −100 to +100 km s−1 .\"},\"kind\":\"velocity\",\"limit\":\"range\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-100 to 100\"}],\"region\":\"inner butterfly-shaped structure\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"CO(3-2)\"]},{\"evidence\":{\"location\":\"Sect. 3\",\"page\":5,\"quote\":\"Faint filaments with velocities that are blueshifted\\\\nrelative to and close to η Carinae’s systemic velocity are located in the southeast side of the star.\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"filaments\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"CO(3-2)\"]},{\"evidence\":{\"location\":\"Fig. 6 caption\",\"page\":11,\"quote\":\"Figure 6. ALMA/APEX 12 CO(3−2) and H13 CN(4−3) spectra from η Carinae. The APEX spectra was obtained from Loinard\\\\net al. (2012). The H13 CN(4−3) line emission will be discussed in a future study.\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"\",\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[\"H13 CN(4-3)\"]}],\"toolAction\":\"Finishing data extraction\",\"toolSummary\":\"Submit extracted data\"}\n",
+ "extraction": {
+  "bibcode": "2022ApJ...935...76Z",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper presents high-resolution ALMA observations of CO(3-2) in the circumstellar environment of eta Carinae, detecting it in the Homunculus Nebula, a butterfly-shaped structure, and filaments, but not in the little Homunculus. A spectrum of H13CN(4-3) is also presented.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Abstract",
+     "page": 1,
+     "quote": "These observations reveal much higher velocity (−300 to +270 km s−1 ) blue and redshifted molecular thermal\\nemission than previously reported, which we associate with the lobes of the Homunculus Nebula"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Abstract",
+       "page": 1,
+       "quote": "These observations reveal much higher velocity (−300 to +270 km s−1 ) blue and redshifted molecular thermal\\nemission than previously reported"
+      },
+      "kind": "velocity",
+      "limit": "range",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-300 to 270"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 7,
+       "quote": "We estimate a mass for the redshifted contour of the\\nHomunculus ∼ 0.001 M ."
+      },
+      "kind": "mass",
+      "limit": "none",
+      "method": "assuming that the CO(3−2) line emission is optically thin and in local thermodynamic equilibrium",
+      "unit": "M_sun",
+      "value": "0.001"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 7,
+       "quote": "Iν dv\\nis the average intensity integrated over velocity with a\\nvalue of 0.1 Jy km s−1 for the contour of redshifted side\\nof the Homunculus"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "average intensity integrated over velocity",
+      "unit": "Jy km s-1",
+      "value": "0.1"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 1 caption",
+       "page": 3,
+       "quote": "The peak of the millimeter CO line emission is 0.2 Jy Beam−1 km s−1 ."
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "Jy Beam-1 km s-1",
+      "value": "0.2"
+     }
+    ],
+    "region": "Homunculus Nebula",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "CO(3-2)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "-300 to 270",
+       "tokens": [
+        "300",
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.001",
+       "tokens": [
+        "0.001"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.1",
+       "tokens": [
+        "0.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.2",
+       "tokens": [
+        "0.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3",
+     "page": 7,
+     "quote": "Finally, we do not find evidence for a molecular counterpart of the little Homunculus reported in Ishibashi et\\nal. (2003)."
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "little Homunculus",
+    "species": "CO",
+    "status": "not_detected",
+    "transitions": [
+     "CO(3-2)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "evidence": {
+     "location": "Abstract",
+     "page": 1,
+     "quote": "On the other hand, closer to systemic velocities (±100 km s−1 ), the CO\\nmolecular gas traces an inner butterfly-shaped structure that is also revealed at NIR and MIR wavelengths as the region in which the shielded dust resides."
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 5,
+       "quote": "The radial\\n\\nvelocities associated with this structure are closer\\nto systemic in a range of −100 to +100 km s−1 ."
+      },
+      "kind": "velocity",
+      "limit": "range",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-100 to 100"
+     }
+    ],
+    "region": "inner butterfly-shaped structure",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "CO(3-2)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "-100 to 100",
+       "tokens": [
+        "100",
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3",
+     "page": 5,
+     "quote": "Faint filaments with velocities that are blueshifted\\nrelative to and close to η Carinae’s systemic velocity are located in the southeast side of the star."
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "filaments",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "CO(3-2)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "evidence": {
+     "location": "Fig. 6 caption",
+     "page": 11,
+     "quote": "Figure 6. ALMA/APEX 12 CO(3−2) and H13 CN(4−3) spectra from η Carinae. The APEX spectra was obtained from Loinard\\net al. (2012). The H13 CN(4−3) line emission will be discussed in a future study."
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "H13 CN(4-3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   }
+  ],
+  "toolAction": "Finishing data extraction",
+  "toolSummary": "Submit extracted data"
+ },
+ "audit_summary": {
+  "exact": 5
+ }
+}

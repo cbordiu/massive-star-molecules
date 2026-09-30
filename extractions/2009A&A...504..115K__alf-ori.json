@@ -1,0 +1,100 @@
+{
+ "bibcode": "2009A&A...504..115K",
+ "star": "alf-ori",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "35851a73ab6c8b5d58372b249c5aa832e22517d9f05c7f28ff85b75ec467f822",
+  "source_layout_sha256": "105538dbdf64b243a1fa0960544db2d3b19fe4fe658b581975b36e0c5667496d",
+  "finished": "2026-09-29T20:34:07+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2009A&A...504..115K",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "VLT/NACO adaptive-optics narrow-band imaging (1.04-2.17 µm) of Betelgeuse revealing an asymmetric envelope with a southwestern plume to ~6 R*. A 1.09 µm absorption feature against the photosphere is matched by a single CN slab (2500 K, 6e18 cm-2), but the same model fails for the plume emission and the K-band CN signature is not seen, so the identification is tentative; the paper also notes photospheric CN is the consensus, so the location of the absorbing CN is ambiguous.",
+  "records": [
+   {
+    "species": "CN",
+    "status": "tentative",
+    "transitions": [
+     "1.09 µm bandhead"
+    ],
+    "region": "slab absorbing in front of the photosphere and possibly the southwestern plume (emission, up to ~6 R*); photospheric vs circumstellar location ambiguous",
+    "facility": "VLT/NACO (narrow-band AO imaging)",
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 5",
+     "quote": "This points at the presence of a\nmolecular layer, possibly CN, although the formal identification\nof the spectral signature of this molecule in the K band is not\nestablished."
+    },
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2 500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "single-slab CN model fit to the 1.09 µm absorption",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.1",
+       "quote": "CN provides an\nexcellent match to the bandhead, and by a careful choice of\ntemperature (2 500 K) and column density (6×1018 cm−2 )"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "single-slab CN model fit to the 1.09 µm absorption",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.1",
+       "quote": "CN provides an\nexcellent match to the bandhead, and by a careful choice of\ntemperature (2 500 K) and column density (6×1018 cm−2 )"
+      }
+     }
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "2 500",
+       "tokens": [
+        "2",
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6e18",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

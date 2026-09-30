@@ -1,0 +1,497 @@
+{
+ "bibcode": "2015A&A...580A..36D",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "0550de8b382ab58ed9b2d904f16a55135fce2f4846f456e4c3e9c6c8d632a6af",
+  "source_layout_sha256": "d8b54fa234b85bb7564bd9e940683b2f1f8105768fdeed326a3e4eab99aeb1e9",
+  "finished": "2026-09-29T20:34:07+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2015A&A...580A..36D",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "ALMA Band 7 science-verification data of VY CMa: 15 TiO2 transitions detected and spatially resolved; rotational-diagram column density, rotational temperature and abundance derived. The 311.46 GHz line is considered tentative (kept inside the TiO2 record); no TiO2 at 660 GHz and no Ti isotopologues detected. Other species labelled as blends in Fig. 1 (SO2, NaCl v=1, SiS v=1, Si17O, SO18O, H2CO) are not analysed and not extracted.",
+  "records": [
+   {
+    "species": "TiO2",
+    "status": "detected",
+    "transitions": [
+     "22(1, 21) − 21(2, 20)",
+     "23(1, 23) − 22(0, 22)",
+     "40(8, 32) − 39(9, 31)",
+     "7(5, 3) − 6(4, 2)",
+     "10(4, 6) − 9(3, 7)",
+     "30(3, 27) − 30(2, 28)",
+     "11(4, 8) − 10(3, 7)",
+     "28(2, 26) − 28(1, 27)",
+     "35(8, 28) − 35(7, 29)",
+     "33(8, 26) − 33(7, 27)",
+     "23(2, 22) − 22(1, 21)",
+     "37(8, 30) − 37(7, 31)",
+     "26(1, 25) − 26(0, 26)",
+     "26(4, 22) − 25(5, 21)",
+     "28(8, 20) − 28(7, 21)"
+    ],
+    "region": "spatially resolved, clumpy anisotropic outflow within ~0.9\" of the star: accelerating bipolar-like E-W structure (blue component breaking up around dust clump C) and a south-west tail out to ~1\"",
+    "facility": "ALMA Band 7 (Science Verification)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "9.57",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star; line only partially covered",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (22(1, 21) − 21(2, 20))",
+       "quote": "22(1, 21) − 21(2, 20)                 310554.735                   180.5      −15.2    51.3                  1.0           16    0.22                 9.57"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "15.28",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (23(1, 23) − 22(0, 22))",
+       "quote": "23(1, 23) − 22(0, 22)                 310782.713                   182.4      −43.9 102.3                    1.0           16    0.27               15.28"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.31",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star; line only partially covered, tentative (311.46 GHz)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (40(8, 32) − 39(9, 31))",
+       "quote": "40(8, 32) − 39(9, 31)                 311462.082                   675.9       19.4    66.7                  1.9           10    0.10                 2.31"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "20.32",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (7(5, 3) − 6(4, 2))",
+       "quote": "7(5, 3) − 6(4, 2)                   312248.341                    47.9      −43.7 80.96                    1.9           16    0.29               20.32"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "9.43",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (10(4, 6) − 9(3, 7))",
+       "quote": "10(4, 6) − 9(3, 7)                  312732.066                    57.7      −19.4 105.1                    1.9           16    0.15                 9.43"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "12.98",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (30(3, 27) − 30(2, 28))",
+       "quote": "30(3, 27) − 30(2, 28)                 312816.809                   354.4      −68.2    60.0                  1.9           16    0.16               12.98"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "7.24",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (11(4, 8) − 10(3, 7))",
+       "quote": "11(4, 8) − 10(3, 7)                  321401.936                    65.7      −33.9    50.5                  0.9           24    0.19                 7.24"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.76",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (28(2, 26) − 28(1, 27))",
+       "quote": "28(2, 26) − 28(1, 27)                 321501.043                   298.8      −35.0    51.2                  0.9           24    0.13                 4.76"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "7.03",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (35(8, 28) − 35(7, 29))",
+       "quote": "35(8, 28) − 35(7, 29)                 322333.594                   532.4      −36.4 108.1                    1.0           19    0.15                 7.03"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.18",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (33(8, 26) − 33(7, 27))",
+       "quote": "33(8, 26) − 33(7, 27)                 322612.696                   481.4       −0.1    63.9                  1.0           18    0.16                 4.18"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "9.64",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (23(2, 22) − 22(1, 21))",
+       "quote": "23(2, 22) − 22(1, 21)                 324492.930                   196.1      −47.9    79.4                  1.9           29    0.21                 9.64"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.92",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (37(8, 30) − 37(7, 31))",
+       "quote": "37(8, 30) − 37(7, 31)                 324965.693                   586.5        3.6    59.8                  1.9           30    0.15                 4.92"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.85",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (26(1, 25) − 26(0, 26))",
+       "quote": "26(1, 25) − 26(0, 26)                 325322.035                   246.5      −25.2    81.8                  7.6           21    0.11                 1.85"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.75",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (26(4, 22) − 25(5, 21))",
+       "quote": "26(4, 22) − 25(5, 21)                 325500.415                   281.5       −7.7    55.7                  3.8           28    0.13                 2.75"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.89",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "integrated flux in 1\" diameter aperture centred on the star",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2 (28(8, 20) − 28(7, 21))",
+       "quote": "28(8, 20) − 28(7, 21)                 325600.792                   367.0       −0.4    90.2                  3.8           28    0.18                 3.89"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5.65e15",
+      "error": "1.33e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (source-averaged, sizes from Table 2); blended/partial lines excluded",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2",
+       "quote": "We derive a\nsource-averaged column density Ncol = 5.65 ± 1.33 × 1015 cm−2\nand a rotational temperature T rot = 198.0 ± 28.5 K"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "198.0",
+      "error": "28.5",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram; may reflect radiative excitation rather than kinetic temperature",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2",
+       "quote": "We derive a\nsource-averaged column density Ncol = 5.65 ± 1.33 × 1015 cm−2\nand a rotational temperature T rot = 198.0 ± 28.5 K"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.8e-8",
+      "error": "0.9e-8",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "from rotational-diagram column density with mass-loss rate 2e-4 Msun/yr, 20 km/s, 0.9\" extent at 1.2 kpc",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2",
+       "quote": "find an abundance TiO2 /H2 ≈ 3.8 ± 0.9 × 10−8 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We detect 15 transitions of TiO2 , and spatially resolve the emission for the first time."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "9.57",
+       "tokens": [
+        "9.57"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15.28",
+       "tokens": [
+        "15.28"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.31",
+       "tokens": [
+        "2.31"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20.32",
+       "tokens": [
+        "20.32"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.43",
+       "tokens": [
+        "9.43"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "12.98",
+       "tokens": [
+        "12.98"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.24",
+       "tokens": [
+        "7.24"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.76",
+       "tokens": [
+        "4.76"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.03",
+       "tokens": [
+        "7.03"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.18",
+       "tokens": [
+        "4.18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.64",
+       "tokens": [
+        "9.64"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.92",
+       "tokens": [
+        "4.92"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.85",
+       "tokens": [
+        "1.85"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.75",
+       "tokens": [
+        "2.75"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.89",
+       "tokens": [
+        "3.89"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.65e15",
+       "tokens": [
+        "5.65"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "198.0",
+       "tokens": [
+        "198.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.8e-8",
+       "tokens": [
+        "3.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

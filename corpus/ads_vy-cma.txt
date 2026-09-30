@@ -1,0 +1,96 @@
+# found 95
+2006PNAS..10312274Z 251 | Interstellar Chemistry Special Feature: The chemistry in circumstellar envelopes of evolved stars: Follow
+2009AJ....137.3558S 180 | Red Supergiants as Potential Type IIn Supernova Progenitors: Spatially Resolved 4.6 μm CO Emission Around
+2006A&A...456..549D 150 | Probing the mass-loss history of AGB and red supergiant stars from CO rotational line profiles. I. Theore
+2007ApJ...666L..29T 149 | Identification of Phosphorus Monoxide (X<SUP>2</SUP>Π<SUB>r</SUB>) in VY Canis Majoris: Detection of the 
+2007Natur.447.1094Z 119 | Chemical complexity in the winds of the oxygen-rich supergiant star VY Canis Majoris
+2009ApJ...694L..59T 102 | Millimeter Detection of AlO (X <SUP>2</SUP>Σ<SUP>+</SUP>): Metal Oxide Chemistry in the Envelope of VY Ca
+2008ApJ...684..618M 101 | Constraining Phosphorus Chemistry in Carbon- and Oxygen-Rich Circumstellar Envelopes: Observations of PN,
+2010ApJS..190..348T 95 | The Arizona Radio Observatory 1 mm Spectral Survey of IRC +10216 and VY Canis Majoris (215-285 GHz)
+2010ApJ...712L..93T 92 | Exotic Metal Molecules in Oxygen-rich Envelopes: Detection of AlOH (X<SUP>1</SUP>Σ<SUP>+</SUP>) in VY Can
+2008PASJ...60.1007C 85 | Distance to VY Canis Majoris with VERA
+2009ApJ...690..837M 84 | Circumstellar <SUP>12</SUP>C/<SUP>13</SUP>C Isotope Ratios from Millimeter Observations of CN and CO: Mix
+2012ApJ...744...23Z 79 | Distance and Kinematics of the Red Hypergiant VY CMa: Very Long Baseline Array and Very Large Array Astro
+2013A&A...558A.132D 78 | PO and PN in the wind of the oxygen-rich AGB star IK Tauri
+2013A&A...551A.113K 75 | Pure rotational spectra of TiO and TiO<SUB>2</SUB> in VY Canis Majoris
+2012A&A...540L..12W 75 | Fundamental properties and atmospheric structure of the red supergiant VY Canis Majoris based on VLTI/AMB
+2014A&A...572L...9R 62 | ALMA sub-mm maser and dust distribution of VY Canis Majoris
+2013ApJS..209...38K 61 | An Interferometric Spectral Line and Imaging Survey of VY Canis Majoris in the 345 GHz Band
+2018ApJ...856..169Z 59 | New Circumstellar Sources of PO and PN: The Increasing Role of Phosphorus Chemistry in Oxygen-rich Stars
+2010ApJ...720L.102T 59 | Comparative Spectra of Oxygen-rich Versus Carbon-rich Circumstellar Shells: VY Canis Majoris and IRC +102
+2015A&A...573L...1O 55 | ALMA observations of anisotropic dust mass loss in the inner circumstellar environment of the red supergi
+2008ApJ...680L.121T 53 | A Search for Phosphine in Circumstellar Envelopes: PH<SUB>3</SUB> in IRC +10216 and CRL 2688?
+2009ApJ...695.1604Z 52 | Carbon Chemistry in the Envelope of VY Canis Majoris: Implications for Oxygen-Rich Evolved Stars
+2007ApJ...668L.131M 46 | Oxygen-rich Mass Loss with a Pinch of Salt: NaCl in the Circumstellar Gas of IK Tauri and VY Canis Majori
+2017A&A...603A..92V 43 | Magnetically aligned dust and SiO maser polarisation in the envelope of the red supergiant VY Canis Major
+2021AJ....161...98H 41 | The Mass-loss History of the Red Hypergiant VY CMa
+2007ApJ...656.1109M 40 | The Molecular Envelope around the Red Supergiant VY CMa
+2006A&A...454L.107M 37 | Submillimeter vibrationally excited water emission from the peculiar red supergiant VY Canis Majoris
+2013A&A...549A...6K 36 | Aluminium oxide in the optical spectrum of VY Canis Majoris
+2015A&A...580A..36D 35 | ALMA observations of TiO<SUB>2</SUB> around VY Canis Majoris
+2016A&A...592A..76D 34 | ALMA-resolved salt emission traces the chemical footprint and inner wind morphology of VY Canis Majoris
+2010A&A...518L.145R 34 | PACS and SPIRE spectroscopy of the red supergiant VY CMa
+2008A&A...477..185M 33 | A multi-transition submillimeter water maser study of evolved stars. Detection of a new line near 475 GHz
+2010A&A...521L...7M 31 | Herschel/HIFI deepens the circumstellar NH<SUB>3</SUB> enigma
+2017A&A...598A..53D 30 | Search for aluminium monoxide in the winds of oxygen-rich AGB stars
+2009ApJ...707.1723T 30 | The Balloon-borne Large Aperture Submillimeter Telescope (BLAST) 2006: Calibration and Flight Performance
+2019A&A...627A.114K 27 | Massive dust clumps in the envelope of the red supergiant VY Canis Majoris
+2019ApJ...874L..26H 26 | The Unexpected Spectrum of the Innermost Ejecta of the Red Hypergiant VY CMa
+2014MNRAS.437..532M 25 | Herschel SPIRE and PACS observations of the red supergiant VY CMa: analysis of the molecular line spectra
+2020ApJS..247...23A 25 | ALMA High-frequency Long Baseline Campaign in 2017: Band-to-band Phase Referencing in Submillimeter Waves
+2013ApJ...778...22A 24 | Sulfur Chemistry in the Envelope of VY Canis Majoris: Detailed Analysis of SO and SO<SUB>2</SUB> Emission
+2013A&A...559A..93A 23 | HIFISTARS Herschel/HIFI observations of VY Canis Majoris. Molecular-line inventory of the envelope around
+2020ApJ...904..110D 21 | Rotational Spectra of Vibrationally Excited AlO and TiO in Oxygen-rich Stars
+2018A&A...612A..48W 19 | Circumstellar ammonia in oxygen-rich evolved stars
+2013A&A...559L...8P 18 | Silicon isotopic abundance toward evolved stars and its application for presolar grains
+2014A&A...561A..47O 17 | High spectral resolution spectroscopy of the SiO fundamental lines in red giants and red supergiants with
+2023ApJ...954L...1S 17 | ALMA Reveals Hidden Morphologies in the Molecular Envelope of VY Canis Majoris
+2016MNRAS.462.2995M 16 | The mass-loss rates of red supergiants at low metallicity: detection of rotational CO emission from two r
+2006ApJS..165..360K 16 | Time Monitoring Observations of SiO J = 2-1 and J = 3-2 Maser Emission toward Late-Type Stars
+2012ApJ...746...42F 16 | Arcsecond Resolution Mapping of Sulfur Dioxide Emission in the Circumstellar Envelope of VY Canis Majoris
+2024AJ....167...94H 15 | The Hidden Clumps in VY CMa Uncovered by the Atacama Large Millimeter/submillimeter Array
+2017ApJ...843...94N 15 | SOFIA/GREAT Discovery of Terahertz Water Masers
+2018A&A...609A..25B 15 | Vibrationally excited water emission at 658 GHz from evolved stars
+2013MNRAS.436.1708R 15 | Simultaneous VLBA polarimetric observations of the v = {1,2} J = 1-0 and v =1, J = 2-1 SiO maser emission
+2010A&A...521L..51H 14 | Polarisation observations of VY Canis Majoris H<SUB>2</SUB>O 5<SUB>32</SUB>-4<SUB>41</SUB> 620.701 GHz ma
+2010A&A...510A..80P 14 | The ISO Long Wavelength Spectrometer line spectrum of VY Canis Majoris and other oxygen-rich evolved star
+2017Ap&SS.362..168K 13 | Suggestion for the detection of TiO<SUB>2</SUB> in interstellar medium
+2019AJ....157...57G 13 | Thermal Emission in the Southwest Clump of VY CMa
+2022AJ....164..230S 13 | The Arizona Radio Observatory 1 mm Spectral Survey of the Hypergiant Star NML Cygni (215-285 GHz)
+2017A&A...603A..77H 12 | Simultaneous 183 GHz H<SUB>2</SUB>O maser and SiO observations towards evolved stars using APEX SEPIA Ban
+2016MNRAS.461.2309R 12 | Simultaneous VLBA polarimetric observations of the v = {1,2} J = 1-0 and v = 1, J = 2-1 SiO maser emissio
+2021ApJ...920L..38S 10 | Molecules and Outflows in NML Cygni: New Insights from a 1 mm Spectral Line Survey
+2017PASJ...69L..10S 10 | Strong magnetic field generated by the extreme oxygen-rich red supergiant VY Canis Majoris
+2015ApJ...800....4M 10 | Constraints on the Surface Magnetic Fields and Age of a Cool Hypergiant: XMM-Newton X-Ray Observations of
+2023A&A...669A..56Q 9 | History of two mass loss processes in VY CMa. Fast outflows carving older ejecta
+2022MNRAS.510..383A 9 | Multiple components in the molecular outflow of the red supergiant NML Cyg
+2020ApJ...903...71E 8 | High-level Ab Initio Studies of the Spectroscopic Properties of Triatomic [Al, S, O]<SUP>x</SUP> (x = 0, 
+2007PhDT........28S 6 | Investigating the circumstellar environments of the cool hypergiants
+2021ApJ...907...42N 6 | Terahertz Water Masers. II. Further SOFIA/GREAT Detections Toward Circumstellar Outflows, and a Multitran
+2020ApJ...901...22S 6 | A Search for Light Hydrides in the Envelopes of Evolved Stars
+2024ApJ...971L..43R 5 | PO and PN in the Envelope of VY Canis Majoris: Elucidating the Chemistry and Origin of Phosphorus
+2022AJ....164..219D 5 | High-resolution Linear Spectropolarimetry of Red Supergiant VY CMa: Identification of Atomic and Molecula
+2018PhDT.........7W 5 | The Physics and Chemistry of Oxygen-Rich Circumstellar Envelopes as Traced by Simple Molecules
+2025AJ....169..230H 4 | The Infrared-bright SW Knots in the Complex Ejecta of VY CMa
+2015PASJ...67...35A 4 | The Very precise Echelle SpectroPolarimeter on the Araki telescope (VESPolA)
+2018MolAs..13....6Z 4 | Ro-vibrational analysis of SiO in UV-irradiated environments
+2011PhDT.......115V 3 | The dusty, molecular envelopes of red supergiant stars: VY Canis Majoris as the archetypal example
+2016NewA...48....1S 2 | Very low probability of detection of TiH<SUB>2</SUB> molecule in a cosmic object
+2024ChEuJ..30E1397W 2 | Spectroscopy and Photochemistry of [Al, N, C, O, H]: Connectivity to Aluminium−Bearing Species in the Uni
+2025Galax..13...82Z 2 | Molecules and Chemistry in Red Supergiants
+2007PhDT........26M 1 | Following carbon's evolutionary path: From nucleosynthesis to the solar system
+2013PhDT.......337A 1 | Microwave and millimeter wave astrochemistry: Laboratory studies of transition metal-containing free radi
+2025PASJ...77..459S 1 | First VLBI imaging of SiO v = 0, J = 1→0 masers in VY Canis Majoris
+2017AN....338..715S 1 | Suggestion for the search for TiH<SUB>2</SUB> molecule in an interstellar molecular cloud
+2009ApJ...692..154M 1 | Evidence for Stable v = 0, j = 1 → 0 SiO Maser Emission from VY Canis Majoris
+2024RMxAA..60..373S 1 | Recent Update of Gas-Phase Chemical Reactions and Molecular Lines of TiO in Cloudy
+2024JChPh.160t4304T 0 | Exploring the photochemistry of OAlOH: Photodissociation pathways and electronic spectra
+2011PhDT.......207P 0 | Observational and experimental astrochemistry: A high resolution gas phase study of metal containing spec
+2010PhDT.........6T 0 | Millimeter wave studies of circumstellar chemistry
+2012PhDT.......318R 0 | A Comparative Polarimetric Study of the 43 GHz and 86 GHz SiO Masers Toward the Supergiant Star VY CMa
+2025FrASS..1257875Z 0 | The unique chemistry in the envelopes of massive stars
+2024ApJ...972...37T 0 | Al<SUB>2</SUB>O Photochemistry
+2015PhDT........24E 0 | Chemistry in the final stages of stellar evolution: Millimeter and submillimeter observations of supergia
+2019PhDT........84A 0 | Interstellar Molecules in Extreme and Circumstellar Environments
+2026ApJ...999..166E 0 | Spectroscopy and Photochemistry of the Astrochemical Molecules SiCP and AlCP
+2014PhDT.......308L 0 | Magnetic Fields And The Formation Of Aspherical Planetary Nebulae

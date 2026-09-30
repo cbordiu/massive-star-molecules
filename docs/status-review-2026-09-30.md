@@ -1,0 +1,225 @@
+# CSE Atlas: status review and priorities
+
+Review date: 2026-09-30. Based on `site/data/atlas.js` as built on that date
+(259 records, 1,013 quantities, 69 papers, 7 curated stars, 54 species) and on
+the pipeline code.
+
+## Summary
+
+The provenance design (a verbatim quote and page for every value, checked by a
+deterministic script) is the atlas's real strength and is ahead of existing
+compilations. The dataset behind it is thinner and less comparable than the
+site suggests. Today a researcher can trust any single value, but not yet a
+comparison between stars or the absence of a molecule.
+
+The main weaknesses, in order of impact:
+
+1. Coverage is incomplete for the flagship stars, but the site labels them "curated".
+2. The audit checks precision only. What the model misses, and which table column a value came from, go unchecked.
+3. Values are not normalised, so they cannot be compared across papers or stars.
+4. Non-detections mostly lack the sensitivity that would make them useful.
+5. The ejecta vs swept-up ISM distinction, central for LBVs and WRs, is not encoded.
+6. The process is not yet reproducible: no git history, and a subscription-only extraction CLI.
+
+## Decision taken after this review (2026-09-30)
+
+The extraction contract (`pipeline/prompt.md`, `pipeline/schema.json`) now
+stores headline results instead of every number:
+
+- One record per species per paper. Split only when the paper assigns the components a different origin or treats them as separate ejection episodes.
+- At most one value per quantity kind (per method): the paper's summary value, or a min–max `range` across components, with `evidence` for the minimum, `evidence_max` for the maximum, and `components` naming what the range spans. `verify.py` checks each end against its own quote.
+- No per-line intensities, widths or velocities (`line_width` and `velocity` are removed from the schema), except the upper limit of a non-detection, with its rms and beam in `method`.
+- `transitions` still lists every line detected or searched for.
+
+This changes some recommendations below. Recall (Sect. 2) is measured against a
+short list of headline values per paper rather than every table cell. The
+column-attribution risk remains for ranges built from table rows. Linking line
+intensities to transitions (Sect. 3) no longer applies; linking the
+`transitions` list to catalogue entries still does. Existing extractions follow
+the old granularity until they are re-run.
+
+## Second decision: compare inventories, not quantities (2026-09-30)
+
+Quantities from different papers are not comparable. They come from RADEX/LVG,
+LTE fits or analytical models, and rest on different source sizes, H₂
+references, distances and temperature scales. Putting them on a shared axis
+implies a precision they do not have. The atlas therefore compares molecular
+inventories only, and keeps quantities with their paper.
+
+Inventories are comparable only as far as the searches are, so the atlas also
+records what each paper searched.
+
+- **Schema and prompt.** Each extraction lists `observations`: one entry per observational setup the paper uses toward the star, with `facility`, `spectral_coverage`, `sensitivity`, `beam` and an evidence quote that `verify.py` checks. Each record names the setups it came from (`observations`, indices into that list).
+- **Build.** `build_site.py` parses each coverage string into frequency ranges in GHz; unparsable coverage is left out of the band comparison.
+- **Compare page, two views.**
+  - *What's reported*: the raw inventory matrix across stars, at any wavelength.
+  - *Within a band*: only stars with a recorded search in the chosen band (cm, ALMA Bands 3–7, sub-mm, far-, mid- and near-IR), only records from those searches, and "observed, not reported" where a star was covered but the species is absent. Each column header lists the facilities, sensitivities and beams.
+- **Star page.** The log-scale ladder of N and X is replaced by *What was searched* (the coverage table) and *Reported values*, listed per paper with their methods.
+- **Molecule page.** The cross-star N/X chart and the T_ex/N/X range table are replaced by an inventory table: status, papers, transitions and facilities per star.
+- **Ratios stay.** Isotopic and abundance ratios measured within one paper cancel most of those assumptions. They are shown with paper and method, as indications, never as fitted trends across stars.
+
+Consequences for this review: the normalisation layer (Sect. 3) is dropped; the
+sensitivity fields for searches (Sect. 4) become part of the contract. The band
+view stays empty until papers are re-extracted, because extractions made
+before this date record no searches. Band membership is approximate: overlap
+with a band does not guarantee that a given line lay inside the observed windows.
+
+## 1. Coverage: "curated" overstates what is there
+
+| Star | Papers screened | Extracted | Pending | No full text |
+|---|---:|---:|---:|---:|
+| η Car | 15 | 6 | 9 | 0 |
+| VY CMa | 31 | 12 | 7 | 12 |
+| IRC +10420 | 10 | 9 | 0 | 1 |
+| α Ori | 10 | 9 | 1 | 0 |
+| AFGL 2343 | 6 | 6 | 0 | 0 |
+| G79.29+0.46 | 5 | 5 | 0 | 0 |
+| HD 87643 | 2 | 2 | 0 | 0 |
+
+- **η Car** is missing most of its key papers. Pending: Smith 2018 (molecular
+  torus), Bordiu & Rizzo 2019 (inner-ejecta chemistry), Morris 2020 (CO, water,
+  tentative methanol), Gull 2020, Zapata 2022, Loinard 2016, Morris 2017 and
+  Smith 2007. Several were extracted under the v2 contract
+  (`extractions/v2/2019MNRAS.490.1570B.json` has 20 records) but never re-run
+  under the current one. η Car contributes only 24 records.
+- **VY CMa** is missing its discovery papers: Ziurys 2007 (Nature), PO, NaCl,
+  AlO, AlOH, PN, the ARO 1 mm survey, Adande 2013 (sulfur chemistry), Singh
+  2023 and Ravi 2024. The detection history and first-detection views are
+  therefore wrong for exactly the molecules that make this star interesting.
+- **The matrix treats unread papers as absent.** A researcher reads a gap as
+  "never reported" when it can mean "not yet read".
+
+**Recommendations**
+- Define "curated" as something that can be checked: every screened paper extracted or explicitly excluded.
+- Show papers screened / extracted / pending / no full text on each star page.
+- Mark matrix cells whose star has pending or unavailable papers.
+
+## 2. The audit measures precision, not recall or meaning
+
+- **Nothing measures what the model missed.** In the Gemini 3.8 Flash
+  benchmark (low effort, `extractions/bench/`), the 2022 η Car paper returned 9
+  of the 77 quantities in the reference extraction. It took only clump F from
+  Table 2. Every returned value passed the audit, and the atlas would have
+  looked complete. The Pro extractions may skip rows too, and nothing would
+  show it.
+- **"Number appears in its quote" does not catch values from the wrong
+  column.** Table rows carry several numbers. Flash quoted the same row
+  (`F (+2.0, −0.2) 173 2.75 (0.24) 4.83 (0.85) 17.38 (7.85) 2.44 (0.19) 0.92 (0.15)`)
+  for SiO, SiS, SiN, ¹³CO and ¹³CN. The audit would equally pass the SiS value
+  filed under SiO.
+- **No record has been reviewed by a person**, and the data has no field to
+  say so. "Quote verified" on the site reads as more than it means.
+
+**Recommendations**
+- Build the known-answer set from the roadmap (10–15 papers extracted by hand) before choosing a model or scaling.
+- Add a deterministic recall check: count the numeric cells per table in the layout text and compare with the extracted quantities per table.
+- Check column attribution by locating the table header and asserting that the value's column matches the species or quantity.
+- Add a per-value review status (unreviewed / checked by a person / corrected), and show it on the site.
+
+## 3. Values are not comparable yet
+
+| Issue | Count |
+|---|---:|
+| Distinct unit strings | 123 (across 1,013 quantities) |
+| Quantities of kind `other` | 140 |
+| Quantities with no method | 122 |
+| Integrated intensities not tied to a transition | 308 |
+| Records listing more than one transition | 136 |
+
+- Units carry scale and context as free text: `10^14 cm-2`, `K km s-1 (T*A)`,
+  `Msun (total molecular mass, d = 1.7 kpc)`,
+  `mK (3-sigma upper limit on line peak, Tmb)`.
+- Values and errors are stored as strings. Asymmetric errors and ranges have
+  no structure.
+- The assumptions behind each number (distance, H₂ column, beam, temperature
+  scale, LTE vs non-LTE) mostly sit in prose.
+- Line quantities are tied to their transition only through the free-text
+  `location`, e.g. "Table 1 (661−752)".
+- Papers that reanalyse the same observations are not linked, so the same
+  data can be counted twice.
+
+**Recommendations**
+- Add a normalisation layer next to the verbatim values: numeric value, error (including asymmetric) and limit, in canonical units.
+- Store the temperature scale, beam, assumed distance and H₂ reference as fields, and add a flag saying whether a value can be compared.
+- Link each line quantity to a transition by CDMS/JPL catalogue tag, with frequency and upper-level energy. This is also the prerequisite for Splatalogue matching.
+- Split the common `other` cases into their own kinds: mass-loss rate, radius, density, ortho/para ratio.
+- Add an observation/dataset identifier so reanalyses can be linked.
+
+## 4. Non-detections
+
+Only 27 records are non-detections, and only 12 of them carry a sensitivity
+(rms or σ). A non-detection without rms, beam and frequency coverage cannot tell
+someone planning observations whether a search is worth repeating.
+
+**Recommendations**
+- Make rms, beam, spectral resolution and frequency window required fields for `not_detected` and `tentative` records (null allowed only with a reason).
+- Build a per-star "what has already been observed" view: frequency coverage by facility, with beam and sensitivity. It feeds directly into ALMA and IRAM proposals, and no existing resource offers it.
+
+## 5. Origin of the gas
+
+The census (`docs/research/molecular-object-census.md`) identifies the hard
+problem for LBVs and WRs: whether the molecular gas is stellar ejecta or
+swept-up interstellar gas. The schema has only a free-text `region`.
+
+**Recommendation**
+- Add an `origin` field (ejecta / swept-up / ISM / uncertain), with the paper's own wording as its evidence quote.
+- Let comparison views filter on it. Otherwise comparisons across the upper HR diagram mix different kinds of gas.
+
+## 6. Reproducibility and process
+
+- **The repository has no commits.** A project whose selling point is
+  traceability has no history of its data, prompt changes or amendments.
+- **Extraction depends on `agy`, which needs a logged-in subscription**, so
+  nobody outside can reproduce a run. Failed attempts are also costly: tool-step
+  rejections and output-limit retries burned about 1.2M tokens per failed run
+  for Flash at high effort. A direct API call with a schema-constrained
+  response removes both problems.
+- **Two extractors are mixed.** η Car was extracted by Gemini 3.1 Pro, and the
+  other six stars by Claude Opus 5.5 as a demo. That is disclosed on the Method
+  page, but no cross-check between them exists.
+- **The README is out of date.** It says one star is curated; the site shows seven.
+- **There are no tests** for `verify.py` or `build_site.py`, although the trust
+  model rests on `verify.py`.
+
+**Recommendations**
+- Make an initial commit, and commit every extraction run and amendment.
+- Add an API-based extraction backend next to `agy`.
+- Add unit tests for `verify.py`, using quotes that should and should not match, including the wrong-column case.
+- Update the README status.
+
+## 7. Making it useful to researchers
+
+1. **Downloads.** CSV, VOTable and JSON with a fixed documented schema, per star, per molecule and in full. The data currently exists only inside `atlas.js`.
+2. **Citable units.** A permanent link per record, BibTeX for the source papers behind any filtered view, a versioned DOI and a "how to cite" line.
+3. **Links to star properties.** T_eff, L, mass-loss rate, distance and evolutionary stage with sources, joined to the molecular data. The N/O and ¹²C/¹³C trends from the README then become one plot.
+4. **Reference AGB stars.** A few well-studied O-rich and C-rich AGB stars (e.g. IK Tau, IRC +10216) as comparison points. Most readers will want this comparison first.
+5. **Corrections from readers.** A "report a problem with this value" link that opens a pre-filled issue. The amendment log already records corrections, and specialists will find errors faster than any audit.
+6. **Honest empty states.** Show "no record", "paper pending" and "no full text" separately in every view.
+
+## Priorities
+
+1. **Close the coverage holes.** Re-extract the 9 pending η Car papers, get the VY CMa full texts (arXiv versions or institutional access), and give "curated" a checkable meaning.
+2. **Measure recall.** Build the known-answer set and the table recall and column checks. Without them neither the model choice nor any completeness claim can be defended.
+3. **Make values comparable.** Normalise values and link lines to transitions.
+4. **Version and release.** Initial commit, tests for `verify.py`, then downloads.
+
+Adding more stars before the first seven are complete and comparable would
+multiply the current gaps.
+
+## Appendix: model benchmark (2026-09-30, interrupted)
+
+Two η Car papers, compared with the Gemini 3.1 Pro (high) reference. Costs use
+Gemini API paid-tier list prices and include failed attempts. Scripts:
+`pipeline/benchmark.py` and `pipeline/bench_report.py`; outputs in
+`extractions/bench/`.
+
+| Model | 2012ApJ...749L...4L (APEX) | 2022ApJ...939L..30B (ALMA, per-clump table) |
+|---|---|---|
+| Gemini 3.1 Pro high (reference) | $0.78, 5.3 min, 8 records, 38 quantities | $1.21, 14 min, 6 records, 77 quantities |
+| Gemini 3.8 Flash low | $0.08, 37 s, 35/38 quantities match; 5/8 record quotes exact, 3 near-matches | $0.11, 31 s, 9/77 quantities (clump F only); found the SiC₂ non-detection that Pro missed |
+| Gemini 3.8 Flash high | cancelled before finishing | failed both runs: each hit the output limit after 60–115k thinking tokens, about 1.2M tokens (~$2.3) per run |
+
+Every value Flash returned was correct, but at low effort it skips table rows,
+so it cannot replace Pro. Claude Sonnet (5.5 via the API, or 4.6 via `agy`) is
+untested. Its estimated cost is about $0.3–0.4 per paper, based on Pro's token
+counts.

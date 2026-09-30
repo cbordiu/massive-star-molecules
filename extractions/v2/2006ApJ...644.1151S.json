@@ -1,0 +1,27 @@
+{
+ "bibcode": "2006ApJ...644.1151S",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "739a5e144c9b25fba202a3b2ff7f0e4a2b5e93b5bfece21900934b09ef43e6be",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "3162209b30b3a429c05a0007b0ed485a29569a802baf7bb255af88dcf884fceb",
+  "source_layout_sha256": "a22bb14cc9485359eccef5e2a9a56265b65671e38e1a0ba9570f0bccb4976c3b",
+  "started": "2026-09-29T18:06:15+00:00",
+  "finished": "2026-09-29T18:10:59+00:00",
+  "conversation_id": "",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 0,
+   "total_tokens": 0
+  },
+  "status": "PARSE_ERROR: Expecting value: line 1 column 1 (char 0)",
+  "attempts": 3,
+  "stderr_tail": "error: Eligibility check failed: UNAVAILABLE (code 503): The service is currently unavailable.\n"
+ },
+ "raw_response": "",
+ "extraction": null,
+ "audit_summary": {}
+}

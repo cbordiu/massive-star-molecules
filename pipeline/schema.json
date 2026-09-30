@@ -1,0 +1,276 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "bibcode",
+    "has_circumstellar_molecules",
+    "paper_notes",
+    "observations",
+    "records"
+  ],
+  "properties": {
+    "bibcode": {
+      "type": "string"
+    },
+    "has_circumstellar_molecules": {
+      "type": "boolean",
+      "description": "True if the paper reports its own observations (detections, tentative detections or upper limits) of molecules in the circumstellar environment of the target star."
+    },
+    "paper_notes": {
+      "type": "string",
+      "description": "One or two sentences: what the paper observes and why records were or were not extracted."
+    },
+    "observations": {
+      "type": "array",
+      "description": "The searches behind the records: one entry per observational setup the paper uses toward the target star (facility and band or tuning). Makes inventories comparable: a species absent from the records was either not covered or not detected at this sensitivity.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "facility",
+          "spectral_coverage",
+          "sensitivity",
+          "beam",
+          "evidence"
+        ],
+        "properties": {
+          "facility": {
+            "type": "string",
+            "description": "Telescope/instrument and band, e.g. 'ALMA Band 6', 'APEX SEPIA660', 'Herschel PACS'."
+          },
+          "spectral_coverage": {
+            "type": "string",
+            "description": "Frequency or wavelength range covered, with its unit, as written, e.g. '211.4–215.2 and 226.8–230.6 GHz', '2.29–2.45 µm'. A range, not a bandwidth ('480 MHz wide' is not a coverage). If the paper gives no range, the lines tuned. Empty string if not stated."
+          },
+          "sensitivity": {
+            "type": "string",
+            "description": "Noise level as written, with channel width and temperature scale if stated, e.g. '1.2 mJy/beam per 1 km/s channel', 'rms 5 mK (Tmb) at 0.5 km/s'. Empty string if not stated."
+          },
+          "beam": {
+            "type": "string",
+            "description": "Beam or angular resolution as written, e.g. '0.3\" x 0.2\"', 'HPBW 18\"'. Empty string if not stated."
+          },
+          "evidence": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "page",
+              "location",
+              "quote"
+            ],
+            "properties": {
+              "page": {
+                "type": "integer",
+                "description": "Number N from the '=== PAGE N ===' marker preceding the quote."
+              },
+              "location": {
+                "type": "string",
+                "description": "Section, table or figure, e.g. 'Table 2', 'Sect. 3.1', 'Fig. 4 caption'."
+              },
+              "quote": {
+                "type": "string",
+                "description": "A verbatim span copied character-for-character from the text (max ~300 characters) that supports the record. Do not paraphrase, do not fix typos, do not merge non-contiguous text."
+              }
+            },
+            "description": "Where the paper describes this observation; the quote must contain its spectral coverage or its sensitivity as printed."
+          }
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "species",
+          "status",
+          "transitions",
+          "region",
+          "facility",
+          "observations",
+          "quantities",
+          "first_detection_claim",
+          "evidence"
+        ],
+        "properties": {
+          "species": {
+            "type": "string",
+            "description": "Molecule exactly as written in the paper, one isotopologue per record, e.g. 12CO, 13CO, HCN, NH3, SiO, H2."
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "detected",
+              "tentative",
+              "not_detected"
+            ]
+          },
+          "transitions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Every transition of this species the paper detects or searches for, as written, e.g. 'J=2-1', '(1,1)', 'v=1-0 S(1)'. Empty array if not stated."
+          },
+          "region": {
+            "type": "string",
+            "description": "Where in the circumstellar environment, as the paper describes it (e.g. 'equatorial torus', 'Homunculus walls', 'unresolved'), including the components a range spans. Empty string if not stated."
+          },
+          "facility": {
+            "type": "string",
+            "description": "Telescope/instrument used for this measurement, e.g. 'ALMA Band 6', 'APEX SHeFI', 'Herschel SPIRE FTS'."
+          },
+          "observations": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "0-based indices into the paper's `observations` list: the setups in which this species was detected or searched for. Empty array if none of them applies."
+          },
+          "quantities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "value",
+                "error",
+                "limit",
+                "unit",
+                "method",
+                "evidence"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "column_density",
+                    "abundance",
+                    "excitation_temperature",
+                    "rotational_temperature",
+                    "kinetic_temperature",
+                    "mass",
+                    "isotopic_ratio",
+                    "abundance_ratio",
+                    "integrated_intensity",
+                    "other"
+                  ],
+                  "description": "integrated_intensity only for the upper limit of a not_detected or tentative record."
+                },
+                "value": {
+                  "type": "string",
+                  "description": "Number as written in the paper, e.g. '2.1e15', '(3.4 ± 0.5) × 10^14'. Normalize to plain notation like '3.4e14'. For limit 'range', 'min - max', e.g. '0.74e14 - 2.75e14'."
+                },
+                "error": {
+                  "type": "string",
+                  "description": "Uncertainty as written, or empty string."
+                },
+                "limit": {
+                  "type": "string",
+                  "enum": [
+                    "none",
+                    "upper",
+                    "lower",
+                    "range"
+                  ],
+                  "description": "'range' for a range stated by the paper or built across components (see evidence_max and components)."
+                },
+                "unit": {
+                  "type": "string"
+                },
+                "method": {
+                  "type": "string",
+                  "description": "How it was derived if stated: LTE, rotational diagram, RADEX/LVG, model name, assumed Tex, etc. Empty string if not stated."
+                },
+                "evidence": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "page",
+                    "location",
+                    "quote"
+                  ],
+                  "description": "Where THIS value is stated. Often different from the record's evidence (e.g. a table row vs. a sentence in the text).",
+                  "properties": {
+                    "page": {
+                      "type": "integer",
+                      "description": "N of the '=== PAGE N ===' marker preceding the quote."
+                    },
+                    "location": {
+                      "type": "string",
+                      "description": "e.g. 'Table 1', 'Sect. 3.2'."
+                    },
+                    "quote": {
+                      "type": "string",
+                      "description": "Verbatim span (max ~300 characters) that contains this number exactly as printed."
+                    }
+                  }
+                },
+                "evidence_max": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "page",
+                    "location",
+                    "quote"
+                  ],
+                  "description": "Only for a range built from components: where the MAXIMUM is stated (the minimum is in `evidence`). Omit when one quote holds the whole range.",
+                  "properties": {
+                    "page": {
+                      "type": "integer",
+                      "description": "N of the '=== PAGE N ===' marker preceding the quote."
+                    },
+                    "location": {
+                      "type": "string",
+                      "description": "e.g. 'Table 1', 'Sect. 3.2'."
+                    },
+                    "quote": {
+                      "type": "string",
+                      "description": "Verbatim span (max ~300 characters) that contains the maximum exactly as printed."
+                    }
+                  }
+                },
+                "components": {
+                  "type": "string",
+                  "description": "Only for a range across components, or a single value taken from one of several components: what they are and how many, e.g. '6 clumps (A–F), Table 2'. Omit otherwise."
+                }
+              }
+            },
+            "description": "Headline physical results only: at most one quantity per kind (per method). No per-line intensities, widths or velocities, except an upper limit for a non-detection."
+          },
+          "first_detection_claim": {
+            "type": "boolean",
+            "description": "True only if the paper explicitly claims this is the first detection of this species in this object."
+          },
+          "evidence": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "page",
+              "location",
+              "quote"
+            ],
+            "properties": {
+              "page": {
+                "type": "integer",
+                "description": "Number N from the '=== PAGE N ===' marker preceding the quote."
+              },
+              "location": {
+                "type": "string",
+                "description": "Section, table or figure, e.g. 'Table 2', 'Sect. 3.1', 'Fig. 4 caption'."
+              },
+              "quote": {
+                "type": "string",
+                "description": "A verbatim span copied character-for-character from the text (max ~300 characters) that supports the record. Do not paraphrase, do not fix typos, do not merge non-contiguous text."
+              }
+            },
+            "description": "Where the paper states the detection / non-detection itself (or the first detection claim)."
+          }
+        }
+      },
+      "description": "One record per species (isotopologue) per paper; split only for components with a different origin or ejection episode."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "bibcode": "2011A&A...531A.117K",
+ "star": "alf-ori",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "e34e4bcc1e98bef14a72a04ffe712f5127010f7b9698dc6edf57e6ce029af692",
+  "source_layout_sha256": "89ed7e291c0d0f879c536eb0592f61610ac0e6d6f43a2e7142721d73dcae4f63",
+  "finished": "2026-09-29T20:34:08+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2011A&A...531A.117K",
+  "has_circumstellar_molecules": false,
+  "paper_notes": "VLT/VISIR diffraction-limited N- and Q-band imaging (7.76-19.50 µm) of Betelgeuse's dusty circumstellar nebula (shell at ~0.9 arcsec, knots, plumes); the paper measures only dust continuum photometry and morphology. Molecules (CN, CO, MOLsphere H2O/SiO) are only cited from other works, so no records were extracted.",
+  "records": []
+ },
+ "audit_summary": {}
+}

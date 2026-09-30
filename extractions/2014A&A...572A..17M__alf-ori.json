@@ -1,0 +1,316 @@
+{
+ "bibcode": "2014A&A...572A..17M",
+ "star": "alf-ori",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "f7f52c7157124b70733e9dfe39d500bfb8f1463d95b3b30d42af23f7a945bacf",
+  "source_layout_sha256": "d0a51a1711b25fd1d4474c22d0a7d515aeca7c7aa49c4d24210555f63a78551c",
+  "finished": "2026-09-29T20:34:08+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2014A&A...572A..17M",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "VLTI/AMBER medium-resolution (R~1500) H- and K-band interferometry of Betelgeuse; the CO first-overtone band heads and H2O bands are fitted with a single thin LTE MOLsphere layer (2300 K, 51.38 mas diameter, ~1.2 R*) giving CO and H2O column densities (Table 5) and masses (Table 7). The fit only reproduces 2.245-2.348 µm; the combined CO+H2O mass (5.46e-6 Msun) is not extracted separately.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "first two CO first-overtone band heads (2.245-2.348 µm)"
+    ],
+    "region": "MOLsphere (single thin layer at ~1.2 R*)",
+    "facility": "VLTI/AMBER MR_K (R~1500, ATs)",
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Our observations\nin the absorption lines are well reproduced by a molecular layer at 1.2 stellar radii containing both CO and H2 O."
+    },
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.01e21",
+      "error": "+2.0e21/-0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "single thin LTE layer model (Kurucz photosphere + MOLsphere) fit to AMBER visibilities and spectrum",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "NCO            3.01+2.0"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "120",
+      "limit": "none",
+      "unit": "K",
+      "method": "single thin LTE layer model (Kurucz photosphere + MOLsphere) fit to AMBER visibilities and spectrum",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "TMOL           2300 ± 120 K"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.2",
+      "error": "",
+      "limit": "none",
+      "unit": "R* (MOLsphere layer radius)",
+      "method": "single thin LTE layer model (Kurucz photosphere + MOLsphere) fit to AMBER visibilities and spectrum",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "reproduced by a molecular layer at 1.2 stellar radii"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "51.38",
+      "error": "1.71",
+      "limit": "none",
+      "unit": "mas (MOLsphere angular diameter)",
+      "method": "single thin LTE layer model (Kurucz photosphere + MOLsphere) fit to AMBER visibilities and spectrum",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "θMOL           51.38 ± 1.71 mas"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "5.1e-6",
+      "error": "+3.4e-6/-0.9e-6",
+      "limit": "none",
+      "unit": "Msun",
+      "method": "from single thin layer model, d = 197 pc, within AMBER field of view",
+      "evidence": {
+       "page": 9,
+       "location": "Table 7",
+       "quote": "mCO             5.1−0.9 × 10−6 M"
+      }
+     }
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "3.01e21",
+       "tokens": [
+        "3.01"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2300",
+       "tokens": [
+        "2300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "51.38",
+       "tokens": [
+        "51.38"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.1e-6",
+       "tokens": [
+        "5.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "K-band water-vapour bands"
+    ],
+    "region": "MOLsphere (single thin layer at ~1.2 R*)",
+    "facility": "VLTI/AMBER MR_K (R~1500, ATs)",
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Our observations\nin the absorption lines are well reproduced by a molecular layer at 1.2 stellar radii containing both CO and H2 O."
+    },
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.28e20",
+      "error": "+1.7e20/-0.5e20",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "single thin LTE layer model (Kurucz photosphere + MOLsphere) fit to AMBER visibilities and spectrum",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "NH2 O          3.28+1.7"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "120",
+      "limit": "none",
+      "unit": "K",
+      "method": "single thin LTE layer model (Kurucz photosphere + MOLsphere) fit to AMBER visibilities and spectrum",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "TMOL           2300 ± 120 K"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.2",
+      "error": "",
+      "limit": "none",
+      "unit": "R* (MOLsphere layer radius)",
+      "method": "single thin LTE layer model (Kurucz photosphere + MOLsphere) fit to AMBER visibilities and spectrum",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "reproduced by a molecular layer at 1.2 stellar radii"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "51.38",
+      "error": "1.71",
+      "limit": "none",
+      "unit": "mas (MOLsphere angular diameter)",
+      "method": "single thin LTE layer model (Kurucz photosphere + MOLsphere) fit to AMBER visibilities and spectrum",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "θMOL           51.38 ± 1.71 mas"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3.6e-7",
+      "error": "+1.9e-7/-0.5e-7",
+      "limit": "none",
+      "unit": "Msun",
+      "method": "from single thin layer model, d = 197 pc, within AMBER field of view",
+      "evidence": {
+       "page": 9,
+       "location": "Table 7",
+       "quote": "mH2 O           3.6−0.5 × 10−7 M"
+      }
+     }
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "3.28e20",
+       "tokens": [
+        "3.28"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2300",
+       "tokens": [
+        "2300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "51.38",
+       "tokens": [
+        "51.38"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.6e-7",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 2
+ }
+}

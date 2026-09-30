@@ -1,0 +1,369 @@
+{
+ "bibcode": "2014A&A...564A..21R",
+ "star": "g79-29",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "e691ff7f87f600e0ae8cc8f4730ea675ae0392d010fa6fbcbdbb510975a0d193",
+  "source_layout_sha256": "ef9347d25fe83cc470eee2e0f668ed45fd3ecc894f01caca17296a07d4438de6",
+  "finished": "2026-09-29T19:41:34+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2014A&A...564A..21R",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Effelsberg NH3 (1,1),(2,2) maps and (3,3) pointings toward G79.29+0.46 and the adjacent IRDC G79.3+0.3. Extracted: the NH3 ring associated with the LBV nebula and warm/hot spots (low N, low X, high Trot), and the SW-region components the paper interprets as LBV-IRDC interaction; the cold IRDC gas (Trot 7-11 K, N 1e14-1e16, X ~1e-8, (3,3) central component) is excluded as ambient cloud.",
+  "records": [
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "ring-like NH3 structure bounding the infrared/70 µm ring nebula (velocity range -1.2 to +0.5 km/s) and warm/hot spots in the ring nebula and near the LBV star (non-IRDC positions)",
+    "facility": "Effelsberg 100 m (1.3 cm HEMT, FFTS)",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e12-1e13",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2 (printed as cm−3 in the text)",
+      "method": "(1,1)/(2,2) Gaussian fits, optically thin; Trot = 10 K assumed where only upper limits, Trot = 50 K for hot spots (lower limits)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.4",
+       "quote": "N(NH3 ) varies from\nseveral 1014 to some 1016 cm−3 at the IRDC positions, and is in\nthe range from 1012 to 1013 cm−3 elsewhere."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-10-1e-9",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "N(H2) from 1.2 mm continuum (Motte et al. 2007) with Tdust = 50 K; values considered lower limits",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 6",
+       "quote": "abundances of about 10−8 in the IRDC, and 10−10 –10−9 near\nthe LBV star."
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "NH3 (1,1)/(2,2) ratio; hot spots of the infrared ring nebula",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 6",
+       "quote": "the rotational temperature is uniform and in the range 7–11 K\nin the IRDC, while it is > 30 K in particular positions or hot"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "25-47",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "from Trot (Danby et al. 1988 / Tafalla et al. 2004 relation), non-IRDC positions with both lines fitted",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.2",
+       "quote": "while the positions having yellow labels may\nhave T k between 25 and 47 K."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "100",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "hot spots, poorly constrained ('100 K or even more, are possible')",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.2",
+       "quote": "It is hard to constrain T k in the hot\nspots, although large values, 100 K or even more, are possible."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 6",
+     "quote": "This is the first NH3\nstructure associated with an evolved massive star known so\nfar."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1e12-1e13",
+       "tokens": [
+        "1012",
+        "1013"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-10-1e-9",
+       "tokens": [
+        "10-10",
+        "10-9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "25-47",
+       "tokens": [
+        "25",
+        "47"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100",
+       "tokens": [
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(2,2)"
+    ],
+    "region": "hot spot / (2,2) peak of the whole map at offset (0\", -40\") close to the LBV star, no (1,1) counterpart",
+    "facility": "Effelsberg 100 m (1.3 cm HEMT, FFTS)",
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "63",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "(1,1) undetected, lower limit from (2,2)/(1,1)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.2",
+       "quote": "The peak of the (2,2) line in Fig. 4 –offset (000 , −4000 )– has\na lower limit of T rot of 63 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "The (2,2) line emission\nalso depicts a strong spot around (000 , −4000 ) without a counterpart in the (1,1) line."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "63",
+       "tokens": [
+        "63"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(3,3)"
+    ],
+    "region": "SW region NH3 peak (within IRDC G79.3+0.3): warm blue (-1.7, +0.3) and red (+1.9, +2.8) km/s components, interpreted as LBV–IRDC interaction; the cold central component (Trot 11 K) is IRDC gas and not extracted",
+    "facility": "Effelsberg 100 m (1.3 cm HEMT, FFTS)",
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "Boltzmann diagram, blue component; (1,1),(2,2) undetected (3-sigma limits)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "Blue               (−1.7, +0.3)      > 40          < 1.5 1012"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.5e12",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "Boltzmann diagram, blue component (upper limit)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "Blue               (−1.7, +0.3)      > 40          < 1.5 1012"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "28",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "Boltzmann diagram, red component; (1,1),(2,2) undetected (3-sigma limits)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "Red                (+1.9, +2.8)      > 28          < 1.5 1012"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.5e12",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "Boltzmann diagram, red component (upper limit)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "Red                (+1.9, +2.8)      > 28          < 1.5 1012"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5.2",
+     "quote": "The scenario of the LBV star interacting with the IRDC is\nalso consistent with the (3,3) spectrum towards NH3 peak, which\nreveals two velocity components tracing gas at temperatures &\n30 K"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e12",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "28",
+       "tokens": [
+        "28"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e12",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "northern edge of the SW region (IRDC clump) bordering the ring nebula, and its southern border coinciding with the outer 24 µm shell: high (1,1) opacity and enhanced NH3 abundance attributed to interaction/shocks from the LBV nebula (ambiguous: gas belongs to the IRDC)",
+    "facility": "Effelsberg 100 m (1.3 cm HEMT, FFTS)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 5.2",
+     "quote": "The abundance is also high\nin some points of the same strip, up to one order of magnitude\nlarger compared to the NH3 peak (located at the centre of the\nSW region)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 4
+ }
+}

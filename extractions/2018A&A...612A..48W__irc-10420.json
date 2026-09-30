@@ -1,0 +1,393 @@
+{
+ "bibcode": "2018A&A...612A..48W",
+ "star": "irc-10420",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "17bce131fce5f9af5f4e641ff12ca25f989c0a7b7d2561703d98659d038b17dd",
+  "source_layout_sha256": "34b7f8a2cb5b575c56199e70921e51134d33d3dbb66d694bdd320fa6304c05cf",
+  "finished": "2026-09-29T19:44:03+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2018A&A...612A..48W",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Multi-wavelength NH3 study of four O-rich evolved stars; for IRC +10420 it presents VLA NH3 (1,1) and (2,2) images, Herschel/HIFI rotational spectra, a reproduced 1979 MIR aR(0,0) spectrum, and ratran models giving NH3 abundances of ~1e-7–1e-6. Only IRC +10420 content extracted.",
+  "records": [
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(J,K)=(1,1)",
+     "(J,K)=(2,2)"
+    ],
+    "region": "clumpy emission offset from the star, mainly along east-west; bright clump ~2'' west of the star; extends to ~7'' (1,1) and ~5'' (2,2) radius at 3 sigma",
+    "facility": "VLA D configuration (2004, project AM797)",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.0e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, 0.25 ≤ r17 ≤ 1.24",
+      "method": "ratran non-LTE model incl. IR pumping, first model (low density from CO shells with filled inter-shell gap, high abundance), fit to VLA radial profiles at VLSR = 65 km s-1",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 5.4.4, Eq. (18)",
+       "quote": "1.0 × 10−6 if 0.25 ≤ r17 ≤ 1.24"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.5e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, 1.24 < r17 ≤ 2.20",
+      "method": "ratran non-LTE model incl. IR pumping, first model (low density from CO shells with filled inter-shell gap, high abundance), fit to VLA radial profiles at VLSR = 65 km s-1",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 5.4.4, Eq. (18)",
+       "quote": "2.5 × 10−6 if 1.24 < r17 ≤ 2.20"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.0e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, 2.20 < r17 ≤ 5.20",
+      "method": "ratran non-LTE model incl. IR pumping, first model (low density from CO shells with filled inter-shell gap, high abundance), fit to VLA radial profiles at VLSR = 65 km s-1",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 5.4.4, Eq. (18)",
+       "quote": "1.0 × 10−6 if 2.20 < r17 ≤ 5.20"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, 0.25 ≤ r17 ≤ 2.35",
+      "method": "ratran non-LTE model incl. IR pumping, second model (high density from SiO two-zone model of Wong 2013, low abundance), fit to radial profiles at systemic velocity",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 5.4.4, Eq. (20)",
+       "quote": "2.5 × 10−7 if 0.25 ≤ r17 ≤ 2.35"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, 2.35 < r17 ≤ 6.00",
+      "method": "ratran non-LTE model incl. IR pumping, second model (high density from SiO two-zone model of Wong 2013, low abundance), fit to radial profiles at systemic velocity",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 5.4.4, Eq. (20)",
+       "quote": "4.0 × 10−8 if 2.35 < r17 ≤ 6.00"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-7-1e-6",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "range spanned by the two ratran models (density ambiguity)",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 5.4.4",
+       "quote": "likely in the range ∼10−7 –10−6 ."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.5e-7",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2 (peak abundance f0)",
+      "method": "ratran model summary; lower limit due to ambiguous gas density",
+      "evidence": {
+       "page": 31,
+       "location": "Table 3",
+       "quote": "IRC +10420         5000l      1.75, 0.35m       8250n        75p           37p           1.8        955      ∼20 000, 700 –800      &2.5 × 10−7"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "955",
+      "error": "",
+      "limit": "none",
+      "unit": "R* (inner radius of NH3 distribution, Rin)",
+      "method": "ratran model parameter",
+      "evidence": {
+       "page": 31,
+       "location": "Table 3",
+       "quote": "IRC +10420         5000l      1.75, 0.35m       8250n        75p           37p           1.8        955      ∼20 000, 700 –800      &2.5 × 10−7"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "65",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (LSR velocity of bright NH3 component)",
+      "method": "VLA channel maps",
+      "evidence": {
+       "page": 25,
+       "location": "Sect. 5.4.1",
+       "quote": "most prominent in the VLSR range of 50–75 km s−1 , particularly\nnear 65 km s−1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5",
+     "quote": "OH 231.8+4.2, and (1, 1) and (2, 2) for IRC +10420. However,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "1.0e-6",
+       "tokens": [
+        "10-6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.5e-6",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0e-6",
+       "tokens": [
+        "10-6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.5e-7",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.0e-8",
+       "tokens": [
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-7-1e-6",
+       "tokens": [
+        "10-7",
+        "10-6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.5e-7",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 31
+       },
+       "in_quote": true
+      },
+      {
+       "value": "955",
+       "tokens": [
+        "955"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 31
+       },
+       "in_quote": true
+      },
+      {
+       "value": "65",
+       "tokens": [
+        "65"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "JK=10(s)–00(a)",
+     "JK=20(a)–10(s)",
+     "JK=21(a)–11(s)"
+    ],
+    "region": "bright clump ~2'' west of the star (65 km s-1 feature) plus weaker broad component up to the expansion velocity",
+    "facility": "Herschel/HIFI",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "65",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (LSR peak velocity of 10–00 and perhaps 20–10)",
+      "method": "HIFI line profile",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 5.4.2",
+       "quote": "peaks at VLSR = 65 km s−1 , which is the same ‘peak"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Sect. 5.4.2",
+     "quote": "Herschel/HIFI spectra of IRC +10420 are only available for the\nJK = 10 (s)–00 (a), 20 (a)–10 (s), and 21 (a)–11 (s) transitions."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 26
+     },
+     "values": [
+      {
+       "value": "65",
+       "tokens": [
+        "65"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 26
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "ν2 band aR(0,0) (absorption)"
+    ],
+    "region": "absorbing gas at terminal expansion velocity and in an expanding shell near the 1612 MHz OH maser shell",
+    "facility": "McMath Solar Telescope, Berkeley heterodyne receiver (1979 spectrum of McLaren & Betz 1980, digitised and modelled here)",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "40",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (LSR, absorption component)",
+      "method": "digitised archival spectrum",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 5.4.3",
+       "quote": "the LSR velocities of ∼40 km s−1 and ∼46 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "46",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (LSR, absorption component)",
+      "method": "digitised archival spectrum",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 5.4.3",
+       "quote": "the LSR velocities of ∼40 km s−1 and ∼46 km s−1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Sect. 5.4.3",
+     "quote": "The bottom panel of Fig. 23 shows the MIR aR(0, 0) spectrum\nreproduced from Fig. 3 of McLaren & Betz (1980)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 26
+     },
+     "values": [
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 26
+       },
+       "in_quote": true
+      },
+      {
+       "value": "46",
+       "tokens": [
+        "46"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 26
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 3
+ }
+}

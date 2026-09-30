@@ -1,0 +1,24 @@
+NASA ADS, 2026-09-29. Candidate search (49 hits):
+(title:("eta Car" OR "eta Carinae" OR "η Car" OR "Homunculus") OR abs:("eta Car" OR "eta Carinae" OR "η Car")) year:2006-2026 property:refereed abs:(molecule OR molecular OR "CO" OR NH3 OR ammonia OR HCN OR "H2" OR SiO OR "N2H+" OR "CH" OR "OH" OR chemistry)
+Complemented by a full-text search (40 hits):
+full:("eta Car" OR "eta Carinae" OR "η Car") full:("Homunculus") year:2006-2026 property:refereed title:(molecul* OR CO OR H2 OR NH3 OR OH OR CH OR absorption OR ALMA OR Herschel OR submillimeter OR ammonia OR chemistry OR dust)
+Manual selection: papers whose own observations target the molecular content of eta Car's ejecta (13), plus two negative controls
+(2014ApJ...791...95A, continuum/RRL ALMA imaging; 2022MNRAS.517...47A, telluric absorption in ALMA spectra) that should yield no records.
+
+MVP extension, 2026-09-29: four more objects (IRC +10420, G79.29+0.46, HD 87643, AFGL 2343).
+Per object: (title:<names> OR abs:<names>) year:2006-2026 property:refereed abs:(molecul* OR "CO" OR SiO OR HCN OR maser OR NH3 OR ammonia OR "H2" OR chemistry OR "SO2" OR "SO" OR submillimeter OR millimeter OR ALMA OR IRAM OR APEX OR SMA OR "Plateau de Bure" OR NOEMA OR Herschel)
+Names: IRC+10420 = "IRC +10420" OR "IRC+10420" OR "V1302 Aql" (17 hits); G79.29+0.46 = "G79.29+0.46" OR "G79.29+00.46" OR "G79.3+0.3" OR "G79.29" (9);
+HD 87643 = "HD 87643" OR "HD87643" (1); AFGL 2343 = "AFGL 2343" OR "HD 179821" OR "AFGL2343" OR "IRAS 19114+0002" (9). Raw hit lists: corpus/ads_<object>.txt.
+Excluded: PhD theses; papers about other objects that mention these as comparisons (IRAS 18357-0604, IRAS 17163-3907, IRAS 17163 2026);
+optical/NIR photospheric studies (2007PASJ...59..973Y, 2019A&A...631A..48V); methods papers (2017TJPh, 2008MNRAS.388..716N, 2014MNRAS.442.1319B);
+continuum-only (2025A&A...703A.186R, 2020EPJWC); 2014MNRAS.440.1391A (ionised ejecta); 2019ApJ...876...70L (YSOs in the IRDC, not the LBV).
+Control added: 2011ApJ...739L..11U (EVLA radio continuum of G79.29+0.46), expected to yield no records.
+Extraction for these objects was done by Claude (claude-opus-5-5) for the demo, not Gemini.
+
+Extension, 2026-09-29: red supergiants VY CMa and Betelgeuse.
+Same molecular keyword block, names ("VY CMa" OR "VY Canis Majoris") -> 95 hits; (Betelgeuse OR "alpha Ori" OR "alpha Orionis" OR "α Ori") -> 56 hits.
+Raw lists: corpus/ads_vy-cma.txt, corpus/ads_alf-ori.txt. Kept papers reporting their own circumstellar molecular measurements.
+Excluded: maser VLBI/polarimetry and astrometry, distance papers, lab spectroscopy and ab-initio work, theses, reviews,
+photospheric-only and continuum-only studies, instrument papers, papers where the star is only a comparison.
+Betelgeuse "MOLsphere" studies (extended molecular atmosphere) are included; the region field says so.
+Multi-star papers already in the corpus were extended to the new stars where they include them (checked during extraction).

@@ -1,0 +1,24 @@
+{
+ "bibcode": "2018MNRAS.474.4988S",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "2cf3de14c773718f7a42f5194fd8f95ac81094e3096cdbcaa1242bf92e05b961",
+  "schema_sha256": "65cf1c18637516da94d146d9d1c171e465ef80d208869ce2980856b9ca0006cc",
+  "source_sha256": "6c6eae216cf414b032f3244e04f4aa5f1cba3f10f1c0647a75e584797a7c8148",
+  "started": "2026-09-29T17:56:16+00:00",
+  "finished": "2026-09-29T17:57:56+00:00",
+  "conversation_id": "2273fd36-c571-4f71-80e3-29e9c6b82cb7",
+  "usage": {
+   "input_tokens": 61238,
+   "output_tokens": 10169,
+   "thinking_tokens": 9293,
+   "cache_read_tokens": 293216,
+   "total_tokens": 71407
+  },
+  "status": "PARSE_ERROR: Expecting value: line 1 column 1 (char 0)"
+ },
+ "raw_response": "",
+ "extraction": null,
+ "audit_summary": {}
+}

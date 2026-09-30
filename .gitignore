@@ -1,0 +1,7 @@
+# Full texts are copyrighted: rebuilt locally by pipeline/fetch_corpus.py + pdf_to_text.py
+corpus/pdf/
+corpus/text/
+corpus/ads_raw.json
+__pycache__/
+*.pyc
+.venv/

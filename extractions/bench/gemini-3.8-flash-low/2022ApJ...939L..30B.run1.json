@@ -1,0 +1,476 @@
+{
+ "bibcode": "2022ApJ...939L..30B",
+ "ok": true,
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode, stream-json stdin",
+  "model": "gemini-3.8-flash-low",
+  "input_mode": "full text inline, no files, tool use rejected",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "prompt_sha256": "3dace1dea4b7e9d62750c4a3bcde2a84fcdb6d05a9a6d70c52bf6a5d73607ff3",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "sources": {
+   "reading_order": {
+    "chars": 59861,
+    "sha256": "7ac8b03c94e36823e61a9fed9f33ff7fe40cddf92515812ce71adea297cc4785"
+   },
+   "layout": {
+    "chars": 87152,
+    "sha256": "65347b42cea540abf6cd7de1ea57b2f9e5ed33d4098681248c296ba250a30163"
+   }
+  },
+  "source_sha256": "7ac8b03c94e36823e61a9fed9f33ff7fe40cddf92515812ce71adea297cc4785",
+  "started": "2026-09-30T07:43:41+00:00",
+  "finished": "2026-09-30T07:44:33+00:00",
+  "conversation_id": "62e010ec-e20a-4f2c-90e6-11f7a7f0cff5",
+  "usage": {
+   "input_tokens": 61332,
+   "output_tokens": 2406,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 0,
+   "total_tokens": 63738
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T07:43:59+00:00",
+    "seconds": 17.5,
+    "ok": false,
+    "reason": "model took tool steps: {'tool': 1}",
+    "conversation_id": "b01f6bed-f15d-4f54-b771-def8dbd39c13",
+    "usage": {
+     "input_tokens": 61325,
+     "output_tokens": 1435,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "total_tokens": 62760
+    },
+    "events": {
+     "user_input": 1,
+     "agent_response": 1,
+     "tool": 1,
+     "finish": 1
+    }
+   },
+   {
+    "at": "2026-09-30T07:44:33+00:00",
+    "seconds": 13.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "62e010ec-e20a-4f2c-90e6-11f7a7f0cff5",
+    "usage": {
+     "input_tokens": 61332,
+     "output_tokens": 2406,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "total_tokens": 63738
+    },
+    "events": {
+     "user_input": 1,
+     "agent_response": 1,
+     "finish": 1
+    }
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2022ApJ...939L..30B\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"ALMA Band 6 observations toward eta Car detect SiO, SiS, SiN, 13CO, and 13CN in a clumpy equatorial ring in the Homunculus nebula, marking the first detection of silicon- and sulphur-bearing molecules around eta Car. Non-detections/upper limits are also reported for SO2 and 29SiC2 / SiC2.\",\"records\":[{\"evidence\":{\"location\":\"Sect. 3.1\",\"page\":3,\"quote\":\"After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\\n13\\nCO and 13 CN. To our knowledge, this constitutes the\\nfirst detection of Si- and S- bearing compounds in the\\noutskirts of η Car\"},\"facility\":\"ALMA Band 6\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"We find that the SiO and SiS fractional abundances in localised clumps of the ring, 6.7 × 10−9 and\\n1.2 × 10−8 respectively, are exceptionally lower than those measured in C- and O-rich AGB stars and\\ncool supergiants\"},\"kind\":\"abundance\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"relative to H2\",\"value\":\"6.7e-9\"},{\"error\":\"0.24\",\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA LTE fit\",\"unit\":\"10^14 cm-2\",\"value\":\"2.75\"}],\"region\":\"equatorial region of the Homunculus nebula\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"J = 5 -\\u003e 4\"]},{\"evidence\":{\"location\":\"Sect. 3.1\",\"page\":3,\"quote\":\"After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\\n13\\nCO and 13 CN. To our knowledge, this constitutes the\\nfirst detection of Si- and S- bearing compounds in the\\noutskirts of η Car\"},\"facility\":\"ALMA Band 6\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"We find that the SiO and SiS fractional abundances in localised clumps of the ring, 6.7 × 10−9 and\\n1.2 × 10−8 respectively, are exceptionally lower than those measured in C- and O-rich AGB stars and\\ncool supergiants\"},\"kind\":\"abundance\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"relative to H2\",\"value\":\"1.2e-8\"},{\"error\":\"0.85\",\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA LTE fit\",\"unit\":\"10^14 cm-2\",\"value\":\"4.83\"}],\"region\":\"equatorial region of the Homunculus nebula\",\"species\":\"SiS\",\"status\":\"detected\",\"transitions\":[\"J = 12 -\\u003e 11\"]},{\"evidence\":{\"location\":\"Sect. 3.1\",\"page\":3,\"quote\":\"After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\\n13\\nCO and 13 CN. To our knowledge, this constitutes the\\nfirst detection of Si- and S- bearing compounds in the\\noutskirts of η Car\"},\"facility\":\"ALMA Band 6\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"while the higher SiN abundance, 3.6 × 10−8 , evidences the nitrogen-rich chemistry of\\nthe ejecta. These abundances must be regarded as strict upper limits\"},\"kind\":\"abundance\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"relative to H2\",\"value\":\"3.6e-8\"},{\"error\":\"7.85\",\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA LTE fit\",\"unit\":\"10^14 cm-2\",\"value\":\"17.38\"}],\"region\":\"equatorial region of the Homunculus nebula\",\"species\":\"SiN\",\"status\":\"detected\",\"transitions\":[\"N = 5 -\\u003e 4, J = 9/2 -\\u003e 7/2\",\"N = 5 -\\u003e 4, J = 11/2 -\\u003e 9/2\"]},{\"evidence\":{\"location\":\"Sect. 3.1\",\"page\":3,\"quote\":\"After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\\n13\\nCO and 13 CN.\"},\"facility\":\"ALMA Band 6\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"0.19\",\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA LTE fit\",\"unit\":\"10^17 cm-2\",\"value\":\"2.44\"}],\"region\":\"equatorial region of the Homunculus nebula\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J = 2 -\\u003e 1\"]},{\"evidence\":{\"location\":\"Sect. 3.1\",\"page\":3,\"quote\":\"After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\\n13\\nCO and 13 CN.\"},\"facility\":\"ALMA Band 6\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"0.15\",\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA LTE fit\",\"unit\":\"10^15 cm-2\",\"value\":\"0.92\"}],\"region\":\"equatorial region of the Homunculus nebula\",\"species\":\"13CN\",\"status\":\"detected\",\"transitions\":[\"N = 2 -\\u003e 1, J = 3/2 -\\u003e 1/2\",\"N = 2 -\\u003e 1, J = 5/2 -\\u003e 3/2\"]},{\"evidence\":{\"location\":\"Sect. 3.5\",\"page\":9,\"quote\":\"In particular,\\nSO2 , one of the main reservoirs of sulphur in AGB stars\\n(Danilovich et al. 2016), has not yet been detected towards η Car. The ALMAGAL setup covers eight transitions of SO2 spanning a wide range of EL values (∼200–\\n3000 cm−1 ), allowing us to set a 3σ upper limit column\\ndensity N (SO2 )\\u003c1018 cm−2\"},\"facility\":\"ALMA Band 6\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3.5\",\"page\":9,\"quote\":\"allowing us to set a 3σ upper limit column\\ndensity N (SO2 )\\u003c1018 cm−2 following the assumptions\\nin Sect. 3.3.\"},\"kind\":\"column_density\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"1e18\"}],\"region\":\"equatorial region of the Homunculus nebula\",\"species\":\"SO2\",\"status\":\"not_detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 3.1\",\"page\":4,\"quote\":\"However, the\\nnon-detection of the 100,10 → 90,9 transition of the presumably more abundant isotopologue SiC2 at 220.773\\nGHz makes this identification highly unlikely, leaving\\nSiN as the only plausible option.\"},\"facility\":\"ALMA Band 6\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"equatorial region of the Homunculus nebula\",\"species\":\"SiC2\",\"status\":\"not_detected\",\"transitions\":[\"10(0,10) -\\u003e 9(0,9)\"]}],\"toolAction\":\"Extracting molecular detection records\",\"toolSummary\":\"Extracting molecular detections for eta Car\"}\n",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2022ApJ...939L..30B",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "ALMA Band 6 observations toward eta Car detect SiO, SiS, SiN, 13CO, and 13CN in a clumpy equatorial ring in the Homunculus nebula, marking the first detection of silicon- and sulphur-bearing molecules around eta Car. Non-detections/upper limits are also reported for SO2 and 29SiC2 / SiC2.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Sect. 3.1",
+     "page": 3,
+     "quote": "After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\n13\nCO and 13 CN. To our knowledge, this constitutes the\nfirst detection of Si- and S- bearing compounds in the\noutskirts of η Car"
+    },
+    "facility": "ALMA Band 6",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Abstract",
+       "page": 1,
+       "quote": "We find that the SiO and SiS fractional abundances in localised clumps of the ring, 6.7 × 10−9 and\n1.2 × 10−8 respectively, are exceptionally lower than those measured in C- and O-rich AGB stars and\ncool supergiants"
+      },
+      "kind": "abundance",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "relative to H2",
+      "value": "6.7e-9"
+     },
+     {
+      "error": "0.24",
+      "evidence": {
+       "location": "Table 2",
+       "page": 7,
+       "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA LTE fit",
+      "unit": "10^14 cm-2",
+      "value": "2.75"
+     }
+    ],
+    "region": "equatorial region of the Homunculus nebula",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J = 5 -> 4"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "6.7e-9",
+       "tokens": [
+        "6.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.75",
+       "tokens": [
+        "2.75"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.1",
+     "page": 3,
+     "quote": "After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\n13\nCO and 13 CN. To our knowledge, this constitutes the\nfirst detection of Si- and S- bearing compounds in the\noutskirts of η Car"
+    },
+    "facility": "ALMA Band 6",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Abstract",
+       "page": 1,
+       "quote": "We find that the SiO and SiS fractional abundances in localised clumps of the ring, 6.7 × 10−9 and\n1.2 × 10−8 respectively, are exceptionally lower than those measured in C- and O-rich AGB stars and\ncool supergiants"
+      },
+      "kind": "abundance",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "relative to H2",
+      "value": "1.2e-8"
+     },
+     {
+      "error": "0.85",
+      "evidence": {
+       "location": "Table 2",
+       "page": 7,
+       "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA LTE fit",
+      "unit": "10^14 cm-2",
+      "value": "4.83"
+     }
+    ],
+    "region": "equatorial region of the Homunculus nebula",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "J = 12 -> 11"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "1.2e-8",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.83",
+       "tokens": [
+        "4.83"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.1",
+     "page": 3,
+     "quote": "After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\n13\nCO and 13 CN. To our knowledge, this constitutes the\nfirst detection of Si- and S- bearing compounds in the\noutskirts of η Car"
+    },
+    "facility": "ALMA Band 6",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Abstract",
+       "page": 1,
+       "quote": "while the higher SiN abundance, 3.6 × 10−8 , evidences the nitrogen-rich chemistry of\nthe ejecta. These abundances must be regarded as strict upper limits"
+      },
+      "kind": "abundance",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "relative to H2",
+      "value": "3.6e-8"
+     },
+     {
+      "error": "7.85",
+      "evidence": {
+       "location": "Table 2",
+       "page": 7,
+       "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA LTE fit",
+      "unit": "10^14 cm-2",
+      "value": "17.38"
+     }
+    ],
+    "region": "equatorial region of the Homunculus nebula",
+    "species": "SiN",
+    "status": "detected",
+    "transitions": [
+     "N = 5 -> 4, J = 9/2 -> 7/2",
+     "N = 5 -> 4, J = 11/2 -> 9/2"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3.6e-8",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "17.38",
+       "tokens": [
+        "17.38"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.1",
+     "page": 3,
+     "quote": "After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\n13\nCO and 13 CN."
+    },
+    "facility": "ALMA Band 6",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "0.19",
+      "evidence": {
+       "location": "Table 2",
+       "page": 7,
+       "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA LTE fit",
+      "unit": "10^17 cm-2",
+      "value": "2.44"
+     }
+    ],
+    "region": "equatorial region of the Homunculus nebula",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 -> 1"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2.44",
+       "tokens": [
+        "2.44"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.1",
+     "page": 3,
+     "quote": "After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\n13\nCO and 13 CN."
+    },
+    "facility": "ALMA Band 6",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "0.15",
+      "evidence": {
+       "location": "Table 2",
+       "page": 7,
+       "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA LTE fit",
+      "unit": "10^15 cm-2",
+      "value": "0.92"
+     }
+    ],
+    "region": "equatorial region of the Homunculus nebula",
+    "species": "13CN",
+    "status": "detected",
+    "transitions": [
+     "N = 2 -> 1, J = 3/2 -> 1/2",
+     "N = 2 -> 1, J = 5/2 -> 3/2"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.92",
+       "tokens": [
+        "0.92"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.5",
+     "page": 9,
+     "quote": "In particular,\nSO2 , one of the main reservoirs of sulphur in AGB stars\n(Danilovich et al. 2016), has not yet been detected towards η Car. The ALMAGAL setup covers eight transitions of SO2 spanning a wide range of EL values (∼200–\n3000 cm−1 ), allowing us to set a 3σ upper limit column\ndensity N (SO2 )<1018 cm−2"
+    },
+    "facility": "ALMA Band 6",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3.5",
+       "page": 9,
+       "quote": "allowing us to set a 3σ upper limit column\ndensity N (SO2 )<1018 cm−2 following the assumptions\nin Sect. 3.3."
+      },
+      "kind": "column_density",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "1e18"
+     }
+    ],
+    "region": "equatorial region of the Homunculus nebula",
+    "species": "SO2",
+    "status": "not_detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1e18",
+       "tokens": [
+        "1018"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.1",
+     "page": 4,
+     "quote": "However, the\nnon-detection of the 100,10 → 90,9 transition of the presumably more abundant isotopologue SiC2 at 220.773\nGHz makes this identification highly unlikely, leaving\nSiN as the only plausible option."
+    },
+    "facility": "ALMA Band 6",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "equatorial region of the Homunculus nebula",
+    "species": "SiC2",
+    "status": "not_detected",
+    "transitions": [
+     "10(0,10) -> 9(0,9)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 7
+ }
+}

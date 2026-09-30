@@ -1,0 +1,1156 @@
+{
+ "bibcode": "2017ApJ...842...79M",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "646e41346bfd94c22ca71b4ca39bef71c3f54517869adc2aa4ca46868cb07659",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "85d66ac6ba5a7376688698052f69520f72929eda1d51316884d7bed1837581bf",
+  "source_layout_sha256": "8f7dce4a14e491aacb707f5160f127d16711c8c3176c5362760821880aa4164f",
+  "started": "2026-09-29T18:10:59+00:00",
+  "finished": "2026-09-29T18:14:49+00:00",
+  "conversation_id": "905166bd-3c73-4da0-9c1b-80eb5efdc1aa",
+  "usage": {
+   "input_tokens": 109657,
+   "output_tokens": 19111,
+   "thinking_tokens": 13328,
+   "cache_read_tokens": 518827,
+   "total_tokens": 128768
+  },
+  "status": "SUCCESS",
+  "attempts": 2,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2017ApJ...842...79M\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper models and reports observations of 12CO and 13CO in the circumstellar environment of Eta Carinae based on Herschel HIFI measurements.\",\"records\":[{\"evidence\":{\"location\":\"Sect. 4\",\"page\":17,\"quote\":\"The HIFI CO observations exhibit similar emission profile characteristics compared to the APEX data shown by Loinard et al. (2012): the emission is centered near −4 km s−1 and is considerably structured and asymmetric with several components of emission\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"2.0\",\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"12 CO 5 − 4      83.0      576.27    37.1       0.75    11.0 ± 2.0\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"11.0\"},{\"error\":\"2.8\",\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"12 CO 6 − 5      116.2     691.47    30.5       0.75    18.0 ± 2.8\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"18.0\"},{\"error\":\"3.9\",\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"12 CO 7 − 6      154.9     806.65    26.2       0.75    25.6 ± 3.9\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"25.6\"},{\"error\":\"1.8\",\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"12 CO 8 − 7      199.1     921.80    22.7       0.74    32.4 ± 1.8\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"32.4\"},{\"error\":\"7.2\",\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"12 CO 9 − 8      248.9    1036.91    20.7       0.74    37.4 ± 7.2\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"37.4\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4\",\"page\":18,\"quote\":\"Column densities are in the range N(12 CO) = (1.3 − 3.2) × 1017 cm−2 ; hence, the CO/H2 abundance ratio is approximately an order of magnitude lower than cosmic levels\"},\"kind\":\"column_density\",\"limit\":\"range\",\"method\":\"CASSIS\",\"unit\":\"cm-2\",\"value\":\"1.3e17-3.2e17\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 5\",\"page\":19,\"quote\":\"           Tex (K)                 40 − 90          145 − 165\"},\"kind\":\"excitation_temperature\",\"limit\":\"range\",\"method\":\"CASSIS\",\"unit\":\"K\",\"value\":\"145-165\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 5\",\"page\":19,\"quote\":\"           [12 CO/H2 ]b (10−5 )    21.7             0.43-1.1\"},\"kind\":\"abundance\",\"limit\":\"range\",\"method\":\"CASSIS\",\"unit\":\"relative to H2\",\"value\":\"0.43e-5-1.1e-5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 5\",\"page\":19,\"quote\":\"           [12 C/13 C]             4.6              2.4 − 2.6\"},\"kind\":\"isotopic_ratio\",\"limit\":\"range\",\"method\":\"CASSIS\",\"unit\":\"relative to 13CO\",\"value\":\"2.4-2.6\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4\",\"page\":18,\"quote\":\"Similarly, our results for N(13 CO) = (5.0 − 13.0) × 1016 cm−2 yield 12 C/13 C = 3.0.\"},\"kind\":\"isotopic_ratio\",\"limit\":\"none\",\"method\":\"CASSIS\",\"unit\":\"relative to 13CO\",\"value\":\"3.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"seven components (blue) in both cases with hvlsr i(km s−1 ) = −104.1, −74.9,\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"-104.1\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"seven components (blue) in both cases with hvlsr i(km s−1 ) = −104.1, −74.9,\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"-74.9\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"-26.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"4.7\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"35.1\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"67.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"131.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"28.6\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"21.3\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"62.4\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"61.2\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"34.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"32.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"33.9\"}],\"region\":\"Homunculus\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\"]},{\"evidence\":{\"location\":\"Sect. 4\",\"page\":17,\"quote\":\"Figure 13 shows two examples of the fitting to the 12 CO 8 − 7 and 13 CO 5 − 4 profiles observed with HIFI, both highly consistent with each other.\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"1.1\",\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"13 CO 5 − 4      79.3      550.93    38.6       0.75     4.1 ± 1.1\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"4.1\"},{\"error\":\"1.2\",\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"13 CO 6 − 5      111.1     661.07    32.7       0.75     6.8 ± 1.2\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"6.8\"},{\"error\":\"2.4\",\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"13 CO 8 − 7      190.4     881.28    23.9       0.74    12.3 ± 2.4\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"12.3\"},{\"error\":\"4.5\",\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"13 CO 9 − 8      237.9     991.33    20.9       0.74    14.3 ± 4.5\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"14.3\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4\",\"page\":18,\"quote\":\"Similarly, our results for N(13 CO) = (5.0 − 13.0) × 1016 cm−2 yield 12 C/13 C = 3.0.\"},\"kind\":\"column_density\",\"limit\":\"range\",\"method\":\"CASSIS\",\"unit\":\"cm-2\",\"value\":\"5.0e16-13.0e16\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 5\",\"page\":19,\"quote\":\"           Tex (K)                 40 − 90          145 − 165\"},\"kind\":\"excitation_temperature\",\"limit\":\"range\",\"method\":\"CASSIS\",\"unit\":\"K\",\"value\":\"145-165\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"seven components (blue) in both cases with hvlsr i(km s−1 ) = −104.1, −74.9,\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"-104.1\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"seven components (blue) in both cases with hvlsr i(km s−1 ) = −104.1, −74.9,\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"-74.9\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"-26.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"4.7\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"35.1\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"67.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"131.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"28.6\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"21.3\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"62.4\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"61.2\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"34.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"32.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Fig. 13 caption\",\"page\":17,\"quote\":\"= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"Gaussian profile decomposition\",\"unit\":\"km s-1\",\"value\":\"33.9\"}],\"region\":\"Homunculus\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=8-7\",\"J=9-8\"]}],\"toolAction\":\"Finishing extraction\",\"toolSummary\":\"Finish task\"}\n",
+ "extraction": {
+  "bibcode": "2017ApJ...842...79M",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper models and reports observations of 12CO and 13CO in the circumstellar environment of Eta Carinae based on Herschel HIFI measurements.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Sect. 4",
+     "page": 17,
+     "quote": "The HIFI CO observations exhibit similar emission profile characteristics compared to the APEX data shown by Loinard et al. (2012): the emission is centered near −4 km s−1 and is considerably structured and asymmetric with several components of emission"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "2.0",
+      "evidence": {
+       "location": "Table 4",
+       "page": 17,
+       "quote": "12 CO 5 − 4      83.0      576.27    37.1       0.75    11.0 ± 2.0"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "11.0"
+     },
+     {
+      "error": "2.8",
+      "evidence": {
+       "location": "Table 4",
+       "page": 17,
+       "quote": "12 CO 6 − 5      116.2     691.47    30.5       0.75    18.0 ± 2.8"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "18.0"
+     },
+     {
+      "error": "3.9",
+      "evidence": {
+       "location": "Table 4",
+       "page": 17,
+       "quote": "12 CO 7 − 6      154.9     806.65    26.2       0.75    25.6 ± 3.9"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "25.6"
+     },
+     {
+      "error": "1.8",
+      "evidence": {
+       "location": "Table 4",
+       "page": 17,
+       "quote": "12 CO 8 − 7      199.1     921.80    22.7       0.74    32.4 ± 1.8"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "32.4"
+     },
+     {
+      "error": "7.2",
+      "evidence": {
+       "location": "Table 4",
+       "page": 17,
+       "quote": "12 CO 9 − 8      248.9    1036.91    20.7       0.74    37.4 ± 7.2"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "37.4"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4",
+       "page": 18,
+       "quote": "Column densities are in the range N(12 CO) = (1.3 − 3.2) × 1017 cm−2 ; hence, the CO/H2 abundance ratio is approximately an order of magnitude lower than cosmic levels"
+      },
+      "kind": "column_density",
+      "limit": "range",
+      "method": "CASSIS",
+      "unit": "cm-2",
+      "value": "1.3e17-3.2e17"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 5",
+       "page": 19,
+       "quote": "           Tex (K)                 40 − 90          145 − 165"
+      },
+      "kind": "excitation_temperature",
+      "limit": "range",
+      "method": "CASSIS",
+      "unit": "K",
+      "value": "145-165"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 5",
+       "page": 19,
+       "quote": "           [12 CO/H2 ]b (10−5 )    21.7             0.43-1.1"
+      },
+      "kind": "abundance",
+      "limit": "range",
+      "method": "CASSIS",
+      "unit": "relative to H2",
+      "value": "0.43e-5-1.1e-5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 5",
+       "page": 19,
+       "quote": "           [12 C/13 C]             4.6              2.4 − 2.6"
+      },
+      "kind": "isotopic_ratio",
+      "limit": "range",
+      "method": "CASSIS",
+      "unit": "relative to 13CO",
+      "value": "2.4-2.6"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4",
+       "page": 18,
+       "quote": "Similarly, our results for N(13 CO) = (5.0 − 13.0) × 1016 cm−2 yield 12 C/13 C = 3.0."
+      },
+      "kind": "isotopic_ratio",
+      "limit": "none",
+      "method": "CASSIS",
+      "unit": "relative to 13CO",
+      "value": "3.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "seven components (blue) in both cases with hvlsr i(km s−1 ) = −104.1, −74.9,"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "-104.1"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "seven components (blue) in both cases with hvlsr i(km s−1 ) = −104.1, −74.9,"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "-74.9"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "-26.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "4.7"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "35.1"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "67.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "131.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "28.6"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "21.3"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "62.4"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "61.2"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "34.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "32.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "33.9"
+     }
+    ],
+    "region": "Homunculus",
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "11.0",
+       "tokens": [
+        "11.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "18.0",
+       "tokens": [
+        "18.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "25.6",
+       "tokens": [
+        "25.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "32.4",
+       "tokens": [
+        "32.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "37.4",
+       "tokens": [
+        "37.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e17-3.2e17",
+       "tokens": [
+        "1.3",
+        "3.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "145-165",
+       "tokens": [
+        "145",
+        "165"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.43e-5-1.1e-5",
+       "tokens": [
+        "0.43",
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.4-2.6",
+       "tokens": [
+        "2.4",
+        "2.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.0",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-104.1",
+       "tokens": [
+        "104.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-74.9",
+       "tokens": [
+        "74.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-26.0",
+       "tokens": [
+        "26.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.7",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "35.1",
+       "tokens": [
+        "35.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "67.0",
+       "tokens": [
+        "67.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "131.5",
+       "tokens": [
+        "131.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "28.6",
+       "tokens": [
+        "28.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "21.3",
+       "tokens": [
+        "21.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "62.4",
+       "tokens": [
+        "62.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "61.2",
+       "tokens": [
+        "61.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "34.5",
+       "tokens": [
+        "34.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "32.5",
+       "tokens": [
+        "32.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "33.9",
+       "tokens": [
+        "33.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 4",
+     "page": 17,
+     "quote": "Figure 13 shows two examples of the fitting to the 12 CO 8 − 7 and 13 CO 5 − 4 profiles observed with HIFI, both highly consistent with each other."
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "1.1",
+      "evidence": {
+       "location": "Table 4",
+       "page": 17,
+       "quote": "13 CO 5 − 4      79.3      550.93    38.6       0.75     4.1 ± 1.1"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "4.1"
+     },
+     {
+      "error": "1.2",
+      "evidence": {
+       "location": "Table 4",
+       "page": 17,
+       "quote": "13 CO 6 − 5      111.1     661.07    32.7       0.75     6.8 ± 1.2"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "6.8"
+     },
+     {
+      "error": "2.4",
+      "evidence": {
+       "location": "Table 4",
+       "page": 17,
+       "quote": "13 CO 8 − 7      190.4     881.28    23.9       0.74    12.3 ± 2.4"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "12.3"
+     },
+     {
+      "error": "4.5",
+      "evidence": {
+       "location": "Table 4",
+       "page": 17,
+       "quote": "13 CO 9 − 8      237.9     991.33    20.9       0.74    14.3 ± 4.5"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "14.3"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4",
+       "page": 18,
+       "quote": "Similarly, our results for N(13 CO) = (5.0 − 13.0) × 1016 cm−2 yield 12 C/13 C = 3.0."
+      },
+      "kind": "column_density",
+      "limit": "range",
+      "method": "CASSIS",
+      "unit": "cm-2",
+      "value": "5.0e16-13.0e16"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 5",
+       "page": 19,
+       "quote": "           Tex (K)                 40 − 90          145 − 165"
+      },
+      "kind": "excitation_temperature",
+      "limit": "range",
+      "method": "CASSIS",
+      "unit": "K",
+      "value": "145-165"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "seven components (blue) in both cases with hvlsr i(km s−1 ) = −104.1, −74.9,"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "-104.1"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "seven components (blue) in both cases with hvlsr i(km s−1 ) = −104.1, −74.9,"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "-74.9"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "-26.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "4.7"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "35.1"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "67.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "−26.0, +4.7, +35.1, +67.0, and +131.5, and respective widths h∆vi(km s−1 )"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "131.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "28.6"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "21.3"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "62.4"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "61.2"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "34.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "32.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Fig. 13 caption",
+       "page": 17,
+       "quote": "= 28.6, 21.3, 62.4, 61.2, 34.5, 32.5, and 33.9. The sum total of the fitting is"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "Gaussian profile decomposition",
+      "unit": "km s-1",
+      "value": "33.9"
+     }
+    ],
+    "region": "Homunculus",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=8-7",
+     "J=9-8"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "4.1",
+       "tokens": [
+        "4.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.8",
+       "tokens": [
+        "6.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "12.3",
+       "tokens": [
+        "12.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14.3",
+       "tokens": [
+        "14.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.0e16-13.0e16",
+       "tokens": [
+        "5.0",
+        "13.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "145-165",
+       "tokens": [
+        "145",
+        "165"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-104.1",
+       "tokens": [
+        "104.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-74.9",
+       "tokens": [
+        "74.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-26.0",
+       "tokens": [
+        "26.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.7",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "35.1",
+       "tokens": [
+        "35.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "67.0",
+       "tokens": [
+        "67.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "131.5",
+       "tokens": [
+        "131.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "28.6",
+       "tokens": [
+        "28.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "21.3",
+       "tokens": [
+        "21.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "62.4",
+       "tokens": [
+        "62.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "61.2",
+       "tokens": [
+        "61.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "34.5",
+       "tokens": [
+        "34.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "32.5",
+       "tokens": [
+        "32.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "33.9",
+       "tokens": [
+        "33.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "toolAction": "Finishing extraction",
+  "toolSummary": "Finish task"
+ },
+ "audit_summary": {
+  "exact": 2
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "bibcode": "2009AJ....137.3558S",
+ "star": "alf-ori",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "79d8a0ed41827cffd429bb4636db93692cb5955bfeba7c8806d7e4f25ab9cc87",
+  "source_layout_sha256": "88d5215ed5981ece8e53c9007a080d2b79f111c94f8240a5223cb7a20522a583",
+  "finished": "2026-09-29T20:33:55+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2009AJ....137.3558S",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Gemini/Phoenix long-slit 4.6 µm spectra of resonantly scattered CO fundamental emission around Betelgeuse and VY CMa; only the Betelgeuse results are extracted (spatially extended 12CO 1-0 R-branch emission at 0.5-3 arcsec in the wind, and possible 13CO 1-0 R16/R17 lines). The CO abundance (2.6e-5, Huggins et al. 1994) and 12C/13C ~7 for Betelgeuse are adopted from the literature and not extracted; K I is atomic.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "1-0 R1",
+     "1-0 R2",
+     "1-0 R3"
+    ],
+    "region": "circumstellar wind, extended resonantly scattered emission at ~0.5-3 arcsec (100-600 AU), brightest emission within ~2 arcsec associated with the S1 shell",
+    "facility": "Gemini South Phoenix",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.0e-12",
+      "error": "0.2e-12",
+      "limit": "none",
+      "unit": "erg s-1 cm-2 arcsec-2",
+      "method": "12CO 1-0 R2 line surface brightness at 2 arcsec from the star (Fig. 6)",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.2",
+       "quote": "1.0(±0.2)×10−12 erg s−1 cm−2 arcsec−2"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "21",
+      "error": "1.5",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "heliocentric CO emission centroid velocity (VLSR = +5 km s-1)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.2",
+       "quote": "The CO emission\ncentroid is at a heliocentric velocity of +21(±1.5) km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "15",
+      "error": "",
+      "limit": "upper",
+      "unit": "km s-1",
+      "method": "all CO emission features within ±15 km s-1 of systemic velocity",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.2",
+       "quote": "Overall, however, all CO emission features fall within\na velocity range of ±15 km s−1 of the assumed systemic\nvelocity of +21 km s−1 (heliocentric)"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "100-600",
+      "error": "",
+      "limit": "range",
+      "unit": "AU",
+      "method": "projected separation range of extended resonantly scattered CO emission (0.5-3 arcsec at 197 pc)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.2",
+       "quote": "This corresponds to separations from the star of roughly 100–600\nAU"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.2e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "mass-loss rate from analytic optically thin scattering wind model of CO R2 intensity at 2 arcsec (uncertain by factor of two)",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.2",
+       "quote": "We\nthen get roughly 1.2×10−6 M⊙ yr−1"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun",
+      "method": "total CSM mass within 5 arcsec (1000 AU) from the steady-wind interpretation",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "is only about 10−3 M⊙ ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Around Betelgeuse, 12 CO emission within ±3′′ (±12 km s−1 ) follows a mildly clumpy but otherwise\nspherical shell, smaller than its ∼55′′ shell in K i λ7699."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.0e-12",
+       "tokens": [
+        "10-12"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "21",
+       "tokens": [
+        "21"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100-600",
+       "tokens": [
+        "100",
+        "600"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e-6",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-3",
+       "tokens": [
+        "10-3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "tentative",
+    "transitions": [
+     "1-0 R16",
+     "1-0 R17"
+    ],
+    "region": "circumstellar wind, extended scattered emission (1 arcsec W slit position)",
+    "facility": "Gemini South Phoenix",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "19.0",
+      "error": "",
+      "limit": "lower",
+      "unit": "intensity ratio 12CO 1-0 R2 / 13CO 1-0 R16",
+      "method": "observed line intensity ratio from the spectrum in Fig. 3",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 4.4",
+       "quote": "for which we observe an intensity\nratio of no less than 19.0 for 12 CO 1–0 R2 to 13 CO 1–0\nR16 from the spectrum in Fig. 3."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 3 caption",
+     "quote": "Possible detections of 13 CO 1–0 R17 and R16 are also marked."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "19.0",
+       "tokens": [
+        "19.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 2
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "bibcode": "2007A&A...465..457C",
+ "star": "irc-10420",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "57ed9ac160bbed4574b6ee72cbc76c31f4225ea7c92a67e11589c5ae6d489f15",
+  "source_layout_sha256": "9d549220237a1cacd7de6e808bb8e26f39c6cf258ed07f3930749a696ef25293",
+  "finished": "2026-09-29T19:39:34+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2007A&A...465..457C",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "PdBI + IRAM 30m mapping of 12CO J=2-1 and J=1-0 in the yellow hypergiants IRC +10420 and AFGL 2343, with LVG modeling (also using high-J CO from Teyssier et al. 2006) giving a two-shell mass-loss history, temperatures and envelope mass. Only IRC +10420 results are extracted.",
+  "records": [
+   {
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1",
+     "J=1-0"
+    ],
+    "region": "inner detached shell (2.5e16-1.24e17 cm) and extended outer shell (2.2e17-5.2e17 cm); brightness minimum at centre",
+    "facility": "IRAM Plateau de Bure interferometer + IRAM 30m",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed constant in LVG model",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "XCO is assumed to be 3 10−4 and\nconstant in the envelopes."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K (T at ro = 1e17 cm, shell 1)",
+      "method": "LVG model fit, power-law temperature",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "230             1.2         37               3          0.1"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "100",
+      "error": "",
+      "limit": "none",
+      "unit": "K (T at ro = 1e17 cm, shell 2)",
+      "method": "LVG model fit, power-law temperature",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "2         2.2 1017    5.2 1017     1.2 10−4            100             0.8         25              20          0.3"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K (innermost regions)",
+      "method": "LVG model incl. high-J CO lines",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "High temperatures (∼ 200 K) are derived for the innermost regions in IRC +10420"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "37",
+      "error": "",
+      "limit": "none",
+      "unit": "km s−1 (expansion velocity, shell 1)",
+      "method": "LVG model fit",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "230             1.2         37               3          0.1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "25",
+      "error": "",
+      "limit": "none",
+      "unit": "km s−1 (expansion velocity, shell 2)",
+      "method": "LVG model fit",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "2         2.2 1017    5.2 1017     1.2 10−4            100             0.8         25              20          0.3"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M⊙ yr−1 (mass-loss rate, inner shell)",
+      "method": "LVG model fit",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.1",
+       "quote": "Another important mass-loss period (3 10−4 M yr−1 ) then\nstarted, lasting ∼ 800 yr and resulting in the innermost shell,"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.2e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M⊙ yr−1 (mass-loss rate, outer shell)",
+      "method": "LVG model fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.1",
+       "quote": "The first\nmass-loss episode (1.2 10−4 M yr−1 ) lasted ∼ 3800 yr and is"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "M⊙ (total circumstellar mass)",
+      "method": "LVG model of 12CO",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.2",
+       "quote": "these YHGs are ∼ 4 M for AFGL 2343 and ∼ 1 M for\nIRC +10420."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The CSE around IRC +10420 shows a rounded extended halo surrounding a bright inner region, with both components presenting aspherical\ncharacteristics."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100",
+       "tokens": [
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "37",
+       "tokens": [
+        "37"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "25",
+       "tokens": [
+        "25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e-4",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1",
+       "tokens": [
+        "1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

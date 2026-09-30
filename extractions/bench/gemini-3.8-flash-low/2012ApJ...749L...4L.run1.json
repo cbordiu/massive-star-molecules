@@ -1,0 +1,1137 @@
+{
+ "bibcode": "2012ApJ...749L...4L",
+ "ok": true,
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode, stream-json stdin",
+  "model": "gemini-3.8-flash-low",
+  "input_mode": "full text inline, no files, tool use rejected",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "prompt_sha256": "3e97b38f4301ba1a170c26c83c94fa270575771ac683ff74436587a39d544adf",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "sources": {
+   "reading_order": {
+    "chars": 24658,
+    "sha256": "5cb48498c22d488d9866d179e70bc3a616c5d03e4b367864474897bea64d1c5e"
+   },
+   "layout": {
+    "chars": 28331,
+    "sha256": "601f37161a8e10f4abe8a5d566b85664c88a4ecd7e7c96844ed0590205e0a92d"
+   }
+  },
+  "source_sha256": "5cb48498c22d488d9866d179e70bc3a616c5d03e4b367864474897bea64d1c5e",
+  "started": "2026-09-30T07:43:41+00:00",
+  "finished": "2026-09-30T07:44:38+00:00",
+  "conversation_id": "060ee2a8-7e3a-4094-b627-c491e185bea9",
+  "usage": {
+   "input_tokens": 30518,
+   "output_tokens": 4700,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 0,
+   "total_tokens": 35218
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T07:44:03+00:00",
+    "seconds": 21.5,
+    "ok": false,
+    "reason": "model took tool steps: {'tool': 1}",
+    "conversation_id": "12473853-4d7e-4c7d-9d21-21ef0878c486",
+    "usage": {
+     "input_tokens": 30520,
+     "output_tokens": 5140,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "total_tokens": 35660
+    },
+    "events": {
+     "user_input": 1,
+     "agent_response": 1,
+     "tool": 1,
+     "finish": 1
+    }
+   },
+   {
+    "at": "2026-09-30T07:44:38+00:00",
+    "seconds": 15.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "060ee2a8-7e3a-4094-b627-c491e185bea9",
+    "usage": {
+     "input_tokens": 30518,
+     "output_tokens": 4700,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "total_tokens": 35218
+    },
+    "events": {
+     "user_input": 1,
+     "agent_response": 1,
+     "finish": 1
+    }
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012ApJ...749L...4L\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"Sub-millimeter spectroscopic observations with APEX (FLASH and CHAMP+) detecting CO, 13CO, CN, HCO+, HCN, H13CN, HNC, and N2H+ toward the Homunculus Nebula of eta Carinae. Integrated intensities, column densities, and abundances are reported.\",\"records\":[{\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"CO(3-2)        345795.9899              FLASH        17.5     0.73    24.0 ± 3.6\"},\"facility\":\"APEX\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"3.6\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"CO(3-2)        345795.9899              FLASH        17.5     0.73    24.0 ± 3.6\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"24.0\"},{\"error\":\"4.8\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"CO(4-3)        460148.8125              FLASH        13.3     0.60     31.8 ± 4.8\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"31.8\"},{\"error\":\"11.0\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"CO(6-5)        691473.0763             CHAMP+         9.0     0.48    73.5 ± 11.0\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"73.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"CO        6.5 × 1018 2.2 × 10−4              1\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE (myXCLASS)\",\"unit\":\"cm-2\",\"value\":\"6.5e18\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"CO        6.5 × 1018 2.2 × 10−4              1\"},\"kind\":\"abundance\",\"limit\":\"none\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"unit\":\"relative to H2\",\"value\":\"2.2e-4\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":6,\"quote\":\"we find that all the CO and 13 CO\\nlines can be reproduced for an excitation temperature of order 70 K and a source size of order 1′′ .\"},\"kind\":\"excitation_temperature\",\"limit\":\"none\",\"method\":\"LTE (myXCLASS)\",\"unit\":\"K\",\"value\":\"70\"}],\"region\":\"Homunculus Nebula\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=3-2\",\"J=4-3\",\"J=6-5\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"13 CO(3-2)     330587.9653              FLASH        17.5     0.73      7.4 ± 1.1\"},\"facility\":\"APEX\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"1.1\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"13 CO(3-2)     330587.9653              FLASH        17.5     0.73      7.4 ± 1.1\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"7.4\"},{\"error\":\"3.1\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"13 CO(6-5)     661067.2766             CHAMP+         9.0     0.48     20.9 ± 3.1\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"20.9\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE (myXCLASS)\",\"unit\":\"cm-2\",\"value\":\"1.4e18\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1\"},\"kind\":\"abundance\",\"limit\":\"none\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"unit\":\"relative to H2\",\"value\":\"4.7e-5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"myXCLASS LTE column density ratio\",\"unit\":\"relative to CO\",\"value\":\"2.2e-1\"}],\"region\":\"Homunculus Nebula\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J=3-2\",\"J=6-5\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"CN(3-2)  d     340247.7700              FLASH        17.5     0.73      3.7 ± 0.6\"},\"facility\":\"APEX FLASH\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"0.6\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"CN(3-2)  d     340247.7700              FLASH        17.5     0.73      3.7 ± 0.6\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"3.7\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE (myXCLASS)\",\"unit\":\"cm-2\",\"value\":\"9.0e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3\"},\"kind\":\"abundance\",\"limit\":\"none\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"unit\":\"relative to H2\",\"value\":\"3.0e-7\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"myXCLASS LTE column density ratio\",\"unit\":\"relative to CO\",\"value\":\"1.4e-3\"}],\"region\":\"Homunculus Nebula\",\"species\":\"CN\",\"status\":\"detected\",\"transitions\":[\"N=3-2\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"HCO+ (4-3) 356734.2230                   FLASH        17.5     0.73     10.1 ± 1.5\"},\"facility\":\"APEX FLASH\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"1.5\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"HCO+ (4-3) 356734.2230                   FLASH        17.5     0.73     10.1 ± 1.5\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"10.1\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE (myXCLASS)\",\"unit\":\"cm-2\",\"value\":\"1.7e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4\"},\"kind\":\"abundance\",\"limit\":\"none\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"unit\":\"relative to H2\",\"value\":\"5.7e-8\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"myXCLASS LTE column density ratio\",\"unit\":\"relative to CO\",\"value\":\"2.6e-4\"}],\"region\":\"Homunculus Nebula\",\"species\":\"HCO+\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"HCN(4-3)       354505.4773              FLASH        17.5     0.73     10.7 ± 1.6\"},\"facility\":\"APEX FLASH\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"1.6\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"HCN(4-3)       354505.4773              FLASH        17.5     0.73     10.7 ± 1.6\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"10.7\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE (myXCLASS)\",\"unit\":\"cm-2\",\"value\":\"5.5e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4\"},\"kind\":\"abundance\",\"limit\":\"none\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"unit\":\"relative to H2\",\"value\":\"1.8e-7\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"myXCLASS LTE column density ratio\",\"unit\":\"relative to CO\",\"value\":\"8.5e-4\"}],\"region\":\"Homunculus Nebula\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"H13 CN(4-3) 345339.7694                   FLASH        17.5     0.73      8.3 ± 1.2\"},\"facility\":\"APEX FLASH\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"1.2\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"H13 CN(4-3) 345339.7694                   FLASH        17.5     0.73      8.3 ± 1.2\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"8.3\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE (myXCLASS)\",\"unit\":\"cm-2\",\"value\":\"3.1e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4\"},\"kind\":\"abundance\",\"limit\":\"none\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"unit\":\"relative to H2\",\"value\":\"1.0e-7\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"myXCLASS LTE column density ratio\",\"unit\":\"relative to CO\",\"value\":\"4.8e-4\"}],\"region\":\"Homunculus Nebula\",\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"HNC(4-3)       362630.3030              FLASH        17.5     0.73      7.0 ± 1.0\"},\"facility\":\"APEX FLASH\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"1.0\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"HNC(4-3)       362630.3030              FLASH        17.5     0.73      7.0 ± 1.0\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"7.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE (myXCLASS)\",\"unit\":\"cm-2\",\"value\":\"2.1e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4\"},\"kind\":\"abundance\",\"limit\":\"none\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"unit\":\"relative to H2\",\"value\":\"7.0e-8\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"myXCLASS LTE column density ratio\",\"unit\":\"relative to CO\",\"value\":\"3.2e-4\"}],\"region\":\"Homunculus Nebula\",\"species\":\"HNC\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"N2 H+ (4-3) 372672.4645                  FLASH        17.5     0.73     24.5 ± 3.7\"},\"facility\":\"APEX FLASH\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"3.7\",\"evidence\":{\"location\":\"Table 1\",\"page\":4,\"quote\":\"N2 H+ (4-3) 372672.4645                  FLASH        17.5     0.73     24.5 ± 3.7\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"24.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE (myXCLASS)\",\"unit\":\"cm-2\",\"value\":\"6.1e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4\"},\"kind\":\"abundance\",\"limit\":\"none\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"unit\":\"relative to H2\",\"value\":\"2.0e-7\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":8,\"quote\":\"N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"myXCLASS LTE column density ratio\",\"unit\":\"relative to CO\",\"value\":\"9.4e-4\"}],\"region\":\"Homunculus Nebula\",\"species\":\"N2H+\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]}],\"toolAction\":\"Finalizing data extraction\",\"toolSummary\":\"Extracting molecular detections and quantities for 2012ApJ...749L...4L\"}\n",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012ApJ...749L...4L",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Sub-millimeter spectroscopic observations with APEX (FLASH and CHAMP+) detecting CO, 13CO, CN, HCO+, HCN, H13CN, HNC, and N2H+ toward the Homunculus Nebula of eta Carinae. Integrated intensities, column densities, and abundances are reported.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 4,
+     "quote": "CO(3-2)        345795.9899              FLASH        17.5     0.73    24.0 ± 3.6"
+    },
+    "facility": "APEX",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "3.6",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "CO(3-2)        345795.9899              FLASH        17.5     0.73    24.0 ± 3.6"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "24.0"
+     },
+     {
+      "error": "4.8",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "CO(4-3)        460148.8125              FLASH        13.3     0.60     31.8 ± 4.8"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "31.8"
+     },
+     {
+      "error": "11.0",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "CO(6-5)        691473.0763             CHAMP+         9.0     0.48    73.5 ± 11.0"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "73.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "CO        6.5 × 1018 2.2 × 10−4              1"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE (myXCLASS)",
+      "unit": "cm-2",
+      "value": "6.5e18"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "CO        6.5 × 1018 2.2 × 10−4              1"
+      },
+      "kind": "abundance",
+      "limit": "none",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "unit": "relative to H2",
+      "value": "2.2e-4"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 6,
+       "quote": "we find that all the CO and 13 CO\nlines can be reproduced for an excitation temperature of order 70 K and a source size of order 1′′ ."
+      },
+      "kind": "excitation_temperature",
+      "limit": "none",
+      "method": "LTE (myXCLASS)",
+      "unit": "K",
+      "value": "70"
+     }
+    ],
+    "region": "Homunculus Nebula",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=3-2",
+     "J=4-3",
+     "J=6-5"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "24.0",
+       "tokens": [
+        "24.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "31.8",
+       "tokens": [
+        "31.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "73.5",
+       "tokens": [
+        "73.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.5e18",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2e-4",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 4,
+     "quote": "13 CO(3-2)     330587.9653              FLASH        17.5     0.73      7.4 ± 1.1"
+    },
+    "facility": "APEX",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "1.1",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "13 CO(3-2)     330587.9653              FLASH        17.5     0.73      7.4 ± 1.1"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "7.4"
+     },
+     {
+      "error": "3.1",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "13 CO(6-5)     661067.2766             CHAMP+         9.0     0.48     20.9 ± 3.1"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "20.9"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE (myXCLASS)",
+      "unit": "cm-2",
+      "value": "1.4e18"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1"
+      },
+      "kind": "abundance",
+      "limit": "none",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "unit": "relative to H2",
+      "value": "4.7e-5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "13 CO     1.4 × 10 18  4.7 × 10 −5 2.2 × 10 −1"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "myXCLASS LTE column density ratio",
+      "unit": "relative to CO",
+      "value": "2.2e-1"
+     }
+    ],
+    "region": "Homunculus Nebula",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=3-2",
+     "J=6-5"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "7.4",
+       "tokens": [
+        "7.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20.9",
+       "tokens": [
+        "20.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.4e18",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.7e-5",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2e-1",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 4,
+     "quote": "CN(3-2)  d     340247.7700              FLASH        17.5     0.73      3.7 ± 0.6"
+    },
+    "facility": "APEX FLASH",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "0.6",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "CN(3-2)  d     340247.7700              FLASH        17.5     0.73      3.7 ± 0.6"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "3.7"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE (myXCLASS)",
+      "unit": "cm-2",
+      "value": "9.0e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3"
+      },
+      "kind": "abundance",
+      "limit": "none",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "unit": "relative to H2",
+      "value": "3.0e-7"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "CN        9.0 × 10 15  3.0 × 10 −7 1.4 × 10−3"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "myXCLASS LTE column density ratio",
+      "unit": "relative to CO",
+      "value": "1.4e-3"
+     }
+    ],
+    "region": "Homunculus Nebula",
+    "species": "CN",
+    "status": "detected",
+    "transitions": [
+     "N=3-2"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.7",
+       "tokens": [
+        "3.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.0e15",
+       "tokens": [
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.0e-7",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.4e-3",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 4,
+     "quote": "HCO+ (4-3) 356734.2230                   FLASH        17.5     0.73     10.1 ± 1.5"
+    },
+    "facility": "APEX FLASH",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "1.5",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "HCO+ (4-3) 356734.2230                   FLASH        17.5     0.73     10.1 ± 1.5"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "10.1"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE (myXCLASS)",
+      "unit": "cm-2",
+      "value": "1.7e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4"
+      },
+      "kind": "abundance",
+      "limit": "none",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "unit": "relative to H2",
+      "value": "5.7e-8"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "HCO+ 1.7 × 1015 5.7 × 10−8 2.6 × 10−4"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "myXCLASS LTE column density ratio",
+      "unit": "relative to CO",
+      "value": "2.6e-4"
+     }
+    ],
+    "region": "Homunculus Nebula",
+    "species": "HCO+",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 4,
+      "similarity": 0.98
+     },
+     "values": [
+      {
+       "value": "10.1",
+       "tokens": [
+        "10.1"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 4,
+        "similarity": 0.98
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.7e15",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.7e-8",
+       "tokens": [
+        "5.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.6e-4",
+       "tokens": [
+        "2.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 4,
+     "quote": "HCN(4-3)       354505.4773              FLASH        17.5     0.73     10.7 ± 1.6"
+    },
+    "facility": "APEX FLASH",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "1.6",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "HCN(4-3)       354505.4773              FLASH        17.5     0.73     10.7 ± 1.6"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "10.7"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE (myXCLASS)",
+      "unit": "cm-2",
+      "value": "5.5e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4"
+      },
+      "kind": "abundance",
+      "limit": "none",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "unit": "relative to H2",
+      "value": "1.8e-7"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "HCN       5.5 × 1015 1.8 × 10−7 8.5 × 10−4"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "myXCLASS LTE column density ratio",
+      "unit": "relative to CO",
+      "value": "8.5e-4"
+     }
+    ],
+    "region": "Homunculus Nebula",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "10.7",
+       "tokens": [
+        "10.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.5e15",
+       "tokens": [
+        "5.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.8e-7",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.5e-4",
+       "tokens": [
+        "8.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 4,
+     "quote": "H13 CN(4-3) 345339.7694                   FLASH        17.5     0.73      8.3 ± 1.2"
+    },
+    "facility": "APEX FLASH",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "1.2",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "H13 CN(4-3) 345339.7694                   FLASH        17.5     0.73      8.3 ± 1.2"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "8.3"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE (myXCLASS)",
+      "unit": "cm-2",
+      "value": "3.1e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4"
+      },
+      "kind": "abundance",
+      "limit": "none",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "unit": "relative to H2",
+      "value": "1.0e-7"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "H13 CN 3.1 × 1015 1.0 × 10−7 4.8 × 10−4"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "myXCLASS LTE column density ratio",
+      "unit": "relative to CO",
+      "value": "4.8e-4"
+     }
+    ],
+    "region": "Homunculus Nebula",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 4,
+      "similarity": 1.0
+     },
+     "values": [
+      {
+       "value": "8.3",
+       "tokens": [
+        "8.3"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 4,
+        "similarity": 1.0
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.1e15",
+       "tokens": [
+        "3.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0e-7",
+       "tokens": [
+        "10-7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.8e-4",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 4,
+     "quote": "HNC(4-3)       362630.3030              FLASH        17.5     0.73      7.0 ± 1.0"
+    },
+    "facility": "APEX FLASH",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "1.0",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "HNC(4-3)       362630.3030              FLASH        17.5     0.73      7.0 ± 1.0"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "7.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE (myXCLASS)",
+      "unit": "cm-2",
+      "value": "2.1e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4"
+      },
+      "kind": "abundance",
+      "limit": "none",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "unit": "relative to H2",
+      "value": "7.0e-8"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "HNC       2.1 × 1015 7.0 × 10−8 3.2 × 10−4"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "myXCLASS LTE column density ratio",
+      "unit": "relative to CO",
+      "value": "3.2e-4"
+     }
+    ],
+    "region": "Homunculus Nebula",
+    "species": "HNC",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "7.0",
+       "tokens": [
+        "7.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.1e15",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.0e-8",
+       "tokens": [
+        "7.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.2e-4",
+       "tokens": [
+        "3.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 4,
+     "quote": "N2 H+ (4-3) 372672.4645                  FLASH        17.5     0.73     24.5 ± 3.7"
+    },
+    "facility": "APEX FLASH",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "3.7",
+      "evidence": {
+       "location": "Table 1",
+       "page": 4,
+       "quote": "N2 H+ (4-3) 372672.4645                  FLASH        17.5     0.73     24.5 ± 3.7"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "24.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE (myXCLASS)",
+      "unit": "cm-2",
+      "value": "6.1e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4"
+      },
+      "kind": "abundance",
+      "limit": "none",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "unit": "relative to H2",
+      "value": "2.0e-7"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 8,
+       "quote": "N2 H+     6.1 × 1015 2.0 × 10−7 9.4 × 10−4"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "myXCLASS LTE column density ratio",
+      "unit": "relative to CO",
+      "value": "9.4e-4"
+     }
+    ],
+    "region": "Homunculus Nebula",
+    "species": "N2H+",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 4,
+      "similarity": 0.98
+     },
+     "values": [
+      {
+       "value": "24.5",
+       "tokens": [
+        "24.5"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 4,
+        "similarity": 0.98
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.1e15",
+       "tokens": [
+        "6.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0e-7",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.4e-4",
+       "tokens": [
+        "9.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 5,
+  "fuzzy": 3
+ }
+}

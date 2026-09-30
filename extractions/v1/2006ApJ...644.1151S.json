@@ -1,0 +1,74 @@
+{
+ "bibcode": "2006ApJ...644.1151S",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "3e0e4b53e70197c5a7545eae3d8dc76aeb3a47d14de07cd75914592a7cd77219",
+  "schema_sha256": "65cf1c18637516da94d146d9d1c171e465ef80d208869ce2980856b9ca0006cc",
+  "source_sha256": "a22bb14cc9485359eccef5e2a9a56265b65671e38e1a0ba9570f0bccb4976c3b",
+  "started": "2026-09-29T17:53:57+00:00",
+  "finished": "2026-09-29T17:55:15+00:00",
+  "conversation_id": "09f77a2b-5f9b-4fe1-bd3d-79bb1206585a",
+  "usage": {
+   "input_tokens": 39309,
+   "output_tokens": 8557,
+   "thinking_tokens": 8139,
+   "cache_read_tokens": 81460,
+   "total_tokens": 47866
+  },
+  "status": "SUCCESS"
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJ...644.1151S\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports high-resolution near-IR spectra mapping H2 v=1-0 S(1) emission from the thin outer shell of the Homunculus Nebula around eta Car.\",\"records\":[{\"evidence\":{\"location\":\"Sect. 3\",\"page\":4,\"quote\":\"Three distinct kinematic components can be seen in Figures 2 and 3: 1) A thin outer shell of H2\"},\"facility\":\"Phoenix spectrograph on Gemini South\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"600\"}],\"region\":\"thin outer shell\",\"species\":\"H2\",\"status\":\"detected\",\"transitions\":[\"v=1–0 S(1)\"]}],\"toolAction\":\"Finishing the task\",\"toolSummary\":\"Finish task\"}\n",
+ "extraction": {
+  "bibcode": "2006ApJ...644.1151S",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports high-resolution near-IR spectra mapping H2 v=1-0 S(1) emission from the thin outer shell of the Homunculus Nebula around eta Car.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Sect. 3",
+     "page": 4,
+     "quote": "Three distinct kinematic components can be seen in Figures 2 and 3: 1) A thin outer shell of H2"
+    },
+    "facility": "Phoenix spectrograph on Gemini South",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "600"
+     }
+    ],
+    "region": "thin outer shell",
+    "species": "H2",
+    "status": "detected",
+    "transitions": [
+     "v=1–0 S(1)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "600",
+       "tokens": [
+        "600"
+       ],
+       "in_quote": false
+      }
+     ]
+    }
+   }
+  ],
+  "toolAction": "Finishing the task",
+  "toolSummary": "Finish task"
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

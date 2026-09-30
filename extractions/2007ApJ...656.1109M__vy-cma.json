@@ -1,0 +1,389 @@
+{
+ "bibcode": "2007ApJ...656.1109M",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "fb49f430668b97e3e5f6fd07d0493dbe32df57d664f52a809f581fb8058337bd",
+  "source_layout_sha256": "4bd394748faf69e2caa35f7e66285eed313e824421b3966d215833ed8e28bcec",
+  "finished": "2026-09-29T20:30:38+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2007ApJ...656.1109M",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "SMA 1.3 mm interferometric observations of VY CMa in 12CO(2-1), 13CO(2-1) and SO(6_5-5_4) plus continuum; the envelope is resolved into a slowly expanding shell and a high-velocity bipolar outflow, modelled with an LVG radiative transfer code.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "slowly expanding envelope (~15 km/s) plus high-velocity bipolar outflow; extends to ~7 arcsec",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "65",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "SMA spectrum convolved to 19.7 arcsec JCMT beam",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2.2",
+       "quote": "We estimate the integrated intensity of the 12 CO(2-1) line to 65 K km s−1 ,"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "15",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "expansion velocity of the spherical envelope, LVG model",
+      "evidence": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "Envelope expansion velocity                 15 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "45",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "outflow velocity in bipolar lobes at outer radius, model",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4",
+       "quote": "velope, to 45 km s−1 at the outer radius. The bipolar\noutflow is found to be very open, with an opening angle\nof 120◦ , and inclines at 15◦ from the line of sight."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted power law T(r) = 500 K (2.25e15 cm/r)^0.7 in the LVG model",
+      "evidence": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "Gas temperature in the envelope             500 (2.25 1015 cm/r)0.7 K"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in the model, following Kemper et al. (2003)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "f=[CO]/[H2 ]                                3 10−4"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.15",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "total molecular gas mass in the envelope from the model",
+      "evidence": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "Total molecular gas mass in the envelope    0.15 M⊙"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "The 12 CO(2-1) emission (Fig.2) extends to ∼ 7′′\naround the central star and is detected over a (LSR)\nvelocity range −25 to 70 km s−1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "65",
+       "tokens": [
+        "65"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "45",
+       "tokens": [
+        "45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.15",
+       "tokens": [
+        "0.15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "mostly bipolar outflow; emission around systemic velocity weakly detected",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "4",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "SMA spectrum convolved to 19.7 arcsec beam",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2.2",
+       "quote": "The integrated intensities of\nthe 13 CO(2-1) and SO(65 -54 ) lines are estimated to 4\nK km s−1 and 28 K km s−1 , respectively."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "model prediction of 13CO(2-1) line strength compared to SMA data",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4",
+       "quote": "By comparing the model prediction for the strength\nof the 13 CO(2-1) line with our SMA observations, we\nestimate the isotopic ratio 12 C/13 C = 60."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "The two peaks are well detected at velocities ∼ −5 and +50 km s−1 , and separated by ∼ 2′′ . The\nemission around the systemic velocity is weakly detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "6_5-5_4"
+    ],
+    "region": "close to the star and in the bipolar outflow (same regions as 12CO)",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "28",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "SMA spectrum convolved to 19.7 arcsec beam",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2.2",
+       "quote": "The integrated intensities of\nthe 13 CO(2-1) and SO(65 -54 ) lines are estimated to 4\nK km s−1 and 28 K km s−1 , respectively."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "optically thin emission, assumed Tex = 40 K",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.3",
+       "quote": "we\nestimate a SO column density ∼ 1016 cm−2 towards the\ncenter."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (Sahai & Wannier 1992)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.3",
+       "quote": "Assuming optically thin emission and an excitation\ntemperature of Tex = 40 K (Sahai & Wannier 1992)"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin emission, assumed Tex = 40 K",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.3",
+       "quote": "The corresponding SO abundance relative to H2\nis ∼ 10−6 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2.3",
+     "quote": "From our\nSMA observations, the SO and CO morphology and kinematics are similar, implying that SO is present both close\nto the star and in the bipolar outflow."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "28",
+       "tokens": [
+        "28"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e16",
+       "tokens": [
+        "1016"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-6",
+       "tokens": [
+        "10-6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 3
+ }
+}

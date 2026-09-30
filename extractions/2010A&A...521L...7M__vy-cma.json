@@ -1,0 +1,246 @@
+{
+ "bibcode": "2010A&A...521L...7M",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "40ecf2c4dd9187a5611e9a200a3b058759af0735902429ef4bcb2668b162e692",
+  "source_layout_sha256": "06074cb5513a9bcff6dc7578a966e4b15c6f83e2ac1adefa50394da1f2d9a634",
+  "finished": "2026-09-29T20:31:59+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2010A&A...521L...7M",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Herschel/HIFI observations of the ortho-NH3 JK=1_0-0_0 and ortho-H2O 1_10-1_01 ground-state lines toward four O-rich stars; only VY CMa is extracted: both lines detected, with integrated intensities from Table 1 and an NH3 abundance from RATRAN modelling.",
+  "records": [
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "JK = 1_0-0_0 (ortho)"
+    ],
+    "region": "envelope; emission region outer radius 3.5e16 cm (2.1 arcsec) in the model",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "15.5",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T_MB)",
+      "method": "",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "VY CMa        07 22 58.3    −25 46 03 1.1 {3} (0.8–3.4) 10−4 {4} 35 {4} [−23.7, 64.3]   15.5     1.8 × 10−4 3.5 × 1016 2.1 3 10−6"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "-23.7 - 64.3",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (LSR velocity range, FWZP)",
+      "method": "",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "VY CMa        07 22 58.3    −25 46 03 1.1 {3} (0.8–3.4) 10−4 {4} 35 {4} [−23.7, 64.3]   15.5     1.8 × 10−4 3.5 × 1016 2.1 3 10−6"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "RATRAN Monte Carlo non-LTE radiative transfer, Mdot = 1.8e-4 Msun/yr, D = 1.1 kpc",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "VY CMa        07 22 58.3    −25 46 03 1.1 {3} (0.8–3.4) 10−4 {4} 35 {4} [−23.7, 64.3]   15.5     1.8 × 10−4 3.5 × 1016 2.1 3 10−6"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3.5e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm (outer radius of NH3 distribution)",
+      "method": "RATRAN model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "VY CMa        07 22 58.3    −25 46 03 1.1 {3} (0.8–3.4) 10−4 {4} 35 {4} [−23.7, 64.3]   15.5     1.8 × 10−4 3.5 × 1016 2.1 3 10−6"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.30",
+      "error": "",
+      "limit": "none",
+      "unit": "NH3/H2O integrated line intensity ratio",
+      "method": "observed ratio of ground-state lines",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1",
+       "quote": "The\nNH3 /H2 O line ratios are ≈ 0.50, 0.30, 0.28, and 0.42 for IK Tau,\nVY CMa, OH 26.5+0.6, and IRC+10420, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We find remarkably strong NH3 emission in all of our objects with the NH3 line intensities rivaling those of the ground state H2 O line."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "15.5",
+       "tokens": [
+        "15.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-23.7 - 64.3",
+       "tokens": [
+        "23.7",
+        "64.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-6",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.5e16",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.30",
+       "tokens": [
+        "0.30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "JKa,Kc = 1_1,0-1_0,1 (ortho)"
+    ],
+    "region": "whole envelope (self-absorption in blue wing)",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "51.2",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T_MB)",
+      "method": "",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "[−34, 79]     51.2"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "-34 - 79",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (LSR velocity range, FWZP)",
+      "method": "",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "[−34, 79]     51.2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "Furthermore, we\npoint out the clear self absorption in the blue wing of the H2 O\nlines toward IK Tau and VY CMa, which proves that the line\nemitting region covers the whole envelope."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "51.2",
+       "tokens": [
+        "51.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-34 - 79",
+       "tokens": [
+        "34",
+        "79"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 2
+ }
+}

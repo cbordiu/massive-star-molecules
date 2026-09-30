@@ -1,0 +1,370 @@
+{
+ "bibcode": "2010ApJ...713..429J",
+ "star": "g79-29",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "5d8394cef94b8ddea72353b74a3a22f2a05393f4f0b610fea1bd8be79358c0f8",
+  "source_layout_sha256": "1895157ee8318089a031815a6818112af39326e019959ab0b4b2173091d72ac2",
+  "finished": "2026-09-29T19:41:34+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2010ApJ...713..429J",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Spitzer IRAC/MIPS/IRS data plus IRAM 30m CO J=2-1 and SMT CO J=4-3 maps reveal two CO shells between the two 24 µm dust shells, and H2 0-0 S(0)/S(1) lines in the central-object and shell IRS spectra (claimed first H2 detection in an LBV spectrum, though the paper admits a possible foreground/DR 15 origin). The H2 S(0) detection toward the IRDC slit and the CO2 ice absorption (IRDC only) are excluded as ambient-cloud material; PAH bands are treated as dust features and not extracted.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "inner CO shell/arc coincident with the inner 24 µm dust shell (western half), velocity range -3.2 to -2.6 km/s",
+    "facility": "IRAM 30m HERA (degraded to 18 arcsec)",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "11.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K (peak TA*)",
+      "method": "peak of velocity-integrated map, -3.2 to -2.6 km/s (Fig. 6)",
+      "evidence": {
+       "page": 9,
+       "location": "Fig. 6 caption",
+       "quote": "Contours are 40 % – 90 % of the peak value (11.8 K in TA∗ scale), in steps of 10 %."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.2",
+     "quote": "In Figure 6, an arc-like feature dominates the\nmap, in good coincidence with the 24 µm inner\nshell, especially in the western half."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "11.8",
+       "tokens": [
+        "11.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 4 → 3"
+    ],
+    "region": "thin inner CO shell (southwestern field), velocity range -3.2 to -2.6 km/s, unresolved at 18 arcsec",
+    "facility": "SMT 10.4 m SORAL-490",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K (peak TA*)",
+      "method": "peak of velocity-integrated map, -3.2 to -2.6 km/s (Fig. 6)",
+      "evidence": {
+       "page": 9,
+       "location": "Fig. 6 caption",
+       "quote": "Contours are 25 % – 95 % of the peak\nvalue (1.8 K in TA∗ scale), in steps of 10 %."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.2",
+     "quote": "The J = 4 → 3\nline emission depicts part of a remarkable thin\nshell, unresolved even at 18′′ of resolution."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "1.8",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "second (outer) CO shell / shocked southwestern clump outside the inner 24 µm shell, velocity range +3.4 to +4.0 km/s",
+    "facility": "IRAM 30m HERA (degraded to 18 arcsec)",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "10.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K (peak TA*)",
+      "method": "peak of velocity-integrated map, +3.4 to +4.0 km/s (Fig. 7)",
+      "evidence": {
+       "page": 10,
+       "location": "Fig. 7 caption",
+       "quote": "Left: contours are 30 % –\n90 % of the peak value (10.8 K in TA∗ scale), in steps of 10 %."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.2",
+     "quote": "The shocked clump, unresolved in Paper I, is\nclearly seen in Figure 7."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "10.8",
+       "tokens": [
+        "10.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 4 → 3"
+    ],
+    "region": "second (outer) CO shell / shocked southwestern clump, velocity range +3.4 to +4.0 km/s",
+    "facility": "SMT 10.4 m SORAL-490",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "3.4",
+      "error": "",
+      "limit": "none",
+      "unit": "K (peak TA*)",
+      "method": "peak of velocity-integrated map, +3.4 to +4.0 km/s (Fig. 7)",
+      "evidence": {
+       "page": 10,
+       "location": "Fig. 7 caption",
+       "quote": "Right: contours are 25 % – 95 % of the peak\nvalue (3.4 K in TA∗ scale), in steps of 10 %."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.2",
+     "quote": "The southwestern feature, also observed in the\nJ = 4 → 3 line emission, looks like part of a second CO shell."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "3.4",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2",
+    "status": "detected",
+    "transitions": [
+     "0-0 S(0)",
+     "0-0 S(1)"
+    ],
+    "region": "central object (IRS slit on the LBV star and its surroundings); paper notes the lines may arise from a foreground component or DR 15",
+    "facility": "Spitzer IRS (SH/LH high resolution)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "4.0",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "1e-14 erg cm-2 s-1",
+      "method": "Gaussian fit, line flux of 0-0 S(1) at 17.03 µm",
+      "evidence": {
+       "page": 13,
+       "location": "Table 2",
+       "quote": "H2 0-0 S(1)                17.03        4.0 (0.5)                 19 (6)"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "13",
+      "error": "4",
+      "limit": "none",
+      "unit": "1e-14 erg cm-2 s-1",
+      "method": "Gaussian fit, line flux of 0-0 S(0) at 28.21 µm",
+      "evidence": {
+       "page": 13,
+       "location": "Table 2",
+       "quote": "H2 0-0 S(0)                28.21          13 (4)                  25 (6)               11 (2)"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. 6",
+     "quote": "optically thin quadrupole transitions in two regions of G79.29+0.46, the central object and the\nshell, which is the first detection of H2 in the spectrum of a LBV star."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "4.0",
+       "tokens": [
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "13",
+       "tokens": [
+        "13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2",
+    "status": "detected",
+    "transitions": [
+     "0-0 S(0)",
+     "0-0 S(1)"
+    ],
+    "region": "the shell (IRS slit where the ring nebula is most prominent); paper notes the lines may arise from a foreground component or DR 15",
+    "facility": "Spitzer IRS (SL/LL low resolution)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "19",
+      "error": "6",
+      "limit": "none",
+      "unit": "1e-14 erg cm-2 s-1",
+      "method": "Gaussian fit, line flux of 0-0 S(1) at 17.03 µm",
+      "evidence": {
+       "page": 13,
+       "location": "Table 2",
+       "quote": "H2 0-0 S(1)                17.03        4.0 (0.5)                 19 (6)"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "25",
+      "error": "6",
+      "limit": "none",
+      "unit": "1e-14 erg cm-2 s-1",
+      "method": "Gaussian fit, line flux of 0-0 S(0) at 28.21 µm",
+      "evidence": {
+       "page": 13,
+       "location": "Table 2",
+       "quote": "H2 0-0 S(0)                28.21          13 (4)                  25 (6)               11 (2)"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 5.4",
+     "quote": "The 0–0 S(0) line of H2 has been detected in\nthe three targets, while the S(1) line has only\nbeen identified in the central object and the shell."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "19",
+       "tokens": [
+        "19"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "25",
+       "tokens": [
+        "25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 6
+ }
+}

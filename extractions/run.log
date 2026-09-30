@@ -1,0 +1,10 @@
+extracting 14 paper(s) with gemini-3.1-pro-high
+OK     2006ApJ...644.1151S: 1 records, attempt 1
+OK     2006ApJS..163..173G: 4 records, attempt 2
+OK     2006ApJ...645L..41S: 5 records, attempt 3
+OK     2014ApJ...791...95A: 0 records, attempt 1
+OK     2012ApJ...749L...4L: 8 records, attempt 2
+FAILED 2007ApJ...655..911S after 5 attempts: status ERROR: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h30m25s.
+FAILED 2016ApJ...833...48L after 5 attempts: status ERROR: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h26m30s.
+FAILED 2017ApJ...842...79M after 5 attempts: status ERROR: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h24m56s.
+exit 143

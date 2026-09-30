@@ -1,0 +1,31 @@
+{
+ "bibcode": "2007ApJ...655..911S",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "dea429572d7a3599c0223d7031c5bd54cac4bcd8fcd0de7c682684b20617dc2d",
+  "schema_sha256": "65cf1c18637516da94d146d9d1c171e465ef80d208869ce2980856b9ca0006cc",
+  "source_sha256": "077839544424e5eba2c2cb98620678ef7a4c4d9f46ec2c1f2f4b887b8853e847",
+  "started": "2026-09-29T17:53:57+00:00",
+  "finished": "2026-09-29T17:54:38+00:00",
+  "conversation_id": "6edac721-eedd-4138-b750-5b7392815031",
+  "usage": {
+   "input_tokens": 37255,
+   "output_tokens": 3853,
+   "thinking_tokens": 3612,
+   "cache_read_tokens": 40734,
+   "total_tokens": 41108
+  },
+  "status": "SUCCESS"
+ },
+ "raw_response": "{\"bibcode\":\"2007ApJ...655..911S\",\"has_circumstellar_molecules\":false,\"paper_notes\":\"The paper presents theoretical photoionization models using CLOUDY to explain the physical conditions of the Homunculus Nebula. All molecular detections (H2, NH3, CH, OH) are cited from previous observational works (e.g., Paper I), so no new molecular measurements are extracted.\",\"records\":[],\"toolAction\":\"Finishing extraction\",\"toolSummary\":\"Finish the extraction task\"}\n",
+ "extraction": {
+  "bibcode": "2007ApJ...655..911S",
+  "has_circumstellar_molecules": false,
+  "paper_notes": "The paper presents theoretical photoionization models using CLOUDY to explain the physical conditions of the Homunculus Nebula. All molecular detections (H2, NH3, CH, OH) are cited from previous observational works (e.g., Paper I), so no new molecular measurements are extracted.",
+  "records": [],
+  "toolAction": "Finishing extraction",
+  "toolSummary": "Finish the extraction task"
+ },
+ "audit_summary": {}
+}

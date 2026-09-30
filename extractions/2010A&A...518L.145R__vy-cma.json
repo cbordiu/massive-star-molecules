@@ -1,0 +1,634 @@
+{
+ "bibcode": "2010A&A...518L.145R",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "64f246815bb28f326d34d9af9ade0a11894c88852aebcaea1c06f270e462eaca",
+  "source_layout_sha256": "617efe9c2cc10b4409587c0081eb36df75a06df392f8a0d7268e6d61f916a355",
+  "finished": "2026-09-29T20:30:59+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2010A&A...518L.145R",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Herschel PACS+SPIRE 55-672 µm spectrum of VY CMa with >900 lines; species identified from the line list and GASTRoNOoM model abundances for CO, HCN, SiO and o-H2O (plus 12CO/13CO and water OPR). [CII] is interstellar and excluded.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "GASTRoNOoM model input (kept fixed)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "[CO/H2 ] [10−4 ]         3"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "GASTRoNOoM non-LTE radiative transfer, spherically symmetric envelope",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "We derive a 12 CO/13 CO isotopic ratio of\n60"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "logues are 12 CO, 13 CO, C17 O, C18 O, ortho-H16"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "GASTRoNOoM non-LTE radiative transfer, spherically symmetric envelope",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "We derive a 12 CO/13 CO isotopic ratio of\n60"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "logues are 12 CO, 13 CO, C17 O, C18 O, ortho-H16"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "C17O",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "logues are 12 CO, 13 CO, C17 O, C18 O, ortho-H16"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "C18O",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "logues are 12 CO, 13 CO, C17 O, C18 O, ortho-H16"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "o-H2O (168,9-159,6)",
+     "o-H2O (71,6-62,5) 66.09 µm"
+    ],
+    "region": "unresolved; extension 5-10 arcsec",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "n(o-H2O)/n(Htot)",
+      "method": "GASTRoNOoM non-LTE radiative transfer, spherically symmetric envelope",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "of\no-H2 O being 3 × 10−4"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.27",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-to-para ratio (1.27:1)",
+      "method": "GASTRoNOoM non-LTE radiative transfer, spherically symmetric envelope",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "and an ortho-to-para water ratio (OPR) of 1.27:1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "More than 400 of these\nlines originate from water vapour"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.27",
+       "tokens": [
+        "1.27"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H217O",
+    "status": "detected",
+    "transitions": [
+     "ortho"
+    ],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "H2 O (p-H2 O), o-H2 O, o-H2 O, p-H2 O, CN, CS, SO, NH3 ,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "H218O",
+    "status": "detected",
+    "transitions": [
+     "ortho",
+     "para"
+    ],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "H2 O (p-H2 O), o-H2 O, o-H2 O, p-H2 O, CN, CS, SO, NH3 ,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "CN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "H2 O (p-H2 O), o-H2 O, o-H2 O, p-H2 O, CN, CS, SO, NH3 ,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "CS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "H2 O (p-H2 O), o-H2 O, o-H2 O, p-H2 O, CN, CS, SO, NH3 ,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "SO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "H2 O (p-H2 O), o-H2 O, o-H2 O, p-H2 O, CN, CS, SO, NH3 ,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "H2 O (p-H2 O), o-H2 O, o-H2 O, p-H2 O, CN, CS, SO, NH3 ,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "OH",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "OH, 28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2 , H2 S, [Cii]."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "n(SiO)/n(Htot)",
+      "method": "GASTRoNOoM non-LTE radiative transfer, spherically symmetric envelope",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "a fractional\nabundance of SiO of 3 × 10−5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "OH, 28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2 , H2 S, [Cii]."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e-5",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "OH, 28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2 , H2 S, [Cii]."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "OH, 28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2 , H2 S, [Cii]."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "OH, 28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2 , H2 S, [Cii]."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "n(HCN)/n(Htot)",
+      "method": "GASTRoNOoM non-LTE radiative transfer, spherically symmetric envelope",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "of HCN we find 3 × 10−6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "OH, 28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2 , H2 S, [Cii]."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e-6",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "OH, 28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2 , H2 S, [Cii]."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "H2S",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "OH, 28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2 , H2 S, [Cii]."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "H3O+",
+    "status": "tentative",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel PACS + SPIRE FTS",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "H3 O+ is\npossibly present as well"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 20
+ }
+}

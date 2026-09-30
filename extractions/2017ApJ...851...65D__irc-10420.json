@@ -1,0 +1,172 @@
+{
+ "bibcode": "2017ApJ...851...65D",
+ "star": "irc-10420",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "b289d93ba583d3b41c45ee03da0c33eb33acf4697657372d93214f7d4f39d1f5",
+  "source_layout_sha256": "35f27f0d08178b2bd4c5d18516e5fd6d9e01401003f16540075a2346939b39a0",
+  "finished": "2026-09-29T19:43:26+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2017ApJ...851...65D",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "VLA imaging of thermal SiO J=1−0 in IRC +10420, combined with archival PdBI SiO J=2−1 maps to derive radial line ratios and model the density and SiO abundance of the SiO-emitting gas (three-zone model). Single SiO record; CO and other molecules are only cited from earlier work.",
+  "records": [
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J=1−0",
+     "J=2−1 (PdBI maps of Castro-Carrizo et al. 2001, reanalysed)"
+    ],
+    "region": "clumpy ring-like shell; J=1−0 peaks at ~2'' radius; emission from dense clumps out to ~4'' radius",
+    "facility": "VLA D configuration (J=1−0); PdBI (J=2−1)",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.2",
+      "error": "0.2",
+      "limit": "none",
+      "unit": "Tb ratio SiO J=2−1/J=1−0 at innermost annuli",
+      "method": "azimuthally averaged brightness-temperature profiles",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3",
+       "quote": "highest value of 2.2 ±0.2 at the innermost annuli."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "41",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (expansion velocity)",
+      "method": "from J=1−0 velocity extent (38–120 km s-1)",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3",
+       "quote": "corresponding to an expansion velocity of\nabout 41 kms−1 ."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "9e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, times (r/1e17 cm), inner zone 0.25 < r/1e17 cm < 1.24",
+      "method": "1-D non-LTE radiative transfer (Dinh-V-Trung & Nguyen-Q-Rieu 2000), three-zone model fit to J=1−0 and J=2−1 radial profiles; unity filling factor assumed (lower limit to intrinsic abundance)",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 4.4.2, Eq. (4)",
+       "quote": "−7      r                           r             \n                 9 · 10    (         )         0.25 < (          ) < 1.24"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.5e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, middle zone 1.24 < r/1e17 cm < 2.20",
+      "method": "1-D non-LTE radiative transfer (Dinh-V-Trung & Nguyen-Q-Rieu 2000), three-zone model fit to J=1−0 and J=2−1 radial profiles; unity filling factor assumed (lower limit to intrinsic abundance)",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 4.4.2, Eq. (4)",
+       "quote": "−6                               r             \n  [SiO]/[H2 ] =   4.5  · 10                     1.24 < (          ) < 2.20"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.8e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, times (4.8 − r/1e17 cm), outer zone 2.20 < r/1e17 cm < 5.20",
+      "method": "1-D non-LTE radiative transfer (Dinh-V-Trung & Nguyen-Q-Rieu 2000), three-zone model fit to J=1−0 and J=2−1 radial profiles; unity filling factor assumed (lower limit to intrinsic abundance)",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 4.4.2, Eq. (4)",
+       "quote": " 4.8 · 10−8(4.8"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3",
+     "quote": "The 28 SiO (J = 1−0) emission spans a velocity range\nbetween 38 kms−1 and 120 kms−1"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "2.2",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "41",
+       "tokens": [
+        "41"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9e-7",
+       "tokens": [
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.5e-6",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.8e-8",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

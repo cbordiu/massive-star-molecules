@@ -1,0 +1,611 @@
+{
+ "bibcode": "2012A&A...545A..99T",
+ "star": "alf-ori",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "c34add3a4bd4465a39eb2528bf6e5f33f64cf59d0b9ef3b7a2d4d2a39db29dfe",
+  "source_layout_sha256": "45875407dc5bc1ef1777161bb3c27c98f7faf46410fb0b041de6494729fbf869",
+  "finished": "2026-09-29T20:33:55+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2012A&A...545A..99T",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Herschel/HIFI survey of two RSGs and two YHGs; only Betelgeuse rows of Table 4 are extracted: 12CO and 13CO J=6-5, 10-9, 16-15, o/p-H2O ground-state lines, OH 1834 GHz detected, NH3 not detected. High-J CO/13CO lines are narrower and attributed to the warm inner acceleration region; no column densities or model fits are given for Betelgeuse (the mass-loss rate is cited from De Beck et al. 2010).",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "inner warm circumstellar envelope / acceleration region (high-J lines narrower, formed at small radii)",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "654",
+      "error": "17",
+      "limit": "none",
+      "unit": "mK (peak Tmb)",
+      "method": "12CO J=6-5 line peak intensity (line maximum minus 1.5x rms)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "CO     J=6−5                 116    691.473      654(17)(3)        13.2            [–12; 24]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "13.2",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "12CO J=6-5 integrated intensity (Tmb)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "CO     J=6−5                 116    691.473      654(17)(3)        13.2            [–12; 24]"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "762",
+      "error": "54",
+      "limit": "none",
+      "unit": "mK (peak Tmb)",
+      "method": "12CO J=10-9 line peak intensity (line maximum minus 1.5x rms)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=10−9                304    1151.985     762(54)(3)        13.4            [–12; 21]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "13.4",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "12CO J=10-9 integrated intensity (Tmb)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=10−9                304    1151.985     762(54)(3)        13.4            [–12; 21]"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "866",
+      "error": "58",
+      "limit": "none",
+      "unit": "mK (peak Tmb)",
+      "method": "12CO J=16-15 line peak intensity (line maximum minus 1.5x rms)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=16−15               752    1841.346     866(58)(3)        13.6            [–11; 22]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "13.6",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "12CO J=16-15 integrated intensity (Tmb)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=16−15               752    1841.346     866(58)(3)        13.6            [–11; 22]"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "CO     J=6−5                 116    691.473      654(17)(3)        13.2            [–12; 24]"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "654",
+       "tokens": [
+        "654"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "13.2",
+       "tokens": [
+        "13.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "762",
+       "tokens": [
+        "762"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "13.4",
+       "tokens": [
+        "13.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "866",
+       "tokens": [
+        "866"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "13.6",
+       "tokens": [
+        "13.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "inner warm circumstellar envelope / acceleration region (high-J lines narrower, formed at small radii)",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "136",
+      "error": "7",
+      "limit": "none",
+      "unit": "mK (peak Tmb)",
+      "method": "13CO J=6-5 line peak intensity (line maximum minus 1.5x rms)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "CO   J=6−5                 111    661.067      136(7)(3)         2.83            [–10; 18]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.83",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "13CO J=6-5 integrated intensity (Tmb)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "CO   J=6−5                 111    661.067      136(7)(3)         2.83            [–10; 18]"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "160",
+      "error": "20",
+      "limit": "none",
+      "unit": "mK (peak Tmb)",
+      "method": "13CO J=10-9 line peak intensity (line maximum minus 1.5x rms)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=10−9                291    1101.350     160(20)(3)        2.45             [–9; 23]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.45",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "13CO J=10-9 integrated intensity (Tmb)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=10−9                291    1101.350     160(20)(3)        2.45             [–9; 23]"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "187",
+      "error": "50",
+      "limit": "none",
+      "unit": "mK (peak Tmb)",
+      "method": "13CO J=16-15 line peak intensity (line maximum minus 1.5x rms)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=16−15               719    1760.486     187(50)(5)        2.68             [–9; 22]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.68",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "13CO J=16-15 integrated intensity (Tmb)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=16−15               719    1760.486     187(50)(5)        2.68             [–9; 22]"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "CO   J=6−5                 111    661.067      136(7)(3)         2.83            [–10; 18]"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "136",
+       "tokens": [
+        "136"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.83",
+       "tokens": [
+        "2.83"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "160",
+       "tokens": [
+        "160"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.45",
+       "tokens": [
+        "2.45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "187",
+       "tokens": [
+        "187"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.68",
+       "tokens": [
+        "2.68"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "o-H2O 1(1,0)-1(0,1)",
+     "p-H2O 1(1,1)-0(0,0)",
+     "o-H2O 3(2,1)-3(1,2) (not detected)"
+    ],
+    "region": "circumstellar envelope (weak water emission, possibly due to enhanced photodissociation)",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "35",
+      "error": "4",
+      "limit": "none",
+      "unit": "mK (peak Tmb)",
+      "method": "o-H2O 1(1,0)-1(0,1) line peak intensity (line maximum minus 1.5x rms)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "o-H2 O      JKa ,Kc =11,0 –10,1   27     556.936       35(4)(4)         0.61            [–6; 21]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.61",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "o-H2O 1(1,0)-1(0,1) integrated intensity (Tmb)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "o-H2 O      JKa ,Kc =11,0 –10,1   27     556.936       35(4)(4)         0.61            [–6; 21]"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "72",
+      "error": "16",
+      "limit": "none",
+      "unit": "mK (peak Tmb)",
+      "method": "p-H2O 1(1,1)-0(0,0) line peak intensity (line maximum minus 1.5x rms)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "p-H2 O      JKa ,Kc =11,1 –00,0   53     1113.343     72(16)(4)         1.54            [–9; 21]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.54",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "p-H2O 1(1,1)-0(0,0) integrated intensity (Tmb)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "p-H2 O      JKa ,Kc =11,1 –00,0   53     1113.343     72(16)(4)         1.54            [–9; 21]"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "112",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb)",
+      "method": "o-H2O 3(2,1)-3(1,2) non-detection, 3-sigma upper limit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "JKa ,Kc =32,1 –31,2   271    1162.912     < 112(1,5)          –                –"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "o-H2 O      JKa ,Kc =11,0 –10,1   27     556.936       35(4)(4)         0.61            [–6; 21]"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "35",
+       "tokens": [
+        "35"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.61",
+       "tokens": [
+        "0.61"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "72",
+       "tokens": [
+        "72"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.54",
+       "tokens": [
+        "1.54"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "112",
+       "tokens": [
+        "112"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "OH",
+    "status": "detected",
+    "transitions": [
+     "2Pi1/2 J=3/2-1/2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "208",
+      "error": "34",
+      "limit": "none",
+      "unit": "mK (peak Tmb)",
+      "method": "OH 2Pi1/2 J=3/2-1/2 (1834.747 GHz) line peak intensity (line maximum minus 1.5x rms)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "OH 2 Π1/2 J=3/2–1/2              270      1834.747 208(34)(4)              4.45                [–10; 20]"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.45",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "OH 2Pi1/2 J=3/2-1/2 (1834.747 GHz) integrated intensity (Tmb)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "OH 2 Π1/2 J=3/2–1/2              270      1834.747 208(34)(4)              4.45                [–10; 20]"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "OH 2 Π1/2 J=3/2–1/2              270      1834.747 208(34)(4)              4.45                [–10; 20]"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "208",
+       "tokens": [
+        "208"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.45",
+       "tokens": [
+        "4.45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "not_detected",
+    "transitions": [
+     "JK=1(0)-0(0)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Fig. A.3 caption",
+     "quote": "Fig. A.3. Same as Fig. A.1 for Betelgeuse. The tick displayed for NH3 illustrates the expected position of this line, despite its\nnon-detection."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 5
+ }
+}

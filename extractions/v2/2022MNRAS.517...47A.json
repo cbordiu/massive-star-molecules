@@ -1,0 +1,34 @@
+{
+ "bibcode": "2022MNRAS.517...47A",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "78a6e21ca6c30a79d3a1ff222bf96f0a873d74132b4c9fc61730d0b843b9c021",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "0a6ae3df0df5723b4ecc322b74c3de152c42466370950c20c9c05bd7b2139b77",
+  "source_layout_sha256": "8ae827618f35bf49f200fc4ecb762e0db0eefdd94235f53b6f06ca783cd14098",
+  "started": "2026-09-29T18:22:00+00:00",
+  "finished": "2026-09-29T18:24:00+00:00",
+  "conversation_id": "e66702e0-0f91-4daf-b2fc-05c617fa7e5e",
+  "usage": {
+   "input_tokens": 43276,
+   "output_tokens": 5048,
+   "thinking_tokens": 4752,
+   "cache_read_tokens": 81475,
+   "total_tokens": 48324
+  },
+  "status": "SUCCESS",
+  "attempts": 1,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2022MNRAS.517...47A\",\"has_circumstellar_molecules\":false,\"paper_notes\":\"The paper re-analyzes ALMA absorption features towards eta Carinae and concludes that they are telluric lines from Earth's atmosphere (O3, CO, CH2Cl2) due to atmospheric calibration artifacts. It does not report new detections, derived quantities, or explicit upper limits for circumstellar molecules.\",\"records\":[],\"toolAction\":\"Finishing extraction\",\"toolSummary\":\"Finish task\"}\n",
+ "extraction": {
+  "bibcode": "2022MNRAS.517...47A",
+  "has_circumstellar_molecules": false,
+  "paper_notes": "The paper re-analyzes ALMA absorption features towards eta Carinae and concludes that they are telluric lines from Earth's atmosphere (O3, CO, CH2Cl2) due to atmospheric calibration artifacts. It does not report new detections, derived quantities, or explicit upper limits for circumstellar molecules.",
+  "records": [],
+  "toolAction": "Finishing extraction",
+  "toolSummary": "Finish task"
+ },
+ "audit_summary": {}
+}

@@ -1,0 +1,294 @@
+{
+ "bibcode": "2013A&A...559L...8P",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "ccfd85140d29fbcdd2638c2555e6638f9bf781a7b1166bfe32a091a16d3cbf68",
+  "source_layout_sha256": "88c25bdac49a467548e2e4f07d9b166af71d37e90ef0cb4259d776813747f755",
+  "finished": "2026-09-29T20:33:48+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2013A&A...559L...8P",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "APEX and archival Herschel/HIFI observations of thermal SiO isotopologue lines toward several evolved stars used to derive 29Si/30Si; only VY CMa extracted: 28SiO, 29SiO, 30SiO J=6-5 and 29SiO/30SiO J=26-25 integrated intensities (Table 2), mean 29Si/30Si = 1.55 (Table 3), plus the 13CO J=10-9 line blended with 29SiO J=26-25.",
+  "records": [
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=6-5"
+    ],
+    "region": "unresolved (single-dish)",
+    "facility": "APEX APEX-1",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "107.4",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "K km s-1 (T_MB)",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "VY CMa       107.4±0.3       24.8±0.3      16.3±0.3          ...           ...        10.1±0.7       6.4±0.3"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The APEX and Herschel SiO isotopologue spectra of the selected evolved stars (with both APEX and Herschel detections)\nare shown in Figures 1 and 4, and the SiO intensity measurements are summarized in Table 2 in the appendix."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "107.4",
+       "tokens": [
+        "107.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=6-5",
+     "v=0 J=26-25"
+    ],
+    "region": "unresolved (single-dish); optically thin",
+    "facility": "APEX APEX-1; Herschel HIFI (archival)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "24.8",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "K km s-1 (T_MB), J=6-5",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "VY CMa       107.4±0.3       24.8±0.3      16.3±0.3          ...           ...        10.1±0.7       6.4±0.3"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "10.1",
+      "error": "0.7",
+      "limit": "none",
+      "unit": "K km s-1 (T_MB), J=26-25",
+      "method": "two-Gaussian fit separating blended 13CO J=10-9",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "VY CMa       107.4±0.3       24.8±0.3      16.3±0.3          ...           ...        10.1±0.7       6.4±0.3"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.4",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "29SiO/30SiO J=26-25 intensity ratio",
+      "method": "two-Gaussian fit to 29SiO and blended 13CO J=10-9 in HIFI spectrum",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Fitting two Gaussian profiles to the 29 SiO line and the partially blended 13 CO J=10–9\nline in the HIFI VY CMa spectra, we obtained a 29 SiO/30 SiO\nJ=26–25 intensity ratio of 1.4±0.1"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "1.55",
+      "error": "0.08",
+      "limit": "none",
+      "unit": "29Si/30Si",
+      "method": "mean (equally weighted) of optically thin 29SiO/30SiO integrated intensity ratios from APEX and HIFI",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "VY CMa          1170      46.5      2.0 × 10−4      1.55 ± 0.08         M2/4II          RSG                    APEX-1+HIFId"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The APEX and Herschel SiO isotopologue spectra of the selected evolved stars (with both APEX and Herschel detections)\nare shown in Figures 1 and 4, and the SiO intensity measurements are summarized in Table 2 in the appendix."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "24.8",
+       "tokens": [
+        "24.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10.1",
+       "tokens": [
+        "10.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.4",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.55",
+       "tokens": [
+        "1.55"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=6-5",
+     "v=0 J=26-25"
+    ],
+    "region": "unresolved (single-dish); optically thin",
+    "facility": "APEX APEX-1; Herschel HIFI (archival)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "16.3",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "K km s-1 (T_MB), J=6-5",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "VY CMa       107.4±0.3       24.8±0.3      16.3±0.3          ...           ...        10.1±0.7       6.4±0.3"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "6.4",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "K km s-1 (T_MB), J=26-25",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "VY CMa       107.4±0.3       24.8±0.3      16.3±0.3          ...           ...        10.1±0.7       6.4±0.3"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The APEX and Herschel SiO isotopologue spectra of the selected evolved stars (with both APEX and Herschel detections)\nare shown in Figures 1 and 4, and the SiO intensity measurements are summarized in Table 2 in the appendix."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "16.3",
+       "tokens": [
+        "16.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.4",
+       "tokens": [
+        "6.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=10-9"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI (archival)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption",
+     "quote": "The 29 SiO emission\nof VY CMa is blended by the 13 CO J=10–9 line from the other\nsideband."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 4
+ }
+}

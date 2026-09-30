@@ -1,0 +1,364 @@
+{
+ "bibcode": "2012AJ....144...36O",
+ "star": "alf-ori",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "56730a9aee3b0d8df27e9ad543e73254cf197f10af681acff6e2ee3877c4cf6b",
+  "source_layout_sha256": "ea67e4a89b971e623fa7b9a66cee5df18c18ebadf2d749e9f6f5d10aeaa6f334",
+  "finished": "2026-09-29T20:33:55+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2012AJ....144...36O",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "CARMA C/D/E interferometric imaging of 12C16O J=2-1 in the circumstellar envelope of Betelgeuse, separating the inner S1 and outer S2 flows, plus a supporting SOFIA-GREAT CO J=12-11 profile attributed to S1. One CO record with both transitions; K I optical data are atomic and not extracted; CO literature values (Bernat et al. 1979, Ryde et al. 1999) are cited only and not extracted.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1",
+     "J=12-11"
+    ],
+    "region": "circumstellar envelope wind: inner S1 flow (outer radius ~4 arcsec) and outer S2 flow (radius ~17 arcsec); J=12-11 attributed to S1",
+    "facility": "CARMA (C, D, E configurations); SOFIA-GREAT (J=12-11)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.1e-19",
+      "error": "",
+      "limit": "none",
+      "unit": "W m-2",
+      "method": "S1 flow, CARMA C configuration, assuming a top-hat line profile",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "its integrated line flux is 3.1 × 10−19 W m−2 ."
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.5e-18",
+      "error": "",
+      "limit": "none",
+      "unit": "W m-2",
+      "method": "total J=2-1, multi-configuration image cube (~20% from S1)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "The integrated line flux is 1.5 ×10−18 W m−2 of"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "28.6",
+      "error": "0.7",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "total line width, multi-configuration spectrum",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "The profile is found to have a total line width of 28.6\n± 0.7 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "-1.1",
+      "error": "0.7",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "centroid velocity relative to stellar rest frame (vlsr = 3.7 km s-1)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "velocity of the spectrum is -1.1 ± 0.7 km s−1 (vlsr = 3.7"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "-9.0",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "S1 blue outflow velocity, C configuration profile",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "wings extending to −9.0 km s−1 and +10.6 km s−1 respectively, and we define these as the outflow velocities\nof S1."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "10.6",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "S1 red outflow velocity, C configuration profile",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "wings extending to −9.0 km s−1 and +10.6 km s−1 respectively, and we define these as the outflow velocities\nof S1."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "-15.4",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "S2 blue outflow velocity, multi-configuration spectrum",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "The outflow velocities of S2 are −15.4 km s−1 and\n+13.2 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "13.2",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "S2 red outflow velocity, multi-configuration spectrum",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "The outflow velocities of S2 are −15.4 km s−1 and\n+13.2 km s−1"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "17",
+      "error": "",
+      "limit": "none",
+      "unit": "arcsec",
+      "method": "S2 outer radius from channel-map shell fitting (Eq. 1)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5",
+       "quote": "provide the first direct measurements on the spatial extent of the S2 flow, which we derive to have a radius\nof 17′′"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4",
+      "error": "",
+      "limit": "none",
+      "unit": "arcsec",
+      "method": "S1 outer radius at 20% of maximum emission in integrated intensity map",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.3",
+       "quote": "+10.6km s−1 ) the S1 flow extends out to a mean distance\nof ∼ 4′′"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1100",
+      "error": "",
+      "limit": "none",
+      "unit": "yr",
+      "method": "S2 age assuming mean outflow velocity 14.3 km s-1",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5",
+       "quote": "ages are ∼ 1100 yr and ∼ 380 yr."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "380",
+      "error": "",
+      "limit": "none",
+      "unit": "yr",
+      "method": "S1 age assuming mean outflow velocity 9.8 km s-1",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5",
+       "quote": "ages are ∼ 1100 yr and ∼ 380 yr."
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "7.5",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "SOFIA-GREAT J=12-11 half-width (±7.5 km s-1) about stellar rest frame, S1 flow",
+      "evidence": {
+       "page": 11,
+       "location": "Appendix",
+       "quote": "profile reflects the slower moving S1 flow with a width of ∼ ±7.5 km s−1 approximately centered on the stellar rest"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report radio interferometric observations of the 12 C16 O 1.3 mm J = 2 − 1 emission line in the\ncircumstellar envelope of the M supergiant α Ori and have detected and separated both the S1 and S2\nflow components for the first time."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "3.1e-19",
+       "tokens": [
+        "3.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e-18",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "28.6",
+       "tokens": [
+        "28.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-1.1",
+       "tokens": [
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-9.0",
+       "tokens": [
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10.6",
+       "tokens": [
+        "10.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-15.4",
+       "tokens": [
+        "15.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "13.2",
+       "tokens": [
+        "13.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "17",
+       "tokens": [
+        "17"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1100",
+       "tokens": [
+        "1100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "380",
+       "tokens": [
+        "380"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.5",
+       "tokens": [
+        "7.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

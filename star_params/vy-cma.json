@@ -1,0 +1,976 @@
+{
+ "star": "vy-cma",
+ "parameters": [
+  {
+   "param": "spectral_type",
+   "value": "M2.5 – M5e Ia",
+   "unit": "",
+   "limit": "range",
+   "numeric": null,
+   "bibcode": "2013A&A...559A..93A",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "The very luminous red evolved star VY CMa (M2.5 – M5e Ia;"
+   },
+   "note": "Adopted from Wallerstein (1958) and Humphreys (1974).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "M4–M5",
+   "unit": "",
+   "limit": "range",
+   "numeric": null,
+   "bibcode": "2013A&A...549A...6K",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3",
+    "quote": "AlO absorption is negligible in VY CMa, which is of spectral type M4–M5 (e.g. Wittkowski et al. 2012) or earlier (∼M2,"
+   },
+   "note": "Adopted from Wittkowski et al. (2012); ~M2 from Massey et al. (2006) also mentioned.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "M1",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2013ApJS..209...38K",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "as an M1 star with Teff =3650 K."
+   },
+   "note": "Classification by Massey et al. (2006), quoted as contrasting with M4-M5 (Le Sidaner & Le Bertre 1996).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "3200–3500",
+   "unit": "K",
+   "limit": "range",
+   "numeric": 3350,
+   "bibcode": "2013A&A...549A...6K",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "an effective temperature, T eff , of 3200–3500 K"
+   },
+   "note": "Adopted from Wittkowski et al. (2012).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "3200",
+     "3500"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "2800",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 2800,
+   "bibcode": "2014MNRAS.437..532M",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3",
+    "quote": "The effective temperature is adopted to be 2800 K"
+   },
+   "note": "Adopted from Le Sidaner & Le Bertre (1996); same value in Muller et al. 2007 Table 1.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "2800"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "3650",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 3650,
+   "bibcode": "2013ApJS..209...38K",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "as an M1 star with Teff =3650 K."
+   },
+   "note": "From Massey et al. (2006).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "3650"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "3000",
+   "unit": "K",
+   "limit": "approx",
+   "numeric": 3000,
+   "bibcode": "2013ApJS..209...38K",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "Le Sidaner & Le Bertre (1996) refer to it as an M4–M5 star with Teff ≈3000 K"
+   },
+   "note": "From Le Sidaner & Le Bertre (1996).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "3000"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "3e5",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.477,
+   "bibcode": "2013A&A...559A..93A",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "a total luminosity of 3 105 L⊙ (Smith et al. 2001)"
+   },
+   "note": "Adopted from Smith et al. (2001), for d = 1.10-1.25 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "3"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "2.37e5",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.375,
+   "bibcode": "2014MNRAS.437..532M",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 3",
+    "quote": "2069 R⊙ , corresponding to a luminosity of 2.37×105 L⊙"
+   },
+   "note": "Model input for d = 1.14 kpc, Teff = 2800 K.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "2.37"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "4.1e5",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.613,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 5",
+    "quote": "the integrated IR luminosity from\n0.4 to 25 µm is 4.1×105 L⊙"
+   },
+   "note": "From Smith et al. (2001), at 1.5 kpc; a minimum luminosity.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "4.1"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "2e5",
+   "unit": "L_sun",
+   "limit": "approx",
+   "numeric": 5.301,
+   "bibcode": "2007ApJ...656.1109M",
+   "evidence": {
+    "page": 8,
+    "location": "Table 1",
+    "quote": "∼ 2 105 L⊙"
+   },
+   "note": "Table 1 basic data, at 1.5 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "2"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "1.2",
+   "unit": "kpc",
+   "limit": "none",
+   "numeric": 1.2,
+   "bibcode": "2013ApJS..209...38K",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "The distance to VY CMa is well known (d = 1.2 ± 0.1 kpc)"
+   },
+   "note": "From parallax measurements (Zhang et al. 2012; Choi et al. 2008).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "1.2"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "1.14",
+   "unit": "kpc",
+   "limit": "none",
+   "numeric": 1.14,
+   "bibcode": "2014MNRAS.437..532M",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3",
+    "quote": "obtained a distance of 1.14±0.09 kpc and we have used this distance here."
+   },
+   "note": "Parallax of Choi et al. (2008).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "1.14"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "1.10–1.25",
+   "unit": "kpc",
+   "limit": "range",
+   "numeric": 1.175,
+   "bibcode": "2013A&A...559A..93A",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "the distance to VY CMa is well known, 1.10–\n1.25 kpc (see Choi et al. 2008; Zhang et al. 2012)"
+   },
+   "note": "Range from trigonometric parallaxes of H2O and SiO masers (Choi et al. 2008; Zhang et al. 2012).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "1.10",
+     "1.25"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "1.5",
+   "unit": "kpc",
+   "limit": "none",
+   "numeric": 1.5,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 5",
+    "quote": "distance of 1.5 kpc (Herbig 1972; Marvel 1997)"
+   },
+   "note": "Older pre-parallax distance (Herbig 1972; Marvel 1997); also adopted by Muller et al. (2007).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "1.5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "initial_mass",
+   "value": "25±10",
+   "unit": "M_sun",
+   "limit": "none",
+   "numeric": 25,
+   "bibcode": "2013A&A...549A...6K",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "initial mass of 25±10 M⊙"
+   },
+   "note": "Adopted from Wittkowski et al. (2012).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "25",
+     "10"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "initial_mass",
+   "value": "35",
+   "unit": "M_sun",
+   "limit": "approx",
+   "numeric": 35,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 5",
+    "quote": "roughly 35 M⊙ (Smith et al. 2001)"
+   },
+   "note": "From Smith et al. (2001) at 1.5 kpc; ~25 Msun if d = 1.14 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "35"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "initial_mass",
+   "value": "15 to 50",
+   "unit": "M_sun",
+   "limit": "range",
+   "numeric": 32.5,
+   "bibcode": "2013A&A...559A..93A",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "for its initial mass are more uncertain, ranging from 15 to 50 M⊙"
+   },
+   "note": "Literature range.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "15",
+     "50"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "current_mass",
+   "value": "17±8",
+   "unit": "M_sun",
+   "limit": "none",
+   "numeric": 17,
+   "bibcode": "2013A&A...549A...6K",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "17±8 M⊙ (Wittkowski et al. 2012)"
+   },
+   "note": "Adopted from Wittkowski et al. (2012).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "17",
+     "8"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "current_mass",
+   "value": "25",
+   "unit": "M_sun",
+   "limit": "approx",
+   "numeric": 25,
+   "bibcode": "2012ApJ...746...42F",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 1",
+    "quote": "M∗ ≈ 25 M⊙"
+   },
+   "note": "Estimated stellar mass quoted from the literature.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "25"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "current_mass",
+   "value": "15",
+   "unit": "M_sun",
+   "limit": "lower",
+   "numeric": 15,
+   "bibcode": "2007ApJ...656.1109M",
+   "evidence": {
+    "page": 8,
+    "location": "Table 1",
+    "quote": "Stellar mass M∗\n≥ 15 M⊙"
+   },
+   "note": "Table 1 basic data.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "15"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "2–4e-4",
+   "unit": "M_sun yr-1",
+   "limit": "range",
+   "numeric": 0.0003,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 5",
+    "quote": "rate has been estimated as 2–4×10−4 M⊙ yr−1 (Danchi"
+   },
+   "note": "From Danchi et al. (1994).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "2",
+     "4"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "1.85e-4",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.000185,
+   "bibcode": "2014MNRAS.437..532M",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "transfer code, with a mass-loss rate of 1.85 × 10−4 M⊙ yr−1 between 9 R∗ and 350 R∗ ."
+   },
+   "note": "Measured (SMMOL CO modelling); drops to 9.5e-5 beyond 350 R*.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "1.85"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "1.5e-4",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.00015,
+   "bibcode": "2010A&A...518L.145R",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 4",
+    "quote": "derive a mean mass-loss rate of 1.5 × 10−4 M⊙ yr−1"
+   },
+   "note": "Measured (radiative-transfer modelling of HIFI/PACS/SPIRE lines).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "1.5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "4.7e-4",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.00047,
+   "bibcode": "2007ApJ...656.1109M",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "this timescale is 4.7 10−4 M⊙ /yr"
+   },
+   "note": "Measured from 1.3 mm dust continuum, averaged over ~300 yr, gas-to-dust 100.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "4.7"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "35",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 35,
+   "bibcode": "2010A&A...521L...7M",
+   "evidence": {
+    "page": 4,
+    "location": "Table 1",
+    "quote": "−25 46 03 1.1 {3} (0.8–3.4) 10−4 {4} 35 {4}"
+   },
+   "note": "Terminal velocity from CO data, Decin et al. (2006).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "35"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "30–40",
+   "unit": "km s-1",
+   "limit": "range",
+   "numeric": 35,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 5",
+    "quote": "speed of 30–40 km s−1"
+   },
+   "note": "Wind speed from the literature (e.g. Reid & Dickenson 1976).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "30",
+     "40"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "40",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 40,
+   "bibcode": "2020ApJ...901...22S",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4",
+    "quote": "a terminal expansion velocity of 40 km s−1"
+   },
+   "note": "Adopted for modelling.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "tokens": [
+     "40"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "13.5±2.0",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 13.5,
+   "bibcode": "2013A&A...549A...6K",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 4",
+    "quote": "the AlO emission implies gas expansion velocity of Vexp =13.5±2.0 km s−1 ."
+   },
+   "note": "Measured from AlO line widths (inner wind).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "13.5",
+     "2.0"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "22",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 22,
+   "bibcode": "2013A&A...559A..93A",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3",
+    "quote": "assuming a systemic velocity for the source of 22 km s−1 w.r.t. the LSR frame."
+   },
+   "note": "LSR.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "22"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "21.0±1.5",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 21.0,
+   "bibcode": "2013A&A...549A...6K",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 4",
+    "quote": "(VLSR =21.0±1.5 km s−1 )"
+   },
+   "note": "LSR; from optical and radio observations (e.g. Smith 2004).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "21.0",
+     "1.5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "19.5",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 19.5,
+   "bibcode": "2012ApJ...746...42F",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3",
+    "quote": "to find the systemic velocity of the star vLSR = 19.5 km s−1 ."
+   },
+   "note": "Measured from SiS spectrum, LSR.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "19.5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "radius",
+   "value": "1420±120",
+   "unit": "R_sun",
+   "limit": "none",
+   "numeric": 1420,
+   "bibcode": "2013A&A...559A..93A",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "in our galaxy: 1420±120 R⊙ (Wittkowski et al. 2012)"
+   },
+   "note": "Adopted from Wittkowski et al. (2012).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "1420",
+     "120"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "radius",
+   "value": "2069",
+   "unit": "R_sun",
+   "limit": "none",
+   "numeric": 2069,
+   "bibcode": "2014MNRAS.437..532M",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 3",
+    "quote": "we adopt a stellar radius of R∗ =\n2069 R⊙"
+   },
+   "note": "Model value.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "2069"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "radius",
+   "value": "1500 − 3000",
+   "unit": "R_sun",
+   "limit": "range",
+   "numeric": 2250,
+   "bibcode": "2013ApJS..209...38K",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "(R⋆ = 1500 − 3000 R⊙ , or"
+   },
+   "note": "Literature range.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "1500",
+     "3000"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_mass",
+   "value": "0.1 and 1",
+   "unit": "M_sun",
+   "limit": "range",
+   "numeric": 0.55,
+   "bibcode": "2012A&A...545A..99T",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "between 0.1 solar masses and 1 M⊙ for VY"
+   },
+   "note": "Total molecular envelope mass for RSGs VY CMa, VX Sgr and NML Cyg (literature).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "0.1",
+     "1"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_mass",
+   "value": "1.5e-3",
+   "unit": "M_sun",
+   "limit": "none",
+   "numeric": 0.0015,
+   "bibcode": "2007ApJ...656.1109M",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "we derive a dust\nmass of 1.5 10−3 M⊙"
+   },
+   "note": "Dust mass from 1.3 mm continuum.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "1.5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_mass",
+   "value": "1.2e-3",
+   "unit": "M_sun",
+   "limit": "approx",
+   "numeric": 0.0012,
+   "bibcode": "2023A&A...669A..56Q",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "∼ 1.2 × 10−3 M ) (Vlemmings et al."
+   },
+   "note": "Dust mass of clump C (Vlemmings et al. 2017).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "1.2"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "0.06",
+   "unit": "pc",
+   "limit": "approx",
+   "numeric": null,
+   "bibcode": "2016A&A...592A..76D",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1.1",
+    "quote": "(or 0.06 pc) across"
+   },
+   "note": "Circumstellar nebula size (Humphreys et al. 2007; Muller et al. 2007); ~10 arcsec.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "0.06"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "7",
+   "unit": "arcsec",
+   "limit": "approx",
+   "numeric": null,
+   "bibcode": "2013A&A...549A...6K",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "extended (∼7′′ ) reflection and emission nebula"
+   },
+   "note": "",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "7"
+    ],
+    "in_quote": true
+   }
+  }
+ ],
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5)",
+  "model": "claude-opus-5-5",
+  "finished": "2026-09-29T20:31:45+00:00"
+ }
+}

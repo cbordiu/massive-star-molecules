@@ -1,0 +1,4126 @@
+{
+ "bibcode": "2016A&A...592A..51Q",
+ "star": "irc-10420",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "afc4054dc323fd8f90d15547935fcf74bafa8ab51fe77056f8c21dd606058ed1",
+  "source_layout_sha256": "036d1d28a29add016c312dc021931acb74e54ec1faadda68b0ac8b5fc7b708f1",
+  "finished": "2026-09-29T19:42:38+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2016A&A...592A..51Q",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "IRAM 30m 3 mm and 1 mm line survey of IRC +10420: 106 lines from 22 species (Tables 1, A.1, A.2), with LTE rotational-diagram / MADEX column densities, rotational temperatures and abundances (Table 2), isotopic ratios, and an LVG model of SiO variability. One record per detected species plus the P15N upper limit.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=1–0",
+     "J=2–1"
+    ],
+    "region": "whole envelope (11'' emitting region assumed)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.6e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CO              2.6 × 1017       24.9 ± 4.3          5.3 × 10−4           2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "24.9",
+      "error": "4.3",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CO              2.6 × 1017       24.9 ± 4.3          5.3 × 10−4           2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, iterative opacity correction); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CO              2.6 × 1017       24.9 ± 4.3          5.3 × 10−4           2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "42.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=1–0 (115.271202 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "115.271202        CO               1–0          657.5± 0.9        42.8"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "159",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=2–1 (230.538000 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "230.538000      CO               2–1           2.511 103 ± 3.2        159"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "115.271202        CO               1–0          657.5± 0.9        42.8"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "2.6e17",
+       "tokens": [
+        "2.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "24.9",
+       "tokens": [
+        "24.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.3e-4",
+       "tokens": [
+        "5.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "42.8",
+       "tokens": [
+        "42.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "159",
+       "tokens": [
+        "159"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=1−0",
+     "J=2–1"
+    ],
+    "region": "whole envelope (11'' emitting region assumed)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.7e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CO           3.7 × 1016       56.4 ± 8.9          7.5 × 10−5           2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "56.4",
+      "error": "8.9",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CO           3.7 × 1016       56.4 ± 8.9          7.5 × 10−5           2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.5e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, iterative opacity correction); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CO           3.7 × 1016       56.4 ± 8.9          7.5 × 10−5           2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.42",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=1−0 (110.201354 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "110.201354          CO            1−0           57.1 ± 1.4         3.42"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "19.4",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=2–1 (220.398684 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "220.398684        CO             2–1                315 ±3            19.4"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "7",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C (from 12CO/13CO)",
+      "method": "ratio of LTE rotational-diagram abundances",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 5.1",
+       "quote": "It is found to be ∼7, which is slightly below the range found by"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "110.201354          CO            1−0           57.1 ± 1.4         3.42"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "3.7e16",
+       "tokens": [
+        "3.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "56.4",
+       "tokens": [
+        "56.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.5e-5",
+       "tokens": [
+        "7.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.42",
+       "tokens": [
+        "3.42"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "19.4",
+       "tokens": [
+        "19.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J=2–1",
+     "J=5–4",
+     "J=6–5"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.8e15",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiO            > 4.8 × 1015      10.0 ± 2.2         > 1.3 × 10−6          3                ∗"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "10.0",
+      "error": "2.2",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiO            > 4.8 × 1015      10.0 ± 2.2         > 1.3 × 10−6          3                ∗"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.3e-6",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiO            > 4.8 × 1015      10.0 ± 2.2         > 1.3 × 10−6          3                ∗"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "34.32",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=2–1 (86.846960 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "86.846960         SiO              2–1          666.2 ±0.9        34.32"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "42.37",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=5–4 (217.104980 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "217.104980      SiO              5–4             865.8 ±4.2          42.37"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "47.9",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=6–5 (260.518020 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "260.518020      SiO              6–5              959 ±2.2            47.9"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "10",
+      "error": "",
+      "limit": "lower",
+      "unit": "SiO relative to SiS (XSiO/XSiS)",
+      "method": "ratio of LTE abundances",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.3",
+       "quote": "a similar result of XSiO /XSiS >∼10."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (inner region)",
+      "method": "LVG model fit of 2000 and 2012 SiO data (Wong 2013 gas distribution, variable IR flux)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 6",
+       "quote": "to decrease the SiO fractional abundance in the inner region to\n10−5 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "86.846960         SiO              2–1          666.2 ±0.9        34.32"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "4.8e15",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10.0",
+       "tokens": [
+        "10.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e-6",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "34.32",
+       "tokens": [
+        "34.32"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "42.37",
+       "tokens": [
+        "42.37"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "47.9",
+       "tokens": [
+        "47.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-5",
+       "tokens": [
+        "10-5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "J=2–1",
+     "J=5–4",
+     "J=6–5"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.3e14",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiO         > 8.3 × 1014       9.7 ± 2.9         > 2.8 × 10−7          3                ∗"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "9.7",
+      "error": "2.9",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiO         > 8.3 × 1014       9.7 ± 2.9         > 2.8 × 10−7          3                ∗"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.8e-7",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiO         > 8.3 × 1014       9.7 ± 2.9         > 2.8 × 10−7          3                ∗"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "6.13",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=2–1 (85.759199 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "85.759199          SiO             2–1          103.0 ±0.8        6.13"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "5.67",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=5–4 (214.385758 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "214.385758        SiO            5–4             118.7 ±4.7           5.67"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "8.59",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=6–5 (257.255216 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "257.255216        SiO            6–5             179.4 ±2.6           8.59"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "85.759199          SiO             2–1          103.0 ±0.8        6.13"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "8.3e14",
+       "tokens": [
+        "8.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.7",
+       "tokens": [
+        "9.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.8e-7",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.13",
+       "tokens": [
+        "6.13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.67",
+       "tokens": [
+        "5.67"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.59",
+       "tokens": [
+        "8.59"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "J=2–1",
+     "J=5–4",
+     "J=6–5"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.1e15",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiO         > 8.1 × 1015       9.1 ± 0.3         > 2.7 × 10−7          3                ∗"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "9.1",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiO         > 8.1 × 1015       9.1 ± 0.3         > 2.7 × 10−7          3                ∗"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.7e-7",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiO         > 8.1 × 1015       9.1 ± 0.3         > 2.7 × 10−7          3                ∗"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.89",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=2–1 (84.746170 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "84.746170          SiO             2–1           84.0 ±1.3        4.89"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "8.71",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=5–4 (211.853474 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "211.853474        SiO            5–4             169.7 ±4.1           8.71"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.70",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=6–5 (254.216656 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "254.216656        SiO            6–5             115.3 ±3.7           4.70"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "84.746170          SiO             2–1           84.0 ±1.3        4.89"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "8.1e15",
+       "tokens": [
+        "8.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.1",
+       "tokens": [
+        "9.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.7e-7",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.89",
+       "tokens": [
+        "4.89"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.71",
+       "tokens": [
+        "8.71"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.70",
+       "tokens": [
+        "4.70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "Si18O",
+    "status": "detected",
+    "transitions": [
+     "J=5–4"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.7e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE (MADEX), Trot fixed",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "Si18 O          1.7 × 1014        9.1 ± 0.3          5.7 × 10−8           1"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "9.1",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed/fixed: Trot of isotopologue",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "Si18 O          1.7 × 1014        9.1 ± 0.3          5.7 × 10−8           1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.7e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE (MADEX), Trot fixed; H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "Si18 O          1.7 × 1014        9.1 ± 0.3          5.7 × 10−8           1"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.40",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=5–4 (201.751489 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.2",
+       "quote": "201.751489      Si18 O             5–4               10.6 ±2.5            0.40"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.2",
+     "quote": "201.751489      Si18 O             5–4               10.6 ±2.5            0.40"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "1.7e14",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.1",
+       "tokens": [
+        "9.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.7e-8",
+       "tokens": [
+        "5.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.40",
+       "tokens": [
+        "0.40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "J=1–0",
+     "J=3–2"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.4e15",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HCN            > 3.4 × 1015      > 2.4 ± 0.1        > 1.1 × 10−6          2                ∗"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "2.4",
+      "error": "0.1",
+      "limit": "lower",
+      "unit": "K",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HCN            > 3.4 × 1015      > 2.4 ± 0.1        > 1.1 × 10−6          2                ∗"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.1e-6",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HCN            > 3.4 × 1015      > 2.4 ± 0.1        > 1.1 × 10−6          2                ∗"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "14.6",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=1–0 (88.631602 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "88.631602        HCN               1–0          234.2 ±0.9         14.6"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "24.1",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=3–2 (265.886180 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "265.886180      HCN              3–2             529.3 ±4.1           24.1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "88.631602        HCN               1–0          234.2 ±0.9         14.6"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "3.4e15",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.4",
+       "tokens": [
+        "2.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.1e-6",
+       "tokens": [
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14.6",
+       "tokens": [
+        "14.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "24.1",
+       "tokens": [
+        "24.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "J=1–0",
+     "J=3–2"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.2e14",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "H13 CN         > 4.2 × 1014      > 6.0 ± 0.3        > 1.4 × 10−7          2                ∗"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "6.0",
+      "error": "0.3",
+      "limit": "lower",
+      "unit": "K",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "H13 CN         > 4.2 × 1014      > 6.0 ± 0.3        > 1.4 × 10−7          2                ∗"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.4e-7",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, optically thin assumed, tau fixed to 1e-3); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "H13 CN         > 4.2 × 1014      > 6.0 ± 0.3        > 1.4 × 10−7          2                ∗"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.4",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=1–0 (86.339922 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "86.339922       H13 CN             1–0           37.4 ±1.2         2.4"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.11",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=3–2 (259.011821 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "259.011821     H13 CN            3–2              80.0 ±3.3           4.11"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "86.339922       H13 CN             1–0           37.4 ±1.2         2.4"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "4.2e14",
+       "tokens": [
+        "4.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.0",
+       "tokens": [
+        "6.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.4e-7",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.4",
+       "tokens": [
+        "2.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.11",
+       "tokens": [
+        "4.11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HNC",
+    "status": "detected",
+    "transitions": [
+     "J=1–0",
+     "J=3–2"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.9e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HNC             2.9 × 1014       11.3 ± 0.9          9.7 × 10−8           2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11.3",
+      "error": "0.9",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HNC             2.9 × 1014       11.3 ± 0.9          9.7 × 10−8           2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "9.7e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, iterative opacity correction); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HNC             2.9 × 1014       11.3 ± 0.9          9.7 × 10−8           2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.29",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=1–0 (90.663568 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "90.663568        HNC               1–0           21.9 ±0.9         1.29"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "8.24",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=3–2 (271.981142 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "271.981142      HNC              3–2             167.6 ±4.6           8.24"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.2",
+      "error": "",
+      "limit": "none",
+      "unit": "optical depth, J=1−0",
+      "method": "opacity from iterative rotational-diagram method",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 5.2",
+       "quote": "(0.2 for HNC J = 1 − 0 and 0.5 for HNC J = 3 − 2)"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.5",
+      "error": "",
+      "limit": "none",
+      "unit": "optical depth, J=3−2",
+      "method": "opacity from iterative rotational-diagram method",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 5.2",
+       "quote": "(0.2 for HNC J = 1 − 0 and 0.5 for HNC J = 3 − 2)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "90.663568        HNC               1–0           21.9 ±0.9         1.29"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "2.9e14",
+       "tokens": [
+        "2.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11.3",
+       "tokens": [
+        "11.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.7e-8",
+       "tokens": [
+        "9.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.29",
+       "tokens": [
+        "1.29"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.24",
+       "tokens": [
+        "8.24"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.2",
+       "tokens": [
+        "0.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HN13C",
+    "status": "detected",
+    "transitions": [
+     "J=3–2"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.0e13",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE (MADEX), Trot fixed",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HN13 C          8.0 × 1013       11.3 ± 0.9          2.7 × 10−8           1"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11.3",
+      "error": "0.9",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed/fixed: Trot of HNC",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HN13 C          8.0 × 1013       11.3 ± 0.9          2.7 × 10−8           1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.7e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE (MADEX), Trot fixed; H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HN13 C          8.0 × 1013       11.3 ± 0.9          2.7 × 10−8           1"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.78",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=3–2 (261.259318 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "261.259318     HN13 C            3–2              15.7 ±4.8           0.78"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3.6",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C (from HNC/HN13C)",
+      "method": "ratio of LTE abundances",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 5.2",
+       "quote": "for HNC and its 13 C isotopologue is ∼ 3.6."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Table A.2 (continued)",
+     "quote": "261.259318     HN13 C            3–2              15.7 ±4.8           0.78"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": [
+      {
+       "value": "8.0e13",
+       "tokens": [
+        "8.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11.3",
+       "tokens": [
+        "11.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.7e-8",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.78",
+       "tokens": [
+        "0.78"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.6",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CN",
+    "status": "detected",
+    "transitions": [
+     "N=1–0 (hyperfine components blended)",
+     "N=2–1 (hyperfine components blended)"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE synthetic spectrum fit of hyperfine structure (MADEX)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CN              4.0 × 1015        5.0 ± 0.5          1.3 × 10−6           2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "5.0",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE synthetic spectrum fit of hyperfine structure (MADEX)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CN              4.0 × 1015        5.0 ± 0.5          1.3 × 10−6           2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.3e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE synthetic spectrum fit of hyperfine structure (MADEX); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CN              4.0 × 1015        5.0 ± 0.5          1.3 × 10−6           2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.48",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, N=1–0, all hyperfine components (113.123370 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "113.123370        CN        11/2,1/2–01/2,1/2    16.5 ±1.9         3.48          H"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.29",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, N=2–1, all hyperfine components (226.616571 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "226.616571      CN        23/2,1/2 –11/2,3/2      37.2 ±2.8           3.29        H"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.12",
+      "error": "",
+      "limit": "none",
+      "unit": "CN relative to HCN (XCN/XHCN)",
+      "method": "ratio of LTE abundances",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 5.2",
+       "quote": "remarkably low (∼ 0.12)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "113.123370        CN        11/2,1/2–01/2,1/2    16.5 ±1.9         3.48          H"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "4.0e15",
+       "tokens": [
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.0",
+       "tokens": [
+        "5.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e-6",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.48",
+       "tokens": [
+        "3.48"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.29",
+       "tokens": [
+        "3.29"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.12",
+       "tokens": [
+        "0.12"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CS",
+    "status": "detected",
+    "transitions": [
+     "J=2–1",
+     "J=5–4"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.7e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CS              3.7 × 1014        7.9 ± 0.4          1.2 × 10−7           2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "7.9",
+      "error": "0.4",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CS              3.7 × 1014        7.9 ± 0.4          1.2 × 10−7           2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.2e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, iterative opacity correction); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CS              3.7 × 1014        7.9 ± 0.4          1.2 × 10−7           2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.825",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=2–1 (97.980953 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "97.980953         CS               2–1           13.9 ±0.3        0.825"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.72",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=5–4 (244.935557 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "244.935557       CS              5–4              13.5 ±3.5           0.72"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "97.980953         CS               2–1           13.9 ±0.3        0.825"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "3.7e14",
+       "tokens": [
+        "3.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.9",
+       "tokens": [
+        "7.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e-7",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.825",
+       "tokens": [
+        "0.825"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.72",
+       "tokens": [
+        "0.72"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "PN",
+    "status": "detected",
+    "transitions": [
+     "J=2–1",
+     "J=6–5"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.1e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "PN              1.1 × 1014        7.9 ± 0.4          3.7 × 10−8           2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "7.9",
+      "error": "0.4",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "PN              1.1 × 1014        7.9 ± 0.4          3.7 × 10−8           2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.7e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, iterative opacity correction); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "PN              1.1 × 1014        7.9 ± 0.4          3.7 × 10−8           2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.46",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=2–1 (93.979770 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "93.979770         PN               2–1           7.0 ±1.0          0.46"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.45",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=6–5 (234.935695 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "234.935695       PN              6–5              13.6 ±2.9           0.45"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "93.979770         PN               2–1           7.0 ±1.0          0.46"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "1.1e14",
+       "tokens": [
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.9",
+       "tokens": [
+        "7.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.7e-8",
+       "tokens": [
+        "3.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.46",
+       "tokens": [
+        "0.46"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.45",
+       "tokens": [
+        "0.45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NO",
+    "status": "detected",
+    "transitions": [
+     "2Π1/2 J=5/2–3/2 Π+ (hyperfine blended)",
+     "2Π1/2 J=5/2–3/2 Π− (hyperfine blended)"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.0e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE synthetic spectrum fit of hyperfine structure (MADEX)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "NO              3.0 × 1016        9.0 ± 0.1          6.7 × 10−6           1"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "9.0",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE synthetic spectrum fit of hyperfine structure (MADEX)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "NO              3.0 × 1016        9.0 ± 0.1          6.7 × 10−6           1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "6.7e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE synthetic spectrum fit of hyperfine structure (MADEX); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "NO              3.0 × 1016        9.0 ± 0.1          6.7 × 10−6           1"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.49",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, Π+ 5/2–3/2 (250.436848 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "250.436848      NO        Π+ 5/27/2 –3/25/2       22.8 ±2.4           1.49        H"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.51",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, Π− 5/2–3/2 (250.796436 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "250.796436      NO        Π− 5/27/2 –3/25/2       19.0 ±2.3           1.51        H"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Table A.2 (continued)",
+     "quote": "250.436848      NO        Π+ 5/27/2 –3/25/2       22.8 ±2.4           1.49        H"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": [
+      {
+       "value": "3.0e16",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.0",
+       "tokens": [
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.7e-6",
+       "tokens": [
+        "6.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.49",
+       "tokens": [
+        "1.49"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.51",
+       "tokens": [
+        "1.51"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NS",
+    "status": "detected",
+    "transitions": [
+     "Π+ J=5/2–3/2",
+     "Π− J=5/2–3/2",
+     "Π+ J=9/2–7/2",
+     "Π− J=9/2–7/2",
+     "Π− J=11/2–9/2"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.0e15",
+      "error": "0.5e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE synthetic spectrum fit of hyperfine structure (MADEX)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "NS           5.0 ± 0.5 × 1015     8.0 ± 0.5       1.7 ± 0.2 × 10−6        4"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "8.0",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE synthetic spectrum fit of hyperfine structure (MADEX)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "NS           5.0 ± 0.5 × 1015     8.0 ± 0.5       1.7 ± 0.2 × 10−6        4"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.7e-6",
+      "error": "0.2e-6",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE synthetic spectrum fit of hyperfine structure (MADEX); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "NS           5.0 ± 0.5 × 1015     8.0 ± 0.5       1.7 ± 0.2 × 10−6        4"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.09",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, Π+ 5/2–3/2 (115.153935 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "115.153935        NS        Π+ 5/27/2–3/25/2     30.6 ±2.7        2.09           H"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.52",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, Π− 5/2–3/2 (115.556253 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "115.556253        NS        Π− 5/27/2–3/25/2    21.8 ±3.0         1.52           H"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.68",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, Π+ 9/2–7/2 (207.436051 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.2",
+       "quote": "207.436051       NS         Π+ 9/211/2 –7/29/2        48.8 ±3.4           1.68             H"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.65",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, Π− 9/2–7/2 (207.777535 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.2",
+       "quote": "207.777535       NS         Π− 9/29/2 –7/29/2         53.2 ±3.2           1.65             H"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.39",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, Π− 11/2–9/2 (253.968393 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "253.968393       NS      Π− 11/213/2–9/211/2      38.3 ±2.7           1.39        H"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "115.153935        NS        Π+ 5/27/2–3/25/2     30.6 ±2.7        2.09           H"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "5.0e15",
+       "tokens": [
+        "5.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.0",
+       "tokens": [
+        "8.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.7e-6",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.09",
+       "tokens": [
+        "2.09"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.52",
+       "tokens": [
+        "1.52"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.68",
+       "tokens": [
+        "1.68"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.65",
+       "tokens": [
+        "1.65"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.39",
+       "tokens": [
+        "1.39"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "J=5–4",
+     "J=6–5",
+     "J=11–10",
+     "J=12–11",
+     "J=13–12"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.1e14",
+      "error": "0.1e14",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiS          2.1 ± 0.1 × 1014    20.5 ± 2.0       7.0 ± 0.5 × 10−8        5"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "20.5",
+      "error": "2.0",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiS          2.1 ± 0.1 × 1014    20.5 ± 2.0       7.0 ± 0.5 × 10−8        5"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.0e-8",
+      "error": "0.5e-8",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, iterative opacity correction); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SiS          2.1 ± 0.1 × 1014    20.5 ± 2.0       7.0 ± 0.5 × 10−8        5"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.287",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=5–4 (90.771564 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "90.771564         SiS              5–4           4.4 ± 0.8        0.287"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.392",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=6–5 (108.924301 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "108.924301        SiS              6–5           9.2 ± 0.7        0.392"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.463",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=11–10 (199.672229 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.2",
+       "quote": "199.672229       SiS             11–10                 24 ± 2            0.463"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.334",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=12–11 (217.817663 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "217.817663      SiS            12–11                10 ± 2           0.334"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.43",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=13–12 (235.961363 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "235.961363      SiS            13–12              13.5 ±3.5           0.43"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "90.771564         SiS              5–4           4.4 ± 0.8        0.287"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "2.1e14",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20.5",
+       "tokens": [
+        "20.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.0e-8",
+       "tokens": [
+        "7.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.287",
+       "tokens": [
+        "0.287"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.392",
+       "tokens": [
+        "0.392"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.463",
+       "tokens": [
+        "0.463"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.334",
+       "tokens": [
+        "0.334"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.43",
+       "tokens": [
+        "0.43"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "22–11",
+     "23–12",
+     "32–21",
+     "54–43",
+     "55–44",
+     "56–45",
+     "65–54",
+     "66–55",
+     "67–56"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.3e16",
+      "error": "1.2e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SO           3.3 ± 1.2 × 1016    11.4 ± 1.2       1.1 ± 0.4 × 10−6        9"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11.4",
+      "error": "1.2",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SO           3.3 ± 1.2 × 1016    11.4 ± 1.2       1.1 ± 0.4 × 10−6        9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.1e-6",
+      "error": "0.4e-6",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, iterative opacity correction); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SO           3.3 ± 1.2 × 1016    11.4 ± 1.2       1.1 ± 0.4 × 10−6        9"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.4",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 22–11 (86.093950 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "86.093950         SO             22 –11          8.9 ±1.27         0.4"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.84",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 23–12 (99.299870 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "99.299870         SO             23 –12          89.2 ±0.6         3.84"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.65",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 32–21 (109.252220 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "109.252220        SO             32 –21          12.7 ±1.3         0.65"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 54–43 (206.176005 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.2",
+       "quote": "206.176005       SO              54 –43              40.3 ±2.17            1.8"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.28",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 55–44 (215.220653 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "215.220653       SO            55 –44             21.9 ±4.9          1.28"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "5.70",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 56–45 (219.949442 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "219.949442       SO            56 –45            138.6 ±3.1           5.70"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.06",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 65–54 (251.826156 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "251.826156       SO            65 –54             35.9 ±3.0           1.06"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.62",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 66–55 (258.255826 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "258.255826       SO            66 –55              2.7 ±3.3           1.62"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.58",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 67–56 (261.843721 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "261.843721       SO            67 – 56            77.5 ±6.0           2.58"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "99.299870         SO             23 –12          89.2 ±0.6         3.84"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "3.3e16",
+       "tokens": [
+        "3.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11.4",
+       "tokens": [
+        "11.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.1e-6",
+       "tokens": [
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.4",
+       "tokens": [
+        "0.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.84",
+       "tokens": [
+        "3.84"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.65",
+       "tokens": [
+        "0.65"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.8",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.28",
+       "tokens": [
+        "1.28"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.70",
+       "tokens": [
+        "5.70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.06",
+       "tokens": [
+        "1.06"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.62",
+       "tokens": [
+        "1.62"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.58",
+       "tokens": [
+        "2.58"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "34SO",
+    "status": "detected",
+    "transitions": [
+     "23–12"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "9.0e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE (MADEX), Trot fixed",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SO           9.0 × 1014       11.4 ± 1.2          2.4 × 10−7           1"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11.4",
+      "error": "1.2",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed/fixed: Trot of SO",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SO           9.0 × 1014       11.4 ± 1.2          2.4 × 10−7           1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.4e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE (MADEX), Trot fixed; H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SO           9.0 × 1014       11.4 ± 1.2          2.4 × 10−7           1"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.27",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 23–12 (97.715317 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "97.715317           SO           23 –12          5.1 ±0.5          0.27"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "97.715317           SO           23 –12          5.1 ±0.5          0.27"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "9.0e14",
+       "tokens": [
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11.4",
+       "tokens": [
+        "11.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.4e-7",
+       "tokens": [
+        "2.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.27",
+       "tokens": [
+        "0.27"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "81,7–80,8",
+     "31,3–20,2",
+     "101,9–100,10",
+     "120,12–111,11",
+     "32,2–22,1",
+     "111,11–100,10",
+     "42,2–31,3",
+     "52,4–41,3",
+     "131,13–120,12",
+     "63,3–62,4",
+     "43,1–42,2",
+     "33,1–32,2",
+     "53,3–52,4",
+     "73,5–72,6",
+     "72,6–61,5"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e15",
+      "error": "0.4e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SO2          1.0 ± 0.4 × 1015    22.1 ± 5.2       3.4 ± 1.0 × 10−7       14"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "22.1",
+      "error": "5.2",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SO2          1.0 ± 0.4 × 1015    22.1 ± 5.2       3.4 ± 1.0 × 10−7       14"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.4e-7",
+      "error": "1.0e-7",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, iterative opacity correction); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "SO2          1.0 ± 0.4 × 1015    22.1 ± 5.2       3.4 ± 1.0 × 10−7       14"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.55",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 81,7–80,8 (83.688093 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "83.688093         SO2           81,7 –80,8       12.5 ±1.2        0.55"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.71",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 31,3–20,2 (104.029418 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "104.029418        SO2           31,3 –20,2       39.1 ±0.6         1.71"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.43",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 101,9–100,10 (104.239295 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "104.239295        SO2         101,9 –100,10      8.6 ±0.3          0.43"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.82",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 120,12–111,11 (203.391550 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.2",
+       "quote": "203.391550       SO2          120,12 –111,11          17.2 ±2.0           0.82"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.40",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 32,2–22,1 (208.700336 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.2",
+       "quote": "208.700336       SO2            32,2 –22,1            50.1 ±3.8           2.40"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.05",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 111,11–100,10 (221.965220 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "221.965220      SO2         111,11 –100,10        22.6 ±2.8           1.05"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.58",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 42,2–31,3 (235.151720 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "235.151720      SO2           42,2 –31,3          59.1 ±2.1           2.58"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.04",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 52,4–41,3 (241.615797 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "241.615797      SO2           52,4 –41,3          20.3 ±1.9           1.04"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.12",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 131,13–120,12 (251.199675 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "251.199675      SO2         131,13 –120,12        24.0 ±2.5           1.12"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.31",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 63,3–62,4 (254.280536 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "254.280536      SO2           63,3 –62,4          14.4 ±3.6           0.31"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.51",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 43,1–42,2 (255.553302 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "255.553302      SO2           43,1 –42,2          14.1 ±2.9           0.51"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.74",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 33,1–32,2 (255.958044 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "255.958044      SO2           33,1 –32,2          10.3 ±2.6           0.74"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.89",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 53,3–52,4 (256.246945 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "256.246945      SO2           53,3 –52,4          26.0±3.7            0.89"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.85",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 73,5–72,6 (257.099966 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "257.099966      SO2           73,5 –72,6          12.9 ±2.4           0.85"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.823",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 72,6–61,5 (271.529014 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "271.529014      SO2           72,6 –61,5          19.9 ±3.8          0.823"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "104.029418        SO2           31,3 –20,2       39.1 ±0.6         1.71"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "1.0e15",
+       "tokens": [
+        "1015"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "22.1",
+       "tokens": [
+        "22.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.4e-7",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.55",
+       "tokens": [
+        "0.55"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.71",
+       "tokens": [
+        "1.71"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.43",
+       "tokens": [
+        "0.43"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.82",
+       "tokens": [
+        "0.82"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.40",
+       "tokens": [
+        "2.40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.05",
+       "tokens": [
+        "1.05"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.58",
+       "tokens": [
+        "2.58"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.04",
+       "tokens": [
+        "1.04"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.12",
+       "tokens": [
+        "1.12"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.31",
+       "tokens": [
+        "0.31"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.51",
+       "tokens": [
+        "0.51"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.74",
+       "tokens": [
+        "0.74"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.89",
+       "tokens": [
+        "0.89"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.85",
+       "tokens": [
+        "0.85"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.823",
+       "tokens": [
+        "0.823"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCO+",
+    "status": "detected",
+    "transitions": [
+     "J=1–0",
+     "J=3–2 (upper limit only)"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2e13",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "rotational diagram with J=3–2 intensity upper limit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HCO+            > 2 × 1013       < 9.2 ± 0.5        > 6.7 × 10−9          2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "9.2",
+      "error": "0.5",
+      "limit": "upper",
+      "unit": "K",
+      "method": "rotational diagram with J=3–2 intensity upper limit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HCO+            > 2 × 1013       < 9.2 ± 0.5        > 6.7 × 10−9          2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "6.7e-9",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "rotational diagram with J=3–2 intensity upper limit; H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "HCO+            > 2 × 1013       < 9.2 ± 0.5        > 6.7 × 10−9          2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.24",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=1–0 (89.188525 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "89.188525       HCO+               1–0           3.9 ±1.3          0.24"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "89.188525       HCO+               1–0           3.9 ±1.3          0.24"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "2e13",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.2",
+       "tokens": [
+        "9.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.7e-9",
+       "tokens": [
+        "6.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.24",
+       "tokens": [
+        "0.24"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "N2H+",
+    "status": "detected",
+    "transitions": [
+     "J=1–0"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.4e13",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE (MADEX), Trot fixed",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "N2 H+           4.4 × 1013       11.7 ± 5.7          1.5 × 10−8           1"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11.7",
+      "error": "5.7",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed/fixed: mean Trot of inner-shell molecules",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "N2 H+           4.4 × 1013       11.7 ± 5.7          1.5 × 10−8           1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.5e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE (MADEX), Trot fixed; H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "N2 H+           4.4 × 1013       11.7 ± 5.7          1.5 × 10−8           1"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.42",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, J=1–0 (93.173392 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "93.173392       N2 H+              1–0           5.9 ±0.3          0.42"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2.2",
+      "error": "",
+      "limit": "upper",
+      "unit": "N2H+ relative to HCO+ (XN2H+/XHCO+)",
+      "method": "ratio of LTE abundances (HCO+ abundance is a lower limit)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.4",
+       "quote": "The abundance ratio XN2 H+ /XHCO+ is <∼ 2.2."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Table A.1",
+     "quote": "93.173392       N2 H+              1–0           5.9 ±0.3          0.42"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "4.4e13",
+       "tokens": [
+        "4.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11.7",
+       "tokens": [
+        "11.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e-8",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.42",
+       "tokens": [
+        "0.42"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CH3OH",
+    "status": "detected",
+    "transitions": [
+     "2–1",
+     "4–3"
+    ],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.1e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CH3 OH          2.1 × 1014        8.6 ± 0.5          7.0 × 10−8           2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "8.6",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (LTE, iterative opacity correction)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CH3 OH          2.1 × 1014        8.6 ± 0.5          7.0 × 10−8           2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "rotational diagram (LTE, iterative opacity correction); H2 column from Castro-Carrizo et al. (2007) density profile",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "CH3 OH          2.1 × 1014        8.6 ± 0.5          7.0 × 10−8           2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.15",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 2–1 (96.741375 GHz)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "96.741375      CH3 OH              2–1           3.2 ±0.6          0.15"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.20",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (T*A)",
+      "method": "line area, 4–3 (218.440050 GHz)",
+      "evidence": {
+       "page": 14,
+       "location": "Table A.2 (continued)",
+       "quote": "218.440050    CH3 OH             4–3               9.2 ±2.0           0.20"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5.5",
+     "quote": "We have identified two lines of CH3 OH."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "2.1e14",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.6",
+       "tokens": [
+        "8.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.0e-8",
+       "tokens": [
+        "7.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.15",
+       "tokens": [
+        "0.15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.20",
+       "tokens": [
+        "0.20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "P15N",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "inner shell (assumed; 3.3'' emitting region)",
+    "facility": "IRAM 30m EMIR",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "4e-3",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1",
+      "method": "upper limit following Quintana-Lacaci et al. (2007)",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.6",
+       "quote": "We found an upper limit for\nthe integrated intensity W < 4 × 10−3 K km s−1 , which results in a column density of N < 4 × 1013 cm−2 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "4e13",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "from integrated-intensity upper limit",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.6",
+       "quote": "We found an upper limit for\nthe integrated intensity W < 4 × 10−3 K km s−1 , which results in a column density of N < 4 × 1013 cm−2 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "lower",
+      "unit": "14N/15N (PN/P15N)",
+      "method": "from PN column density and P15N upper limit",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.6",
+       "quote": "The upper\nlimit of the isotopic ratio so derived is 14 N/15 N > 3."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 5.6",
+     "quote": "We found an upper limit for\nthe integrated intensity W < 4 × 10−3 K km s−1 , which results in a column density of N < 4 × 1013 cm−2 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "4e-3",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e13",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 23
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["star", "parameters"],
+  "properties": {
+    "star": {"type": "string"},
+    "parameters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["param", "value", "unit", "limit", "numeric", "bibcode", "evidence", "note"],
+        "properties": {
+          "param": {"type": "string", "enum": ["spectral_type", "teff", "luminosity", "distance", "initial_mass", "current_mass", "mass_loss_rate", "expansion_velocity", "shell_mass", "shell_size", "binarity", "radius", "systemic_velocity", "age"]},
+          "value": {"type": "string", "description": "As printed in the paper, in plain notation (e.g. '5e5', '7000-8500', 'F8 Ia+', '1.2e-4'). For binarity: short text."},
+          "unit": {"type": "string", "description": "As printed, e.g. 'K', 'L_sun', 'log L/L_sun', 'kpc', 'M_sun', 'M_sun yr-1', 'km s-1', 'pc', 'arcsec'."},
+          "limit": {"type": "string", "enum": ["none", "upper", "lower", "range", "approx"]},
+          "numeric": {"type": ["number", "null"], "description": "Plot-ready number derived from value: teff in K (midpoint of a range), luminosity as log10(L/L_sun), distance in kpc, masses in M_sun, mass-loss in M_sun/yr, velocities in km/s. null if not numeric."},
+          "bibcode": {"type": "string"},
+          "evidence": {
+            "type": "object", "additionalProperties": false, "required": ["page", "location", "quote"],
+            "properties": {"page": {"type": "integer"}, "location": {"type": "string"}, "quote": {"type": "string"}}
+          },
+          "note": {"type": "string", "description": "Context: measured in this paper vs adopted from the literature (name the cited work if given), epoch, assumptions (e.g. distance assumed). Empty string if none."}
+        }
+      }
+    }
+  }
+}

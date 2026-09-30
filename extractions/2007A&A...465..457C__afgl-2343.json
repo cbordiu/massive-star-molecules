@@ -1,0 +1,364 @@
+{
+ "bibcode": "2007A&A...465..457C",
+ "star": "afgl-2343",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "57ed9ac160bbed4574b6ee72cbc76c31f4225ea7c92a67e11589c5ae6d489f15",
+  "source_layout_sha256": "9d549220237a1cacd7de6e808bb8e26f39c6cf258ed07f3930749a696ef25293",
+  "finished": "2026-09-29T19:39:48+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2007A&A...465..457C",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "PdBI + 30m 12CO J=1-0 and J=2-1 maps of the yellow hypergiants IRC +10420 and AFGL 2343, with LVG modelling of the mass-loss history; extracted the AFGL 2343 shell model parameters (Table 1), total mass and assumed CO abundance. The 13CO masses of Bujarrabal et al. (2001) are only cited and were not extracted.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1",
+     "J=1-0"
+    ],
+    "region": "detached shell (clumpy, ~spherical, main shell 1.3e17-2.5e17 cm)",
+    "facility": "IRAM Plateau de Bure interferometer + IRAM 30m (zero-spacing)",
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "29",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model best fit, T at ro=1e17 cm, shell 1 (Tk(r)=T(ro)(r/ro)^-alpha + Tmin)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "1         1 1015   1.3 1017       4 10−5                29"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "mass-loss rate, LVG model best fit, shell 1",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "1         1 1015   1.3 1017       4 10−5                29"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "13",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model best fit, T at ro=1e17 cm, shell 2 (Tk(r)=T(ro)(r/ro)^-alpha + Tmin)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "2        1.3 1017  2.5 1017       3 10−3                13"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "mass-loss rate, LVG model best fit, shell 2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "2        1.3 1017  2.5 1017       3 10−3                13"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "21",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model best fit, T at ro=1e17 cm, shell 3 (Tk(r)=T(ro)(r/ro)^-alpha + Tmin)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "3        2.5 10    2.6 10         9 10−4                21"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "9e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "mass-loss rate, LVG model best fit, shell 3",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "3        2.5 10    2.6 10         9 10−4                21"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model best fit, T at ro=1e17 cm, shell 4 (Tk(r)=T(ro)(r/ro)^-alpha + Tmin)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "4        2.6 1017   5 1017        3 10−4                40"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "mass-loss rate, LVG model best fit, shell 4",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "4        2.6 1017   5 1017        3 10−4                40"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "8",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model Tmin, all shells",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "T min = 8 K remains the same for all the assumed shells"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "35",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "expansion velocity, LVG model (all shells)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "1         1 1015   1.3 1017       4 10−5                29             0.5          35"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun",
+      "method": "total circumstellar mass from LVG modelling of 12CO (assumed distance 5.6 kpc)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.2",
+       "quote": "The total masses deduced for the circumstellar envelopes of\nthese YHGs are ∼ 4 M for AFGL 2343 and ∼ 1 M for\nIRC +10420."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in LVG model",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "XCO is assumed to be 3 10−4 and\nconstant in the envelopes."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5e-5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Msun yr-1",
+      "method": "upper limit to mass-loss rate in the central almost empty region, from model compatibility with maps",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.2",
+       "quote": "For the central, almost\nempty region in both stars, we find that the mass-loss rate must\nbe lower than ∼ 5 10−5 M yr−1 to keep the predictions compatible with our maps."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "The CO maps in AFGL 2343 (Figs. 4 and 5) present a shell-like\nbrightness distribution that is quite uniform for a given radius.\nThe central velocity maps at 1mm, however, show the presence of clumpiness."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "29",
+       "tokens": [
+        "29"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-5",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "13",
+       "tokens": [
+        "13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "21",
+       "tokens": [
+        "21"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9e-4",
+       "tokens": [
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "35",
+       "tokens": [
+        "35"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e-5",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

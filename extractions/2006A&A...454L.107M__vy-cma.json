@@ -1,0 +1,443 @@
+{
+ "bibcode": "2006A&A...454L.107M",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "090999a825dfe4c06b95b933778a7c2fab01e25e7949f6f5dcc3eac73b2b9027",
+  "source_layout_sha256": "949a16c2feaeb895b057c5f4c4800077b93140ccc140cb41d900f8cb6784d50d",
+  "finished": "2026-09-29T20:30:28+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2006A&A...454L.107M",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "APEX observations of vibrationally excited (ν2=1) H2O lines near 294, 297 and 336 GHz toward VY CMa plus simultaneously observed 29SiO/30SiO J=8−7 lines; two H2O ν2=1 lines detected (one weakly masing), one not detected.",
+  "records": [
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "ν2=1 661−752",
+     "ν2=1 523−616",
+     "maser (661−752, weak maser action)"
+    ],
+    "region": "innermost envelope",
+    "facility": "APEX APEX-2a",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.3",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (661−752)",
+       "quote": "661 − 752      293664.4a    3920      1.3(0.1)      ∼ [11, 32]   22(3)        0.055       ∼ 21"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "22",
+      "error": "3",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "Gaussian fit FWHM",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (661−752)",
+       "quote": "661 − 752      293664.4a    3920      1.3(0.1)      ∼ [11, 32]   22(3)        0.055       ∼ 21"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.2",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (523−616)",
+       "quote": "523 − 616      336227.6a    2939      1.2(0.1)      ∼ [11, 32]   18 (2)       0.065       ∼ 21"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "18",
+      "error": "2",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "Gaussian fit FWHM",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (523−616)",
+       "quote": "523 − 616      336227.6a    2939      1.2(0.1)      ∼ [11, 32]   18 (2)       0.065       ∼ 21"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "8.2",
+      "error": "",
+      "limit": "lower",
+      "unit": "ortho/para integrated intensity ratio (661−752 / 660−753)",
+      "method": "",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "For the integrated intensities we obtain a lower limit of 8.2\nfor the ratio of the ortho to the para line, suggesting weak\nmaser action"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "1000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for LTE optical depth estimate",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "adopt 1000 K for the temperature."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We detect the two ortho-H2O lines (523 − 616 and 661 − 752 ), but not the latter line’s para H2 O-equivalent (660 − 753 )."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.3",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "22",
+       "tokens": [
+        "22"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "18",
+       "tokens": [
+        "18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.2",
+       "tokens": [
+        "8.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1000",
+       "tokens": [
+        "1000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "not_detected",
+    "transitions": [
+     "ν2=1 660−753"
+    ],
+    "region": "innermost envelope",
+    "facility": "APEX APEX-2a",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.16",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1",
+      "method": "3σ upper limit assuming 20 km/s velocity range",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1",
+       "quote": "660 − 753      297439.1a    3920     < 0.16b            –          –          < 0.029c"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "660 − 753      297439.1a    3920     < 0.16b            –          –          < 0.029c"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.16",
+       "tokens": [
+        "0.16"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=3 J=8−7",
+     "maser"
+    ],
+    "region": "",
+    "facility": "APEX APEX-2a",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.78",
+      "error": "0.07",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1",
+       "quote": "SiO v= 3    335880.3d    5280      0.78(0.07)     [14,32]      8.4(0.9)    0.087       23.5(0.3)"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "8.4",
+      "error": "0.9",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "Gaussian fit FWHM",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1",
+       "quote": "SiO v= 3    335880.3d    5280      0.78(0.07)     [14,32]      8.4(0.9)    0.087       23.5(0.3)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The very narrow width of v=3 29 SiO\nline (∼ 8 km s−1 ) indicates maser action."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.78",
+       "tokens": [
+        "0.78"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.4",
+       "tokens": [
+        "8.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=1 J=8−7",
+     "maser"
+    ],
+    "region": "",
+    "facility": "APEX APEX-2a",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "41.3",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1",
+       "quote": "SiO v= 1    336602.4d    1804     41.3(0.5)        [-9,64]    ∼ 2e         3.1e        19.5e"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The 30 SiO,\nv=1 line clearly shows maser action expressed in multiple\nemission spikes"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "41.3",
+       "tokens": [
+        "41.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=8−7"
+    ],
+    "region": "",
+    "facility": "APEX APEX-2a",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "34.2",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1",
+       "quote": "SiO v= 0    342980.6d      58     34.2(0.3)      [−16, 62]    39.6(0.5)    0.81        21.9(0.2)"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "39.6",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "Gaussian fit FWHM",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1",
+       "quote": "SiO v= 0    342980.6d      58     34.2(0.3)      [−16, 62]    39.6(0.5)    0.81        21.9(0.2)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The\nvelocity range covered by the 29 SiO, v=0 line is widest"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "34.2",
+       "tokens": [
+        "34.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "39.6",
+       "tokens": [
+        "39.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 5
+ }
+}

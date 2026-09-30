@@ -1,0 +1,10 @@
+# found 9
+2023Galax..11...76K 7 | Dense Molecular Environments of B[e] Supergiants and Yellow Hypergiants
+2019A&A...631A..48V 17 | Pulsations, eruptions, and evolution of four yellow hypergiants
+2017TJPh...41..367S 13 | LIME: Semiautomated line measurement and identification from stellar spectra
+2012A&A...545A..99T 18 | Herschel/HIFI observations of red supergiants and yellow hypergiants. I. Molecular inventory
+2008A&A...488..203Q 10 | The structure and chemistry of the massive shell around AFGL 2343: ^29SiO and HCN as tracers of high
+2008MNRAS.388..716N 8 | Towards a spectral technique for determining material geometry around evolved stars: application to 
+2007A&A...471..551Q 19 | The chemical composition of the circumstellar envelopes around yellow hypergiant stars
+2007A&A...465..457C 51 | Arcsecond-resolution <SUP>12</SUP>CO mapping of the yellow hypergiants IRC +10420 and AFGL 2343
+2006ApJ...652.1626F 62 | Evolution of the Circumstellar Molecular Envelope. I. A BIMA CO Survey of Evolved Stars

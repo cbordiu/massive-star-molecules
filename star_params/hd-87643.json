@@ -1,0 +1,371 @@
+{
+ "star": "hd-87643",
+ "parameters": [
+  {
+   "param": "spectral_type",
+   "value": "B3I",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1 Introduction",
+    "quote": "it is a B3I star\n(S. N. Shore et al. 1990)"
+   },
+   "note": "Adopted from the literature (S. N. Shore et al. 1990).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "18,500",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 18500,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 8,
+    "location": "Appendix B",
+    "quote": "model results (R* = 20 R⊙, Teff = 18,500 K) yield a luminosity"
+   },
+   "note": "Best-fit blackbody temperature from this paper's SED model (Table 5: 18,500 ± 1200 K); constrained to 16,000-20,000 K.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "18",
+     "500"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "radius",
+   "value": "20",
+   "unit": "R_sun",
+   "limit": "none",
+   "numeric": 20,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 8,
+    "location": "Appendix B",
+    "quote": "model results (R* = 20 R⊙, Teff = 18,500 K) yield a luminosity"
+   },
+   "note": "From this paper's SED fit (Table 5: 20 ± 2 R_sun).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "20"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "4.6",
+   "unit": "log L/L_sun",
+   "limit": "none",
+   "numeric": 4.6,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 9,
+    "location": "Appendix B",
+    "quote": "of log(L /L ) = 4.6, placing the source on the low-luminosity"
+   },
+   "note": "Derived in this paper from SED fit (R*=20 Rsun, Teff=18,500 K) at d=1.58 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "tokens": [
+     "4.6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "1.6",
+   "unit": "kpc",
+   "limit": "none",
+   "numeric": 1.6,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1 Introduction",
+    "quote": "Located at a distance of d = 1.6 kpc"
+   },
+   "note": "Adopted distance, based on Gaia DR3 parallax (footnote 6).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "1.6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "1.58",
+   "unit": "kpc",
+   "limit": "none",
+   "numeric": 1.58,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 1,
+    "location": "Footnote 6",
+    "quote": "of 1.58 +0.25"
+   },
+   "note": "From Gaia DR3 parallax 0.6293 ± 0.1227 mas; +0.25/-0.39 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "1.58"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "current_mass",
+   "value": "25",
+   "unit": "M_sun",
+   "limit": "approx",
+   "numeric": 25,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1 Introduction",
+    "quote": "with an estimated mass of ∼25 M⊙\n(R. D. Oudmaijer et al. 1998)"
+   },
+   "note": "Adopted from the literature (R. D. Oudmaijer et al. 1998).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "25"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "1.7e-5",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 1.7e-05,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 8,
+    "location": "Table 5 (Stellar Wind)",
+    "quote": "(1.7 ± 1.0) × 10−5"
+   },
+   "note": "Stellar wind component of this paper's SED model (Panagia & Felli 1975 prescription), uncertainty ±1.0e-5; log Mdot = -4.77.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "1.7"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "1000",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 1000,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 8,
+    "location": "Appendix A, item 4",
+    "quote": "a terminal wind velocity\nv∞ = 1000 km s−1"
+   },
+   "note": "Assumed terminal velocity of the fast stellar wind in the SED model; Oudmaijer et al. (1998) found a fast wind in excess of ~1000 km/s. Not the molecular gas expansion.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "1000"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_mass",
+   "value": "3.7e-2-7.3e-2",
+   "unit": "M_sun",
+   "limit": "range",
+   "numeric": 0.055,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 8,
+    "location": "Appendix A",
+    "quote": "of (3.7−7.3) × 10−2M⊙ (for Td = 50 K, κ0 = 1"
+   },
+   "note": "Total DUST mass of the circumbinary envelope from ALMA 1.3 mm continuum (Td=50 K, kappa0 = 1 and 0.5); not gas mass.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "3.7",
+     "7.3"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "1",
+   "unit": "arcsec",
+   "limit": "approx",
+   "numeric": 1,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1 Introduction",
+    "quote": "circumbinary dusty envelope, indirectly inferred to have a size\nof up to ∼1″ (∼1600 au)"
+   },
+   "note": "Circumbinary dusty envelope size from F. Millour et al. (2009); up to ~1600 au.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "1"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "12,000 × 16,000",
+   "unit": "au",
+   "limit": "approx",
+   "numeric": null,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "corresponding to ∼12,000 × 16,000 au at the distance of\nHD 87643"
+   },
+   "note": "Central CO emission component measured in this paper (ACA half-maximum ellipse, ~7.5 x 10 arcsec).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "12",
+     "000",
+     "16",
+     "000"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "binarity",
+   "value": "binary (resolved, projected separation 35 ± 5 mas, ~56 au)",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1 Introduction",
+    "quote": "resolved HD 87643 as\na binary system with a projected angular separation of\n35 ± 5 mas (∼56 ± 8 au at 1.6 kpc)"
+   },
+   "note": "From VLTI/AMBER interferometry by F. Millour et al. (2009): early-type supergiant with circumprimary disk plus fainter companion. No orbital period given.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "-17",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": -17,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "−17 ± 4 km s−1 from the Fe II and [O I] lines"
+   },
+   "note": "Adopted from R. D. Oudmaijer et al. (1998), ±4 km/s.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "17"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "-18",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": -18,
+   "bibcode": "2026ApJ..1005L..34B",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "component has a central velocity of −18 km s−1"
+   },
+   "note": "Central velocity of the CO/13CO emission at the star (this paper, ALMA ACA), LSR.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "18"
+    ],
+    "in_quote": true
+   }
+  }
+ ],
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5)",
+  "model": "claude-opus-5-5",
+  "finished": "2026-09-29T19:58:39+00:00"
+ }
+}

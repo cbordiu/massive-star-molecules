@@ -1,0 +1,1155 @@
+/* Atlas of Circumstellar Chemistry — static single-page front end.
+ * Data comes from window.ATLAS (data/atlas.js, built by pipeline/build_site.py).
+ * All model-extracted text is escaped before rendering. */
+(() => {
+  "use strict";
+
+  const A = window.ATLAS;
+  const app = document.getElementById("app");
+  const tooltip = document.getElementById("tooltip");
+
+  // ---------- helpers ----------
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const byId = Object.fromEntries(A.stars.map((s) => [s.id, s]));
+  const paperOf = Object.fromEntries(A.papers.map((p) => [p.bibcode, p]));
+  const FAMILIES = ["C-bearing", "N-bearing", "Si-bearing", "S-bearing", "O/H-bearing", "P-bearing", "Metal-bearing"];
+  const famVar = (f) => `var(--fam-${FAMILIES.indexOf(f) + 1})`;
+  const STATUS = { detected: "Detected", tentative: "Tentative", not_detected: "Upper limit / not detected" };
+  const STATUS_SHORT = { detected: "Detected", tentative: "Tentative", not_detected: "Not detected" };
+  const RANK = { detected: 0, tentative: 1, not_detected: 2 };
+  const KIND = {
+    column_density: "N", abundance: "X", excitation_temperature: "T<sub>ex</sub>", rotational_temperature: "T<sub>rot</sub>",
+    kinetic_temperature: "T<sub>kin</sub>", mass: "M", isotopic_ratio: "ratio", abundance_ratio: "ratio",
+    integrated_intensity: "∫T dv", line_width: "Δv", velocity: "v", other: "",
+  };
+  const sp = (key) => A.species[key] || { key, html: esc(key), name: "", family: "O/H-bearing" };
+  const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+  const glyph = (st) => `<span class="glyph ${esc(st)}" aria-hidden="true"></span>`;
+
+  function sci(s) {
+    return esc(s)
+      .replace(/(\d+(?:\.\d+)?)\s*[eE]\s*([+-]?\d+)/g, (_, m, e) => (m === "1" || m === "1.0" ? "" : `${m} × `) + `10<sup>${e.replace("-", "−").replace("+", "")}</sup>`)
+      .replace(/(\d)\s*-\s*(\d)/g, "$1–$2")
+      .replace(/(<\/sup>)\s*-\s*(\d)/g, "$1 – $2");
+  }
+  function unit(u) {
+    // exponents only: 'cm-2', 'km s-1', 'cm^3'; never counts inside formulas such as 'SO2'
+    return esc(u).replace(/([A-Za-z☉])(?:\^(-?\d+)|(-\d+))(?![\d.])/g, (_, a, e1, e2) => `${a}<sup>${(e1 ?? e2).replace("-", "−")}</sup>`);
+  }
+  function qtyHTML(q) {
+    const lim = { upper: "&lt; ", lower: "&gt; " }[q.limit] || "";
+    const err = q.error ? ` ± ${sci(q.error)}` : "";
+    return `<span class="qty"><span class="k">${KIND[q.kind] ?? esc(q.kind)}</span>${lim}${sci(q.value)}${err} ${unit(q.unit)}</span>`;
+  }
+
+  const quoteOk = (q) => q && (q.verdict === "exact" || q.verdict === "exact_moved");
+  // a range across components has a second quote for its maximum; the value is only as good as the worse of the two
+  const worstQuote = (v) => (v.quote_max && !quoteOk(v.quote_max) ? v.quote_max : v.quote);
+  const valueOk = (v) => v.in_quote && (!v.quote || quoteOk(v.quote)) && (!v.quote_max || quoteOk(v.quote_max));
+  const ICON = {
+      ok: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
+      warn: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5l5 9H1z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 5v2.5" stroke="currentColor" stroke-width="1.5"/></svg>',
+      bad: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.8"/></svg>',
+  };
+  const pct = (x) => `${Math.floor(x * 100)}%`;
+  function auditBadge(rec) {
+    const a = rec.audit?.quote;
+    const vals = rec.audit?.values || [];
+    const icon = ICON;
+    if (!a) return `<span class="badge neutral">Not audited</span>`;
+    if (a.verdict === "not_found") return `<span class="badge bad">${icon.bad}Quote not found</span>`;
+    if (a.verdict === "fuzzy") return `<span class="badge warn">${icon.warn}Near-verbatim ${pct(a.similarity)}</span>`;
+    const bad = vals.filter((v) => !valueOk(v)).length;
+    if (bad) return `<span class="badge warn">${icon.warn}${bad} value${bad > 1 ? "s" : ""} to check</span>`;
+    return `<span class="badge ok">${icon.ok}Verified</span>`;
+  }
+  function valueBadge(v) {
+    if (!v) return "";
+    const q = worstQuote(v);
+    if (q && q.verdict === "not_found") return `<span class="badge bad">${ICON.bad}Quote not found</span>`;
+    if (q && q.verdict === "fuzzy") return `<span class="badge warn">${ICON.warn}Near-verbatim ${pct(q.similarity)}</span>`;
+    if (!v.in_quote) return `<span class="badge warn">${ICON.warn}Number not in quote</span>`;
+    return `<span class="badge ok">${ICON.ok}Verified</span>`;
+  }
+  const auditLevel = (rec) => {
+    const a = rec.audit?.quote;
+    if (!a || a.verdict === "not_found") return "bad";
+    if (a.verdict === "fuzzy" || !(rec.audit.values || []).every(valueOk)) return "warn";
+    return "ok";
+  };
+
+  function aggregate(records) {
+    const m = new Map();
+    for (const r of records) {
+      const e = m.get(r.species) || { key: r.species, status: r.status, papers: new Set(), first: r.year, records: [] };
+      if (RANK[r.status] < RANK[e.status]) e.status = r.status;
+      e.papers.add(r.bibcode);
+      if (r.status !== "not_detected") e.first = Math.min(e.first, r.year);
+      e.records.push(r);
+      m.set(r.species, e);
+    }
+    return [...m.values()];
+  }
+
+  function setActiveNav(route) {
+    document.querySelectorAll(".nav a").forEach((a) => a.classList.toggle("active", a.getAttribute("href") === `#/${route}`));
+  }
+
+  // ---------- search ----------
+  const norm = (s) => String(s).toLowerCase().normalize("NFKD").replace(/[₀-₉]/g, (c) => "0123456789"[c.charCodeAt(0) - 0x2080]).replace(/[\s\-_.^{}$]/g, "").replace("η", "eta");
+  const index = [
+    ...A.stars.map((s) => ({ kind: "Star", label: esc(s.name), sub: esc(s.type) + (s.status === "curated" ? "" : " · in curation queue"), href: `#/star/${s.id}`, disabled: s.status !== "curated", terms: [s.name, s.ascii, ...(s.aliases || [])].map(norm) })),
+    ...Object.values(A.species).map((m) => ({ kind: "Molecule", label: m.html, sub: esc(m.name || (m.isotopologue ? `isotopologue of ${m.parent}` : "")), href: `#/molecule/${encodeURIComponent(m.key)}`, terms: [m.key, m.parent, m.name].filter(Boolean).map(norm) })),
+  ];
+  function searchBox(id, placeholder) {
+    return `<div class="search" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="${id}" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(placeholder)}" aria-label="Search stars and molecules" aria-controls="${id}-results">
+      <ul class="search-results" id="${id}-results" hidden></ul>
+    </div>`;
+  }
+  function wireSearch(id) {
+    const input = document.getElementById(id);
+    const list = document.getElementById(`${id}-results`);
+    let focus = -1;
+    const render = () => {
+      const q = norm(input.value);
+      if (!q) { list.hidden = true; return; }
+      const hits = index
+        .map((e) => ({ e, score: Math.min(...e.terms.map((t) => (t === q ? 0 : t.startsWith(q) ? 1 : t.includes(q) ? 2 : 9))) }))
+        .filter((h) => h.score < 9)
+        .sort((a, b) => a.score - b.score || a.e.disabled - b.e.disabled)
+        .slice(0, 10);
+      focus = -1;
+      list.innerHTML = hits.length
+        ? hits.map(({ e }) => e.disabled
+            ? `<li><span class="disabled"><span class="kind">${e.kind}</span><span>${e.label}</span><span class="sub">${e.sub}</span></span></li>`
+            : `<li><a href="${e.href}"><span class="kind">${e.kind}</span><span>${e.label}</span><span class="sub">${e.sub}</span></a></li>`).join("")
+        : `<li><span class="disabled"><span class="kind">—</span><span>No match yet. Only η Car is curated so far.</span></span></li>`;
+      list.hidden = false;
+    };
+    input.addEventListener("input", render);
+    input.addEventListener("focus", render);
+    input.addEventListener("keydown", (ev) => {
+      const links = [...list.querySelectorAll("a")];
+      if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
+        ev.preventDefault();
+        focus = (focus + (ev.key === "ArrowDown" ? 1 : -1) + links.length) % links.length;
+        links.forEach((l, i) => l.classList.toggle("focus", i === focus));
+      } else if (ev.key === "Enter" && links.length) {
+        location.hash = (links[focus] || links[0]).getAttribute("href");
+      } else if (ev.key === "Escape") { list.hidden = true; }
+    });
+    document.addEventListener("click", (ev) => { if (!list.contains(ev.target) && ev.target !== input) list.hidden = true; });
+  }
+
+  // ---------- views ----------
+  function viewHome() {
+    const curated = A.stars.filter((s) => s.status === "curated");
+    const queued = A.stars.filter((s) => s.status !== "curated");
+    const agg = aggregate(A.records);
+    const verified = A.records.filter((r) => auditLevel(r) === "ok").length;
+    const papersWith = new Set(A.records.map((r) => r.bibcode)).size;
+    const sample = ["SiO", "NH3", "SO2", "HCN", "NO"].filter((k) => A.species[k]);
+    app.innerHTML = `
+      <div class="hero">
+        <div class="eyebrow">Evolved massive stars · molecular inventories</div>
+        <h1>What molecules survive around the most massive stars?</h1>
+        <p class="lede">A curated atlas of refereed molecular detections in circumstellar environments. Every value traces back to a verbatim quote and page in its source paper.</p>
+        ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO”")}
+        <div class="search-hints">Try ${curated.slice(0, 3).map((s) => `<a href="#/star/${s.id}">${esc(s.name)}</a>`).join("")}${sample.map((k) => `<a href="#/molecule/${encodeURIComponent(k)}">${sp(k).html}</a>`).join("")}</div>
+      </div>
+
+      <section>
+        <div class="tiles">
+          <div class="tile card"><div class="v">${curated.length}</div><div class="l">curated stars</div></div>
+          <div class="tile card"><div class="v">${agg.length}</div><div class="l">species &amp; isotopologues</div></div>
+          <div class="tile card"><div class="v">${papersWith}<span class="muted" style="font-size:16px"> / ${A.papers.length}</span></div><div class="l">papers with molecular data</div></div>
+          <div class="tile card"><div class="v">${A.records.length ? Math.round((100 * verified) / A.records.length) : 0}%</div><div class="l">of ${A.records.length} records fully verified</div></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="toolbar"><h2 style="margin:0">Curated stars</h2><a href="#/compare">Compare inventories →</a></div>
+        <div class="grid grid-3">${curated.map((s) => {
+          const a = aggregate(A.records.filter((r) => r.star === s.id));
+          const det = a.filter((x) => x.status === "detected");
+          const fams = FAMILIES.map((f) => [f, det.filter((x) => sp(x.key).family === f).length]).filter(([, n]) => n);
+          return `<a class="card pad star-card" href="#/star/${s.id}">
+            <div class="star-card-head">${starIcon(s, 40)}<div><div class="eyebrow">${esc(s.type)}</div>
+            <h3 style="margin:4px 0 2px">${esc(s.name)}</h3></div></div>
+            <div class="small muted">${det.length} species detected · ${plural(new Set(A.records.filter((r) => r.star === s.id).map((r) => r.bibcode)).size, "paper")}</div>
+            <div class="famfill" aria-hidden="true">${fams.map(([f, n]) => `<span style="flex:${n};background:${famVar(f)}"></span>`).join("")}</div>
+            <div class="chips-mini">${det.slice(0, 10).map((x) => `<span>${sp(x.key).html}</span>`).join("")}${det.length > 10 ? `<span class="muted">+${det.length - 10}</span>` : ""}</div>
+          </a>`;
+        }).join("")}
+          <div class="card pad" style="background:var(--surface-2)">
+            <div class="eyebrow">In the curation queue</div>
+            <div class="queue">${queued.map((s) => `<span class="pill" title="${esc(s.type)}">${esc(s.name)}</span>`).join("")}</div>
+          </div>
+        </div>
+        <div class="legend small" style="margin-top:12px">${FAMILIES.map((f) => `<span><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}</span>`).join("")}</div>
+      </section>
+
+      <section>
+        <h2>How every number is audited</h2>
+        <div class="grid grid-3">
+          <div class="card pad"><h3>1 · Corpus from ADS</h3><p class="muted small">A saved NASA ADS query selects refereed papers; the query text and the selection decisions are published with the data.</p></div>
+          <div class="card pad"><h3>2 · Model extraction</h3><p class="muted small">A language model reads each paper in full and returns structured records; every value carries its own verbatim quote and page. Model, prompt and source are hashed.</p></div>
+          <div class="card pad"><h3>3 · Deterministic check</h3><p class="muted small">A script string-matches every quote against the source text and checks that each number appears in its own quote. Anything that fails is flagged, not hidden.</p></div>
+        </div>
+      </section>`;
+    wireSearch("q");
+  }
+
+  // Spectral bands for the coverage-aware comparison, in GHz (ALMA band edges in the millimetre).
+  const BANDS = [
+    { id: "radio", label: "cm", long: "radio, below 50 GHz", lo: 0, hi: 50 },
+    { id: "b3", label: "3 mm", long: "84–116 GHz (ALMA Band 3)", lo: 84, hi: 116 },
+    { id: "b4", label: "2 mm", long: "125–163 GHz (ALMA Band 4)", lo: 125, hi: 163 },
+    { id: "b6", label: "1.3 mm", long: "211–275 GHz (ALMA Band 6)", lo: 211, hi: 275 },
+    { id: "b7", label: "0.8 mm", long: "275–373 GHz (ALMA Band 7)", lo: 275, hi: 373 },
+    { id: "submm", label: "sub-mm", long: "385–1000 GHz", lo: 385, hi: 1000 },
+    { id: "fir", label: "far-IR", long: "30–300 µm (1–10 THz)", lo: 1000, hi: 10000 },
+    { id: "mir", label: "mid-IR", long: "3–30 µm", lo: 10000, hi: 100000 },
+    { id: "nir", label: "near-IR", long: "0.9–3 µm", lo: 100000, hi: 333000 },
+  ];
+  const inBand = (o, band) => (o.ghz || []).some(([a, b]) => b >= band.lo && a <= band.hi);
+
+  function viewCompare() {
+    const stars = A.stars.filter((s) => s.status === "curated");
+    const state = { iso: true, view: route.params?.get("view") === "band" ? "band" : "raw", band: route.params?.get("band") || "b6" };
+    const species = () => Object.values(A.species).filter((m) => state.iso || !m.isotopologue);
+    const cellsOf = (recs) => {
+      const cell = new Map();
+      for (const r of recs) {
+        const k = `${r.species}|${r.star}`;
+        const c = cell.get(k) || { status: r.status, papers: new Set() };
+        if (RANK[r.status] < RANK[c.status]) c.status = r.status;
+        c.papers.add(r.bibcode);
+        cell.set(k, c);
+      }
+      return cell;
+    };
+    // rows grouped by family; `cellHTML(m, s)` fills each cell
+    const matrix = (keys, cols, cellHTML, headHTML) => {
+      const body = FAMILIES.map((f) => {
+        const rows = keys.filter((m) => m.family === f).sort((a, b) => a.parent.localeCompare(b.parent) || a.isotopologue - b.isotopologue || a.key.localeCompare(b.key));
+        if (!rows.length) return "";
+        return `<tr class="fam-head"><th colspan="${cols.length + 2}"><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}</th></tr>` + rows.map((m) => {
+          const cells = cols.map((s) => cellHTML(m, s));
+          return `<tr><th scope="row"><a href="#/molecule/${encodeURIComponent(m.key)}">${m.html}</a></th>${cells.map((c) => c.html).join("")}<td class="num muted">${cells.filter((c) => c.detected).length}</td></tr>`;
+        }).join("");
+      }).join("");
+      return `<table class="matrix">
+        <thead><tr><th></th>${cols.map(headHTML).join("")}<th class="muted small">stars</th></tr></thead>
+        <tbody>${body}</tbody></table>`;
+    };
+    const reportedCell = (c, m, s, extra = "") => {
+      const tip = `<b>${esc(m.key)}</b> · ${esc(s.name)}<br>${STATUS_SHORT[c.status]} · ${c.papers.size} paper${c.papers.size > 1 ? "s" : ""}${extra}<br><span class='muted'>${[...c.papers].map((b) => esc(paperOf[b].label)).join("; ")}</span>`;
+      return { detected: c.status === "detected", html: `<td class="mx ${c.status}" data-tip="${esc(tip)}"><a href="#/star/${s.id}?species=${encodeURIComponent(m.key)}">${glyph(c.status)}<span class="n">${c.papers.size}</span></a></td>` };
+    };
+    const starHead = (s, sub = esc(s.type), tip = "") => `<th class="star-col"${tip ? ` data-tip="${esc(tip)}"` : ""}>${starIcon(s, 30)}<a href="#/star/${s.id}">${esc(s.name)}</a><div class="muted small">${sub}</div></th>`;
+
+    const rawHTML = () => {
+      const cell = cellsOf(A.records);
+      return matrix(species(), stars, (m, s) => {
+        const c = cell.get(`${m.key}|${s.id}`);
+        if (!c) return { html: `<td class="mx empty-cell" data-tip="${esc(`<b>${m.key}</b> · ${s.name}<br><span class='muted'>No record in the curated papers</span>`)}"><span class="dash">·</span></td>` };
+        return reportedCell(c, m, s);
+      }, (s) => starHead(s));
+    };
+
+    const bandHTML = () => {
+      const band = BANDS.find((b) => b.id === state.band) || BANDS[3];
+      const anyCoverage = A.papers.some((p) => Object.values(p.by_star || {}).some((v) => v.has_coverage));
+      const searches = new Map(stars.map((s) => [s.id, searchesOf(s.id).filter(({ o }) => inBand(o, band))]));
+      const cols = stars.filter((s) => searches.get(s.id).length);
+      if (!cols.length) return `<div class="empty">${anyCoverage ? `No curated star has a recorded search in ${esc(band.long)}.` : "No search coverage has been extracted yet. Papers extracted before 2026-09-30 do not record their observations; this view fills in as they are re-extracted."}</div>`;
+      // a record counts in the band when one of the searches it names lies in the band
+      const recs = A.records.filter((r) => (r.observations || []).some((j) => {
+        const o = paperOf[r.bibcode].by_star?.[r.star]?.observations?.[j];
+        return o && inBand(o, band);
+      }));
+      const cell = cellsOf(recs);
+      const keys = species().filter((m) => cols.some((s) => cell.has(`${m.key}|${s.id}`)));
+      if (!keys.length) return `<div class="empty">Stars were observed in ${esc(band.long)}, but no record is linked to those searches yet.</div>`;
+      return matrix(keys, cols, (m, s) => {
+        const c = cell.get(`${m.key}|${s.id}`);
+        if (c) return reportedCell(c, m, s, ` in ${esc(band.label)}`);
+        return { html: `<td class="mx observed" data-tip="${esc(`<b>${m.key}</b> · ${s.name}<br>Observed in ${band.label}, not reported<br><span class='muted'>Its lines may lie outside the observed windows or below the sensitivity (see column header).</span>`)}"><span class="glyph observed" aria-label="observed, not reported"></span></td>` };
+      }, (s) => {
+        const ss = searches.get(s.id);
+        const tip = `<b>${esc(s.name)}</b> · searches in ${esc(band.label)}<br>` + ss.map(({ o, p }) => `${esc(p.label)}: ${esc(o.facility)}${o.spectral_coverage ? `, ${esc(o.spectral_coverage)}` : ""}${o.sensitivity ? `<br><span class='muted'>rms ${esc(o.sensitivity)}${o.beam ? ` · beam ${esc(o.beam)}` : ""}</span>` : ""}`).join("<br>");
+        return starHead(s, `${ss.length} search${ss.length === 1 ? "" : "es"}`, tip);
+      });
+    };
+
+    const render = () => {
+      const box = document.getElementById("matrix");
+      box.innerHTML = state.view === "raw" ? rawHTML() : bandHTML();
+      wireTooltips(box);
+      const band = BANDS.find((b) => b.id === state.band) || BANDS[3];
+      document.getElementById("cmp-lede").innerHTML = state.view === "raw"
+        ? "Which species have been reported toward which star, in any paper and at any wavelength. The number in each cell is how many papers report it; hover for the papers, click to see the records."
+        : `Only stars with a recorded search in ${esc(band.long)}, and only records from those searches. Each column header lists the facilities, sensitivities and beams behind it.`;
+      document.getElementById("cmp-note").innerHTML = state.view === "raw"
+        ? "“No record” means no paper in the curated corpus reports the species for that star. It is not a non-detection: the species may never have been searched for. Switch to <b>Within a band</b> to compare only stars observed in the same range."
+        : "A hollow ring means a paper observed this star somewhere in this band without reporting the species. Its lines may lie outside the observed windows, or the search may have been shallower (compare the sensitivities in the column headers). Band membership is parsed from each paper's stated coverage.";
+      document.getElementById("band-seg").hidden = state.view !== "band";
+      app.querySelectorAll(".legend .observed-key").forEach((e) => (e.hidden = state.view !== "band"));
+      app.querySelectorAll(".legend .norecord-key").forEach((e) => (e.hidden = state.view !== "raw"));
+    };
+    app.innerHTML = `
+      <div class="crumbs"><a href="#/">Atlas</a> / Compare</div>
+      <h1>Compare inventories</h1>
+      <div class="toolbar" style="margin-top:14px">
+        <div class="seg" role="group" aria-label="Comparison" id="view-seg"><button data-view="raw">What’s reported</button><button data-view="band">Within a band</button></div>
+        <div class="seg" role="group" aria-label="Isotopologues" id="iso-seg"><button data-iso="1" class="on">All isotopologues</button><button data-iso="0">Main species only</button></div>
+      </div>
+      <p class="lede" id="cmp-lede" style="margin:10px 0 14px"></p>
+      <div class="seg band-seg" role="group" aria-label="Spectral band" id="band-seg" hidden>${BANDS.map((b) => `<button data-band="${b.id}" title="${esc(b.long)}">${esc(b.label)}</button>`).join("")}</div>
+      <div class="toolbar">
+        <div class="legend"><span>${glyph("detected")}Detected</span><span>${glyph("tentative")}Tentative</span><span>${glyph("not_detected")}Upper limit only</span><span class="norecord-key"><span class="dash">·</span>&nbsp;No record</span><span class="observed-key" hidden><span class="glyph observed"></span>Observed, not reported</span></div>
+      </div>
+      <div class="card"><div class="table-wrap" id="matrix"></div></div>
+      <p class="small muted" id="cmp-note" style="margin-top:10px"></p>`;
+    const sync = () => {
+      app.querySelectorAll("#view-seg button").forEach((x) => x.classList.toggle("on", x.dataset.view === state.view));
+      app.querySelectorAll("#band-seg button").forEach((x) => x.classList.toggle("on", x.dataset.band === state.band));
+    };
+    app.querySelectorAll("#view-seg button").forEach((b) => b.addEventListener("click", () => { state.view = b.dataset.view; sync(); render(); }));
+    app.querySelectorAll("#band-seg button").forEach((b) => b.addEventListener("click", () => { state.band = b.dataset.band; sync(); render(); }));
+    app.querySelectorAll("#iso-seg button").forEach((b) => b.addEventListener("click", () => {
+      state.iso = b.dataset.iso === "1";
+      app.querySelectorAll("#iso-seg button").forEach((x) => x.classList.toggle("on", x === b));
+      render();
+    }));
+    sync();
+    render();
+  }
+
+  function viewStars() {
+    const card = (s) => {
+      const n = aggregate(A.records.filter((r) => r.star === s.id)).filter((a) => a.status === "detected").length;
+      const te = (s.params || []).find((p) => p.param === "teff" && typeof p.numeric === "number");
+      const lu = (s.params || []).find((p) => p.param === "luminosity" && typeof p.numeric === "number");
+      const di = (s.params || []).find((p) => p.param === "distance" && typeof p.numeric === "number");
+      const facts = [te && `T<sub>eff</sub> ${Math.round(te.numeric).toLocaleString("en-US").replace(/,/g, " ")} K`, lu && `log L ${lu.numeric.toFixed(2)}`, di && `${+di.numeric.toPrecision(2)} kpc`].filter(Boolean);
+      const body = `<div class="star-card-head">${starIcon(s, 44)}<div><div class="eyebrow">${esc(s.type)}</div><h3 style="margin:4px 0 2px">${esc(s.name)}</h3></div></div>
+        <div class="small muted" style="margin-top:10px">${s.status === "curated" ? `${n} species detected${facts.length ? " · " + facts.join(" · ") : ""}` : "In curation queue"}</div>`;
+      return s.status === "curated" ? `<a class="card pad star-card" href="#/star/${s.id}">${body}</a>` : `<div class="card pad" style="opacity:.65">${body}</div>`;
+    };
+    app.innerHTML = `
+      <div class="crumbs"><a href="#/">Atlas</a> / Stars</div>
+      <h1>Stars</h1>
+      <p class="lede" style="margin:10px 0 24px">Curated stars and the curation queue. Stellar parameters come from the curated papers, each with its source quote.</p>
+      <div class="grid grid-3">${A.stars.filter((s) => s.status === "curated").map(card).join("")}</div>
+      <h2 style="margin-top:34px">Curation queue</h2>
+      <div class="grid grid-3">${A.stars.filter((s) => s.status !== "curated").map(card).join("")}</div>`;
+  }
+
+  function inventoryHTML(agg) {
+    return `<div class="inventory">${FAMILIES.map((f) => {
+      const items = agg.filter((a) => sp(a.key).family === f).sort((a, b) => RANK[a.status] - RANK[b.status] || a.first - b.first);
+      if (!items.length) return "";
+      return `<div class="fam-row">
+        <div class="fam-label"><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}</div>
+        <div class="chips">${items.map((a) => `
+          <button class="chip ${a.status}" style="--fam:${famVar(f)}" data-species="${esc(a.key)}" aria-pressed="false"
+            title="${esc(STATUS[a.status])} · ${a.papers.size} paper${a.papers.size > 1 ? "s" : ""}">
+            <span class="f">${sp(a.key).html}</span>
+            <span class="s">${glyph(a.status)}${a.papers.size} paper${a.papers.size > 1 ? "s" : ""}</span>
+          </button>`).join("")}</div>
+      </div>`;
+    }).join("")}</div>`;
+  }
+
+  // Detection history: one row per species, one mark per paper, x = year.
+  function timelineSVG(agg) {
+    const rows = agg.filter((a) => a.status !== "not_detected").sort((a, b) => a.first - b.first || a.key.localeCompare(b.key));
+    const all = agg.flatMap((a) => a.records);
+    if (!rows.length) return `<div class="empty">No detections yet.</div>`;
+    if (new Set(agg.flatMap((a) => a.records.map((r) => r.year))).size < 2)
+      return `<div class="empty">All records come from ${agg[0].records[0].year}. The history becomes useful once more than one epoch is curated.</div>`;
+    const years = all.map((r) => r.year);
+    const y0 = Math.min(...years) - 1, y1 = Math.max(...years) + 1;
+    const W = 1040, L = 92, R = 16, T = 10, rowH = 26, H = T + rows.length * rowH + 30;
+    const x = (y) => L + ((y - y0) / (y1 - y0)) * (W - L - R);
+    const ticks = [];
+    for (let y = Math.ceil(y0 / 2) * 2; y <= y1; y += 2) ticks.push(y);
+    let marks = "";
+    rows.forEach((row, i) => {
+      const cy = T + i * rowH + rowH / 2;
+      const byPaper = new Map();
+      for (const r of row.records) {
+        const cur = byPaper.get(r.bibcode);
+        if (!cur || RANK[r.status] < RANK[cur.status]) byPaper.set(r.bibcode, r);
+      }
+      const perYear = {};
+      marks += `<rect class="row-band" x="0" y="${cy - rowH / 2}" width="${W}" height="${rowH}" rx="4"/>`;
+      const label = sp(row.key).html
+        .replace(/<i>(.*?)<\/i>/g, '<tspan font-style="italic">$1</tspan>')
+        .replace(/<sup>(.*?)<\/sup>/g, '<tspan baseline-shift="super" font-size="9">$1</tspan>')
+        .replace(/<sub>(.*?)<\/sub>/g, '<tspan baseline-shift="sub" font-size="9">$1</tspan>');
+      marks += `<text class="row-label" x="${L - 14}" y="${cy + 4}" text-anchor="end">${label}</text>`;
+      for (const r of byPaper.values()) {
+        const k = perYear[r.year] = (perYear[r.year] || 0) + 1;
+        const cx = x(r.year) + (k - 1) * 11;
+        const p = paperOf[r.bibcode];
+        const tip = `<b>${esc(r.species)}</b> · ${esc(STATUS_SHORT[r.status])}<br>${esc(p.label)}<br><span class="muted">${esc(r.facility || "")}</span>`;
+        const shape = r.status === "not_detected"
+          ? `<path class="mark not_detected" d="M${cx - 4},${cy - 4}L${cx + 4},${cy + 4}M${cx + 4},${cy - 4}L${cx - 4},${cy + 4}"/>`
+          : `<circle class="mark ${r.status}" cx="${cx}" cy="${cy}" r="${r.status === "tentative" ? 4.5 : 5.5}"/>`;
+        marks += `<g data-tip="${esc(tip)}" data-species="${esc(row.key)}">${shape}<circle class="hit" cx="${cx}" cy="${cy}" r="11"/></g>`;
+      }
+    });
+    const grid = ticks.map((t) => `<line class="gridline" x1="${x(t)}" x2="${x(t)}" y1="${T}" y2="${H - 24}"/><text class="axis-label" x="${x(t)}" y="${H - 6}" text-anchor="middle">${t}</text>`).join("");
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Year of each paper reporting each species">${grid}${marks}</svg>`;
+  }
+
+  function recordsTable(recs, { showSpecies = true } = {}) {
+    if (!recs.length) return `<div class="empty">No records match.</div>`;
+    const rows = recs.map((r) => {
+      const p = paperOf[r.bibcode];
+      const q = r.quantities || [];
+      const shown = q.slice(0, 2).map(qtyHTML).join("") + (q.length > 2 ? `<span class="qty muted small">+${q.length - 2} more</span>` : "") || `<span class="muted">—</span>`;
+      const page = r.audit?.quote?.page ?? r.evidence.page;
+      const pdf = p.pdf_url ? `${p.pdf_url}#page=${page}` : null;
+      const detail = `
+        <tr class="detail" hidden><td colspan="${showSpecies ? 6 : 5}">
+          <div class="detail-grid">
+            <div>
+              <div class="eyebrow" style="margin:8px 0 6px">Evidence · ${esc(r.evidence.location || "")}, page ${esc(page)}</div>
+              <blockquote class="quote">${esc(r.evidence.quote)}</blockquote>
+              ${r.evidence.amended ? `<div class="small amend">Quote amended during integration: ${esc(r.evidence.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(r.evidence.original_quote)}”</span></div>` : ""}
+              <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:13px">
+                ${pdf ? `<a href="${esc(pdf)}" target="_blank" rel="noopener">Open page ${esc(page)} in the arXiv PDF ↗</a>` : ""}
+                ${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">Published version (DOI) ↗</a>` : ""}
+                <a href="https://ui.adsabs.harvard.edu/abs/${encodeURIComponent(p.bibcode)}" target="_blank" rel="noopener">ADS ↗</a>
+              </div>
+              ${r.audit?.quote?.claimed_page ? `<p class="small muted">Model cited page ${esc(r.audit.quote.claimed_page)}; the audit found the quote on page ${esc(page)}.</p>` : ""}
+              ${q.length ? `<div class="eyebrow" style="margin:18px 0 6px">Values · each traced to its own quote</div>
+                <div class="values">${q.map((x, i) => {
+                  const v = r.audit?.values?.[i];
+                  const ev = x.evidence || r.evidence;
+                  const vp = v?.quote?.page ?? ev.page;
+                  return `<div class="value-item">
+                    <div class="value-head">${qtyHTML(x)}${valueBadge(v)}</div>
+                    ${x.method ? `<div class="small muted">${esc(x.method)}</div>` : ""}
+                    ${x.components ? `<div class="small muted">Across ${esc(x.components)}</div>` : ""}
+                    <blockquote class="quote small-quote">${esc(ev.quote)}</blockquote>
+                    ${ev.amended ? `<div class="small amend">Quote amended during integration by ${esc(ev.amended.by)}: ${esc(ev.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(ev.original_quote)}”</span></div>` : ""}
+                    <div class="small muted">${esc(ev.location || "")} · ${p.pdf_url ? `<a href="${esc(p.pdf_url)}#page=${esc(vp)}" target="_blank" rel="noopener">page ${esc(vp)} ↗</a>` : `page ${esc(vp)}`}</div>
+                    ${x.evidence_max ? (() => {
+                      const em = x.evidence_max, mp = v?.quote_max?.page ?? em.page;
+                      return `<div class="eyebrow" style="margin:10px 0 4px">Maximum</div>
+                        <blockquote class="quote small-quote">${esc(em.quote)}</blockquote>
+                        ${em.amended ? `<div class="small amend">Quote amended during integration by ${esc(em.amended.by)}: ${esc(em.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(em.original_quote)}”</span></div>` : ""}
+                        <div class="small muted">${esc(em.location || "")} · ${p.pdf_url ? `<a href="${esc(p.pdf_url)}#page=${esc(mp)}" target="_blank" rel="noopener">page ${esc(mp)} ↗</a>` : `page ${esc(mp)}`}</div>`;
+                    })() : ""}
+                  </div>`;
+                }).join("")}</div>` : ""}
+            </div>
+            <dl class="kv" style="margin-top:8px">
+              <dt>As written</dt><dd>${esc(r.species_raw)}${r.variant ? ` (${esc(r.variant)})` : ""}</dd>
+              <dt>Transitions</dt><dd>${esc((r.transitions || []).join("; ")) || "—"}</dd>
+              <dt>Region</dt><dd>${esc(r.region) || "—"}</dd>
+              <dt>First detection?</dt><dd>${r.first_detection_claim ? "Claimed by the paper" : "No claim"}</dd>
+              <dt>Extracted by</dt><dd>${esc(r.model)}</dd>
+              <dt>Source hash</dt><dd class="hash">${esc((p.provenance?.source_sha256 || "").slice(0, 16))}…</dd>
+              <dt>Prompt hash</dt><dd class="hash">${esc((p.provenance?.prompt_sha256 || "").slice(0, 16))}…</dd>
+              <dt>Record</dt><dd class="hash">${esc(r.id)}</dd>
+            </dl>
+          </div>
+        </td></tr>`;
+      return `<tr class="rec" tabindex="0" aria-expanded="false">
+        ${showSpecies ? `<td><a class="sp" href="#/molecule/${encodeURIComponent(r.species)}" onclick="event.stopPropagation()">${sp(r.species).html}</a>${r.variant ? ` <span class="muted small">${esc(r.variant)}</span>` : ""}</td>` : ""}
+        <td><span class="status-cell">${glyph(r.status)}${esc(STATUS_SHORT[r.status])}</span></td>
+        <td class="num">${shown}</td>
+        <td>${esc(r.facility) || "—"}</td>
+        <td style="white-space:nowrap"><a href="#/papers" onclick="event.stopPropagation()">${esc(p.label)}</a></td>
+        <td>${auditBadge(r)}</td>
+      </tr>${detail}`;
+    }).join("");
+    return `<div class="table-wrap"><table>
+      <thead><tr>${showSpecies ? "<th>Species</th>" : ""}<th>Status</th><th>Quantities</th><th>Facility</th><th>Paper</th><th>Audit</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>`;
+  }
+
+  function wireTable(root) {
+    root.querySelectorAll("tr.rec").forEach((tr) => {
+      const toggle = () => {
+        const d = tr.nextElementSibling;
+        d.hidden = !d.hidden;
+        tr.classList.toggle("open", !d.hidden);
+        tr.setAttribute("aria-expanded", String(!d.hidden));
+      };
+      tr.addEventListener("click", toggle);
+      tr.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+    });
+  }
+
+  function wireTooltips(root) {
+    root.querySelectorAll("[data-tip]").forEach((el) => {
+      el.addEventListener("mouseenter", () => { tooltip.innerHTML = el.dataset.tip; tooltip.hidden = false; });
+      el.addEventListener("mousemove", (e) => {
+        const w = tooltip.offsetWidth;
+        tooltip.style.left = `${Math.min(e.clientX + 14, innerWidth - w - 8)}px`;
+        tooltip.style.top = `${e.clientY + 14}px`;
+      });
+      el.addEventListener("mouseleave", () => { tooltip.hidden = true; });
+    });
+  }
+
+  // ---------- star classes ----------
+  function starClass(type) {
+    const t = (type || "").toLowerCase();
+    if (t.includes("b[e]")) return "bes";
+    if (t.includes("yellow")) return "yhg";
+    if (t.includes("red supergiant")) return "rsg";
+    if (t.includes("lbv")) return t.includes("candidate") ? "lbvc" : "lbv";
+    return "other";
+  }
+  const CLASS_INFO = {
+    lbv: { label: "Luminous blue variable", blurb: "Hot, unstable and extremely luminous. LBVs show S Dor variability and occasional giant eruptions that eject massive, often bipolar nebulae." },
+    lbvc: { label: "LBV candidate", blurb: "LBV-like star and nebula whose S Dor variability has not been confirmed. Its ring nebula records past episodes of heavy mass loss." },
+    yhg: { label: "Yellow hypergiant", blurb: "Cool, extremely luminous post–red-supergiant stars close to the Yellow Void, prone to outbursts and wrapped in detached molecular shells." },
+    bes: { label: "B[e] supergiant", blurb: "Hot supergiants with forbidden-line emission and a dense, dusty circumstellar disk or ring, frequently in binary systems." },
+    rsg: { label: "Red supergiant", blurb: "Cool, extended supergiants driving slow, dusty winds." },
+    other: { label: "Evolved star", blurb: "" },
+  };
+  // Star colour from T_eff (first value in the fact sheet), else from the class.
+  const CLASS_TEFF = { lbv: 20000, lbvc: 20000, bes: 18000, yhg: 7000, rsg: 3600, other: 10000 };
+  function starTeff(s) {
+    const t = (s.params || []).find((p) => p.param === "teff" && typeof p.numeric === "number");
+    return t ? t.numeric : CLASS_TEFF[starClass(s.type)];
+  }
+  function tempColor(T) {
+    // saturated, display-friendly stops (not a true blackbody), hot → cool
+    const stops = [[30000, [74, 124, 255]], [18000, [110, 156, 255]], [10000, [178, 204, 255]],
+                   [8000, [255, 236, 170]], [6500, [255, 206, 84]], [5000, [255, 164, 64]], [3500, [240, 96, 60]]];
+    if (T >= stops[0][0]) return `rgb(${stops[0][1]})`;
+    for (let k = 1; k < stops.length; k++) {
+      const [t1, c1] = stops[k - 1], [t2, c2] = stops[k];
+      if (T >= t2) {
+        const f = (T - t2) / (t1 - t2);
+        return `rgb(${c2.map((c, n) => Math.round(c + f * (c1[n] - c)))})`;
+      }
+    }
+    return `rgb(${stops[stops.length - 1][1]})`;
+  }
+  let starIconId = 0;
+  function starIcon(s, size = 64) {
+    const c = tempColor(starTeff(s));
+    const id = `sg${++starIconId}`;
+    return `<svg class="star-icon" viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true">
+      <defs>
+        <radialGradient id="${id}h" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="${c}" stop-opacity=".55"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>
+        <radialGradient id="${id}c" cx="42%" cy="40%" r="60%"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="${c}"/><stop offset="1" stop-color="${c}" stop-opacity=".9"/></radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="30" fill="url(#${id}h)"/>
+      <path d="M32 6 L33.4 30.6 L58 32 L33.4 33.4 L32 58 L30.6 33.4 L6 32 L30.6 30.6 Z" fill="${c}" opacity=".55"/>
+      <circle cx="32" cy="32" r="11" fill="url(#${id}c)"/>
+    </svg>`;
+  }
+
+  // ---------- stellar parameters ----------
+  const PARAM = {
+    spectral_type: { label: "Spectral type", kind: "text" },
+    teff: { label: "T<sub>eff</sub>", unit: "K", fmt: (n) => Math.round(n).toLocaleString("en-US").replace(/,/g, " ") },
+    luminosity: { label: "Luminosity", unit: "log L/L<sub>☉</sub>", fmt: (n) => n.toFixed(2) },
+    radius: { label: "Radius", kind: "text" },
+    current_mass: { label: "Current mass", unit: "M<sub>☉</sub>", fmt: (n) => sig(n) },
+    initial_mass: { label: "Initial mass", unit: "M<sub>☉</sub>", fmt: (n) => sig(n) },
+    age: { label: "Age", kind: "text" },
+    distance: { label: "Distance", unit: "kpc", fmt: (n) => sig(n) },
+    systemic_velocity: { label: "Systemic velocity", unit: "km s<sup>−1</sup>", fmt: (n) => sig(n) },
+    mass_loss_rate: { label: "Mass-loss rate", unit: "M<sub>☉</sub> yr<sup>−1</sup>", fmt: (n) => sciHTML(n) },
+    expansion_velocity: { label: "Expansion velocity", unit: "km s<sup>−1</sup>", fmt: (n) => sig(n) },
+    shell_mass: { label: "Shell / ejecta mass", unit: "M<sub>☉</sub>", fmt: (n) => sig(n) },
+    shell_size: { label: "Shell size", kind: "text" },
+    binarity: { label: "Multiplicity", kind: "text" },
+  };
+  const PARAM_GROUPS = [
+    ["The star", ["spectral_type", "teff", "luminosity", "radius", "current_mass", "initial_mass", "age"]],
+    ["Distance & motion", ["distance", "systemic_velocity"]],
+    ["Mass loss", ["mass_loss_rate", "expansion_velocity"]],
+    ["Circumstellar material", ["shell_mass", "shell_size"]],
+    ["Multiplicity", ["binarity"]],
+  ];
+  function sig(n) { return n >= 100 ? String(Math.round(n)) : String(+n.toPrecision(2)); }
+  function sciHTML(n) {
+    if (!n) return "0";
+    const e = Math.floor(Math.log10(Math.abs(n)));
+    const m = +(n / 10 ** e).toPrecision(2);
+    return `${m === 1 ? "" : `${m} × `}10<sup>${String(e).replace("-", "−")}</sup>`;
+  }
+  const paramOk = (p) => p.audit && ["exact", "exact_moved"].includes(p.audit.quote?.verdict) && p.audit.in_quote;
+  const firstNum = (s, key) => (s.params || []).find((p) => p.param === key && typeof p.numeric === "number");
+
+  const FACT_MAIN = ["spectral_type", "teff", "luminosity", "distance", "current_mass", "initial_mass", "mass_loss_rate", "expansion_velocity", "shell_mass", "binarity"];
+  const FACT_MORE = ["radius", "age", "systemic_velocity", "shell_size"];
+
+  function factValue(key, e) {
+    const def = PARAM[key];
+    if (def.kind === "text" || typeof e.numeric !== "number") return `${esc(e.value)}${def.kind === "text" && !["spectral_type", "binarity"].includes(key) ? ` <span class="u">${unit(e.unit)}</span>` : ""}`;
+    const lim = { upper: "&lt; ", lower: "&gt; ", approx: "≈ " }[e.limit] || "";
+    return `${lim}${def.fmt(e.numeric)} <span class="u">${def.unit}</span>`;
+  }
+
+  function factHTML(key, entries) {
+    const def = PARAM[key];
+    const first = entries.find((p) => typeof p.numeric === "number") || entries[0];
+    const others = entries.length - 1;
+    const warn = entries.some((p) => !paramOk(p));
+    return `<details class="fact2${key === "binarity" ? " wide" : ""}">
+      <summary>
+        <span class="f-label">${def.label}</span>
+        <span class="f-value">${factValue(key, first)}</span>
+        <span class="f-src">${esc(paperOf[first.bibcode]?.label || first.bibcode)}${others ? ` · +${others}` : ""}${warn ? " · check" : ""}</span>
+      </summary>
+      <div class="f-body">${entries.map((p) => {
+        const paper = paperOf[p.bibcode];
+        const page = p.audit?.quote?.page ?? p.evidence.page;
+        return `<div class="f-entry">
+          <div><b>${factValue(key, p)}</b> <span class="muted small">· ${esc(paper?.label || p.bibcode)}${paper?.pdf_url ? ` · <a href="${esc(paper.pdf_url)}#page=${esc(page)}" target="_blank" rel="noopener">p. ${esc(page)} ↗</a>` : ""}</span></div>
+          ${p.note ? `<div class="small muted">${esc(p.note)}</div>` : ""}
+          <blockquote class="quote small-quote">${esc(p.evidence.quote)}</blockquote>
+        </div>`;
+      }).join("")}</div>
+    </details>`;
+  }
+
+  function factSheetHTML(s) {
+    const params = s.params || [];
+    if (!params.length) return `<div class="empty">No stellar parameters extracted yet.</div>`;
+    const build = (keys) => keys.map((k) => [k, params.filter((p) => p.param === k)]).filter(([, e]) => e.length).map(([k, e]) => factHTML(k, e)).join("");
+    const more = build(FACT_MORE);
+    return `<div class="facts card">${build(FACT_MAIN)}</div>
+      ${more ? `<details class="facts-more"><summary>Show all parameters</summary><div class="facts card">${more}</div></details>` : ""}`;
+  }
+
+  // Schematic HR diagram with the curated stars; the current one highlighted.
+  function hrdSVG(current) {
+    const W = 420, H = 300, L = 46, R = 12, T = 12, B = 34;
+    const x = (lt) => L + ((4.75 - lt) / (4.75 - 3.45)) * (W - L - R);
+    const y = (ll) => T + ((6.9 - ll) / (6.9 - 4.4)) * (H - T - B);
+    const pts = (arr) => arr.map(([a, b]) => `${x(a).toFixed(1)},${y(b).toFixed(1)}`).join(" ");
+    const pos = (s) => {
+      const te = (s.params || []).filter((p) => p.param === "teff" && typeof p.numeric === "number").map((p) => Math.log10(p.numeric));
+      const lu = (s.params || []).filter((p) => p.param === "luminosity" && typeof p.numeric === "number").map((p) => p.numeric);
+      if (!te.length || !lu.length) return null;
+      return { t: te[0], l: lu[0], t0: Math.min(...te), t1: Math.max(...te), l0: Math.min(...lu), l1: Math.max(...lu) };
+    };
+    const cls = starClass(current.type);
+    const hl = (c) => (c === cls || (c === "lbv" && cls === "lbvc") ? " hl" : "");
+    const xt = [[4.6, "40k"], [4.4, "25k"], [4.2, "16k"], [4.0, "10k"], [3.8, "6.3k"], [3.6, "4k"]];
+    const yt = [4.5, 5, 5.5, 6, 6.5];
+    let g = "";
+    g += xt.map(([v]) => `<line class="gridline" x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${H - B}"/>`).join("");
+    g += yt.map((v) => `<line class="gridline" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/>`).join("");
+    // schematic regions
+    g += `<polygon class="region${hl("lbv")}" points="${pts([[4.18, 5.25], [4.30, 5.25], [4.64, 6.62], [4.52, 6.62]])}"/>`;
+    g += `<text class="region-label${hl("lbv")}" transform="translate(${x(4.47)},${y(6.2)}) rotate(-63)">S Dor strip</text>`;
+    g += `<rect class="region void${hl("yhg")}" x="${x(4.0)}" y="${y(6.9)}" width="${x(3.86) - x(4.0)}" height="${y(5.6) - y(6.9)}"/>`;
+    g += `<text class="region-label${hl("yhg")}" x="${x(3.93)}" y="${y(5.5)}" text-anchor="middle">Yellow Void</text>`;
+    g += `<rect class="region${hl("rsg")}" x="${x(3.64)}" y="${y(5.75)}" width="${x(3.5) - x(3.64)}" height="${y(4.5) - y(5.75)}" rx="6"/>`;
+    g += `<text class="region-label${hl("rsg")}" x="${x(3.57)}" y="${y(4.62)}" text-anchor="middle">RSGs</text>`;
+    g += `<polyline class="hd-limit" points="${pts([[4.75, 6.72], [4.05, 5.8], [3.45, 5.8]])}"/>`;
+    g += `<text class="region-label" transform="translate(${x(4.66)},${y(6.6) - 6}) rotate(${(Math.atan2(y(5.8) - y(6.72), x(4.05) - x(4.75)) * 180 / Math.PI).toFixed(1)})">H–D limit</text>`;
+    // stars
+    const others = A.stars.filter((s) => s.status === "curated" && s.id !== current.id).map((s) => [s, pos(s)]).filter(([, p]) => p);
+    const placed = [];  // label anchors already used, to stagger labels of nearby stars
+    for (const [s, p] of others) {
+      const cx = x(p.t), cy = y(p.l), right = cx > W * 0.62;
+      let ly = cy + (right ? 14 : 4);
+      while (placed.some(([px, py]) => Math.abs(px - cx) < 70 && Math.abs(py - ly) < 12)) ly += 12;
+      placed.push([cx, ly]);
+      g += `<g data-tip="${esc(`<b>${esc(s.name)}</b><br>${esc(s.type)}`)}"><circle class="hr-other" cx="${cx}" cy="${cy}" r="4.5" style="fill:${tempColor(starTeff(s))}"/><text class="hr-other-label" x="${cx + (right ? -7 : 7)}" y="${ly}" text-anchor="${right ? "end" : "start"}">${esc(s.name)}</text><circle class="hit" cx="${cx}" cy="${cy}" r="10"/></g>`;
+    }
+    const me = pos(current);
+    if (me) {
+      if (me.t1 > me.t0) g += `<line class="hr-bar" x1="${x(me.t0)}" x2="${x(me.t1)}" y1="${y(me.l)}" y2="${y(me.l)}"/>`;
+      if (me.l1 > me.l0) g += `<line class="hr-bar" x1="${x(me.t)}" x2="${x(me.t)}" y1="${y(me.l0)}" y2="${y(me.l1)}"/>`;
+      g += `<circle class="hr-me-ring" cx="${x(me.t)}" cy="${y(me.l)}" r="10"/><circle class="hr-me" cx="${x(me.t)}" cy="${y(me.l)}" r="6.5" style="fill:${tempColor(starTeff(current))}"/>`;
+      g += `<text class="hr-me-label" x="${x(me.t)}" y="${y(me.l) - 15}" text-anchor="middle">${esc(current.name)}</text>`;
+    }
+    g += xt.map(([v, lab]) => `<text class="axis-label" x="${x(v)}" y="${H - B + 16}" text-anchor="middle">${lab}</text>`).join("");
+    g += yt.map((v) => `<text class="axis-label" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${v}</text>`).join("");
+    g += `<text class="axis-title" x="${(L + W - R) / 2}" y="${H - 3}" text-anchor="middle">T<tspan baseline-shift="sub" font-size="8">eff</tspan> (K)</text>`;
+    g += `<text class="axis-title" transform="translate(12,${(T + H - B) / 2}) rotate(-90)" text-anchor="middle">log L/L☉</text>`;
+    return { svg: `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Schematic HR diagram">${g}</svg>`, placed: !!me };
+  }
+
+  // ---------- inventory ----------
+  function inventoryCardsHTML(agg) {
+    const parents = new Map();
+    for (const a of agg) {
+      const m = sp(a.key);
+      const e = parents.get(m.parent) || { parent: m.parent, family: m.family, main: null, isos: [] };
+      if (a.key === m.parent) e.main = a; else e.isos.push(a);
+      parents.set(m.parent, e);
+    }
+    const best = (e) => Math.min(...[e.main, ...e.isos].filter(Boolean).map((a) => RANK[a.status]));
+    const papers = (e) => new Set([e.main, ...e.isos].filter(Boolean).flatMap((a) => [...a.papers])).size;
+    const counts = FAMILIES.map((f) => [f, [...parents.values()].filter((e) => e.family === f && best(e) === 0).length]);
+    const total = counts.reduce((t, [, n]) => t + n, 0) || 1;
+    const fingerprint = `<div class="fingerprint">
+      <div class="fp-bar">${counts.filter(([, n]) => n).map(([f, n]) => `<span style="flex:${n};background:${famVar(f)}" title="${f}: ${n}"></span>`).join("")}</div>
+      <div class="fp-legend">${counts.filter(([, n]) => n).map(([f, n]) => `<span><span class="fam-swatch" style="background:${famVar(f)}"></span>${f} <b>${n}</b><span class="muted"> · ${Math.round((100 * n) / total)}%</span></span>`).join("")}</div>
+    </div>`;
+    const groups = FAMILIES.map((f) => {
+      const list = [...parents.values()].filter((e) => e.family === f).sort((a, b) => best(a) - best(b) || papers(b) - papers(a) || a.parent.localeCompare(b.parent));
+      if (!list.length) return "";
+      return `<div class="mol-family">
+        <div class="mol-family-head"><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}<span class="muted">${list.length} parent species</span></div>
+        <div class="mol-cards">${list.map((e) => {
+          const st = ["detected", "tentative", "not_detected"][best(e)];
+          const pm = A.species[e.parent];
+          const mainKey = e.main ? e.main.key : (e.isos[0] && e.isos[0].key);
+          return `<div class="mol-tile ${st}" style="--fam:${famVar(f)}">
+            <button class="mol-main chip-like" data-species="${esc(mainKey)}" aria-pressed="false">
+              <span class="mol-formula">${pm ? pm.html : esc(e.parent)}</span>
+              <span class="mol-name">${esc(pm?.name || NAMES_FALLBACK(e.parent))}</span>
+              <span class="mol-meta">${glyph(st)}${STATUS_SHORT[st]} · ${plural(papers(e), "paper")}${e.main ? "" : ' · <span class="muted">isotopologues only</span>'}</span>
+            </button>
+            ${e.isos.length ? `<div class="mol-isos">${e.isos.map((i) => `<button class="iso chip-like ${i.status}" data-species="${esc(i.key)}" aria-pressed="false" title="${esc(STATUS_SHORT[i.status])} · ${plural(i.papers.size, "paper")}">${glyph(i.status)}<span>${sp(i.key).html}</span></button>`).join("")}</div>` : ""}
+          </div>`;
+        }).join("")}</div>
+      </div>`;
+    }).join("");
+    return fingerprint + groups;
+  }
+  const NAMES_FALLBACK = (p) => "";
+
+  // Values stay with their paper: methods and assumptions differ between papers, so
+  // they are listed, never put on a shared axis. Line kinds only for limits.
+  const HEADLINE = new Set(["column_density", "abundance", "excitation_temperature", "rotational_temperature", "kinetic_temperature", "mass", "other"]);
+  const shownValue = (r, q) => HEADLINE.has(q.kind) || ((q.limit === "upper" || q.limit === "lower") && r.status !== "detected");
+  function reportedValuesHTML(recs) {
+    const byPaper = new Map();
+    for (const r of recs) {
+      const qs = (r.quantities || []).filter((q) => shownValue(r, q));
+      if (!qs.length) continue;
+      const e = byPaper.get(r.bibcode) || [];
+      e.push({ r, qs });
+      byPaper.set(r.bibcode, e);
+    }
+    if (!byPaper.size) return `<div class="empty">No values reported for this star in the curated papers.</div>`;
+    return [...byPaper.entries()].sort((a, b) => paperOf[a[0]].year - paperOf[b[0]].year).map(([bib, rows]) => {
+      const p = paperOf[bib];
+      const methods = [...new Set(rows.flatMap(({ qs }) => qs.map((q) => q.method).filter(Boolean)))];
+      return `<details class="paper-vals">
+        <summary><span><b>${esc(p.label)}</b> <span class="muted small">${rows.length} species</span></span>
+          <span class="small muted pv-methods">${methods.length ? esc(methods.slice(0, 3).join(" · ")) + (methods.length > 3 ? ` · +${methods.length - 3}` : "") : "Method not stated"}</span></summary>
+        <div class="table-wrap"><table><tbody>${rows.sort((a, b) => a.r.species.localeCompare(b.r.species)).map(({ r, qs }) => `<tr>
+          <td style="white-space:nowrap"><a class="sp" href="#/molecule/${encodeURIComponent(r.species)}">${sp(r.species).html}</a></td>
+          <td>${qs.map((q) => `${qtyHTML(q)}${q.components ? `<span class="small muted"> across ${esc(q.components)}</span>` : ""}`).join("")}</td>
+          <td class="small muted">${esc([...new Set(qs.map((q) => q.method).filter(Boolean))].join("; ")) || "—"}</td></tr>`).join("")}</tbody></table></div>
+      </details>`;
+    }).join("");
+  }
+
+  // Every search recorded for a star: [{o, p, i}] with the paper and its index.
+  function searchesOf(starId) {
+    const out = [];
+    for (const p of A.papers) (p.by_star?.[starId]?.observations || []).forEach((o, i) => out.push({ o, p, i }));
+    return out;
+  }
+  function coverageHTML(starId) {
+    const done = A.papers.filter((p) => p.by_star?.[starId]?.status === "done");
+    const withCov = done.filter((p) => p.by_star[starId].has_coverage).length;
+    const rows = searchesOf(starId);
+    const note = `<p class="small muted" style="margin:8px 0 0">${withCov} of ${plural(done.length, "extracted paper")} record their searches. Papers extracted before 2026-09-30 do not; they gain coverage when re-extracted. A species missing from the inventory was either not covered or not detected at these sensitivities.</p>`;
+    if (!rows.length) return `<div class="card"><div class="empty">No search coverage recorded yet for this star.</div></div>${note}`;
+    return `<div class="card"><div class="table-wrap"><table>
+      <thead><tr><th>Paper</th><th>Facility</th><th>Coverage</th><th>Sensitivity</th><th>Beam</th><th>Audit</th></tr></thead>
+      <tbody>${rows.sort((a, b) => a.p.year - b.p.year).map(({ o, p }) => `<tr>
+        <td style="white-space:nowrap">${esc(p.label)}</td><td>${esc(o.facility) || "—"}</td>
+        <td>${esc(o.spectral_coverage) || "—"}</td><td>${esc(o.sensitivity) || "—"}</td><td>${esc(o.beam) || "—"}</td>
+        <td title="${esc(`${o.evidence?.location || ""}, p. ${o.evidence?.page}: “${o.evidence?.quote || ""}”`)}">${o.audit ? (quoteOk(o.audit) ? `<span class="badge ok">${ICON.ok}Verified</span>` : `<span class="badge warn">${ICON.warn}Check quote</span>`) : `<span class="badge neutral">Not audited</span>`}</td></tr>`).join("")}</tbody></table></div></div>${note}`;
+  }
+
+  function ratiosHTML(recs) {
+    const items = [];
+    for (const r of recs) for (const q of r.quantities || []) {
+      if (q.kind === "isotopic_ratio" || q.kind === "abundance_ratio") items.push({ r, q });
+    }
+    if (!items.length) return "";
+    const iso = items.filter((i) => i.q.kind === "isotopic_ratio"), other = items.filter((i) => i.q.kind === "abundance_ratio");
+    const card = ({ r, q }) => {
+      const paper = paperOf[r.bibcode];
+      const lim = { upper: "&lt; ", lower: "&gt; " }[q.limit] || (q.limit === "approx" ? "≈ " : "");
+      return `<div class="ratio">
+        <div class="ratio-v">${lim}${sci(q.value)}${q.error ? `<span class="muted"> ± ${sci(q.error)}</span>` : ""}</div>
+        <div class="ratio-what">${esc(q.unit || "")}</div>
+        <div class="ratio-src small muted">${sp(r.species).html} · ${esc(paper.label)}${q.method ? ` · ${esc(q.method)}` : ""}</div>
+      </div>`;
+    };
+    return `<section>
+      <h2>Diagnostic ratios</h2>
+      <p class="small muted" style="margin:-6px 0 12px">Isotopic ratios such as <sup>12</sup>C/<sup>13</sup>C trace nucleosynthesis and mixing; abundance ratios trace chemistry. A ratio measured within one paper cancels most of the assumptions (beam, distance, H<sub>2</sub>) that make other values incomparable, but methods such as optical-depth corrections still differ between papers. As reported, each with its own quote in the records below.</p>
+      ${iso.length ? `<div class="eyebrow" style="margin-bottom:8px">Isotopic ratios</div><div class="ratios">${iso.map(card).join("")}</div>` : ""}
+      ${other.length ? `<div class="eyebrow" style="margin:16px 0 8px">Abundance ratios</div><div class="ratios">${other.map(card).join("")}</div>` : ""}
+    </section>`;
+  }
+
+  function viewStar(id) {
+    const s = byId[id];
+    if (!s || s.status !== "curated") {
+      app.innerHTML = `<div class="crumbs"><a href="#/">Atlas</a> / <a href="#/stars">Stars</a></div>
+        <h1>${esc(s ? s.name : id)}</h1><p class="lede" style="margin-top:12px">${s ? "This star is in the curation queue and has no records yet." : "Unknown star."}</p>`;
+      return;
+    }
+    const recs = A.records.filter((r) => r.star === id);
+    const agg = aggregate(recs);
+    const n = (st) => agg.filter((a) => a.status === st).length;
+    const firstClaims = new Set(recs.filter((r) => r.first_detection_claim).map((r) => r.species)).size;
+    const papersWith = new Set(recs.map((r) => r.bibcode)).size;
+    const verified = recs.filter((r) => auditLevel(r) === "ok").length;
+    const state = { species: route.params?.get("species") || null, status: "all" };
+    const extractors = [...new Set(recs.map((r) => r.model))];
+    const cls = starClass(s.type);
+    const info = CLASS_INFO[cls];
+    const hrd = hrdSVG(s);
+    const aliases = (s.aliases || []).filter((a) => a !== s.name && a !== s.ascii).slice(0, 4);
+    const spt = (s.params || []).find((p) => p.param === "spectral_type");
+    const dist = firstNum(s, "distance");
+
+    app.innerHTML = `
+      <div class="crumbs"><a href="#/">Atlas</a> / <a href="#/stars">Stars</a> / ${esc(s.name)}</div>
+      <div class="star-hero card">
+        <div class="star-hero-main">
+          <div class="class-row">${starIcon(s, 64)}
+            <div><div class="eyebrow">${esc(info.label)}</div>
+              <h1 style="margin-top:2px">${esc(s.name)}</h1>
+              ${aliases.length ? `<div class="aliases">${aliases.map(esc).join(" · ")}</div>` : ""}
+            </div>
+          </div>
+          <p class="lede" style="margin:16px 0 14px">${esc(s.summary)}</p>
+          <div class="star-meta">${spt ? `<span><b>${esc(spt.value)}</b></span>` : ""}<span>RA <b>${esc(s.ra)}</b></span><span>Dec <b>${esc(s.dec)}</b></span></div>
+          <div class="small" style="margin-top:12px;display:flex;gap:14px;flex-wrap:wrap">
+            <a href="${esc(s.simbad)}" target="_blank" rel="noopener">SIMBAD ↗</a>
+            <a href="#/compare">Compare with other stars →</a>
+          </div>
+          ${info.blurb ? `<p class="small muted class-blurb">${esc(info.blurb)}</p>` : ""}
+        </div>
+        <div class="star-hero-side">
+          <div class="chart hrd">${hrd.svg}</div>
+          <p class="small muted" style="margin:6px 4px 0">Schematic regions after Humphreys &amp; Davidson (1994), Wolf (1989) and de Jager (1998). ${hrd.placed ? "Bars span all T<sub>eff</sub> and L values in the curated papers." : "No T<sub>eff</sub>/L in the curated papers yet, so the star is not placed."}</p>
+        </div>
+      </div>
+
+      <section>
+        <div class="toolbar"><h2 style="margin:0">Fact sheet</h2><span class="small muted">Click a value for its sources.</span></div>
+        ${factSheetHTML(s)}
+      </section>
+
+      <section>
+        <div class="tiles">
+          <div class="tile card"><div class="v">${n("detected")}</div><div class="l">species detected</div></div>
+          <div class="tile card"><div class="v">${n("tentative")}</div><div class="l">tentative only</div></div>
+          <div class="tile card"><div class="v">${n("not_detected")}</div><div class="l">upper limits only</div></div>
+          <div class="tile card"><div class="v">${firstClaims}</div><div class="l">claimed first detections</div></div>
+          <div class="tile card"><div class="v">${papersWith}</div><div class="l">papers contributing</div></div>
+          <div class="tile card"><div class="v">${verified}<span class="muted" style="font-size:16px"> / ${recs.length}</span></div><div class="l">records with verified quotes</div></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="toolbar"><h2 style="margin:0">Molecular inventory</h2>
+          <div class="legend"><span>${glyph("detected")}Detected</span><span>${glyph("tentative")}Tentative</span><span>${glyph("not_detected")}Upper limit</span></div>
+        </div>
+        <div class="card pad inventory2">${inventoryCardsHTML(agg)}</div>
+        <p class="small muted" style="margin:8px 0 0">Species are grouped under their parent molecule, with isotopologues inside. Select any of them to filter the records below.</p>
+      </section>
+
+      <section>
+        <h2>What was searched</h2>
+        ${coverageHTML(id)}
+      </section>
+
+      <section>
+        <div class="toolbar"><h2 style="margin:0">Reported values</h2><span class="small muted">Grouped by paper; click a paper to open it.</span></div>
+        <div class="card">${reportedValuesHTML(recs)}</div>
+        <p class="small muted" style="margin:8px 0 0">Values are listed as each paper reports them. They come from different methods (LTE, RADEX/LVG, analytical models) and assumptions (source size, H<sub>2</sub> reference, distance), so they are not compared across papers. Each value's quote is in the records below.</p>
+      </section>
+
+      ${ratiosHTML(recs)}
+
+      <section>
+        <h2>Detection history</h2>
+        <div class="card pad"><div class="chart" id="timeline">${timelineSVG(agg)}</div>
+          <div class="legend" style="margin-top:8px"><span>● Detected</span><span>○ Tentative</span><span>✕ Upper limit in the same paper</span><span class="muted">One mark per paper</span></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="toolbar">
+          <h2 style="margin:0">Records <span class="muted" id="rec-count" style="font-size:16px"></span></h2>
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+            <span class="filter-note" id="filter-note" hidden></span>
+            <div class="seg" role="group" aria-label="Filter by status" id="status-seg">
+              <button data-status="all" class="on">All</button><button data-status="detected">Detections</button><button data-status="tentative">Tentative</button><button data-status="not_detected">Upper limits</button>
+            </div>
+          </div>
+        </div>
+        <div class="card" id="records"></div>
+      </section>
+      <p class="small muted">Extracted by ${extractors.map(esc).join(", ") || "—"}${extractors.some((m) => m.startsWith("claude")) ? " (demo extraction; the production pipeline uses Gemini with the same schema and audit)" : ""}.</p>`;
+
+    const renderRecords = () => {
+      const list = recs
+        .filter((r) => (!state.species || r.species === state.species) && (state.status === "all" || r.status === state.status))
+        .sort((a, b) => a.species.localeCompare(b.species) || a.year - b.year);
+      const box = document.getElementById("records");
+      box.innerHTML = recordsTable(list);
+      wireTable(box);
+      document.getElementById("rec-count").textContent = `· ${list.length}`;
+      const note = document.getElementById("filter-note");
+      note.hidden = !state.species;
+      if (state.species) {
+        note.innerHTML = `Showing ${sp(state.species).html} · <a href="#/molecule/${encodeURIComponent(state.species)}">molecule page</a> <button type="button">Clear</button>`;
+        note.querySelector("button").onclick = () => selectSpecies(null);
+      }
+      app.querySelectorAll(".chip-like").forEach((c) => { const on = c.dataset.species === state.species; c.classList.toggle("selected", on); c.setAttribute("aria-pressed", String(on)); });
+    };
+    const scrollToRecords = () => document.getElementById("records").scrollIntoView({ behavior: "smooth", block: "start" });
+    const selectSpecies = (k) => { state.species = state.species === k ? null : k; renderRecords(); };
+    app.querySelectorAll(".chip-like").forEach((c) => c.addEventListener("click", () => { selectSpecies(c.dataset.species); scrollToRecords(); }));
+    app.querySelectorAll("#timeline [data-species]").forEach((g) => g.addEventListener("click", () => { state.species = null; selectSpecies(g.dataset.species); }));
+    app.querySelectorAll("#status-seg button").forEach((b) => b.addEventListener("click", () => {
+      state.status = b.dataset.status;
+      app.querySelectorAll("#status-seg button").forEach((x) => x.classList.toggle("on", x === b));
+      renderRecords();
+    }));
+    wireTooltips(app.querySelector(".star-hero"));
+    wireTooltips(document.getElementById("timeline"));
+    renderRecords();
+  }
+
+  function molMetaChips(m) {
+    const chips = [];
+    if (m.mass) chips.push(`<span class="mchip"><span class="k">Mass</span>${m.mass.toFixed(3)} u</span>`);
+    chips.push(`<span class="mchip"><span class="k">Atoms</span>${m.n_atoms} · ${esc(m.shape)}${m.cyclic ? ", cyclic" : ""}</span>`);
+    chips.push(`<span class="mchip"><span class="k">Elements</span>${(m.elements || []).map(esc).join(" ")}</span>`);
+    if (m.charge) chips.push(`<span class="mchip"><span class="k">Charge</span>${m.charge > 0 ? "cation" : "anion"} (${m.charge > 0 ? "+" : "−"})</span>`);
+    if ((m.isotopes || []).length) chips.push(`<span class="mchip"><span class="k">Rare isotopes</span>${m.isotopes.map((i) => esc(i).replace(/^(\d+)/, "<sup>$1</sup>")).join(", ")}</span>`);
+    return chips.join("");
+  }
+
+  function detectedDots(key) {
+    const curated = A.stars.filter((s) => s.status === "curated");
+    return `<span class="dots">${curated.map((s) => {
+      const rs = A.records.filter((r) => r.star === s.id && r.species === key);
+      const st = rs.length ? aggregate(rs)[0].status : null;
+      return `<span class="dot ${st || "none"}" style="--c:${tempColor(starTeff(s))}" title="${esc(s.name)}: ${st ? STATUS_SHORT[st] : "no record"}"></span>`;
+    }).join("")}</span>`;
+  }
+
+  function viewMolecules() {
+    const agg = aggregate(A.records);
+    app.innerHTML = `
+      <div class="crumbs"><a href="#/">Atlas</a> / Molecules</div>
+      <h1>Molecules</h1>
+      <p class="lede" style="margin:10px 0 18px">Every species and isotopologue with at least one record in the atlas. The dots show the curated stars, each in its colour: filled where detected, outlined for tentative or upper limits.</p>
+      <div style="max-width:520px;margin-bottom:26px">${searchBox("mq", "Filter molecules…")}</div>
+      ${FAMILIES.map((f) => {
+        const items = agg.filter((a) => sp(a.key).family === f).sort((a, b) => sp(a.key).parent.localeCompare(sp(b.key).parent) || sp(a.key).isotopologue - sp(b.key).isotopologue);
+        if (!items.length) return "";
+        return `<section style="margin-top:26px"><h3 style="margin-bottom:12px;display:flex;align-items:center;gap:8px"><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}</h3>
+          <div class="mol-grid">${items.map((a) => {
+            const m = sp(a.key);
+            return `<a class="card mol-card" style="--fam:${famVar(f)}" href="#/molecule/${encodeURIComponent(a.key)}">
+              <div class="f">${m.html}</div>
+              <div class="n">${esc(m.name || (m.isotopologue ? `isotopologue of ${m.parent}` : ""))}</div>
+              <div class="mol-card-meta">${m.mass ? `${m.mass.toFixed(2)} u · ` : ""}${m.n_atoms} atoms${m.charge ? " · ion" : ""}</div>
+              <div class="mol-card-foot">${detectedDots(a.key)}<span class="small muted">${plural(a.papers.size, "paper")}</span></div>
+            </a>`;
+          }).join("")}</div></section>`;
+      }).join("")}`;
+    wireSearch("mq");
+  }
+
+  function viewMolecule(key) {
+    const m = A.species[key];
+    if (!m) { app.innerHTML = `<h1>Unknown molecule</h1><p class="lede">No records for “${esc(key)}” yet.</p>`; return; }
+    const recs = A.records.filter((r) => r.species === key).sort((a, b) => a.year - b.year);
+    const related = Object.values(A.species).filter((s) => s.parent === m.parent && s.key !== key);
+    const curated = A.stars.filter((s) => s.status === "curated");
+    const perStar = curated.map((s) => {
+      const rs = recs.filter((r) => r.star === s.id);
+      return {
+        s, rs, best: rs.length ? aggregate(rs)[0].status : null,
+        trans: [...new Set(rs.flatMap((r) => r.transitions || []))],
+        fac: [...new Set(rs.map((r) => r.facility).filter(Boolean))],
+      };
+    });
+    const nDet = perStar.filter((p) => p.best === "detected").length;
+    const years = recs.map((r) => r.year);
+    const transitions = new Map();
+    // normalise spelling variants ("J = 5 → 4", "J=5–4") so one transition is one chip
+    const normT = (t) => t.replace(/\(.*?\)/g, "").replace(/\s+/g, "").replace(/→|–|—|−/g, "-").replace(/_/g, "");
+    for (const r of recs) for (const t of r.transitions || []) {
+      const k = normT(t);
+      if (!k) continue;
+      const e = transitions.get(k) || { stars: new Set(), fac: new Set() };
+      e.stars.add(r.star);
+      if (r.facility) e.fac.add(r.facility);
+      transitions.set(k, e);
+    }
+    const ratios = recs.flatMap((r) => (r.quantities || []).filter((q) => q.kind === "isotopic_ratio" || q.kind === "abundance_ratio").map((q) => ({ r, q })));
+
+    app.innerHTML = `
+      <div class="crumbs"><a href="#/">Atlas</a> / <a href="#/molecules">Molecules</a> / ${m.html}</div>
+      <div class="mol-hero card" style="--fam:${famVar(m.family)}">
+        <div class="mol-hero-main">
+          <div class="eyebrow" style="display:flex;align-items:center;gap:8px"><span class="fam-swatch" style="background:${famVar(m.family)}"></span>${esc(m.family)}${m.isotopologue ? " · isotopologue" : ""}</div>
+          <div class="mol-hero-formula">${m.html}</div>
+          <div class="lede" style="margin-top:2px">${esc(m.name || (m.isotopologue ? `Isotopologue of ${m.parent}` : ""))}</div>
+          <div class="mchips">${molMetaChips(m)}</div>
+          ${related.length || m.isotopologue ? `<div class="small" style="margin-top:14px">${m.isotopologue && A.species[m.parent] ? `Parent: <a href="#/molecule/${encodeURIComponent(m.parent)}">${A.species[m.parent].html}</a>` : ""}${related.filter((r) => r.key !== m.parent).length ? `${m.isotopologue && A.species[m.parent] ? " · " : ""}${m.isotopologue ? "Other isotopologues" : "Isotopologues"}: ${related.filter((r) => r.key !== m.parent).map((r) => `<a href="#/molecule/${encodeURIComponent(r.key)}">${r.html}</a>`).join(" · ")}` : ""}</div>` : ""}
+        </div>
+        <div class="mol-hero-side">
+          <div class="mstat"><div class="v">${nDet}<span class="muted"> / ${curated.length}</span></div><div class="l">curated stars with a detection</div></div>
+          <div class="mstat"><div class="v">${new Set(recs.map((r) => r.bibcode)).size}</div><div class="l">papers · ${recs.length} records</div></div>
+          <div class="mstat"><div class="v">${years.length ? Math.min(...years) : "—"}</div><div class="l">earliest report in the corpus</div></div>
+          <div class="mstat"><div class="v">${transitions.size}</div><div class="l">distinct transitions</div></div>
+        </div>
+      </div>
+
+      <section>
+        <h2>Across the stars</h2>
+        <div class="card"><div class="table-wrap"><table>
+          <thead><tr><th>Star</th><th>Status</th><th>Papers</th><th>Transitions</th><th>Facilities</th></tr></thead>
+          <tbody>${perStar.map((p) => `<tr>
+            <td><span class="star-cell"><span class="dot detected" style="--c:${tempColor(starTeff(p.s))}"></span><a href="#/star/${p.s.id}?species=${encodeURIComponent(key)}">${esc(p.s.name)}</a></span><div class="small muted">${esc(p.s.type)}</div></td>
+            <td>${p.best ? `<span class="status-cell">${glyph(p.best)}${STATUS_SHORT[p.best]}</span>` : `<span class="muted">No record</span>`}</td>
+            <td class="num">${p.best ? new Set(p.rs.map((r) => r.bibcode)).size : "—"}</td>
+            <td class="small">${esc(p.trans.join("; ")) || "—"}</td>
+            <td class="small muted">${esc(p.fac.join("; ")) || "—"}</td></tr>`).join("")}</tbody></table></div></div>
+        <p class="small muted" style="margin-top:8px">Stars are compared by what was found. Reported values stay with their papers (records below), because methods and assumptions differ. “No record” means no curated paper reports the species for that star, not that it was searched for and missed: <a href="#/compare?view=band">compare within a band</a> to see which stars were observed where.</p>
+      </section>
+
+      ${transitions.size ? `<section><h2>Observed transitions</h2>
+        <div class="trans">${[...transitions.entries()].sort((a, b) => b[1].stars.size - a[1].stars.size || a[0].localeCompare(b[0])).map(([t, e]) => `<span class="tchip" title="${esc([...e.fac].join("; "))}"><b>${esc(t)}</b><span class="dots">${curated.map((s) => `<span class="dot ${e.stars.has(s.id) ? "detected" : "none"}" style="--c:${tempColor(starTeff(s))}"></span>`).join("")}</span></span>`).join("")}</div>
+        <p class="small muted" style="margin-top:8px">Dots mark the stars where each transition was observed; hover for the facilities.</p></section>` : ""}
+
+      ${ratios.length ? `<section><h2>Ratios involving ${m.html}</h2><div class="ratios">${ratios.map(({ r, q }) => `<div class="ratio">
+          <div class="ratio-v">${({ upper: "&lt; ", lower: "&gt; ", approx: "≈ " }[q.limit] || "")}${sci(q.value)}</div>
+          <div class="ratio-what">${esc(q.unit || "")}</div>
+          <div class="ratio-src small muted">${esc(byId[r.star].name)} · ${esc(paperOf[r.bibcode].label)}</div></div>`).join("")}</div></section>` : ""}
+
+      <section>
+        <h2>Records <span class="muted" style="font-size:16px">· ${recs.length}</span></h2>
+        <div class="card" id="records">${recordsTable(recs, { showSpecies: false })}</div>
+      </section>`;
+    wireTable(app);
+  }
+
+  function viewPapers() {
+    const starName = (id) => byId[id]?.name || id;
+    const rows = [...A.papers].sort((a, b) => b.year - a.year).map((p) => {
+      const per = Object.entries(p.by_star || {});
+      const badges = per.map(([sid, v]) => {
+        if (v.status === "no_fulltext") return `<span class="badge bad">Full text unavailable</span>`;
+        if (v.status !== "done") return `<span class="badge neutral">Pending</span>`;
+        const s = v.audit_summary || {};
+        const ok = (s.exact || 0) + (s.exact_moved || 0);
+        return v.n_records ? `<span class="badge ${ok === v.n_records ? "ok" : "warn"}">${ok}/${v.n_records} verbatim</span>` : `<span class="badge neutral">No records</span>`;
+      });
+      const notes = per.filter(([, v]) => v.notes).map(([sid, v]) => `<div class="small muted" style="margin-top:4px">${per.length > 1 ? `<b>${esc(starName(sid))}:</b> ` : ""}${esc(v.notes)}</div>`).join("");
+      const extractor = [...new Set(per.map(([, v]) => v.provenance?.model).filter(Boolean))].join(", ");
+      // Collapsed rows get one summary badge and one star pill so every row keeps the same height.
+      const done = per.filter(([, v]) => v.status === "done").map(([, v]) => v);
+      const nRec = done.reduce((n, v) => n + (v.n_records || 0), 0);
+      const nOk = done.reduce((n, v) => n + (v.audit_summary?.exact || 0) + (v.audit_summary?.exact_moved || 0), 0);
+      const summary = !per.length ? "" : nRec ? `<span class="badge ${nOk === nRec ? "ok" : "warn"}">${nOk}/${nRec} verbatim</span>` : done.length ? `<span class="badge neutral">No records</span>` : badges[0];
+      const starPill = (sid) => byId[sid]?.status === "curated" ? `<a class="pill" href="#/star/${sid}">${esc(starName(sid))}</a>` : `<span class="pill">${esc(starName(sid))}</span>`;
+      const stars = p.stars || [];
+      return `<tr class="paper" tabindex="0" aria-expanded="false">
+        <td style="white-space:nowrap"><b>${esc(p.label)}</b>${p.control ? ` <span class="pill pill-sm">control</span>` : ""}<div class="small muted journal">${esc(p.journal || "")} ${esc(p.volume || "")}${p.page ? `, ${esc(p.page)}` : ""}</div></td>
+        <td class="paper-title"><div class="t">${esc(p.title)}</div><div class="when-open">${notes}
+          <div class="small" style="margin-top:4px;display:flex;gap:12px;flex-wrap:wrap">
+            ${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ↗</a>` : ""}
+            ${p.pdf_url ? `<a href="${esc(p.pdf_url)}" target="_blank" rel="noopener">arXiv ↗</a>` : ""}
+            <a href="https://ui.adsabs.harvard.edu/abs/${encodeURIComponent(p.bibcode)}" target="_blank" rel="noopener">ADS ↗</a>
+            ${extractor ? `<span class="muted">extracted by ${esc(extractor)}</span>` : ""}</div></div></td>
+        <td><span class="when-closed">${stars.length ? starPill(stars[0]) : ""}${stars.length > 1 ? ` <span class="pill">+${stars.length - 1}</span>` : ""}</span><span class="when-open">${stars.map(starPill).join(" ")}</span></td>
+        <td class="num">${p.n_records ?? "—"}</td>
+        <td><span class="when-closed">${summary}</span><span class="when-open">${badges.join(" ")}</span></td></tr>`;
+    }).join("");
+    app.innerHTML = `
+      <div class="crumbs"><a href="#/">Atlas</a> / Papers</div>
+      <h1>Papers</h1>
+      <p class="lede" style="margin:10px 0 24px">The screened corpus, 2006–2026, including papers that yielded no records and deliberate negative controls. The extraction note explains each outcome.</p>
+      <div class="card"><div class="table-wrap"><table><thead><tr><th>Paper</th><th>Title · extraction note</th><th>Stars</th><th>Records</th><th>Audit</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
+    app.querySelectorAll("tr.paper").forEach((tr) => {
+      const toggle = () => {
+        tr.classList.toggle("open");
+        tr.setAttribute("aria-expanded", String(tr.classList.contains("open")));
+      };
+      tr.addEventListener("click", (e) => { if (!e.target.closest("a")) toggle(); });
+      tr.addEventListener("keydown", (e) => { if (e.target === tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(); } });
+    });
+  }
+
+  function viewMethod() {
+    const models = [...new Set(A.papers.map((p) => p.provenance?.model).filter(Boolean))];
+    const prompts = [...new Set(A.papers.map((p) => p.provenance?.prompt_sha256?.slice(0, 12)).filter(Boolean))];
+    const tally = A.records.reduce((t, r) => { const l = auditLevel(r); t[l] = (t[l] || 0) + 1; return t; }, {});
+    app.innerHTML = `
+      <div class="crumbs"><a href="#/">Atlas</a> / Method</div>
+      <h1>Method</h1>
+      <p class="lede" style="margin:10px 0 8px">The atlas separates what a model proposes from what can be checked. Nothing in the pipeline is trusted without a trace back to the source.</p>
+      <section><div class="card pad"><ol class="steps">
+        <li><b>Corpus.</b> Refereed papers are selected with a saved NASA ADS query, then screened by hand. Two negative controls (ALMA continuum imaging; telluric lines in ALMA spectra) are included on purpose and should produce no records.</li>
+        <li><b>Text.</b> Each paper (arXiv version when available) is converted to text with explicit page markers; page numbers refer to that PDF, and every record links to <code>pdf#page=N</code>.</li>
+        <li><b>Extraction.</b> ${models.map(esc).join(", ") || "Gemini"} reads each paper in an isolated workspace and returns records that follow a strict JSON schema. Each record carries a verbatim quote, its page and its location.</li>
+        <li><b>Audit.</b> A deterministic script, with no model involved, string-matches each quote against the source text (after Unicode and whitespace normalisation) and checks that each numerical value appears in its quote. Pages are corrected when the quote is found elsewhere.</li>
+        <li><b>Integration.</b> Records from all papers are merged per star; species names are normalised (isotopologues, ortho/para, vibrational states). When a quote fails the audit but the value is right, the integrator replaces it with the exact source span; the extractor’s original quote is kept and every amendment is logged with its reason.</li>
+        <li><b>Demo note.</b> η Car was extracted by Gemini 3.1 Pro (via the Antigravity CLI). The other four stars were extracted by Claude for this demo, under the same schema, rules and audit.</li>
+        <li><b>Review (next).</b> Flagged records go to a human review queue; a second model re-extracts independently and disagreements are escalated.</li>
+      </ol></div></section>
+      <section><h2>Current audit status</h2>
+        <div class="tiles">
+          <div class="tile card"><div class="v">${tally.ok || 0}</div><div class="l"><span class="badge ok">Quote verified</span></div></div>
+          <div class="tile card"><div class="v">${tally.warn || 0}</div><div class="l"><span class="badge warn">Needs a look</span></div></div>
+          <div class="tile card"><div class="v">${tally.bad || 0}</div><div class="l"><span class="badge bad">Quote not found</span></div></div>
+        </div>
+        <p class="small muted" style="margin-top:10px">A verified quote proves the text exists in the paper, not that the model interpreted it correctly. Scientific review is still required.</p>
+      </section>
+      <section><h2>Corpus query</h2><pre class="code">${esc(A.corpus_query)}</pre></section>
+      <section><h2>Provenance</h2><dl class="kv card pad">
+        <dt>Extraction model</dt><dd>${models.map(esc).join(", ")}</dd>
+        <dt>Prompt hash</dt><dd class="hash">${prompts.map(esc).join(", ")}</dd>
+        <dt>Data built</dt><dd>${esc(A.generated)}</dd>
+      </dl></section>`;
+  }
+
+  // ---------- router ----------
+  function route() {
+    const [path, query = ""] = (location.hash || "#/").split("?");
+    const [, name = "", arg = ""] = path.split("/");
+    route.params = new URLSearchParams(query);
+    setActiveNav(name);
+    tooltip.hidden = true;
+    const views = { "": viewHome, stars: viewStars, star: () => viewStar(decodeURIComponent(arg)), molecules: viewMolecules, compare: viewCompare, molecule: () => viewMolecule(decodeURIComponent(arg)), papers: viewPapers, method: viewMethod };
+    (views[name] || viewHome)();
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", route);
+
+  // ---------- theme ----------
+  const root = document.documentElement;
+  try { const t = localStorage.getItem("cse-theme"); if (t) root.dataset.theme = t; } catch (_) {}
+  document.getElementById("theme-toggle").addEventListener("click", () => {
+    const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme = dark ? "light" : "dark";
+    try { localStorage.setItem("cse-theme", root.dataset.theme); } catch (_) {}
+  });
+
+  document.getElementById("footer-generated").textContent = `Data built ${A.generated.slice(0, 10)} · ${A.records.length} records`;
+  route();
+})();

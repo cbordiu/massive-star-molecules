@@ -1,0 +1,1166 @@
+{
+ "bibcode": "2008ApJ...681..355R",
+ "star": "g79-29",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "5c67578073dea637380d438dced36afe672d6bae6311a486ff827a90510be137",
+  "source_layout_sha256": "ae2b4f998542a6cb4829c35f140f7e1ec03acc20ed2f961708a67921b5f5e9b3",
+  "finished": "2026-09-29T19:41:34+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2008ApJ...681..355R",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "SMT maps of CO J=2-1, J=3-2 and 13CO J=2-1 around G79.29+0.46; large-scale emission is attributed to the DR 15/Cyg X cloud and excluded, while background-subtracted small-scale features following the ring nebula (arc, SW shocked clump; LVG regions A, B, C) are extracted. Control region D (not associated with the nebula) and the adopted CO/13CO = 70 and X(CO) = 8e-5 (literature assumptions) are not extracted; 13CO column densities are not tabulated.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1",
+     "J = 3 → 2"
+    ],
+    "region": "small-scale CO arc/shell bounding the infrared ring nebula (after removal of large-scale DR 15/Cyg X emission), incl. shocked southwestern clump",
+    "facility": "ARO SMT 10.4 m (SIS-230 for J=2-1, SIS-345 for J=3-2)",
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "LVG modelling (minimum Tk in the extended area)",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 6",
+       "quote": "A minimum Tk of\n40 K was determined in an extended area which have densities of the order of 104 cm−3 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "13-15",
+      "error": "",
+      "limit": "range",
+      "unit": "Msun",
+      "method": "LVG; total molecular mass associated with the nebula, d = 1.7 kpc",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 6",
+       "quote": "The total molecular mass associated to the nebula is ∼ 13 to 15 M⊙ , while the clump\nmasses are about 5 M⊙ each."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "14",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "projected shock velocity from the line broadening/velocity jump in the CO J=3-2 position-velocity diagram",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4",
+       "quote": "The feature displayed in Fig. 5 is a dynamical indicator of a low-velocity shock, acting\nbeyond the ionized ring nebula at a projected velocity of 14 km s−1 ."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2-8",
+      "error": "",
+      "limit": "range",
+      "unit": "CO/13CO J=2-1 line intensity ratio",
+      "method": "line-integrated background-removed maps (Fig. 4)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.1",
+       "quote": "ratio varies from 2 to 8, while the CO J = 3 → 2 to 2 → 1 line ratio (hereafter referred to\nas Rexc ) varies from 0.3 to 1.7 on a TMB scale in both velocity intervals."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.3-1.7",
+      "error": "",
+      "limit": "range",
+      "unit": "CO J=3-2/J=2-1 line ratio (Rexc), TMB scale",
+      "method": "line-integrated maps, J=3-2 convolved to J=2-1 resolution",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.1",
+       "quote": "ratio varies from 2 to 8, while the CO J = 3 → 2 to 2 → 1 line ratio (hereafter referred to\nas Rexc ) varies from 0.3 to 1.7 on a TMB scale in both velocity intervals."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 6",
+     "quote": "We report for the\nfirst time the detection of a mid-J CO emission line from the surroundings of a LBV nebula."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "13-15",
+       "tokens": [
+        "13",
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14",
+       "tokens": [
+        "14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2-8",
+       "tokens": [
+        "2",
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.3-1.7",
+       "tokens": [
+        "0.3",
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1",
+     "J = 3 → 2"
+    ],
+    "region": "Region A: southwestern clump, CO J=3-2 peak, positive velocities (+1.3, +4.8) km/s",
+    "facility": "ARO SMT 10.4 m (SIS-230 for J=2-1, SIS-345 for J=3-2)",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.4e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "A      5.5 10−8      40    2.4 105     1.4 1017     5.2 Southwestern clump."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.4e5",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "A      5.5 10−8      40    2.4 105     1.4 1017     5.2 Southwestern clump."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "5.2",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "A      5.5 10−8      40    2.4 105     1.4 1017     5.2 Southwestern clump."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.2e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70    1.7 104     1.2 1017     4.5 CO J = 3 → 2 peak."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.7e4",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70    1.7 104     1.2 1017     4.5 CO J = 3 → 2 peak."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4.5",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70    1.7 104     1.2 1017     4.5 CO J = 3 → 2 peak."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.2e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100    9.1 103     1.2 1017     4.5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "9.1e3",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100    9.1 103     1.2 1017     4.5"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4.5",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100    9.1 103     1.2 1017     4.5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5.1",
+     "quote": "Region A: It contains the most intense emission from the southwestern clump in the (1.3,\n4.8) km s−1 velocity interval."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "1.4e17",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.4e5",
+       "tokens": [
+        "2.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.2",
+       "tokens": [
+        "5.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e17",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.7e4",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.5",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e17",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.1e3",
+       "tokens": [
+        "9.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.5",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1",
+     "J = 3 → 2"
+    ],
+    "region": "Region B: Rexc peak (densest clump), positive velocities (+1.3, +4.8) km/s",
+    "facility": "ARO SMT 10.4 m (SIS-230 for J=2-1, SIS-345 for J=3-2)",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.3e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "B      3.9 10−8      40   > 4 106      8.3 1016     2.7 Rexc peak."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4e6",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "B      3.9 10−8      40   > 4 106      8.3 1016     2.7 Rexc peak."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "2.7",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "B      3.9 10−8      40   > 4 106      8.3 1016     2.7 Rexc peak."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "9.5e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70   1.3 105      9.5 1016     3.1"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.3e5",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70   1.3 105      9.5 1016     3.1"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3.1",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70   1.3 105      9.5 1016     3.1"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "8.2e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100   2.0 104      8.2 1016     2.7"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.0e4",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100   2.0 104      8.2 1016     2.7"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "2.7",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100   2.0 104      8.2 1016     2.7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5.1",
+     "quote": "Region B: This region corresponds to the maximum Rexc in both velocity intervals, and\npoints out the maximum densities expected in the whole area."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "8.3e16",
+       "tokens": [
+        "8.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e6",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.7",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.5e16",
+       "tokens": [
+        "9.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e5",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.1",
+       "tokens": [
+        "3.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.2e16",
+       "tokens": [
+        "8.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0e4",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.7",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1",
+     "J = 3 → 2"
+    ],
+    "region": "Region B: CO J=3-2 and Rexc peaks, negative velocities (-3.0, -1.3) km/s",
+    "facility": "ARO SMT 10.4 m (SIS-230 for J=2-1, SIS-345 for J=3-2)",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.7e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "B      3.9 10−8      40    2.7 104     4.7 1016     1.6 CO J = 3 → 2 and"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.7e4",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "B      3.9 10−8      40    2.7 104     4.7 1016     1.6 CO J = 3 → 2 and"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1.6",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "B      3.9 10−8      40    2.7 104     4.7 1016     1.6 CO J = 3 → 2 and"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "4.5e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70    8.8 103     4.5 1016     1.5 Rexc peaks."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "8.8e3",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70    8.8 103     4.5 1016     1.5 Rexc peaks."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1.5",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70    8.8 103     4.5 1016     1.5 Rexc peaks."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "4.6e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100    6.4 103     4.6 1016     1.5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "6.4e3",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100    6.4 103     4.6 1016     1.5"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1.5",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100    6.4 103     4.6 1016     1.5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5.1",
+     "quote": "Region B: This region corresponds to the maximum Rexc in both velocity intervals, and\npoints out the maximum densities expected in the whole area."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "4.7e16",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.7e4",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.6",
+       "tokens": [
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.5e16",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.8e3",
+       "tokens": [
+        "8.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.6e16",
+       "tokens": [
+        "4.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.4e3",
+       "tokens": [
+        "6.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1",
+     "J = 3 → 2"
+    ],
+    "region": "Region C: most extended emission coincident with the ring nebula (northwestern arc), negative velocities (-3.0, -1.3) km/s",
+    "facility": "ARO SMT 10.4 m (SIS-230 for J=2-1, SIS-345 for J=3-2)",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.3e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "C      4.0 10−7      40    1.7 104     1.3 1016     3.4 Most extended"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.7e4",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "C      4.0 10−7      40    1.7 104     1.3 1016     3.4 Most extended"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3.4",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 40 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "C      4.0 10−7      40    1.7 104     1.3 1016     3.4 Most extended"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.3e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70    6.5 103     1.3 1016     3.4 emission, coincident"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "6.5e3",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70    6.5 103     1.3 1016     3.4 emission, coincident"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3.4",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 70 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "70    6.5 103     1.3 1016     3.4 emission, coincident"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.3e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100    4.8 103     1.3 1016     3.5 with ring nebula."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4.8e3",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (n(H2))",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100    4.8 103     1.3 1016     3.5 with ring nebula."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3.5",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total molecular mass, d = 1.7 kpc)",
+      "method": "LVG model (13CO J=2-1 intensity and CO 3-2/2-1 ratio as input; CO/13CO = 70 and X(CO) = 8e-5 assumed), assumed Tk = 100 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "100    4.8 103     1.3 1016     3.5 with ring nebula."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5.1",
+     "quote": "Region C: This region comprises most of the emission at negative velocities (excluding region\nB), coincident with the ring nebula."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "1.3e16",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.7e4",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.4",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e16",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.5e3",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.4",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e16",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.8e3",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.5",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "background-removed emission matching the western half of the infrared ring nebula (negative velocities); optically thin and subthermally excited",
+    "facility": "ARO SMT 10.4 m (SIS-230)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "Strikingly, at negative velocities (Figs. 4d\nto 4f), the emission of the three lines closely match the infrared nebula, especially in the\nwestern half of the ring."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 6
+ }
+}

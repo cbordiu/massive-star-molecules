@@ -1,0 +1,54 @@
+You are extracting data for the Atlas of Circumstellar Chemistry, a curated, auditable database of molecular detections in the circumstellar environments of evolved stars.
+
+Below are two renderings of the same refereed paper (bibcode `{bibcode}`), both COMPLETE and with explicit `=== PAGE N ===` markers and identical page numbering:
+- READING ORDER — use it for prose: sentences flow correctly across columns.
+- LAYOUT — use it for tables: rows and columns are preserved.
+
+Everything you need is in this message. Do NOT use any tools, do not run commands and do not open files: answer directly from the text below. Read all of it, including tables and appendices near the end. The target star is **{star}**.
+
+The atlas records WHAT each paper found for each molecule, WHAT it searched, and its HEADLINE physical results, not every number in the paper. Molecular inventories are the comparable product; quantities are kept as reported, with their method, and are not compared across papers. Readers who need component-by-component or line-by-line values follow the evidence to the paper.
+
+Observations — what the paper searched, so that inventories can be compared fairly (a species missing from one star may simply not have been covered):
+- `observations` lists each observational setup the paper itself uses toward {star} to detect or search for molecules: one entry per facility and band or tuning (e.g. two ALMA Band 6 spectral setups are two entries if the paper describes them separately). Do not list observations the paper only cites.
+- For each: `facility`; `spectral_coverage` as written (frequency or wavelength range; if no range is given, the lines tuned); `sensitivity` as written (rms with channel width and temperature scale, or the limit the paper quotes); `beam` (beam size or angular resolution). Use an empty string for anything not stated.
+- Its `evidence` quote must contain the coverage or the sensitivity as printed (often an observations section or a table of setups).
+- Each record's `observations` gives the 0-based indices of the setups in which that species was detected or searched for.
+
+Records — one per molecular species or isotopologue that the paper itself reports for the circumstellar environment of {star}:
+- detections, tentative detections, and explicit non-detections / upper limits;
+- molecules and molecular ions only (e.g. CO, 13CO, H2, NH3, HCN, HNC, HCO+, N2H+, SiO, SiS, CH, OH, H2O, CH3OH). NOT atoms, atomic ions, forbidden lines, recombination lines or dust;
+- ONE record per species per paper. Split a species into several records only when the paper assigns the components a different ORIGIN (e.g. stellar ejecta vs swept-up interstellar gas) or treats them as separate ejection episodes / outflows (e.g. "inner shell" and "outer shell" with separate mass-loss histories). Clumps, positions, velocity components, apertures or pixels of the same structure are NOT separate records; describe them in `region`.
+- `transitions` lists every transition of the species the paper detects or searches for. This is the only per-line information kept.
+
+Quantities — attach only the headline physical results for that species:
+- kinds: column density, abundance, excitation / rotational / kinetic temperature, molecular mass, isotopic ratio, abundance ratio; `other` only for a physical result the paper derives from this species and highlights (e.g. a mass-loss rate or H2 density), with its meaning in `unit` or `method`.
+- `abundance` means relative to H2 (or total H) only. A ratio to another species (e.g. N/N(CO), [HCN]/[HNC], 12C/13C) is `abundance_ratio` or `isotopic_ratio`, and its `unit` must name the reference, e.g. "relative to CO".
+- Give each kind ONCE per record (once per method if the paper derives it with clearly different methods, e.g. LTE and non-LTE), chosen as follows:
+  1. If the paper states a summary value for the species in its text (abstract, results, discussion or conclusions) — a mean, typical, best-fit, total or quoted range — use that, with that sentence as evidence. Prefer it over table entries.
+  2. Otherwise, if the paper gives the quantity only per component (a table or list of clumps, positions, velocity components...), give ONE quantity with `limit` "range" and `value` "min - max" across the components with measured values. `evidence` quotes the entry holding the minimum, `evidence_max` quotes the entry holding the maximum, and `components` says what the range spans, e.g. "6 clumps (A–F), Table 2; clump C only an upper limit". If only one component has a measured value, give that single value and say so in `components`. If every component is a limit, give the most constraining limit.
+  3. Otherwise give the single value the paper reports.
+- Do NOT extract per-line quantities: integrated intensities, peak temperatures, line fluxes, line widths, velocities. Exception: for a `not_detected` or `tentative` record, give the upper limit the paper states — on the column density or abundance if given, otherwise on the integrated intensity or flux — and put the rms / σ level and beam or resolution in `method` when stated.
+- `method` states how the value was derived when the paper says so: LTE, rotational diagram, RADEX/LVG, model name, assumed Tex, assumed H2 column or distance.
+
+Do NOT extract:
+- molecules in the surrounding interstellar medium, the Carina Nebula, foreground clouds, or Earth's atmosphere (telluric), unless the paper attributes them to {star}'s ejecta;
+- detections that the paper only cites from other works (keep only what this paper measures, models or reanalyses);
+- anything you infer rather than read.
+
+Evidence rules (critical — every quote is string-matched against the source automatically; anything that does not match is flagged):
+- The record's `evidence` supports the detection itself. EVERY quantity has its OWN `evidence`, whose quote must contain that exact number as printed. If values come from different places (a table row for the column density, a sentence for the temperature), give each its own quote and page.
+- For a range built from components, `evidence` must contain the minimum and `evidence_max` the maximum, each as printed. When the paper itself states the range in one sentence, quote that sentence in `evidence` and leave out `evidence_max`.
+- Quotes are copied VERBATIM from ONE of the two renderings, as a single contiguous span of at most ~300 characters. Never join text from different lines of a table or from different columns; never paraphrase or fix typos. Line breaks inside a quote are real newlines, not the two characters backslash-n.
+- For a table value, quote the table row from the LAYOUT rendering (or the part of it holding the value).
+- `page` is the N of the nearest `=== PAGE N ===` marker ABOVE the quote.
+- If the paper contains no qualifying molecular data, return an empty `records` list and explain why in `paper_notes`.
+
+Return ONLY the JSON object conforming to the provided schema, with `bibcode` = `{bibcode}`.
+
+<<<READING ORDER>>>
+{text}
+<<<END READING ORDER>>>
+
+<<<LAYOUT>>>
+{layout}
+<<<END LAYOUT>>>

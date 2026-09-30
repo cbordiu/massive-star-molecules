@@ -1,0 +1,635 @@
+{
+ "bibcode": "2012A&A...545A..99T",
+ "star": "afgl-2343",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "c34add3a4bd4465a39eb2528bf6e5f33f64cf59d0b9ef3b7a2d4d2a39db29dfe",
+  "source_layout_sha256": "45875407dc5bc1ef1777161bb3c27c98f7faf46410fb0b041de6494729fbf869",
+  "finished": "2026-09-29T19:44:07+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2012A&A...545A..99T",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Herschel/HIFI survey of two RSGs and two YHGs; for AFGL 2343 the paper reports CO, 13CO, o-/p-H2O and OH line peaks/integrated intensities (Table 4), CO line ratios, and non-detections of 12CO J=16-15, 13CO J=10-9 and J=16-15 and NH3. The CO modelling in the paper concerns IRC +10420 only; the CC07 mass-loss/temperature values quoted for AFGL 2343 are cited and not extracted.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "detached shell (unresolved); red-shifted excess at vLSR ~125 km/s",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "261",
+      "error": "13",
+      "limit": "none",
+      "unit": "mK",
+      "method": "line peak (line maximum minus 1.5x rms), Tmb, J=6-5",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "CO     J=6−5                 116    691.473      654(17)(3)        13.2            [–12; 24]     261(13)(4)         11.9"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "11.9",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "integrated intensity, Tmb, J=6-5",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "CO     J=6−5                 116    691.473      654(17)(3)        13.2            [–12; 24]     261(13)(4)         11.9"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "211",
+      "error": "26",
+      "limit": "none",
+      "unit": "mK",
+      "method": "line peak (line maximum minus 1.5x rms), Tmb, J=10-9",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=10−9                304    1151.985     762(54)(3)        13.4            [–12; 21]     211(26)(5)         6.94"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "6.94",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "integrated intensity, Tmb, J=10-9",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=10−9                304    1151.985     762(54)(3)        13.4            [–12; 21]     211(26)(5)         6.94"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "111",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK",
+      "method": "3-sigma upper limit on peak, Tmb, J=16-15 (not detected)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=16−15               752    1841.346     866(58)(3)        13.6            [–11; 22]     < 111(1,5)"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.58",
+      "error": "",
+      "limit": "none",
+      "unit": "",
+      "method": "J=10-9/J=6-5 peak line ratio",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.4",
+       "quote": "CO J=10−9/J=6−5 line and integrated line ratios (∼0.58 and\n∼0.5, respectively)."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.5",
+      "error": "",
+      "limit": "none",
+      "unit": "",
+      "method": "J=10-9/J=6-5 integrated line ratio",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.4",
+       "quote": "CO J=10−9/J=6−5 line and integrated line ratios (∼0.58 and\n∼0.5, respectively)."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.81",
+      "error": "",
+      "limit": "none",
+      "unit": "",
+      "method": "J=10-9/J=6-5 line ratio at vLSR ~125 km/s",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.4",
+       "quote": "CO J=10−9/J=6−5 line ratio at this velocity increases to\n∼0.81"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "CO     J=6−5                 116    691.473      654(17)(3)        13.2            [–12; 24]     261(13)(4)         11.9"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "261",
+       "tokens": [
+        "261"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11.9",
+       "tokens": [
+        "11.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "211",
+       "tokens": [
+        "211"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.94",
+       "tokens": [
+        "6.94"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "111",
+       "tokens": [
+        "111"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.58",
+       "tokens": [
+        "0.58"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.81",
+       "tokens": [
+        "0.81"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "87",
+      "error": "6",
+      "limit": "none",
+      "unit": "mK",
+      "method": "line peak (line maximum minus 1.5x rms), Tmb, J=6-5",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "CO   J=6−5                 111    661.067      136(7)(3)         2.83            [–10; 18]       87(6)(4)          3.00"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.00",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "integrated intensity, Tmb, J=6-5",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "CO   J=6−5                 111    661.067      136(7)(3)         2.83            [–10; 18]       87(6)(4)          3.00"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "156",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK",
+      "method": "3-sigma upper limit on peak, Tmb, J=10-9 (not detected)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=10−9                291    1101.350     160(20)(3)        2.45             [–9; 23]      < 156(1,4)"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "105",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK",
+      "method": "3-sigma upper limit on peak, Tmb, J=16-15 (not detected)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "J=16−15               719    1760.486     187(50)(5)        2.68             [–9; 22]      < 105(1,5)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "CO   J=6−5                 111    661.067      136(7)(3)         2.83            [–10; 18]       87(6)(4)          3.00"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "87",
+       "tokens": [
+        "87"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.00",
+       "tokens": [
+        "3.00"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "156",
+       "tokens": [
+        "156"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "105",
+       "tokens": [
+        "105"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "o-H2O JKa,Kc=11,0-10,1",
+     "o-H2O JKa,Kc=32,1-31,2",
+     "p-H2O JKa,Kc=11,1-00,0"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "36",
+      "error": "4",
+      "limit": "none",
+      "unit": "mK",
+      "method": "line peak (line maximum minus 1.5x rms), Tmb, o-H2O 11,0-10,1",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "o-H2 O      JKa ,Kc =11,0 –10,1   27     556.936       35(4)(4)         0.61            [–6; 21]       36(4)(4)           1.41"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.41",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "integrated intensity, Tmb, o-H2O 11,0-10,1",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "o-H2 O      JKa ,Kc =11,0 –10,1   27     556.936       35(4)(4)         0.61            [–6; 21]       36(4)(4)           1.41"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "98",
+      "error": "35",
+      "limit": "none",
+      "unit": "mK",
+      "method": "line peak (line maximum minus 1.5x rms), Tmb, o-H2O 32,1-31,2",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "JKa ,Kc =32,1 –31,2   271    1162.912     < 112(1,5)          –                –           98(35)(5)          4.26"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.26",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "integrated intensity, Tmb, o-H2O 32,1-31,2",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "JKa ,Kc =32,1 –31,2   271    1162.912     < 112(1,5)          –                –           98(35)(5)          4.26"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "49",
+      "error": "13",
+      "limit": "none",
+      "unit": "mK",
+      "method": "line peak (line maximum minus 1.5x rms), Tmb, p-H2O 11,1-00,0",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "p-H2 O      JKa ,Kc =11,1 –00,0   53     1113.343     72(16)(4)         1.54            [–9; 21]       49(13)(4)          1.93"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.93",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "integrated intensity, Tmb, p-H2O 11,1-00,0",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "p-H2 O      JKa ,Kc =11,1 –00,0   53     1113.343     72(16)(4)         1.54            [–9; 21]       49(13)(4)          1.93"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "o-H2 O      JKa ,Kc =11,0 –10,1   27     556.936       35(4)(4)         0.61            [–6; 21]       36(4)(4)           1.41"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "36",
+       "tokens": [
+        "36"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.41",
+       "tokens": [
+        "1.41"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "98",
+       "tokens": [
+        "98"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.26",
+       "tokens": [
+        "4.26"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "49",
+       "tokens": [
+        "49"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.93",
+       "tokens": [
+        "1.93"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "OH",
+    "status": "detected",
+    "transitions": [
+     "2Pi1/2 J=3/2-1/2 (1834.747 GHz)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "362",
+      "error": "30",
+      "limit": "none",
+      "unit": "mK",
+      "method": "line peak (line maximum minus 1.5x rms), Tmb",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "OH 2 Π1/2 J=3/2–1/2              270      1834.747 208(34)(4)              4.45                [–10; 20]     362(30)(5)        14.0"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "14.0",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1",
+      "method": "integrated intensity, Tmb",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "OH 2 Π1/2 J=3/2–1/2              270      1834.747 208(34)(4)              4.45                [–10; 20]     362(30)(5)        14.0"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "OH 2 Π1/2 J=3/2–1/2              270      1834.747 208(34)(4)              4.45                [–10; 20]     362(30)(5)        14.0"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "362",
+       "tokens": [
+        "362"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14.0",
+       "tokens": [
+        "14.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "not_detected",
+    "transitions": [
+     "JK=10-00 (572.498 GHz)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Fig. A.4 caption",
+     "quote": "Fig. A.4. Same as Fig. A.1 for AFGL 2343. The ticks displayed for NH3 , 13 CO J=10−9, 12 CO J=16−15 and 13 CO J=16−15\nillustrate the expected position of these lines, despite their non-detection."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 5
+ }
+}

@@ -1,0 +1,965 @@
+{
+ "star": "alf-ori",
+ "parameters": [
+  {
+   "param": "spectral_type",
+   "value": "M2 Iab",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2012AJ....144...36O",
+   "evidence": {
+    "page": 1,
+    "location": "",
+    "quote": "The circumstellar envelope (CSE) of the M2 Iab supergiant Betelgeuse"
+   },
+   "note": "Introduction",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "M2Iab",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2014A&A...572A..17M",
+   "evidence": {
+    "page": 1,
+    "location": "",
+    "quote": "Betelgeuse (α Ori, HD 39801, HR 2061) is an M2Iab star"
+   },
+   "note": "Introduction",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "M1–M2 Ia-Iab",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 4,
+    "location": "",
+    "quote": "Betelgeuse (α Ori, M1–M2 Ia-Iab; Keenan & McNeil 1989)"
+   },
+   "note": "Adopted from Keenan & McNeil (1989)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "M1-2Ia-Ibe",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2011A&A...529A.163O",
+   "evidence": {
+    "page": 1,
+    "location": "",
+    "quote": "Betelgeuse (α Ori, M1-2Ia-Ibe)"
+   },
+   "note": "Introduction",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "3690 ± 54",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 3690,
+   "bibcode": "2011A&A...529A.163O",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "This latter angular diameter leads to an effective temperature of 3690 ± 54 K"
+   },
+   "note": "Measured in this paper from the AMBER limb-darkened diameter and bolometric flux (Perrin et al. 2004); also adopted by Montargès et al. (2014)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "3690",
+     "54"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "3641 ± 53",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 3641,
+   "bibcode": "2007A&A...474..599P",
+   "evidence": {
+    "page": 1,
+    "location": "",
+    "quote": "a photosphere of temperature 3641 ± 53 K"
+   },
+   "note": "From Perrin et al. (2004a) photosphere+MOLsphere model",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "3641",
+     "53"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "3650",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 3650,
+   "bibcode": "2011A&A...531A.117K",
+   "evidence": {
+    "page": 1,
+    "location": "Introduction",
+    "quote": "T eff = 3650 K, Levesque et al. 2005"
+   },
+   "note": "Adopted from Levesque et al. (2005)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "3650"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "3300",
+   "unit": "K",
+   "limit": "approx",
+   "numeric": 3300,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "an average Teff for Betelgeuse is ∼3300 K"
+   },
+   "note": "Average value from Harper et al. (2001)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "3300"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "1.27 × 10^5",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.104,
+   "bibcode": "2014A&A...572A..17M",
+   "evidence": {
+    "page": 3,
+    "location": "",
+    "quote": "L? = 1.27 ± 0, 60 × 105 L by considering an effective temperature of 3690 K"
+   },
+   "note": "Derived in this paper from LDD diameter, d = 197 pc (Harper et al. 2008) and Teff = 3690 K; uncertainty ±0.60e5 (printed \"0, 60\")",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "1.27",
+     "105"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "1.3 × 10^5",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.114,
+   "bibcode": "2011A&A...529A.163O",
+   "evidence": {
+    "page": 6,
+    "location": "",
+    "quote": "(1.3 × 105 L⊙ , Harper et al. 2008)"
+   },
+   "note": "Adopted from Harper et al. (2008)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "tokens": [
+     "1.3",
+     "105"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "0.9–1.5 × 10^5",
+   "unit": "L_sun",
+   "limit": "range",
+   "numeric": 5.079,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "luminosity is roughly 0.9–1.5×105 L⊙"
+   },
+   "note": "For d = 152–197 pc; numeric is log of range midpoint",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "0.9",
+     "1.5",
+     "105"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "4 × 10^5",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.602,
+   "bibcode": "2012A&A...545A..99T",
+   "evidence": {
+    "page": 4,
+    "location": "Table 2",
+    "quote": "Betelgeuse   05 55 10.3      +07 24 25.4         M2               150              4 105"
+   },
+   "note": "Table 2; from Mauron & Josselin (2011)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "4",
+     "105"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "197 ± 45",
+   "unit": "pc",
+   "limit": "none",
+   "numeric": 0.197,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 4,
+    "location": "",
+    "quote": "measurements suggest a distance of 197±45 pc"
+   },
+   "note": "Adopted from Harper et al. (2008); also adopted by Montargès et al. (2014)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "197",
+     "45"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "152 ± 20",
+   "unit": "pc",
+   "limit": "none",
+   "numeric": 0.152,
+   "bibcode": "2011A&A...531A.117K",
+   "evidence": {
+    "page": 8,
+    "location": "",
+    "quote": "152 ± 20 pc"
+   },
+   "note": "Revised Hipparcos parallax 6.55 ± 0.83 mas (van Leeuwen 2007)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "152",
+     "20"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "π = 4.51 ± 0.80",
+   "unit": "mas",
+   "limit": "none",
+   "numeric": 0.222,
+   "bibcode": "2018A&A...609A..67K",
+   "evidence": {
+    "page": 9,
+    "location": "",
+    "quote": "π = 4.51 ± 0.80 mas by Harper et al. 2017a"
+   },
+   "note": "Parallax from Harper et al. (2017a); numeric = 1/π",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "tokens": [
+     "4.51",
+     "0.80"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "150",
+   "unit": "pc",
+   "limit": "none",
+   "numeric": 0.15,
+   "bibcode": "2012A&A...545A..99T",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "Betelgeuse has a particularly small distance, 150 pc"
+   },
+   "note": "Adopted (Table 2)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "150"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "initial_mass",
+   "value": "15–20",
+   "unit": "M_sun",
+   "limit": "range",
+   "numeric": 17.5,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "initial mass of 15–20 M⊙"
+   },
+   "note": "Inferred from luminosity; numeric = midpoint",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "15",
+     "20"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "current_mass",
+   "value": "15 ± 5",
+   "unit": "M_sun",
+   "limit": "none",
+   "numeric": 15,
+   "bibcode": "2018A&A...609A..67K",
+   "evidence": {
+    "page": 9,
+    "location": "",
+    "quote": "Assuming a mass of mBet = 15 ± 5 M"
+   },
+   "note": "Assumed, based on literature estimates of ~10–20 Msun",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "tokens": [
+     "15",
+     "5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "current_mass",
+   "value": "18",
+   "unit": "M_sun",
+   "limit": "none",
+   "numeric": 18,
+   "bibcode": "2012AJ....144...36O",
+   "evidence": {
+    "page": 4,
+    "location": "",
+    "quote": "Adopting a mass of 18 M⊙"
+   },
+   "note": "Adopted from Harper et al. (2008)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "18"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "current_mass",
+   "value": "11.6",
+   "unit": "M_sun",
+   "limit": "none",
+   "numeric": 11.6,
+   "bibcode": "2014A&A...572A..17M",
+   "evidence": {
+    "page": 7,
+    "location": "Table 6",
+    "quote": "11.6 (Neilson et al. 2011)"
+   },
+   "note": "Table 6; from Neilson et al. (2011)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "11.6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "2–4 × 10^-6",
+   "unit": "M_sun yr-1",
+   "limit": "range",
+   "numeric": 3e-06,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "mass-loss rate of Ṁ ≃2–4×10−6"
+   },
+   "note": "Literature (Harper & Brown 2006; Harper et al. 2001; Glassgold & Huggins 1986); numeric = midpoint",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "2",
+     "4",
+     "10",
+     "6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "3 × 10^-6",
+   "unit": "M_sun yr-1",
+   "limit": "approx",
+   "numeric": 3e-06,
+   "bibcode": "2012AJ....144...36O",
+   "evidence": {
+    "page": 1,
+    "location": "",
+    "quote": "rate ∼ 3 × 10−6 M ⊙ yr−1"
+   },
+   "note": "Literature (Glassgold & Huggins 1986; Huggins et al. 1994; Harper et al. 2001)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "3",
+     "10",
+     "6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "1.2 × 10^-6",
+   "unit": "M_sun yr-1",
+   "limit": "approx",
+   "numeric": 1.2e-06,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 7,
+    "location": "",
+    "quote": "then get roughly 1.2×10−6 M⊙ yr−1"
+   },
+   "note": "Measured in this paper from extended 4.6 µm CO emission, uncertain by factor 2",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "1.2",
+     "10",
+     "6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "2 × 10^-7",
+   "unit": "M_sun yr-1",
+   "limit": "approx",
+   "numeric": 2e-07,
+   "bibcode": "2012A&A...545A..99T",
+   "evidence": {
+    "page": 4,
+    "location": "",
+    "quote": "a relatively low mass-loss rate of order 2×10−7 M⊙ yr−1"
+   },
+   "note": "From De Beck et al. (2010)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "2",
+     "10",
+     "7"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "15",
+   "unit": "km s-1",
+   "limit": "approx",
+   "numeric": 15,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "With vexp ≃15 km s−1"
+   },
+   "note": "Based on K I shells (Plez & Lambert 2002)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "15"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "9",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 9,
+   "bibcode": "2012AJ....144...36O",
+   "evidence": {
+    "page": 8,
+    "location": "",
+    "quote": "S1 flow with an expansion velocity of 9 km s−1"
+   },
+   "note": "S1 component (Bernat et al. 1979); CARMA CO(2-1) detects -9.0/+10.6 km/s",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "9"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "16",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 16,
+   "bibcode": "2012AJ....144...36O",
+   "evidence": {
+    "page": 8,
+    "location": "",
+    "quote": "S2 flow moving with a faster expansion velocity of 16 km s−1"
+   },
+   "note": "S2 component (Bernat et al. 1979)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "16"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "13.6",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 13.6,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 7,
+    "location": "",
+    "quote": "vexp = 13.6 km s−1 is the terminal expansion"
+   },
+   "note": "Terminal expansion velocity from Loup et al. (1993)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "13.6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "+20.7",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 20.7,
+   "bibcode": "2012AJ....144...36O",
+   "evidence": {
+    "page": 3,
+    "location": "",
+    "quote": "we adopt a heliocentric radial velocity of +20.7 km s−1"
+   },
+   "note": "Heliocentric (vlsr = 4.8 km/s); adopted from Harper et al. (2008)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "20.7"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "20.4 ± 0.1",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 20.4,
+   "bibcode": "2018A&A...609A..67K",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "corresponds to a heliocentric velocity of 3helio = 20.4 ± 0.1 km s−1"
+   },
+   "note": "Heliocentric; measured from ALMA SiO emission",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "20.4",
+     "0.1"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "+4.52 ± 0.09",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 4.52,
+   "bibcode": "2018A&A...609A..67K",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "3sys LSR = +4.52 ± 0.09 km s−1"
+   },
+   "note": "LSR frame; measured from ALMA 28SiO(v=2, J=8-7) line",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "4.52",
+     "0.09"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "+21(±1.5)",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 21,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 6,
+    "location": "",
+    "quote": "centroid is at a heliocentric velocity of +21(±1.5) km s−1"
+   },
+   "note": "Heliocentric; measured from CO 4.6 µm emission (VLSR = +5)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "tokens": [
+     "21",
+     "1.5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "radius",
+   "value": "42.49 ± 0.06",
+   "unit": "mas",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2011A&A...529A.163O",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "a power-law-type limb-darkened disk diameter of 42.49 ± 0.06 mas"
+   },
+   "note": "Angular diameter (limb-darkened), measured with AMBER K-band continuum",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "42.49",
+     "0.06"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "radius",
+   "value": "897 ± 211",
+   "unit": "R_sun",
+   "limit": "none",
+   "numeric": 897,
+   "bibcode": "2014A&A...572A..17M",
+   "evidence": {
+    "page": 3,
+    "location": "",
+    "quote": "R? = 897 ± 211 R"
+   },
+   "note": "Derived from LDD diameter and d = 197 pc (Harper et al. 2008)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "897",
+     "211"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "radius",
+   "value": "43.7",
+   "unit": "mas",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2009A&A...504..115K",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "the 43.7 mas photospheric angular diameter"
+   },
+   "note": "Angular diameter (limb-darkened, K band) from Perrin et al. (2004)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "43.7"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "radius",
+   "value": "1400 ± 250",
+   "unit": "R_sun",
+   "limit": "none",
+   "numeric": 1400,
+   "bibcode": "2018A&A...609A..67K",
+   "evidence": {
+    "page": 9,
+    "location": "",
+    "quote": "Rstar = 1400 ± 250 R"
+   },
+   "note": "From ALMA continuum radius 29.50 mas at 0.88 mm and parallax of Harper et al. (2017a)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "tokens": [
+     "1400",
+     "250"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "4.8",
+   "unit": "arcmin",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2011A&A...531A.117K",
+   "evidence": {
+    "page": 10,
+    "location": "",
+    "quote": "This bow shock is located at a radius of 4.80"
+   },
+   "note": "Bow shock radius (Ueta et al. 2008, AKARI); pdftotext renders 4.8′ as 4.80",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 10
+    },
+    "tokens": [
+     "4.8"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "∼55",
+   "unit": "arcsec",
+   "limit": "approx",
+   "numeric": null,
+   "bibcode": "2009AJ....137.3558S",
+   "evidence": {
+    "page": 5,
+    "location": "",
+    "quote": "multiple thin shells of emission out to radii ∼55′′"
+   },
+   "note": "K I shells (Plez & Lambert 2002)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "55"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "0.9",
+   "unit": "arcsec",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2011A&A...531A.117K",
+   "evidence": {
+    "page": 8,
+    "location": "",
+    "quote": "the shell (angular radius of 0.900 ) is located at ≈ 134 AU"
+   },
+   "note": "Inner radius of dust shell from VISIR imaging (0.9″, rendered 0.900)",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "0.9"
+    ],
+    "in_quote": true
+   }
+  }
+ ],
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5)",
+  "model": "claude-opus-5-5",
+  "finished": "2026-09-29T20:31:40+00:00"
+ }
+}

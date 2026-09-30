@@ -1,0 +1,18 @@
+# found 17
+2026A&A...709A..83K 0 | Spatial and spectral constraints on resolved mass loss of the massive post-red supergiant star IRAS 
+2018A&A...612A..48W 19 | Circumstellar ammonia in oxygen-rich evolved stars
+2018PhDT.........7W 5 | The Physics and Chemistry of Oxygen-Rich Circumstellar Envelopes as Traced by Simple Molecules
+2017ApJ...851...65D 3 | Dense Molecular Clumps in the Envelope of the Yellow Hypergiant IRC+10420
+2016A&A...592A..51Q 24 | A λ 3 mm and 1 mm line survey toward the yellow hypergiant IRC +10420. N-rich chemistry and IR flux 
+2015A&A...574A.139W 10 | Investigating the nature of the Fried Egg nebula. CO mm-line and optical spectroscopy of IRAS 17163-
+2014MNRAS.442.1319B 4 | Do cement nanoparticles exist in space?
+2014A&A...561A..15C 19 | IRAS 18357-0604 - an analogue of the galactic yellow hypergiant IRC +10420?
+2013A&A...560L...2Q 26 | Detection of circumstellar nitric oxide. Enhanced nitrogen abundance in IRC +10420
+2012A&A...545A..99T 18 | Herschel/HIFI observations of red supergiants and yellow hypergiants. I. Molecular inventory
+2010A&A...521L...7M 31 | Herschel/HIFI deepens the circumstellar NH<SUB>3</SUB> enigma
+2009ApJ...697..409D 17 | Probing the Mass-Loss History of the Yellow Hypergiant IRC+10420
+2008A&A...488..203Q 10 | The structure and chemistry of the massive shell around AFGL 2343: ^29SiO and HCN as tracers of high
+2007PASJ...59..973Y 10 | Near-Infrared Spectroscopic Monitoring Observations of Three Yellow Hypergiants and Time Variation o
+2007A&A...471..551Q 19 | The chemical composition of the circumstellar envelopes around yellow hypergiant stars
+2007A&A...465..457C 51 | Arcsecond-resolution <SUP>12</SUP>CO mapping of the yellow hypergiants IRC +10420 and AFGL 2343
+2007PhDT........28S 6 | Investigating the circumstellar environments of the cool hypergiants

@@ -1,0 +1,823 @@
+{
+ "star": "afgl-2343",
+ "parameters": [
+  {
+   "param": "spectral_type",
+   "value": "G5 Ia",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 13,
+    "location": "Sect. 3.2.5",
+    "quote": "HD 179821 is of spectral type G5 Ia ( Hrivnak et al. 1989)."
+   },
+   "note": "Adopted from Hrivnak et al. (1989).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 13
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "G5",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2012A&A...545A..99T",
+   "evidence": {
+    "page": 3,
+    "location": "Table 2",
+    "quote": "AFGL 2343 19 13 58.6         +00 07 31.9         G5              6000              6 105         4"
+   },
+   "note": "Adopted (refs. Hawkins et al. 1995; Reddy & Hrivnak 1999); YHG nature assumed.",
+   "audit": {
+    "quote": {
+     "verdict": "exact_moved",
+     "page": 4,
+     "claimed_page": 3
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "F3–5",
+   "unit": "",
+   "limit": "range",
+   "numeric": null,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 4, HD 179821",
+    "quote": "past decades ranging from F3–5 [81,114,115], over G5 [116] to K4 [117]."
+   },
+   "note": "Literature compilation: classifications range F3-5 (refs 81,114,115), G5 (116), K4 (117); luminosity class I from log g ~0.5.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 15
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "K4",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 4, HD 179821",
+    "quote": "past decades ranging from F3–5 [81,114,115], over G5 [116] to K4 [117]."
+   },
+   "note": "Literature value quoted (ref. 117); classification controversial.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 15
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "6750",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 6750,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 21,
+    "location": "Table 6, ID 23",
+    "quote": "23....................    HD 179821              6750        600000       5600         37             10        8.4E+17        7200        4.8E03"
+   },
+   "note": "Compiled from literature (Table 6 refs 21, 36, 37, 38).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 21
+    },
+    "tokens": [
+     "6750"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "log Teff = 3.83",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 6761,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 5,
+    "location": "Table 1",
+    "quote": "HD 179821               7.5        4.7       3.83          5.30          [75,81]      5.3 ± 0.3     [81,82]"
+   },
+   "note": "Literature value (refs 75,81); hot-state temperature.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "3.83"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "6800 ± 100",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 6800,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 4, HD 179821",
+    "quote": "record a more or less stable temperature of Teff = 6800 ± 100 K between 1994 and 2008"
+   },
+   "note": "From long-term spectroscopic monitoring by ref. [120], 1994-2008.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 15
+    },
+    "tokens": [
+     "6800",
+     "100"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "5900",
+   "unit": "K",
+   "limit": "approx",
+   "numeric": 5900,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 4, HD 179821",
+    "quote": "Since then, it decreased and reached a value of about 5900 K in 2017 [120]."
+   },
+   "note": "Cooling reported by ref. [120] in 2017; possible new red-loop excursion.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 15
+    },
+    "tokens": [
+     "5900"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "6600",
+   "unit": "K",
+   "limit": "approx",
+   "numeric": 6600,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 4, HD 179821",
+    "quote": "Instead, the intensity and specific line ratios in the K-band spectrum are more in line with an effective temperature of about 6600 K."
+   },
+   "note": "Measured in this paper from 2021 K-band atomic lines; CO bands would require ~5400 K, interpreted as cooler circumstellar gas.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 15
+    },
+    "tokens": [
+     "6600"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "600000",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.778,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 21,
+    "location": "Table 6, ID 23",
+    "quote": "23....................    HD 179821              6750        600000       5600         37             10        8.4E+17        7200        4.8E03"
+   },
+   "note": "Compiled from literature for D = 5.6 kpc (hypergiant).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 21
+    },
+    "tokens": [
+     "600000"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "6e5",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.778,
+   "bibcode": "2012A&A...545A..99T",
+   "evidence": {
+    "page": 3,
+    "location": "Table 2",
+    "quote": "AFGL 2343 19 13 58.6         +00 07 31.9         G5              6000              6 105         4"
+   },
+   "note": "Adopted from Hawkins et al. (1995), Reddy & Hrivnak (1999), for d = 6 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact_moved",
+     "page": 4,
+     "claimed_page": 3
+    },
+    "tokens": [
+     "6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "5.30",
+   "unit": "log L/L_sun",
+   "limit": "none",
+   "numeric": 5.3,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 5,
+    "location": "Table 1",
+    "quote": "HD 179821               7.5        4.7       3.83          5.30          [75,81]      5.3 ± 0.3     [81,82]"
+   },
+   "note": "Literature value (refs 75,81).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "5.30"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "5.6",
+   "unit": "kpc",
+   "limit": "approx",
+   "numeric": 5.6,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "Hipparcos parallax measurements, the distance to AFGL 2343\nis ∼ 5.6 kpc"
+   },
+   "note": "Hipparcos parallax (poor quality); adopted assuming YHG nature.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "5.6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "1",
+   "unit": "kpc",
+   "limit": "approx",
+   "numeric": 1.0,
+   "bibcode": "2008A&A...488..203Q",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "propose it to be a young planetary nebula at a distance of about\n1 kpc."
+   },
+   "note": "Post-AGB/young PN interpretation of Josselin & Lèbre (2001), cited.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "1"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "6",
+   "unit": "kpc",
+   "limit": "none",
+   "numeric": 6.0,
+   "bibcode": "2008A&A...488..203Q",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "Consistently, here we adopt a distance of 6 kpc."
+   },
+   "note": "Adopted (YHG hypothesis; Hawkins et al. 1995, Jura et al. 2001; agrees with kinematic distance).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "5.3 ± 0.3",
+   "unit": "kpc",
+   "limit": "none",
+   "numeric": 5.3,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 5,
+    "location": "Table 1",
+    "quote": "HD 179821               7.5        4.7       3.83          5.30          [75,81]      5.3 ± 0.3     [81,82]"
+   },
+   "note": "From refs [81,82] (incl. Gaia EDR3 parallax 0.1893 ± 0.0206 mas); paper notes literature range ~1.5-6 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "tokens": [
+     "5.3",
+     "0.3"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "1.5–6",
+   "unit": "kpc",
+   "limit": "range",
+   "numeric": 3.75,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 4, HD 179821",
+    "quote": "Distance estimates range from about 1.5 kpc to about 6 kpc, which would\nclassify the star as either a post-asymptotic giant branch star or a YHG."
+   },
+   "note": "Range of literature estimates; lower end implies post-AGB, upper end YHG (Gaia EDR3 favours upper).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 15
+    },
+    "tokens": [
+     "1.5",
+     "6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "3e-3",
+   "unit": "M_sun yr-1",
+   "limit": "approx",
+   "numeric": 0.003,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 10,
+    "location": "Sect. 5.1",
+    "quote": "it increased to an extremely high value (∼ 3\n10−3 M yr−1 ) that was kept constant for ∼ 1000 yr."
+   },
+   "note": "Peak rate from CO LVG modelling (shell 2), d = 5.6 kpc; ~1200-2300 yr ago.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 10
+    },
+    "tokens": [
+     "3"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "4e-5",
+   "unit": "M_sun yr-1",
+   "limit": "approx",
+   "numeric": 4e-05,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 10,
+    "location": "Sect. 5.1",
+    "quote": "strongly decreased and remained constant (∼ 4 10−5 M yr−1 )"
+   },
+   "note": "Rate during the last ~1200 yr (innermost shell), CO modelling.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 10
+    },
+    "tokens": [
+     "4"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "2.1e-3",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.0021,
+   "bibcode": "2008A&A...488..203Q",
+   "evidence": {
+    "page": 7,
+    "location": "Table 1, shell 2",
+    "quote": "2∗        1.4×1017    2.7×1017     2.1×10−3"
+   },
+   "note": "Revised peak rate from CO, 29SiO and HCN modelling at d = 6 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "2.1"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "4.8e-3",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.0048,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 21,
+    "location": "Table 6, ID 23",
+    "quote": "23....................    HD 179821              6750        600000       5600         37             10        8.4E+17        7200        4.8E03"
+   },
+   "note": "Compiled/derived for D = 5.6 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 21
+    },
+    "tokens": [
+     "4.8"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "37",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 37,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 4,
+    "location": "Table 5",
+    "quote": "HD 179821 ..............................           +98.5         37             10                 1.6"
+   },
+   "note": "Measured from BIMA CO J=1-0 (HWZP).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "37"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "35",
+   "unit": "km s-1",
+   "limit": "approx",
+   "numeric": 35,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The envelopes expand isotropically at ∼ 35 km s−1"
+   },
+   "note": "Measured from PdBI 12CO maps and modelling.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "35"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "−43 ± 1",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 43,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 4, HD 179821",
+    "quote": "CO absorption\nbands display a blue-shift of about −43 ± 1 km s−1 with respect to all other photospheric\natomic lines"
+   },
+   "note": "Blue-shift of 2021 K-band CO absorption, interpreted as a new outflow; not the cold CO shell (~35 km/s).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 15
+    },
+    "tokens": [
+     "43",
+     "1"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_mass",
+   "value": "4",
+   "unit": "M_sun",
+   "limit": "approx",
+   "numeric": 4.0,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 11,
+    "location": "Sect. 5.2",
+    "quote": "these YHGs are ∼ 4 M for AFGL 2343"
+   },
+   "note": "Total envelope mass from 12CO modelling, d = 5.6 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 11
+    },
+    "tokens": [
+     "4"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_mass",
+   "value": "4.3",
+   "unit": "M_sun",
+   "limit": "none",
+   "numeric": 4.3,
+   "bibcode": "2008A&A...488..203Q",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 4",
+    "quote": "whole CO-rich envelope of M=4.3 M⊙ ."
+   },
+   "note": "Total CO-rich envelope mass, revised model at d = 6 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "4.3"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "5e17",
+   "unit": "cm",
+   "limit": "none",
+   "numeric": 5e+17,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 8,
+    "location": "Table 1, shell 4",
+    "quote": "2.6 1017   5 1017        3 10−4"
+   },
+   "note": "Outer radius of CO envelope (model), d = 5.6 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "5.4e17",
+   "unit": "cm",
+   "limit": "none",
+   "numeric": 5.4e+17,
+   "bibcode": "2008A&A...488..203Q",
+   "evidence": {
+    "page": 7,
+    "location": "Table 1, shell 4",
+    "quote": "4∗        2.8×1017    5.4×1017     2.7×10−4"
+   },
+   "note": "Outer radius of CO envelope, revised model at d = 6 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "5.4"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "10",
+   "unit": "arcsec",
+   "limit": "none",
+   "numeric": 10,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 4,
+    "location": "Table 5",
+    "quote": "HD 179821 ..............................           +98.5         37             10                 1.6"
+   },
+   "note": "CO radius from BIMA maps; inner (detached) radius 1.6 arcsec.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "10"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "+98.5",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 98.5,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 4,
+    "location": "Table 5",
+    "quote": "HD 179821 ..............................           +98.5         37             10                 1.6"
+   },
+   "note": "LSR, from BIMA CO data.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "98.5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "98",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 98,
+   "bibcode": "2007A&A...471..551Q",
+   "evidence": {
+    "page": 3,
+    "location": "Table 1",
+    "quote": "AFGL 2343      19 13 58.6     00 07 32         98       5.6H"
+   },
+   "note": "LSR velocity; distance 5.6 kpc (Hipparcos).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "98"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "∼100",
+   "unit": "km s-1",
+   "limit": "approx",
+   "numeric": 100,
+   "bibcode": "2012A&A...545A..99T",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 3.4",
+    "quote": "the LSR velocity of AFGL 2343 is positive and high in absolute\nvalue, ∼100 km s−1"
+   },
+   "note": "LSR.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "100"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "84–88",
+   "unit": "km s-1",
+   "limit": "range",
+   "numeric": 86,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 4, HD 179821",
+    "quote": "large heliocentric systemic\nvelocity of 84–88 km s−1 [81,112,113]."
+   },
+   "note": "Heliocentric (not LSR), literature refs 81,112,113; supports kinematic distance ~6 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 15
+    },
+    "tokens": [
+     "84",
+     "88"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "binarity",
+   "value": "No cool companion (excluded as origin of blue-shifted CO)",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2023Galax..11...76K",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 4, HD 179821",
+    "quote": "We exclude a cool binary component as an explanation"
+   },
+   "note": "Argued from absence of other blue-shifted absorption lines in the 2021 K-band spectrum.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 15
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  }
+ ],
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5)",
+  "model": "claude-opus-5-5",
+  "finished": "2026-09-29T19:59:56+00:00"
+ }
+}

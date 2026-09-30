@@ -1,0 +1,711 @@
+{
+ "bibcode": "2008A&A...488..203Q",
+ "star": "afgl-2343",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "3b43f0678d0f99057ec213307c107b5614035fa63ca7f05f50895742eefefea6",
+  "source_layout_sha256": "058fa7ceddddcd41f2954358c77439e5c4900182f03f4debf0633b2036acf54e",
+  "finished": "2026-09-29T19:43:11+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2008A&A...488..203Q",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "PdBI maps of 29SiO J=2-1, HCN J=1-0 and SO JK=22-11 in AFGL 2343 with LVG modelling that adds a thin high-excitation shell; also re-models CO maps (CC07) and QL07 single-dish profiles to give new abundances (Table 2) for 12CO, 13CO, C18O, HCN, HNC, SiO and 29SiO. SO was not modelled (low S/N).",
+  "records": [
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1",
+     "J=5-4"
+    ],
+    "region": "thin high-excitation (HE) shell, 1.93e17-2.0e17 cm, inside the dense CO shell",
+    "facility": "IRAM Plateau de Bure interferometer (J=2-1 maps); IRAM 30m profiles from QL07 (J=5-4)",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.2e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; HE shell only",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "SiO      2.2 10−8"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "31",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; HE shell temperature at r=1e17 cm (T17)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "HE shell   1.93×1017    2.0×1017     1.6×10−2         31       0.5   3.0 10−4   3.2 10−8    2.2 10−8   CO,HCN,29SiO"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.6e-2",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; HE shell mass-loss rate (equivalent)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "HE shell   1.93×1017    2.0×1017     1.6×10−2         31       0.5   3.0 10−4   3.2 10−8    2.2 10−8   CO,HCN,29SiO"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.8",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; mass of the 29SiO-emitting HE shell",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4.2",
+       "quote": "SiO emitting shell (the new HE shell), which has a mass of\n0.8 M"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 1 caption",
+     "quote": "Fig. 1. PdBI maps of the 29 SiO J = 2–1 emission in AFGL 2343."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2.2e-8",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "31",
+       "tokens": [
+        "31"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.6e-2",
+       "tokens": [
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.8",
+       "tokens": [
+        "0.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "J=1-0",
+     "J=3-2"
+    ],
+    "region": "dense CO shell (shell 2, 1.4e17-2.7e17 cm) + HE shell",
+    "facility": "IRAM Plateau de Bure interferometer (J=1-0 maps); IRAM 30m profiles from QL07 (J=3-2)",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.2e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "HCN         3.2 10−8"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3.4",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; mass of the HCN-emitting shell (including HE shell)",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4.2",
+       "quote": "The mass of the shell\nresponsible for the emission of HCN is 3.4 M"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 2 caption",
+     "quote": "Fig. 2. PdBI maps of the HCN J = 1–0 emission in AFGL 2343."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3.2e-8",
+       "tokens": [
+        "3.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.4",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "JK=22-11"
+    ],
+    "region": "similar region to the CO shell (dominant emission peaks only)",
+    "facility": "IRAM Plateau de Bure interferometer",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "In the case of SO JK = 22 − 11 the signal-to-noise ratio is\nlow, leading to maps where only the dominant emission peaks\nare detected (see Fig. 3)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "whole envelope (shells 1-4 + HE shell, 1.1e15-5.4e17 cm)",
+    "facility": "IRAM Plateau de Bure interferometer + 30m (maps from CC07, re-modelled)",
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; temperature at r=1e17 cm (T17), shell 1",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "1        1.1×1015    1.4×1017     4.3×10−5         40"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4.3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; mass-loss rate, shell 1",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "1        1.1×1015    1.4×1017     4.3×10−5         40"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "13.4",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; temperature at r=1e17 cm (T17), shell 2",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "2∗        1.4×1017    2.7×1017     2.1×10−3       13.4"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.1e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; mass-loss rate, shell 2",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "2∗        1.4×1017    2.7×1017     2.1×10−3       13.4"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "22.5",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; temperature at r=1e17 cm (T17), shell 3",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "3        2.7×1017    2.8×1017     9.6×10−4       22.5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "9.6e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; mass-loss rate, shell 3",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "3        2.7×1017    2.8×1017     9.6×10−4       22.5"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "43",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; temperature at r=1e17 cm (T17), shell 4",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "4∗        2.8×1017    5.4×1017     2.7×10−4         43"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.7e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun yr-1",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; mass-loss rate, shell 4",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "4∗        2.8×1017    5.4×1017     2.7×10−4         43"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4.3",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun",
+      "method": "LVG model fit to PdBI maps (CO, 29SiO, HCN) and QL07 single-dish profiles; total mass of the CO-rich envelope (D=6 kpc)",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4.2",
+       "quote": "From this new modeling, we obtain a total mass for the\nwhole CO-rich envelope of M=4.3 M"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.0e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted (same as CC07)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "CO       3.0 10−4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 9 caption",
+     "quote": "Fig. 9. Left: Azimuth-averaged brightness distribution (in dashed lines) compared with model results (solid lines) for AFGL 2343,\nat VLSR = 95 km s−1 . 12 CO J = 1–0 data are plotted in grey, J = 2–1 data in black. Right: Mass-loss pattern found for AFGL 2343."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.3e-5",
+       "tokens": [
+        "4.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "13.4",
+       "tokens": [
+        "13.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.1e-3",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "22.5",
+       "tokens": [
+        "22.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.6e-4",
+       "tokens": [
+        "9.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "43",
+       "tokens": [
+        "43"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.7e-4",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.3",
+       "tokens": [
+        "4.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.0e-4",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "whole envelope (shells 1-4 + HE shell)",
+    "facility": "IRAM 30m (line profiles from QL07, re-modelled)",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.0e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LVG model fit to QL07 IRAM 30m line profiles with the new envelope structure",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "CO       4.0 10−5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Table 2",
+     "quote": "CO       4.0 10−5"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "4.0e-5",
+       "tokens": [
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "C18O",
+    "status": "detected",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "whole envelope (shells 1-4 + HE shell)",
+    "facility": "IRAM 30m (line profiles from QL07, re-modelled)",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.8e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LVG model fit to QL07 IRAM 30m line profiles with the new envelope structure",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "C18 O       3.8 10−8"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Table 2",
+     "quote": "C18 O       3.8 10−8"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "3.8e-8",
+       "tokens": [
+        "3.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HNC",
+    "status": "detected",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "shell 2 + HE shell",
+    "facility": "IRAM 30m (line profiles from QL07, re-modelled)",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LVG model fit to QL07 IRAM 30m line profiles with the new envelope structure",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "HNC         3.5 10−9"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Table 2",
+     "quote": "HNC         3.5 10−9"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "3.5e-9",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=5-4"
+    ],
+    "region": "HE shell",
+    "facility": "IRAM 30m (line profiles from QL07, re-modelled)",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LVG model fit to QL07 IRAM 30m line profiles with the new envelope structure",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "SiO         4.0 10−7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Table 2",
+     "quote": "SiO         4.0 10−7"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "4.0e-7",
+       "tokens": [
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 8
+ }
+}

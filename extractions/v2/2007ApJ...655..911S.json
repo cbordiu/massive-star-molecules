@@ -1,0 +1,34 @@
+{
+ "bibcode": "2007ApJ...655..911S",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "32dff33f89144652784a47652be619bb0c5561b6b57976dc5b9a2bdb3b2b3fd5",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "d0f33df7f6bc41fc784a4dc30ab142e5ca3bab3e907533eede885329d2276a49",
+  "source_layout_sha256": "077839544424e5eba2c2cb98620678ef7a4c4d9f46ec2c1f2f4b887b8853e847",
+  "started": "2026-09-29T18:06:15+00:00",
+  "finished": "2026-09-29T18:09:51+00:00",
+  "conversation_id": "41df2faa-5d67-4477-a18d-11a02555cf67",
+  "usage": {
+   "input_tokens": 49667,
+   "output_tokens": 5147,
+   "thinking_tokens": 4673,
+   "cache_read_tokens": 158913,
+   "total_tokens": 54814
+  },
+  "status": "SUCCESS",
+  "attempts": 2,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2007ApJ...655..911S\",\"has_circumstellar_molecules\":false,\"paper_notes\":\"This paper presents theoretical CLOUDY models of the Homunculus Nebula based on H2 and [Fe II] observations previously published in Paper I (Smith 2006). It does not present new observations, detections, or upper limits of molecules.\",\"records\":[],\"toolAction\":\"Finishing task\",\"toolSummary\":\"Submit extracted data\"}\n",
+ "extraction": {
+  "bibcode": "2007ApJ...655..911S",
+  "has_circumstellar_molecules": false,
+  "paper_notes": "This paper presents theoretical CLOUDY models of the Homunculus Nebula based on H2 and [Fe II] observations previously published in Paper I (Smith 2006). It does not present new observations, detections, or upper limits of molecules.",
+  "records": [],
+  "toolAction": "Finishing task",
+  "toolSummary": "Submit extracted data"
+ },
+ "audit_summary": {}
+}

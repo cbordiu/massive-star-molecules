@@ -1,0 +1,560 @@
+{
+ "bibcode": "2020ApJ...904..110D",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "3373eb5ce954b02cb9568f0381b6ddf4e2869044dc5c1737d395c8fce41e4012",
+  "source_layout_sha256": "5aa77742a2a82b2b3e91d7121bc3841b6dfe7a70c6be0ae492a1cbd67d9bef7e",
+  "finished": "2026-09-29T20:34:24+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2020ApJ...904..110D",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Multi-star paper (R Dor, IK Tau with ALMA; VY CMa with the SMA). For VY CMa only AlO was analysed: ground-state and vibrationally excited (v=1, v=2) N=8→7 and N=9→8 lines identified in the SMA survey, with Gaussian-fit line parameters (Table 1). The v=2 N=8→7 line is only 'possibly' detected; v=3 not observed (predicted below noise). All TiO v>0 and radiative-transfer results refer to R Dor/IK Tau and were not extracted.",
+  "records": [
+   {
+    "species": "AlO",
+    "status": "detected",
+    "transitions": [
+     "X2Σ v=0 N=8→7",
+     "v=0 N=9→8"
+    ],
+    "region": "inner envelope, within the ~1\" SMA beam centred on the continuum peak",
+    "facility": "SMA 279-355 GHz survey (reanalysed)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "32.4",
+      "error": "1.6",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "Gaussian fit, central pixel (~1\" beam)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=0 N=8→7)",
+       "quote": "8→7       0             306,197.319     306,172.3 ± 0.8           580               53.8 ± 2.0        24.5 ± 0.8       0.91        32.4 ± 1.6"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "53.8",
+      "error": "2.0",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of Gaussian fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=0 N=8→7)",
+       "quote": "8→7       0             306,197.319     306,172.3 ± 0.8           580               53.8 ± 2.0        24.5 ± 0.8       0.91        32.4 ± 1.6"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "24.5",
+      "error": "0.8",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity from rest vs measured frequency",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=0 N=8→7)",
+       "quote": "8→7       0             306,197.319     306,172.3 ± 0.8           580               53.8 ± 2.0        24.5 ± 0.8       0.91        32.4 ± 1.6"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "50.8",
+      "error": "1.0",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "Gaussian fit, central pixel (~1\" beam)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=0 N=9→8)",
+       "quote": "9→8       0             344,451.721     344,423.4 ± 0.3          1040               45.8 ± 0.7        24.6 ± 0.3       0.88        50.8 ± 1.0"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "45.8",
+      "error": "0.7",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of Gaussian fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=0 N=9→8)",
+       "quote": "9→8       0             344,451.721     344,423.4 ± 0.3          1040               45.8 ± 0.7        24.6 ± 0.3       0.88        50.8 ± 1.0"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "24.6",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity from rest vs measured frequency",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=0 N=9→8)",
+       "quote": "9→8       0             344,451.721     344,423.4 ± 0.3          1040               45.8 ± 0.7        24.6 ± 0.3       0.88        50.8 ± 1.0"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "Two successive rotational transitions of AlO in the\nground vibrational state (N = 8 → 7 at 306 GHz, and\nN = 9 → 8 at 344 GHz) were covered in the SMA\nsurvey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "32.4",
+       "tokens": [
+        "32.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "53.8",
+       "tokens": [
+        "53.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "24.5",
+       "tokens": [
+        "24.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50.8",
+       "tokens": [
+        "50.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "45.8",
+       "tokens": [
+        "45.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "24.6",
+       "tokens": [
+        "24.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "AlO",
+    "status": "detected",
+    "transitions": [
+     "X2Σ v=1 N=8→7",
+     "v=1 N=9→8"
+    ],
+    "region": "inner envelope, within the ~1\" SMA beam centred on the continuum peak",
+    "facility": "SMA 279-355 GHz survey (reanalysed)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "8.9",
+      "error": "0.9",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "Gaussian fit, central pixel (~1\" beam)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=1 N=8→7)",
+       "quote": "1             303,412.064     303,390.0 ± 0.6           477               17.5 ± 1.5        21.8 ± 0.6       0.91         8.9 ± 0.9"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "17.5",
+      "error": "1.5",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of Gaussian fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=1 N=8→7)",
+       "quote": "1             303,412.064     303,390.0 ± 0.6           477               17.5 ± 1.5        21.8 ± 0.6       0.91         8.9 ± 0.9"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "21.8",
+      "error": "0.6",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity from rest vs measured frequency",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=1 N=8→7)",
+       "quote": "1             303,412.064     303,390.0 ± 0.6           477               17.5 ± 1.5        21.8 ± 0.6       0.91         8.9 ± 0.9"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "12.5",
+      "error": "1.1",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "Gaussian fit, central pixel (~1\" beam)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=1 N=9→8)",
+       "quote": "1             341,318.153     341,294.6 ± 0.6           661               12.6 ± 1.1        20.7 ± 0.5       0.82        12.5 ± 1.1"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "12.6",
+      "error": "1.1",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of Gaussian fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=1 N=9→8)",
+       "quote": "1             341,318.153     341,294.6 ± 0.6           661               12.6 ± 1.1        20.7 ± 0.5       0.82        12.5 ± 1.1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "20.7",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity from rest vs measured frequency",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=1 N=9→8)",
+       "quote": "1             341,318.153     341,294.6 ± 0.6           661               12.6 ± 1.1        20.7 ± 0.5       0.82        12.5 ± 1.1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "21.5",
+      "error": "3.3",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "mean LSR velocity of the four rotational transitions in excited vibrational levels (v=1 and v=2)",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.1",
+       "quote": "The mean central LSR velocity υLSR = 21.5 ± 3.3 km s−1 for the four\nrotational transitions in the excited vibrational levels"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "and two transitions in the v = 1 and 2 levels of AlO\nwere identified towards VY CMa"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "8.9",
+       "tokens": [
+        "8.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "17.5",
+       "tokens": [
+        "17.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "21.8",
+       "tokens": [
+        "21.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "12.5",
+       "tokens": [
+        "12.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "12.6",
+       "tokens": [
+        "12.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20.7",
+       "tokens": [
+        "20.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "21.5",
+       "tokens": [
+        "21.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "AlO",
+    "status": "detected",
+    "transitions": [
+     "X2Σ v=2 N=9→8",
+     "v=2 N=8→7 (possible)"
+    ],
+    "region": "inner envelope, within the ~1\" SMA beam centred on the continuum peak",
+    "facility": "SMA 279-355 GHz survey (reanalysed)",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "7.7",
+      "error": "1.6",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "Gaussian fit, central pixel (~1\" beam)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=2 N=8→7)",
+       "quote": "2             300,611.392     300,591.0 ± 3.0c          340               41.0 ± 7.2        20.3 ± 3.0       0.92         7.7 ± 1.6"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "41.0",
+      "error": "7.2",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of Gaussian fit (synthetic hyperfine profile for v=2)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=2 N=8→7)",
+       "quote": "2             300,611.392     300,591.0 ± 3.0c          340               41.0 ± 7.2        20.3 ± 3.0       0.92         7.7 ± 1.6"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "20.3",
+      "error": "3.0",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity from rest vs measured frequency",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=2 N=8→7)",
+       "quote": "2             300,611.392     300,591.0 ± 3.0c          340               41.0 ± 7.2        20.3 ± 3.0       0.92         7.7 ± 1.6"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "6.2",
+      "error": "0.7",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "Gaussian fit, central pixel (~1\" beam)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=2 N=9→8)",
+       "quote": "2             338,167.232     338,141.0 ± 1.0c          242               24.2 ± 2.1        23.3 ± 0.9       0.81         6.2 ± 0.7"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "24.2",
+      "error": "2.1",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of Gaussian fit (synthetic hyperfine profile for v=2)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=2 N=9→8)",
+       "quote": "2             338,167.232     338,141.0 ± 1.0c          242               24.2 ± 2.1        23.3 ± 0.9       0.81         6.2 ± 0.7"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "23.3",
+      "error": "0.9",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity from rest vs measured frequency",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1 (v=2 N=9→8)",
+       "quote": "2             338,167.232     338,141.0 ± 1.0c          242               24.2 ± 2.1        23.3 ± 0.9       0.81         6.2 ± 0.7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "the v = 1 and possibly the v = 2 level in\nthe N = 8 → 7 transition, and v = 1 and v = 2 levels in the N = 9 → 8 transition"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "7.7",
+       "tokens": [
+        "7.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "41.0",
+       "tokens": [
+        "41.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20.3",
+       "tokens": [
+        "20.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.2",
+       "tokens": [
+        "6.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "24.2",
+       "tokens": [
+        "24.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "23.3",
+       "tokens": [
+        "23.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 3
+ }
+}

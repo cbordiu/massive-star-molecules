@@ -1,0 +1,23 @@
+{
+ "bibcode": "2011ApJ...739L..11U",
+ "star": "g79-29",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "991d1884d2d295cdbe9e61d026a13149047d378e05904ae7021931360388c27e",
+  "source_layout_sha256": "4fa7c10729d5eaa4c2491f0533b7a10bf8e28121defcecbfa2c246baaa1062b9",
+  "finished": "2026-09-29T19:41:34+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2011ApJ...739L..11U",
+  "has_circumstellar_molecules": false,
+  "paper_notes": "EVLA 6 cm / 1.4 GHz radio continuum and reprocessed Spitzer 8/24/70 µm imaging of the G79.29+0.46 nebula (ionized gas vs dust morphology, mass-loss rate, shell ejection timescales). No molecular lines are observed; CO is only cited from Rizzo et al. (2008) and Jiménez-Esteban et al. (2010), so no records are extracted.",
+  "records": []
+ },
+ "audit_summary": {}
+}

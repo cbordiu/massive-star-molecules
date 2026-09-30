@@ -1,0 +1,225 @@
+{
+ "bibcode": "2017ApJ...842...79M",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "b8e9ddc8581f394ab9777578b0d46e4802ab9e33f8e543cd2dd4d874912eab5e",
+  "schema_sha256": "65cf1c18637516da94d146d9d1c171e465ef80d208869ce2980856b9ca0006cc",
+  "source_sha256": "8f7dce4a14e491aacb707f5160f127d16711c8c3176c5362760821880aa4164f",
+  "started": "2026-09-29T17:56:08+00:00",
+  "finished": "2026-09-29T17:59:40+00:00",
+  "conversation_id": "e1419520-8551-4cbe-ae9e-c0b6560a6818",
+  "usage": {
+   "input_tokens": 124975,
+   "output_tokens": 14664,
+   "thinking_tokens": 11162,
+   "cache_read_tokens": 1034547,
+   "total_tokens": 139639
+  },
+  "status": "ERROR"
+ },
+ "raw_response": "{\"bibcode\":\"2017ApJ...842...79M\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports Herschel HIFI detections of 12CO and 13CO in the Homunculus Nebula around eta Carinae. It derives CO column densities, abundances, and isotopic ratios using CASSIS. Other molecular non-detections (e.g. C+, neutral C) are atomic/atomic ions or interstellar.\",\"records\":[{\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"                                                                                     12 CO 5 − 4      83.0      576.27    37.1       0.75    11.0 ± 2.0\\n                                                                                     13 CO 5 − 4      79.3      550.93    38.6       0.75     4.1 ± 1.1\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"2.0\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"11.0\"},{\"error\":\"2.8\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"18.0\"},{\"error\":\"3.9\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"25.6\"},{\"error\":\"1.8\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"32.4\"},{\"error\":\"7.2\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"37.4\"}],\"region\":\"Homunculus\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\"]},{\"evidence\":{\"location\":\"Table 5\",\"page\":19,\"quote\":\"           θs (arcsec)             1.0              3.0\\n           N(12 CO) (1017 cm−2 )   65               1.3 − 3.2                absorbed by circumstellar dust and reradiated in the infrared.\\n           [12 CO/H2 ]b (10−5 )    21.7             0.43-1.1\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"range\",\"method\":\"LTE / CASSIS\",\"unit\":\"cm-2\",\"value\":\"1.3e17 - 3.2e17\"},{\"error\":\"\",\"kind\":\"abundance\",\"limit\":\"range\",\"method\":\"LTE / CASSIS\",\"unit\":\"\",\"value\":\"4.3e-6 - 1.1e-5\"},{\"error\":\"\",\"kind\":\"excitation_temperature\",\"limit\":\"range\",\"method\":\"LTE / CASSIS\",\"unit\":\"K\",\"value\":\"145 - 165\"}],\"region\":\"Homunculus\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\"]},{\"evidence\":{\"location\":\"Table 4\",\"page\":17,\"quote\":\"                                                                                     12 CO 5 − 4      83.0      576.27    37.1       0.75    11.0 ± 2.0\\n                                                                                     13 CO 5 − 4      79.3      550.93    38.6       0.75     4.1 ± 1.1\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"1.1\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"4.1\"},{\"error\":\"1.2\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"6.8\"},{\"error\":\"2.4\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"12.3\"},{\"error\":\"4.5\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"14.3\"}],\"region\":\"Homunculus\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=8-7\",\"J=9-8\"]},{\"evidence\":{\"location\":\"Sect. 4\",\"page\":18,\"quote\":\"     3. Similarly, our results for N(13 CO) = (5.0 − 13.0) × 1016                  (E. Caux, private communication). The code also appropri-\\n        cm−2 yield 12 C/13 C = 3.0. This value far below that of\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"range\",\"method\":\"LTE / CASSIS\",\"unit\":\"cm-2\",\"value\":\"5.0e16 - 1.3e17\"},{\"error\":\"\",\"kind\":\"isotopic_ratio\",\"limit\":\"none\",\"method\":\"LTE / CASSIS\",\"unit\":\"\",\"value\":\"3.0\"}],\"region\":\"Homunculus\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=8-7\",\"J=9-8\"]}],\"toolAction\":\"Finishing extraction\",\"toolSummary\":\"Finish and return extracted records\"}\n",
+ "extraction": {
+  "bibcode": "2017ApJ...842...79M",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports Herschel HIFI detections of 12CO and 13CO in the Homunculus Nebula around eta Carinae. It derives CO column densities, abundances, and isotopic ratios using CASSIS. Other molecular non-detections (e.g. C+, neutral C) are atomic/atomic ions or interstellar.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Table 4",
+     "page": 17,
+     "quote": "                                                                                     12 CO 5 − 4      83.0      576.27    37.1       0.75    11.0 ± 2.0\n                                                                                     13 CO 5 − 4      79.3      550.93    38.6       0.75     4.1 ± 1.1"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "2.0",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "11.0"
+     },
+     {
+      "error": "2.8",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "18.0"
+     },
+     {
+      "error": "3.9",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "25.6"
+     },
+     {
+      "error": "1.8",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "32.4"
+     },
+     {
+      "error": "7.2",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "37.4"
+     }
+    ],
+    "region": "Homunculus",
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8"
+    ]
+   },
+   {
+    "evidence": {
+     "location": "Table 5",
+     "page": 19,
+     "quote": "           θs (arcsec)             1.0              3.0\n           N(12 CO) (1017 cm−2 )   65               1.3 − 3.2                absorbed by circumstellar dust and reradiated in the infrared.\n           [12 CO/H2 ]b (10−5 )    21.7             0.43-1.1"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "range",
+      "method": "LTE / CASSIS",
+      "unit": "cm-2",
+      "value": "1.3e17 - 3.2e17"
+     },
+     {
+      "error": "",
+      "kind": "abundance",
+      "limit": "range",
+      "method": "LTE / CASSIS",
+      "unit": "",
+      "value": "4.3e-6 - 1.1e-5"
+     },
+     {
+      "error": "",
+      "kind": "excitation_temperature",
+      "limit": "range",
+      "method": "LTE / CASSIS",
+      "unit": "K",
+      "value": "145 - 165"
+     }
+    ],
+    "region": "Homunculus",
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8"
+    ]
+   },
+   {
+    "evidence": {
+     "location": "Table 4",
+     "page": 17,
+     "quote": "                                                                                     12 CO 5 − 4      83.0      576.27    37.1       0.75    11.0 ± 2.0\n                                                                                     13 CO 5 − 4      79.3      550.93    38.6       0.75     4.1 ± 1.1"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "1.1",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "4.1"
+     },
+     {
+      "error": "1.2",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "6.8"
+     },
+     {
+      "error": "2.4",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "12.3"
+     },
+     {
+      "error": "4.5",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "14.3"
+     }
+    ],
+    "region": "Homunculus",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=8-7",
+     "J=9-8"
+    ]
+   },
+   {
+    "evidence": {
+     "location": "Sect. 4",
+     "page": 18,
+     "quote": "     3. Similarly, our results for N(13 CO) = (5.0 − 13.0) × 1016                  (E. Caux, private communication). The code also appropri-\n        cm−2 yield 12 C/13 C = 3.0. This value far below that of"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "range",
+      "method": "LTE / CASSIS",
+      "unit": "cm-2",
+      "value": "5.0e16 - 1.3e17"
+     },
+     {
+      "error": "",
+      "kind": "isotopic_ratio",
+      "limit": "none",
+      "method": "LTE / CASSIS",
+      "unit": "",
+      "value": "3.0"
+     }
+    ],
+    "region": "Homunculus",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=8-7",
+     "J=9-8"
+    ]
+   }
+  ],
+  "toolAction": "Finishing extraction",
+  "toolSummary": "Finish and return extracted records"
+ }
+}

@@ -1,0 +1,311 @@
+"""Merge corpus metadata, audited extractions and star metadata into site/data/atlas.js.
+
+The site is fully static: it loads `atlas.js` (which sets `window.ATLAS`) so it
+also works when opened straight from disk.
+"""
+
+import datetime as dt
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+EXTRACTIONS = ROOT / "extractions"
+OUT = ROOT / "site" / "data" / "atlas.js"
+
+STARS = json.loads((ROOT / "pipeline" / "stars.json").read_text())
+
+# Common names for the species most likely to appear; anything else falls back
+# to its formula.
+NAMES = {
+    "CO": "carbon monoxide", "CN": "cyano radical", "HCN": "hydrogen cyanide",
+    "HNC": "hydrogen isocyanide", "HCO+": "formyl cation", "N2H+": "diazenylium",
+    "NH3": "ammonia", "NH": "imidogen", "NH2": "amidogen", "H2": "molecular hydrogen", "OH": "hydroxyl",
+    "CH": "methylidyne", "CH+": "methylidyne cation", "H2O": "water", "CH3OH": "methanol",
+    "SiO": "silicon monoxide", "SiS": "silicon monosulfide", "SiN": "silicon nitride",
+    "SO": "sulfur monoxide", "SO2": "sulfur dioxide", "CS": "carbon monosulfide",
+    "H2S": "hydrogen sulfide", "OCS": "carbonyl sulfide", "NO": "nitric oxide",
+    "N2O": "nitrous oxide", "HC3N": "cyanoacetylene", "H2CO": "formaldehyde",
+    "C2H": "ethynyl", "NS": "nitrogen sulfide", "HCO": "formyl radical", "CO+": "carbon monoxide cation",
+    "OH+": "hydroxyl cation", "H2O+": "oxidaniumyl", "H3O+": "hydronium", "NH+": "imidogen cation",
+    "SH+": "sulfanylium", "HF": "hydrogen fluoride", "HCl": "hydrogen chloride",
+    "PN": "phosphorus nitride", "PO": "phosphorus monoxide", "TiO": "titanium monoxide", "TiO2": "titanium dioxide",
+    "AlO": "aluminium monoxide", "AlOH": "aluminium hydroxide", "AlCl": "aluminium monochloride", "AlF": "aluminium monofluoride",
+    "NaCl": "sodium chloride", "KCl": "potassium chloride", "SH": "mercapto radical", "SiC2": "silicon dicarbide",
+    "FeO": "iron monoxide", "MgO": "magnesium monoxide", "CaO": "calcium monoxide", "VO": "vanadium monoxide", "ScO": "scandium monoxide", "HNCO": "isocyanic acid", "c-C3H2": "cyclopropenylidene",
+    "CH3CN": "methyl cyanide", "SiC2": "silicon dicarbide", "H2CS": "thioformaldehyde",
+}
+
+_SUB = str.maketrans("₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻", "01234567890123456789+-")
+
+
+def canonical(raw: str) -> tuple[str, str, str]:
+    """Return (key, parent, variant) for a species string as written in a paper.
+
+    key     - isotopologue-level identifier, e.g. '13CO', 'C18O', 'H2O'
+    parent  - main species, e.g. 'CO', 'H2O'
+    variant - spin/vibrational qualifier kept for display, e.g. 'ortho', 'v=1'
+    """
+    s = raw.translate(_SUB).strip()
+    variant = ""
+    m = re.search(r"\((ortho|para|o|p)\)|\b(ortho|para)[- ]", s, re.I)
+    if m:
+        variant = {"o": "ortho", "p": "para"}.get((m.group(1) or m.group(2)).lower(), (m.group(1) or m.group(2)).lower())
+        s = s.replace(m.group(0), "")
+    if re.match(r"^[op]-", s):
+        variant = "ortho" if s[0] == "o" else "para"
+        s = s[2:]
+    vm = re.search(r"\(?\s*v\s*=\s*\d+\s*\)?", s)
+    if vm:
+        variant = (variant + " " if variant else "") + vm.group(0).strip("() ").replace(" ", "")
+        s = s.replace(vm.group(0), "")
+    s = re.sub(r"[\^{}\s$_]", "", s)
+    s = re.sub(r"\(.*?\)", "", s)
+    s = re.sub(r"[^A-Za-z0-9+\-]", "", s)  # keys are used in URLs and HTML
+    toks = tokenize(s)
+    main = [t for t in toks if not (t[0] == "iso" and MAIN_ISOTOPE.get(t[2]) == t[1])]
+    key = "".join(t[1] for t in main)
+    parent = "".join(t[1] for t in main if t[0] != "iso")
+    return key, parent or key, variant
+
+
+# Mass numbers per element, used to tell isotope labels from atom counts:
+# in 'HN13C' 13 precedes C and is a carbon mass number, so it is an isotope;
+# in 'HC3N' 3 is not a nitrogen mass number, so it is a count; in 'H218O' the
+# run '218' splits into a count (2) and an isotope (18O).
+MASSES = {"H": set(), "D": set(), "C": {"12", "13", "14"}, "N": {"14", "15"}, "O": {"16", "17", "18"},
+          "Si": {"28", "29", "30"}, "S": {"32", "33", "34", "36"}, "P": {"31"}, "Cl": {"35", "37"},
+          "Fe": {"54", "56"}, "Ti": {"46", "47", "48", "49", "50"}, "Al": {"26", "27"}, "Mg": {"24", "25", "26"},
+          "Na": {"23"}, "K": {"39", "40", "41"}}
+MAIN_ISOTOPE = {"C": "12", "N": "14", "O": "16", "Si": "28", "S": "32", "Ti": "48", "Cl": "35", "K": "39", "Na": "23", "Al": "27"}
+
+
+def tokenize(s: str) -> list[tuple]:
+    """Split a formula into ('prefix'|'el'|'count'|'charge', text) and ('iso', mass, element)."""
+    out: list[tuple] = []
+    m = re.match(r"^([a-z]{1,2}-)", s)  # structural prefix such as c- or l-
+    if m:
+        out.append(("prefix", m.group(1)))
+        s = s[m.end():]
+    parts = re.findall(r"\d+|[A-Z][a-z]?|[+-]", s)
+    for n, part in enumerate(parts):
+        nxt = parts[n + 1] if n + 1 < len(parts) else ""
+        if part.isdigit():
+            masses = MASSES.get(nxt, set())
+            if part in masses:
+                out.append(("iso", part, nxt))
+            elif len(part) > 2 and part[-2:] in masses:
+                out.append(("count", part[:-2]))
+                out.append(("iso", part[-2:], nxt))
+            else:
+                out.append(("count", part))
+        elif part in "+-":
+            out.append(("charge", part))
+        else:
+            out.append(("el", part))
+    return out
+
+
+# Monoisotopic masses (u), NIST/AME. Main isotope used when none is labelled.
+ISOTOPE_MASS = {
+    ("H", None): 1.007825, ("D", None): 2.014102,
+    ("C", None): 12.0, ("C", "13"): 13.003355, ("C", "14"): 14.003242,
+    ("N", None): 14.003074, ("N", "15"): 15.000109,
+    ("O", None): 15.994915, ("O", "17"): 16.999132, ("O", "18"): 17.999160,
+    ("Si", None): 27.976927, ("Si", "29"): 28.976495, ("Si", "30"): 29.973770,
+    ("S", None): 31.972071, ("S", "33"): 32.971459, ("S", "34"): 33.967867, ("S", "36"): 35.967081,
+    ("P", None): 30.973762, ("Cl", None): 34.968853, ("Cl", "37"): 36.965903,
+    ("Fe", None): 55.934936, ("Ti", None): 47.947941, ("Al", None): 26.981538, ("Mg", None): 23.985042,
+    ("Ti", "46"): 45.952628, ("Ti", "47"): 46.951759, ("Ti", "49"): 48.947866, ("Ti", "50"): 49.944787,
+    ("Na", None): 22.989769, ("K", None): 38.963706, ("K", "41"): 40.961825,
+    ("Ca", None): 39.962591, ("V", None): 50.943957, ("Sc", None): 44.955908, ("F", None): 18.998403,
+}
+ELECTRON_MASS = 0.000549
+
+
+def metadata(key: str) -> dict:
+    """Exact, formula-derived properties of a species (no external data)."""
+    toks = tokenize(key)
+    atoms: list[tuple[str, str | None]] = []
+    pending_iso = None
+    charge = 0
+    for n, t in enumerate(toks):
+        if t[0] == "iso":
+            pending_iso = t[1]
+        elif t[0] == "el":
+            atoms.append((t[1], pending_iso))
+            pending_iso = None
+        elif t[0] == "count":
+            atoms.extend([atoms[-1]] * (int(t[1]) - 1))
+        elif t[0] == "charge":
+            charge += 1 if t[1] == "+" else -1
+    try:
+        mass = sum(ISOTOPE_MASS[(el, iso if iso != MAIN_ISOTOPE.get(el) else None)] for el, iso in atoms) - charge * ELECTRON_MASS
+    except KeyError:
+        mass = None
+    n = len(atoms)
+    shape = {1: "atom", 2: "diatomic", 3: "triatomic", 4: "tetratomic", 5: "pentatomic"}.get(n, f"{n}-atomic")
+    elements = []
+    for el, _ in atoms:
+        if el not in elements:
+            elements.append(el)
+    return {
+        "mass": round(mass, 4) if mass else None,
+        "n_atoms": n,
+        "shape": shape,
+        "elements": elements,
+        "isotopes": [f"{iso}{el}" for el, iso in atoms if iso],
+        "charge": charge,
+        "cyclic": key.startswith("c-"),
+    }
+
+
+def family(parent: str) -> str:
+    elements = set(re.findall(r"[A-Z][a-z]?", parent))
+    if elements & {"Na", "K", "Al", "Ti", "Fe", "Mg", "Ca", "V", "Sc", "Cr"}:
+        return "Metal-bearing"
+    if "P" in elements:
+        return "P-bearing"
+    if "Si" in elements:
+        return "Si-bearing"
+    if "S" in elements:
+        return "S-bearing"
+    if "N" in elements:
+        return "N-bearing"
+    if "C" in elements:
+        return "C-bearing"
+    return "O/H-bearing"
+
+
+def formula_html(key: str) -> str:
+    html = []
+    for t in tokenize(key):
+        if t[0] == "iso":
+            html.append(f"<sup>{t[1]}</sup>")
+        elif t[0] == "count":
+            html.append(f"<sub>{t[1]}</sub>")
+        elif t[0] == "charge":
+            html.append(f"<sup>{t[1]}</sup>")
+        elif t[0] == "prefix":
+            html.append(f"<i>{t[1]}</i>")
+        else:
+            html.append(t[1])
+    return "".join(html)
+
+
+C_UM_GHZ = 299792.458  # c in µm·GHz: nu[GHz] = C_UM_GHZ / lambda[µm]
+_TO_GHZ = {"thz": lambda v: v * 1e3, "ghz": lambda v: v, "mhz": lambda v: v / 1e3,
+           "µm": lambda v: C_UM_GHZ / v, "um": lambda v: C_UM_GHZ / v, "μm": lambda v: C_UM_GHZ / v,
+           "micron": lambda v: C_UM_GHZ / v, "mm": lambda v: C_UM_GHZ / (v * 1e3)}
+_NUM = r"\d+(?:\.\d+)?"
+
+
+def coverage_ghz(text: str) -> list[list[float]]:
+    """Frequency ranges in GHz from a coverage string as written, e.g.
+    '211.4–215.2 and 226.8–230.6 GHz', '217.00..218.87 GHz', '2.29–2.45 µm',
+    '345.8 GHz'. A number
+    without its own unit takes the next unit in the string ('211–215 and
+    227–231 GHz'). Unparsable text gives [] and the search is left out of the
+    band comparison."""
+    out, pending = [], []
+    for m in re.finditer(rf"({_NUM})\s*(?:\.\.|[-–—−]|to)\s*({_NUM})|({_NUM})|(thz|ghz|mhz|µm|μm|um|microns?|mm)\b", text or "", re.I):
+        if m.group(4):
+            conv = _TO_GHZ[m.group(4).lower().rstrip("s")]
+            for lo, hi in pending:
+                a, b = sorted((conv(lo), conv(hi)))
+                out.append([round(a, 3), round(b, 3)])
+            pending = []
+        elif m.group(1):
+            pending.append((float(m.group(1)), float(m.group(2))))
+        else:
+            pending.append((float(m.group(3)), float(m.group(3))))
+    return out
+
+
+def author_label(p: dict) -> str:
+    last = p["first_author"].split(",")[0]
+    if p["n_authors"] == 1:
+        return f"{last} {p['year']}"
+    if p["n_authors"] == 2:
+        return f"{last} & {(p.get('second_author') or 'co.').split(',')[0]} {p['year']}"
+    return f"{last} et al. {p['year']}"
+
+
+def main() -> None:
+    papers = json.loads((ROOT / "corpus" / "papers.json").read_text())
+    query = (ROOT / "corpus" / "ads_query.txt").read_text().strip()
+    species: dict[str, dict] = {}
+    records = []
+    for p in papers:
+        p["label"] = author_label(p)
+        p["pdf_url"] = f"https://arxiv.org/pdf/{p['arxiv']}" if p["arxiv"] else None
+        p["fulltext"] = (ROOT / "corpus" / "text" / f"{p['bibcode']}.txt").exists()
+        p.setdefault("stars", ["eta-car"])
+        p["by_star"] = {}
+        for star in p["stars"]:
+            # multi-star papers are extracted once per star; the original eta Car runs use <bibcode>.json
+            path = EXTRACTIONS / f"{p['bibcode']}__{star}.json"
+            if not path.exists() and star == "eta-car":
+                path = EXTRACTIONS / f"{p['bibcode']}.json"
+            if not p["fulltext"]:
+                p["by_star"][star] = {"status": "no_fulltext"}
+                continue
+            data = json.loads(path.read_text()) if path.exists() else None
+            if not data or not data.get("ok", True) or not data.get("extraction"):
+                p["by_star"][star] = {"status": "pending"}
+                continue
+            ext, prov = data["extraction"], data["provenance"]
+            # the searches behind the records; absent from extractions made before 2026-09-30
+            observations = [{**o, "ghz": coverage_ghz(o.get("spectral_coverage", ""))} for o in ext.get("observations", [])]
+            p["by_star"][star] = {
+                "status": "done",
+                "observations": observations,
+                "has_coverage": "observations" in ext,
+                "n_records": len(ext.get("records", [])),
+                "notes": ext.get("paper_notes", ""),
+                "audit_summary": data.get("audit_summary", {}),
+                "provenance": {k: prov.get(k) for k in ("extractor", "model", "prompt_sha256", "prompt_template_sha256", "schema_sha256", "source_sha256", "finished", "conversation_id")},
+            }
+            for i, rec in enumerate(ext.get("records", [])):
+                key, parent, variant = canonical(rec["species"])
+                species.setdefault(key, {
+                    "key": key, "parent": parent, "html": formula_html(key),
+                    "name": NAMES.get(parent, ""), "family": family(parent),
+                    "isotopologue": key != parent,
+                    **metadata(key),
+                })
+                records.append({
+                    "id": f"{p['bibcode']}#{star}#{i + 1}",
+                    "star": star, "bibcode": p["bibcode"], "year": p["year"],
+                    "species": key, "species_raw": rec["species"], "variant": variant,
+                    **{k: rec[k] for k in ("status", "transitions", "region", "facility", "quantities", "first_detection_claim", "evidence")},
+                    "observations": [j for j in rec.get("observations", []) if 0 <= j < len(observations)],
+                    "audit": rec.get("audit"), "model": prov["model"], "extractor": prov.get("extractor", ""),
+                })
+        # paper-level roll-up used by the Papers view
+        states = [v["status"] for v in p["by_star"].values()]
+        p["extraction_status"] = ("no_fulltext" if "no_fulltext" in states else
+                                  "done" if all(s == "done" for s in states) else
+                                  "pending" if all(s == "pending" for s in states) else "partial")
+        p["n_records"] = sum(v.get("n_records", 0) for v in p["by_star"].values())
+    for s in STARS:
+        f = ROOT / "star_params" / f"{s['id']}.json"
+        if f.exists():
+            s["params"] = json.loads(f.read_text())["parameters"]
+    atlas = {
+        "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "corpus_query": query,
+        "stars": STARS,
+        "species": dict(sorted(species.items())),
+        "papers": papers,
+        "records": records,
+    }
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, indent=1) + ";\n")
+    print(f"{len(records)} records, {len(species)} species, {len(papers)} papers -> {OUT.relative_to(ROOT)}")
+    for k, v in sorted(species.items()):
+        print(f"  {k:10s} parent={v['parent']:8s} {v['family']:12s} {v['html']}")
+
+
+if __name__ == "__main__":
+    main()

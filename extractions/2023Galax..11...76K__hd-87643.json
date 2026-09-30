@@ -1,0 +1,23 @@
+{
+ "bibcode": "2023Galax..11...76K",
+ "star": "hd-87643",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "8e32991f554fdab9db08b4644461a9f0d931086cbf7a22fe6f2e1adc01bf3e6e",
+  "source_layout_sha256": "727f290e741994bfe68a66b63b940fc81997408bd06046b07f6ead8cf5a7bae9",
+  "finished": "2026-09-29T19:39:27+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2023Galax..11...76K",
+  "has_circumstellar_molecules": false,
+  "paper_notes": "The paper presents new K-band CO band-head spectra (Gemini Phoenix/GNIRS) of the LMC B[e]SGs LHA 120-S 12 and LHA 120-S 134 and four Galactic yellow hypergiants ([FMR2006] 15, 6 Cas, V509 Cas, HD 179821). HD 87643 is not observed, analysed or even mentioned in the text or tables, so no records are extracted for it.",
+  "records": []
+ },
+ "audit_summary": {}
+}

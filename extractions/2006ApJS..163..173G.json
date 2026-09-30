@@ -1,0 +1,223 @@
+{
+ "bibcode": "2006ApJS..163..173G",
+ "ok": true,
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode, stream-json stdin",
+  "model": "gemini-3.1-pro-high",
+  "input_mode": "full text inline, no files, tool use rejected",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "prompt_sha256": "4cd380a1c18f10c2366222005a24965fb7a68b5c5f2df6423600bf39ddff8259",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "sources": {
+   "reading_order": {
+    "chars": 56020,
+    "sha256": "02b538958a84f02d1be4ebd1e36017d3cf48d368b7a7a34a94fe158b08e93eb0"
+   },
+   "layout": {
+    "chars": 82186,
+    "sha256": "d4f100ac80b3f0f9fe89527f1f687c67ee4b1fd9a16c120033ad205606b6586c"
+   }
+  },
+  "source_sha256": "02b538958a84f02d1be4ebd1e36017d3cf48d368b7a7a34a94fe158b08e93eb0",
+  "started": "2026-09-29T19:08:49+00:00",
+  "finished": "2026-09-29T19:12:29+00:00",
+  "conversation_id": "ef1c1c4a-8552-4ffa-ad51-dac512c9e280",
+  "usage": {
+   "input_tokens": 42991,
+   "output_tokens": 9905,
+   "thinking_tokens": 9089,
+   "cache_read_tokens": 8165,
+   "total_tokens": 52896
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-29T19:11:08+00:00",
+    "seconds": 139.2,
+    "ok": false,
+    "reason": "model took tool steps: {'checkpoint': 1}",
+    "conversation_id": "c34d1451-11c0-42b5-87f1-695699042cab",
+    "usage": {
+     "input_tokens": 102962,
+     "output_tokens": 14269,
+     "thinking_tokens": 13557,
+     "cache_read_tokens": 16902,
+     "total_tokens": 117231
+    },
+    "events": {
+     "user_input": 2,
+     "agent_response": 55,
+     "checkpoint": 1,
+     "finish": 1
+    }
+   },
+   {
+    "at": "2026-09-29T19:12:29+00:00",
+    "seconds": 61.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "ef1c1c4a-8552-4ffa-ad51-dac512c9e280",
+    "usage": {
+     "input_tokens": 42991,
+     "output_tokens": 9905,
+     "thinking_tokens": 9089,
+     "cache_read_tokens": 8165,
+     "total_tokens": 52896
+    },
+    "events": {
+     "user_input": 1,
+     "agent_response": 1,
+     "finish": 1
+    }
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJS..163..173G\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports detections and column densities for H2, as well as detections of OH and CH, in the 513 km/s Homunculus shell, and explicitly notes the absence of H2 in intermediate-velocity components.\",\"records\":[{\"evidence\":{\"location\":\"Sect. 3.2.1\",\"page\":8,\"quote\":\"However, H2 absorption lines, which almost\\\\ndisappeared during the 2003.5 minimum but strengthened by\\\\n2004 March 6, are from H2 Lyman bands from high vibrational\\\\nand rotational states.\"},\"facility\":\"HST STIS\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3.2.2\",\"page\":9,\"quote\":\"This is especially true for the\\\\n513 km s1 component where likely NH2  1020 cm2 but\\\\ncolumn densities of 1016 cm2 are detected only during the\\\\nbroad maximum due to the photoexcited vibrational states.\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"cm-2\",\"value\":\"1e20\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3.2.2\",\"page\":9,\"quote\":\"This is especially true for the\\\\n513 km s1 component where likely NH2  1020 cm2 but\\\\ncolumn densities of 1016 cm2 are detected only during the\\\\nbroad maximum due to the photoexcited vibrational states.\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"cm-2\",\"value\":\"1e16\"}],\"region\":\"513 km s-1 component\",\"species\":\"H2\",\"status\":\"detected\",\"transitions\":[\"Lyman bands\"]},{\"evidence\":{\"location\":\"Sect. 3.2.2\",\"page\":9,\"quote\":\"No\\\\nH2 is present in the intermediate-velocity components because\\\\nsufficient X- and/or UV radiation is present to destroy the mol-\\\\necule.\"},\"facility\":\"HST STIS\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"intermediate-velocity components\",\"species\":\"H2\",\"status\":\"not_detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Table 2\",\"page\":6,\"quote\":\"Na i,c Mg i, Mg ii, Si i, Sc ii,c Ti ii, V ii,\\\\nCr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH\"},\"facility\":\"HST STIS\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"513 km s-1 component\",\"species\":\"OH\",\"status\":\"detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Table 2\",\"page\":6,\"quote\":\"Na i,c Mg i, Mg ii, Si i, Sc ii,c Ti ii, V ii,\\\\nCr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH\"},\"facility\":\"HST STIS\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"513 km s-1 component\",\"species\":\"CH\",\"status\":\"detected\",\"transitions\":[]}],\"toolAction\":\"Extracting Circumstellar Data\",\"toolSummary\":\"Extract Data\"}\n",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006ApJS..163..173G",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports detections and column densities for H2, as well as detections of OH and CH, in the 513 km/s Homunculus shell, and explicitly notes the absence of H2 in intermediate-velocity components.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Sect. 3.2.1",
+     "page": 8,
+     "quote": "However, H2 absorption lines, which almost\\ndisappeared during the 2003.5 minimum but strengthened by\\n2004 March 6, are from H2 Lyman bands from high vibrational\\nand rotational states."
+    },
+    "facility": "HST STIS",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3.2.2",
+       "page": 9,
+       "quote": "This is especially true for the\\n513 km s1 component where likely NH2  1020 cm2 but\\ncolumn densities of 1016 cm2 are detected only during the\\nbroad maximum due to the photoexcited vibrational states."
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "",
+      "unit": "cm-2",
+      "value": "1e20"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3.2.2",
+       "page": 9,
+       "quote": "This is especially true for the\\n513 km s1 component where likely NH2  1020 cm2 but\\ncolumn densities of 1016 cm2 are detected only during the\\nbroad maximum due to the photoexcited vibrational states."
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "",
+      "unit": "cm-2",
+      "value": "1e16"
+     }
+    ],
+    "region": "513 km s-1 component",
+    "species": "H2",
+    "status": "detected",
+    "transitions": [
+     "Lyman bands"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "1e20",
+       "tokens": [
+        "1020"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e16",
+       "tokens": [
+        "1016"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.2.2",
+     "page": 9,
+     "quote": "No\\nH2 is present in the intermediate-velocity components because\\nsufficient X- and/or UV radiation is present to destroy the mol-\\necule."
+    },
+    "facility": "HST STIS",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "intermediate-velocity components",
+    "species": "H2",
+    "status": "not_detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 2",
+     "page": 6,
+     "quote": "Na i,c Mg i, Mg ii, Si i, Sc ii,c Ti ii, V ii,\\nCr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+    },
+    "facility": "HST STIS",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "513 km s-1 component",
+    "species": "OH",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 2",
+     "page": 6,
+     "quote": "Na i,c Mg i, Mg ii, Si i, Sc ii,c Ti ii, V ii,\\nCr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+    },
+    "facility": "HST STIS",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "513 km s-1 component",
+    "species": "CH",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 4
+ }
+}

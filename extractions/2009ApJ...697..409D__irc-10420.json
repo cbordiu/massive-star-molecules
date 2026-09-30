@@ -1,0 +1,267 @@
+{
+ "bibcode": "2009ApJ...697..409D",
+ "star": "irc-10420",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "d6dd1cf4d1292d20d4e47cfbf88f5551e9a8d72c67d0a1acd808d95ba548143d",
+  "source_layout_sha256": "6446aad3ac2cc04456ba8aee079e9d32a7e94c727c5cda69cce20017d2b8675d",
+  "finished": "2026-09-29T19:39:00+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2009ApJ...697..409D",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "SMA imaging of IRC+10420 in 12CO J=2-1, 13CO J=2-1 and SO 6_5-5_4, plus a thermal-balance/radiative-transfer model of the two molecular shells fitted to SMA, PdBI and single-dish CO and 13CO data, giving CO and 13CO abundances, mass-loss rates, gas temperature and 12C/13C = 6.",
+  "records": [
+   {
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "two shells: shell I (radius ~1\"-2\") and shell II (3\"-6\"), elongated at PA~70°",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "thermal balance + radiative transfer model (Dinh-V-Trung & Nguyen-Q-Rieu 2000) fitted to single-dish and interferometric CO data",
+      "evidence": {
+       "page": 12,
+       "location": "Table 3",
+       "quote": "CO/H2                                    10−4             10−4"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "9e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M⊙ yr−1 (mass-loss rate, shell I)",
+      "method": "CO thermal balance + radiative transfer model",
+      "evidence": {
+       "page": 12,
+       "location": "Table 3",
+       "quote": "Mass loss rate Ṁ                           9 10−4 M⊙ yr−1   7 10−4 M⊙ yr−1"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M⊙ yr−1 (mass-loss rate, shell II)",
+      "method": "CO thermal balance + radiative transfer model",
+      "evidence": {
+       "page": 12,
+       "location": "Table 3",
+       "quote": "Mass loss rate Ṁ                           9 10−4 M⊙ yr−1   7 10−4 M⊙ yr−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "38",
+      "error": "",
+      "limit": "none",
+      "unit": "km s−1 (expansion velocity)",
+      "method": "model",
+      "evidence": {
+       "page": 12,
+       "location": "Table 3",
+       "quote": "Expansion velocity Vexp                     38 kms−1         38 kms−1"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K (at outermost radius)",
+      "method": "thermal balance model",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.2",
+       "quote": "Even at the outermost radius of the envelope, the gas temperature is still around 50 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Abstract",
+     "quote": "In the higher resolution 12 CO J=2–1 map, we find that the envelope has two\ncomponents: (1) an inner shell (shell I) located between radius of about 1”-2”;"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9e-4",
+       "tokens": [
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7e-4",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "38",
+       "tokens": [
+        "38"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "envelope elongated at PA~70°, more compact than 12CO",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.5e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "radiative transfer model fitted to IRAM 30m 13CO J=1-0 and J=2-1 lines",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.2",
+       "quote": "we derive a relative\nabundance for 13 CO/H2 of 1.5 10−5 , or an isotopic ratio 12 C/13 C ∼ 6."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "6",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "radiative transfer model of 12CO and 13CO lines",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.2",
+       "quote": "we derive a relative\nabundance for 13 CO/H2 of 1.5 10−5 , or an isotopic ratio 12 C/13 C ∼ 6."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "The emission in the 13 CO J=2–1\nline appears fainter and more compact then seen in the main isotope 12 CO J=2–1 line."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1.5e-5",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "JK=65-54"
+    ],
+    "region": "elongated to the South-West; compact and shifted North-East at redshifted velocities 84-102 km s−1",
+    "facility": "SMA",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "In addition, the SO 65 −54 emission in velocity channels centered around the systemic\nvelocity is clearly elongated to the South-West."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 3
+ }
+}

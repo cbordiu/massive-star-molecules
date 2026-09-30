@@ -1,0 +1,249 @@
+{
+ "bibcode": "2010A&A...521L...7M",
+ "star": "irc-10420",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "40ecf2c4dd9187a5611e9a200a3b058759af0735902429ef4bcb2668b162e692",
+  "source_layout_sha256": "06074cb5513a9bcff6dc7578a966e4b15c6f83e2ac1adefa50394da1f2d9a634",
+  "finished": "2026-09-29T19:38:26+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2010A&A...521L...7M",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Herschel/HIFI observations of the ortho-NH3 JK=1_0-0_0 and ortho-H2O 1_10-1_01 ground-state lines toward four O-rich stars including IRC+10420, with RATRAN modeling of NH3 constrained by VLA (1,1) and (2,2) inversion-line data. Records cover IRC+10420 only.",
+  "records": [
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "JK = 10 − 00 (ortho)"
+    ],
+    "region": "inner envelope (submm line); NH3 distribution outer radius 1.5e17 cm",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2e-7-5e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "RATRAN Monte Carlo non-LTE radiative transfer; lower value from cm lines, higher from submm line",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "IRC+10420     19 26 48.1    +11 21 17 5 {7}      8 × 10−4 {7}    38 {7}    [39,112]      3..1     2 × 10−3 1.5 × 1017 2.0 (2–5) 10−7"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.5e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm (outer radius of NH3 distribution)",
+      "method": "RATRAN modeling",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "IRC+10420     19 26 48.1    +11 21 17 5 {7}      8 × 10−4 {7}    38 {7}    [39,112]      3..1     2 × 10−3 1.5 × 1017 2.0 (2–5) 10−7"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "39-112",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (FWZP LSR velocity range)",
+      "method": "observed",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "IRC+10420     19 26 48.1    +11 21 17 5 {7}      8 × 10−4 {7}    38 {7}    [39,112]"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.42",
+      "error": "",
+      "limit": "none",
+      "unit": "NH3/H2O integrated line intensity ratio",
+      "method": "observed",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1",
+       "quote": "NH3 /H2 O line ratios are ≈ 0.50, 0.30, 0.28, and 0.42 for IK Tau,\nVY CMa, OH 26.5+0.6, and IRC+10420, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We find remarkably strong NH3 emission in all of our objects with the NH3 line intensities rivaling those of the ground state H2 O line."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "2e-7-5e-7",
+       "tokens": [
+        "2",
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e17",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "39-112",
+       "tokens": [
+        "39",
+        "112"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.42",
+       "tokens": [
+        "0.42"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(J, K) = (1, 1) (para)",
+     "(J, K) = (2, 2) (para)"
+    ],
+    "region": "NH3-emitting region of extent ≈4″",
+    "facility": "VLA",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "4",
+      "error": "",
+      "limit": "none",
+      "unit": "arcsec (extent of NH3 emitting region)",
+      "method": "VLA imaging",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "The VLA data yield an extent of ≈ 4′′ for the NH3 emitting\nregion around IRC+10420"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Appendix A",
+     "quote": "Fig. A.1 shows, for IK Tau and IRC+10420, the HIFI spectra of\nthe JK = 10 − 00 ortho-NH3 line and the spectra of the (J, K) =\n(1, 1) and (2, 2) para-NH3 lines produced from our VLA data\ntogether with our best fit model predictions."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "JKa,Kc = 11,0 − 10,1 (ortho)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "42.8-116.4",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (FWZP LSR velocity range)",
+      "method": "observed",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "[42.8,116.4]"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "simultaneously with the ortho-H2 O JKa ,Kc = 11,0 − 10,1 transition, toward VY CMa, OH 26.5+0.6, IRC+10420, and IK Tau."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "42.8-116.4",
+       "tokens": [
+        "42.8",
+        "116.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 3
+ }
+}

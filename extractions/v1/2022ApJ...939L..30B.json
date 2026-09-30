@@ -1,0 +1,541 @@
+{
+ "bibcode": "2022ApJ...939L..30B",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "aace4e8fde09748fc6799c4dff1ceb8ba8a1539815f67175b140478437e7bdb9",
+  "schema_sha256": "65cf1c18637516da94d146d9d1c171e465ef80d208869ce2980856b9ca0006cc",
+  "source_sha256": "65347b42cea540abf6cd7de1ea57b2f9e5ed33d4098681248c296ba250a30163",
+  "started": "2026-09-29T17:50:53+00:00",
+  "finished": "2026-09-29T17:53:49+00:00",
+  "conversation_id": "3d967b91-7078-45e5-869d-b3d4ec6f8921",
+  "usage": {
+   "input_tokens": 51105,
+   "output_tokens": 24411,
+   "thinking_tokens": 22052,
+   "cache_read_tokens": 36688,
+   "total_tokens": 75516
+  },
+  "status": "SUCCESS"
+ },
+ "raw_response": "{\"bibcode\":\"2022ApJ...939L..30B\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports ALMA observations of the Homunculus nebula of eta Car, finding the first detections of SiO, SiS, and SiN in clumpy equatorial regions. 13CO and 13CN were also mapped, and an upper limit for SO2 was derived.\",\"records\":[{\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"0.24e14\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA / LTE\",\"unit\":\"cm-2\",\"value\":\"2.75e14\"}],\"region\":\"clump F\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"J = 5 -\\u003e 4\"]},{\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"0.85e14\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA / LTE\",\"unit\":\"cm-2\",\"value\":\"4.83e14\"}],\"region\":\"clump F\",\"species\":\"SiS\",\"status\":\"detected\",\"transitions\":[\"J = 12 -\\u003e 11\"]},{\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"7.85e14\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA / LTE\",\"unit\":\"cm-2\",\"value\":\"17.38e14\"}],\"region\":\"clump F\",\"species\":\"SiN\",\"status\":\"detected\",\"transitions\":[\"N = 5 -\\u003e 4\"]},{\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"0.19e17\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA / LTE\",\"unit\":\"cm-2\",\"value\":\"2.44e17\"}],\"region\":\"clump F\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J = 2 -\\u003e 1\"]},{\"evidence\":{\"location\":\"Table 2\",\"page\":7,\"quote\":\"F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"0.15e15\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"MADCUBA / LTE\",\"unit\":\"cm-2\",\"value\":\"0.92e15\"}],\"region\":\"clump F\",\"species\":\"13CN\",\"status\":\"detected\",\"transitions\":[\"N = 2 -\\u003e 1\"]},{\"evidence\":{\"location\":\"Sect. 3.4\",\"page\":8,\"quote\":\"[SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"kind\":\"abundance\",\"limit\":\"upper\",\"method\":\"average column densities / assumed H2\",\"unit\":\"\",\"value\":\"6.7e-9\"}],\"region\":\"clumps\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 3.4\",\"page\":8,\"quote\":\"[SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"kind\":\"abundance\",\"limit\":\"upper\",\"method\":\"average column densities / assumed H2\",\"unit\":\"\",\"value\":\"1.2e-8\"}],\"region\":\"clumps\",\"species\":\"SiS\",\"status\":\"detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 3.4\",\"page\":8,\"quote\":\"[SiN/H2 ] = 3.6×10−8 . These values have to be regarded\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"kind\":\"abundance\",\"limit\":\"upper\",\"method\":\"average column densities / assumed H2\",\"unit\":\"\",\"value\":\"3.6e-8\"}],\"region\":\"clumps\",\"species\":\"SiN\",\"status\":\"detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 3.3\",\"page\":6,\"quote\":\"[SiO/SiS] ratio has an average value of 0.6\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"[SiO/SiS]\",\"unit\":\"\",\"value\":\"0.6\"}],\"region\":\"clumps\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 3.3\",\"page\":6,\"quote\":\"densities range roughly from 0.7 to 3.5 × 1014 cm−2 for\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"range\",\"method\":\"MADCUBA / LTE\",\"unit\":\"cm-2\",\"value\":\"0.7e14-3.5e14\"}],\"region\":\"clumps\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 3.3\",\"page\":6,\"quote\":\"SiO, from 1.3 to 7.1 × 1014 cm−2 for SiS, and from 0.7\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"range\",\"method\":\"MADCUBA / LTE\",\"unit\":\"cm-2\",\"value\":\"1.3e14-7.1e14\"}],\"region\":\"clumps\",\"species\":\"SiS\",\"status\":\"detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 3.3\",\"page\":6,\"quote\":\"to 1.7 × 1015 cm−2 for SiN.\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"range\",\"method\":\"MADCUBA / LTE\",\"unit\":\"cm-2\",\"value\":\"0.7e15-1.7e15\"}],\"region\":\"clumps\",\"species\":\"SiN\",\"status\":\"detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 3.5\",\"page\":9,\"quote\":\"density N (SO2 )\\u003c1018 cm−2 following the assumptions\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"1e18\"}],\"region\":\"Homunculus\",\"species\":\"SO2\",\"status\":\"not_detected\",\"transitions\":[]}],\"toolAction\":\"Finishing task\",\"toolSummary\":\"Submit extracted data\"}\n",
+ "extraction": {
+  "bibcode": "2022ApJ...939L..30B",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports ALMA observations of the Homunculus nebula of eta Car, finding the first detections of SiO, SiS, and SiN in clumpy equatorial regions. 13CO and 13CN were also mapped, and an upper limit for SO2 was derived.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Table 2",
+     "page": 7,
+     "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "0.24e14",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA / LTE",
+      "unit": "cm-2",
+      "value": "2.75e14"
+     }
+    ],
+    "region": "clump F",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J = 5 -> 4"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "2.75e14",
+       "tokens": [
+        "2.75"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 2",
+     "page": 7,
+     "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "0.85e14",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA / LTE",
+      "unit": "cm-2",
+      "value": "4.83e14"
+     }
+    ],
+    "region": "clump F",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "J = 12 -> 11"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "4.83e14",
+       "tokens": [
+        "4.83"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 2",
+     "page": 7,
+     "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "7.85e14",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA / LTE",
+      "unit": "cm-2",
+      "value": "17.38e14"
+     }
+    ],
+    "region": "clump F",
+    "species": "SiN",
+    "status": "detected",
+    "transitions": [
+     "N = 5 -> 4"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "17.38e14",
+       "tokens": [
+        "17.38"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 2",
+     "page": 7,
+     "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "0.19e17",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA / LTE",
+      "unit": "cm-2",
+      "value": "2.44e17"
+     }
+    ],
+    "region": "clump F",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 -> 1"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "2.44e17",
+       "tokens": [
+        "2.44"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 2",
+     "page": 7,
+     "quote": "F     (+2.0, −0.2)   173     2.75 (0.24)      4.83 (0.85)      17.38 (7.85)    2.44 (0.19)     0.92 (0.15)"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "0.15e15",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "MADCUBA / LTE",
+      "unit": "cm-2",
+      "value": "0.92e15"
+     }
+    ],
+    "region": "clump F",
+    "species": "13CN",
+    "status": "detected",
+    "transitions": [
+     "N = 2 -> 1"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "0.92e15",
+       "tokens": [
+        "0.92"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.4",
+     "page": 8,
+     "quote": "[SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "abundance",
+      "limit": "upper",
+      "method": "average column densities / assumed H2",
+      "unit": "",
+      "value": "6.7e-9"
+     }
+    ],
+    "region": "clumps",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "6.7e-9",
+       "tokens": [
+        "6.7"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.4",
+     "page": 8,
+     "quote": "[SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "abundance",
+      "limit": "upper",
+      "method": "average column densities / assumed H2",
+      "unit": "",
+      "value": "1.2e-8"
+     }
+    ],
+    "region": "clumps",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "1.2e-8",
+       "tokens": [
+        "1.2"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.4",
+     "page": 8,
+     "quote": "[SiN/H2 ] = 3.6×10−8 . These values have to be regarded"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "abundance",
+      "limit": "upper",
+      "method": "average column densities / assumed H2",
+      "unit": "",
+      "value": "3.6e-8"
+     }
+    ],
+    "region": "clumps",
+    "species": "SiN",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "3.6e-8",
+       "tokens": [
+        "3.6"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.3",
+     "page": 6,
+     "quote": "[SiO/SiS] ratio has an average value of 0.6"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "[SiO/SiS]",
+      "unit": "",
+      "value": "0.6"
+     }
+    ],
+    "region": "clumps",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "0.6",
+       "tokens": [
+        "0.6"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.3",
+     "page": 6,
+     "quote": "densities range roughly from 0.7 to 3.5 × 1014 cm−2 for"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "range",
+      "method": "MADCUBA / LTE",
+      "unit": "cm-2",
+      "value": "0.7e14-3.5e14"
+     }
+    ],
+    "region": "clumps",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "0.7e14-3.5e14",
+       "tokens": [
+        "0.7",
+        "3.5"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.3",
+     "page": 6,
+     "quote": "SiO, from 1.3 to 7.1 × 1014 cm−2 for SiS, and from 0.7"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "range",
+      "method": "MADCUBA / LTE",
+      "unit": "cm-2",
+      "value": "1.3e14-7.1e14"
+     }
+    ],
+    "region": "clumps",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1.3e14-7.1e14",
+       "tokens": [
+        "1.3",
+        "7.1"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.3",
+     "page": 6,
+     "quote": "to 1.7 × 1015 cm−2 for SiN."
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "range",
+      "method": "MADCUBA / LTE",
+      "unit": "cm-2",
+      "value": "0.7e15-1.7e15"
+     }
+    ],
+    "region": "clumps",
+    "species": "SiN",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "0.7e15-1.7e15",
+       "tokens": [
+        "0.7",
+        "1.7"
+       ],
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3.5",
+     "page": 9,
+     "quote": "density N (SO2 )<1018 cm−2 following the assumptions"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "1e18"
+     }
+    ],
+    "region": "Homunculus",
+    "species": "SO2",
+    "status": "not_detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1e18",
+       "tokens": [
+        "1018"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "toolAction": "Finishing task",
+  "toolSummary": "Submit extracted data"
+ },
+ "audit_summary": {
+  "exact": 13
+ }
+}

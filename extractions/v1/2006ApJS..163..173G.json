@@ -1,0 +1,192 @@
+{
+ "bibcode": "2006ApJS..163..173G",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "189909f17159159dacb266e9ad202363bf457842a4adec873bbe280117b3367b",
+  "schema_sha256": "65cf1c18637516da94d146d9d1c171e465ef80d208869ce2980856b9ca0006cc",
+  "source_sha256": "d4f100ac80b3f0f9fe89527f1f687c67ee4b1fd9a16c120033ad205606b6586c",
+  "started": "2026-09-29T17:53:57+00:00",
+  "finished": "2026-09-29T17:57:04+00:00",
+  "conversation_id": "0bcd5be0-f520-44d7-8e38-92b2f6ee30f3",
+  "usage": {
+   "input_tokens": 93140,
+   "output_tokens": 17856,
+   "thinking_tokens": 16014,
+   "cache_read_tokens": 565862,
+   "total_tokens": 110996
+  },
+  "status": "SUCCESS"
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJS..163..173G\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports detections of H2, CH, and OH in the -513 km/s component of the Homunculus ejecta of eta Carinae, and notes the non-detection of H2 in intermediate velocity components.\",\"records\":[{\"evidence\":{\"location\":\"Section 3.2.2\",\"page\":9,\"quote\":\"513 km s 1 component where likely NH2   1020 cm 2 but\\nforeground expanding lobe. Lower velocity components are more                      column densities of 1016 cm 2 are detected only during the\\nhighly excited than higher velocity components, which is con-                      broad maximum due to the photoexcited vibrational states.\"},\"facility\":\"HST STIS\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"estimated\",\"unit\":\"cm^-2\",\"value\":\"1e20\"},{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"detected during broad maximum\",\"unit\":\"cm^-2\",\"value\":\"1e16\"}],\"region\":\"-513 km s^-1 component\",\"species\":\"H2\",\"status\":\"detected\",\"transitions\":[\"Lyman bands\"]},{\"evidence\":{\"location\":\"Section 3.2.2\",\"page\":9,\"quote\":\"No\\nsistent with decreasing X and/or UV-excitation with distance.                      H2 is present in the intermediate-velocity components because\\nThe various ions seen in each velocity component (Table 2) also                    sufficient X- and/or UV radiation is present to destroy the mol-\\nshow decreasing ionization with increasing velocity (hence dis-                    ecule.\"},\"facility\":\"HST STIS\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"intermediate-velocity components\",\"species\":\"H2\",\"status\":\"not_detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Section 3.2.2\",\"page\":9,\"quote\":\"CH and OH have been identified at this                  viously was believed to be two lines into four separate velocity\\nvelocity, with a thermal temperature below 60 K (Verner et al.                components at  1038,  1050,  1064, and  1075 km s 1. A\\n2005b).\"},\"facility\":\"HST STIS\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"kind\":\"kinetic_temperature\",\"limit\":\"upper\",\"method\":\"Verner et al. (2005b)\",\"unit\":\"K\",\"value\":\"60\"}],\"region\":\"-513 km s^-1 component\",\"species\":\"CH\",\"status\":\"detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Section 3.2.2\",\"page\":9,\"quote\":\"CH and OH have been identified at this                  viously was believed to be two lines into four separate velocity\\nvelocity, with a thermal temperature below 60 K (Verner et al.                components at  1038,  1050,  1064, and  1075 km s 1. A\\n2005b).\"},\"facility\":\"HST STIS\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"kind\":\"kinetic_temperature\",\"limit\":\"upper\",\"method\":\"Verner et al. (2005b)\",\"unit\":\"K\",\"value\":\"60\"}],\"region\":\"-513 km s^-1 component\",\"species\":\"OH\",\"status\":\"detected\",\"transitions\":[]}],\"toolAction\":\"Finishing task\",\"toolSummary\":\"Finish extraction\"}\n",
+ "extraction": {
+  "bibcode": "2006ApJS..163..173G",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports detections of H2, CH, and OH in the -513 km/s component of the Homunculus ejecta of eta Carinae, and notes the non-detection of H2 in intermediate velocity components.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Section 3.2.2",
+     "page": 9,
+     "quote": "513 km s 1 component where likely NH2   1020 cm 2 but\nforeground expanding lobe. Lower velocity components are more                      column densities of 1016 cm 2 are detected only during the\nhighly excited than higher velocity components, which is con-                      broad maximum due to the photoexcited vibrational states."
+    },
+    "facility": "HST STIS",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "estimated",
+      "unit": "cm^-2",
+      "value": "1e20"
+     },
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "detected during broad maximum",
+      "unit": "cm^-2",
+      "value": "1e16"
+     }
+    ],
+    "region": "-513 km s^-1 component",
+    "species": "H2",
+    "status": "detected",
+    "transitions": [
+     "Lyman bands"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 9,
+      "similarity": 0.993
+     },
+     "values": [
+      {
+       "value": "1e20",
+       "tokens": [
+        "1020"
+       ],
+       "in_quote": true
+      },
+      {
+       "value": "1e16",
+       "tokens": [
+        "1016"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Section 3.2.2",
+     "page": 9,
+     "quote": "No\nsistent with decreasing X and/or UV-excitation with distance.                      H2 is present in the intermediate-velocity components because\nThe various ions seen in each velocity component (Table 2) also                    sufficient X- and/or UV radiation is present to destroy the mol-\nshow decreasing ionization with increasing velocity (hence dis-                    ecule."
+    },
+    "facility": "HST STIS",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "intermediate-velocity components",
+    "species": "H2",
+    "status": "not_detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "evidence": {
+     "location": "Section 3.2.2",
+     "page": 9,
+     "quote": "CH and OH have been identified at this                  viously was believed to be two lines into four separate velocity\nvelocity, with a thermal temperature below 60 K (Verner et al.                components at  1038,  1050,  1064, and  1075 km s 1. A\n2005b)."
+    },
+    "facility": "HST STIS",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "kinetic_temperature",
+      "limit": "upper",
+      "method": "Verner et al. (2005b)",
+      "unit": "K",
+      "value": "60"
+     }
+    ],
+    "region": "-513 km s^-1 component",
+    "species": "CH",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 10,
+      "similarity": 0.996,
+      "claimed_page": 9
+     },
+     "values": [
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Section 3.2.2",
+     "page": 9,
+     "quote": "CH and OH have been identified at this                  viously was believed to be two lines into four separate velocity\nvelocity, with a thermal temperature below 60 K (Verner et al.                components at  1038,  1050,  1064, and  1075 km s 1. A\n2005b)."
+    },
+    "facility": "HST STIS",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "kinetic_temperature",
+      "limit": "upper",
+      "method": "Verner et al. (2005b)",
+      "unit": "K",
+      "value": "60"
+     }
+    ],
+    "region": "-513 km s^-1 component",
+    "species": "OH",
+    "status": "detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 10,
+      "similarity": 0.996,
+      "claimed_page": 9
+     },
+     "values": [
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "toolAction": "Finishing task",
+  "toolSummary": "Finish extraction"
+ },
+ "audit_summary": {
+  "fuzzy": 3,
+  "exact": 1
+ }
+}

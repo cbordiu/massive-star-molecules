@@ -1,0 +1,199 @@
+{
+ "bibcode": "2011A&A...529A.163O",
+ "star": "alf-ori",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "b46d993f1308f3345dc7e5acd6bc3ca0f5a8f102acb205c12cf93f005a8ee17d",
+  "source_layout_sha256": "f5cc3d157be18dca836ced4519e07454454e7594c069ddbb17dd17f141069efd",
+  "finished": "2026-09-29T20:34:08+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2011A&A...529A.163O",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "VLTI/AMBER high-resolution (R up to 12000) 1D aperture-synthesis imaging of Betelgeuse in the CO first overtone lines (2.28-2.31 µm): the blue wing and line centre show an asymmetric extended CO component up to ~1.3 R* (MOLsphere). The velocity field is modelled with a two-layer CO stellar patch model whose layer parameters are adopted from Paper I; only the outer (MOLsphere) layer is extracted, the inner 1.05 R* layer (2250 K, 5e22 cm-2) represents the photosphere. The fitted velocities apply to the photosphere and MOLsphere together.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "(2,0) R(26)",
+     "(2,0) R(75)",
+     "(2,0) band head"
+    ],
+    "region": "MOLsphere / outer atmosphere (extended component up to ~1.3 R*; model outer layer at 1.45 R*)",
+    "facility": "VLTI/AMBER HR K (E0-G0-H0 ATs)",
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.5",
+     "quote": "These\none-dimensional projection images represent the imaging of the\nphotosphere and MOLsphere of an RSG, for the first time, in the\nindividual CO first overtone lines."
+    },
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.3",
+      "error": "",
+      "limit": "none",
+      "unit": "R* (extent of the extended CO component)",
+      "method": "1D projection image reconstruction (MiRA, self-calibration)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "show a pronounced,\nasymmetrically extended component up to ∼1.3 R⋆"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.45",
+      "error": "",
+      "limit": "none",
+      "unit": "R* (outer CO layer radius)",
+      "method": "stellar patch model (two CO layers), layer parameters adopted from Paper I (Ohnaka et al. 2009)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4",
+       "quote": "the inner CO layer\nis assumed to be located at 1.05 R⋆ with a temperature of 2250 K\nand a CO column density of 5 × 1022 cm−2 , while the outer CO\nlayer is assumed to be located at 1.45 R⋆ with a temperature of\n1800 K and a CO column density of 1 × 1020 cm−2 ."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1800",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "stellar patch model (two CO layers), layer parameters adopted from Paper I (Ohnaka et al. 2009)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4",
+       "quote": "the inner CO layer\nis assumed to be located at 1.05 R⋆ with a temperature of 2250 K\nand a CO column density of 5 × 1022 cm−2 , while the outer CO\nlayer is assumed to be located at 1.45 R⋆ with a temperature of\n1800 K and a CO column density of 1 × 1020 cm−2 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "stellar patch model (two CO layers), layer parameters adopted from Paper I (Ohnaka et al. 2009)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4",
+       "quote": "the inner CO layer\nis assumed to be located at 1.05 R⋆ with a temperature of 2250 K\nand a CO column density of 5 × 1022 cm−2 , while the outer CO\nlayer is assumed to be located at 1.45 R⋆ with a temperature of\n1800 K and a CO column density of 1 × 1020 cm−2 ."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "0-5",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (outward, patch; photosphere+MOLsphere)",
+      "method": "stellar patch model fit to 2009 1D images",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "We found out that the models with a patch of\nCO gas moving slowly outward at 0–5 km s−1 with the gas in\nthe remaining region downdrafting much faster at 20–30 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "20-30",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (infall, remaining region; photosphere+MOLsphere)",
+      "method": "stellar patch model fit to 2009 1D images",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "We found out that the models with a patch of\nCO gas moving slowly outward at 0–5 km s−1 with the gas in\nthe remaining region downdrafting much faster at 20–30 km s−1"
+      }
+     }
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1.3",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.45",
+       "tokens": [
+        "1.45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1800",
+       "tokens": [
+        "1800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e20",
+       "tokens": [
+        "1020"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0-5",
+       "tokens": [
+        "0",
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20-30",
+       "tokens": [
+        "20",
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

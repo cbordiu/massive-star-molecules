@@ -1,0 +1,34 @@
+{
+ "bibcode": "2014ApJ...791...95A",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "055984d8b374f5fab75cd3bbfb37530ca1601cc16fbc4436cdf0f35317e61b7b",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "8dbea00813211fc0f3880564086f74747946d5ffd8ac5d39591add36e9ad0f11",
+  "source_layout_sha256": "b053f246885c638ccd3d5e3761a59e90e578ffca5162a5540526e7adb03bd7b5",
+  "started": "2026-09-29T18:09:51+00:00",
+  "finished": "2026-09-29T18:10:23+00:00",
+  "conversation_id": "545868e3-b5fd-40fb-9fe9-bdcea33afcc0",
+  "usage": {
+   "input_tokens": 39140,
+   "output_tokens": 2358,
+   "thinking_tokens": 2004,
+   "cache_read_tokens": 118399,
+   "total_tokens": 41498
+  },
+  "status": "SUCCESS",
+  "attempts": 1,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2014ApJ...791...95A\",\"has_circumstellar_molecules\":false,\"paper_notes\":\"The paper reports ALMA observations of continuum emission and hydrogen/helium recombination lines in the ejecta of eta Carinae. No molecular species are observed or discussed.\",\"records\":[],\"toolAction\":\"Completing the task\",\"toolSummary\":\"Task completion\"}\n",
+ "extraction": {
+  "bibcode": "2014ApJ...791...95A",
+  "has_circumstellar_molecules": false,
+  "paper_notes": "The paper reports ALMA observations of continuum emission and hydrogen/helium recombination lines in the ejecta of eta Carinae. No molecular species are observed or discussed.",
+  "records": [],
+  "toolAction": "Completing the task",
+  "toolSummary": "Task completion"
+ },
+ "audit_summary": {}
+}

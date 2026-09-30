@@ -1,0 +1,1501 @@
+{
+ "bibcode": "2013A&A...551A.113K",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "2a047aeff13062cf22487428e85c20e49a51793aa8c0b61e13fa44347ecf15d3",
+  "source_layout_sha256": "3c73c691c71d080e553435804110f274c6ab17d8613fb46980db9d301f6fa6e7",
+  "finished": "2026-09-29T20:33:42+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2013A&A...551A.113K",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "SMA 279-355 GHz survey and PdBI 1.3 mm observations of VY CMa reporting the first pure rotational lines of TiO and TiO2 (rotational diagrams, beam-corrected column densities, approximate abundances); KCl (new in VY CMa), NaCl, SO2, 34SO2 and vibrationally excited H2O are also identified in the same data. Rare Ti isotopologues were not detected (no specific species named, not extracted); blended TiO2 feature totals were omitted in favour of the deblended values.",
+  "records": [
+   {
+    "species": "TiO",
+    "status": "detected",
+    "transitions": [
+     "X3Δ v=0 J=7→6 Ω=1,2 (PdBI)",
+     "J=9→8 Ω=1,2",
+     "J=10→9 Ω=1,2",
+     "J=11→10 Ω=1,2",
+     "J=9→8 Ω=3 and J=10→9 Ω=3 not detected"
+    ],
+    "region": "compact, near the star; main component within r=28±10 R* (0.18\") in the inner accelerating outflow, plus a broad pedestal",
+    "facility": "SMA 345 GHz survey; IRAM PdBI 1.3 mm",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.2",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "PdBI; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 7→6, 1)",
+       "quote": "7→6, 1       221.580        41     13.71 74      1.2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.3",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "PdBI; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 7→6, 2)",
+       "quote": "7→6, 2       224.139       181     12.85 73      1.3"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.8",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 9→8, 1)",
+       "quote": "9→8, 1         284.875        67     17.77 150     1.8"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.3",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 9→8, 2)",
+       "quote": "9→8, 2         288.156       207     17.11 240     2.3"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.7",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 9→8, 3)",
+       "quote": "9→8, 3         290.998       354     16.00 <160 <0.7"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.4",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 10→9, 1)",
+       "quote": "10→9, 1         316.519        82     19.80 230     2.4"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.1",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 10→9, 2)",
+       "quote": "10→9, 2         320.159       222     19.20 580     3.1"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "14.0",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 10→9, 3)",
+       "quote": "10→9, 3         323.314       369     18.20 <1470 <14.0"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.7",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 11→10, 1)",
+       "quote": "11→10, 1        348.160        99     21.81 440     4.7"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.3",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 6-32 km/s within full synthesized beam (3σ upper limit if not detected)",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 (J,Ω = 11→10, 2)",
+       "quote": "11→10, 2        352.158       239     21.27 290     2.3"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "1010",
+      "error": "870",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, LTE, optically thin; includes 291.0 GHz upper limit; poorly constrained",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4",
+       "quote": "we obtained T rot =1010±870 K and\nN(TiO)=(6.9±0.9)·1014 cm−2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.9e14",
+      "error": "0.9e14",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram, LTE, optically thin (beam-averaged, 1\"x1\" aperture)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4",
+       "quote": "we obtained T rot =1010±870 K and\nN(TiO)=(6.9±0.9)·1014 cm−2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.7e15",
+      "error": "0.8e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram value corrected for beam filling (emission radius 28 R*); printed unit cm−1",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 6.1",
+       "quote": "In this way, we obtain N(TiO)=(6.7±0.8)·1015 cm−1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "-8.6",
+      "error": "",
+      "limit": "none",
+      "unit": "log10(N/N_H), relative to hydrogen (assumed molecular)",
+      "method": "mass-loss rate 1e-4 Msun/yr, expansion velocity 10 km/s; very approximate",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 6.1",
+       "quote": "[ f1 ]=log(NTiO /NH )=−8.6"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "20",
+      "error": "2",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "VLSR of Gaussian fit to combined SMA profile",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1",
+       "quote": "centered at VLSR =20±2 km s−1 and with a FWHM=18±2 km s−1"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "18",
+      "error": "2",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of Gaussian fit to combined SMA profile",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1",
+       "quote": "centered at VLSR =20±2 km s−1 and with a FWHM=18±2 km s−1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the first detection of pure rotational transitions of TiO and TiO2 at (sub-)millimeter wavelengths towards the red supergiant\nVY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.2",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.8",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.3",
+       "tokens": [
+        "2.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.7",
+       "tokens": [
+        "0.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.4",
+       "tokens": [
+        "2.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.1",
+       "tokens": [
+        "3.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14.0",
+       "tokens": [
+        "14.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.7",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.3",
+       "tokens": [
+        "2.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1010",
+       "tokens": [
+        "1010"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.9e14",
+       "tokens": [
+        "6.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.7e15",
+       "tokens": [
+        "6.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-8.6",
+       "tokens": [
+        "8.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "18",
+       "tokens": [
+        "18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "TiO2",
+    "status": "detected",
+    "transitions": [
+     "~20 unblended + 3 blended pairs in SMA 279-355 GHz (e.g. 26_0,26→25_1,25 at 350.4 GHz)",
+     "4 lines in PdBI 220.8-221.5 GHz (e.g. 23_5,19→23_4,20)"
+    ],
+    "region": "compact, deconvolved FWHM 0.6\"±0.1\" (r≈0.4\", ~50 R*), offset from continuum peak; velocities -12 to 62 km/s reaching terminal velocity",
+    "facility": "SMA 345 GHz survey; IRAM PdBI 1.3 mm",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.48",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "PdBI; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (235,19 →234,20)",
+       "quote": "235,19 →234,20          220812.1 (0.2) 230 12.857              1.48"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.77",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy km s-1",
+      "method": "PdBI; flux integrated 0-62 km/s within full synthesized beam; includes 34SO2 contribution, given as upper limit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (44,0 →33,1)",
+       "quote": "44,0 →33,1            221095.7 (0.0)    25 3.476            <1.77"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.91",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "PdBI; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (325,27 →324,28)",
+       "quote": "325,27 →324,28          221406.6 (0.5) 424 19.365              0.91"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.45",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "PdBI; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (284,24 →283,25)",
+       "quote": "284,24 →283,25          221458.4 (0.3) 323 14.873              1.45"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.08",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (103,7 → 92,8)",
+       "quote": "103,7 → 92,8           282196.8 (0.0)    50 2.489                 1.08"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.51",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (211,21 →200,20)",
+       "quote": "211,21 →200,20          284371.9 (0.1) 153 19.115                  3.51"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.25",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (202,18 →193,17)",
+       "quote": "202,18 →193,17          284951.3 (0.0) 161   9.737                 2.25"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.73",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (257,19 →256,20)",
+       "quote": "257,19 →256,20          285859.7 (0.4) 291 14.106                  2.73"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.41",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (227,15 →226,16)",
+       "quote": "227,15 →226,16          287253.6 (0.2) 239 11.902                  2.41"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.69",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (197,13 →196,14)",
+       "quote": "197,13 →196,14          293001.6 (0.1) 192   9.733                 2.69"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.68",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (336,28 →335,29)",
+       "quote": "336,28 →335,29          294443.0 (0.0) 452 17.672                  1.68"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.59",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (167,9 →166,10)",
+       "quote": "167,9 →166,10           295303.4 (0.0) 153   7.651                 1.59"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.08",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (193,17 →182,16)",
+       "quote": "193,17 →182,16          304189.9 (0.0) 147   8.886                 2.08"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.39",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (221,21 →212,20)",
+       "quote": "221,21 →212,20          310554.7 (0.0) 180 16.308                  3.39"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "5.03",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (231,23 →220,22)",
+       "quote": "231,23 →220,22          310782.7 (0.0) 182 21.124                  5.03"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.33",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (398,32 →397,33)",
+       "quote": "398,32 →397,33          331381.8 (2.5) 644 23.430                  1.33"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.14",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (123,9 →112,10)",
+       "quote": "123,9 →112,10           331599.6 (0.0)    68 1.991                 1.14"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "3.77",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (243,21 →234,20)",
+       "quote": "243,21 →234,20          336469.4 (0.1) 235   9.160                 3.77"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.80",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (168,8 →167,9)",
+       "quote": "168,8 →167,9           341875.8 (0.1) 169   7.078                 1.80"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.43",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (124,8 →113,9)",
+       "quote": "124,8 →113,9           345580.9 (0.0)    75 3.995                 1.43"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.08",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (242,22 →233,21)",
+       "quote": "242,22 →233,21          347788.1 (0.1) 225 14.197                  4.08"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.68",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (355,31 →354,32)",
+       "quote": "355,31 →354,32          348661.4 (1.3) 487 14.380                  1.68"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "8.19",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (260,26 →251,25)",
+       "quote": "260,26 →251,25          350399.0 (0.1) 231 24.130                  8.19"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "6.73",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (252,24 →241,23)",
+       "quote": "252,24 →241,23          350707.9 (3.7) 229 19.361                  6.73"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.87",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA deblended; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (278,20 →277,21)",
+       "quote": "278,20 →277,21          331212.8 (0.7) 346 14.862                 1.87"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.84",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA deblended; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (268,18 →267,19)",
+       "quote": "268,18 →267,19          331240.1 (0.6) 327 14.125                 1.84"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "9.29",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA deblended; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (251,25 →240,24)",
+       "quote": "251,25 →240,24          337196.1 (0.1) 214 23.128                 9.29"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "7.67",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "SMA deblended; flux integrated 0-62 km/s within full synthesized beam",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2 (241,23 →232,22)",
+       "quote": "241,23 →232,22          337206.1 (0.0) 212 18.345                 7.67"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "255",
+      "error": "24",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram fit to all detected SMA+PdBI lines, LTE, optically thin",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4",
+       "quote": "gives T rot =255±24 K and N(TiO2 )=(7.5±0.9)·1014 cm−1"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "7.5e14",
+      "error": "0.9e14",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram (beam-averaged); printed unit cm−1",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4",
+       "quote": "gives T rot =255±24 K and N(TiO2 )=(7.5±0.9)·1014 cm−1"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "200",
+      "error": "60",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, PdBI data only",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4",
+       "quote": "=200±60 K and T rot\n=305±35 K, respectively)"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "305",
+      "error": "35",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, SMA data only",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4",
+       "quote": "=200±60 K and T rot\n=305±35 K, respectively)"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.8e15",
+      "error": "0.2e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "corrected for beam filling (emission radius 0.4\" ~ 50 R*); printed unit cm−1",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 6.1",
+       "quote": "N(TiO2 )=\n(1.8±0.2)·1015 cm−1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "-9.5",
+      "error": "",
+      "limit": "none",
+      "unit": "log10(N/N_H), relative to hydrogen (assumed molecular)",
+      "method": "mass-loss rate 1e-4 Msun/yr, expansion velocity 20 km/s; very approximate",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 6.1",
+       "quote": "[ f2 ]=log(NTiO2 /NH )=−9.5"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 1",
+     "quote": "Prior to this work, TiO2 had not been identified in an astrophysical object either at optical or radio wavelengths"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.48",
+       "tokens": [
+        "1.48"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.77",
+       "tokens": [
+        "1.77"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.91",
+       "tokens": [
+        "0.91"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.45",
+       "tokens": [
+        "1.45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.08",
+       "tokens": [
+        "1.08"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.51",
+       "tokens": [
+        "3.51"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.25",
+       "tokens": [
+        "2.25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.73",
+       "tokens": [
+        "2.73"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.41",
+       "tokens": [
+        "2.41"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.69",
+       "tokens": [
+        "2.69"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.68",
+       "tokens": [
+        "1.68"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.59",
+       "tokens": [
+        "1.59"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.08",
+       "tokens": [
+        "2.08"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.39",
+       "tokens": [
+        "3.39"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.03",
+       "tokens": [
+        "5.03"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.33",
+       "tokens": [
+        "1.33"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.14",
+       "tokens": [
+        "1.14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.77",
+       "tokens": [
+        "3.77"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.80",
+       "tokens": [
+        "1.80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.43",
+       "tokens": [
+        "1.43"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.08",
+       "tokens": [
+        "4.08"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.68",
+       "tokens": [
+        "1.68"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.19",
+       "tokens": [
+        "8.19"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.73",
+       "tokens": [
+        "6.73"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.87",
+       "tokens": [
+        "1.87"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.84",
+       "tokens": [
+        "1.84"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.29",
+       "tokens": [
+        "9.29"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.67",
+       "tokens": [
+        "7.67"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "255",
+       "tokens": [
+        "255"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.5e14",
+       "tokens": [
+        "7.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "305",
+       "tokens": [
+        "305"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.8e15",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-9.5",
+       "tokens": [
+        "9.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "KCl",
+    "status": "detected",
+    "transitions": [
+     "v=1 J=29→28",
+     "v=0 J=29→28"
+    ],
+    "region": "",
+    "facility": "IRAM PdBI 1.3 mm",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "22.4",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "centroid of emission relative to rest frequency (J=29→28)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "KCl            J=29→28              222.666      116    25.000        22.4"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 13,
+     "location": "Appendix A",
+     "quote": "Among these, KCl had not\nbeen reported in VY CMa before"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "22.4",
+       "tokens": [
+        "22.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NaCl",
+    "status": "detected",
+    "transitions": [
+     "J=17→16 (PdBI)",
+     "J=26→25 (SMA map)"
+    ],
+    "region": "compact, centred near the star (offset from continuum peak like TiO/TiO2)",
+    "facility": "IRAM PdBI 1.3 mm; SMA 345 GHz survey",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "21.7",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "centroid of emission relative to rest frequency (J=17→16)",
+      "evidence": {
+       "page": 13,
+       "location": "Table A.1",
+       "quote": "NaCl            J=17→16              221.260       96    14.200        21.7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Appendix A",
+     "quote": "In addition to the\ntargeted TiO and TiO2 lines, the spectrum covers emission features of SO2 , 34 SO2 , NaCl, and KCl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "21.7",
+       "tokens": [
+        "21.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "~30 lines in SMA survey",
+     "PdBI lines e.g. 13_2,12→13_1,13, 11_1,11→10_0,10"
+    ],
+    "region": "",
+    "facility": "SMA 345 GHz survey; IRAM PdBI 1.3 mm",
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "85",
+      "error": "10",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational temperature from ~30 SO2 lines in the SMA survey",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1",
+       "quote": "Approximately 30 lines of SO2 were observed in the survey, and\nfrom these a rotational temperature of 85±10 K was derived."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "Approximately 30 lines of SO2 were observed in the survey, and\nfrom these a rotational temperature of 85±10 K was derived."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "85",
+       "tokens": [
+        "85"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "tentative",
+    "transitions": [
+     "v2=1 11_1,11→10_0,10 (222.424 GHz)"
+    ],
+    "region": "",
+    "facility": "IRAM PdBI 1.3 mm",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Appendix A",
+     "quote": "The emission peak can be tentatively identified with vibrationally excited SO2 at 32 =1"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "34SO2",
+    "status": "detected",
+    "transitions": [
+     "22_2,20→22_1,21",
+     "13_2,12→13_1,13"
+    ],
+    "region": "",
+    "facility": "IRAM PdBI 1.3 mm",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Appendix A",
+     "quote": "In addition to the\ntargeted TiO and TiO2 lines, the spectrum covers emission features of SO2 , 34 SO2 , NaCl, and KCl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [
+     "v2=2 5_2,3→6_1,6 (336.2 GHz, Eu=2955 K)"
+    ],
+    "region": "compact, peaks at the centre of the molecular emission (close to the star)",
+    "facility": "SMA 345 GHz survey",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 6.1",
+     "quote": "emission of transitions from highly excited states, like that\nof H2 O 32 =2 JKa ,Kc =52,3 →61,6 with Eu =2955 K, peaks at this\nlocation"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 8
+ }
+}

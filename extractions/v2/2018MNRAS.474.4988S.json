@@ -1,0 +1,206 @@
+{
+ "bibcode": "2018MNRAS.474.4988S",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "996a932c3f76d5a91d4118edcd2ed3c24cc84b16557a625c94d8dde84122286d",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "198cb7fc8b263f4f4d9f9fb1fb61533a3adac3db1c80e61aeea8cea3458a8d45",
+  "source_layout_sha256": "6c6eae216cf414b032f3244e04f4aa5f1cba3f10f1c0647a75e584797a7c8148",
+  "started": "2026-09-29T18:11:16+00:00",
+  "finished": "2026-09-29T18:14:45+00:00",
+  "conversation_id": "bc990210-4aad-403a-9c4d-be1a0c3ccab3",
+  "usage": {
+   "input_tokens": 49403,
+   "output_tokens": 8444,
+   "thinking_tokens": 7380,
+   "cache_read_tokens": 126341,
+   "total_tokens": 57847
+  },
+  "status": "SUCCESS",
+  "attempts": 2,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2018MNRAS.474.4988S\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports ALMA observations of 12CO 2-1 in the equatorial torus of Eta Carinae, deriving a CO mass, velocities, and brightness temperatures.\",\"records\":[{\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"We present Atacama Large Millimeter Array (ALMA) observations of 12 CO 2−1\\nemission from circumstellar material around the massive star η Carinae.\"},\"facility\":\"ALMA Band 6\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3.2\",\"page\":5,\"quote\":\"The redshifted peak of the torus has a radial velocity of\\nabout +81 km s−1 , which corresponds to an expansion speed\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"81\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3.2\",\"page\":5,\"quote\":\"which corresponds to an expansion speed\\naway from the star (correcting for an inclination of i=41◦ ;\\nSmith 2006) of about 123 km s−1 .\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"correcting for an inclination of i=41◦\",\"unit\":\"km s-1\",\"value\":\"123\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3.4\",\"page\":7,\"quote\":\"The peak CO brightness temperature we observe is 12.4 K,\\nimplying either that the CO is very optically thin, or if it\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K\",\"value\":\"12.4\"},{\"error\":\"±0.4\",\"evidence\":{\"location\":\"Sect. 3.4\",\"page\":7,\"quote\":\"we measure an average integrated\\nsurface brightness in 12 CO 2−1 emission of 26 (±0.4) K km\\ns−1 in our ALMA data\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"Averaged over a projected area on the sky of 450 arcsec2\",\"unit\":\"K km s-1\",\"value\":\"26\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3.4\",\"page\":7,\"quote\":\"s−1 in our ALMA data (with a peak value of 397 K km\\ns−1 ). Converting this to a mass of molecular gas around\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"peak value\",\"unit\":\"K km s-1\",\"value\":\"397\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3.4\",\"page\":8,\"quote\":\"An LTE optically thin analysis leads\\nto a total CO mass of roughly 5.9×10−4 M⊙ .\"},\"kind\":\"mass\",\"limit\":\"none\",\"method\":\"LTE optically thin analysis\",\"unit\":\"M⊙\",\"value\":\"5.9e-4\"}],\"region\":\"cool equatorial torus\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"2-1\"]}],\"toolAction\":\"Submitting the extracted data\",\"toolSummary\":\"Submit extracted data\"}\n",
+ "extraction": {
+  "bibcode": "2018MNRAS.474.4988S",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports ALMA observations of 12CO 2-1 in the equatorial torus of Eta Carinae, deriving a CO mass, velocities, and brightness temperatures.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Abstract",
+     "page": 1,
+     "quote": "We present Atacama Large Millimeter Array (ALMA) observations of 12 CO 2−1\nemission from circumstellar material around the massive star η Carinae."
+    },
+    "facility": "ALMA Band 6",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3.2",
+       "page": 5,
+       "quote": "The redshifted peak of the torus has a radial velocity of\nabout +81 km s−1 , which corresponds to an expansion speed"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "81"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3.2",
+       "page": 5,
+       "quote": "which corresponds to an expansion speed\naway from the star (correcting for an inclination of i=41◦ ;\nSmith 2006) of about 123 km s−1 ."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "correcting for an inclination of i=41◦",
+      "unit": "km s-1",
+      "value": "123"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3.4",
+       "page": 7,
+       "quote": "The peak CO brightness temperature we observe is 12.4 K,\nimplying either that the CO is very optically thin, or if it"
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "K",
+      "value": "12.4"
+     },
+     {
+      "error": "±0.4",
+      "evidence": {
+       "location": "Sect. 3.4",
+       "page": 7,
+       "quote": "we measure an average integrated\nsurface brightness in 12 CO 2−1 emission of 26 (±0.4) K km\ns−1 in our ALMA data"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "Averaged over a projected area on the sky of 450 arcsec2",
+      "unit": "K km s-1",
+      "value": "26"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3.4",
+       "page": 7,
+       "quote": "s−1 in our ALMA data (with a peak value of 397 K km\ns−1 ). Converting this to a mass of molecular gas around"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "peak value",
+      "unit": "K km s-1",
+      "value": "397"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3.4",
+       "page": 8,
+       "quote": "An LTE optically thin analysis leads\nto a total CO mass of roughly 5.9×10−4 M⊙ ."
+      },
+      "kind": "mass",
+      "limit": "none",
+      "method": "LTE optically thin analysis",
+      "unit": "M⊙",
+      "value": "5.9e-4"
+     }
+    ],
+    "region": "cool equatorial torus",
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "2-1"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "81",
+       "tokens": [
+        "81"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "123",
+       "tokens": [
+        "123"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "12.4",
+       "tokens": [
+        "12.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "26",
+       "tokens": [
+        "26"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "397",
+       "tokens": [
+        "397"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.9e-4",
+       "tokens": [
+        "5.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "toolAction": "Submitting the extracted data",
+  "toolSummary": "Submit extracted data"
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

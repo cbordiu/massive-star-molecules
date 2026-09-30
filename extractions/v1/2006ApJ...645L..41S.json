@@ -1,0 +1,254 @@
+{
+ "bibcode": "2006ApJ...645L..41S",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "d9618f68a43f2459ce4ddfadc6c2484b584ba373aee1530790ec93862a075a3a",
+  "schema_sha256": "65cf1c18637516da94d146d9d1c171e465ef80d208869ce2980856b9ca0006cc",
+  "source_sha256": "2e1eff456dcc43d8116cac9241e18dcb41805db925eff0380e00477e4cfa2dd6",
+  "started": "2026-09-29T17:53:57+00:00",
+  "finished": "2026-09-29T17:56:08+00:00",
+  "conversation_id": "1b33abf6-79d0-4f44-bfb0-d6679281551a",
+  "usage": {
+   "input_tokens": 26686,
+   "output_tokens": 17665,
+   "thinking_tokens": 16765,
+   "cache_read_tokens": 12200,
+   "total_tokens": 44351
+  },
+  "status": "SUCCESS"
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJ...645L..41S\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports the first detection of circumstellar NH3 around eta Carinae in three distinct components (Homunculus walls, strontium filament, and equatorial dust condensations) and notes a tentative fourth absorption feature.\",\"records\":[{\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"We report the first detection of ammonia in the Homunculus nebula around η Carinae\"},\"facility\":\"Australia Telescope Compact Array\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"total flux integrated over the line\",\"unit\":\"Jy km s-1\",\"value\":\"1.08\"},{\"error\":\"\",\"kind\":\"other\",\"limit\":\"none\",\"method\":\"beam-averaged brightness temperature\",\"unit\":\"K\",\"value\":\"11.3\"},{\"error\":\"\",\"kind\":\"other\",\"limit\":\"range\",\"method\":\"emission optical depth (assuming 140-250 K)\",\"unit\":\"\",\"value\":\"0.045 - 0.09\"},{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"observed intensity (N33)\",\"unit\":\"cm-2\",\"value\":\"1e15\"},{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"assuming a temperature of 140 K\",\"unit\":\"cm-2\",\"value\":\"10^15.7\"},{\"error\":\"\",\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"assuming 250 K\",\"unit\":\"cm-2\",\"value\":\"10^15.8\"},{\"error\":\"\",\"kind\":\"abundance\",\"limit\":\"range\",\"method\":\"N(NH3)/N(H2)\",\"unit\":\"\",\"value\":\"1.6e-7 - 2e-7\"}],\"region\":\"Homunculus nebula\",\"species\":\"NH3\",\"status\":\"detected\",\"transitions\":[\"(3,3)\"]},{\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"emission from the so-called “strontium filament” in the equatorial disk. The presence of NH3\"},\"facility\":\"Australia Telescope Compact Array\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"strontium filament\",\"species\":\"NH3\",\"status\":\"detected\",\"transitions\":[\"(3,3)\"]},{\"evidence\":{\"location\":\"Section 3\",\"page\":3,\"quote\":\"seen in NH3 emission, but it is seen weakly in absorption\"},\"facility\":\"Australia Telescope Compact Array\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"kind\":\"other\",\"limit\":\"none\",\"method\":\"optical depth\",\"unit\":\"\",\"value\":\"0.002\"}],\"region\":\"equatorial dust condensations\",\"species\":\"NH3\",\"status\":\"detected\",\"transitions\":[\"(3,3)\"]},{\"evidence\":{\"location\":\"Section 3\",\"page\":3,\"quote\":\"The NH3 data also show a possible absorption feature\"},\"facility\":\"Australia Telescope Compact Array\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"line of sight to the star\",\"species\":\"NH3\",\"status\":\"tentative\",\"transitions\":[\"(3,3)\"]}],\"toolAction\":\"Finishing task\",\"toolSummary\":\"Finish data extraction\"}\n",
+ "extraction": {
+  "bibcode": "2006ApJ...645L..41S",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports the first detection of circumstellar NH3 around eta Carinae in three distinct components (Homunculus walls, strontium filament, and equatorial dust condensations) and notes a tentative fourth absorption feature.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Abstract",
+     "page": 1,
+     "quote": "We report the first detection of ammonia in the Homunculus nebula around η Carinae"
+    },
+    "facility": "Australia Telescope Compact Array",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "total flux integrated over the line",
+      "unit": "Jy km s-1",
+      "value": "1.08"
+     },
+     {
+      "error": "",
+      "kind": "other",
+      "limit": "none",
+      "method": "beam-averaged brightness temperature",
+      "unit": "K",
+      "value": "11.3"
+     },
+     {
+      "error": "",
+      "kind": "other",
+      "limit": "range",
+      "method": "emission optical depth (assuming 140-250 K)",
+      "unit": "",
+      "value": "0.045 - 0.09"
+     },
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "observed intensity (N33)",
+      "unit": "cm-2",
+      "value": "1e15"
+     },
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "assuming a temperature of 140 K",
+      "unit": "cm-2",
+      "value": "10^15.7"
+     },
+     {
+      "error": "",
+      "kind": "column_density",
+      "limit": "none",
+      "method": "assuming 250 K",
+      "unit": "cm-2",
+      "value": "10^15.8"
+     },
+     {
+      "error": "",
+      "kind": "abundance",
+      "limit": "range",
+      "method": "N(NH3)/N(H2)",
+      "unit": "",
+      "value": "1.6e-7 - 2e-7"
+     }
+    ],
+    "region": "Homunculus nebula",
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(3,3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.08",
+       "tokens": [
+        "1.08"
+       ],
+       "in_quote": false
+      },
+      {
+       "value": "11.3",
+       "tokens": [
+        "11.3"
+       ],
+       "in_quote": false
+      },
+      {
+       "value": "0.045 - 0.09",
+       "tokens": [
+        "0.045",
+        "0.09"
+       ],
+       "in_quote": false
+      },
+      {
+       "value": "1e15",
+       "tokens": [
+        "1015"
+       ],
+       "in_quote": false
+      },
+      {
+       "value": "10^15.7",
+       "tokens": [
+        "10",
+        "15.7"
+       ],
+       "in_quote": false
+      },
+      {
+       "value": "10^15.8",
+       "tokens": [
+        "10",
+        "15.8"
+       ],
+       "in_quote": false
+      },
+      {
+       "value": "1.6e-7 - 2e-7",
+       "tokens": [
+        "1.6",
+        "2"
+       ],
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Abstract",
+     "page": 1,
+     "quote": "emission from the so-called “strontium filament” in the equatorial disk. The presence of NH3"
+    },
+    "facility": "Australia Telescope Compact Array",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "strontium filament",
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(3,3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "evidence": {
+     "location": "Section 3",
+     "page": 3,
+     "quote": "seen in NH3 emission, but it is seen weakly in absorption"
+    },
+    "facility": "Australia Telescope Compact Array",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "kind": "other",
+      "limit": "none",
+      "method": "optical depth",
+      "unit": "",
+      "value": "0.002"
+     }
+    ],
+    "region": "equatorial dust condensations",
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(3,3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.002",
+       "tokens": [
+        "0.002"
+       ],
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Section 3",
+     "page": 3,
+     "quote": "The NH3 data also show a possible absorption feature"
+    },
+    "facility": "Australia Telescope Compact Array",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "line of sight to the star",
+    "species": "NH3",
+    "status": "tentative",
+    "transitions": [
+     "(3,3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "toolAction": "Finishing task",
+  "toolSummary": "Finish data extraction"
+ },
+ "audit_summary": {
+  "exact": 4
+ }
+}

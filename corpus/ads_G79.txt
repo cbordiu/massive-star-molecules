@@ -1,0 +1,10 @@
+# found 9
+2025A&A...703A.186R 2 | Millimetre continuum from luminous blue variable stars and their environs: NIKA2 observations and Vi
+2020EPJWC.22800023R 0 | NIKA2 observations around LBV stars Emission from stars and circumstellar material
+2019ApJ...876...70L 4 | Massive Young Stellar Objects and Outflow in the Infrared Dark Cloud G79.3+0.3
+2014MNRAS.440.1391A 17 | The candidate luminous blue variable G79.29+0.46: a comprehensive study of its ejecta through a mult
+2014ApJ...784L..21P 8 | A Luminous Blue Variable Star Interacting with a Nearby Infrared Dark Cloud
+2014A&A...564A..21R 17 | Ammonia observations in the LBV nebula G79.29+0.46. Discovery of a cold ring and some warm spots
+2011ApJ...739L..11U 20 | Expanded Very Large Array Observations of the Nebula Around G79.29+0.46
+2010ApJ...713..429J 25 | Multiple Shells Around G79.29+0.46 Revealed from Near-IR to Millimeter Data
+2008ApJ...681..355R 24 | Discovery of Warm and Dense Molecular Gas Surrounding the Ring Nebula G79.29+0.46

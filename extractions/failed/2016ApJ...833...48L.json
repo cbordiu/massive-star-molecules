@@ -1,0 +1,129 @@
+{
+ "bibcode": "2016ApJ...833...48L",
+ "ok": false,
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode, stream-json stdin",
+  "model": "gemini-3.1-pro-high",
+  "input_mode": "full text inline, no files, tool use rejected",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "prompt_sha256": "7716e7761b3a277dbc178ff8f51fbe119ac53e262a94782b0460cadf6a72b0fc",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "sources": {
+   "reading_order": {
+    "chars": 28257,
+    "sha256": "28d5d0dacd745cad53f8ace61cbbd04ef0f2e0aebd615655e53e5f8667583989"
+   },
+   "layout": {
+    "chars": 30722,
+    "sha256": "57caf5ed3a3e813fd27d1fa6097c3be2de816c5f5f9d661ca26d79319e6fc14b"
+   }
+  },
+  "source_sha256": "28d5d0dacd745cad53f8ace61cbbd04ef0f2e0aebd615655e53e5f8667583989",
+  "started": "2026-09-29T19:16:15+00:00",
+  "finished": "2026-09-29T19:24:28+00:00",
+  "conversation_id": "f30c7005-d72f-4204-bca7-ceec8dfaa0ed",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 0,
+   "total_tokens": 0
+  },
+  "status": "FAILED",
+  "attempts": [
+   {
+    "at": "2026-09-29T19:16:27+00:00",
+    "seconds": 12.8,
+    "ok": false,
+    "reason": "status ERROR: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h34m30s.",
+    "conversation_id": "a163d0eb-457c-4a5b-84c2-de9cb4d00250",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "total_tokens": 0
+    },
+    "events": {
+     "user_input": 1,
+     "error_message": 1
+    }
+   },
+   {
+    "at": "2026-09-29T19:16:51+00:00",
+    "seconds": 3.6,
+    "ok": false,
+    "reason": "status ERROR: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h34m6s.",
+    "conversation_id": "e88f881f-b36f-4a14-b81f-577fbb4e32e6",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "total_tokens": 0
+    },
+    "events": {
+     "user_input": 1,
+     "error_message": 1
+    }
+   },
+   {
+    "at": "2026-09-29T19:18:14+00:00",
+    "seconds": 23.0,
+    "ok": false,
+    "reason": "status ERROR: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h32m43s.",
+    "conversation_id": "c75c7685-0237-4445-b573-9a647c4c713c",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "total_tokens": 0
+    },
+    "events": {
+     "user_input": 1,
+     "error_message": 1
+    }
+   },
+   {
+    "at": "2026-09-29T19:20:17+00:00",
+    "seconds": 3.5,
+    "ok": false,
+    "reason": "status ERROR: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h30m40s.",
+    "conversation_id": "0a3f7b22-2170-45ca-a7b6-aca44049d82f",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "total_tokens": 0
+    },
+    "events": {
+     "user_input": 1,
+     "error_message": 1
+    }
+   },
+   {
+    "at": "2026-09-29T19:24:28+00:00",
+    "seconds": 10.2,
+    "ok": false,
+    "reason": "status ERROR: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 3h26m30s.",
+    "conversation_id": "f30c7005-d72f-4204-bca7-ceec8dfaa0ed",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 0,
+     "total_tokens": 0
+    },
+    "events": {
+     "user_input": 1,
+     "error_message": 1
+    }
+   }
+  ]
+ },
+ "raw_response": "",
+ "structured_output_used": false,
+ "extraction": null
+}

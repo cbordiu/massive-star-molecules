@@ -1,0 +1,1672 @@
+{
+ "bibcode": "2019MNRAS.490.1570B",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "7ec756d306c1c5c1feec7790adc1609d0aa6b786c7763c22e5e7b9e10db984a0",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "edcc9aa95e42ae8baba29acb887b36f5e2ec878aaed360b7d01b7fdcb5afd1d8",
+  "source_layout_sha256": "51fe75a68e0cd920b2a7c245ab4d63dee0ad89820eb09b608bc654fde58d30c5",
+  "started": "2026-09-29T18:13:25+00:00",
+  "finished": "2026-09-29T18:22:44+00:00",
+  "conversation_id": "3913efe2-a70d-4058-b07d-f576fd12fdf4",
+  "usage": {
+   "input_tokens": 65290,
+   "output_tokens": 26878,
+   "thinking_tokens": 16772,
+   "cache_read_tokens": 265221,
+   "total_tokens": 92168
+  },
+  "status": "SUCCESS",
+  "attempts": 2,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2019MNRAS.490.1570B\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports ALMA observations of CO, HCN, H13CN, and HCO+ towards the circumstellar environment of eta Car, measuring abundances and temperatures for the torus, an ejecta structure (the Peanut), and an absorbing bullet. All relevant records have been extracted from Table 1.\",\"records\":[{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"1e16\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"7.3e17\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"excitation_temperature\",\"limit\":\"none\",\"method\":\"dust temperature approximation\",\"unit\":\"K\",\"value\":\"190\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"velocity\",\"limit\":\"range\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-35, 0\"}],\"region\":\"Tor. A\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=3-2\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"8e13\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"1.13e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to CO\",\"value\":\"1.6e-3\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"isotopic_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to H13CN\",\"value\":\"0.99\"}],\"region\":\"Tor. A\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"4e13\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"1.14e15\"}],\"region\":\"Tor. A\",\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"1.4e13\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"1.48e14\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to CO\",\"value\":\"2.0e-4\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to HCN\",\"value\":\"0.13\"}],\"region\":\"Tor. A\",\"species\":\"HCO+\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"3e16\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"1.23e18\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"excitation_temperature\",\"limit\":\"none\",\"method\":\"dust temperature approximation\",\"unit\":\"K\",\"value\":\"170\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"velocity\",\"limit\":\"range\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-90, 20\"}],\"region\":\"Tor. B\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=3-2\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"1.4e14\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"1.72e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to CO\",\"value\":\"1.4e-3\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"isotopic_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to H13CN\",\"value\":\"0.94\"}],\"region\":\"Tor. B\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"1e14\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"1.82e15\"}],\"region\":\"Tor. B\",\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"7.5e13\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"4.24e14\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to CO\",\"value\":\"3.5e-4\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to HCN\",\"value\":\"0.25\"}],\"region\":\"Tor. B\",\"species\":\"HCO+\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"7e16\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"6.8e17\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"excitation_temperature\",\"limit\":\"none\",\"method\":\"dust temperature approximation\",\"unit\":\"K\",\"value\":\"350\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"velocity\",\"limit\":\"range\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-20, 70\"}],\"region\":\"Tor. C\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=3-2\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"1.1e14\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"3.54e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to CO\",\"value\":\"5.2e-3\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"isotopic_ratio\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"relative to H13CN\",\"value\":\"1.32\"}],\"region\":\"Tor. C\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"1e14\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"2.68e15\"}],\"region\":\"Tor. C\",\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"column_density\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"4.6e14\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"abundance_ratio\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"relative to CO\",\"value\":\"6.8e-4\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       \\u003c 4.6       \\u003c 6.8      5.2      \\u003c 0.12     1.32\"},\"kind\":\"abundance_ratio\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"relative to HCN\",\"value\":\"0.12\"}],\"region\":\"Tor. C\",\"species\":\"HCO+\",\"status\":\"not_detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"kind\":\"column_density\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"5.6e17\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"kind\":\"excitation_temperature\",\"limit\":\"none\",\"method\":\"dust temperature approximation\",\"unit\":\"K\",\"value\":\"500\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"kind\":\"velocity\",\"limit\":\"range\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-66, 81\"}],\"region\":\"Peanut\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"J=3-2\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"kind\":\"column_density\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"8.1e14\"}],\"region\":\"Peanut\",\"species\":\"HCN\",\"status\":\"not_detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"kind\":\"column_density\",\"limit\":\"upper\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"8.7e14\"}],\"region\":\"Peanut\",\"species\":\"H13CN\",\"status\":\"not_detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"4.4e14\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"LTE\",\"unit\":\"cm-2\",\"value\":\"1.416e16\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"kind\":\"abundance_ratio\",\"limit\":\"lower\",\"method\":\"LTE\",\"unit\":\"relative to CO\",\"value\":\"2.5e-2\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Peanut    500    (–66, +81)      \\u003c 0.56         \\u003c 0.81          \\u003c 0.87       141.6 ± 4.4    \\u003e 250      ...       \\u003e 18       ...\"},\"kind\":\"abundance_ratio\",\"limit\":\"lower\",\"method\":\"LTE\",\"unit\":\"relative to HCN\",\"value\":\"18\"}],\"region\":\"Peanut\",\"species\":\"HCO+\",\"status\":\"detected\",\"transitions\":[\"J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"kind\":\"column_density\",\"limit\":\"upper\",\"method\":\"transfer equation with LTE\",\"unit\":\"cm-2\",\"value\":\"2.8e17\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"kind\":\"excitation_temperature\",\"limit\":\"none\",\"method\":\"transfer equation with LTE\",\"unit\":\"K\",\"value\":\"500\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"kind\":\"velocity\",\"limit\":\"range\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-67, -49\"}],\"region\":\"Absorp\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"J=3-2\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"6e13\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"transfer equation with LTE\",\"unit\":\"cm-2\",\"value\":\"6.2e14\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"kind\":\"abundance_ratio\",\"limit\":\"lower\",\"method\":\"transfer equation with LTE\",\"unit\":\"relative to CO\",\"value\":\"2.2e-3\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"kind\":\"isotopic_ratio\",\"limit\":\"none\",\"method\":\"transfer equation with LTE\",\"unit\":\"relative to H13CN\",\"value\":\"0.89\"}],\"region\":\"Absorp\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"v=0 J=4-3\",\"v2=1 J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"5e13\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"transfer equation with LTE\",\"unit\":\"cm-2\",\"value\":\"7.0e14\"}],\"region\":\"Absorp\",\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[\"v=0 J=4-3\",\"v2=1 J=4-3\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"kind\":\"column_density\",\"limit\":\"upper\",\"method\":\"transfer equation with LTE\",\"unit\":\"cm-2\",\"value\":\"3.4e14\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":11,\"quote\":\"     Absorp    500    (–67, –49)      \\u003c 0.28       0.62±0.06       0.70±0.05         \\u003c 3.4        ...      \\u003e 2.2     \\u003c 0.55     0.89\"},\"kind\":\"abundance_ratio\",\"limit\":\"upper\",\"method\":\"transfer equation with LTE\",\"unit\":\"relative to HCN\",\"value\":\"0.55\"}],\"region\":\"Absorp\",\"species\":\"HCO+\",\"status\":\"not_detected\",\"transitions\":[\"J=4-3\"]}],\"toolAction\":\"Providing extracted data\",\"toolSummary\":\"Provide results\"}\n",
+ "extraction": {
+  "bibcode": "2019MNRAS.490.1570B",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports ALMA observations of CO, HCN, H13CN, and HCO+ towards the circumstellar environment of eta Car, measuring abundances and temperatures for the torus, an ejecta structure (the Peanut), and an absorbing bullet. All relevant records have been extracted from Table 1.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "1e16",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "7.3e17"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "excitation_temperature",
+      "limit": "none",
+      "method": "dust temperature approximation",
+      "unit": "K",
+      "value": "190"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "velocity",
+      "limit": "range",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-35, 0"
+     }
+    ],
+    "region": "Tor. A",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=3-2"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "7.3e17",
+       "tokens": [
+        "7.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "190",
+       "tokens": [
+        "190"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-35, 0",
+       "tokens": [
+        "35",
+        "0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "8e13",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "1.13e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to CO",
+      "value": "1.6e-3"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "isotopic_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to H13CN",
+      "value": "0.99"
+     }
+    ],
+    "region": "Tor. A",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "1.13e15",
+       "tokens": [
+        "1.13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.6e-3",
+       "tokens": [
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.99",
+       "tokens": [
+        "0.99"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "4e13",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "1.14e15"
+     }
+    ],
+    "region": "Tor. A",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "1.14e15",
+       "tokens": [
+        "1.14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "1.4e13",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "1.48e14"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to CO",
+      "value": "2.0e-4"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. A    190     (–35, +0)    0.73 ± 0.01    1.13 ± 0.08     1.14 ± 0.04    1.48 ± 0.14     2.0       1.6       0.13      0.99"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to HCN",
+      "value": "0.13"
+     }
+    ],
+    "region": "Tor. A",
+    "species": "HCO+",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "1.48e14",
+       "tokens": [
+        "1.48"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0e-4",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.13",
+       "tokens": [
+        "0.13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "3e16",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "1.23e18"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "excitation_temperature",
+      "limit": "none",
+      "method": "dust temperature approximation",
+      "unit": "K",
+      "value": "170"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "velocity",
+      "limit": "range",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-90, 20"
+     }
+    ],
+    "region": "Tor. B",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=3-2"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "1.23e18",
+       "tokens": [
+        "1.23"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "170",
+       "tokens": [
+        "170"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-90, 20",
+       "tokens": [
+        "90",
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "1.4e14",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "1.72e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to CO",
+      "value": "1.4e-3"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "isotopic_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to H13CN",
+      "value": "0.94"
+     }
+    ],
+    "region": "Tor. B",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "1.72e15",
+       "tokens": [
+        "1.72"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.4e-3",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.94",
+       "tokens": [
+        "0.94"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "1e14",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "1.82e15"
+     }
+    ],
+    "region": "Tor. B",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "1.82e15",
+       "tokens": [
+        "1.82"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "7.5e13",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "4.24e14"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to CO",
+      "value": "3.5e-4"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. B    170    (–90, +20)    1.23 ± 0.03    1.72 ± 0.14     1.82 ± 0.10    4.24 ± 0.75     3.5       1.4       0.25      0.94"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to HCN",
+      "value": "0.25"
+     }
+    ],
+    "region": "Tor. B",
+    "species": "HCO+",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "4.24e14",
+       "tokens": [
+        "4.24"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.5e-4",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.25",
+       "tokens": [
+        "0.25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "7e16",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "6.8e17"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "excitation_temperature",
+      "limit": "none",
+      "method": "dust temperature approximation",
+      "unit": "K",
+      "value": "350"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "velocity",
+      "limit": "range",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-20, 70"
+     }
+    ],
+    "region": "Tor. C",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=3-2"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "6.8e17",
+       "tokens": [
+        "6.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "350",
+       "tokens": [
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-20, 70",
+       "tokens": [
+        "20",
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "1.1e14",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "3.54e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to CO",
+      "value": "5.2e-3"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "isotopic_ratio",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "relative to H13CN",
+      "value": "1.32"
+     }
+    ],
+    "region": "Tor. C",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "3.54e15",
+       "tokens": [
+        "3.54"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.2e-3",
+       "tokens": [
+        "5.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.32",
+       "tokens": [
+        "1.32"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "1e14",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "2.68e15"
+     }
+    ],
+    "region": "Tor. C",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "2.68e15",
+       "tokens": [
+        "2.68"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "column_density",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "4.6e14"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "abundance_ratio",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "relative to CO",
+      "value": "6.8e-4"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Tor. C    350    (-20, +70)    0.68 ± 0.07    3.54 ± 0.11     2.68 ± 0.10       < 4.6       < 6.8      5.2      < 0.12     1.32"
+      },
+      "kind": "abundance_ratio",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "relative to HCN",
+      "value": "0.12"
+     }
+    ],
+    "region": "Tor. C",
+    "species": "HCO+",
+    "status": "not_detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "4.6e14",
+       "tokens": [
+        "4.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.8e-4",
+       "tokens": [
+        "6.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.12",
+       "tokens": [
+        "0.12"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+      },
+      "kind": "column_density",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "5.6e17"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+      },
+      "kind": "excitation_temperature",
+      "limit": "none",
+      "method": "dust temperature approximation",
+      "unit": "K",
+      "value": "500"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+      },
+      "kind": "velocity",
+      "limit": "range",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-66, 81"
+     }
+    ],
+    "region": "Peanut",
+    "species": "CO",
+    "status": "not_detected",
+    "transitions": [
+     "J=3-2"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "5.6e17",
+       "tokens": [
+        "5.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-66, 81",
+       "tokens": [
+        "66",
+        "81"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+      },
+      "kind": "column_density",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "8.1e14"
+     }
+    ],
+    "region": "Peanut",
+    "species": "HCN",
+    "status": "not_detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "8.1e14",
+       "tokens": [
+        "8.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+      },
+      "kind": "column_density",
+      "limit": "upper",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "8.7e14"
+     }
+    ],
+    "region": "Peanut",
+    "species": "H13CN",
+    "status": "not_detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "8.7e14",
+       "tokens": [
+        "8.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "4.4e14",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "LTE",
+      "unit": "cm-2",
+      "value": "1.416e16"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+      },
+      "kind": "abundance_ratio",
+      "limit": "lower",
+      "method": "LTE",
+      "unit": "relative to CO",
+      "value": "2.5e-2"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Peanut    500    (–66, +81)      < 0.56         < 0.81          < 0.87       141.6 ± 4.4    > 250      ...       > 18       ..."
+      },
+      "kind": "abundance_ratio",
+      "limit": "lower",
+      "method": "LTE",
+      "unit": "relative to HCN",
+      "value": "18"
+     }
+    ],
+    "region": "Peanut",
+    "species": "HCO+",
+    "status": "detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "1.416e16",
+       "tokens": [
+        "1.416"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "2.5e-2",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "18",
+       "tokens": [
+        "18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+      },
+      "kind": "column_density",
+      "limit": "upper",
+      "method": "transfer equation with LTE",
+      "unit": "cm-2",
+      "value": "2.8e17"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+      },
+      "kind": "excitation_temperature",
+      "limit": "none",
+      "method": "transfer equation with LTE",
+      "unit": "K",
+      "value": "500"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+      },
+      "kind": "velocity",
+      "limit": "range",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-67, -49"
+     }
+    ],
+    "region": "Absorp",
+    "species": "CO",
+    "status": "not_detected",
+    "transitions": [
+     "J=3-2"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "2.8e17",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-67, -49",
+       "tokens": [
+        "67",
+        "49"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "6e13",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "transfer equation with LTE",
+      "unit": "cm-2",
+      "value": "6.2e14"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+      },
+      "kind": "abundance_ratio",
+      "limit": "lower",
+      "method": "transfer equation with LTE",
+      "unit": "relative to CO",
+      "value": "2.2e-3"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+      },
+      "kind": "isotopic_ratio",
+      "limit": "none",
+      "method": "transfer equation with LTE",
+      "unit": "relative to H13CN",
+      "value": "0.89"
+     }
+    ],
+    "region": "Absorp",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=4-3",
+     "v2=1 J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "6.2e14",
+       "tokens": [
+        "6.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "2.2e-3",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.89",
+       "tokens": [
+        "0.89"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "5e13",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "transfer equation with LTE",
+      "unit": "cm-2",
+      "value": "7.0e14"
+     }
+    ],
+    "region": "Absorp",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=4-3",
+     "v2=1 J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "7.0e14",
+       "tokens": [
+        "7.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 11,
+     "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+      },
+      "kind": "column_density",
+      "limit": "upper",
+      "method": "transfer equation with LTE",
+      "unit": "cm-2",
+      "value": "3.4e14"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 11,
+       "quote": "     Absorp    500    (–67, –49)      < 0.28       0.62±0.06       0.70±0.05         < 3.4        ...      > 2.2     < 0.55     0.89"
+      },
+      "kind": "abundance_ratio",
+      "limit": "upper",
+      "method": "transfer equation with LTE",
+      "unit": "relative to HCN",
+      "value": "0.55"
+     }
+    ],
+    "region": "Absorp",
+    "species": "HCO+",
+    "status": "not_detected",
+    "transitions": [
+     "J=4-3"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "3.4e14",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.55",
+       "tokens": [
+        "0.55"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "toolAction": "Providing extracted data",
+  "toolSummary": "Provide results"
+ },
+ "audit_summary": {
+  "exact": 20
+ }
+}

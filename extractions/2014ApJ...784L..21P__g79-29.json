@@ -1,0 +1,320 @@
+{
+ "bibcode": "2014ApJ...784L..21P",
+ "star": "g79-29",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "fb96a82a00f67febbcfbb3eaf0a0311ff2b72e5e35acd05b0ef8c9afb9199999",
+  "source_layout_sha256": "8433994b1f7f65da76b191b529fdfdaef9c190d9749cfe3991360e555f69f175",
+  "finished": "2026-09-29T19:41:34+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2014ApJ...784L..21P",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "JVLA+Effelsberg NH3 (1,1),(2,2) and JVLA c-C3H2 toward the G79A clump of IRDC G79.3+0.3 at the SW border of the LBV inner shell. Extracted only components the paper ties to the LBV shell (NE/N cores on the shell, the 'hot slab' G79An, the shock-enhanced NH3 abundance in NW G79A, the possibly radiatively heated SW part and the PDR-like c-C3H2 layer); the bulk 1 km/s IRDC emission (linewidth 0.3-0.4 km/s, Trot 8-10 K, X range 1e-8-9e-8 over the clump, dust mass and density of G79A) is excluded.",
+  "records": [
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(2,2)"
+    ],
+    "region": "'hot slab' G79An at the interface between the LBV inner shell and the G79A clump (IRDC), velocity components at 2.3 and ~-2 km/s; not detected in (1,1)",
+    "facility": "JVLA D configuration + Effelsberg 100 m (combined)",
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "lower limit from non-detection of NH3 (1,1)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "Since G79An is not detected in NH3 (1,1), we\ninfer a lower limit of T rot of 40 K"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "2.3",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity of NH3 (2,2) component",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "The velocity components (different to 1 km s−1\nof the IRDC) with higher intensity are found at 2.3 and ∼\n−2 km s−1 , and are detected only in the NH3 (2,2) line."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "-2",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity of NH3 (2,2) component",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "The velocity components (different to 1 km s−1\nof the IRDC) with higher intensity are found at 2.3 and ∼\n−2 km s−1 , and are detected only in the NH3 (2,2) line."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "These velocity components point to the presence of a ‘hot slab’ at the interface\nbetween the LBV shell and G79A, which is not associated\nwith 8 or 70 µm point-sources (Fig. 4)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.3",
+       "tokens": [
+        "2.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-2",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(1,1)"
+    ],
+    "region": "NE and N cores north of G79A, spatially coincident with the LBV inner shell traced at 6 cm",
+    "facility": "JVLA D configuration + Effelsberg 100 m (combined)",
+    "quantities": [
+     {
+      "kind": "line_width",
+      "value": "0.5",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "hyperfine fit of NH3 (1,1)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "the linewidth of NH3 (1,1) in the northern cores is 0.5 km s−1 ,"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "-0.1",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "additional velocity component in the NE core",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "the NE core presents an additional velocity component at ∼ −0.1 km s−1 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "Thus, NH3 emission at the\nsame velocity as the IRDC is clearly found associated with\nthe LBV shell."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-0.1",
+       "tokens": [
+        "0.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "northwestern part of the G79A clump (IRDC) near the CO shock position, interpreted as shocked by the expanding LBV shell (ambiguous: IRDC gas modified by the LBV)",
+    "facility": "JVLA D configuration + Effelsberg 100 m (combined)",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "9e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "N(NH3) from (1,1)/(2,2) fits; N(H2) from 1.2 mm continuum (Motte et al. 2007), Tdust = 10 K; peak value of the enhancement",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 5",
+       "quote": "First, we find an increase of the NH3 abundance towards the\nnorthwest of G79A, of one order of magnitude (up to 9×10−8)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5",
+     "quote": "suggests that the north(western) part of the G79A clump is\nbeing shocked by the expanding shell of the LBV star"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "9e-8",
+       "tokens": [
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "southwestern part of the G79A clump (IRDC), temperature enhancement attributed to possible external (radiative) heating by the LBV (ambiguous attribution)",
+    "facility": "JVLA D configuration + Effelsberg 100 m (combined)",
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "12-13",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "NH3 (1,1)/(2,2); maximum of the enhancement",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 5",
+       "quote": "This is suggested by a temperature\nenhancement (up to 12–13 K)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5",
+     "quote": "Furthermore, our study suggests that the interaction of\nthe LBV shell with the G79A clump is not only through\nshocks, but also radiative."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "12-13",
+       "tokens": [
+        "12",
+        "13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "c-C3H2",
+    "status": "detected",
+    "transitions": [
+     "1(1,0)-1(0,1)"
+    ],
+    "region": "outer layers of the western/southern edges of G79A (PDR-like layer bathed by radiation probably from the LBV; ambiguous: IRDC clump edge)",
+    "facility": "JVLA D configuration",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5",
+     "quote": "Moreover, in this southwestern region of\nG79A, c-C3 H2 seems to trace the outer layers of the clump as\ncompared to NH3 (Fig. 5)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 5
+ }
+}

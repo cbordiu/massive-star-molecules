@@ -1,0 +1,1959 @@
+{
+ "bibcode": "2026ApJ..1005L..34B",
+ "star": "hd-87643",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "4ce5169f95aa343e3fd51c3fec9c0029e16489147f6b378bdae49af41e672129",
+  "source_layout_sha256": "277c16f3be6a359119e40de9030157553f534da695f521acb38ce79fe2d641f4",
+  "finished": "2026-09-29T19:39:03+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2026ApJ..1005L..34B",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "ALMA ACA Band 6 (1.3 mm) survey of HD 87643: 13 lines of 10 species (CO, 13CO, OCS, O13CS, SO, SO2, 33SO, HNCO, H2CO, 13CS) detected toward the star, with MADCUBA LTE column densities and abundances at Tex = 50 and 100 K, plus a 33SO2 upper limit and isotopic/abundance ratios. NAUTILUS chemical-model outputs (density (0.3-1.6)e7 cm-3, chemical time (0.9-2.7)e4 yr), the dust mass and continuum flux are not species-specific and were not extracted as quantities.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "central emission component at the stellar position (circumbinary structure), plus dispersed clumps in the nebula",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-18.1",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO              −18.1 ± 0.1          3.7 ± 0.1           (7.59 ± 0.17) × 1016                                 10−4 a                               (1.15 ± 0.03) × 1017                           10−4 a"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "3.7",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO              −18.1 ± 0.1          3.7 ± 0.1           (7.59 ± 0.17) × 1016                                 10−4 a                               (1.15 ± 0.03) × 1017                           10−4 a"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "7.59e16",
+      "error": "0.17e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO              −18.1 ± 0.1          3.7 ± 0.1           (7.59 ± 0.17) × 1016                                 10−4 a                               (1.15 ± 0.03) × 1017                           10−4 a"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "Standard reference value adopted (no direct H2 measurement)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO              −18.1 ± 0.1          3.7 ± 0.1           (7.59 ± 0.17) × 1016                                 10−4 a                               (1.15 ± 0.03) × 1017                           10−4 a"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.15e17",
+      "error": "0.03e17",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO              −18.1 ± 0.1          3.7 ± 0.1           (7.59 ± 0.17) × 1016                                 10−4 a                               (1.15 ± 0.03) × 1017                           10−4 a"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "Standard reference value adopted (no direct H2 measurement)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO              −18.1 ± 0.1          3.7 ± 0.1           (7.59 ± 0.17) × 1016                                 10−4 a                               (1.15 ± 0.03) × 1017                           10−4 a"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.56",
+      "error": "",
+      "limit": "none",
+      "unit": "optical depth (tau)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "The exceptions are CO\n(τ = 0.56) and 13CO (τ = 0.22)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "CO and 13CO J = 2 → 1 transitions were adopted as a"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "-18.1",
+       "tokens": [
+        "18.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.7",
+       "tokens": [
+        "3.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.59e16",
+       "tokens": [
+        "7.59"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.15e17",
+       "tokens": [
+        "1.15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.56",
+       "tokens": [
+        "0.56"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "central emission component at the stellar position (circumbinary structure), plus dispersed clumps in the nebula",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-18.2",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO            −18.2 ± 0.1          2.9 ± 0.1           (2.57 ± 0.79) × 1016                              3.3 × 10−5                              (4.17 ± 0.13) × 1016                        3.6 × 10−5"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "2.9",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO            −18.2 ± 0.1          2.9 ± 0.1           (2.57 ± 0.79) × 1016                              3.3 × 10−5                              (4.17 ± 0.13) × 1016                        3.6 × 10−5"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.57e16",
+      "error": "0.79e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO            −18.2 ± 0.1          2.9 ± 0.1           (2.57 ± 0.79) × 1016                              3.3 × 10−5                              (4.17 ± 0.13) × 1016                        3.6 × 10−5"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO            −18.2 ± 0.1          2.9 ± 0.1           (2.57 ± 0.79) × 1016                              3.3 × 10−5                              (4.17 ± 0.13) × 1016                        3.6 × 10−5"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "4.17e16",
+      "error": "0.13e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO            −18.2 ± 0.1          2.9 ± 0.1           (2.57 ± 0.79) × 1016                              3.3 × 10−5                              (4.17 ± 0.13) × 1016                        3.6 × 10−5"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.6e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CO            −18.2 ± 0.1          2.9 ± 0.1           (2.57 ± 0.79) × 1016                              3.3 × 10−5                              (4.17 ± 0.13) × 1016                        3.6 × 10−5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.22",
+      "error": "",
+      "limit": "none",
+      "unit": "optical depth (tau)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "The exceptions are CO\n(τ = 0.56) and 13CO (τ = 0.22)"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3-4",
+      "error": "",
+      "limit": "range",
+      "unit": "CO/13CO (12CO relative to 13CO)",
+      "method": "ratio of MADCUBA column densities (Tex = 50 and 100 K); treated as lower limit due to opacity",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "these values yield a\n[CO/13CO] of ∼3–4, a remarkably low value"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "lower",
+      "unit": "12CO/13CO (relative to 13CO)",
+      "method": "from Table 2 column densities; regarded as a strict lower limit because of optical depth",
+      "evidence": {
+       "page": 9,
+       "location": "Appendix B",
+       "quote": "isotopic ratio [12CO/13CO] ∼ 3. This is an exceptionally low"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "CO and 13CO J = 2 → 1 transitions were adopted as a"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "-18.2",
+       "tokens": [
+        "18.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.9",
+       "tokens": [
+        "2.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.57e16",
+       "tokens": [
+        "2.57"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.3e-5",
+       "tokens": [
+        "3.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.17e16",
+       "tokens": [
+        "4.17"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.6e-5",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.22",
+       "tokens": [
+        "0.22"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3-4",
+       "tokens": [
+        "3",
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "OCS",
+    "status": "detected",
+    "transitions": [
+     "18 → 17",
+     "19 → 18"
+    ],
+    "region": "central unresolved component at the stellar position (likely circumbinary envelope)",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-17.9",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "OCS             −17.9 ± 0.1          2.5 ± 0.2           (2.09 ± 0.15) × 1013                              2.8 × 10−8                              (1.51 ± 0.11) × 1013                        1.3 × 10−8"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "2.5",
+      "error": "0.2",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "OCS             −17.9 ± 0.1          2.5 ± 0.2           (2.09 ± 0.15) × 1013                              2.8 × 10−8                              (1.51 ± 0.11) × 1013                        1.3 × 10−8"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.09e13",
+      "error": "0.15e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "OCS             −17.9 ± 0.1          2.5 ± 0.2           (2.09 ± 0.15) × 1013                              2.8 × 10−8                              (1.51 ± 0.11) × 1013                        1.3 × 10−8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.8e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "OCS             −17.9 ± 0.1          2.5 ± 0.2           (2.09 ± 0.15) × 1013                              2.8 × 10−8                              (1.51 ± 0.11) × 1013                        1.3 × 10−8"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.51e13",
+      "error": "0.11e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "OCS             −17.9 ± 0.1          2.5 ± 0.2           (2.09 ± 0.15) × 1013                              2.8 × 10−8                              (1.51 ± 0.11) × 1013                        1.3 × 10−8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.3e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "OCS             −17.9 ± 0.1          2.5 ± 0.2           (2.09 ± 0.15) × 1013                              2.8 × 10−8                              (1.51 ± 0.11) × 1013                        1.3 × 10−8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "56",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "MADCUBA fit to two OCS transitions (coarse estimate)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "they yield coarse estimates of 56 and 48 K, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "this work marks the first detection of sulfurbearing species toward an sgB[e] star"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "-17.9",
+       "tokens": [
+        "17.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.5",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.09e13",
+       "tokens": [
+        "2.09"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.8e-8",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.51e13",
+       "tokens": [
+        "1.51"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e-8",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "56",
+       "tokens": [
+        "56"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "O13CS",
+    "status": "detected",
+    "transitions": [
+     "19 → 18"
+    ],
+    "region": "central unresolved component at the stellar position (likely circumbinary envelope)",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-18.4",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "O13CS           −18.4 ± 0.1             1.5b             (8.91 ± 1.02) × 1012                              1.2 × 10−8                              (6.17 ± 0.81) × 1012                        5.4 × 10−9"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "1.5",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit (fixed value, for fitting convergence)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "O13CS           −18.4 ± 0.1             1.5b             (8.91 ± 1.02) × 1012                              1.2 × 10−8                              (6.17 ± 0.81) × 1012                        5.4 × 10−9"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "8.91e12",
+      "error": "1.02e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "O13CS           −18.4 ± 0.1             1.5b             (8.91 ± 1.02) × 1012                              1.2 × 10−8                              (6.17 ± 0.81) × 1012                        5.4 × 10−9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.2e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "O13CS           −18.4 ± 0.1             1.5b             (8.91 ± 1.02) × 1012                              1.2 × 10−8                              (6.17 ± 0.81) × 1012                        5.4 × 10−9"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.17e12",
+      "error": "0.81e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "O13CS           −18.4 ± 0.1             1.5b             (8.91 ± 1.02) × 1012                              1.2 × 10−8                              (6.17 ± 0.81) × 1012                        5.4 × 10−9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.4e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "O13CS           −18.4 ± 0.1             1.5b             (8.91 ± 1.02) × 1012                              1.2 × 10−8                              (6.17 ± 0.81) × 1012                        5.4 × 10−9"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "this work marks the first detection of sulfurbearing species toward an sgB[e] star"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "-18.4",
+       "tokens": [
+        "18.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.91e12",
+       "tokens": [
+        "8.91"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e-8",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.17e12",
+       "tokens": [
+        "6.17"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.4e-9",
+       "tokens": [
+        "5.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "65 → 54"
+    ],
+    "region": "central unresolved component at the stellar position (likely circumbinary envelope)",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-18.0",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO              −18.0 ± 0.1          2.4 ± 0.1           (5.62 ± 0.07) × 1013                              7.4 × 10−8                              (8.32 ± 0.11) × 1013                        7.2 × 10−8"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "2.4",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO              −18.0 ± 0.1          2.4 ± 0.1           (5.62 ± 0.07) × 1013                              7.4 × 10−8                              (8.32 ± 0.11) × 1013                        7.2 × 10−8"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5.62e13",
+      "error": "0.07e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO              −18.0 ± 0.1          2.4 ± 0.1           (5.62 ± 0.07) × 1013                              7.4 × 10−8                              (8.32 ± 0.11) × 1013                        7.2 × 10−8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.4e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO              −18.0 ± 0.1          2.4 ± 0.1           (5.62 ± 0.07) × 1013                              7.4 × 10−8                              (8.32 ± 0.11) × 1013                        7.2 × 10−8"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "8.32e13",
+      "error": "0.11e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO              −18.0 ± 0.1          2.4 ± 0.1           (5.62 ± 0.07) × 1013                              7.4 × 10−8                              (8.32 ± 0.11) × 1013                        7.2 × 10−8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.2e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO              −18.0 ± 0.1          2.4 ± 0.1           (5.62 ± 0.07) × 1013                              7.4 × 10−8                              (8.32 ± 0.11) × 1013                        7.2 × 10−8"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "the sulfur oxides SO and SO2 and other sulfur-bearing species, marking the first detection of these molecules in an\nearly-type evolved massive star"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "-18.0",
+       "tokens": [
+        "18.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.4",
+       "tokens": [
+        "2.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.62e13",
+       "tokens": [
+        "5.62"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.4e-8",
+       "tokens": [
+        "7.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.32e13",
+       "tokens": [
+        "8.32"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.2e-8",
+       "tokens": [
+        "7.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "227,15 → 236,18"
+    ],
+    "region": "central unresolved component at the stellar position (likely circumbinary envelope)",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-18.4",
+      "error": "0.2",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO2             −18.4 ± 0.2          3.5 ± 0.5           (8.51 ± 1.17) × 1015                              1.1 × 10−5                              (7.24 ± 0.98) × 1014                        6.3 × 10−7"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "3.5",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO2             −18.4 ± 0.2          3.5 ± 0.5           (8.51 ± 1.17) × 1015                              1.1 × 10−5                              (7.24 ± 0.98) × 1014                        6.3 × 10−7"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "8.51e15",
+      "error": "1.17e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO2             −18.4 ± 0.2          3.5 ± 0.5           (8.51 ± 1.17) × 1015                              1.1 × 10−5                              (7.24 ± 0.98) × 1014                        6.3 × 10−7"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO2             −18.4 ± 0.2          3.5 ± 0.5           (8.51 ± 1.17) × 1015                              1.1 × 10−5                              (7.24 ± 0.98) × 1014                        6.3 × 10−7"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "7.24e14",
+      "error": "0.98e14",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO2             −18.4 ± 0.2          3.5 ± 0.5           (8.51 ± 1.17) × 1015                              1.1 × 10−5                              (7.24 ± 0.98) × 1014                        6.3 × 10−7"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "6.3e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO2             −18.4 ± 0.2          3.5 ± 0.5           (8.51 ± 1.17) × 1015                              1.1 × 10−5                              (7.24 ± 0.98) × 1014                        6.3 × 10−7"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "10-150",
+      "error": "",
+      "limit": "range",
+      "unit": "SO2 relative to SO",
+      "method": "ratio of MADCUBA LTE abundances at Tex = 50 and 100 K",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "stands out as an extreme case, with SO2 found to be 10–150\ntimes more abundant than SO."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE, Tex = 50 K, X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "At Tex = 50 K, X(SO2) = 1.1 × 10−5 is\nclose to the cosmic elemental abundance of sulfur"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "the sulfur oxides SO and SO2 and other sulfur-bearing species, marking the first detection of these molecules in an\nearly-type evolved massive star"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "-18.4",
+       "tokens": [
+        "18.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.5",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.51e15",
+       "tokens": [
+        "8.51"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.1e-5",
+       "tokens": [
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.24e14",
+       "tokens": [
+        "7.24"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.3e-7",
+       "tokens": [
+        "6.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10-150",
+       "tokens": [
+        "10-150"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.1e-5",
+       "tokens": [
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "33SO",
+    "status": "detected",
+    "transitions": [
+     "65 → 54, F = 15/2 → 13/2"
+    ],
+    "region": "central unresolved component at the stellar position (likely circumbinary envelope)",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-18.4",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO            −18.4 ± 0.1          2.1 ± 0.3           (3.80 ± 0.30) × 1012                              5.0 × 10−9                              (5.89 ± 0.46) × 1012                        5.1 × 10−9"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "2.1",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO            −18.4 ± 0.1          2.1 ± 0.3           (3.80 ± 0.30) × 1012                              5.0 × 10−9                              (5.89 ± 0.46) × 1012                        5.1 × 10−9"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3.80e12",
+      "error": "0.30e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO            −18.4 ± 0.1          2.1 ± 0.3           (3.80 ± 0.30) × 1012                              5.0 × 10−9                              (5.89 ± 0.46) × 1012                        5.1 × 10−9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.0e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO            −18.4 ± 0.1          2.1 ± 0.3           (3.80 ± 0.30) × 1012                              5.0 × 10−9                              (5.89 ± 0.46) × 1012                        5.1 × 10−9"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5.89e12",
+      "error": "0.46e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO            −18.4 ± 0.1          2.1 ± 0.3           (3.80 ± 0.30) × 1012                              5.0 × 10−9                              (5.89 ± 0.46) × 1012                        5.1 × 10−9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.1e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "SO            −18.4 ± 0.1          2.1 ± 0.3           (3.80 ± 0.30) × 1012                              5.0 × 10−9                              (5.89 ± 0.46) × 1012                        5.1 × 10−9"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "15",
+      "error": "",
+      "limit": "none",
+      "unit": "32SO/33SO (SO relative to 33SO)",
+      "method": "ratio of MADCUBA column densities",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "reveals an exceptionally low 32SO/33SO ratio of ∼15."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "this work marks the first detection of sulfurbearing species toward an sgB[e] star"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "-18.4",
+       "tokens": [
+        "18.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.1",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.80e12",
+       "tokens": [
+        "3.80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.0e-9",
+       "tokens": [
+        "5.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.89e12",
+       "tokens": [
+        "5.89"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.1e-9",
+       "tokens": [
+        "5.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HNCO",
+    "status": "detected",
+    "transitions": [
+     "101,10 → 91,9"
+    ],
+    "region": "central unresolved component at the stellar position (likely circumbinary envelope)",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-17.6",
+      "error": "0.2",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "HNCO            −17.6 ± 0.2          2.3 ± 0.5           (3.63 ± 0.55) × 1012                              4.8 × 10−9                              (3.72 ± 0.58) × 1012                        3.2 × 10−9"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "2.3",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "HNCO            −17.6 ± 0.2          2.3 ± 0.5           (3.63 ± 0.55) × 1012                              4.8 × 10−9                              (3.72 ± 0.58) × 1012                        3.2 × 10−9"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3.63e12",
+      "error": "0.55e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "HNCO            −17.6 ± 0.2          2.3 ± 0.5           (3.63 ± 0.55) × 1012                              4.8 × 10−9                              (3.72 ± 0.58) × 1012                        3.2 × 10−9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.8e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "HNCO            −17.6 ± 0.2          2.3 ± 0.5           (3.63 ± 0.55) × 1012                              4.8 × 10−9                              (3.72 ± 0.58) × 1012                        3.2 × 10−9"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3.72e12",
+      "error": "0.58e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "HNCO            −17.6 ± 0.2          2.3 ± 0.5           (3.63 ± 0.55) × 1012                              4.8 × 10−9                              (3.72 ± 0.58) × 1012                        3.2 × 10−9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.2e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "HNCO            −17.6 ± 0.2          2.3 ± 0.5           (3.63 ± 0.55) × 1012                              4.8 × 10−9                              (3.72 ± 0.58) × 1012                        3.2 × 10−9"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "HNCO                 101,10 → 91,9                 90.57          218.981"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "-17.6",
+       "tokens": [
+        "17.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.3",
+       "tokens": [
+        "2.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.63e12",
+       "tokens": [
+        "3.63"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.8e-9",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.72e12",
+       "tokens": [
+        "3.72"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.2e-9",
+       "tokens": [
+        "3.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H2CO",
+    "status": "detected",
+    "transitions": [
+     "30,3 → 20,2",
+     "32,2 → 22,1",
+     "32,1 → 22,0"
+    ],
+    "region": "central unresolved component at the stellar position (likely circumbinary envelope)",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-18.3",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "H2CO            −18.3 ± 0.1          3.0 ± 0.1           (1.15 ± 0.11) × 1013                              1.5 × 10−8                                      ⋯c                                       ⋯"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "3.0",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "H2CO            −18.3 ± 0.1          3.0 ± 0.1           (1.15 ± 0.11) × 1013                              1.5 × 10−8                                      ⋯c                                       ⋯"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.15e13",
+      "error": "0.11e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "H2CO            −18.3 ± 0.1          3.0 ± 0.1           (1.15 ± 0.11) × 1013                              1.5 × 10−8                                      ⋯c                                       ⋯"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.5e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "H2CO            −18.3 ± 0.1          3.0 ± 0.1           (1.15 ± 0.11) × 1013                              1.5 × 10−8                                      ⋯c                                       ⋯"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "48",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "MADCUBA fit to three H2CO transitions (coarse estimate)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "they yield coarse estimates of 56 and 48 K, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "H2CO                   30,3 → 20,2                 10.48          218.222"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "-18.3",
+       "tokens": [
+        "18.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.0",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.15e13",
+       "tokens": [
+        "1.15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e-8",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "48",
+       "tokens": [
+        "48"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CS",
+    "status": "detected",
+    "transitions": [
+     "5→4"
+    ],
+    "region": "central unresolved component at the stellar position (likely circumbinary envelope)",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-18.2",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "km s-1 (VLSR)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CS            −18.2 ± 0.3          2.7 ± 0.8           (5.89 ± 1.41) × 1011                              7.8 × 10−10                             (8.32 ± 2.00) × 1011                        7.2 × 10−10"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "2.7",
+      "error": "0.8",
+      "limit": "none",
+      "unit": "km s-1 (FWHM)",
+      "method": "MADCUBA LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CS            −18.2 ± 0.3          2.7 ± 0.8           (5.89 ± 1.41) × 1011                              7.8 × 10−10                             (8.32 ± 2.00) × 1011                        7.2 × 10−10"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5.89e11",
+      "error": "1.41e11",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CS            −18.2 ± 0.3          2.7 ± 0.8           (5.89 ± 1.41) × 1011                              7.8 × 10−10                             (8.32 ± 2.00) × 1011                        7.2 × 10−10"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.8e-10",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 50 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CS            −18.2 ± 0.3          2.7 ± 0.8           (5.89 ± 1.41) × 1011                              7.8 × 10−10                             (8.32 ± 2.00) × 1011                        7.2 × 10−10"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "8.32e11",
+      "error": "2.00e11",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CS            −18.2 ± 0.3          2.7 ± 0.8           (5.89 ± 1.41) × 1011                              7.8 × 10−10                             (8.32 ± 2.00) × 1011                        7.2 × 10−10"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.2e-10",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "MADCUBA LTE fit (AUTOFIT), fixed Tex = 100 K; relative to N(CO) with adopted X(CO/H2) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "CS            −18.2 ± 0.3          2.7 ± 0.8           (5.89 ± 1.41) × 1011                              7.8 × 10−10                             (8.32 ± 2.00) × 1011                        7.2 × 10−10"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "this work marks the first detection of sulfurbearing species toward an sgB[e] star"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "-18.2",
+       "tokens": [
+        "18.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.7",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.89e11",
+       "tokens": [
+        "5.89"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.8e-10",
+       "tokens": [
+        "7.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.32e11",
+       "tokens": [
+        "8.32"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.2e-10",
+       "tokens": [
+        "7.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "33SO2",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "central unresolved component at the stellar position (likely circumbinary envelope)",
+    "facility": "ALMA ACA (7 m array) Band 6",
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6e13",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "MADCUBA, 3σ upper limit",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "we\ndetermine a 3σ upper limit N(33SO2) < 6 × 1013 cm−2."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "140",
+      "error": "",
+      "limit": "lower",
+      "unit": "32S/33S (SO2 relative to 33SO2)",
+      "method": "from 33SO2 upper limit and SO2 column density",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "This\nupper limit implies a close-to-standard (solar) 32S/33S\nratio (>140)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "its isotopologue 33SO2 is not detected, despite the frequency\nsetup covering several of its transitions."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "6e13",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "140",
+       "tokens": [
+        "140"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 11
+ }
+}

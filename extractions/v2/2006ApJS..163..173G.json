@@ -1,0 +1,27 @@
+{
+ "bibcode": "2006ApJS..163..173G",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "f4beb6ff5d54646f75c997cf5e0b969b00e20da8b67c7e2a14073e6805308e53",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "02b538958a84f02d1be4ebd1e36017d3cf48d368b7a7a34a94fe158b08e93eb0",
+  "source_layout_sha256": "d4f100ac80b3f0f9fe89527f1f687c67ee4b1fd9a16c120033ad205606b6586c",
+  "started": "2026-09-29T18:06:15+00:00",
+  "finished": "2026-09-29T18:13:25+00:00",
+  "conversation_id": "8f79a9e6-4033-4701-b7a9-79962cb05b2c",
+  "usage": {
+   "input_tokens": 44786,
+   "output_tokens": 1664,
+   "thinking_tokens": 1271,
+   "cache_read_tokens": 122987,
+   "total_tokens": 46450
+  },
+  "status": "PARSE_ERROR: Expecting value: line 1 column 1 (char 0)",
+  "attempts": 3,
+  "stderr_tail": "jetski: no output produced — a tool required the \"command\" permission that headless mode cannot prompt for, so it was auto-denied. Add an allow-rule under permissions.allow in settings.json (e.g. command(<target>)). Alternatively, re-run with --dangerously-skip-permissions to auto-approve all tools.\n"
+ },
+ "raw_response": "",
+ "extraction": null,
+ "audit_summary": {}
+}

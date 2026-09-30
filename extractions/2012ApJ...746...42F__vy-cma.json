@@ -1,0 +1,1121 @@
+{
+ "bibcode": "2012ApJ...746...42F",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "df78a6ab3cb585510dbd97d746d9aa62756a4b05b4e132c3fc8a4f0b624c3d78",
+  "source_layout_sha256": "2f4246513554726fc6f1271f39bcafbf92cf973f56a6e8a44d7d413bc980c8b7",
+  "finished": "2026-09-29T20:33:17+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2012ApJ...746...42F",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "SMA ~1 arcsec maps of four SO2 lines (234-246 GHz) around VY CMa, resolved into three outflow sources (A, B, C) and a spherical-wind source D, each with LTE rotational temperature/column density and RADEX kinetic temperature, H2 density and abundance; one SO2 record per source. CS, H2O, PN and SiS lines were also detected in the band (PN and SiS used for the systemic velocity).",
+  "records": [
+   {
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "4_2,2-3_1,3",
+     "10_3,7-10_2,8",
+     "15_2,14-15_1,15",
+     "16_1,15-15_2,14"
+    ],
+    "region": "source A: blue-shifted outflow offset ~0.7 arcsec east of the star",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "-18 - +10",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (vLSR range)",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "Source A is a very strong blue-shifted source\nwith vlsr between −18 and +10 km s−1 ."
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "61",
+      "error": "+39/-17",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotational temperature diagram",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2",
+       "quote": "Sources A, B, and C have rotational temperature of 61+39"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "9.2e15",
+      "error": "+7.8/-4.4 (x1e15)",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotational temperature diagram",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2",
+       "quote": "similar (A: 9.2+7.8"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "RADEX non-LTE, best fit",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "cm−2       50       ? 2×108              7 × 10−10"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2e8",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-3 (H2 density, lower bound)",
+      "method": "RADEX non-LTE, best fit",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "cm−2       50       ? 2×108              7 × 10−10"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7e-10",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "RADEX; line-of-sight extent assumed equal to plane-of-sky size, homogeneous density",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "cm−2       50       ? 2×108              7 × 10−10"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4.2e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm (deprojected radius)",
+      "method": "assuming ~500 yr age (Muller et al. 2007)",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.1",
+       "quote": "We find that the deprojected radii of sources A and B are 4.2 × 1016 and\n4.8 × 1016 cm and that both are situated at 22◦ from the line of sight."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "28",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (deprojected star-frame velocity)",
+      "method": "assuming ~500 yr age",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.1",
+       "quote": "Their deprojected\nstar-frame velocities of 28 and 30 km s−1 fall within the range of measured outflow velocities"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "fSO2/fSO (relative to SO)",
+      "method": "column density comparison with SO map of Muller et al. (2007); stated for all four sources",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 4.2",
+       "quote": "Observations\nof the outflow sources A, B, and C do not support this view, as fSO2 /fSO in on the order of\n3 for all four sources."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "Source A is a very strong blue-shifted source\nwith vlsr between −18 and +10 km s−1 . It is spatially offset to the East of the stellar\nposition by ∼ 0.7”."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "-18 - +10",
+       "tokens": [
+        "18",
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "61",
+       "tokens": [
+        "61"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.2e15",
+       "tokens": [
+        "9.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2e8",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7e-10",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.2e16",
+       "tokens": [
+        "4.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "28",
+       "tokens": [
+        "28"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "4_2,2-3_1,3",
+     "10_3,7-10_2,8",
+     "15_2,14-15_1,15",
+     "16_1,15-15_2,14"
+    ],
+    "region": "source B: red-shifted elongated outflow offset ~0.8 arcsec west",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "+26 - +66",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (vLSR range)",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "Source B has a broader spectral profile than source A and is heavily\nred-shifted with vlsr between +26 and +66 km s−1 ."
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "110",
+      "error": "+63/-29",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotational temperature diagram",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "B         110+63"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.9e16",
+      "error": "+0.8/-0.6 (x1e16)",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotational temperature diagram",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2",
+       "quote": "cm−2 ; B: 1.9+0.8"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "75",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "RADEX non-LTE, best fit",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "∼ 75      ? 3×107              2 × 10−8"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e7",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-3 (H2 density, lower bound)",
+      "method": "RADEX non-LTE, best fit",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "∼ 75      ? 3×107              2 × 10−8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "RADEX; line-of-sight extent assumed equal to plane-of-sky size, homogeneous density",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "∼ 75      ? 3×107              2 × 10−8"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4.8e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm (deprojected radius)",
+      "method": "assuming ~500 yr age (Muller et al. 2007)",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.1",
+       "quote": "We find that the deprojected radii of sources A and B are 4.2 × 1016 and\n4.8 × 1016 cm and that both are situated at 22◦ from the line of sight."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (deprojected star-frame velocity)",
+      "method": "assuming ~500 yr age",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.1",
+       "quote": "Their deprojected\nstar-frame velocities of 28 and 30 km s−1 fall within the range of measured outflow velocities"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "fSO2/fSO (relative to SO)",
+      "method": "column density comparison with SO map of Muller et al. (2007); stated for all four sources",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 4.2",
+       "quote": "Observations\nof the outflow sources A, B, and C do not support this view, as fSO2 /fSO in on the order of\n3 for all four sources."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "Of similar intensity to source A is source B, an elongated source offset\nby ∼ 0.8” to the West."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "+26 - +66",
+       "tokens": [
+        "26",
+        "66"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "110",
+       "tokens": [
+        "110"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.9e16",
+       "tokens": [
+        "1.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "75",
+       "tokens": [
+        "75"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e7",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2e-8",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.8e16",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "4_2,2-3_1,3",
+     "10_3,7-10_2,8",
+     "15_2,14-15_1,15",
+     "16_1,15-15_2,14"
+    ],
+    "region": "source C: isolated red-shifted outflow offset ~2.5 arcsec west",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "69",
+      "error": "+34/-17",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotational temperature diagram",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2",
+       "quote": "−29 K, and 69−17 K, respectively."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.1e16",
+      "error": "+0.7/-0.4 (x1e16)",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotational temperature diagram",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2",
+       "quote": "cm−2 ; C: 1.1+0.7"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "100",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "RADEX non-LTE, best fit",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "∼ 100      ? 3×107              8 × 10−9"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e7",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-3 (H2 density, lower bound)",
+      "method": "RADEX non-LTE, best fit",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "∼ 100      ? 3×107              8 × 10−9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "8e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "RADEX; line-of-sight extent assumed equal to plane-of-sky size, homogeneous density",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "∼ 100      ? 3×107              8 × 10−9"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "6.9e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm (deprojected radius)",
+      "method": "assuming same ~500 yr age as sources A and B",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.1",
+       "quote": "If we assume the same age\nas for sources A and B, then source C is found at a similar radius from the star (6.9 × 1016\ncm), but it is much faster at 44 km s−1 and is situated 54◦ from the line of sight."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "44",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (deprojected star-frame velocity)",
+      "method": "assuming same age as sources A and B",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.1",
+       "quote": "If we assume the same age\nas for sources A and B, then source C is found at a similar radius from the star (6.9 × 1016\ncm), but it is much faster at 44 km s−1 and is situated 54◦ from the line of sight."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "fSO2/fSO (relative to SO)",
+      "method": "column density comparison with SO map of Muller et al. (2007); stated for all four sources",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 4.2",
+       "quote": "Observations\nof the outflow sources A, B, and C do not support this view, as fSO2 /fSO in on the order of\n3 for all four sources."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "Source C is a strong source with a\nsimilar radial velocity as source B. In contrast to sources A and B, however, it is heavily\noffset to the West by ∼ 2.5”."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "69",
+       "tokens": [
+        "69"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.1e16",
+       "tokens": [
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100",
+       "tokens": [
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e7",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8e-9",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.9e16",
+       "tokens": [
+        "6.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "44",
+       "tokens": [
+        "44"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "4_2,2-3_1,3",
+     "10_3,7-10_2,8",
+     "15_2,14-15_1,15",
+     "16_1,15-15_2,14"
+    ],
+    "region": "source D: spherical wind centred on the star at systemic velocity (warm core, diameter ~3e16 cm)",
+    "facility": "SMA (plus ARO SMT single-dish data of Tenenbaum et al. 2010 reanalysed)",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "12 - 26",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (vLSR range)",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "it is\ncentered on the star’s frame of motion (12 km s−1 < vLSR < 26 km s−1 ) with a distinctly\nnarrower spectral profile"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "240",
+      "error": "+91/-52",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotational temperature diagram",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2",
+       "quote": "rotational temperature of the close-in source D is much higher at 240+91"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "7.6e15",
+      "error": "1.0e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotational temperature diagram; affected by missing extended flux",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2",
+       "quote": "density is likely lower than that of the others at 7.6 ± 1.0 × 1015 cm−2 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "220",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "RADEX non-LTE, best fit",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "−52       7.6 ± 1.0 × 1015∗      ∼ 220      ? 4×107              5 × 10−10"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4e7",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-3 (H2 density, lower bound)",
+      "method": "RADEX non-LTE, best fit",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "−52       7.6 ± 1.0 × 1015∗      ∼ 220      ? 4×107              5 × 10−10"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5e-10",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "RADEX; line-of-sight extent assumed equal to plane-of-sky size, homogeneous density",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3",
+       "quote": "−52       7.6 ± 1.0 × 1015∗      ∼ 220      ? 4×107              5 × 10−10"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "97",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotational diagram on ARO single-dish data, uniform 4x4 arcsec source",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3 note",
+       "quote": "Using single dish data, average Trot = 97 K and"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.8e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotational diagram on ARO single-dish data, uniform 4x4 arcsec source; source-averaged, upper limit per text",
+      "evidence": {
+       "page": 34,
+       "location": "Table 3 note",
+       "quote": "N = 1.8 × 1015 cm−2 assuming that the emitter is an uniform 4” by 4” region."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "fSO2/fSO (relative to SO)",
+      "method": "column density comparison with SO map of Muller et al. (2007); stated for all four sources",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 4.2",
+       "quote": "Observations\nof the outflow sources A, B, and C do not support this view, as fSO2 /fSO in on the order of\n3 for all four sources."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "Source D is significantly weaker than sources A, B, and C."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "12 - 26",
+       "tokens": [
+        "12",
+        "26"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "240",
+       "tokens": [
+        "240"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.6e15",
+       "tokens": [
+        "7.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "220",
+       "tokens": [
+        "220"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e7",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e-10",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "97",
+       "tokens": [
+        "97"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.8e15",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 34
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "PN",
+    "status": "detected",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "compact emission centred on the continuum peak",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "19.5",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (systemic vLSR from central peak of PN and SiS lines)",
+      "method": "Gaussian fit of central peak",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.2",
+       "quote": "We use the fitted velocity of the central peak of these lines\nto find the systemic velocity of the star vLSR = 19.5 km s−1 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "In Figure 1 we present the spectra and maps\nof the SiS J=13-12 and the PN J=5-4 lines. These lines are representative of a relatively\ncompact emission that is centered on the peak of the continuum emission"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "19.5",
+       "tokens": [
+        "19.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "J=13-12"
+    ],
+    "region": "compact emission centred on the continuum peak; triple-peak profile",
+    "facility": "SMA",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "19.5",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (systemic vLSR from central peak of PN and SiS lines)",
+      "method": "Gaussian fit of central peak",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.2",
+       "quote": "We use the fitted velocity of the central peak of these lines\nto find the systemic velocity of the star vLSR = 19.5 km s−1 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "In Figure 1 we present the spectra and maps\nof the SiS J=13-12 and the PN J=5-4 lines. These lines are representative of a relatively\ncompact emission that is centered on the peak of the continuum emission"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "19.5",
+       "tokens": [
+        "19.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "In the two sidebands of ∼4 GHz bandwidth, we detected a total of 14 lines, which show\nemissions from CS, H2 O, PN, SiS and SO2 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "In the two sidebands of ∼4 GHz bandwidth, we detected a total of 14 lines, which show\nemissions from CS, H2 O, PN, SiS and SO2 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 8
+ }
+}

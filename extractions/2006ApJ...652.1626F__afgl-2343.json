@@ -1,0 +1,171 @@
+{
+ "bibcode": "2006ApJ...652.1626F",
+ "star": "afgl-2343",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "37ed76c561c2145a30905b029d66aa755e08dda88335b453a6e67a0f51d6ab89",
+  "source_layout_sha256": "d20d179ab37980fe487a4989601528c4643ccc48a944576bd19b559b89710d7b",
+  "finished": "2026-09-29T19:39:26+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2006ApJ...652.1626F",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "BIMA + NRAO 12 m 12CO J=1-0 imaging survey of eight evolved stars including HD 179821 (AFGL 2343); extracted its CO flux, systemic and expansion velocity, and shell radii. Table 6 mass-loss rate/luminosity for HD 179821 is compiled from the literature and was not extracted; the 30 m flux in Table 4 is from Bujarrabal et al. 1992.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "detached shell / clumpy ring (inner radius ~2\")",
+    "facility": "BIMA Millimeter Array + NRAO 12 m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "520",
+      "error": "",
+      "limit": "none",
+      "unit": "Jy km s-1",
+      "method": "BIMA map flux",
+      "evidence": {
+       "page": 3,
+       "location": "Table 4",
+       "quote": "HD 179821 ............................           3.4 ; 2.9      20.4              4                   0.17                520"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "98.5",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "VLSR from combined datacube",
+      "evidence": {
+       "page": 4,
+       "location": "Table 5",
+       "quote": "HD 179821 ..............................           +98.5         37             10                 1.6"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "37",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "expansion velocity (HWZP)",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 3.2.5",
+       "quote": "An unusual kinematic property of HD 179821 is the fast expansion velocity of 37 km"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "10",
+      "error": "",
+      "limit": "none",
+      "unit": "arcsec",
+      "method": "outer radius of CO emission (azimuthally averaged radial profile)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 5",
+       "quote": "HD 179821 ..............................           +98.5         37             10"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.6",
+      "error": "",
+      "limit": "none",
+      "unit": "arcsec",
+      "method": "inner radius of detached shell (half-intensity point)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 5",
+       "quote": "HD 179821 ..............................           +98.5         37             10                 1.6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.2.5",
+     "quote": "The morphology and kinematics of the gas are generally consistent with a spherically expanding shell with a constant"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": [
+      {
+       "value": "520",
+       "tokens": [
+        "520"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "98.5",
+       "tokens": [
+        "98.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "37",
+       "tokens": [
+        "37"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.6",
+       "tokens": [
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 1
+ }
+}

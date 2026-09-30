@@ -1,0 +1,630 @@
+{
+ "bibcode": "2018A&A...609A..67K",
+ "star": "alf-ori",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "25766b0adb42bdcaf89dc2cab7eb4f42208202b0d9796716aeebc5d03902df88",
+  "source_layout_sha256": "0198611d80daa2cc3109875798aab4d01da3e620c4ed71be7de39a50fd08116c",
+  "finished": "2026-09-29T20:33:55+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2018A&A...609A..67K",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "ALMA band 7 long-baseline (18 mas) observations of Betelgeuse detecting ten CO and SiO isotopologue lines seen in absorption over the stellar disk and in emission from a thin molecular shell at ~1.3 Rstar (~40 mas), which the paper relates to the MOLsphere; four lines (28SiO v=2 and v=1, 29SiO v=0, 12CO v=0 J=3-2) are modelled with a thin-shell plus solid-body rotation model. Records per isotopologue; 13CO, 30SiO and 28Si17O are only listed in Table 2 without further analysis; rotation of the molecular shell is taken as a proxy of stellar rotation.",
+  "records": [
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=2 J=8-7",
+     "v=1 J=8-7",
+     "v=6 J=8-7",
+     "v=7 J=8-7"
+    ],
+    "region": "MOLsphere / close molecular shell at Rshell ~37.8-39.6 mas (~1.3 Rstar), emission beyond the limb and absorption over the stellar disk; likely maser-enhanced",
+    "facility": "ALMA band 7 (extended configuration)",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "37.8",
+      "error": "2.5",
+      "limit": "none",
+      "unit": "mas",
+      "method": "shell radius Rshell (v=2 J=8-7) from peak of azimuthally averaged radial profile; 1.28 ± 0.08 Rstar",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.3.3",
+       "quote": "we obtain a value of Rshell = 37.8 ± 2.5 mas\n(equivalent to 1.28 ± 0.08 Rstar )."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "39.6",
+      "error": "2.9",
+      "limit": "none",
+      "unit": "mas",
+      "method": "shell radius Rshell (v=1 J=8-7), thin shell model",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "SiO(3=1,J=8-7)               75.00.4    29.600.13               7111           39.62.9"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "4.52",
+      "error": "0.09",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity of emission ring profile (v=2 J=8-7), Gaussian fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.3.2",
+       "quote": "with velocities of 3abs = +4.80 ± 0.14 km s−1 and 3emi =\n+4.52±0.09 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "4.80",
+      "error": "0.14",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity of absorption profile over stellar disk (v=2 J=8-7), Gaussian fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.3.2",
+       "quote": "with velocities of 3abs = +4.80 ± 0.14 km s−1 and 3emi =\n+4.52±0.09 km s−1"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "10.26",
+      "error": "0.12",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "Gaussian sigma of emission profile (v=2 J=8-7)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.3.2",
+       "quote": "and σemi = 10.26 ± 0.12 km s−1"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "10.20",
+      "error": "0.08",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "Gaussian sigma of absorption profile (v=2 J=8-7)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.3.2",
+       "quote": "line widths of σabs = 10.20±0.08 km s−1"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "24.0",
+      "error": "0.2",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of v=2 J=8-7 absorption and emission profiles",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.3.2",
+       "quote": "the FWHM is\ntherefore 24.0 ± 0.2 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "5.47",
+      "error": "0.25",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "projected equatorial rotation velocity veq sin i of the molecular shell, solid body rotation model of v=2 J=8-7",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.2",
+       "quote": "a projected rotation velocity of 3eq sin i = 5.47 ± 0.25 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "0.69",
+      "error": "0.08",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "spherical expansion velocity, solid+expansion model of v=2 J=8-7",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.5",
+       "quote": "3exp = +0.69 ± 0.08 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "1.75",
+      "error": "0.08",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "spherical expansion velocity, solid+expansion model of v=1 J=8-7",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.5",
+       "quote": "except for the 28 SiO(3=1, J=87) line that reaches +1.75 ± 0.08 km s−1"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "5.81",
+      "error": "0.13",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "veq sin i, solid body rotation model of v=1 J=8-7",
+      "evidence": {
+       "page": 10,
+       "location": "Table 4",
+       "quote": "Solid           51.9 ± 1.3      5.81 ± 0.13       −               35.8       1.39"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "We detected ten lines of the CO and SiO molecules including\nseveral isotopologues, either in absorption only or in both emis-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "37.8",
+       "tokens": [
+        "37.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "39.6",
+       "tokens": [
+        "39.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.52",
+       "tokens": [
+        "4.52"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.80",
+       "tokens": [
+        "4.80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10.26",
+       "tokens": [
+        "10.26"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10.20",
+       "tokens": [
+        "10.20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "24.0",
+       "tokens": [
+        "24.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.47",
+       "tokens": [
+        "5.47"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.69",
+       "tokens": [
+        "0.69"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.75",
+       "tokens": [
+        "1.75"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.81",
+       "tokens": [
+        "5.81"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=8-7"
+    ],
+    "region": "MOLsphere / close molecular shell at Rshell ~39.5 mas (~1.3 Rstar)",
+    "facility": "ALMA band 7 (extended configuration)",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "39.5",
+      "error": "2.9",
+      "limit": "none",
+      "unit": "mas",
+      "method": "shell radius Rshell, thin shell model",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "SiO(3=0,J=8-7)               74.80.4    29.500.14               313            39.52.9"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "4.43",
+      "error": "0.09",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity of emission ring, Gaussian fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "SiO(3=0,J=8-7)               74.80.4    29.500.14               313            39.52.9                           1.280.03                     4.430.09"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "5.68",
+      "error": "0.09",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "veq sin i, solid body rotation model",
+      "evidence": {
+       "page": 10,
+       "location": "Table 4",
+       "quote": "Solid           45.5 ± 1.0      5.68 ± 0.09       −               18.9       1.34"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "SiO          3=0          8−7        342.98085          40.05"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "39.5",
+       "tokens": [
+        "39.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.43",
+       "tokens": [
+        "4.43"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.68",
+       "tokens": [
+        "5.68"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=3 J=8-7"
+    ],
+    "region": "close molecular envelope (not analysed separately)",
+    "facility": "ALMA band 7 (extended configuration)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "SiO          3=3          8−7        331.95548         3648.27"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "Si17O",
+    "status": "detected",
+    "transitions": [
+     "v=1 J=8-7"
+    ],
+    "region": "close molecular envelope (not analysed separately)",
+    "facility": "ALMA band 7 (extended configuration)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "Si17 O       3=1          8−7        332.02199         1245.27"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=3-2",
+     "v=1 J=3-2"
+    ],
+    "region": "MOLsphere / molecular shell at Rshell ~39.5 mas (~1.3 Rstar), more radially extended than SiO",
+    "facility": "ALMA band 7 (extended configuration)",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "39.5",
+      "error": "2.9",
+      "limit": "none",
+      "unit": "mas",
+      "method": "angular radius of v=0 J=3-2 emission layer, thin shell model (1.3x ALMA continuum radius)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.6",
+       "quote": "Rshell = 39.5 ± 2.9 mas (Table 3), that is, 1.3× the radius of the"
+      }
+     },
+     {
+      "kind": "line_width",
+      "value": "20.7",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "FWHM of v=0 J=3-2 emission line",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.3.2",
+       "quote": "The FWHM of the ALMA 12 CO emission line), which\nextends to larger radii than the SiO emission, is 20.7±0.3 km s−1 ."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "5.56",
+      "error": "0.15",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "LSR velocity of emission ring, Gaussian fit (v=0 J=3-2)",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "CO(3=0,J=3-2)                76.60.4    29.970.12               343            39.52.9                           1.120.03                     5.560.15"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "4.82",
+      "error": "0.08",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "veq sin i, solid body rotation model (v=0 J=3-2)",
+      "evidence": {
+       "page": 10,
+       "location": "Table 4",
+       "quote": "Solid           49.5 ± 1.0      4.82 ± 0.08      −                12.5       1.13"
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "0.60",
+      "error": "0.06",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "spherical expansion velocity, solid+expansion model (v=0 J=3-2)",
+      "evidence": {
+       "page": 10,
+       "location": "Table 4",
+       "quote": "Solid+Exp       47.9 ± 1.0      4.76 ± 0.08 +0.60 ± 0.06          11.1       1.12"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "CO                        3−2        345.79599          11.54"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "39.5",
+       "tokens": [
+        "39.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20.7",
+       "tokens": [
+        "20.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.56",
+       "tokens": [
+        "5.56"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.82",
+       "tokens": [
+        "4.82"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.60",
+       "tokens": [
+        "0.60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "v=0 J=3-2"
+    ],
+    "region": "close molecular envelope (not analysed separately)",
+    "facility": "ALMA band 7 (extended configuration)",
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "CO         3=0          3−2        330.58797          11.03"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 6
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "bibcode": "2016ApJ...833...48L",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "baa04e5e526b6dab0f43c6c4572b5f2fca96670a0548efa3754f920f9ee0b7e9",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "28d5d0dacd745cad53f8ace61cbbd04ef0f2e0aebd615655e53e5f8667583989",
+  "source_layout_sha256": "57caf5ed3a3e813fd27d1fa6097c3be2de816c5f5f9d661ca26d79319e6fc14b",
+  "started": "2026-09-29T18:10:23+00:00",
+  "finished": "2026-09-29T18:14:11+00:00",
+  "conversation_id": "48421ee0-9983-488a-aad3-1c3252889c56",
+  "usage": {
+   "input_tokens": 30227,
+   "output_tokens": 15285,
+   "thinking_tokens": 14237,
+   "cache_read_tokens": 56879,
+   "total_tokens": 45512
+  },
+  "status": "SUCCESS",
+  "attempts": 2,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2016ApJ...833...48L\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports interferometric mapping of HCN (1-0) in the central region of eta Carinae, and explicitly notes a previous claim of NH3 detection was a misidentified recombination line.\",\"records\":[{\"evidence\":{\"location\":\"Sect. 2\",\"page\":7,\"quote\":\"Channel maps corresponding to the velocity range over which HCN(1-0) emission is\\ndetected are shown in Figure 2. The emission is found to be restricted to the central few\\narcseconds around η Carinae itself\"},\"facility\":\"ATCA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 2\",\"page\":6,\"quote\":\"The peak flux of the HCN(1-0) spectrum in\\nthe ATCA observations is about 0.2 Jy (Figure 1).\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"Jy\",\"value\":\"0.2\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 2\",\"page\":8,\"quote\":\"we find a velocity gradient running from\\nwest-north-west (where vLSR ∼ −90 km s−1 ) to east-south-east (where vLSR ∼ +70 km\\ns−1 ).\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-90\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 2\",\"page\":8,\"quote\":\"we find a velocity gradient running from\\nwest-north-west (where vLSR ∼ −90 km s−1 ) to east-south-east (where vLSR ∼ +70 km\\ns−1 ).\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"70\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 2\",\"page\":8,\"quote\":\"At the position of η Carinae itself, the weighted velocity is vLSR ∼ +22 km s−1 .\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"weighted velocity\",\"unit\":\"km s-1\",\"value\":\"22\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 2\",\"page\":8,\"quote\":\"Across most of the source, the dispersion is of order 40 km s−1 because this is the typical linewidth of each of\\nthe three individual velocity components\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"dispersion\",\"unit\":\"km s-1\",\"value\":\"40\"}],\"region\":\"central few arcseconds\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"1-0\"]},{\"evidence\":{\"location\":\"Footnote 1\",\"page\":4,\"quote\":\"Smith et al. (2006) reported on the detection of the ammonia (3,3) inversion line in η\\n\\nCarinae, but more recent observations –to be published in a forthcoming paper– show that\\nthe detected line is not NH3 (3,3) at 23.870 GHz\"},\"facility\":\"\",\"first_detection_claim\":false,\"quantities\":[],\"region\":\"\",\"species\":\"NH3\",\"status\":\"not_detected\",\"transitions\":[\"(3,3)\"]}],\"toolAction\":\"Submitting extraction results\",\"toolSummary\":\"Finish task\"}\n",
+ "extraction": {
+  "bibcode": "2016ApJ...833...48L",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports interferometric mapping of HCN (1-0) in the central region of eta Carinae, and explicitly notes a previous claim of NH3 detection was a misidentified recombination line.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Sect. 2",
+     "page": 7,
+     "quote": "Channel maps corresponding to the velocity range over which HCN(1-0) emission is\ndetected are shown in Figure 2. The emission is found to be restricted to the central few\narcseconds around η Carinae itself"
+    },
+    "facility": "ATCA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 2",
+       "page": 6,
+       "quote": "The peak flux of the HCN(1-0) spectrum in\nthe ATCA observations is about 0.2 Jy (Figure 1)."
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "Jy",
+      "value": "0.2"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 2",
+       "page": 8,
+       "quote": "we find a velocity gradient running from\nwest-north-west (where vLSR ∼ −90 km s−1 ) to east-south-east (where vLSR ∼ +70 km\ns−1 )."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-90"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 2",
+       "page": 8,
+       "quote": "we find a velocity gradient running from\nwest-north-west (where vLSR ∼ −90 km s−1 ) to east-south-east (where vLSR ∼ +70 km\ns−1 )."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "70"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 2",
+       "page": 8,
+       "quote": "At the position of η Carinae itself, the weighted velocity is vLSR ∼ +22 km s−1 ."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "weighted velocity",
+      "unit": "km s-1",
+      "value": "22"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 2",
+       "page": 8,
+       "quote": "Across most of the source, the dispersion is of order 40 km s−1 because this is the typical linewidth of each of\nthe three individual velocity components"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "dispersion",
+      "unit": "km s-1",
+      "value": "40"
+     }
+    ],
+    "region": "central few arcseconds",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "1-0"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "0.2",
+       "tokens": [
+        "0.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-90",
+       "tokens": [
+        "90"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "22",
+       "tokens": [
+        "22"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Footnote 1",
+     "page": 4,
+     "quote": "Smith et al. (2006) reported on the detection of the ammonia (3,3) inversion line in η\n\nCarinae, but more recent observations –to be published in a forthcoming paper– show that\nthe detected line is not NH3 (3,3) at 23.870 GHz"
+    },
+    "facility": "",
+    "first_detection_claim": false,
+    "quantities": [],
+    "region": "",
+    "species": "NH3",
+    "status": "not_detected",
+    "transitions": [
+     "(3,3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "toolAction": "Submitting extraction results",
+  "toolSummary": "Finish task"
+ },
+ "audit_summary": {
+  "exact": 2
+ }
+}

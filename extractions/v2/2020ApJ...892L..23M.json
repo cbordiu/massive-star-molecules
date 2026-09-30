@@ -1,0 +1,2006 @@
+{
+ "bibcode": "2020ApJ...892L..23M",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "1a0d606e1ec98036558347ce3470d6c58d18d2e1335143dd5e6b6aa028e67724",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "c9ba341232cb79e152b9a0f7681d996fb5db9cf0106c889173d8eb5ab97315cb",
+  "source_layout_sha256": "be9f223fb1a35dcc35ec70f76bf00cb37e1d4c5cae23cd863698c560bc7da6ad",
+  "started": "2026-09-29T18:14:11+00:00",
+  "finished": "2026-09-29T18:26:31+00:00",
+  "conversation_id": "a5d28d3b-a8c7-48ca-97ad-9378e11b3366",
+  "usage": {
+   "input_tokens": 130586,
+   "output_tokens": 33052,
+   "thinking_tokens": 21833,
+   "cache_read_tokens": 1110181,
+   "total_tokens": 163638
+  },
+  "status": "SUCCESS",
+  "attempts": 3,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2020ApJ...892L..23M\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports ALMA detections of CO and a likely first detection of CH3OH in the inner region of eta Carinae, as well as HIFI detections of ortho and para H2O. A search for CS, OCS, H2CS, and C2S yielded non-detections.\",\"records\":[{\"evidence\":{\"location\":\"Sect. 3\",\"page\":5,\"quote\":\"The observed intensity distribution of 12 CO J = 2 − 1 emission peaks in three principal velocity ranges, centered at −70,\\\\n−5, and +70 km s−1\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    ..........\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"72.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    ..........\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"55.0\"},{\"error\":\"0.5\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    ..........\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"17.3\"},{\"error\":\"20\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    ..........\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"155\"},{\"error\":\"1.0e16\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    ..........\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"4.7e16\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    ..........\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"8.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    ..........\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"60.0\"},{\"error\":\"0.5\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    ..........\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"11.9\"},{\"error\":\"20\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    ..........\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"155\"},{\"error\":\"0.8e16\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    ..........\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"3.3e16\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    ..........\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-71.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    ..........\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"65.0\"},{\"error\":\"0.4\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    ..........\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"9.3\"},{\"error\":\"20\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    ..........\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"155\"},{\"error\":\"0.7e16\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    ..........\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"2.9e16\"},{\"error\":\"4\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":6,\"quote\":\"The total 12 CO J = 2 − 1 line intensities integrated over the\\\\ncentral 75 arcsec2 in 2015 and 2019 are in close agreement\\\\nat of 43 ±4 K km s−1\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"43\"}],\"region\":\"Butterfly\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\"]},{\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"facility\":\"ALMA\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"3.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"2.50\"},{\"error\":\"0.5\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"-17.5\"},{\"error\":\"30\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"100\"},{\"error\":\"1.0e16\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"1.8e16\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4.3\",\"page\":8,\"quote\":\"weak\\\\nabsorption by CO J = 2 − 1 to an optical depth τ \\u003c 0.05 is\\\\nalso detected\"},\"kind\":\"other\",\"limit\":\"upper\",\"method\":\"\",\"unit\":\"\",\"value\":\"0.05\"}],\"region\":\"Core\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\"]},{\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"Here we report the first probable detection of methanol around an evolved high-mass star, in the complex circumstellar environment around\\\\nthe Luminous Blue Variable η Carinae\"},\"facility\":\"ALMA\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"8.0\"},{\"error\":\"3.0\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"-121.0\"},{\"error\":\"30\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"110\"},{\"error\":\"4.0e16\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"12.0e16\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                  +3.0     .......      ..........     .......   ..........         90.0       183.0 (5.0)   700 (100)    60.0 (15.0)\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"90.0\"},{\"error\":\"5.0\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                  +3.0     .......      ..........     .......   ..........         90.0       183.0 (5.0)   700 (100)    60.0 (15.0)\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"183.0\"},{\"error\":\"100\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                  +3.0     .......      ..........     .......   ..........         90.0       183.0 (5.0)   700 (100)    60.0 (15.0)\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"700\"},{\"error\":\"15.0e16\",\"evidence\":{\"location\":\"Table 1\",\"page\":7,\"quote\":\"                  +3.0     .......      ..........     .......   ..........         90.0       183.0 (5.0)   700 (100)    60.0 (15.0)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"60.0e16\"},{\"error\":\"0.01\",\"evidence\":{\"location\":\"Sect. 4.3\",\"page\":8,\"quote\":\"The absorption line has an indicated optical\\\\ndepth τ ≈ 0.08 ±0.01\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"\",\"value\":\"0.08\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4.3\",\"page\":8,\"quote\":\"The best fit to the emission component indicates very\\\\nwarm TB = 900 K conditions, with a total column density\\\\nN(CH3 OH) ≈ 1.5×10−4 [3.0×1022 /N(H2 )] cm−2\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"900\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4.3\",\"page\":8,\"quote\":\"The best fit to the emission component indicates very\\\\nwarm TB = 900 K conditions, with a total column density\\\\nN(CH3 OH) ≈ 1.5×10−4 [3.0×1022 /N(H2 )] cm−2\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"[3.0x10^22 /N(H2 )] cm-2\",\"value\":\"1.5e-4\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 6\",\"page\":11,\"quote\":\"The measured CH3 OH/H2 O\\\\nabundance ratio is greater than 103\"},\"kind\":\"abundance_ratio\",\"limit\":\"lower\",\"method\":\"\",\"unit\":\"CH3OH/H2O\",\"value\":\"1000\"}],\"region\":\"Core\",\"species\":\"CH3OH\",\"status\":\"detected\",\"transitions\":[\"10_2-9_3 A- v_t=0\"]},{\"evidence\":{\"location\":\"Sect. 7\",\"page\":12,\"quote\":\"Both water and methanol are first\\\\ndetections around a high-mass star system in its final phases\\\\nevolution\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              o-H2 O 11,0 − 10,1             556.936       61.0         +8.6        160.0       4.0 (0.4)      4.3 (1.0)       .......    ..........\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"8.6\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              o-H2 O 11,0 − 10,1             556.936       61.0         +8.6        160.0       4.0 (0.4)      4.3 (1.0)       .......    ..........\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"160.0\"},{\"error\":\"0.4\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              o-H2 O 11,0 − 10,1             556.936       61.0         +8.6        160.0       4.0 (0.4)      4.3 (1.0)       .......    ..........\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"4.0\"},{\"error\":\"1.0\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              o-H2 O 11,0 − 10,1             556.936       61.0         +8.6        160.0       4.0 (0.4)      4.3 (1.0)       .......    ..........\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"10^-17 W cm-1\",\"value\":\"4.3\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"10.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"160.0\"},{\"error\":\"0.8\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"4.5\"},{\"error\":\"1.0\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"10^-17 W cm-1\",\"value\":\"6.0\"},{\"error\":\"25\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"110\"},{\"error\":\"0.20e13\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"4.80e13\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-16.1\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"18.0\"},{\"error\":\"0.1\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"0.5\"},{\"error\":\"0.8\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"10^-17 W cm-1\",\"value\":\"2.0\"},{\"error\":\"2.0\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"7.0\"},{\"error\":\"0.20e13\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"1.30e13\"},{\"error\":\"0.05\",\"evidence\":{\"location\":\"Sect. 5.1\",\"page\":9,\"quote\":\"the H2 O absorbs at 2-3 times higher optical depth, τ = 0.25 ± 0.05.\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"\",\"value\":\"0.25\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 5.2\",\"page\":10,\"quote\":\"The indicated abundances of ∼1 × 10−9\\\\n[3.0×1022 /N(H2 )] cm−2 in η Car are very low\"},\"kind\":\"abundance\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"[3.0x10^22 /N(H2 )] cm-2\",\"value\":\"1e-9\"},{\"error\":\"0.4\",\"evidence\":{\"location\":\"Sect. 5.3\",\"page\":11,\"quote\":\"The OPR of the water emission in η Car is estimated to\\\\nbe 2.3 ±0.4\"},\"kind\":\"abundance_ratio\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"o-H2O/p-H2O\",\"value\":\"2.3\"}],\"region\":\"\",\"species\":\"o-H2O\",\"status\":\"detected\",\"transitions\":[\"11,0-10,1\"]},{\"evidence\":{\"location\":\"Sect. 7\",\"page\":12,\"quote\":\"Both water and methanol are first\\\\ndetections around a high-mass star system in its final phases\\\\nevolution\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              p-H2 O 20,2 − 11,1             987.927 100.8             113.9        165.0       5.8 (1.2)      5.5 (2.0)       .......    ..........\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"113.9\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              p-H2 O 20,2 − 11,1             987.927 100.8             113.9        165.0       5.8 (1.2)      5.5 (2.0)       .......    ..........\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"165.0\"},{\"error\":\"1.2\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              p-H2 O 20,2 − 11,1             987.927 100.8             113.9        165.0       5.8 (1.2)      5.5 (2.0)       .......    ..........\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"5.8\"},{\"error\":\"2.0\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              p-H2 O 20,2 − 11,1             987.927 100.8             113.9        165.0       5.8 (1.2)      5.5 (2.0)       .......    ..........\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"10^-17 W cm-1\",\"value\":\"5.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-13.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"165.0\"},{\"error\":\"0.8\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"5.5\"},{\"error\":\"1.0\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"10^-17 W cm-1\",\"value\":\"5.0\"},{\"error\":\"25\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"110\"},{\"error\":\"0.20e13\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"2.10e13\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-15.0\"},{\"error\":\"\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)\"},\"kind\":\"line_width\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"15.0\"},{\"error\":\"0.1\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"K km s-1\",\"value\":\"0.3\"},{\"error\":\"0.5\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"10^-17 W cm-1\",\"value\":\"1.0\"},{\"error\":\"25\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)\"},\"kind\":\"kinetic_temperature\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"K\",\"value\":\"110\"},{\"error\":\"0.15e13\",\"evidence\":{\"location\":\"Table 2\",\"page\":11,\"quote\":\"              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"RADEX\",\"unit\":\"cm-2\",\"value\":\"0.40e13\"}],\"region\":\"\",\"species\":\"p-H2O\",\"status\":\"detected\",\"transitions\":[\"20,2-11,1\"]},{\"evidence\":{\"location\":\"Sect. 4.1\",\"page\":7,\"quote\":\"No features were detected to within 3σ of the 10\\\\n- 50 mK of baseline noise\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4.1\",\"page\":7,\"quote\":\"No features were detected to within 3σ of the 10\\\\n- 50 mK of baseline noise\"},\"kind\":\"other\",\"limit\":\"upper\",\"method\":\"\",\"unit\":\"mK\",\"value\":\"50\"}],\"region\":\"\",\"species\":\"CS\",\"status\":\"not_detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 4.1\",\"page\":7,\"quote\":\"No features were detected to within 3σ of the 10\\\\n- 50 mK of baseline noise\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4.1\",\"page\":7,\"quote\":\"No features were detected to within 3σ of the 10\\\\n- 50 mK of baseline noise\"},\"kind\":\"other\",\"limit\":\"upper\",\"method\":\"\",\"unit\":\"mK\",\"value\":\"50\"}],\"region\":\"\",\"species\":\"OCS\",\"status\":\"not_detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 4.1\",\"page\":7,\"quote\":\"No features were detected to within 3σ of the 10\\\\n- 50 mK of baseline noise\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4.1\",\"page\":7,\"quote\":\"No features were detected to within 3σ of the 10\\\\n- 50 mK of baseline noise\"},\"kind\":\"other\",\"limit\":\"upper\",\"method\":\"\",\"unit\":\"mK\",\"value\":\"50\"}],\"region\":\"\",\"species\":\"H2CS\",\"status\":\"not_detected\",\"transitions\":[]},{\"evidence\":{\"location\":\"Sect. 4.1\",\"page\":7,\"quote\":\"No features were detected to within 3σ of the 10\\\\n- 50 mK of baseline noise\"},\"facility\":\"Herschel HIFI\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4.1\",\"page\":7,\"quote\":\"No features were detected to within 3σ of the 10\\\\n- 50 mK of baseline noise\"},\"kind\":\"other\",\"limit\":\"upper\",\"method\":\"\",\"unit\":\"mK\",\"value\":\"50\"}],\"region\":\"\",\"species\":\"C2S\",\"status\":\"not_detected\",\"transitions\":[]}],\"toolAction\":\"Finishing task\",\"toolSummary\":\"Finish task\"}\n",
+ "extraction": {
+  "bibcode": "2020ApJ...892L..23M",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports ALMA detections of CO and a likely first detection of CH3OH in the inner region of eta Carinae, as well as HIFI detections of ortho and para H2O. A search for CS, OCS, H2CS, and C2S yielded non-detections.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Sect. 3",
+     "page": 5,
+     "quote": "The observed intensity distribution of 12 CO J = 2 − 1 emission peaks in three principal velocity ranges, centered at −70,\\n−5, and +70 km s−1"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    .........."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "72.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    .........."
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "55.0"
+     },
+     {
+      "error": "0.5",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    .........."
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "17.3"
+     },
+     {
+      "error": "20",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    .........."
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "155"
+     },
+     {
+      "error": "1.0e16",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Butterfly        +72.0        55.0       17.3 (0.5)   155 (20)     4.7 (1.0)     .......      ...........     ........    .........."
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "4.7e16"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    .........."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "8.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    .........."
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "60.0"
+     },
+     {
+      "error": "0.5",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    .........."
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "11.9"
+     },
+     {
+      "error": "20",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    .........."
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "155"
+     },
+     {
+      "error": "0.8e16",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 +8.0        60.0       11.9 (0.5)   155 (20)     3.3 (0.8)     .......      ...........     ........    .........."
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "3.3e16"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    .........."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-71.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    .........."
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "65.0"
+     },
+     {
+      "error": "0.4",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    .........."
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "9.3"
+     },
+     {
+      "error": "20",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    .........."
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "155"
+     },
+     {
+      "error": "0.7e16",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                 −71.0        65.0        9.3 (0.4)   155 (20)     2.9 (0.7)     .......      ...........     ........    .........."
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "2.9e16"
+     },
+     {
+      "error": "4",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 6,
+       "quote": "The total 12 CO J = 2 − 1 line intensities integrated over the\\ncentral 75 arcsec2 in 2015 and 2019 are in close agreement\\nat of 43 ±4 K km s−1"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "43"
+     }
+    ],
+    "region": "Butterfly",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "72.0",
+       "tokens": [
+        "72.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "55.0",
+       "tokens": [
+        "55.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "17.3",
+       "tokens": [
+        "17.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "155",
+       "tokens": [
+        "155"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.7e16",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.0",
+       "tokens": [
+        "8.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "60.0",
+       "tokens": [
+        "60.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11.9",
+       "tokens": [
+        "11.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "155",
+       "tokens": [
+        "155"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.3e16",
+       "tokens": [
+        "3.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-71.0",
+       "tokens": [
+        "71.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "65.0",
+       "tokens": [
+        "65.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.3",
+       "tokens": [
+        "9.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "155",
+       "tokens": [
+        "155"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.9e16",
+       "tokens": [
+        "2.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "43",
+       "tokens": [
+        "43"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Table 1",
+     "page": 7,
+     "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "3.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "2.50"
+     },
+     {
+      "error": "0.5",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "-17.5"
+     },
+     {
+      "error": "30",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "100"
+     },
+     {
+      "error": "1.0e16",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "1.8e16"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4.3",
+       "page": 8,
+       "quote": "weak\\nabsorption by CO J = 2 − 1 to an optical depth τ < 0.05 is\\nalso detected"
+      },
+      "kind": "other",
+      "limit": "upper",
+      "method": "",
+      "unit": "",
+      "value": "0.05"
+     }
+    ],
+    "region": "Core",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "3.0",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.50",
+       "tokens": [
+        "2.50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-17.5",
+       "tokens": [
+        "17.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100",
+       "tokens": [
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.8e16",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.05",
+       "tokens": [
+        "0.05"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Abstract",
+     "page": 1,
+     "quote": "Here we report the first probable detection of methanol around an evolved high-mass star, in the complex circumstellar environment around\\nthe Luminous Blue Variable η Carinae"
+    },
+    "facility": "ALMA",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "8.0"
+     },
+     {
+      "error": "3.0",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "-121.0"
+     },
+     {
+      "error": "30",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "110"
+     },
+     {
+      "error": "4.0e16",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "Core              +3.0        2.50      −17.5 (0.5)   100 (30)     1.8 (1.0)         8.0      −121.0 (3.0)    110 (30)     12.0 (4.0)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "12.0e16"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                  +3.0     .......      ..........     .......   ..........         90.0       183.0 (5.0)   700 (100)    60.0 (15.0)"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "90.0"
+     },
+     {
+      "error": "5.0",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                  +3.0     .......      ..........     .......   ..........         90.0       183.0 (5.0)   700 (100)    60.0 (15.0)"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "183.0"
+     },
+     {
+      "error": "100",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                  +3.0     .......      ..........     .......   ..........         90.0       183.0 (5.0)   700 (100)    60.0 (15.0)"
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "700"
+     },
+     {
+      "error": "15.0e16",
+      "evidence": {
+       "location": "Table 1",
+       "page": 7,
+       "quote": "                  +3.0     .......      ..........     .......   ..........         90.0       183.0 (5.0)   700 (100)    60.0 (15.0)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "60.0e16"
+     },
+     {
+      "error": "0.01",
+      "evidence": {
+       "location": "Sect. 4.3",
+       "page": 8,
+       "quote": "The absorption line has an indicated optical\\ndepth τ ≈ 0.08 ±0.01"
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "",
+      "value": "0.08"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4.3",
+       "page": 8,
+       "quote": "The best fit to the emission component indicates very\\nwarm TB = 900 K conditions, with a total column density\\nN(CH3 OH) ≈ 1.5×10−4 [3.0×1022 /N(H2 )] cm−2"
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "900"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4.3",
+       "page": 8,
+       "quote": "The best fit to the emission component indicates very\\nwarm TB = 900 K conditions, with a total column density\\nN(CH3 OH) ≈ 1.5×10−4 [3.0×1022 /N(H2 )] cm−2"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "[3.0x10^22 /N(H2 )] cm-2",
+      "value": "1.5e-4"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 6",
+       "page": 11,
+       "quote": "The measured CH3 OH/H2 O\\nabundance ratio is greater than 103"
+      },
+      "kind": "abundance_ratio",
+      "limit": "lower",
+      "method": "",
+      "unit": "CH3OH/H2O",
+      "value": "1000"
+     }
+    ],
+    "region": "Core",
+    "species": "CH3OH",
+    "status": "detected",
+    "transitions": [
+     "10_2-9_3 A- v_t=0"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "8.0",
+       "tokens": [
+        "8.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-121.0",
+       "tokens": [
+        "121.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "110",
+       "tokens": [
+        "110"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "12.0e16",
+       "tokens": [
+        "12.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "90.0",
+       "tokens": [
+        "90.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "183.0",
+       "tokens": [
+        "183.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "700",
+       "tokens": [
+        "700"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "60.0e16",
+       "tokens": [
+        "60.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.08",
+       "tokens": [
+        "0.08"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "900",
+       "tokens": [
+        "900"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e-4",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1000",
+       "tokens": [
+        "1000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 7",
+     "page": 12,
+     "quote": "Both water and methanol are first\\ndetections around a high-mass star system in its final phases\\nevolution"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              o-H2 O 11,0 − 10,1             556.936       61.0         +8.6        160.0       4.0 (0.4)      4.3 (1.0)       .......    .........."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "8.6"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              o-H2 O 11,0 − 10,1             556.936       61.0         +8.6        160.0       4.0 (0.4)      4.3 (1.0)       .......    .........."
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "160.0"
+     },
+     {
+      "error": "0.4",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              o-H2 O 11,0 − 10,1             556.936       61.0         +8.6        160.0       4.0 (0.4)      4.3 (1.0)       .......    .........."
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "4.0"
+     },
+     {
+      "error": "1.0",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              o-H2 O 11,0 − 10,1             556.936       61.0         +8.6        160.0       4.0 (0.4)      4.3 (1.0)       .......    .........."
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "10^-17 W cm-1",
+      "value": "4.3"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "10.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "160.0"
+     },
+     {
+      "error": "0.8",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "4.5"
+     },
+     {
+      "error": "1.0",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)"
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "10^-17 W cm-1",
+      "value": "6.0"
+     },
+     {
+      "error": "25",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)"
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "110"
+     },
+     {
+      "error": "0.20e13",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     +10.0        160.0       4.5 (0.8)      6.0 (1.0)      110 (25)    4.80 (0.20)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "4.80e13"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-16.1"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "18.0"
+     },
+     {
+      "error": "0.1",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "0.5"
+     },
+     {
+      "error": "0.8",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)"
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "10^-17 W cm-1",
+      "value": "2.0"
+     },
+     {
+      "error": "2.0",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)"
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "7.0"
+     },
+     {
+      "error": "0.20e13",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . model comp. 2 - absorption . . . . . .       −16.1         18.0       0.5 (0.1)      2.0 (0.8)      7.0 (2.0)   1.30 (0.20)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "1.30e13"
+     },
+     {
+      "error": "0.05",
+      "evidence": {
+       "location": "Sect. 5.1",
+       "page": 9,
+       "quote": "the H2 O absorbs at 2-3 times higher optical depth, τ = 0.25 ± 0.05."
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "",
+      "value": "0.25"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 5.2",
+       "page": 10,
+       "quote": "The indicated abundances of ∼1 × 10−9\\n[3.0×1022 /N(H2 )] cm−2 in η Car are very low"
+      },
+      "kind": "abundance",
+      "limit": "none",
+      "method": "",
+      "unit": "[3.0x10^22 /N(H2 )] cm-2",
+      "value": "1e-9"
+     },
+     {
+      "error": "0.4",
+      "evidence": {
+       "location": "Sect. 5.3",
+       "page": 11,
+       "quote": "The OPR of the water emission in η Car is estimated to\\nbe 2.3 ±0.4"
+      },
+      "kind": "abundance_ratio",
+      "limit": "none",
+      "method": "",
+      "unit": "o-H2O/p-H2O",
+      "value": "2.3"
+     }
+    ],
+    "region": "",
+    "species": "o-H2O",
+    "status": "detected",
+    "transitions": [
+     "11,0-10,1"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": [
+      {
+       "value": "8.6",
+       "tokens": [
+        "8.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "160.0",
+       "tokens": [
+        "160.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.0",
+       "tokens": [
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.3",
+       "tokens": [
+        "4.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10.0",
+       "tokens": [
+        "10.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "160.0",
+       "tokens": [
+        "160.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.5",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.0",
+       "tokens": [
+        "6.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "110",
+       "tokens": [
+        "110"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.80e13",
+       "tokens": [
+        "4.80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-16.1",
+       "tokens": [
+        "16.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "18.0",
+       "tokens": [
+        "18.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.0",
+       "tokens": [
+        "7.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.30e13",
+       "tokens": [
+        "1.30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.25",
+       "tokens": [
+        "0.25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-9",
+       "tokens": [
+        "10-9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.3",
+       "tokens": [
+        "2.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 7",
+     "page": 12,
+     "quote": "Both water and methanol are first\\ndetections around a high-mass star system in its final phases\\nevolution"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              p-H2 O 20,2 − 11,1             987.927 100.8             113.9        165.0       5.8 (1.2)      5.5 (2.0)       .......    .........."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "113.9"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              p-H2 O 20,2 − 11,1             987.927 100.8             113.9        165.0       5.8 (1.2)      5.5 (2.0)       .......    .........."
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "165.0"
+     },
+     {
+      "error": "1.2",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              p-H2 O 20,2 − 11,1             987.927 100.8             113.9        165.0       5.8 (1.2)      5.5 (2.0)       .......    .........."
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "5.8"
+     },
+     {
+      "error": "2.0",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              p-H2 O 20,2 − 11,1             987.927 100.8             113.9        165.0       5.8 (1.2)      5.5 (2.0)       .......    .........."
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "10^-17 W cm-1",
+      "value": "5.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-13.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "165.0"
+     },
+     {
+      "error": "0.8",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "5.5"
+     },
+     {
+      "error": "1.0",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)"
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "10^-17 W cm-1",
+      "value": "5.0"
+     },
+     {
+      "error": "25",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)"
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "110"
+     },
+     {
+      "error": "0.20e13",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 1 - emission . . . . . . .     −13.0        165.0       5.5 (0.8)      5.0 (1.0)      110 (25)    2.10 (0.20)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "2.10e13"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-15.0"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)"
+      },
+      "kind": "line_width",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "15.0"
+     },
+     {
+      "error": "0.1",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "K km s-1",
+      "value": "0.3"
+     },
+     {
+      "error": "0.5",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)"
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "",
+      "unit": "10^-17 W cm-1",
+      "value": "1.0"
+     },
+     {
+      "error": "25",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)"
+      },
+      "kind": "kinetic_temperature",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "K",
+      "value": "110"
+     },
+     {
+      "error": "0.15e13",
+      "evidence": {
+       "location": "Table 2",
+       "page": 11,
+       "quote": "              . . . . . . . model comp. 2 - emission . . . . . . .     −15.0         15.0       0.3 (0.1)      1.0 (0.5)      110 (25)    0.40 (0.15)"
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "RADEX",
+      "unit": "cm-2",
+      "value": "0.40e13"
+     }
+    ],
+    "region": "",
+    "species": "p-H2O",
+    "status": "detected",
+    "transitions": [
+     "20,2-11,1"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": [
+      {
+       "value": "113.9",
+       "tokens": [
+        "113.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "165.0",
+       "tokens": [
+        "165.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.8",
+       "tokens": [
+        "5.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.5",
+       "tokens": [
+        "5.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-13.0",
+       "tokens": [
+        "13.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "165.0",
+       "tokens": [
+        "165.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.5",
+       "tokens": [
+        "5.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.0",
+       "tokens": [
+        "5.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "110",
+       "tokens": [
+        "110"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.10e13",
+       "tokens": [
+        "2.10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-15.0",
+       "tokens": [
+        "15.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15.0",
+       "tokens": [
+        "15.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.3",
+       "tokens": [
+        "0.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0",
+       "tokens": [
+        "1.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "110",
+       "tokens": [
+        "110"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.40e13",
+       "tokens": [
+        "0.40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 4.1",
+     "page": 7,
+     "quote": "No features were detected to within 3σ of the 10\\n- 50 mK of baseline noise"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4.1",
+       "page": 7,
+       "quote": "No features were detected to within 3σ of the 10\\n- 50 mK of baseline noise"
+      },
+      "kind": "other",
+      "limit": "upper",
+      "method": "",
+      "unit": "mK",
+      "value": "50"
+     }
+    ],
+    "region": "",
+    "species": "CS",
+    "status": "not_detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 4.1",
+     "page": 7,
+     "quote": "No features were detected to within 3σ of the 10\\n- 50 mK of baseline noise"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4.1",
+       "page": 7,
+       "quote": "No features were detected to within 3σ of the 10\\n- 50 mK of baseline noise"
+      },
+      "kind": "other",
+      "limit": "upper",
+      "method": "",
+      "unit": "mK",
+      "value": "50"
+     }
+    ],
+    "region": "",
+    "species": "OCS",
+    "status": "not_detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 4.1",
+     "page": 7,
+     "quote": "No features were detected to within 3σ of the 10\\n- 50 mK of baseline noise"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4.1",
+       "page": 7,
+       "quote": "No features were detected to within 3σ of the 10\\n- 50 mK of baseline noise"
+      },
+      "kind": "other",
+      "limit": "upper",
+      "method": "",
+      "unit": "mK",
+      "value": "50"
+     }
+    ],
+    "region": "",
+    "species": "H2CS",
+    "status": "not_detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 4.1",
+     "page": 7,
+     "quote": "No features were detected to within 3σ of the 10\\n- 50 mK of baseline noise"
+    },
+    "facility": "Herschel HIFI",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4.1",
+       "page": 7,
+       "quote": "No features were detected to within 3σ of the 10\\n- 50 mK of baseline noise"
+      },
+      "kind": "other",
+      "limit": "upper",
+      "method": "",
+      "unit": "mK",
+      "value": "50"
+     }
+    ],
+    "region": "",
+    "species": "C2S",
+    "status": "not_detected",
+    "transitions": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "toolAction": "Finishing task",
+  "toolSummary": "Finish task"
+ },
+ "audit_summary": {
+  "exact": 9
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "bibcode": "2006ApJ...645L..41S",
+ "provenance": {
+  "extractor": "agy (Antigravity CLI) print mode",
+  "model": "gemini-3.1-pro-high",
+  "prompt_sha256": "9e5acdc6cd186a4030269b035f4593af8510142e8ef370d74355029c71882fce",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "a38c077e6507b54f788394d38f5f365870888a8fe463f1cdcb8a1177a1b7aa88",
+  "source_layout_sha256": "2e1eff456dcc43d8116cac9241e18dcb41805db925eff0380e00477e4cfa2dd6",
+  "started": "2026-09-29T18:06:15+00:00",
+  "finished": "2026-09-29T18:09:30+00:00",
+  "conversation_id": "408d06f6-0197-4d47-a869-050c6b74d38e",
+  "usage": {
+   "input_tokens": 27516,
+   "output_tokens": 18433,
+   "thinking_tokens": 16672,
+   "cache_read_tokens": 12201,
+   "total_tokens": 45949
+  },
+  "status": "SUCCESS",
+  "attempts": 1,
+  "stderr_tail": ""
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJ...645L..41S\",\"has_circumstellar_molecules\":true,\"paper_notes\":\"The paper reports the first detection of a polyatomic molecule, NH3, in the Homunculus nebula of eta Carinae using the ATCA. Detections span multiple velocity and spatial components.\",\"records\":[{\"evidence\":{\"location\":\"Abstract\",\"page\":1,\"quote\":\"We report the first detection of ammonia in the Homunculus nebula around η Carinae, which is also\\nthe first detection of emission from a polyatomic molecule in this or any other luminous blue variable\\n(LBV) nebula.\"},\"facility\":\"Australia Telescope Compact Array\",\"first_detection_claim\":true,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":2,\"quote\":\"The brightest ammonia emission is found at +56 km\\ns−1 in Figure 1 and centered ∼0.′′ 2 E/SE of the star in\\nFigure 2, corresponding to the point where the back wall\\nof the approaching SE polar lobe meets the equator\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"56\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4\",\"page\":4,\"quote\":\"For component 1 in Figure 1, we measure a total flux\\nintegrated over the line of ∼1.08 Jy km s−1 , or a beamaveraged brightness temperature of TB ≃ 11.3 K\"},\"kind\":\"integrated_intensity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"Jy km s-1\",\"value\":\"1.08\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4\",\"page\":4,\"quote\":\"The observed intensity of component 1 indicates\\nN33 ≃1015 cm−2 .\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"N33\",\"unit\":\"cm-2\",\"value\":\"1e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4\",\"page\":4,\"quote\":\"we find a total ammonia\\ncolumn density of 1015.7 cm−2 assuming a temperature of\\n\\n140 K, or 1015.8 cm−2 assuming 250 K.\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"total, assuming 140 K\",\"unit\":\"cm-2\",\"value\":\"5.0e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4\",\"page\":4,\"quote\":\"we find a total ammonia\\ncolumn density of 1015.7 cm−2 assuming a temperature of\\n\\n140 K, or 1015.8 cm−2 assuming 250 K.\"},\"kind\":\"column_density\",\"limit\":\"none\",\"method\":\"total, assuming 250 K\",\"unit\":\"cm-2\",\"value\":\"6.3e15\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 4\",\"page\":4,\"quote\":\"we therefore find a rough estimate for the ammonia abundance of\\nN(NH3 )/N(H2 )=(1.6–2)×10−7.\"},\"kind\":\"abundance\",\"limit\":\"range\",\"method\":\"\",\"unit\":\"relative to H2\",\"value\":\"1.6e-7 - 2e-7\"}],\"region\":\"back wall of the approaching SE polar lobe\",\"species\":\"NH3\",\"status\":\"detected\",\"transitions\":[\"(3,3)\"]},{\"evidence\":{\"location\":\"Sect. 3\",\"page\":3,\"quote\":\"This blueshifted feature is not\\nseen in NH3 emission, but it is seen weakly in absorption\\nat the same velocity. Figure 2 shows that this molecular\\nabsorption coincides with the brightest equatorial dust\\ncondensations near the star\"},\"facility\":\"Australia Telescope Compact Array\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":3,\"quote\":\"The strength of the absorption feature is about –3.5 mJy (Fig. 1b), which would\\ncorrespond to an optical depth of about 0.002\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"absorption strength\",\"unit\":\"mJy\",\"value\":\"-3.5\"},{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":3,\"quote\":\"The strength of the absorption feature is about –3.5 mJy (Fig. 1b), which would\\ncorrespond to an optical depth of about 0.002\"},\"kind\":\"other\",\"limit\":\"none\",\"method\":\"optical depth\",\"unit\":\"\",\"value\":\"0.002\"}],\"region\":\"equatorial dust condensations\",\"species\":\"NH3\",\"status\":\"detected\",\"transitions\":[\"(3,3)\"]},{\"evidence\":{\"location\":\"Sect. 3\",\"page\":3,\"quote\":\"3) We also detect a third ammonia feature not seen in\\nH2 emission, located at –110 km s−1 in Figure 1 and ∼1′′\\nNW of the star in Figure 2. Its velocity clearly does not\\nmatch the wall of the NW polar lobe seen in H2 . Instead,\\nit probably originates from the so-called “strontium filament”\"},\"facility\":\"Australia Telescope Compact Array\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":3,\"quote\":\"3) We also detect a third ammonia feature not seen in\\nH2 emission, located at –110 km s−1 in Figure 1 and ∼1′′\\nNW of the star in Figure 2.\"},\"kind\":\"velocity\",\"limit\":\"none\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-110\"}],\"region\":\"strontium filament\",\"species\":\"NH3\",\"status\":\"detected\",\"transitions\":[\"(3,3)\"]},{\"evidence\":{\"location\":\"Sect. 3\",\"page\":3,\"quote\":\"The NH3 data also show a possible absorption feature\\nat –500 to –550 km s−1 along the line of sight to the\\nstar (not shown), but it is difficult to judge the reality\\nof this feature since it was near the edge of our observed\\nbandpass.\"},\"facility\":\"Australia Telescope Compact Array\",\"first_detection_claim\":false,\"quantities\":[{\"error\":\"\",\"evidence\":{\"location\":\"Sect. 3\",\"page\":3,\"quote\":\"The NH3 data also show a possible absorption feature\\nat –500 to –550 km s−1 along the line of sight to the\\nstar\"},\"kind\":\"velocity\",\"limit\":\"range\",\"method\":\"\",\"unit\":\"km s-1\",\"value\":\"-500 to -550\"}],\"region\":\"approaching wall of the SE polar lobe\",\"species\":\"NH3\",\"status\":\"tentative\",\"transitions\":[\"(3,3)\"]}],\"toolAction\":\"Finishing the task\",\"toolSummary\":\"Finish task\"}\n",
+ "extraction": {
+  "bibcode": "2006ApJ...645L..41S",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "The paper reports the first detection of a polyatomic molecule, NH3, in the Homunculus nebula of eta Carinae using the ATCA. Detections span multiple velocity and spatial components.",
+  "records": [
+   {
+    "evidence": {
+     "location": "Abstract",
+     "page": 1,
+     "quote": "We report the first detection of ammonia in the Homunculus nebula around η Carinae, which is also\nthe first detection of emission from a polyatomic molecule in this or any other luminous blue variable\n(LBV) nebula."
+    },
+    "facility": "Australia Telescope Compact Array",
+    "first_detection_claim": true,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 2,
+       "quote": "The brightest ammonia emission is found at +56 km\ns−1 in Figure 1 and centered ∼0.′′ 2 E/SE of the star in\nFigure 2, corresponding to the point where the back wall\nof the approaching SE polar lobe meets the equator"
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "56"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4",
+       "page": 4,
+       "quote": "For component 1 in Figure 1, we measure a total flux\nintegrated over the line of ∼1.08 Jy km s−1 , or a beamaveraged brightness temperature of TB ≃ 11.3 K"
+      },
+      "kind": "integrated_intensity",
+      "limit": "none",
+      "method": "",
+      "unit": "Jy km s-1",
+      "value": "1.08"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4",
+       "page": 4,
+       "quote": "The observed intensity of component 1 indicates\nN33 ≃1015 cm−2 ."
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "N33",
+      "unit": "cm-2",
+      "value": "1e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4",
+       "page": 4,
+       "quote": "we find a total ammonia\ncolumn density of 1015.7 cm−2 assuming a temperature of\n\n140 K, or 1015.8 cm−2 assuming 250 K."
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "total, assuming 140 K",
+      "unit": "cm-2",
+      "value": "5.0e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4",
+       "page": 4,
+       "quote": "we find a total ammonia\ncolumn density of 1015.7 cm−2 assuming a temperature of\n\n140 K, or 1015.8 cm−2 assuming 250 K."
+      },
+      "kind": "column_density",
+      "limit": "none",
+      "method": "total, assuming 250 K",
+      "unit": "cm-2",
+      "value": "6.3e15"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 4",
+       "page": 4,
+       "quote": "we therefore find a rough estimate for the ammonia abundance of\nN(NH3 )/N(H2 )=(1.6–2)×10−7."
+      },
+      "kind": "abundance",
+      "limit": "range",
+      "method": "",
+      "unit": "relative to H2",
+      "value": "1.6e-7 - 2e-7"
+     }
+    ],
+    "region": "back wall of the approaching SE polar lobe",
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(3,3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "56",
+       "tokens": [
+        "56"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.08",
+       "tokens": [
+        "1.08"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e15",
+       "tokens": [
+        "1015"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.0e15",
+       "tokens": [
+        "5.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": false
+      },
+      {
+       "value": "6.3e15",
+       "tokens": [
+        "6.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": false
+      },
+      {
+       "value": "1.6e-7 - 2e-7",
+       "tokens": [
+        "1.6",
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3",
+     "page": 3,
+     "quote": "This blueshifted feature is not\nseen in NH3 emission, but it is seen weakly in absorption\nat the same velocity. Figure 2 shows that this molecular\nabsorption coincides with the brightest equatorial dust\ncondensations near the star"
+    },
+    "facility": "Australia Telescope Compact Array",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 3,
+       "quote": "The strength of the absorption feature is about –3.5 mJy (Fig. 1b), which would\ncorrespond to an optical depth of about 0.002"
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "absorption strength",
+      "unit": "mJy",
+      "value": "-3.5"
+     },
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 3,
+       "quote": "The strength of the absorption feature is about –3.5 mJy (Fig. 1b), which would\ncorrespond to an optical depth of about 0.002"
+      },
+      "kind": "other",
+      "limit": "none",
+      "method": "optical depth",
+      "unit": "",
+      "value": "0.002"
+     }
+    ],
+    "region": "equatorial dust condensations",
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(3,3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "-3.5",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.002",
+       "tokens": [
+        "0.002"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3",
+     "page": 3,
+     "quote": "3) We also detect a third ammonia feature not seen in\nH2 emission, located at –110 km s−1 in Figure 1 and ∼1′′\nNW of the star in Figure 2. Its velocity clearly does not\nmatch the wall of the NW polar lobe seen in H2 . Instead,\nit probably originates from the so-called “strontium filament”"
+    },
+    "facility": "Australia Telescope Compact Array",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 3,
+       "quote": "3) We also detect a third ammonia feature not seen in\nH2 emission, located at –110 km s−1 in Figure 1 and ∼1′′\nNW of the star in Figure 2."
+      },
+      "kind": "velocity",
+      "limit": "none",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-110"
+     }
+    ],
+    "region": "strontium filament",
+    "species": "NH3",
+    "status": "detected",
+    "transitions": [
+     "(3,3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "-110",
+       "tokens": [
+        "110"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "evidence": {
+     "location": "Sect. 3",
+     "page": 3,
+     "quote": "The NH3 data also show a possible absorption feature\nat –500 to –550 km s−1 along the line of sight to the\nstar (not shown), but it is difficult to judge the reality\nof this feature since it was near the edge of our observed\nbandpass."
+    },
+    "facility": "Australia Telescope Compact Array",
+    "first_detection_claim": false,
+    "quantities": [
+     {
+      "error": "",
+      "evidence": {
+       "location": "Sect. 3",
+       "page": 3,
+       "quote": "The NH3 data also show a possible absorption feature\nat –500 to –550 km s−1 along the line of sight to the\nstar"
+      },
+      "kind": "velocity",
+      "limit": "range",
+      "method": "",
+      "unit": "km s-1",
+      "value": "-500 to -550"
+     }
+    ],
+    "region": "approaching wall of the SE polar lobe",
+    "species": "NH3",
+    "status": "tentative",
+    "transitions": [
+     "(3,3)"
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "-500 to -550",
+       "tokens": [
+        "500",
+        "550"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "toolAction": "Finishing the task",
+  "toolSummary": "Finish task"
+ },
+ "audit_summary": {
+  "exact": 4
+ }
+}

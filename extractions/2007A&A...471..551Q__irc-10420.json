@@ -1,0 +1,1514 @@
+{
+ "bibcode": "2007A&A...471..551Q",
+ "star": "irc-10420",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "b497677e52a72e03be182128e43e60ad998cf5288160fe3b4befa06790517547",
+  "source_layout_sha256": "c9fe2d740b72a1f3bbbfceb1dd9c035d98d6d0d1a006131a2c7a163a8c4483ed",
+  "finished": "2026-09-29T19:41:08+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2007A&A...471..551Q",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "IRAM 30m single-dish survey of 12 molecular species in the yellow hypergiants IRC +10420 and AFGL 2343 (plus comparison AGB stars/PPNe), with line areas (Table 2) and abundances/rotational temperatures (Table 4). Only IRC +10420 values extracted; 13CO line data are from Bujarrabal et al. (2001), so only the abundance derived here is kept.",
+  "records": [
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "whole CO envelope (assumed, Rout 5.2e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.7e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "reanalysis of Bujarrabal et al. (2001) 13CO data; single Trot, Eq. 1",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "CO        2.6 10−5         9             4.7 10−5"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "10",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "CO        2.6 10−5         9             4.7 10−5          10"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.2",
+     "quote": "AFGL 2343 shows an abundance of 13 CO\ncomparable to that typical of AGB stars, while this abundance in\nIRC +10420 is higher by a factor 2."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "4.7e-5",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "C18O",
+    "status": "not_detected",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.29",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1 (J=1-0, Tmb scale)",
+      "method": "profile area; upper limits are 5σ",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "0.52             <0.29                             2.6               <0.6"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.29",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1 (J=2-1, Tmb scale)",
+      "method": "profile area; upper limits are 5σ",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "3.8              <0.29                           12.4                1.3"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "6.6e-6",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "single rotational temperature, emitting-region mass from Castro-Carrizo et al. (2007) (Eq. 1)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "C18 O        1.5 10−6         20            <6.6 10−6"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio (footnote 1: forced to average Trot)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "C18 O        1.5 10−6         20            <6.6 10−6        111"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "0.52             <0.29                             2.6               <0.6"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "0.29",
+       "tokens": [
+        "0.29"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.29",
+       "tokens": [
+        "0.29"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.6e-6",
+       "tokens": [
+        "6.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11",
+       "tokens": [
+        "11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=5-4"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "44.2",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=2-1, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "6.4               44.2                            3.4              <0.68"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "80",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=3-2, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "11.7                80                             8.3              <0.82"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "139",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=5-4, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "17.5               139             183             16               <1.26             56.7            53"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.3e-5",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "Eq. 1 at tau=2 (lower limit, optically thick)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "SiO          5.4 10−8         11            >1.3 10−5"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "79",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio (footnote 2: Trot imposed equal to brightness temperature)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "SiO          5.4 10−8         11            >1.3 10−5        792"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "SiO J=2–1                            0.15 ± 0.005        0.9 ± 0.007"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "44.2",
+       "tokens": [
+        "44.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "80",
+       "tokens": [
+        "80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "139",
+       "tokens": [
+        "139"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e-5",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "79",
+       "tokens": [
+        "79"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1",
+     "J=5-4"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "8.4",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=2-1, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "0.95                8.4            5.9            <0.8               <0.9              3.2"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=5-4, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "1.5                20              12             <1                <1.1             12.8             6.4"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.0e-6",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "Eq. 1 at tau=2 (lower limit, optically thick)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "SiO       6.9 10−9          8            >1.0 10−6"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "15",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio (footnote 2: Trot imposed equal to brightness temperature)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "SiO       6.9 10−9          8            >1.0 10−6        152"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "SiOJ=2–1                        0.016 ± 0.005      0.145 ± 0.006"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "8.4",
+       "tokens": [
+        "8.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0e-6",
+       "tokens": [
+        "10-6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "JK=22-11"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.63",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (JK=22-11, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "0.63                           <1.1               <1.1                             0.52"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.6e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "single rotational temperature, emitting-region mass from Castro-Carrizo et al. (2007) (Eq. 1)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "SO                                          1.6 10−6"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio (average Trot)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "SO                                          1.6 10−6          11"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "SO J=22 –11                                            0.012 ± 0.002*"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "0.63",
+       "tokens": [
+        "0.63"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.6e-6",
+       "tokens": [
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11",
+       "tokens": [
+        "11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "65.4",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=3-2, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "3.3               65.4                             400                 46"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.2e-6",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "Eq. 1 at tau=2 (lower limit, optically thick)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "HCN          1.1 10−8         7             >2.2 10−6"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "36",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio (footnote 2: Trot imposed equal to brightness temperature)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "HCN          1.1 10−8         7             >2.2 10−6        362"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "HCN J=3–2                             0.13 ± 0.01        1.3 ± 0.02"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "65.4",
+       "tokens": [
+        "65.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2e-6",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "36",
+       "tokens": [
+        "36"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.04",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=1-0, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "3.04                             63.7              <1.1                             1.1"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.9e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "single rotational temperature, emitting-region mass from Castro-Carrizo et al. (2007) (Eq. 1)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "H13 CN                                      2.9 10−7"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio (footnote 1: forced to average Trot)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "H13 CN                                      2.9 10−7         111"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "H13 CN J=1–0                                           0.047 ± 0.004"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "3.04",
+       "tokens": [
+        "3.04"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.9e-7",
+       "tokens": [
+        "2.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11",
+       "tokens": [
+        "11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HC3N",
+    "status": "not_detected",
+    "transitions": [
+     "J=10-9"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.26",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1 (J=10-9, Tmb scale)",
+      "method": "profile area; upper limits are 5σ",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "<0.23              <0.26                             42              <0.62"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.7e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "Eq. 1 with average Trot; printed without '<' in Table 4 but the line is undetected in Table 2",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "5.7 10−8"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio (footnote 1: forced to average Trot)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "5.7 10−8         111"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "<0.23              <0.26                             42              <0.62"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "0.26",
+       "tokens": [
+        "0.26"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.7e-8",
+       "tokens": [
+        "5.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11",
+       "tokens": [
+        "11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CS",
+    "status": "detected",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=5-4"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.2",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=2-1, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "0.72               1.2           174.3              29              <0.73           <0.38"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "2.2",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=3-2, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "1.54               2.2                             57.3              <0.9"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.64",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=5-4, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "1.16              1.64                             60.0              <1.6"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.9e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "single rotational temperature, emitting-region mass from Castro-Carrizo et al. (2007) (Eq. 1)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "CS           8.3 10−9         10            1.9 10−7"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "9",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "CS           8.3 10−9         10            1.9 10−7          9"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "CS J=2–1                             0.023 ± 0.004      0.023 ± 0.004"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1.2",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.64",
+       "tokens": [
+        "1.64"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.9e-7",
+       "tokens": [
+        "1.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9",
+       "tokens": [
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "J=5-4",
+     "J=15-14"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.37",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=5-4, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "<0.23              0.37                              5.3             <0.62"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "1.4",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1 (J=15-14, Tmb scale)",
+      "method": "profile area; upper limits are 5σ",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "<1                 <1.4                             15               <2.55"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "single rotational temperature, emitting-region mass from Castro-Carrizo et al. (2007) (Eq. 1)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "SiS          8.5 10−9        101            1.5 10−7"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio (footnote 1: forced to average Trot)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "SiS          8.5 10−9        101            1.5 10−7         111"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "SiS J=5–4                                              0.011 ± 0.003*"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "0.37",
+       "tokens": [
+        "0.37"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.4",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e-7",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11",
+       "tokens": [
+        "11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "CN",
+    "status": "detected",
+    "transitions": [
+     "N=1-0",
+     "N=2-1"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "2.6",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (N=1-0, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "<0.31                2.6                           153.4              32.50          <0.29"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "4.6",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (N=2-1, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "∼0.67                4.6                           192.7               88.2          <0.21"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.8e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "Eq. 1; hyperfine structure reduced to a two-level system",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "CN           3.6 10−9         6             3.8 10−7"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "6",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "CN           3.6 10−9         6             3.8 10−7          6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "CN J=2–1                            ∼0.012 ± 0.004**     0.05 ± 0.009"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "2.6",
+       "tokens": [
+        "2.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.6",
+       "tokens": [
+        "4.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.8e-7",
+       "tokens": [
+        "3.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HNC",
+    "status": "detected",
+    "transitions": [
+     "J=1-0",
+     "J=3-2"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.7",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=1-0, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "0.31                1.7                            22.4              ∼0.93"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "15.6",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=3-2, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "<1                 15.6                           109.4               <2.7"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.6e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "single rotational temperature, emitting-region mass from Castro-Carrizo et al. (2007) (Eq. 1)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "HNC          2.0 10−9        ≤ 83           1.6 10−7"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "18",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from line intensity ratio",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "HNC          2.0 10−9        ≤ 83           1.6 10−7          18"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "HNC J=1–0                            0.008 ± 0.003      0.026 ± 0.004"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1.7",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15.6",
+       "tokens": [
+        "15.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.6e-7",
+       "tokens": [
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "18",
+       "tokens": [
+        "18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "HCO+",
+    "status": "detected",
+    "transitions": [
+     "J=1-0",
+     "J=3-2"
+    ],
+    "region": "dense inner shell (assumed emitting region, Rout 1.24e17 cm)",
+    "facility": "IRAM 30m",
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.48",
+      "error": "",
+      "limit": "none",
+      "unit": "K km s-1 (J=1-0, Tmb scale)",
+      "method": "profile area",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "0.4                0.48                            0.86               29.4          <0.12           <0.23"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.9",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1 (J=3-2, Tmb scale)",
+      "method": "profile area; upper limits are 5σ",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "<1               <0.9                               5.9                92"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.7e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "single rotational temperature, emitting-region mass from Castro-Carrizo et al. (2007) (Eq. 1)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "HCO+         2.0 10−9        ≤ 73           2.7 10−8"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "6",
+      "error": "",
+      "limit": "upper",
+      "unit": "K",
+      "method": "from line intensity ratio (footnote 3: from intensity upper limit)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 4",
+       "quote": "HCO+         2.0 10−9        ≤ 73           2.7 10−8         ≤ 6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "HCO+ J=1–0                           0.008 ± 0.002     0.007 ± 0.002*"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "0.48",
+       "tokens": [
+        "0.48"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.9",
+       "tokens": [
+        "0.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.7e-8",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 13
+ }
+}

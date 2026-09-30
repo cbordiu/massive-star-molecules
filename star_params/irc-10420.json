@@ -1,0 +1,773 @@
+{
+ "star": "irc-10420",
+ "parameters": [
+  {
+   "param": "spectral_type",
+   "value": "F8Ia to A5Ia",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "type of the hypergiant IRC +10420 has changed from F8Ia to\nA5Ia in just 20 yr (Klochkova et al. 1997)"
+   },
+   "note": "Spectral type changed from F8Ia to A5Ia in ~20 yr; adopted from Klochkova et al. (1997).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "mid-A type",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 4,
+    "location": "Table 1",
+    "quote": "Spectral Type                  mid-A type"
+   },
+   "note": "Adopted from Oudmaijer et al. (1996) and Klochkova et al. (1997).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "spectral_type",
+   "value": "F8",
+   "unit": "",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2012A&A...545A..99T",
+   "evidence": {
+    "page": 4,
+    "location": "Table 2",
+    "quote": "IRC+10420 19 26 48.0         +11 21 16.7         F8"
+   },
+   "note": "Adopted from de Jager (1998).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "6100",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 6100,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 21,
+    "location": "Table 6",
+    "quote": "22....................    IRC +10420             6100        700000       5000         35             12        9.0E+17        8200"
+   },
+   "note": "Compiled from the literature (Table 6 refs 21, 35).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 21
+    },
+    "tokens": [
+     "6100"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "5e-4",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.0005,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 21,
+    "location": "Table 6",
+    "quote": "22....................    IRC +10420             6100        700000       5000         35             12        9.0E+17        8200          5E\u000104"
+   },
+   "note": "Compiled from the literature (Table 6 refs 21, 35); minus sign rendered as a control character in the text.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 21
+    },
+    "tokens": [
+     "5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "7000",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 7000,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 4,
+    "location": "Table 1",
+    "quote": "Effective Temperature Teff     7000 K"
+   },
+   "note": "Adopted from Oudmaijer et al. (1996).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "7000"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "teff",
+   "value": "8500",
+   "unit": "K",
+   "limit": "none",
+   "numeric": 8500,
+   "bibcode": "2016A&A...592A..51Q",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 4",
+    "quote": "showed an increase of ∼ 3000 K in the last 20 years,\nreaching a value of 8500 in 1997"
+   },
+   "note": "Value for 1997 from Nieuwenhuijzen & de Jager (2000); Teff rose by ~3000 K in 20 yr.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "tokens": [
+     "8500"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "700000",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.85,
+   "bibcode": "2006ApJ...652.1626F",
+   "evidence": {
+    "page": 21,
+    "location": "Table 6",
+    "quote": "22....................    IRC +10420             6100        700000       5000         35             12        9.0E+17        8200"
+   },
+   "note": "Compiled from the literature (Table 6 refs 21, 35); D = 5 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 21
+    },
+    "tokens": [
+     "700000"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "6e5",
+   "unit": "L_sun",
+   "limit": "approx",
+   "numeric": 5.78,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4 (dust model)",
+    "quote": "We also infer a stellar luminosity of 6 105 L⊙ ."
+   },
+   "note": "Derived from the SED radiative transfer model at D = 5 kpc; Table 1 cites Jones et al. (1993).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "tokens": [
+     "6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "7e5",
+   "unit": "L_sun",
+   "limit": "none",
+   "numeric": 5.85,
+   "bibcode": "2012A&A...545A..99T",
+   "evidence": {
+    "page": 4,
+    "location": "Table 2",
+    "quote": "IRC+10420 19 26 48.0         +11 21 16.7         F8              5000              7 105"
+   },
+   "note": "Adopted from de Jager (1998).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "7"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "luminosity",
+   "value": "5e5",
+   "unit": "L_sun",
+   "limit": "approx",
+   "numeric": 5.7,
+   "bibcode": "2016A&A...592A..51Q",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "this particular YHG has a luminosity of L ∼ 5 × 105 L⊙"
+   },
+   "note": "Adopted from Tiffany et al. (2010) and Nieuwenhuijzen & de Jager (2000).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "5",
+   "unit": "kpc",
+   "limit": "approx",
+   "numeric": 5.0,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "The distance to IRC +10420 has been carefully studied (see de Jager 1998, Jones et al. 1993), however,\nand we assume it to be ∼ 5 kpc."
+   },
+   "note": "Assumed, based on de Jager (1998) and Jones et al. (1993).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "4-6",
+   "unit": "kpc",
+   "limit": "range",
+   "numeric": 5.0,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 1",
+    "quote": "Jones et al. (1993) conclude that IRC+10420 is located at a large distance,\nbetween 4 to 6 kpc."
+   },
+   "note": "Range from Jones et al. (1993); the paper adopts 5 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "4",
+     "6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "distance",
+   "value": "3.4",
+   "unit": "kpc",
+   "limit": "none",
+   "numeric": 3.4,
+   "bibcode": "2007A&A...471..551Q",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4.3",
+    "quote": "In these papers the distance assumed for\nIRC +10420 is 3.4 kpc"
+   },
+   "note": "Distance assumed in Bujarrabal et al. (1994a) and Bachiller et al. (1997b); this paper uses 5 kpc (Jones et al. 1993).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "tokens": [
+     "3.4"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "initial_mass",
+   "value": "50",
+   "unit": "M_sun",
+   "limit": "approx",
+   "numeric": 50,
+   "bibcode": "2016A&A...592A..51Q",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "has an estimated initial mass of Minit ∼ 50M⊙"
+   },
+   "note": "From Tiffany et al. (2010) and Nieuwenhuijzen & de Jager (2000).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "tokens": [
+     "50"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "3e-4",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.0003,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 11,
+    "location": "Sect. 5.1",
+    "quote": "Another important mass-loss period (3 10−4 M yr−1 ) then\nstarted, lasting ∼ 800 yr"
+   },
+   "note": "Measured (12CO LVG model), inner shell, lasting ~800 yr; mass loss stopped ~200 yr ago; D = 5 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 11
+    },
+    "tokens": [
+     "3"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "1.2e-4",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.00012,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 10,
+    "location": "Sect. 5.1",
+    "quote": "The first\nmass-loss episode (1.2 10−4 M yr−1 ) lasted ∼ 3800 yr"
+   },
+   "note": "Measured (12CO LVG model), outer shell, older episode; D = 5 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 10
+    },
+    "tokens": [
+     "1.2"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "9e-4",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.0009,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 2,
+    "location": "Abstract",
+    "quote": "a mass loss rate of ∼9 10−4 M⊙ yr−1 for shell I and 7 10−4 M⊙ yr−1 for shell II."
+   },
+   "note": "Measured (CO model): 9e-4 for inner shell I, 7e-4 for outer shell II; D = 5 kpc.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "tokens": [
+     "9"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "2e-3",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.002,
+   "bibcode": "2010A&A...521L...7M",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "the mass-loss rate had to be increased to 2 × 10−3 M⊙ yr−1"
+   },
+   "note": "Required by the NH3 submm model (factor 3 above Dinh-V.-Trung et al. 2009).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "2"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "mass_loss_rate",
+   "value": "3.6e-3",
+   "unit": "M_sun yr-1",
+   "limit": "none",
+   "numeric": 0.0036,
+   "bibcode": "2010A&A...521L...7M",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3",
+    "quote": "of 3.6 × 10−3 M⊙ yr−1 for IRC+10420’s mass loss rate"
+   },
+   "note": "From De Beck et al. (2010), multi-transition CO modelling.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "3.6"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "37",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 37,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 8,
+    "location": "Table 2",
+    "quote": "1         2.5 10     1.24 10        3 10 −4\n                                                                     230             1.2         37"
+   },
+   "note": "Measured; inner shell (outer shell 25 km/s).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "37"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "25",
+   "unit": "km s-1",
+   "limit": "approx",
+   "numeric": 25,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4.1",
+    "quote": "while the expansion velocity in this shell\ndecreases to about 25 km s−1"
+   },
+   "note": "Measured; outer shell.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "tokens": [
+     "25"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "38",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 38,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 12,
+    "location": "Sect. 4",
+    "quote": "With an expansion velocity of 38 km s−1 , the time\ninterval between the two shells is ∼ 200 yrs."
+   },
+   "note": "Measured in the CO model (both shells).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 12
+    },
+    "tokens": [
+     "38"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "expansion_velocity",
+   "value": "40",
+   "unit": "km s-1",
+   "limit": "approx",
+   "numeric": 40,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.2",
+    "quote": "typical of an expanding envelope at an expansion velocity of ∼40 km s−1 ."
+   },
+   "note": "From CO J=2-1 PV diagrams.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "tokens": [
+     "40"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "75",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 75,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 3,
+    "location": "Fig. 3 caption",
+    "quote": "for IRC +10420, at the LSR velocity of 75 km s−1"
+   },
+   "note": "LSR.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "75"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "76",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 76,
+   "bibcode": "2007A&A...471..551Q",
+   "evidence": {
+    "page": 3,
+    "location": "Table 1",
+    "quote": "IRC +10420     19 26 48.0     11 21 17         76"
+   },
+   "note": "LSR; also used by Quintana-Lacaci et al. (2016).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "tokens": [
+     "76"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "74",
+   "unit": "km s-1",
+   "limit": "approx",
+   "numeric": 74,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.2",
+    "quote": "systemic velocity VLSR ∼ 74 km s−1"
+   },
+   "note": "LSR, from SMA CO J=2-1.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "tokens": [
+     "74"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "systemic_velocity",
+   "value": "73.9",
+   "unit": "km s-1",
+   "limit": "none",
+   "numeric": 73.9,
+   "bibcode": "2017ApJ...851...65D",
+   "evidence": {
+    "page": 26,
+    "location": "Fig. 3 caption",
+    "quote": "VLSR = 73.9kms−1"
+   },
+   "note": "LSR.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 26
+    },
+    "tokens": [
+     "73.9"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_mass",
+   "value": "1",
+   "unit": "M_sun",
+   "limit": "approx",
+   "numeric": 1,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 11,
+    "location": "Sect. 5.2",
+    "quote": "The total masses deduced for the circumstellar envelopes of\nthese YHGs are ∼ 4 M for AFGL 2343 and ∼ 1 M for\nIRC +10420."
+   },
+   "note": "Measured from 12CO (factor 2 lower than Bujarrabal et al. 2001 13CO value).",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 11
+    },
+    "tokens": [
+     "1"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "5.2e17",
+   "unit": "cm",
+   "limit": "none",
+   "numeric": 5.2e+17,
+   "bibcode": "2007A&A...465..457C",
+   "evidence": {
+    "page": 8,
+    "location": "Table 2",
+    "quote": "2         2.2 1017    5.2 1017     1.2 10−4"
+   },
+   "note": "Outer radius of the outer CO shell (inner 2.2e17 cm); inner shell 2.5e16-1.24e17 cm.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "tokens": [
+     "5.2"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "shell_size",
+   "value": "5e17",
+   "unit": "cm",
+   "limit": "none",
+   "numeric": 5e+17,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 12,
+    "location": "Table 3",
+    "quote": "Outer radius                                1.5 1017 cm      5 1017 cm"
+   },
+   "note": "Outer radius of shell II (1.85e17-5e17 cm); shell I 3.5e16-1.5e17 cm.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 12
+    },
+    "tokens": [
+     "5"
+    ],
+    "in_quote": true
+   }
+  },
+  {
+   "param": "radius",
+   "value": "1.66",
+   "unit": "AU",
+   "limit": "none",
+   "numeric": null,
+   "bibcode": "2009ApJ...697..409D",
+   "evidence": {
+    "page": 4,
+    "location": "Table 1",
+    "quote": "Stellar radius                 1.66 Au"
+   },
+   "note": "Stellar radius.",
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "tokens": [
+     "1.66"
+    ],
+    "in_quote": true
+   }
+  }
+ ],
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5)",
+  "model": "claude-opus-5-5",
+  "finished": "2026-09-29T20:00:17+00:00"
+ }
+}

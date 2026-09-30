@@ -1,0 +1,223 @@
+{
+ "bibcode": "2009AJ....137.3558S",
+ "star": "vy-cma",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude (claude-opus-5-5), demo extraction outside agy",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text read by the model",
+  "prompt_template_sha256": "f5bc1d73fb5eb2deffe32bbd30532a4374ad5d872bcdbfb8be86d14e53c85d25",
+  "schema_sha256": "f0aeb7548994bf80aed36e68101ca4aa9aea5e01ba7b60d365d39abdfc345bc0",
+  "source_sha256": "79d8a0ed41827cffd429bb4636db93692cb5955bfeba7c8806d7e4f25ab9cc87",
+  "source_layout_sha256": "88d5215ed5981ece8e53c9007a080d2b79f111c94f8240a5223cb7a20522a583",
+  "finished": "2026-09-29T20:31:25+00:00",
+  "status": "SUCCESS"
+ },
+ "extraction": {
+  "bibcode": "2009AJ....137.3558S",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "Gemini/Phoenix long-slit 4.6 um spectra of the CO fundamental vibration-rotation lines around Betelgeuse and VY CMa; only the VY CMa results are extracted: spatially extended 12CO 1-0 R-branch emission out to ~5 arcsec and 13CO 1-0 R16/R17 emission, with a derived mass-loss history and a 12C/13C constraint.",
+  "records": [
+   {
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "1-0 R1",
+     "1-0 R2",
+     "1-0 R3"
+    ],
+    "region": "extended reflection nebula, 0.5-5 arcsec from the star (clumps, curved nebulous tail, redshifted ridge E/N); P Cygni absorption from smooth outflow",
+    "facility": "Gemini South Phoenix",
+    "quantities": [
+     {
+      "kind": "velocity",
+      "value": "25",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "outflow speed from blueshifted P Cygni absorption relative to the star",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "(2) All slit positions show pervasive blueshifted P\nCygni absorption at +15 km s−1 (heliocentric), indicating a relatively smooth and isotropic outflow at −25 km\ns−1 with respect to the star."
+      }
+     },
+     {
+      "kind": "velocity",
+      "value": "40",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1",
+      "method": "maximum Doppler shift relative to the star in the curved nebulous tail",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "Maximum Doppler shifts of +40 km s−1 with respect to\nthe star (+80 km s−1 heliocentric) are attained at offsets\n4′′ W and a few arcseconds N."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (average mass-loss rate 600-1000 yr ago)",
+      "method": "radial CO intensity profile (I proportional to beta^-6 from 3-5 arcsec), optically thin, outflow at 35 km/s",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.3",
+       "quote": "This implies an average massloss rate 600-1000 years ago of roughly 2×10−3 M⊙ yr−1 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun",
+      "method": "total mass ejected in the past ~1000 yr from the adopted mass-loss rates",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 5.2",
+       "quote": "With these parameters, the total mass ejected by\nVY CMa in the past ∼1000 yr is a little over 1 M⊙ ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 4.3",
+     "quote": "Our new 4.6 µm spectra of the nebula of VY CMa reveal the kinematics and spatial distribution of CO gas\nwith the highest combination of spatial and spectral resolution yet, and they are the first detection of extended\nemission in the IR vibration-rotation lines of CO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "25",
+       "tokens": [
+        "25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2e-3",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1",
+       "tokens": [
+        "1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "1-0 R16",
+     "1-0 R17"
+    ],
+    "region": "extended nebula (slit 1.5 arcsec west of the star)",
+    "facility": "Gemini South Phoenix",
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "16.4",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO 1-0 R2 / 13CO 1-0 R16 intensity ratio",
+      "method": "observed line intensity ratio",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.4",
+       "quote": "Comparing 12 CO 1–0 R2 to the 13 CO 1–0\nR16 line yields a measured 12 CO/13 CO intensity ratio\nof roughly 16.4."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "6",
+      "error": "",
+      "limit": "upper",
+      "unit": "12C/13C",
+      "method": "scaled from the Betelgeuse intensity ratio (19.0) and its known 12C/13C ~7, assuming similar CO excitation temperatures",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 4.4",
+       "quote": "Assuming that the CO\nexcitation temperatures in VY CMa and Betelgeuse are\nnot wildly discrepant, this then implies that VY CMa\nhas an intrinsic 12 C/13 C isotopic ratio of .6."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 4.4",
+     "quote": "Our spectroscopy of VY CMa’s nebula also provides\nclear detections of faint lines of 13 CO emission (see\nFig. 7c)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": [
+      {
+       "value": "16.4",
+       "tokens": [
+        "16.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 2
+ }
+}
