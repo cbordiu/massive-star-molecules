@@ -1,4 +1,7 @@
-"""Model backend: one locked-down Claude Code call per prompt, on the user's subscription.
+"""Model backend: one locked-down CLI call per prompt, on the user's subscriptions.
+
+Claude models go through Claude Code (`claude -p`); `gpt-*` models through the
+Codex CLI (`codex exec`, see call_codex), locked down as far as it allows.
 
 Each call runs `claude -p` in an empty temporary directory with:
   * no tools at all (`--tools ""`): the model cannot read or write files, run
@@ -34,6 +37,8 @@ def cli_version() -> str:
 
 def call(prompt: str, schema_text: str, model: str = DEFAULT_MODEL, effort: str | None = None,
          timeout: int = 25 * 60) -> dict:
+    if model.startswith("gpt-"):
+        return call_codex(prompt, schema_text, model, effort, timeout)
     cmd = ["claude", "-p", "--model", model, "--tools", "", "--strict-mcp-config",
            "--mcp-config", '{"mcpServers":{}}', "--setting-sources", "", "--disable-slash-commands",
            "--no-session-persistence", "--system-prompt", SYSTEM, "--json-schema", schema_text,
@@ -70,4 +75,99 @@ def call(prompt: str, schema_text: str, model: str = DEFAULT_MODEL, effort: str 
         "cli": cli_version(),
         "effort": effort,
         "stderr": proc.stderr[-1500:],
+    }
+
+
+# ---- Codex (OpenAI models on the user's ChatGPT/Codex subscription) ----------
+# `codex exec` has no "no tools" switch, so every capability is disabled one by
+# one, the sandbox is read-only, the working root is an empty directory, and the
+# user's config, rules and saved sessions are ignored.
+CODEX_DISABLED = ["shell_tool", "unified_exec", "apps", "browser_use", "browser_use_external", "computer_use",
+                  "multi_agent", "plugins", "remote_plugin", "skill_search", "tool_suggest", "image_generation",
+                  "view_image", "code_mode_host", "hooks", "goals", "sleep_tool", "in_app_browser"]
+
+
+def strict_schema(schema: dict) -> dict:
+    """OpenAI strict mode needs every property required: optional ones become nullable."""
+    s = dict(schema)
+    if s.get("type") == "object" and "properties" in s:
+        req = set(s.get("required", []))
+        props = {}
+        for k, v in s["properties"].items():
+            v = strict_schema(v)
+            props[k] = v if k in req else {"anyOf": [v, {"type": "null"}]}
+        s["properties"], s["required"] = props, list(props)
+    elif s.get("type") == "array" and "items" in s:
+        s["items"] = strict_schema(s["items"])
+    return s
+
+
+def drop_nulls(value, schema: dict):
+    """Undo strict_schema on an answer: remove optional keys the model set to null."""
+    if isinstance(value, dict) and "properties" in schema:
+        req = set(schema.get("required", []))
+        return {k: drop_nulls(v, schema["properties"].get(k, {})) for k, v in value.items()
+                if not (v is None and k not in req)}
+    if isinstance(value, list) and "items" in schema:
+        return [drop_nulls(v, schema["items"]) for v in value]
+    return value
+
+
+@functools.cache
+def codex_version() -> str:
+    return subprocess.run(["codex", "--version"], capture_output=True, text=True).stdout.strip()
+
+
+def call_codex(prompt: str, schema_text: str, model: str, effort: str | None = None,
+               timeout: int = 25 * 60) -> dict:
+    schema = json.loads(schema_text)
+    with tempfile.TemporaryDirectory(prefix="cse-atlas-") as work:
+        spath = f"{work}/.schema.json"
+        with open(spath, "w") as f:
+            json.dump(strict_schema(schema), f)
+        root = tempfile.mkdtemp(dir=work)  # the model's (empty) working root
+        cmd = ["codex", "exec", "-m", model, "-s", "read-only", "-C", root, "--skip-git-repo-check",
+               "--ephemeral", "--ignore-user-config", "--ignore-rules",
+               *[a for f in CODEX_DISABLED for a in ("--disable", f)], "-c", 'web_search="disabled"',
+               *(["-c", f'model_reasoning_effort="{effort}"'] if effort else []),
+               "--output-schema", spath, "--json", "-"]
+        try:
+            proc = subprocess.run(cmd, input=SYSTEM + "\n\n" + prompt, capture_output=True, text=True, timeout=timeout)
+        except subprocess.TimeoutExpired:
+            return {"status": "TIMEOUT", "response": "", "events": {}, "stderr": ""}
+    events, message, usage, thread, error = {}, None, {}, None, None
+    for line in proc.stdout.splitlines():
+        try:
+            ev = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        t = ev.get("type")
+        item = ev.get("item") or {}
+        if t == "thread.started":
+            thread = ev.get("thread_id")
+        elif t == "item.completed" and item.get("type") == "agent_message":
+            message = item.get("text")
+        elif t == "item.completed" and item.get("type") not in ("agent_message", "reasoning", "error"):
+            events[item.get("type")] = events.get(item.get("type"), 0) + 1  # any tool use
+        elif t == "turn.completed":
+            usage = ev.get("usage") or {}
+        elif t in ("turn.failed", "error"):
+            error = (ev.get("error") or {}).get("message") or ev.get("message")
+    structured = None
+    if message and not error:
+        try:
+            structured = drop_nulls(json.loads(message), schema)
+        except json.JSONDecodeError:
+            error = "final message is not JSON"
+    inp, out = usage.get("input_tokens", 0), usage.get("output_tokens", 0)
+    return {
+        "status": "SUCCESS" if structured is not None else "ERROR",
+        "error": None if structured is not None else (error or "no answer")[-300:],
+        "structured_output": structured, "response": message or "",
+        "usage": {"input_tokens": inp, "output_tokens": out,
+                  "thinking_tokens": usage.get("reasoning_output_tokens", 0),
+                  "cache_read_tokens": usage.get("cached_input_tokens", 0),
+                  "total_tokens": inp + out, "cost_usd": None},
+        "events": events, "conversation_id": thread, "models": [model], "cli": codex_version(),
+        "effort": effort, "stderr": proc.stderr[-1500:],
     }
