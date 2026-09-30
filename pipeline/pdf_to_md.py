@@ -11,7 +11,7 @@ renderings, so a quote is found even where the converter dropped something.
 Runs on CPU; expect a minute or more per paper. Existing files are kept.
 
 Usage:
-    python pipeline/pdf_to_md.py BIBCODE [BIBCODE ...]
+    python pipeline/pdf_to_md.py [BIBCODE ...]     # no bibcodes: every corpus paper with a PDF
 """
 
 import html
@@ -43,7 +43,8 @@ def to_markdown(conv, pdf: Path) -> str:
 
 def main() -> None:
     conv = None
-    for bib in sys.argv[1:]:
+    bibs = sys.argv[1:] or [p.stem for p in sorted(PDF_DIR.glob("*.pdf"))]
+    for bib in bibs:
         out = TEXT_DIR / f"{bib}.md"
         if out.exists():
             print(f"{bib}: exists")

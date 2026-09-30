@@ -64,6 +64,28 @@ view stays empty until papers are re-extracted, because extractions made
 before this date record no searches. Band membership is approximate: overlap
 with a band does not guarantee that a given line lay inside the observed windows.
 
+## Third decision: Markdown input and completeness rules (2026-09-30)
+
+The pilot (`extractions/bench/md_comparison.md`) showed two things. Extraction
+models leave out values the paper reports: per-clump table columns, ratios
+stated in the text, non-detections mentioned in passing. And the two plain-text
+renderings (reading order + layout) double the input while still splitting
+tables from their column headers.
+
+- **Input.** The paper now goes to the model as one Markdown rendering made by
+  Docling (`pipeline/pdf_to_md.py`: text layer copied, not generated; tables
+  with headers; same page markers). This halves the input. `verify.py` searches
+  the Markdown alongside the two plain-text renderings, so quotes from any of
+  them verify; re-audits of existing extractions are unchanged.
+- **Completeness rules** in `pipeline/prompt.md`: every quantity kind reported
+  for a species appears once (a table column counts for every species in the
+  table); derived or adopted temperatures belong to each species they apply to;
+  numeric ratios between species stated anywhere are extracted; every species
+  searched for and not detected is a record, including lines used to rule out an
+  identification; the record's quote must be a clause naming the species.
+- The schema is unchanged. Extractions made before this revision keep their
+  input mode in provenance (`input_mode`).
+
 ## 1. Coverage: "curated" overstates what is there
 
 | Star | Papers screened | Extracted | Pending | No full text |

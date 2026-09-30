@@ -26,10 +26,12 @@ into every extraction's provenance. Treat an edit to either as a contract change
    `verify.audit_file`), and confirm re-auditing copies of existing extractions
    gives unchanged results.
 
-Current contract (2026-09-30): one record per species per paper; headline values
-only (a summary value, or a min–max `range` with `evidence` / `evidence_max`);
-no per-line intensities except limits for non-detections; `observations` lists
-the searches (coverage, sensitivity, beam) and records point to them.
+Current contract (2026-09-30, third revision): the paper goes in as its Markdown
+rendering (`pdf_to_md.py`); one record per species per paper; headline values
+only (a summary value, or a min–max `range` with `evidence` / `evidence_max`),
+with explicit completeness rules; no per-line intensities except limits for
+non-detections; `observations` lists the searches (coverage, sensitivity, beam)
+and records point to them.
 
 ## Extractions
 

@@ -1,8 +1,6 @@
 You are extracting data for the Atlas of Circumstellar Chemistry, a curated, auditable database of molecular detections in the circumstellar environments of evolved stars.
 
-Below are two renderings of the same refereed paper (bibcode `{bibcode}`), both COMPLETE and with explicit `=== PAGE N ===` markers and identical page numbering:
-- READING ORDER — use it for prose: sentences flow correctly across columns.
-- LAYOUT — use it for tables: rows and columns are preserved.
+Below is the COMPLETE text of a refereed paper (bibcode `{bibcode}`) in Markdown, with explicit `=== PAGE N ===` markers: prose in reading order, tables as Markdown tables with their column headers.
 
 Everything you need is in this message. Do NOT use any tools, do not run commands and do not open files: answer directly from the text below. Read all of it, including tables and appendices near the end. The target star is **{star}**.
 
@@ -30,6 +28,12 @@ Quantities — attach only the headline physical results for that species:
 - Do NOT extract per-line quantities: integrated intensities, peak temperatures, line fluxes, line widths, velocities. Exception: for a `not_detected` or `tentative` record, give the upper limit the paper states — on the column density or abundance if given, otherwise on the integrated intensity or flux — and put the rms / σ level and beam or resolution in `method` when stated.
 - `method` states how the value was derived when the paper says so: LTE, rotational diagram, RADEX/LVG, model name, assumed Tex, assumed H2 column or distance.
 
+Completeness — the most common error is leaving out what the paper does report. Before answering, go through every table and every results and discussion paragraph, and check each rule:
+- Every quantity kind the paper reports for a species appears once in its record (by the choice rules above). A table column is a quantity kind for every species in that table: if a table has an N/N(H2) column, every species listed there gets an `abundance`; an N/N(CO) column gives every species an `abundance_ratio` "relative to CO".
+- A temperature the paper derives or adopts for a species (Tex, Trot, Tkin) is a quantity of that species' record, even when it is shared by several species.
+- A ratio between two species or isotopologues stated anywhere in the text or tables (e.g. "[SiO/SiS] ratio has an average value of 0.6", 12C/13C, [HCN]/[HNC]) is an `abundance_ratio` or `isotopic_ratio` of the record of the numerator species. Only numeric ratios; a ratio "of the order of a few" is not extracted.
+- Every species the paper says it searched for and did not detect is a `not_detected` record, with its limit if one is given and without quantities if not — including lines whose non-detection is used to rule out a line identification.
+
 Do NOT extract:
 - molecules in the surrounding interstellar medium, the Carina Nebula, foreground clouds, or Earth's atmosphere (telluric), unless the paper attributes them to {star}'s ejecta;
 - detections that the paper only cites from other works (keep only what this paper measures, models or reanalyses);
@@ -38,17 +42,14 @@ Do NOT extract:
 Evidence rules (critical — every quote is string-matched against the source automatically; anything that does not match is flagged):
 - The record's `evidence` supports the detection itself. EVERY quantity has its OWN `evidence`, whose quote must contain that exact number as printed. If values come from different places (a table row for the column density, a sentence for the temperature), give each its own quote and page.
 - For a range built from components, `evidence` must contain the minimum and `evidence_max` the maximum, each as printed. When the paper itself states the range in one sentence, quote that sentence in `evidence` and leave out `evidence_max`.
-- Quotes are copied VERBATIM from ONE of the two renderings, as a single contiguous span of at most ~300 characters. Never join text from different lines of a table or from different columns; never paraphrase or fix typos. Line breaks inside a quote are real newlines, not the two characters backslash-n.
-- For a table value, quote the table row from the LAYOUT rendering (or the part of it holding the value).
+- The record's quote is a full clause or table row that names the species and states its detection or non-detection, never just the species name.
+- Quotes are copied VERBATIM from the text below, as a single contiguous span of at most ~300 characters. Never join text from different lines of a table or from different columns; never paraphrase or fix typos. Line breaks inside a quote are real newlines, not the two characters backslash-n.
+- For a table value, quote the table row (one line starting with `|`), or the part of it holding the value; read the column header to know which quantity and species each cell is.
 - `page` is the N of the nearest `=== PAGE N ===` marker ABOVE the quote.
 - If the paper contains no qualifying molecular data, return an empty `records` list and explain why in `paper_notes`.
 
 Return ONLY the JSON object conforming to the provided schema, with `bibcode` = `{bibcode}`.
 
-<<<READING ORDER>>>
-{text}
-<<<END READING ORDER>>>
-
-<<<LAYOUT>>>
-{layout}
-<<<END LAYOUT>>>
+<<<PAPER>>>
+{markdown}
+<<<END PAPER>>>

@@ -7,6 +7,7 @@ venv:          ## create the local environment
 corpus:        ## fetch ADS metadata and PDFs, then convert to text
 	$(PY) pipeline/fetch_corpus.py
 	$(PY) pipeline/pdf_to_text.py
+	$(PY) pipeline/pdf_to_md.py    # extraction input (needs requirements-md.txt)
 
 extract:       ## run the extraction model (Claude Code, no tools) on papers without an extraction
 	$(PY) pipeline/extract.py
