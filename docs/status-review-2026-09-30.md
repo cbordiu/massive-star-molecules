@@ -85,6 +85,11 @@ tables from their column headers.
   identification; the record's quote must be a clause naming the species.
 - The schema is unchanged. Extractions made before this revision keep their
   input mode in provenance (`input_mode`).
+- Amendment (same day), after the revision-3 pilot: a shared temperature (a table
+  column, or one adopted for a fit) applies to every species fitted with it, with
+  the kind the paper names, `excitation_temperature` when it names none. Reason:
+  Sonnet left shared temperatures out; gpt-6.1-sol filed a T_ex column as kinetic.
+  Sonnet 5.5 is the extraction model (precise; its errors are omissions).
 
 ## 1. Coverage: "curated" overstates what is there
 
