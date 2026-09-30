@@ -91,12 +91,60 @@ make serve     # http://localhost:8765
 The site is plain HTML/CSS/JS with no build step. You can also open
 `site/index.html` directly from disk.
 
+### Literature search, one year at a time
+
+The corpus is built by the protocol in `docs/protocol.md`: an ADS class query
+per publication year, screening on title and abstract, then a full-text check,
+with every decision recorded and quoted. Years run from 2025 backwards, and
+each run resumes where it stopped.
+
+**Requirements:** an ADS token in `~/.ads/dev_key`, Claude Code installed and
+logged in (the model calls run on your Claude subscription, not a paid API
+key), and the environment from `make venv`.
+
+**Run a year:**
+
+```bash
+make year Y=2025
+```
+
+This searches ADS, screens every hit, fetches and checks the full texts of the
+papers that pass, and writes the year's summary. If it is interrupted (a usage
+limit, a closed laptop), run the same command again; failed calls are retried
+and finished decisions are kept. Use `tmux` or `screen` for long runs.
+
+**Finish the year:**
+
+1. Fill the Verdict column of `corpus/years/<Y>/human_check.md` with `agree`
+   or `overturn` (a random sample of the model's exclusions).
+2. Regenerate the summary: `.venv/bin/python pipeline/year_summary.py --year <Y>`.
+   The year is done when its status reads DONE.
+3. Commit the year as data, authored by the model:
+   `git add corpus/years/<Y> && git commit --author "Claude Sonnet 5.5 <noreply@anthropic.com>" -m "Search and screening, <Y>"`.
+
+**How the model calls are contained** (`pipeline/llm.py`): each decision is one
+`claude -p` call with no tools at all, so the model cannot read or write files,
+run commands or browse; it can only return JSON, which must match the stage's
+schema. Each call runs in an empty temporary directory with no MCP servers,
+settings, hooks, plugins, skills or saved session, and with a fixed system
+prompt that treats paper text as data. All file handling is done by the
+pipeline's own scripts, and every quote is checked against the source by
+string matching. Each decision records the model, effort, CLI version, session
+id, prompt hash and token usage.
+
+**Usage:** a year takes roughly $1–2 in list-price equivalent (about $0.015 per
+abstract, a few cents per full text), which counts against your plan's usage
+limits rather than being billed.
+
 ### Files
 
 | Path | What |
 |---|---|
 | `corpus/ads_query.txt` | ADS queries and the selection decisions |
 | `corpus/bibcodes.txt` | The screened corpus (controls marked) |
+| `docs/protocol.md`, `pipeline/queries.json` | Search and screening protocol, and the versioned ADS queries |
+| `corpus/years/<Y>/` | One year of the search: query, hits, screening, full-text decisions, human check, summary |
+| `pipeline/llm.py` | The locked-down model call used by screening, full-text checks and extraction |
 | `corpus/papers.json` | ADS metadata (DOI, arXiv id, citations) |
 | `pipeline/prompt.md`, `pipeline/schema.json` | The extraction contract (both are hashed into provenance) |
 | `extractions/*.json` | Model output, audit results and provenance per paper |
