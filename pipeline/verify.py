@@ -161,9 +161,11 @@ def audit_file(path: Path) -> dict:
         ev = ext["eligibility"]["evidence"]
         ext["eligibility"]["audit"] = check_quote(ev["quote"], ev["page"], pages)
     # stellar parameters are cited, not quoted: check only that each number appears in the paper
-    whole = "\n".join(t for texts in pages.values() for t in texts)
+    # papers write thousands with separators ("6 400 K", "50,000 au"); compare without them
+    ungroup = lambda t: re.sub(r"(?<=\d)[ ,\u2009\u202f](?=\d{3}(?!\d))", "", t)
+    whole = ungroup("\n".join(t for texts in pages.values() for t in texts))
     for sp in ext.get("stellar_parameters", []):
-        tokens = [] if sp["param"] in ("spectral_type", "binarity") else value_tokens(sp["value"])
+        tokens = [] if sp["param"] in ("spectral_type", "binarity") else value_tokens(ungroup(sp["value"]))
         sp["audit"] = {"tokens": tokens, "in_paper": all(in_text(t, whole) for t in tokens)}
     data["audit_summary"] = counts
     path.write_text(json.dumps(data, indent=1, ensure_ascii=False))

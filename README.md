@@ -151,10 +151,10 @@ id, prompt hash and token usage.
 Opus 5.5 (more complete in the recall pilot; see the sixth decision in
 `docs/status-review-2026-09-30.md`).
 
-**Usage:** a year takes roughly $5–7 in list-price equivalent (screening about $0.015 per
-abstract, about $1 per included paper for extraction with the completeness pass),
-which counts against your plan's usage
-limits rather than being billed.
+**Usage:** a year takes roughly $5–7 in list-price equivalent (screening about
+$0.015 per abstract, about $1 per included paper for extraction with the
+completeness pass), which counts against your plan's usage limits rather than
+being billed.
 
 ### Files
 

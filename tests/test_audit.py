@@ -83,6 +83,12 @@ class ExtractionAudit(unittest.TestCase):
         params = {p["value"]: p["audit"]["in_paper"] for p in self.audited()["stellar_parameters"]}
         self.assertEqual(params, {"1.6": True, "98765": False})
 
+    def test_thousands_separators_in_the_paper(self):
+        ext = F.extraction()
+        ext["stellar_parameters"] += [{**ext["stellar_parameters"][0], "param": "shell_size", "value": "50000"},
+                                      {**ext["stellar_parameters"][0], "param": "teff", "value": "6,400"}]
+        self.assertTrue(all(p["audit"]["in_paper"] for p in self.audited(ext)["stellar_parameters"][2:]))
+
     def test_wrong_number_in_a_good_quote_is_flagged(self):
         ext = F.extraction()
         ext["records"][0]["quantities"][1]["value"] = "5.7"

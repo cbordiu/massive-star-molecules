@@ -12,7 +12,7 @@ BIB = "2099TEST....1....1A"
 TARGETS = ["Star A", "Star B"]
 PAGE1 = """Test paper. We detect CO and 13CO emission towards Star A and Star B with ALMA Band 6,
 covering 211.4-215.2 and 226.8-230.6 GHz with an rms of 1.2 mJy/beam.
-The adopted distance to Star A is 1.6 kpc (Zhang et al. 2012)."""
+The adopted distance to Star A is 1.6 kpc (Zhang et al. 2012). Its outflow reaches 50,000 au at 6 400 K."""
 PAGE2 = """| Pos | N(CO) (cm-2) | Tex (K) |
 |-----|--------------|---------|
 | A1  | 2.1e17       | 150     |
