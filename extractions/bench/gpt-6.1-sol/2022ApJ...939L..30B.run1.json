@@ -1,0 +1,544 @@
+{
+ "bibcode": "2022ApJ...939L..30B",
+ "ok": true,
+ "provenance": {
+  "extractor": "Claude Code print mode, no tools (codex-cli 0.159.0), effort medium",
+  "model": "gpt-6.1-sol",
+  "input_mode": "full text inline, no files, tool use rejected",
+  "prompt_template_sha256": "f9c51ffdc9d5728f7ebc53ffe6903312dc3e1b1436372dddc760fbbd725f6fd4",
+  "prompt_sha256": "a9f1df3b605ea62cfcb5b245115171285e0cfbf8e3885f5a0ac7c251fa3a037a",
+  "schema_sha256": "cf687d8f2e09479cdd7baa53a66d3b36b0413c00719b0b38b96a4576bd3924c1",
+  "sources": {
+   "reading_order": {
+    "chars": 59861,
+    "sha256": "7ac8b03c94e36823e61a9fed9f33ff7fe40cddf92515812ce71adea297cc4785"
+   },
+   "layout": {
+    "chars": 87152,
+    "sha256": "65347b42cea540abf6cd7de1ea57b2f9e5ed33d4098681248c296ba250a30163"
+   }
+  },
+  "source_sha256": "7ac8b03c94e36823e61a9fed9f33ff7fe40cddf92515812ce71adea297cc4785",
+  "started": "2026-09-30T17:04:26+00:00",
+  "finished": "2026-09-30T17:07:35+00:00",
+  "conversation_id": "01a0f346-4f7e-7ae1-9621-1da361d2fedd",
+  "usage": {
+   "input_tokens": 54096,
+   "output_tokens": 3819,
+   "thinking_tokens": 268,
+   "cache_read_tokens": 0,
+   "total_tokens": 57915,
+   "cost_usd": null
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T17:07:35+00:00",
+    "seconds": 188.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "01a0f346-4f7e-7ae1-9621-1da361d2fedd",
+    "usage": {
+     "input_tokens": 54096,
+     "output_tokens": 3819,
+     "thinking_tokens": 268,
+     "cache_read_tokens": 0,
+     "total_tokens": 57915,
+     "cost_usd": null
+    },
+    "events": {},
+    "models": [
+     "gpt-6.1-sol"
+    ]
+   }
+  ]
+ },
+ "raw_response": "{\n  \"bibcode\": \"2022ApJ...939L..30B\",\n  \"has_circumstellar_molecules\": true,\n  \"paper_notes\": \"ALMA Band 6 observations detect SiO, SiS, SiN, 13CO and 13CN in the clumpy equatorial ring of the Homunculus, and report non-detections of SiC2 and SO2. Only the two wide spectral windows are analysed; SiN includes a tentative detection in clump H.\",\n  \"observations\": [\n    {\n      \"facility\": \"ALMA Band 6\",\n      \"spectral_coverage\": \"217.00..218.87 and 219.08..220.95 GHz\",\n      \"sensitivity\": \"\",\n      \"beam\": \"0.38 × 0.31 arcsec (P.A.: 1.38◦ )\",\n      \"evidence\": {\n        \"page\": 2,\n        \"location\": \"Sect. 2\",\n        \"quote\": \"The spectral setup consisted of four spectral windows, two wide windows covering the frequency ranges\\n217.00..218.87 and 219.08..220.95 GHz (spectral resolution ∼ 976.56 KHz)\"\n      }\n    }\n  ],\n  \"records\": [\n    {\n      \"species\": \"SiO\",\n      \"status\": \"detected\",\n      \"transitions\": [\n        \"J = 5 → 4 (v = 0)\"\n      ],\n      \"region\": \"Clumps A–L in the C-shaped equatorial ring of the Homunculus, approximately 2 arcsec from the binary; preferentially traces the inner rims of the butterfly region.\",\n      \"facility\": \"ALMA Band 6\",\n      \"observations\": [0],\n      \"quantities\": [\n        {\n          \"kind\": \"column_density\",\n          \"value\": \"0.7e14 - 3.5e14\",\n          \"error\": \"\",\n          \"limit\": \"range\",\n          \"unit\": \"cm−2\",\n          \"method\": \"MADCUBA/SLIM LTE modelling; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction; summed velocity components within each clump.\",\n          \"evidence\": {\n            \"page\": 6,\n            \"location\": \"Sect. 3.3\",\n            \"quote\": \"When detected, the column\\ndensities range roughly from 0.7 to 3.5 × 1014 cm−2 for\\nSiO\"\n          }\n               ,\n               \"evidence_max\": null,\n               \"components\": null\n        },\n        {\n          \"kind\": \"abundance\",\n          \"value\": \"6.7e-9\",\n          \"error\": \"\",\n          \"limit\": \"upper\",\n          \"unit\": \"relative to H2\",\n          \"method\": \"Average LTE column density over clumps with detections above 3σ, divided by assumed homogeneous N(H2) = 3.0e22 cm−2.\",\n          \"evidence\": {\n            \"page\": 8,\n            \"location\": \"Sect. 3.4\",\n            \"quote\": \"rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and\\n[SiN/H2 ] = 3.6×10−8 . These values have to be regarded\\nas peak abundances or upper limits\"\n          }\n               ,\n               \"evidence_max\": null,\n               \"components\": null\n        },\n        {\n          \"kind\": \"abundance_ratio\",\n          \"value\": \"0.6\",\n          \"error\": \"\",\n          \"limit\": \"none\",\n          \"unit\": \"SiO relative to SiS\",\n          \"method\": \"Average LTE column-density ratio in the eight clumps with detections of both species.\",\n          \"evidence\": {\n            \"page\": 6,\n            \"location\": \"Sect. 3.3\",\n            \"quote\": \"Considering only the positions where the\\ntwo species are detected (C, D, E, F, G, H, J and L), the\\n[SiO/SiS] ratio has an average value of 0.6\"\n          }\n               ,\n               \"evidence_max\": null,\n               \"components\": null\n        }\n      ],\n      \"first_detection_claim\": true,\n      \"evidence\": {\n        \"page\": 2,\n        \"location\": \"Introduction\",\n        \"quote\": \"reporting the first detection of three\\nSi-bearing molecules, namely SiO, SiS, and SiN\"\n      }\n    },\n    {\n      \"species\": \"SiS\",\n      \"status\": \"detected\",\n      \"transitions\": [\n        \"J = 12 → 11\"\n      ],\n      \"region\": \"Clumps C, D, E, F, G, H, J and L in the equatorial ring of the Homunculus; not detected in clumps A, B, I and K.\",\n      \"facility\": \"ALMA Band 6\",\n      \"observations\": [0],\n      \"quantities\": [\n        {\n          \"kind\": \"column_density\",\n          \"value\": \"1.3e14 - 7.1e14\",\n          \"error\": \"\",\n          \"limit\": \"range\",\n          \"unit\": \"cm−2\",\n          \"method\": \"MADCUBA/SLIM LTE modelling; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction; summed velocity components within each clump.\",\n          \"evidence\": {\n            \"page\": 6,\n            \"location\": \"Sect. 3.3\",\n            \"quote\": \"SiO, from 1.3 to 7.1 × 1014 cm−2 for SiS\"\n          }\n               ,\n               \"evidence_max\": null,\n               \"components\": null\n        },\n        {\n          \"kind\": \"abundance\",\n          \"value\": \"1.2e-8\",\n          \"error\": \"\",\n          \"limit\": \"upper\",\n          \"unit\": \"relative to H2\",\n          \"method\": \"Average LTE column density over clumps with detections above 3σ, divided by assumed homogeneous N(H2) = 3.0e22 cm−2.\",\n          \"evidence\": {\n            \"page\": 8,\n            \"location\": \"Sect. 3.4\",\n            \"quote\": \"rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and\\n[SiN/H2 ] = 3.6×10−8 . These values have to be regarded\\nas peak abundances or upper limits\"\n          }\n               ,\n               \"evidence_max\": null,\n               \"components\": null\n        }\n      ],\n      \"first_detection_claim\": true,\n      \"evidence\": {\n        \"page\": 2,\n        \"location\": \"Introduction\",\n        \"quote\": \"reporting the first detection of three\\nSi-bearing molecules, namely SiO, SiS, and SiN\"\n      }\n    },\n    {\n      \"species\": \"SiN\",\n      \"status\": \"detected\",\n      \"transitions\": [\n        \"N = 5 → 4, J = 9/2 → 7/2\",\n        \"N = 5 → 4, J = 11/2 → 9/2\"\n      ],\n      \"region\": \"Equatorial ring of the Homunculus, positions D, F, G and H; clump H is tentative at 2.5σ and has a column-density upper limit.\",\n      \"facility\": \"ALMA Band 6\",\n      \"observations\": [0],\n      \"quantities\": [\n        {\n          \"kind\": \"column_density\",\n          \"value\": \"0.7e15 - 1.7e15\",\n          \"error\": \"\",\n          \"limit\": \"range\",\n          \"unit\": \"cm−2\",\n          \"method\": \"MADCUBA/SLIM LTE modelling of the 218.512 GHz component; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction.\",\n          \"evidence\": {\n            \"page\": 6,\n            \"location\": \"Sect. 3.3\",\n            \"quote\": \"and from 0.7\\nto 1.7 × 1015 cm−2 for SiN.\"\n          }\n               ,\n               \"evidence_max\": null,\n               \"components\": null\n        },\n        {\n          \"kind\": \"abundance\",\n          \"value\": \"3.6e-8\",\n          \"error\": \"\",\n          \"limit\": \"upper\",\n          \"unit\": \"relative to H2\",\n          \"method\": \"Average LTE column density over clumps with detections above 3σ, divided by assumed homogeneous N(H2) = 3.0e22 cm−2.\",\n          \"evidence\": {\n            \"page\": 8,\n            \"location\": \"Sect. 3.4\",\n            \"quote\": \"rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and\\n[SiN/H2 ] = 3.6×10−8 . These values have to be regarded\\nas peak abundances or upper limits\"\n          }\n               ,\n               \"evidence_max\": null,\n               \"components\": null\n        }\n      ],\n      \"first_detection_claim\": true,\n      \"evidence\": {\n        \"page\": 2,\n        \"location\": \"Introduction\",\n        \"quote\": \"reporting the first detection of three\\nSi-bearing molecules, namely SiO, SiS, and SiN\"\n      }\n    },\n    {\n      \"species\": \"13CO\",\n      \"status\": \"detected\",\n      \"transitions\": [\n        \"J =2→1\"\n      ],\n      \"region\": \"Clumps A–L in the C-shaped equatorial ring of the Homunculus.\",\n      \"facility\": \"ALMA Band 6\",\n      \"observations\": [0],\n      \"quantities\": [\n        {\n          \"kind\": \"column_density\",\n          \"value\": \"0.69e17 - 3.45e17\",\n          \"error\": \"\",\n          \"limit\": \"range\",\n          \"unit\": \"cm−2\",\n          \"method\": \"MADCUBA/SLIM LTE modelling; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction; summed velocity components within each clump.\",\n          \"evidence\": {\n            \"page\": 7,\n            \"location\": \"Table 2, row A\",\n            \"quote\": \"A     (+0.9, +2.6)   154     0.74 (0.07)        < 0.64            < 1.46       0.69 (0.07)       < 0.14\"\n          },\n          \"evidence_max\": {\n            \"page\": 7,\n            \"location\": \"Table 2, row I\",\n            \"quote\": \"I     (−0.3, −2.2)   165     2.90 (0.33)        < 0.40            < 1.58       3.45 (0.32)       < 0.25\"\n          },\n          \"components\": \"12 clumps (A–L), Table 2.\"\n        }\n      ],\n      \"first_detection_claim\": false,\n      \"evidence\": {\n        \"page\": 3,\n        \"location\": \"Sect. 3.1\",\n        \"quote\": \"After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\\n13\\nCO and 13 CN.\"\n      }\n    },\n    {\n      \"species\": \"13CN\",\n      \"status\": \"detected\",\n      \"transitions\": [\n        \"N = 2 → 1, J = 3/2 → 1/2\",\n        \"N = 2 → 1, J = 5/2 → 3/2\"\n      ],\n      \"region\": \"Equatorial ring of the Homunculus; measured column densities in clumps D, E, F, H, K and L, with upper limits in A, B, C, G, I and J.\",\n      \"facility\": \"ALMA Band 6\",\n      \"observations\": [0],\n      \"quantities\": [\n        {\n          \"kind\": \"column_density\",\n          \"value\": \"0.73e15 - 1.34e15\",\n          \"error\": \"\",\n          \"limit\": \"range\",\n          \"unit\": \"cm−2\",\n          \"method\": \"MADCUBA/SLIM LTE modelling; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction.\",\n          \"evidence\": {\n            \"page\": 7,\n            \"location\": \"Table 2, row E\",\n            \"quote\": \"E     (+2.0, +0.4)   179     1.79 (0.05)      3.38 (0.41)         < 1.62       1.76 (0.10)     0.73 (0.15)\"\n          },\n          \"evidence_max\": {\n            \"page\": 7,\n            \"location\": \"Table 2, row K\",\n            \"quote\": \"K     (−2.3, −1.1)   168     2.04 (0.16)        < 0.53            < 2.02       2.40 (0.15)     1.34 (0.20)\"\n          },\n          \"components\": \"6 measured clumps (D, E, F, H, K and L), Table 2; A, B, C, G, I and J have only upper limits.\"\n        }\n      ],\n      \"first_detection_claim\": false,\n      \"evidence\": {\n        \"page\": 3,\n        \"location\": \"Sect. 3.1\",\n        \"quote\": \"After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\\n13\\nCO and 13 CN.\"\n      }\n    },\n    {\n      \"species\": \"SiC2\",\n      \"status\": \"not_detected\",\n      \"transitions\": [\n        \"100,10 → 90,9\"\n      ],\n      \"region\": \"\",\n      \"facility\": \"ALMA Band 6\",\n      \"observations\": [0],\n      \"quantities\": [],\n      \"first_detection_claim\": false,\n      \"evidence\": {\n        \"page\": 4,\n        \"location\": \"Sect. 3.1\",\n        \"quote\": \"the\\nnon-detection of the 100,10 → 90,9 transition of the presumably more abundant isotopologue SiC2 at 220.773\\nGHz\"\n      }\n    },\n    {\n      \"species\": \"SO2\",\n      \"status\": \"not_detected\",\n      \"transitions\": [],\n      \"region\": \"\",\n      \"facility\": \"ALMA Band 6\",\n      \"observations\": [0],\n      \"quantities\": [\n        {\n          \"kind\": \"column_density\",\n          \"value\": \"1e18\",\n          \"error\": \"\",\n          \"limit\": \"upper\",\n          \"unit\": \"cm−2\",\n          \"method\": \"3σ upper limit from eight covered transitions, using the Sect. 3.3 MADCUBA LTE assumptions and dust-equilibrium excitation temperatures; beam 0.38 × 0.31 arcsec.\",\n          \"evidence\": {\n            \"page\": 9,\n            \"location\": \"Sect. 3.5\",\n            \"quote\": \"allowing us to set a 3σ upper limit column\\ndensity N (SO2 )<1018 cm−2 following the assumptions\\nin Sect. 3.3.\"\n          }\n               ,\n               \"evidence_max\": null,\n               \"components\": null\n        }\n      ],\n      \"first_detection_claim\": false,\n      \"evidence\": {\n        \"page\": 9,\n        \"location\": \"Sect. 3.5\",\n        \"quote\": \"The ALMAGAL setup covers eight transitions of SO2 spanning a wide range of EL values (∼200–\\n3000 cm−1 ), allowing us to set a 3σ upper limit column\\ndensity N (SO2 )<1018 cm−2 following the assumptions\\nin Sect. 3.3.\"\n      }\n    }\n  ]\n}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2022ApJ...939L..30B",
+  "has_circumstellar_molecules": true,
+  "paper_notes": "ALMA Band 6 observations detect SiO, SiS, SiN, 13CO and 13CN in the clumpy equatorial ring of the Homunculus, and report non-detections of SiC2 and SO2. Only the two wide spectral windows are analysed; SiN includes a tentative detection in clump H.",
+  "observations": [
+   {
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "217.00..218.87 and 219.08..220.95 GHz",
+    "sensitivity": "",
+    "beam": "0.38 × 0.31 arcsec (P.A.: 1.38◦ )",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The spectral setup consisted of four spectral windows, two wide windows covering the frequency ranges\n217.00..218.87 and 219.08..220.95 GHz (spectral resolution ∼ 976.56 KHz)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J = 5 → 4 (v = 0)"
+    ],
+    "region": "Clumps A–L in the C-shaped equatorial ring of the Homunculus, approximately 2 arcsec from the binary; preferentially traces the inner rims of the butterfly region.",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.7e14 - 3.5e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm−2",
+      "method": "MADCUBA/SLIM LTE modelling; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction; summed velocity components within each clump.",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.3",
+       "quote": "When detected, the column\ndensities range roughly from 0.7 to 3.5 × 1014 cm−2 for\nSiO"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "6.7e-9",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "Average LTE column density over clumps with detections above 3σ, divided by assumed homogeneous N(H2) = 3.0e22 cm−2.",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and\n[SiN/H2 ] = 3.6×10−8 . These values have to be regarded\nas peak abundances or upper limits"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.6",
+      "error": "",
+      "limit": "none",
+      "unit": "SiO relative to SiS",
+      "method": "Average LTE column-density ratio in the eight clumps with detections of both species.",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.3",
+       "quote": "Considering only the positions where the\ntwo species are detected (C, D, E, F, G, H, J and L), the\n[SiO/SiS] ratio has an average value of 0.6"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Introduction",
+     "quote": "reporting the first detection of three\nSi-bearing molecules, namely SiO, SiS, and SiN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.7e14 - 3.5e14",
+       "tokens": [
+        "0.7",
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.7e-9",
+       "tokens": [
+        "6.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.6",
+       "tokens": [
+        "0.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [
+     "J = 12 → 11"
+    ],
+    "region": "Clumps C, D, E, F, G, H, J and L in the equatorial ring of the Homunculus; not detected in clumps A, B, I and K.",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.3e14 - 7.1e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm−2",
+      "method": "MADCUBA/SLIM LTE modelling; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction; summed velocity components within each clump.",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.3",
+       "quote": "SiO, from 1.3 to 7.1 × 1014 cm−2 for SiS"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.2e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "Average LTE column density over clumps with detections above 3σ, divided by assumed homogeneous N(H2) = 3.0e22 cm−2.",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and\n[SiN/H2 ] = 3.6×10−8 . These values have to be regarded\nas peak abundances or upper limits"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Introduction",
+     "quote": "reporting the first detection of three\nSi-bearing molecules, namely SiO, SiS, and SiN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.3e14 - 7.1e14",
+       "tokens": [
+        "1.3",
+        "7.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e-8",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiN",
+    "status": "detected",
+    "transitions": [
+     "N = 5 → 4, J = 9/2 → 7/2",
+     "N = 5 → 4, J = 11/2 → 9/2"
+    ],
+    "region": "Equatorial ring of the Homunculus, positions D, F, G and H; clump H is tentative at 2.5σ and has a column-density upper limit.",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.7e15 - 1.7e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm−2",
+      "method": "MADCUBA/SLIM LTE modelling of the 218.512 GHz component; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction.",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.3",
+       "quote": "and from 0.7\nto 1.7 × 1015 cm−2 for SiN."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.6e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "Average LTE column density over clumps with detections above 3σ, divided by assumed homogeneous N(H2) = 3.0e22 cm−2.",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "rive [SiO/H2 ] = 6.7×10−9 , [SiS/H2 ] = 1.2×10−8 and\n[SiN/H2 ] = 3.6×10−8 . These values have to be regarded\nas peak abundances or upper limits"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Introduction",
+     "quote": "reporting the first detection of three\nSi-bearing molecules, namely SiO, SiS, and SiN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.7e15 - 1.7e15",
+       "tokens": [
+        "0.7",
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.6e-8",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J =2→1"
+    ],
+    "region": "Clumps A–L in the C-shaped equatorial ring of the Homunculus.",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.69e17 - 3.45e17",
+      "error": "",
+      "limit": "range",
+      "unit": "cm−2",
+      "method": "MADCUBA/SLIM LTE modelling; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction; summed velocity components within each clump.",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2, row A",
+       "quote": "A     (+0.9, +2.6)   154     0.74 (0.07)        < 0.64            < 1.46       0.69 (0.07)       < 0.14"
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Table 2, row I",
+       "quote": "I     (−0.3, −2.2)   165     2.90 (0.33)        < 0.40            < 1.58       3.45 (0.32)       < 0.25"
+      },
+      "components": "12 clumps (A–L), Table 2."
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\n13\nCO and 13 CN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.69e17 - 3.45e17",
+       "tokens": [
+        "0.69",
+        "3.45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 7
+       }
+      }
+     ]
+    }
+   },
+   {
+    "species": "13CN",
+    "status": "detected",
+    "transitions": [
+     "N = 2 → 1, J = 3/2 → 1/2",
+     "N = 2 → 1, J = 5/2 → 3/2"
+    ],
+    "region": "Equatorial ring of the Homunculus; measured column densities in clumps D, E, F, H, K and L, with upper limits in A, B, C, G, I and J.",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.73e15 - 1.34e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm−2",
+      "method": "MADCUBA/SLIM LTE modelling; assumed excitation temperatures from dust black-body equilibrium, with no filling-factor correction.",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2, row E",
+       "quote": "E     (+2.0, +0.4)   179     1.79 (0.05)      3.38 (0.41)         < 1.62       1.76 (0.10)     0.73 (0.15)"
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Table 2, row K",
+       "quote": "K     (−2.3, −1.1)   168     2.04 (0.16)        < 0.53            < 2.02       2.40 (0.15)     1.34 (0.20)"
+      },
+      "components": "6 measured clumps (D, E, F, H, K and L), Table 2; A, B, C, G, I and J have only upper limits."
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "After a careful inspection of the cubes, we identified emission from five molecules, namely SiO, SiS, SiN,\n13\nCO and 13 CN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.73e15 - 1.34e15",
+       "tokens": [
+        "0.73",
+        "1.34"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 7
+       }
+      }
+     ]
+    }
+   },
+   {
+    "species": "SiC2",
+    "status": "not_detected",
+    "transitions": [
+     "100,10 → 90,9"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "the\nnon-detection of the 100,10 → 90,9 transition of the presumably more abundant isotopologue SiC2 at 220.773\nGHz"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "species": "SO2",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e18",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm−2",
+      "method": "3σ upper limit from eight covered transitions, using the Sect. 3.3 MADCUBA LTE assumptions and dust-equilibrium excitation temperatures; beam 0.38 × 0.31 arcsec.",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.5",
+       "quote": "allowing us to set a 3σ upper limit column\ndensity N (SO2 )<1018 cm−2 following the assumptions\nin Sect. 3.3."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.5",
+     "quote": "The ALMAGAL setup covers eight transitions of SO2 spanning a wide range of EL values (∼200–\n3000 cm−1 ), allowing us to set a 3σ upper limit column\ndensity N (SO2 )<1018 cm−2 following the assumptions\nin Sect. 3.3."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1e18",
+       "tokens": [
+        "1018"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "audit_summary": {
+  "exact": 7
+ }
+}
