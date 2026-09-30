@@ -37,6 +37,7 @@ PRICES = {  # input, cached input, output (incl. thinking)
     "gemini-3.1-pro": (2.00, 0.20, 12.00),
     "gemini-3.8-flash": (0.75, 0.075, 3.75),  # introductory, through 2026-12-31
     "claude-sonnet-5-5": (2.00, 0.20, 10.00),
+    "claude-opus-5-5": (4.00, 0.20, 20.00),
 }
 
 

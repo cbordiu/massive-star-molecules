@@ -132,6 +132,18 @@ DFK 52 lacked its adopted CO/H₂ abundance and minimum kinetic temperature; the
   stating the detection. `extractions/bench/known_answers.json` starts the
   known-answer set; `pipeline/score.py` scores extractions against it.
 
+## Sixth decision: Opus 5.5 for extraction (2026-09-30)
+
+Recall pilot (`extractions/bench/claude-*-labels/`, scored with
+`pipeline/score.py` against the draft known-answer set): on NML Cyg and DFK 52,
+under the same prompt and completeness pass, Sonnet 5.5 found 17/28 species and
+2/3 key values, Opus 5.5 28/28 and 3/3, with every quote verified and no
+species outside the key. Opus uses about 2.5× Sonnet's list-price equivalent
+(≈$5 per year at 2025's volume) and is about 4× slower. Recall is the atlas's
+weak point, so extraction (`extract.py`, default `EXTRACT_MODEL`) moves to
+Opus 5.5; screening stays on Sonnet 5.5. This supersedes the choice of Sonnet
+in the third decision.
+
 ## 1. Coverage: "curated" overstates what is there
 
 | Star | Papers screened | Extracted | Pending | No full text |

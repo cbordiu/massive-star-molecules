@@ -147,8 +147,13 @@ pipeline's own scripts, and every quote is checked against the source by
 string matching. Each decision records the model, effort, CLI version, session
 id, prompt hash and token usage.
 
-**Usage:** a year takes roughly $1–2 in list-price equivalent (about $0.015 per
-abstract, a few cents per full text), which counts against your plan's usage
+**Models:** screening runs on Claude Sonnet 5.5, full-text extraction on Claude
+Opus 5.5 (more complete in the recall pilot; see the sixth decision in
+`docs/status-review-2026-09-30.md`).
+
+**Usage:** a year takes roughly $5–7 in list-price equivalent (screening about $0.015 per
+abstract, about $1 per included paper for extraction with the completeness pass),
+which counts against your plan's usage
 limits rather than being billed.
 
 ### Files

@@ -18,7 +18,7 @@ extractions/<bibcode>.json; failures and papers without a full text to
 extractions/failed/<bibcode>.json, never overwriting a good extraction.
 
 Usage:
-    python pipeline/extract.py --year 2025 [--model claude-sonnet-5-5] [--workers 3] [--force]
+    python pipeline/extract.py --year 2025 [--model claude-opus-5-5] [--workers 3] [--force]
     python pipeline/extract.py --year 2025 --check      # report coverage only
 """
 
@@ -44,6 +44,9 @@ FAILED_DIR = OUT_DIR / "failed"
 PROMPT = ROOT / "pipeline" / "prompt.md"
 SCHEMA = ROOT / "pipeline" / "schema.json"
 COMPLETENESS_PROMPT = ROOT / "pipeline" / "completeness_prompt.md"
+# Opus 5.5 for full-text extraction (recall pilot 2026-09-30: 28/28 key items vs Sonnet's 19/31);
+# screening stays on llm.DEFAULT_MODEL (Sonnet 5.5)
+EXTRACT_MODEL = "claude-opus-5-5"
 COMPLETENESS_BACKOFF = [0, 20, 60]
 STARS = ROOT / "pipeline" / "stars.json"
 BACKOFF = [0, 20, 60, 120, 240]  # seconds to wait before each attempt
@@ -274,7 +277,7 @@ def main() -> None:
     import gate
     ap = argparse.ArgumentParser()
     ap.add_argument("--year", type=int, required=True)
-    ap.add_argument("--model", default=llm.DEFAULT_MODEL)
+    ap.add_argument("--model", default=EXTRACT_MODEL)
     ap.add_argument("--effort", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--only", nargs="*", help="bibcodes")
     ap.add_argument("--force", action="store_true", help="re-extract papers that already have a valid extraction")
