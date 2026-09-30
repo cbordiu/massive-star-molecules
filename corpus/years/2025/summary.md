@@ -38,11 +38,11 @@ Screening quotes: {'exact': 61}. Eligibility quotes: {'exact': 5}.
 
 | Bibcode | Title | Targets | Records | Stellar parameters |
 |---|---|---|---:|---:|
-| 2025A&A...698A.179D | The circumstellar environment around the extreme Galactic red supergia | NML Cyg | 15 | 7 |
-| 2025A&A...700L..11S | Stephenson 2 DFK 52: Discovery of an exotic red supergiant in the mass | DFK 52 | 3 | 13 |
-| 2025MNRAS.540L..28K | HD 144812: a transition-phase massive star in a binary system | HD144812 | 2 | 4 |
-| 2025MNRAS.541.4049K | Near-infrared characterization of evolved massive stars in M31 and M33 | J004320.97+414039.6, J004621.08+421308.2, J004229.87+410551.8, J004415.00+420156.2 | 6 | 5 |
-| 2025MNRAS.543.3214A | Discovery of fullerenes in the shell of candidate luminous blue variab | WRAY 16-232 | 2 | 7 |
+| 2025A&A...698A.179D | The circumstellar environment around the extreme Galactic red supergia | NML Cyg | 25 | 17 |
+| 2025A&A...700L..11S | Stephenson 2 DFK 52: Discovery of an exotic red supergiant in the mass | DFK 52 | 3 | 20 |
+| 2025MNRAS.540L..28K | HD 144812: a transition-phase massive star in a binary system | HD 144812 | 2 | 5 |
+| 2025MNRAS.541.4049K | Near-infrared characterization of evolved massive stars in M31 and M33 | J004320.97+414039.6, J004621.08+421308.2, J004229.87+410551.8, J004415.00+420156.2 | 6 | 13 |
+| 2025MNRAS.543.3214A | Discovery of fullerenes in the shell of candidate luminous blue variab | WRAY 16-232 | 3 | 10 |
 
 ## Recall check (Q1 alone)
 
@@ -50,4 +50,4 @@ No prototype-corpus papers from 2025 to test against.
 
 ## Cost
 
-Screening: 196,108 tokens, $0.73. Extraction: 496,625 tokens, $1.94. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed), failed attempts included.
+Screening: 196,108 tokens, $0.73. Extraction: 555,698 tokens, $4.50. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed), failed attempts included.

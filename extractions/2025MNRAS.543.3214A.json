@@ -2,11 +2,11 @@
  "bibcode": "2025MNRAS.543.3214A",
  "ok": true,
  "provenance": {
-  "extractor": "2.1.285 (Claude Code) print mode, no tools, effort default",
-  "model": "claude-sonnet-5-5",
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
   "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
-  "prompt_template_sha256": "8993b446eb4b767d4e543cb21b5d1126ebbf4af7cc51ae5573efc4bd2fbe650f",
-  "prompt_sha256": "9974238c1e4fc7557c16ebdac84af5ddea61c7ed51ff1248dc7a5bac0239a42f",
+  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
+  "prompt_sha256": "6f6426f25bd319d196595aa01f6613b755ea86f0fb242f8cc31d6f8336bd9fee",
   "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
   "sources": {
    "markdown": {
@@ -15,71 +15,70 @@
    }
   },
   "source_sha256": "b3bf848afa0c9bb81d0a4438c5388ff20eee50e5dc5499e25c5b9f96567052ee",
-  "started": "2026-09-30T19:11:23+00:00",
-  "finished": "2026-09-30T19:11:41+00:00",
-  "conversation_id": "8d1987b6-f0de-46e5-9459-f10562941d30",
+  "started": "2026-09-30T21:59:27+00:00",
+  "finished": "2026-09-30T22:00:07+00:00",
+  "conversation_id": "8c3d9684-19ea-4a99-a834-40fab2b3f182",
   "usage": {
-   "input_tokens": 44027,
-   "output_tokens": 1709,
-   "thinking_tokens": 407,
-   "cache_read_tokens": 4600,
-   "cache_write_tokens": 39425,
-   "total_tokens": 45736,
-   "cost_usd": 0.175714
+   "input_tokens": 44282,
+   "output_tokens": 2590,
+   "thinking_tokens": 510,
+   "cache_read_tokens": 4693,
+   "cache_write_tokens": 39587,
+   "total_tokens": 46872,
+   "cost_usd": 0.36944259999999995
   },
   "status": "SUCCESS",
   "attempts": [
    {
-    "at": "2026-09-30T19:11:34+00:00",
-    "seconds": 11.7,
+    "at": "2026-09-30T21:59:50+00:00",
+    "seconds": 22.3,
     "ok": true,
     "reason": null,
-    "conversation_id": "8d1987b6-f0de-46e5-9459-f10562941d30",
+    "conversation_id": "8c3d9684-19ea-4a99-a834-40fab2b3f182",
     "usage": {
-     "input_tokens": 44027,
-     "output_tokens": 1709,
-     "thinking_tokens": 407,
-     "cache_read_tokens": 4600,
-     "cache_write_tokens": 39425,
-     "total_tokens": 45736,
-     "cost_usd": 0.175714
+     "input_tokens": 44282,
+     "output_tokens": 2590,
+     "thinking_tokens": 510,
+     "cache_read_tokens": 4693,
+     "cache_write_tokens": 39587,
+     "total_tokens": 46872,
+     "cost_usd": 0.36944259999999995
     },
     "events": {},
     "models": [
-     "claude-sonnet-5-5"
+     "claude-opus-5-5"
     ]
    }
   ],
   "completeness": {
    "status": "SUCCESS",
-   "prompt_template_sha256": "9afb8b81551f50c3fb21368fea86f0fd6424a4943a28923cf099c49923bbd4ae",
-   "prompt_sha256": "079fd46be1795733912730f6a5f670f2a5887f3ee35d56b1e1a03751c62c7975",
-   "notes": "Added binarity, Teff, luminosity and shell expansion timescale stellar parameters.",
+   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
+   "prompt_sha256": "07f6a94d783ed6de8eb91a1d2d71447184ee060608800503f544cbd53677b986",
+   "notes": "The paper reports no molecular quantities, so no records were added; the three additions are the Teff range (12,000-30,000 K) and luminosity range (1e5-1e6 L_sun) the paper assumes for the star, plus the H-alpha terminal-velocity range across the seven epochs in Table 2 (244-289 km s-1).",
    "added": [
-    "parameter WRAY 16-232 binarity=companion 3.7 mag fainter at 0.3 mas (~0.63 au)",
     "parameter WRAY 16-232 teff=12,000-30,000",
-    "parameter WRAY 16-232 luminosity=10^5 to 10^6",
-    "parameter WRAY 16-232 age=7,000"
+    "parameter WRAY 16-232 luminosity=1e5 - 1e6",
+    "parameter WRAY 16-232 expansion_velocity=244-289"
    ],
    "attempts": [
     {
-     "at": "2026-09-30T19:11:41+00:00",
-     "seconds": 6.3,
+     "at": "2026-09-30T22:00:07+00:00",
+     "seconds": 17.7,
      "ok": true,
      "reason": null,
-     "conversation_id": "50ceaff5-bf0c-40fa-950a-cbbb6b555fbe",
+     "conversation_id": "fc2ffe2a-e6b5-4d46-8aa9-8268e8725a21",
      "usage": {
-      "input_tokens": 79924,
-      "output_tokens": 554,
-      "thinking_tokens": 0,
-      "cache_read_tokens": 3112,
-      "cache_write_tokens": 76810,
-      "total_tokens": 80478,
-      "cost_usd": 0.31340640000000003
+      "input_tokens": 81151,
+      "output_tokens": 996,
+      "thinking_tokens": 378,
+      "cache_read_tokens": 3205,
+      "cache_write_tokens": 77944,
+      "total_tokens": 82147,
+      "cost_usd": 0.6441209999999999
      },
      "events": {},
      "models": [
-      "claude-sonnet-5-5"
+      "claude-opus-5-5"
      ]
     }
    ]
@@ -90,7 +89,7 @@
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "Reanalysis of archival Spitzer IRS spectra reveals C60 and H2 in the shell of the candidate LBV WRAY 16-232.",
+   "reason": "The paper reanalyses archival Spitzer IRS spectra of the candidate LBV WRAY 16-232 and reports C60, H2 and PAH emission from its circumstellar shell.",
    "evidence": {
     "page": 5,
     "location": "Sect. 3.2 (v)",
@@ -100,13 +99,13 @@
   "targets": [
    "WRAY 16-232"
   ],
-  "paper_notes": "Archival Spitzer IRS LR spectra (three pointings) of the cLBV WRAY 16-232 show C60 bands and H2 lines in the envelope; no column densities derived. PAH bands and optical SALT data are not molecular records beyond these.",
+  "paper_notes": "The paper reanalyses archival Spitzer IRS low-resolution spectra at three pointings (centre, north and south envelope) of the cLBV WRAY 16-232. It reports C60 and PAH emission in the envelope and H2 pure rotational lines at all pointings. The SALT optical spectra contain only atomic lines and DIBs, so no records were taken from them.",
   "observations": [
    {
     "targets": [
      "WRAY 16-232"
     ],
-    "facility": "Spitzer IRS low-resolution (SL/LL)",
+    "facility": "Spitzer IRS low-resolution (SL+LL)",
     "spectral_coverage": "7.8-35 𝜇m",
     "sensitivity": "",
     "beam": "",
@@ -123,10 +122,10 @@
     "species": "C60",
     "status": "detected",
     "transitions": [
-     "17.4 µm",
-     "18.9 µm"
+     "17.4 𝜇m",
+     "18.9 𝜇m"
     ],
-    "region": "northern and southern envelope (shell); not in central source",
+    "region": "northern and southern envelope pointings of the circumstellar shell; not seen toward the central source",
     "facility": "Spitzer IRS",
     "observations": [
      0
@@ -145,10 +144,11 @@
     "status": "detected",
     "transitions": [
      "S(0)",
+     "S(1)",
      "S(2)",
      "S(3)"
     ],
-    "region": "envelope pointings (S(2) also in central pointing)",
+    "region": "S(0) and S(3) in both envelope pointings; S(2) toward the central object",
     "facility": "Spitzer IRS",
     "observations": [
      0
@@ -158,11 +158,45 @@
     "evidence": {
      "page": 4,
      "location": "Sect. 3.2 (iv)",
-     "quote": "Both envelope pointings exhibit H2 rotational lines, including S(0) at 28.22 𝜇m and S(3) at 9.66 𝜇m."
+     "quote": "Both envelope pointings exhibit H2 rotational lines, including S(0) at 28.22 𝜇m and S(3) at 9.66 𝜇m. Additionally, the S(2) line at 12.28 𝜇m is detected in the spectrum of the central object."
+    }
+   },
+   {
+    "target": "WRAY 16-232",
+    "species": "PAH",
+    "status": "detected",
+    "transitions": [
+     "8.6 𝜇m",
+     "11.2 𝜇m",
+     "12.7 𝜇m",
+     "16.4 𝜇m"
+    ],
+    "region": "northern and southern envelope; absent toward the central star",
+    "facility": "Spitzer IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2 (iv)",
+     "quote": "Alongside the H2 lines, we also report the detection of prominent PAH bands at 8.6, 11.2, 12.7, and possibly 16.4 𝜇m, consistent with previous detections in other LBVs and cLBVs"
     }
    }
   ],
   "stellar_parameters": [
+   {
+    "target": "WRAY 16-232",
+    "param": "spectral_type",
+    "value": "candidate LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Gvaramadze et al. (2010)",
+    "note": ""
+   },
    {
     "target": "WRAY 16-232",
     "param": "distance",
@@ -176,17 +210,6 @@
    },
    {
     "target": "WRAY 16-232",
-    "param": "shell_size",
-    "value": "0.70",
-    "unit": "pc",
-    "limit": "none",
-    "numeric": 0.7,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "envelope radius of 1.2 arcmin from MIPS 24 µm"
-   },
-   {
-    "target": "WRAY 16-232",
     "param": "expansion_velocity",
     "value": "244",
     "unit": "km s-1",
@@ -194,18 +217,62 @@
     "numeric": 244,
     "origin": "this_paper",
     "cited": "",
-    "note": "terminal velocity upper limit from Hα"
+    "note": "upper limit on the wind terminal velocity, from the blue edge of the H-alpha P Cygni absorption in May 2016"
+   },
+   {
+    "target": "WRAY 16-232",
+    "param": "shell_size",
+    "value": "0.70",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell radius of 1.2 arcmin from the MIPS 24 um image"
+   },
+   {
+    "target": "WRAY 16-232",
+    "param": "shell_size",
+    "value": "0.49 x 0.49",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Gvaramadze et al. 2010; Mahy et al. 2022",
+    "note": "size of the 24 um nebula"
+   },
+   {
+    "target": "WRAY 16-232",
+    "param": "binarity",
+    "value": "companion at 0.3 mas (~0.63 au), 3.7 mag fainter",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Mahy et al. (2022)",
+    "note": ""
+   },
+   {
+    "target": "WRAY 16-232",
+    "param": "age",
+    "value": "7,000",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell expansion timescale, assuming a wind velocity of 100 km/s and a 0.7 pc radius"
    }
   ]
  },
- "raw_response": "{\"bibcode\":\"2025MNRAS.543.3214A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"Reanalysis of archival Spitzer IRS spectra reveals C60 and H2 in the shell of the candidate LBV WRAY 16-232.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2 (v)\",\"quote\":\"the envelope spectra of WRAY 16-232 reveal distinct C60 features at 17.4 𝜇m and 18.9 𝜇m, whereas we did not notice these lines in the central source.\"}},\"targets\":[\"WRAY 16-232\"],\"paper_notes\":\"Archival Spitzer IRS LR spectra (three pointings) of the cLBV WRAY 16-232 show C60 bands and H2 lines in the envelope; no column densities derived. PAH bands and optical SALT data are not molecular records beyond these.\",\"observations\":[{\"targets\":[\"WRAY 16-232\"],\"facility\":\"Spitzer IRS low-resolution (SL/LL)\",\"spectral_coverage\":\"7.8-35 𝜇m\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1.2\",\"quote\":\"The spectra were acquired using the low-resolution (LR) mode of the IRS instrument, covering the wavelength range of 7.8-35 𝜇m.\"}}],\"records\":[{\"target\":\"WRAY 16-232\",\"species\":\"C60\",\"status\":\"detected\",\"transitions\":[\"17.4 µm\",\"18.9 µm\"],\"region\":\"northern and southern envelope (shell); not in central source\",\"facility\":\"Spitzer IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2 (v)\",\"quote\":\"the envelope spectra of WRAY 16-232 reveal distinct C60 features at 17.4 𝜇m and 18.9 𝜇m, whereas we did not notice these lines in the central source.\"}},{\"target\":\"WRAY 16-232\",\"species\":\"H2\",\"status\":\"detected\",\"transitions\":[\"S(0)\",\"S(2)\",\"S(3)\"],\"region\":\"envelope pointings (S(2) also in central pointing)\",\"facility\":\"Spitzer IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2 (iv)\",\"quote\":\"Both envelope pointings exhibit H2 rotational lines, including S(0) at 28.22 𝜇m and S(3) at 9.66 𝜇m.\"}}],\"stellar_parameters\":[{\"target\":\"WRAY 16-232\",\"param\":\"distance\",\"value\":\"2.1 ± 0.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.1,\"origin\":\"adopted\",\"cited\":\"Gaia Collaboration et al. 2023\",\"note\":\"\"},{\"target\":\"WRAY 16-232\",\"param\":\"shell_size\",\"value\":\"0.70\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"envelope radius of 1.2 arcmin from MIPS 24 µm\"},{\"target\":\"WRAY 16-232\",\"param\":\"expansion_velocity\",\"value\":\"244\",\"unit\":\"km s-1\",\"limit\":\"upper\",\"numeric\":244,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity upper limit from Hα\"}]}",
+ "raw_response": "{\"bibcode\":\"2025MNRAS.543.3214A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses archival Spitzer IRS spectra of the candidate LBV WRAY 16-232 and reports C60, H2 and PAH emission from its circumstellar shell.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2 (v)\",\"quote\":\"the envelope spectra of WRAY 16-232 reveal distinct C60 features at 17.4 𝜇m and 18.9 𝜇m, whereas we did not notice these lines in the central source.\"}},\"targets\":[\"WRAY 16-232\"],\"paper_notes\":\"The paper reanalyses archival Spitzer IRS low-resolution spectra at three pointings (centre, north and south envelope) of the cLBV WRAY 16-232. It reports C60 and PAH emission in the envelope and H2 pure rotational lines at all pointings. The SALT optical spectra contain only atomic lines and DIBs, so no records were taken from them.\",\"observations\":[{\"targets\":[\"WRAY 16-232\"],\"facility\":\"Spitzer IRS low-resolution (SL+LL)\",\"spectral_coverage\":\"7.8-35 𝜇m\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1.2\",\"quote\":\"The spectra were acquired using the low-resolution (LR) mode of the IRS instrument, covering the wavelength range of 7.8-35 𝜇m.\"}}],\"records\":[{\"target\":\"WRAY 16-232\",\"species\":\"C60\",\"status\":\"detected\",\"transitions\":[\"17.4 𝜇m\",\"18.9 𝜇m\"],\"region\":\"northern and southern envelope pointings of the circumstellar shell; not seen toward the central source\",\"facility\":\"Spitzer IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2 (v)\",\"quote\":\"the envelope spectra of WRAY 16-232 reveal distinct C60 features at 17.4 𝜇m and 18.9 𝜇m, whereas we did not notice these lines in the central source.\"}},{\"target\":\"WRAY 16-232\",\"species\":\"H2\",\"status\":\"detected\",\"transitions\":[\"S(0)\",\"S(1)\",\"S(2)\",\"S(3)\"],\"region\":\"S(0) and S(3) in both envelope pointings; S(2) toward the central object\",\"facility\":\"Spitzer IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2 (iv)\",\"quote\":\"Both envelope pointings exhibit H2 rotational lines, including S(0) at 28.22 𝜇m and S(3) at 9.66 𝜇m. Additionally, the S(2) line at 12.28 𝜇m is detected in the spectrum of the central object.\"}},{\"target\":\"WRAY 16-232\",\"species\":\"PAH\",\"status\":\"detected\",\"transitions\":[\"8.6 𝜇m\",\"11.2 𝜇m\",\"12.7 𝜇m\",\"16.4 𝜇m\"],\"region\":\"northern and southern envelope; absent toward the central star\",\"facility\":\"Spitzer IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2 (iv)\",\"quote\":\"Alongside the H2 lines, we also report the detection of prominent PAH bands at 8.6, 11.2, 12.7, and possibly 16.4 𝜇m, consistent with previous detections in other LBVs and cLBVs\"}}],\"stellar_parameters\":[{\"target\":\"WRAY 16-232\",\"param\":\"spectral_type\",\"value\":\"candidate LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Gvaramadze et al. (2010)\",\"note\":\"\"},{\"target\":\"WRAY 16-232\",\"param\":\"distance\",\"value\":\"2.1 ± 0.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.1,\"origin\":\"adopted\",\"cited\":\"Gaia Collaboration et al. 2023\",\"note\":\"\"},{\"target\":\"WRAY 16-232\",\"param\":\"expansion_velocity\",\"value\":\"244\",\"unit\":\"km s-1\",\"limit\":\"upper\",\"numeric\":244,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"upper limit on the wind terminal velocity, from the blue edge of the H-alpha P Cygni absorption in May 2016\"},{\"target\":\"WRAY 16-232\",\"param\":\"shell_size\",\"value\":\"0.70\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"shell radius of 1.2 arcmin from the MIPS 24 um image\"},{\"target\":\"WRAY 16-232\",\"param\":\"shell_size\",\"value\":\"0.49 x 0.49\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Gvaramadze et al. 2010; Mahy et al. 2022\",\"note\":\"size of the 24 um nebula\"},{\"target\":\"WRAY 16-232\",\"param\":\"binarity\",\"value\":\"companion at 0.3 mas (~0.63 au), 3.7 mag fainter\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Mahy et al. (2022)\",\"note\":\"\"},{\"target\":\"WRAY 16-232\",\"param\":\"age\",\"value\":\"7,000\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"shell expansion timescale, assuming a wind velocity of 100 km/s and a 0.7 pc radius\"}]}",
  "structured_output_used": true,
  "extraction": {
   "bibcode": "2025MNRAS.543.3214A",
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "Reanalysis of archival Spitzer IRS spectra reveals C60 and H2 in the shell of the candidate LBV WRAY 16-232.",
+   "reason": "The paper reanalyses archival Spitzer IRS spectra of the candidate LBV WRAY 16-232 and reports C60, H2 and PAH emission from its circumstellar shell.",
    "evidence": {
     "page": 5,
     "location": "Sect. 3.2 (v)",
@@ -219,13 +286,13 @@
   "targets": [
    "WRAY 16-232"
   ],
-  "paper_notes": "Archival Spitzer IRS LR spectra (three pointings) of the cLBV WRAY 16-232 show C60 bands and H2 lines in the envelope; no column densities derived. PAH bands and optical SALT data are not molecular records beyond these.",
+  "paper_notes": "The paper reanalyses archival Spitzer IRS low-resolution spectra at three pointings (centre, north and south envelope) of the cLBV WRAY 16-232. It reports C60 and PAH emission in the envelope and H2 pure rotational lines at all pointings. The SALT optical spectra contain only atomic lines and DIBs, so no records were taken from them.",
   "observations": [
    {
     "targets": [
      "WRAY 16-232"
     ],
-    "facility": "Spitzer IRS low-resolution (SL/LL)",
+    "facility": "Spitzer IRS low-resolution (SL+LL)",
     "spectral_coverage": "7.8-35 𝜇m",
     "sensitivity": "",
     "beam": "",
@@ -246,10 +313,10 @@
     "species": "C60",
     "status": "detected",
     "transitions": [
-     "17.4 µm",
-     "18.9 µm"
+     "17.4 𝜇m",
+     "18.9 𝜇m"
     ],
-    "region": "northern and southern envelope (shell); not in central source",
+    "region": "northern and southern envelope pointings of the circumstellar shell; not seen toward the central source",
     "facility": "Spitzer IRS",
     "observations": [
      0
@@ -275,10 +342,11 @@
     "status": "detected",
     "transitions": [
      "S(0)",
+     "S(1)",
      "S(2)",
      "S(3)"
     ],
-    "region": "envelope pointings (S(2) also in central pointing)",
+    "region": "S(0) and S(3) in both envelope pointings; S(2) toward the central object",
     "facility": "Spitzer IRS",
     "observations": [
      0
@@ -288,7 +356,7 @@
     "evidence": {
      "page": 4,
      "location": "Sect. 3.2 (iv)",
-     "quote": "Both envelope pointings exhibit H2 rotational lines, including S(0) at 28.22 𝜇m and S(3) at 9.66 𝜇m."
+     "quote": "Both envelope pointings exhibit H2 rotational lines, including S(0) at 28.22 𝜇m and S(3) at 9.66 𝜇m. Additionally, the S(2) line at 12.28 𝜇m is detected in the spectrum of the central object."
     },
     "audit": {
      "quote": {
@@ -297,9 +365,54 @@
      },
      "values": []
     }
+   },
+   {
+    "target": "WRAY 16-232",
+    "species": "PAH",
+    "status": "detected",
+    "transitions": [
+     "8.6 𝜇m",
+     "11.2 𝜇m",
+     "12.7 𝜇m",
+     "16.4 𝜇m"
+    ],
+    "region": "northern and southern envelope; absent toward the central star",
+    "facility": "Spitzer IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2 (iv)",
+     "quote": "Alongside the H2 lines, we also report the detection of prominent PAH bands at 8.6, 11.2, 12.7, and possibly 16.4 𝜇m, consistent with previous detections in other LBVs and cLBVs"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
    }
   ],
   "stellar_parameters": [
+   {
+    "target": "WRAY 16-232",
+    "param": "spectral_type",
+    "value": "candidate LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Gvaramadze et al. (2010)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
    {
     "target": "WRAY 16-232",
     "param": "distance",
@@ -320,23 +433,6 @@
    },
    {
     "target": "WRAY 16-232",
-    "param": "shell_size",
-    "value": "0.70",
-    "unit": "pc",
-    "limit": "none",
-    "numeric": 0.7,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "envelope radius of 1.2 arcmin from MIPS 24 µm",
-    "audit": {
-     "tokens": [
-      "0.70"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "WRAY 16-232",
     "param": "expansion_velocity",
     "value": "244",
     "unit": "km s-1",
@@ -344,7 +440,7 @@
     "numeric": 244,
     "origin": "this_paper",
     "cited": "",
-    "note": "terminal velocity upper limit from Hα",
+    "note": "upper limit on the wind terminal velocity, from the blue edge of the H-alpha P Cygni absorption in May 2016",
     "audit": {
      "tokens": [
       "244"
@@ -354,17 +450,69 @@
    },
    {
     "target": "WRAY 16-232",
+    "param": "shell_size",
+    "value": "0.70",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell radius of 1.2 arcmin from the MIPS 24 um image",
+    "audit": {
+     "tokens": [
+      "0.70"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WRAY 16-232",
+    "param": "shell_size",
+    "value": "0.49 x 0.49",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Gvaramadze et al. 2010; Mahy et al. 2022",
+    "note": "size of the 24 um nebula",
+    "audit": {
+     "tokens": [
+      "0.49",
+      "0.49"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WRAY 16-232",
     "param": "binarity",
-    "value": "companion 3.7 mag fainter at 0.3 mas (~0.63 au)",
+    "value": "companion at 0.3 mas (~0.63 au), 3.7 mag fainter",
     "unit": "",
     "limit": "none",
     "numeric": null,
     "origin": "adopted",
-    "cited": "Mahy et al. 2022",
-    "note": "interferometric companion",
+    "cited": "Mahy et al. (2022)",
+    "note": "",
     "audit": {
      "tokens": [],
      "in_paper": true
+    }
+   },
+   {
+    "target": "WRAY 16-232",
+    "param": "age",
+    "value": "7,000",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell expansion timescale, assuming a wind velocity of 100 km/s and a 0.7 pc radius",
+    "audit": {
+     "tokens": [
+      "7000"
+     ],
+     "in_paper": false
     }
    },
    {
@@ -376,13 +524,11 @@
     "numeric": 21000,
     "origin": "adopted",
     "cited": "Kogure & Leung 2007",
-    "note": "quiescent LBV phase assumed",
+    "note": "typical LBV quiescent-phase temperature assumed for WRAY 16-232 to estimate G0",
     "audit": {
      "tokens": [
-      "12",
-      "000",
-      "30",
-      "000"
+      "12000",
+      "30000"
      ],
      "in_paper": true
     }
@@ -390,13 +536,13 @@
    {
     "target": "WRAY 16-232",
     "param": "luminosity",
-    "value": "10^5 to 10^6",
+    "value": "1e5 - 1e6",
     "unit": "L_sun",
     "limit": "range",
     "numeric": 5.5,
     "origin": "adopted",
     "cited": "Humphreys & Davidson 1994",
-    "note": "typical LBV Lbol",
+    "note": "typical L_bol range for LBV candidates, used to estimate G0 at the shell radius",
     "audit": {
      "tokens": [
       "105",
@@ -407,18 +553,18 @@
    },
    {
     "target": "WRAY 16-232",
-    "param": "age",
-    "value": "7,000",
-    "unit": "years",
-    "limit": "approx",
-    "numeric": 7000,
+    "param": "expansion_velocity",
+    "value": "244-289",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 266.5,
     "origin": "this_paper",
     "cited": "",
-    "note": "shell expansion timescale assuming 100 km/s and 0.7 pc",
+    "note": "H-alpha terminal velocity over seven SALT epochs, 2016-2022 (Table 2)",
     "audit": {
      "tokens": [
-      "7",
-      "000"
+      "244",
+      "289"
      ],
      "in_paper": true
     }
@@ -427,6 +573,6 @@
  },
  "year": 2025,
  "audit_summary": {
-  "exact": 2
+  "exact": 3
  }
 }
