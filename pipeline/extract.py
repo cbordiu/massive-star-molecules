@@ -1,4 +1,4 @@
-"""Run Gemini (via the Antigravity CLI, `agy`) on each corpus paper.
+"""Run the extraction model on each corpus paper (pipeline/llm.py: Claude Code on the subscription).
 
 The COMPLETE text of the paper (both renderings) is sent inside the prompt over
 stdin (`--input-format stream-json`), so the model cannot skip parts of it and
@@ -6,7 +6,7 @@ needs no file or shell tools. It runs in an empty scratch directory, so there is
 nothing else it could read.
 
 A call only counts as successful if ALL of these hold:
-  * agy reports status SUCCESS and a non-empty response;
+  * the call reports success and returns an answer;
   * the response parses as JSON and validates against pipeline/schema.json;
   * the returned bibcode is the one we sent;
   * the model took no steps other than answering (no file reads, no commands).
@@ -25,15 +25,15 @@ import threading
 import datetime as dt
 import hashlib
 import json
-import subprocess
 import sys
-import tempfile
 import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import jsonschema
+
+import llm
 
 ROOT = Path(__file__).resolve().parent.parent
 TEXT_DIR = ROOT / "corpus" / "text"
@@ -43,8 +43,7 @@ PROMPT = ROOT / "pipeline" / "prompt.md"
 SCHEMA = ROOT / "pipeline" / "schema.json"
 STAR = "eta Car (η Carinae)"
 BACKOFF = [0, 20, 60, 120, 240]  # seconds to wait before each attempt
-# step types agy emits when the model just reads the prompt and answers
-ALLOWED_STEPS = {"user_input", "agent_response", "finish"}
+# llm.call runs without tools; any event it reports is an attempt to use one
 # Set when the subscription quota is exhausted: retrying is pointless, so the
 # current paper stops and papers not yet started are skipped.
 QUOTA_HIT = threading.Event()
@@ -81,43 +80,12 @@ def build_prompt(bibcode: str) -> tuple[str, str, dict]:
     return template, prompt, sources
 
 
-def call_agy(prompt: str, model: str, schema: Path = SCHEMA) -> dict:
-    """One agy call. Returns the result envelope plus the event types seen."""
-    message = json.dumps({"event": "user", "message": {"content": prompt}}, ensure_ascii=False)
-    with tempfile.TemporaryDirectory(prefix="cse-atlas-") as work:
-        try:
-            proc = subprocess.run(
-                ["agy", "--print=", "--input-format", "stream-json", "--output-format", "stream-json",
-                 "--model", model, "--json-schema", str(schema), "--print-timeout", "20m",
-                 "--sandbox", "--new-project"],
-                cwd=work, input=message + "\n", capture_output=True, text=True, timeout=25 * 60,
-            )
-        except subprocess.TimeoutExpired:
-            return {"status": "TIMEOUT", "response": "", "events": {}, "stderr": ""}
-    result, events = {}, Counter()
-    for line in proc.stdout.splitlines():
-        try:
-            ev = json.loads(line)
-        except json.JSONDecodeError:
-            continue
-        name = ev.get("event", "?")
-        if name == "step_update":
-            events[ev["step_update"].get("step_type", "?")] += 1
-        elif name == "result":
-            result = ev.get("result", {})
-    result.setdefault("status", f"NO_RESULT (exit {proc.returncode})")
-    result["events"] = dict(events)
-    result["stderr"] = proc.stderr[-1500:]
-    return result
-
-
 def check_call(result: dict, bibcode: str, validator) -> tuple[dict | None, str | None]:
     """Return (extraction, None) if the call is good, else (None, reason)."""
     if result.get("status") != "SUCCESS":
         return None, f"status {result.get('status')}: {result.get('error') or result.get('stderr', '')[-300:]}"
-    tool_steps = {k: v for k, v in result["events"].items() if k not in ALLOWED_STEPS}
-    if tool_steps:
-        return None, f"model took tool steps: {tool_steps}"
+    if result["events"]:
+        return None, f"model tried to use tools: {result['events']}"
     extraction = result.get("structured_output")
     if extraction is None:
         if not (result.get("response") or "").strip():
@@ -126,7 +94,7 @@ def check_call(result: dict, bibcode: str, validator) -> tuple[dict | None, str 
             extraction = parse_json_response(result["response"])
         except (ValueError, json.JSONDecodeError) as err:
             return None, f"unparseable JSON: {err}"
-    # agy decorates the finish call with its own bookkeeping keys
+    # structured output sometimes carries bookkeeping keys of the CLI
     extraction = {k: v for k, v in extraction.items() if k not in ("toolAction", "toolSummary")}
     errors = sorted(validator.iter_errors(extraction), key=lambda e: list(e.path))
     if errors:
@@ -137,7 +105,7 @@ def check_call(result: dict, bibcode: str, validator) -> tuple[dict | None, str 
     return extraction, None
 
 
-def extract(bibcode: str, model: str, validator) -> dict:
+def extract(bibcode: str, model: str, validator, effort: str | None = None) -> dict:
     template, prompt, sources = build_prompt(bibcode)
     started = now()
     attempts = []
@@ -145,12 +113,12 @@ def extract(bibcode: str, model: str, validator) -> dict:
     for wait in BACKOFF:
         time.sleep(wait)
         t0 = time.time()
-        result = call_agy(prompt, model)
+        result = llm.call(prompt, SCHEMA.read_text(), model, effort)
         extraction, reason = check_call(result, bibcode, validator)
         attempts.append({
             "at": now(), "seconds": round(time.time() - t0, 1), "ok": extraction is not None,
             "reason": reason, "conversation_id": result.get("conversation_id"),
-            "usage": result.get("usage"), "events": result.get("events"),
+            "usage": result.get("usage"), "events": result.get("events"), "models": result.get("models"),
         })
         if extraction is not None:
             break
@@ -161,7 +129,7 @@ def extract(bibcode: str, model: str, validator) -> dict:
         "bibcode": bibcode,
         "ok": extraction is not None,
         "provenance": {
-            "extractor": "agy (Antigravity CLI) print mode, stream-json stdin",
+            "extractor": f"Claude Code print mode, no tools ({result.get('cli', '')}), effort {effort or 'default'}",
             "model": model,
             "input_mode": "full text inline, no files, tool use rejected",
             "prompt_template_sha256": sha256(template.encode()),
@@ -203,7 +171,8 @@ def coverage(papers: list[dict]) -> list[str]:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default="gemini-3.1-pro-high")
+    ap.add_argument("--model", default=llm.DEFAULT_MODEL)
+    ap.add_argument("--effort", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--force", action="store_true", help="re-extract papers that already have a valid extraction")
     ap.add_argument("--workers", type=int, default=3)
@@ -223,7 +192,7 @@ def main() -> None:
             if QUOTA_HIT.is_set():
                 print(f"SKIP   {bibcode}: quota exhausted", flush=True)
                 return
-            res = extract(bibcode, args.model, validator)
+            res = extract(bibcode, args.model, validator, args.effort)
             n_att = len(res["provenance"]["attempts"])
             if res["ok"]:
                 (OUT_DIR / f"{bibcode}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))

@@ -6,7 +6,7 @@ so they never touch the atlas, and audits them with verify.py. Token usage
 (including failed attempts) is kept in each file's provenance.
 
 Usage:
-    python pipeline/benchmark.py --model gemini-3.8-flash-high --only BIB [BIB ...] [--runs 2]
+    python pipeline/benchmark.py --model claude-sonnet-5-5 [--effort medium] --only BIB [BIB ...] [--runs 2]
 """
 
 import argparse
@@ -27,6 +27,7 @@ def main() -> None:
     ap.add_argument("--model", required=True)
     ap.add_argument("--only", nargs="+", required=True)
     ap.add_argument("--runs", type=int, default=1)
+    ap.add_argument("--effort", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--workers", type=int, default=2)
     args = ap.parse_args()
 
@@ -37,7 +38,7 @@ def main() -> None:
 
     def run(job: tuple[str, int]) -> None:
         bibcode, n = job
-        res = extract.extract(bibcode, args.model, validator)
+        res = extract.extract(bibcode, args.model, validator, args.effort)
         path = out / f"{bibcode}.run{n}.json"
         path.write_text(json.dumps(res, indent=1, ensure_ascii=False))
         audit = verify.audit_file(path) if res["ok"] else None

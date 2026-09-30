@@ -8,7 +8,7 @@ against the title and abstract (verify.normalize); the verdict is stored with
 the decision, never used to hide it. Every attempt's token usage is kept.
 
 Usage:
-    python pipeline/screen.py --year 2025 [--model gemini-3.8-flash-low] [--workers 4]
+    python pipeline/screen.py --year 2025 [--model claude-sonnet-5-5] [--effort low] [--workers 4]
 """
 
 import argparse
@@ -24,6 +24,7 @@ from pathlib import Path
 import jsonschema
 
 import extract
+import llm
 import verify
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,9 +55,8 @@ def check(result: dict, bibcode: str, validator, schema: Path = SCHEMA) -> tuple
     """Shared by screening and eligibility: a valid, tool-free answer whose code fits its decision."""
     if result.get("status") != "SUCCESS":
         return None, f"status {result.get('status')}: {(result.get('error') or result.get('stderr', ''))[-200:]}"
-    tools = {k: v for k, v in result["events"].items() if k not in extract.ALLOWED_STEPS}
-    if tools:
-        return None, f"model took tool steps: {tools}"
+    if result["events"]:
+        return None, f"model tried to use tools: {result['events']}"
     out = result.get("structured_output")
     if out is None:
         try:
@@ -78,7 +78,8 @@ def check(result: dict, bibcode: str, validator, schema: Path = SCHEMA) -> tuple
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--year", type=int, required=True)
-    ap.add_argument("--model", default="gemini-3.8-flash-low")
+    ap.add_argument("--model", default=llm.DEFAULT_MODEL)
+    ap.add_argument("--effort", default="low", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
 
@@ -95,7 +96,8 @@ def main() -> None:
 
     template = PROMPT.read_text()
     validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
-    screener = {"model": args.model, "prompt_template_sha256": sha256(PROMPT), "schema_sha256": sha256(SCHEMA)}
+    screener = {"model": args.model, "effort": args.effort, "backend": f"Claude Code print mode, no tools ({llm.cli_version()})",
+                "prompt_template_sha256": sha256(PROMPT), "schema_sha256": sha256(SCHEMA)}
     lock = threading.Lock()
 
     def run(hit: dict) -> None:
@@ -105,10 +107,10 @@ def main() -> None:
         for wait in BACKOFF:
             time.sleep(wait)
             t0 = time.time()
-            result = extract.call_agy(prompt, args.model, SCHEMA)
+            result = llm.call(prompt, SCHEMA.read_text(), args.model, args.effort)
             decision, reason = check(result, hit["bibcode"], validator)
             attempts.append({"seconds": round(time.time() - t0, 1), "ok": decision is not None,
-                             "reason": reason, "usage": result.get("usage")})
+                             "reason": reason, "usage": result.get("usage"), "session": result.get("conversation_id")})
             if decision is not None or (reason and "quota" in reason.lower()):
                 break
         line = {"bibcode": hit["bibcode"], "screened": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),

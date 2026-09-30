@@ -10,7 +10,7 @@ a full text is recorded as `no_fulltext` (an outcome, not an exclusion) and is
 retried on the next run.
 
 Usage:
-    python pipeline/eligibility.py --year 2025 [--model gemini-3.8-flash-low] [--workers 3]
+    python pipeline/eligibility.py --year 2025 [--model claude-sonnet-5-5] [--effort medium] [--workers 3]
 """
 
 import argparse
@@ -25,6 +25,7 @@ from pathlib import Path
 import jsonschema
 
 import extract
+import llm
 import fetch_corpus
 import pdf_to_text
 import screen
@@ -62,7 +63,8 @@ def ensure_text(hit: dict) -> bool:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--year", type=int, required=True)
-    ap.add_argument("--model", default="gemini-3.8-flash-low")
+    ap.add_argument("--model", default=llm.DEFAULT_MODEL)
+    ap.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--workers", type=int, default=3)
     args = ap.parse_args()
 
@@ -79,7 +81,8 @@ def main() -> None:
 
     template = PROMPT.read_text()
     validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
-    reviewer = {"model": args.model, "prompt_template_sha256": sha256(PROMPT), "schema_sha256": sha256(SCHEMA)}
+    reviewer = {"model": args.model, "effort": args.effort, "backend": f"Claude Code print mode, no tools ({llm.cli_version()})",
+                "prompt_template_sha256": sha256(PROMPT), "schema_sha256": sha256(SCHEMA)}
     lock = threading.Lock()
 
     def record(line: dict) -> None:
@@ -100,10 +103,10 @@ def main() -> None:
         for wait in BACKOFF:
             time.sleep(wait)
             t0 = time.time()
-            result = extract.call_agy(prompt, args.model, SCHEMA)
+            result = llm.call(prompt, SCHEMA.read_text(), args.model, args.effort)
             decision, reason = screen.check(result, bib, validator, SCHEMA)
             attempts.append({"seconds": round(time.time() - t0, 1), "ok": decision is not None,
-                             "reason": reason, "usage": result.get("usage")})
+                             "reason": reason, "usage": result.get("usage"), "session": result.get("conversation_id")})
             if decision is not None or (reason and "quota" in reason.lower()):
                 break
         line = {"bibcode": bib, "decided": now, "reviewer": reviewer, "attempts": attempts,

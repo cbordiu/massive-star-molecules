@@ -19,7 +19,6 @@ Usage:
 import argparse
 import datetime as dt
 import json
-import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -56,7 +55,9 @@ def main() -> None:
 
     out = YEARS / str(args.year)
     if (out / "ads_results.json").exists() and not args.force:
-        sys.exit(f"{out}/ads_results.json exists; screening refers to it. Use --force to re-run identification.")
+        print(f"{args.year} already identified ({out.relative_to(ROOT)}/ads_results.json); screening refers to it. "
+              "Use --force to re-run identification.")
+        return
     out.mkdir(parents=True, exist_ok=True)
     Q = json.loads(QUERIES.read_text())
     flt = Q["filter"].format(year=args.year)

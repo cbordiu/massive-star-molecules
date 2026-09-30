@@ -71,7 +71,7 @@ ADS query ─► corpus/bibcodes.txt ─► fetch_corpus.py ─► corpus/pdf/*.
                                            pdf_to_text.py ▼
                      corpus/text/<bib>.txt (reading order) + .layout.txt (tables)
                                                           │
-        extract.py  (agy -p, Gemini 3.1 Pro, JSON schema, isolated workspace per paper)
+        extract.py  (claude -p, no tools, JSON schema, empty workspace per paper: pipeline/llm.py)
                                                           ▼
                      extractions/<bib>.json  (records + provenance: model, hashes, usage)
                                                           │
@@ -82,7 +82,8 @@ ADS query ─► corpus/bibcodes.txt ─► fetch_corpus.py ─► corpus/pdf/*.
 
 ```bash
 make corpus    # needs an ADS token in ~/.ads/dev_key
-make extract   # needs the Antigravity CLI (agy) logged in
+make year Y=2025   # literature search, screening and full-text check (docs/protocol.md)
+make extract   # needs Claude Code logged in (runs on the subscription)
 make site      # audit + build data
 make serve     # http://localhost:8765
 ```

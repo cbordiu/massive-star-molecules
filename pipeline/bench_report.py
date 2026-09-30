@@ -34,10 +34,13 @@ BENCH_DIR = extract.OUT_DIR / "bench"
 PRICES = {  # input, cached input, output (incl. thinking)
     "gemini-3.1-pro": (2.00, 0.20, 12.00),
     "gemini-3.8-flash": (0.75, 0.075, 3.75),  # introductory, through 2026-12-31
+    "claude-sonnet-5-5": (2.00, 0.20, 10.00),
 }
 
 
 def price(model: str, usage: dict) -> float:
+    if usage.get("cost_usd") is not None:  # Claude Code reports its own list-price figure
+        return usage["cost_usd"]
     base = next(k for k in PRICES if model.startswith(k))
     p_in, p_cache, p_out = PRICES[base]
     cached = usage.get("cache_read_tokens", 0)
