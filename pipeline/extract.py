@@ -81,14 +81,14 @@ def build_prompt(bibcode: str) -> tuple[str, str, dict]:
     return template, prompt, sources
 
 
-def call_agy(prompt: str, model: str) -> dict:
+def call_agy(prompt: str, model: str, schema: Path = SCHEMA) -> dict:
     """One agy call. Returns the result envelope plus the event types seen."""
     message = json.dumps({"event": "user", "message": {"content": prompt}}, ensure_ascii=False)
     with tempfile.TemporaryDirectory(prefix="cse-atlas-") as work:
         try:
             proc = subprocess.run(
                 ["agy", "--print=", "--input-format", "stream-json", "--output-format", "stream-json",
-                 "--model", model, "--json-schema", str(SCHEMA), "--print-timeout", "20m",
+                 "--model", model, "--json-schema", str(schema), "--print-timeout", "20m",
                  "--sandbox", "--new-project"],
                 cwd=work, input=message + "\n", capture_output=True, text=True, timeout=25 * 60,
             )

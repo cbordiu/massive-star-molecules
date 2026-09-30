@@ -1,6 +1,7 @@
 # Literature search and screening protocol
 
-Version 1, 2026-09-30 (draft for review). Any change to this document is dated
+Version 1, 2026-09-30. Amended 2026-09-30: abstracts are stored in a local,
+gitignored `abstracts.json` rather than in the committed results. Any change to this document is dated
 and versioned here; each year's records name the protocol and query version
 they were made under.
 
@@ -145,7 +146,8 @@ One folder per year:
 ```
 corpus/years/<Y>/
   query.md          # query and protocol versions, exact strings, run date, hit counts per query
-  ads_results.json  # raw ADS results: bibcode, title, abstract, queries that returned it
+  ads_results.json  # raw ADS results: bibcode, title, metadata, queries that returned it
+  abstracts.json    # the abstracts screened (local only, gitignored: publisher text)
   screening.jsonl   # one line per hit: decision, code, quote, targets, screener
   fulltext.jsonl    # one line per paper sent to full text: outcome, code, quote, targets
   summary.md        # generated: flow counts, exclusions by code, recall check, human-check result

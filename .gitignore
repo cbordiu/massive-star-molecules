@@ -5,3 +5,4 @@ corpus/ads_raw.json
 __pycache__/
 *.pyc
 .venv/
+corpus/years/*/abstracts.json
