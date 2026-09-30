@@ -1,0 +1,43 @@
+{
+ "_doc": "Known-answer set for extraction recall (pipeline/score.py). Species per target, and key quantities per species (temperatures matched by any temperature kind; numbers within 2%). status: 'draft' = derived by Claude from the paper, to be checked by the user; 'checked' = confirmed by the user.",
+ "2025A&A...698A.179D": {
+  "status": "draft",
+  "source": "Appendix A: 67 features, 15 species, 26 isotopologues; species from the line labels of Fig. A.1 and the text. 25 identified here; the 26th is uncertain.",
+  "targets": {"NML Cyg": {
+   "species": ["CO", "13CO", "C18O", "SiO", "29SiO", "SiS", "29SiS", "Si33S", "SO", "34SO", "SO2", "34SO2", "SO17O",
+               "H2S", "H2(33)S", "PN", "KCl", "K37Cl", "NaCl", "Na37Cl", "OCS", "AlOH", "TiO2", "H2O", "13CS"],
+   "quantities": []}}
+ },
+ "2025A&A...700L..11S": {
+  "status": "draft",
+  "source": "Sect. 3 and Table 1 (LIME model parameters).",
+  "targets": {"DFK 52": {
+   "species": ["CO", "13CO", "SiO"],
+   "quantities": [
+    {"species": "CO", "kind": "abundance", "value": 2e-4, "note": "Table 1, adopted 12CO/H2"},
+    {"species": "CO", "kind": "temperature", "value": 15, "note": "minimum kinetic temperature of the model, Sect. 3"},
+    {"species": "CO", "kind": "mass", "value": 0.05, "note": "Table 1, total mass of the equatorial component"}]}}
+ },
+ "2025MNRAS.540L..28K": {
+  "status": "draft",
+  "source": "Table 1 (CO band-head model).",
+  "targets": {"HD 144812": {
+   "species": ["CO", "13CO"],
+   "quantities": [
+    {"species": "CO", "kind": "temperature", "value": 3500},
+    {"species": "CO", "kind": "column_density", "value": 8e20},
+    {"species": "13CO", "kind": "temperature", "value": 3500, "note": "same CO model fits both isotopologues"},
+    {"species": "any", "kind": "isotopic_ratio", "value": 2.5}]}}
+ },
+ "2025MNRAS.541.4049K": {
+  "status": "draft",
+  "source": "CO model table (T_CO, N_CO, 12CO/13CO per object).",
+  "targets": {
+   "J004320.97+414039.6": {"species": ["CO", "13CO"], "quantities": [
+    {"species": "CO", "kind": "temperature", "value": 2200}, {"species": "CO", "kind": "column_density", "value": 3e21},
+    {"species": "13CO", "kind": "temperature", "value": 2200}, {"species": "any", "kind": "isotopic_ratio", "value": 3}]},
+   "J004621.08+421308.2": {"species": ["CO", "13CO"], "quantities": [
+    {"species": "CO", "kind": "temperature", "value": 1500}, {"species": "CO", "kind": "column_density", "value": 5e22},
+    {"species": "13CO", "kind": "temperature", "value": 1500}, {"species": "any", "kind": "isotopic_ratio", "value": 50}]}}
+ }
+}

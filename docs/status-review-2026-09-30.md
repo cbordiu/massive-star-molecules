@@ -125,6 +125,12 @@ DFK 52 lacked its adopted CO/H₂ abundance and minimum kinetic temperature; the
   kept in the extraction file.
 - The audit still checks accuracy, not completeness; a known-answer set is the
   way to measure recall.
+- Amendment (same day): a species identified only in a figure is recorded with
+  the figure's label lines as its quote (location: the figure). Reason: after
+  the figure text was added, NML Cyg's figure-only species (NaCl, OCS, AlOH,
+  TiO₂…) were still left out, because the quote rule asked for a sentence
+  stating the detection. `extractions/bench/known_answers.json` starts the
+  known-answer set; `pipeline/score.py` scores extractions against it.
 
 ## 1. Coverage: "curated" overstates what is there
 
