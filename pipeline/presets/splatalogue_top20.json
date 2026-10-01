@@ -1,0 +1,108 @@
+{
+ "_doc": "Splatalogue's 'Top 20 list' (the same list as the ALMA Observing Tool), used by the Compare page's 'Top 20' preset. Retrieved from the Splatalogue basic-search API (https://splatalogue.online/splata-slap/basicsearch/false) with astronomicalFilters = 'top-20' over 1-1000 GHz: the distinct species of the returned lines. Re-run the query to refresh it.",
+ "source": "https://splatalogue.online",
+ "filter": "top-20",
+ "retrieved": "2026-10-01",
+ "species": [
+  {
+   "name": "13C18O",
+   "chemical_name": "Carbon Monoxide",
+   "splatalogue_id": "14"
+  },
+  {
+   "name": "13C34S",
+   "chemical_name": "Carbon Monosulfide",
+   "splatalogue_id": "5"
+  },
+  {
+   "name": "13CH3OH",
+   "chemical_name": "Methanol",
+   "splatalogue_id": "319"
+  },
+  {
+   "name": "13CO",
+   "chemical_name": "Carbon Monoxide",
+   "splatalogue_id": "4"
+  },
+  {
+   "name": "C18O",
+   "chemical_name": "Carbon Monoxide",
+   "splatalogue_id": "245"
+  },
+  {
+   "name": "CH3OH",
+   "chemical_name": "Methanol",
+   "splatalogue_id": "55"
+  },
+  {
+   "name": "CO",
+   "chemical_name": "Carbon Monoxide",
+   "splatalogue_id": "204"
+  },
+  {
+   "name": "CS",
+   "chemical_name": "Carbon Monosulfide",
+   "splatalogue_id": "6"
+  },
+  {
+   "name": "D13CO+",
+   "chemical_name": "Formylium",
+   "splatalogue_id": "7"
+  },
+  {
+   "name": "DCN",
+   "chemical_name": "Hydrogen Cyanide",
+   "splatalogue_id": "23"
+  },
+  {
+   "name": "H13CO+",
+   "chemical_name": "Formylium",
+   "splatalogue_id": "38"
+  },
+  {
+   "name": "H2CO",
+   "chemical_name": "Formaldehyde",
+   "splatalogue_id": "194"
+  },
+  {
+   "name": "H2O",
+   "chemical_name": "Water",
+   "splatalogue_id": "418"
+  },
+  {
+   "name": "HC18O+",
+   "chemical_name": "Formylium",
+   "splatalogue_id": "227"
+  },
+  {
+   "name": "HCN",
+   "chemical_name": "Hydrogen Cyanide",
+   "splatalogue_id": "258"
+  },
+  {
+   "name": "HCO+",
+   "chemical_name": "Formylium",
+   "splatalogue_id": "15"
+  },
+  {
+   "name": "NH3",
+   "chemical_name": "Ammonia",
+   "splatalogue_id": "638"
+  },
+  {
+   "name": "OH",
+   "chemical_name": "Hydroxyl",
+   "splatalogue_id": "523"
+  },
+  {
+   "name": "SO2",
+   "chemical_name": "Sulfur dioxide",
+   "splatalogue_id": "80"
+  },
+  {
+   "name": "SiO",
+   "chemical_name": "Silicon Monoxide",
+   "splatalogue_id": "20"
+  }
+ ]
+}
