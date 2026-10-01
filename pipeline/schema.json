@@ -38,7 +38,6 @@
             "IN",
             "EX-TARGET",
             "EX-THEORY",
-            "EX-MASER",
             "EX-PHOT",
             "EX-ISM",
             "EX-CITED",
@@ -162,6 +161,7 @@
           "target",
           "species",
           "status",
+          "emission",
           "transitions",
           "region",
           "facility",
@@ -186,6 +186,15 @@
               "tentative",
               "not_detected"
             ]
+          },
+          "emission": {
+            "type": "string",
+            "enum": [
+              "thermal",
+              "maser",
+              "thermal_and_maser"
+            ],
+            "description": "Whether the record's lines are thermal, maser lines only, or both (protocol v5). Maser lines carry no quantities except the upper limit of a non-detected maser search."
           },
           "transitions": {
             "type": "array",

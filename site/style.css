@@ -275,6 +275,7 @@ td.mx a:hover { background: var(--surface-2); text-decoration: none; }
 td.mx.detected a { background: var(--accent-wash); color: var(--accent-ink); }
 td.mx.detected .glyph.detected { background: var(--accent); }
 td.mx .n { font-size: 12px; font-variant-numeric: tabular-nums; }
+.mz { font-size: 10px; font-style: italic; font-weight: 600; color: var(--ink-2); vertical-align: super; line-height: 1; }
 .dash { color: var(--axis); font-size: 18px; line-height: 1; }
 
 /* ---------- molecules index ---------- */

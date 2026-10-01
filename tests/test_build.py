@@ -22,7 +22,10 @@ class Build(unittest.TestCase):
         F.write_texts(root / "corpus" / "text")
         (root / "extractions").mkdir()
         path = root / "extractions" / f"{F.BIB}.json"
-        path.write_text(json.dumps({"bibcode": F.BIB, "year": 2099, "ok": True, "extraction": F.extraction(),
+        ext = F.extraction()
+        del ext["records"][1]["emission"]  # Star B CO: a record made before protocol v5
+        ext["records"][2]["emission"] = "maser"  # Star B 13CO
+        path.write_text(json.dumps({"bibcode": F.BIB, "year": 2099, "ok": True, "extraction": ext,
                                     "provenance": {"model": "test", "attempts": []}}))
         with mock.patch.object(verify, "TEXT_DIR", root / "corpus" / "text"):
             verify.audit_file(path)
@@ -46,6 +49,12 @@ class Build(unittest.TestCase):
         for r in self.atlas["records"]:
             by.setdefault(r["star"], []).append(r["species"])
         self.assertEqual({k: sorted(v) for k, v in by.items()}, {"star-a": ["CO", "SiO"], "star-b": ["13CO", "CO"]})
+
+    def test_emission_kept_and_pre_v5_records_read_as_thermal(self):
+        em = {(r["star"], r["species"]): r["emission"] for r in self.atlas["records"]}
+        self.assertEqual(em[("star-b", "CO")], "thermal")
+        self.assertEqual(em[("star-b", "13CO")], "maser")
+        self.assertEqual(em[("star-a", "CO")], "thermal")
 
     def test_search_shared_by_both_stars_and_pointers_renumbered(self):
         p = self.atlas["papers"][0]

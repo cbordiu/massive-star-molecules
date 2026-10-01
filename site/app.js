@@ -17,6 +17,10 @@
   const STATUS = { detected: "Detected", tentative: "Tentative", not_detected: "Upper limit / not detected" };
   const STATUS_SHORT = { detected: "Detected", tentative: "Tentative", not_detected: "Not detected" };
   const RANK = { detected: 0, tentative: 1, not_detected: 2 };
+  // records made before protocol v5 carry no `emission`: masers were out of scope, so their lines are thermal
+  const EMISSION = { thermal: "Thermal lines", maser: "Maser lines only", thermal_and_maser: "Thermal and maser lines" };
+  const emissionOf = (r) => r.emission || "thermal";
+  const maserTag = (r) => emissionOf(r) === "thermal" ? "" : ` <span class="pill pill-sm" title="${EMISSION[emissionOf(r)]}">${emissionOf(r) === "maser" ? "maser" : "+ maser"}</span>`;
   const KIND = {
     column_density: "N", abundance: "X", excitation_temperature: "T<sub>ex</sub>", rotational_temperature: "T<sub>rot</sub>",
     kinetic_temperature: "T<sub>kin</sub>", mass: "M", isotopic_ratio: "ratio", abundance_ratio: "ratio",
@@ -262,9 +266,10 @@
       const cell = new Map();
       for (const r of recs) {
         const k = `${r.species}|${r.star}`;
-        const c = cell.get(k) || { status: r.status, papers: new Set() };
+        const c = cell.get(k) || { status: r.status, papers: new Set(), maser: true };
         if (RANK[r.status] < RANK[c.status]) c.status = r.status;
         c.papers.add(r.bibcode);
+        c.maser = c.maser && emissionOf(r) === "maser";
         cell.set(k, c);
       }
       return cell;
@@ -284,8 +289,8 @@
         <tbody>${body}</tbody></table>`;
     };
     const reportedCell = (c, m, s, extra = "") => {
-      const tip = `<b>${esc(m.key)}</b> · ${esc(s.name)}<br>${STATUS_SHORT[c.status]} · ${c.papers.size} paper${c.papers.size > 1 ? "s" : ""}${extra}<br><span class='muted'>${[...c.papers].map((b) => esc(paperOf[b].label)).join("; ")}</span>`;
-      return { detected: c.status === "detected", html: `<td class="mx ${c.status}" data-tip="${esc(tip)}"><a href="#/star/${s.id}?species=${encodeURIComponent(m.key)}">${glyph(c.status)}<span class="n">${c.papers.size}</span></a></td>` };
+      const tip = `<b>${esc(m.key)}</b> · ${esc(s.name)}<br>${STATUS_SHORT[c.status]}${c.maser ? " (maser lines only)" : ""} · ${c.papers.size} paper${c.papers.size > 1 ? "s" : ""}${extra}<br><span class='muted'>${[...c.papers].map((b) => esc(paperOf[b].label)).join("; ")}</span>`;
+      return { detected: c.status === "detected", html: `<td class="mx ${c.status}${c.maser ? " maser" : ""}" data-tip="${esc(tip)}"><a href="#/star/${s.id}?species=${encodeURIComponent(m.key)}">${glyph(c.status)}<span class="n">${c.papers.size}</span>${c.maser ? `<span class="mz">m</span>` : ""}</a></td>` };
     };
     const starHead = (s, sub = esc(s.type), tip = "") => `<th class="star-col"${tip ? ` data-tip="${esc(tip)}"` : ""}>${starIcon(s, 30)}<a href="#/star/${s.id}">${esc(s.name)}</a><div class="muted small">${sub}</div></th>`;
 
@@ -348,7 +353,7 @@
       <p class="lede" id="cmp-lede" style="margin:10px 0 14px"></p>
       <div class="seg band-seg" role="group" aria-label="Spectral band" id="band-seg" hidden>${BANDS.map((b) => `<button data-band="${b.id}" title="${esc(b.long)}">${esc(b.label)}</button>`).join("")}</div>
       <div class="toolbar">
-        <div class="legend"><span>${glyph("detected")}Detected</span><span>${glyph("tentative")}Tentative</span><span>${glyph("not_detected")}Upper limit only</span><span class="norecord-key"><span class="dash">·</span>&nbsp;No record</span><span class="observed-key" hidden><span class="glyph observed"></span>Observed, not reported</span></div>
+        <div class="legend"><span>${glyph("detected")}Detected</span><span>${glyph("tentative")}Tentative</span><span>${glyph("not_detected")}Upper limit only</span><span class="norecord-key"><span class="dash">·</span>&nbsp;No record</span><span><span class="mz">m</span>&nbsp;Maser lines only</span><span class="observed-key" hidden><span class="glyph observed"></span>Observed, not reported</span></div>
       </div>
       <div class="card"><div class="table-wrap" id="matrix"></div></div>
       <p class="small muted" id="cmp-note" style="margin-top:10px"></p>`;
@@ -492,6 +497,7 @@
             <dl class="kv" style="margin-top:8px">
               <dt>As written</dt><dd>${esc(r.species_raw)}${r.variant ? ` (${esc(r.variant)})` : ""}</dd>
               <dt>Transitions</dt><dd>${esc((r.transitions || []).join("; ")) || "—"}</dd>
+              <dt>Lines</dt><dd>${EMISSION[emissionOf(r)]}</dd>
               <dt>Region</dt><dd>${esc(r.region) || "—"}</dd>
               <dt>First detection?</dt><dd>${r.first_detection_claim ? "Claimed by the paper" : "No claim"}</dd>
               <dt>Extracted by</dt><dd>${esc(r.model)}</dd>
@@ -503,7 +509,7 @@
         </td></tr>`;
       return `<tr class="rec" tabindex="0" aria-expanded="false">
         ${showSpecies ? `<td><a class="sp" href="#/molecule/${encodeURIComponent(r.species)}" onclick="event.stopPropagation()">${sp(r.species).html}</a>${r.variant ? ` <span class="muted small">${esc(r.variant)}</span>` : ""}</td>` : ""}
-        <td><span class="status-cell">${glyph(r.status)}${esc(STATUS_SHORT[r.status])}</span></td>
+        <td><span class="status-cell">${glyph(r.status)}${esc(STATUS_SHORT[r.status])}</span>${maserTag(r)}</td>
         <td class="num">${shown}</td>
         <td>${esc(r.facility) || "—"}</td>
         <td style="white-space:nowrap"><a href="#/papers" onclick="event.stopPropagation()">${esc(p.label)}</a></td>

@@ -1,10 +1,30 @@
 # Literature search and screening protocol
 
-Version 4, 2026-10-01. Any change to this document is dated and versioned
+Version 5, 2026-10-01. Any change to this document is dated and versioned
 here; each year's records name the protocol and query version they were made
 under.
 
 Changes:
+- **v5 (2026-10-01):** maser-only papers are in scope. Maser lines count as
+  molecular observations; they are recorded for the inventory (species,
+  transitions, facility, searches) with `emission: maser` and no quantities,
+  except the upper limit of a maser search that found nothing. Papers with
+  both maser and thermal lines keep both, in one record per species
+  (`thermal_and_maser`). The screening prompt is unchanged, so every year is
+  screened the same way: `EX-MASER` stays a screening code, and the gate now
+  routes it to full text like a pass, marked **maser** in the human check. An
+  exclusion verdict given under the old rule to a maser-coded paper is asked
+  again, as a passed paper; other verdicts stand. `EX-MASER` is no longer an
+  eligibility code at full text. Reason: the atlas compares inventories, and a
+  maser detection shows the molecule is in the envelope; excluding masers left
+  stars such as VX Sgr and VY CMa without SiO, H2O or OH records from those
+  papers. The earlier exclusion had no recorded reason. Expected volume
+  (ADS counts, 2026-10-01, 2006–2025, Q1 filters): stellar-class abstracts
+  that mention masers, 58 (46 already Q1 hits), about 3 a year; name searches
+  add more in phase 2 (VY CMa 20, VX Sgr 16, NML Cyg 6, S Per 4, Betelgeuse 3),
+  so about 60–120 maser papers in all, mostly VLBI monitoring of a few red
+  supergiants. Extractions made before v5 hold thermal lines only and have no
+  `emission` field; readers treat them as `thermal`.
 - **v4 (2026-10-01):** screening has two independent screeners: Claude
   Sonnet 5.5 (screener A, as before) and OpenAI gpt-6.1-sol through the Codex
   CLI (screener B). Each decides every hit on its own, from the same prompt,
@@ -85,9 +105,10 @@ limits) in the **circumstellar environment** of an **evolved massive star**.
   molecules and molecular ions; not atoms, ions, recombination lines or dust.
 - **Paper types:** refereed research articles.
 
-Out of scope for version 1:
-- **Maser-only papers.** Papers reporting maser lines together with thermal
-  molecular lines are included, and extraction takes the thermal part.
+- **Masers** (from v5): maser lines count as molecular observations, alone or
+  with thermal lines. They are recorded for the inventory, without quantities.
+
+Out of scope:
 - **Theory-only papers:** chemical or dynamical models, simulations or
   laboratory spectroscopy without new or reanalysed observations of the star.
 
@@ -193,7 +214,7 @@ Exclusion reason codes:
 |---|---|
 | `EX-NOMOL` | No molecular observations: continuum, atomic or ionised gas only |
 | `EX-PHOT` | Photospheric molecular bands only (spectral classification, T_eff); MOLspheres are included |
-| `EX-MASER` | Maser lines only |
+| `EX-MASER` | Maser lines only. From v5 a screening code only: routed to full text, not an exclusion |
 | `EX-THEORY` | Models, simulations or laboratory work without new or reanalysed observations of the star |
 | `EX-CITED` | Molecules only cited from other works, including reviews |
 | `EX-TARGET` | Not an evolved massive star (AGB, post-AGB, YSO, PN, low-mass star), or the star is only a comparison |

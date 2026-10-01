@@ -1,9 +1,11 @@
-"""The human check after screening (docs/protocol.md, v4): write it, read it, gate on it.
+"""The human check after screening (docs/protocol.md, v5): write it, read it, gate on it.
 
 Two independent screeners (SCREENERS) decide every hit; their lines share
 corpus/years/<Y>/screening.jsonl, told apart by `screener.id` (lines without an
 id are screener A, written under v3). A paper *passes* if either screener
-passes it (include or maybe); a *joint exclusion* is excluded by both.
+passes it (include or maybe, or `EX-MASER`: maser-only papers are in scope
+from v5, and the screening prompt keeps the code so every year is screened
+the same way); a *joint exclusion* is excluded by both.
 
 corpus/years/<Y>/human_check.md lists every paper that passed, with both
 decisions and the disagreements marked `split`, and a random sample of the
@@ -16,9 +18,11 @@ paper listed as passed to full text and keeps a paper listed as excluded out;
 changes how the paper is routed.
 
 The file is drawn once both screeners are complete. A check with no verdict
-and no note drawn before v4 is redrawn; one with verdicts is never rewritten,
-only appended to: papers that pass and are not listed yet, and a top-up of the
-joint-exclusion sample. Only the user fills verdicts.
+and no note yet is redrawn; one with verdicts is never rewritten, only
+appended to: papers that pass and are not listed yet, and a top-up of the
+joint-exclusion sample. An exclusion verdict given to a maser-coded paper
+under the old rule (v1-v4) is asked again, as a passed paper. Only the user
+fills verdicts.
 
 The gate passes when both screeners are complete, the check lists every
 passed paper and a full sample of joint exclusions, every row has a verdict,
@@ -62,8 +66,15 @@ def screening(ydir: Path, screener: str = "A") -> dict[str, dict]:
     return screenings(ydir)[screener]
 
 
+MASER = "EX-MASER"  # a screening code, routed to full text from v5
+
+
 def passes(line: dict) -> bool:
-    return line["decision"] in ("include", "maybe")
+    return line["decision"] in ("include", "maybe") or line.get("code") == MASER
+
+
+def maser_coded(scr: dict[str, dict], bibcode: str) -> bool:
+    return any(scr[s][bibcode].get("code") == MASER for s in SCREENERS if bibcode in scr.get(s, {}))
 
 
 def hit_list(ydir: Path) -> dict[str, dict]:
@@ -111,9 +122,12 @@ def write_check(ydir: Path) -> bool:
     year = int(ydir.name)
     passed, joint = split(scr, hits)
     existing = read_check(ydir)
-    fresh = not path.exists() or (V4_MARK not in path.read_text() and not any(v or n for v, n in existing.values()))
+    fresh = not path.exists() or not any(v or n for v, n in existing.values())
     if fresh:
         existing = {}
+    else:  # an exclusion verdict given under the maser rule of v1-v4 is asked again, as a passed paper
+        existing = {b: r for b, r in existing.items() if not (b in passed and maser_coded(scr, b)
+                                                              and check_rows(ydir)[b][2] == "exclusion")}
     n = sample_size(len(hits), len(joint))
     pool = [b for b in joint if b not in existing]
     have = sum(b in existing for b in joint)
@@ -126,7 +140,9 @@ def write_check(ydir: Path) -> bool:
     def screening_cell(b):
         d = {s: scr[s][b] for s in SCREENERS}
         disagree = len({passes(r) for r in d.values()}) > 1
-        return ("**split** " if disagree else "") + "; ".join(f"{s} {r['decision']} {r['code']}" for s, r in d.items())
+        maser = any(r["code"] == MASER for r in d.values())
+        return (("**split** " if disagree else "") + ("**maser** " if maser else "")
+                + "; ".join(f"{s} {r['decision']} {r['code']}" for s, r in d.items()))
 
     def rows(bibs, start):
         quote = lambda b: next((scr[s][b]["quote"] for s in SCREENERS if passes(scr[s][b])), scr["A"][b]["quote"])
@@ -134,24 +150,29 @@ def write_check(ydir: Path) -> bool:
                 for i, b in enumerate(bibs, start)]
 
     pass_note = ("`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener "
-                 "passed and the other excluded.")
+                 "passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.")
     excl_note = ("`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here "
                  "means the prompt or criteria are fixed and the year is re-screened.")
     if fresh:
         models = ", ".join(f"{s} = {next(iter(scr[s].values()))['screener'].get('model', '?')}" for s in SCREENERS)
-        path.write_text("\n".join([
+        text = "\n".join([
             f"# Human check of screening, {year}", "",
-            f"{V4_MARK} {models}, deciding independently (docs/protocol.md, v4).", "",
+            f"{V4_MARK} {models}, deciding independently (docs/protocol.md, v5).", "",
             "Fill **Verdict** with `agree` or `overturn` in every row, and add a note for every overturn.",
             "Nothing of this year is read in full text until every row has a verdict (docs/protocol.md).", "",
             f"## Passed by either screener ({len(passed)}): confirm each", "",
             pass_note, "", HEADER, RULE, *rows(passed, 1), "",
             f"## Excluded by both screeners: random sample of {n} of {len(joint)} (seed {year})", "",
-            excl_note, "", HEADER, RULE, *rows(sample, len(passed) + 1), ""]))
+            excl_note, "", HEADER, RULE, *rows(sample, len(passed) + 1), ""])
+        if path.exists() and path.read_text() == text:
+            return False
+        path.write_text(text)
         return True
-    start = len(existing) + 1
-    add = ["", f"## Added for the second screener (docs/protocol.md, v4)", "",
-           "Rows this check did not list before. The verdicts above are kept.", ""]
+    start = 1 + sum(1 for l in path.read_text().splitlines()
+                    if len(c := [x.strip() for x in l.strip().strip("|").split("|")]) == 7 and c[0].isdigit())
+    add = ["", "## Added after the check was filled (docs/protocol.md)", "",
+           "Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), "
+           "or a top-up of the exclusion sample. The verdicts above are kept.", ""]
     if new_passed:
         add += [f"### Passed by either screener, not listed above ({len(new_passed)})", "",
                 pass_note, "", HEADER, RULE, *rows(new_passed, start), ""]
@@ -164,7 +185,8 @@ def write_check(ydir: Path) -> bool:
 
 def check_rows(ydir: Path) -> dict[str, tuple[str, str, str]]:
     """{bibcode: (verdict, note, section)} for every row of human_check.md; section is
-    'pass' or 'exclusion', from the heading the row is listed under (v3 and v4 headings)."""
+    'pass' or 'exclusion', from the heading the row is listed under (v3 to v5 headings).
+    A paper listed twice (a maser exclusion asked again) reads its later row."""
     path = ydir / "human_check.md"
     out, section = {}, None
     if path.exists():

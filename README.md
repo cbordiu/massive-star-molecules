@@ -6,11 +6,11 @@ You can explore and compare the chemical inventory of each star, and every
 number traces back to a verbatim quote and a page in the refereed paper it came from.
 
 **Status (2026-10-01):** being rebuilt by a systematic literature search
-(`docs/protocol.md`, version 4). Publication years 2025 and 2024 were completed
-under protocol v3 (one screener): 12 included papers, 33 stars, 42 species,
-168 records. 2017–2023 are searched and screened by screener A. Screener B
-has not yet run on any year; every year's check waits for it (see
-Methodology). The hand-selected prototype (η Car, 15 papers,
+(`docs/protocol.md`, version 5). 2025 and 2024 are screened by both screeners
+and extracted: 12 included papers, 33 stars, 42 species, 168 records; their
+maser papers (in scope from v5) wait for the human check. 2023 is screened by
+both screeners, its check pending. 2017–2022 are screened by screener A only
+(see Methodology). The hand-selected prototype (η Car, 15 papers,
 2006–2026) is archived in `archive/prototype-2026-09-30/` as a recall test.
 
 ## Why
@@ -97,7 +97,9 @@ reasons are in `docs/status-review-2026-09-30.md`.
    molecular records, the searches and the cited stellar parameters, under
    the extraction contract (`pipeline/prompt.md`, `pipeline/schema.json`). A
    second call adds what the first answer left out. Extraction has one model;
-   a second extractor waits for the known-answer set.
+   a second extractor waits for the known-answer set. Maser lines (in scope
+   from protocol v5) are recorded for the inventory, flagged `maser`, with no
+   quantities.
 5. **Audit.** A deterministic script (`pipeline/verify.py`, no model) checks
    that every quote is in the paper on its stated page and that every number
    is in its quote. It checks that a quote exists, not that it was read
@@ -253,7 +255,7 @@ Only facts, short quotes and links (DOI, arXiv, ADS) are published.
 ## Roadmap
 
 - [ ] Known-answer set: 10–15 papers extracted by hand; measure what the extraction model gets right and what it misses before scaling.
-- [ ] Second, independent screener (gpt-6.1-sol, protocol v4): implement in `screen.py`, `gate.py` and `year_summary.py`, then re-screen 2017–2025.
+- [x] Second, independent screener (gpt-6.1-sol, protocol v4), run on 2023–2025; 2017–2022 still to run.
 - [ ] Second extraction model and a review queue for disagreements, once the known-answer set can score them.
 - [ ] Identifiers: SIMBAD for stars, CDMS species tags for molecules, frequencies matched against Splatalogue.
 - [ ] Scale to the queued stars (AG Car, HD 87643, HR 5171 A, IRC +10420, AFGL 2343, VY CMa, AFGL 2298), then the ULISSES sample.

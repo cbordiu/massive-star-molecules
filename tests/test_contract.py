@@ -25,6 +25,24 @@ class Schema(unittest.TestCase):
         ext["records"][0]["quantities"][0]["kind"] = "line_width"
         self.assertTrue(list(VALIDATOR.iter_errors(ext)))
 
+    def test_maser_records_and_emission_required(self):
+        ext = F.extraction()
+        ext["records"][2]["emission"] = "maser"
+        self.assertEqual([e.message for e in VALIDATOR.iter_errors(ext)], [])
+        del ext["records"][2]["emission"]
+        self.assertTrue(list(VALIDATOR.iter_errors(ext)))
+
+    def test_maser_is_no_longer_an_exclusion_code(self):
+        ext = F.extraction()
+        ext["eligibility"] |= {"decision": "exclude", "code": "EX-MASER"}
+        self.assertTrue(list(VALIDATOR.iter_errors(ext)))
+
+    def test_merge_combines_thermal_and_maser_lines(self):
+        maser = {**F.extraction()["records"][1], "emission": "maser", "transitions": ["v=1 J=1-0"], "quantities": []}
+        ext, log = extract.merge_additions(F.extraction(), {"records": [maser], "stellar_parameters": []})
+        self.assertEqual(ext["records"][1]["emission"], "thermal_and_maser")
+        self.assertIn("emission Star B CO -> thermal_and_maser", log)
+
     def test_stellar_parameters_need_no_quote(self):
         self.assertNotIn("evidence", SCHEMA["properties"]["stellar_parameters"]["items"]["properties"])
 

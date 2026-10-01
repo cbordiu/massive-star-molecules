@@ -302,6 +302,7 @@ def main() -> None:
                     "star": star, "bibcode": p["bibcode"], "year": p["year"],
                     "species": key, "species_raw": rec["species"], "variant": variant,
                     **{k: rec[k] for k in ("status", "transitions", "region", "facility", "quantities", "first_detection_claim", "evidence")},
+                    "emission": rec.get("emission", "thermal"),  # pre-v5 records: thermal lines only
                     "observations": [j for j in rec.get("observations", []) if 0 <= j < len(observations)],
                     "audit": rec.get("audit"), "model": prov["model"], "extractor": prov.get("extractor", ""),
                 })

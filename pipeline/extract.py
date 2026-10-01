@@ -155,6 +155,11 @@ def check_additions(result: dict, bibcode: str, validator, extraction: dict) -> 
     return add, None
 
 
+def emission(rec: dict) -> str:
+    """A record's line type; records made before protocol v5 have none and hold thermal lines only."""
+    return rec.get("emission", "thermal")
+
+
 def merge_additions(extraction: dict, add: dict) -> tuple[dict, list[str]]:
     """Merge the completeness pass into the first answer: add only, never change or drop."""
     ext = json.loads(json.dumps(extraction))
@@ -177,6 +182,9 @@ def merge_additions(extraction: dict, add: dict) -> tuple[dict, list[str]]:
                 old["transitions"].append(t)
                 log.append(f"transition {r['target']} {r['species']} {t}")
         old["observations"] = sorted(set(old["observations"]) | set(r["observations"]))
+        if emission(r) != emission(old):
+            old["emission"] = "thermal_and_maser"
+            log.append(f"emission {r['target']} {r['species']} -> thermal_and_maser")
     have_p = {(p["target"], p["param"], p["value"]) for p in ext["stellar_parameters"]}
     for p in add["stellar_parameters"]:
         if (p["target"], p["param"], p["value"]) not in have_p:

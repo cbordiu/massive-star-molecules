@@ -39,7 +39,10 @@ per species per target; headline values
 only (a summary value, or a min–max `range` with `evidence` / `evidence_max`),
 with explicit completeness rules; no per-line intensities except limits for
 non-detections; `observations` lists the searches (coverage, sensitivity, beam)
-and records point to them.
+and records point to them. Amended 2026-10-01 (protocol v5): maser-only papers
+are eligible, and each record says `emission` (thermal, maser, both; maser
+lines carry no quantities); records made earlier lack the field and are
+thermal.
 
 ## Extractions
 

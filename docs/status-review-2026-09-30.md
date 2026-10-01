@@ -183,6 +183,37 @@ against the human verdicts.
   Tests in `tests/test_gate.py`. Until B has screened a year, its gate is
   closed: 2024 and 2025 read "screening incomplete" until B runs on them.
 
+## Eighth decision: masers are in scope (2026-10-01)
+
+Protocol v5 (`docs/protocol.md`) and a contract change (`pipeline/prompt.md`,
+`pipeline/schema.json`). Maser-only papers were out of scope since protocol v1
+with no recorded reason. The atlas compares inventories, and a maser detection
+shows the molecule is in the circumstellar envelope, so excluding masers left
+gaps (VX Sgr, VY CMa: no SiO, H₂O or OH records from maser papers). An ADS
+count (2006–2025, Q1 filters) puts the cost at about 3 papers a year in phase
+1 (58 stellar-class abstracts mention masers, 46 of them already Q1 hits) and
+more in phase 2 (VY CMa 20, VX Sgr 16, NML Cyg 6, S Per 4, Betelgeuse 3): about
+60–120 papers in all, roughly $1 each to extract. Not a swamp, but
+concentrated on a few red supergiants.
+
+- **Contract.** Each record has `emission`: `thermal`, `maser` or
+  `thermal_and_maser`. Maser lines carry no quantities (their intensities give
+  no column densities or abundances), except the upper limit of a maser search
+  that found nothing. `EX-MASER` is removed from the eligibility codes. The
+  completeness pass merges a maser addition into a thermal record as
+  `thermal_and_maser`. Extractions made before this date have no `emission`;
+  `build_site.py` and `site/app.js` read them as `thermal`. Re-auditing copies
+  of the 13 existing extractions gave unchanged results; a sample extraction
+  with a maser record validates and audits clean.
+- **Screening.** The screening prompt is unchanged, so all years share one
+  prompt: `EX-MASER` stays a screening code and `gate.py` routes it to full
+  text, marked **maser** in the check. An exclusion verdict given to a
+  maser-coded paper under the old rule is asked again as a passed paper;
+  other verdicts keep their meaning. Seven papers in 2018–2025 carry the code.
+- **Site.** A maser record shows a `maser` tag (or `+ maser`) and a "Lines"
+  row; a matrix cell whose records are all maser-only shows an *m*. Maser
+  detections count as detections in every view.
+
 ## 1. Coverage: "curated" overstates what is there
 
 | Star | Papers screened | Extracted | Pending | No full text |

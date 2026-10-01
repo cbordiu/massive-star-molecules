@@ -35,11 +35,11 @@ def ev(quote: str, page: int = 1, location: str = "Sect. 1") -> dict:
 
 
 def extraction() -> dict:
-    """A valid per-paper extraction (protocol v3) of the synthetic paper."""
+    """A valid per-paper extraction (contract of protocol v5) of the synthetic paper."""
     q_det = "We detect CO and 13CO emission towards Star A and Star B with ALMA Band 6"
     q_obs = "covering 211.4-215.2 and 226.8-230.6 GHz with an rms of 1.2 mJy/beam."
     rec = lambda target, species, status="detected", quantities=(): {
-        "target": target, "species": species, "status": status, "transitions": ["J=2-1"], "region": "",
+        "target": target, "species": species, "status": status, "emission": "thermal", "transitions": ["J=2-1"], "region": "",
         "facility": "ALMA Band 6", "observations": [0], "quantities": list(quantities),
         "first_detection_claim": False, "evidence": ev(q_det)}
     n_range = {"kind": "column_density", "value": "2.1e17 - 3.4e17", "error": "", "limit": "range", "unit": "cm-2",

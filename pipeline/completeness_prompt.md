@@ -3,7 +3,7 @@ You are checking an extraction for the Atlas of Circumstellar Chemistry for COMP
 Your only task: find what the extraction LEFT OUT, and return just those additions. Do not repeat, correct or remove anything already extracted; a script merges your additions into it.
 
 Go through the paper systematically — every section, every table, every figure caption, the text inside figures (marked "text inside figures on this page"), and the appendices — and check each completeness rule of the instructions against the extraction:
-- every molecular species and isotopologue the paper detects, tentatively detects, or searched for and did not detect (including vibrationally excited states, which belong to the record of their species, and species named only in figure labels or appendix lists — for these, quote the label lines as the instructions describe), for each target;
+- every molecular species and isotopologue the paper detects, tentatively detects, or searched for and did not detect (including vibrationally excited states, which belong to the record of their species, maser lines, recorded with `emission` as the instructions describe, and species named only in figure labels or appendix lists — for these, quote the label lines as the instructions describe), for each target;
 - every quantity kind the paper reports for each species: column densities, abundances (including abundances adopted as model inputs), temperatures (including a temperature column of a table, or a temperature adopted for a fit, applied to every species fitted with it), molecular masses, isotopic and abundance ratios;
 - every stellar parameter the paper states for each target.
 

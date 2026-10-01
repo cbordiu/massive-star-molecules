@@ -137,6 +137,43 @@ class TwoScreeners(unittest.TestCase):
         self.assertIsNone(gate.kappa([False, False], [False, False]))
 
 
+class Masers(unittest.TestCase):
+    """Protocol v5: maser-only papers are in scope; the screening code EX-MASER is routed to full text."""
+
+    def setUp(self):
+        self.d = decisions()
+        self.maser = sorted(b for b, v in self.d.items() if v == "exclude")[0]
+        self.ydir = F.write_year(F.tempdir(), YEAR, self.d)
+        lines = [json.loads(l) for l in (self.ydir / "screening.jsonl").read_text().splitlines()]
+        for l in lines:
+            if l["bibcode"] == self.maser:
+                l["code"] = "EX-MASER"
+        (self.ydir / "screening.jsonl").write_text("".join(json.dumps(l) + "\n" for l in lines))
+
+    def test_maser_paper_is_listed_as_passed_and_marked(self):
+        self.assertTrue(gate.write_check(self.ydir))
+        rows = gate.check_rows(self.ydir)
+        self.assertEqual(rows[self.maser][2], "pass")
+        row = next(l for l in (self.ydir / "human_check.md").read_text().splitlines() if self.maser in l)
+        self.assertIn("**maser**", row)
+        F.fill_check(self.ydir, {})
+        self.assertIn(self.maser, gate.status(self.ydir)["to_fulltext"])
+
+    def test_filled_check_gets_the_maser_paper_appended(self):
+        plain = F.write_year(F.tempdir(), YEAR, self.d)
+        gate.write_check(plain)
+        F.fill_check(plain, {})
+        (plain / "screening.jsonl").write_text((self.ydir / "screening.jsonl").read_text())
+        self.assertTrue(gate.write_check(plain))
+        self.assertIn("Added after the check was filled", (plain / "human_check.md").read_text())
+        self.assertEqual(gate.check_rows(plain)[self.maser][2], "pass")
+        self.assertFalse(gate.status(plain)["passed"])
+
+    def test_unfilled_check_is_redrawn_only_when_it_changes(self):
+        self.assertTrue(gate.write_check(self.ydir))
+        self.assertFalse(gate.write_check(self.ydir))
+
+
 class Retroactive(unittest.TestCase):
     """Years checked under v3 (screener A alone) get B afterwards."""
 
