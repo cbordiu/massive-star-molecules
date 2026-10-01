@@ -408,47 +408,113 @@
     }).join("")}</div>`;
   }
 
-  // Detection history: one row per species, one mark per paper, x = year.
-  function timelineSVG(agg) {
-    const rows = agg.filter((a) => a.status !== "not_detected").sort((a, b) => a.first - b.first || a.key.localeCompare(b.key));
-    const all = agg.flatMap((a) => a.records);
-    if (!rows.length) return `<div class="empty">No detections yet.</div>`;
-    if (new Set(agg.flatMap((a) => a.records.map((r) => r.year))).size < 2)
-      return `<div class="empty">All records come from ${agg[0].records[0].year}. The history becomes useful once more than one epoch is curated.</div>`;
-    const years = all.map((r) => r.year);
-    const y0 = Math.min(...years) - 1, y1 = Math.max(...years) + 1;
-    const W = 1040, L = 92, R = 16, T = 10, rowH = 26, H = T + rows.length * rowH + 30;
-    const x = (y) => L + ((y - y0) / (y1 - y0)) * (W - L - R);
-    const ticks = [];
-    for (let y = Math.ceil(y0 / 2) * 2; y <= y1; y += 2) ticks.push(y);
-    let marks = "";
-    rows.forEach((row, i) => {
-      const cy = T + i * rowH + rowH / 2;
-      const byPaper = new Map();
-      for (const r of row.records) {
-        const cur = byPaper.get(r.bibcode);
-        if (!cur || RANK[r.status] < RANK[cur.status]) byPaper.set(r.bibcode, r);
+  // Detection history of one star: inventory growth (one bar per paper) and a species x paper matrix.
+  // Inventories only: counts of species reported, never quantities compared across papers.
+  function historyPapers(agg) {
+    const bibs = [...new Set(agg.flatMap((a) => a.records.map((r) => r.bibcode)))];
+    return bibs.map((b) => paperOf[b]).sort((a, b) => a.year - b.year || a.label.localeCompare(b.label));
+  }
+
+  // best status of each species in each paper: Map(species -> Map(bibcode -> record))
+  function bestByPaper(agg) {
+    const out = new Map();
+    for (const a of agg) {
+      const m = new Map();
+      for (const r of a.records) {
+        const cur = m.get(r.bibcode);
+        if (!cur || RANK[r.status] < RANK[cur.status]) m.set(r.bibcode, r);
       }
-      const perYear = {};
-      marks += `<rect class="row-band" x="0" y="${cy - rowH / 2}" width="${W}" height="${rowH}" rx="4"/>`;
-      const label = sp(row.key).html
-        .replace(/<i>(.*?)<\/i>/g, '<tspan font-style="italic">$1</tspan>')
-        .replace(/<sup>(.*?)<\/sup>/g, '<tspan baseline-shift="super" font-size="9">$1</tspan>')
-        .replace(/<sub>(.*?)<\/sub>/g, '<tspan baseline-shift="sub" font-size="9">$1</tspan>');
-      marks += `<text class="row-label" x="${L - 14}" y="${cy + 4}" text-anchor="end">${label}</text>`;
-      for (const r of byPaper.values()) {
-        const k = perYear[r.year] = (perYear[r.year] || 0) + 1;
-        const cx = x(r.year) + (k - 1) * 11;
-        const p = paperOf[r.bibcode];
-        const tip = `<b>${esc(r.species)}</b> · ${esc(STATUS_SHORT[r.status])}<br>${esc(p.label)}<br><span class="muted">${esc(r.facility || "")}</span>`;
-        const shape = r.status === "not_detected"
-          ? `<path class="mark not_detected" d="M${cx - 4},${cy - 4}L${cx + 4},${cy + 4}M${cx + 4},${cy - 4}L${cx - 4},${cy + 4}"/>`
-          : `<circle class="mark ${r.status}" cx="${cx}" cy="${cy}" r="${r.status === "tentative" ? 4.5 : 5.5}"/>`;
-        marks += `<g data-tip="${esc(tip)}" data-species="${esc(row.key)}">${shape}<circle class="hit" cx="${cx}" cy="${cy}" r="11"/></g>`;
-      }
+      out.set(a.key, m);
+    }
+    return out;
+  }
+
+  function growthSVG(agg, papers) {
+    const best = bestByPaper(agg);
+    const known = new Set();
+    const steps = papers.map((p) => {
+      const det = [...best].filter(([, m]) => m.get(p.bibcode)?.status === "detected").map(([k]) => k);
+      const tent = [...best].filter(([k, m]) => m.get(p.bibcode)?.status === "tentative" && !known.has(k)).map(([k]) => k);
+      const before = known.size;
+      const added = det.filter((k) => !known.has(k));
+      added.forEach((k) => known.add(k));
+      return { p, before, added, tent, n: det.length };
     });
-    const grid = ticks.map((t) => `<line class="gridline" x1="${x(t)}" x2="${x(t)}" y1="${T}" y2="${H - 24}"/><text class="axis-label" x="${x(t)}" y="${H - 6}" text-anchor="middle">${t}</text>`).join("");
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Year of each paper reporting each species">${grid}${marks}</svg>`;
+    const total = known.size || 1;
+    const W = 1040, L = 210, BAR = 360, T = 6, rowH = 34, H = T + steps.length * rowH + 26;
+    const x = (n) => L + (n / total) * BAR;
+    const svgText = (html) => html.replace(/<sup>(.*?)<\/sup>/g, '<tspan baseline-shift="super" font-size="9">$1</tspan>')
+      .replace(/<sub>(.*?)<\/sub>/g, '<tspan baseline-shift="sub" font-size="9">$1</tspan>').replace(/<i>(.*?)<\/i>/g, "$1");
+    const names = (keys, max = 9) => keys.slice(0, max).map((k) => svgText(sp(k).html)).join(", ") + (keys.length > max ? `, +${keys.length - max} more` : "");
+    let body = "";
+    steps.forEach((s, i) => {
+      const cy = T + i * rowH + rowH / 2;
+      const tip = `<b>${esc(s.p.label)}</b><br>${plural(s.n, "species")} detected · ${s.added.length} first reported toward this star${s.tent.length ? `<br>tentative only: ${s.tent.map(esc).join(", ")}` : ""}`;
+      body += `<g data-tip="${esc(tip)}">
+        <rect class="row-band" x="0" y="${cy - rowH / 2}" width="${W}" height="${rowH}" rx="4"/>
+        <text class="row-label" x="${L - 14}" y="${cy + 4}" text-anchor="end">${esc(s.p.label)}</text>
+        ${s.before ? `<rect class="g-known" x="${L}" y="${cy - 8}" width="${x(s.before) - L}" height="16" rx="3"/>` : ""}
+        ${s.added.length ? `<rect class="g-new" x="${x(s.before)}" y="${cy - 8}" width="${x(s.before + s.added.length) - x(s.before)}" height="16" rx="3"/>` : ""}
+        <text class="g-total" x="${x(s.before + s.added.length) + 8}" y="${cy + 4}">${s.before + s.added.length}</text>
+        <text class="g-added" x="${L + BAR + 44}" y="${cy + 4}">${s.added.length ? `+${s.added.length}: ${names(s.added)}` : "no new species"}</text>
+      </g>`;
+    });
+    const axis = `<line class="gridline" x1="${L}" x2="${L}" y1="${T}" y2="${H - 22}"/>`;
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Species detected toward this star, cumulative, paper by paper">${axis}${body}</svg>`;
+  }
+
+  function historyMatrix(agg, papers) {
+    const best = bestByPaper(agg);
+    const keys = new Set(agg.map((a) => a.key));
+    const isoOf = new Map();
+    for (const k of keys) {
+      const m = sp(k);
+      if (m.isotopologue && keys.has(m.parent)) isoOf.set(m.parent, [...(isoOf.get(m.parent) || []), k]);
+    }
+    const tops = [...keys].filter((k) => !(sp(k).isotopologue && keys.has(sp(k).parent)));
+    const cell = (k, p, iso) => {
+      const r = best.get(k).get(p.bibcode);
+      if (!r) {
+        // a parent row with its isotopologues folded: name the isotopologues this paper reports
+        const only = iso ? [] : (isoOf.get(k) || []).filter((i) => best.get(i).has(p.bibcode));
+        return only.length
+          ? `<td class="mx iso-only" data-tip="${esc(`Only isotopologues in ${p.label}: ${only.join(", ")}`)}">${only.map((i) => `${glyph(best.get(i).get(p.bibcode).status)}<span class="small">${sp(i).html}</span>`).join(" ")}</td>`
+          : `<td class="mx none"><span class="dash">·</span></td>`;
+      }
+      const maser = emissionOf(r) === "maser";
+      const tip = `<b>${esc(sp(k).key)}</b> · ${esc(STATUS_SHORT[r.status])}${maser ? " (maser lines only)" : ""}<br>${esc(p.label)}<br><span class='muted'>${esc(r.facility || "")}</span>`;
+      return `<td class="mx ${r.status}" data-tip="${esc(tip)}">${glyph(r.status)}${maser ? `<span class="mz">m</span>` : ""}</td>`;
+    };
+    const row = (k, iso) => `<tr${iso ? ` class="iso-row" data-iso-of="${esc(sp(k).parent)}" hidden` : ""}>
+      <th scope="row" data-species="${esc(k)}" class="${iso ? "iso" : ""}">${sp(k).html}${!iso && isoOf.get(k) ? ` <button class="iso-toggle" data-parent="${esc(k)}" aria-expanded="false">+${isoOf.get(k).length}</button>` : ""}</th>
+      ${papers.map((p) => cell(k, p, iso)).join("")}</tr>`;
+    const body = FAMILIES.map((f) => {
+      const fam = tops.filter((k) => sp(k).family === f).sort((a, b) => sp(a).parent.localeCompare(sp(b).parent) || a.localeCompare(b));
+      if (!fam.length) return "";
+      return `<tr class="fam-head"><th colspan="${papers.length + 1}"><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}</th></tr>`
+        + fam.map((k) => row(k, false) + (isoOf.get(k) || []).sort().map((i) => row(i, true)).join("")).join("");
+    }).join("");
+    return `<div class="table-wrap"><table class="matrix history">
+      <thead><tr><th></th>${papers.map((p) => `<th><a href="#/papers">${esc(p.label)}</a></th>`).join("")}</tr></thead>
+      <tbody>${body}</tbody></table></div>`;
+  }
+
+  function historyHTML(agg) {
+    const papers = historyPapers(agg);
+    if (!papers.length) return `<div class="card pad"><div class="empty">No records yet.</div></div>`;
+    if (papers.length < 2)
+      return `<div class="card pad"><div class="empty">All records come from one paper (${esc(papers[0].label)}). The history becomes useful once more papers are curated.</div></div>`;
+    return `<div class="card pad">
+        <h3 style="margin:0 0 4px">Inventory growth</h3>
+        <p class="small muted" style="margin:0 0 10px">Species detected toward this star after each paper, in order of publication: <span class="g-key known"></span> known before the paper, <span class="g-key new"></span> first reported in it.</p>
+        <div class="chart" id="growth">${growthSVG(agg, papers)}</div>
+      </div>
+      <div class="card" style="margin-top:14px">
+        <div class="pad" style="padding-bottom:0"><h3 style="margin:0 0 4px">Species by paper</h3>
+        <p class="small muted" style="margin:0 0 10px">One column per paper, oldest first. Click a species for its records; <b>+N</b> shows its isotopologues. A dot means no record in that paper, not a non-detection.</p></div>
+        <div id="timeline">${historyMatrix(agg, papers)}</div>
+        <div class="legend pad" style="padding-top:8px"><span>${glyph("detected")}Detected</span><span>${glyph("tentative")}Tentative</span><span>${glyph("not_detected")}Upper limit / not detected</span><span><span class="dash">·</span>&nbsp;No record in the paper</span><span><span class="mz">m</span>&nbsp;Maser lines only</span></div>
+      </div>`;
   }
 
   function recordsTable(recs, { showSpecies = true } = {}) {
@@ -927,9 +993,7 @@
 
       <section>
         <h2>Detection history</h2>
-        <div class="card pad"><div class="chart" id="timeline">${timelineSVG(agg)}</div>
-          <div class="legend" style="margin-top:8px"><span>● Detected</span><span>○ Tentative</span><span>✕ Upper limit in the same paper</span><span class="muted">One mark per paper</span></div>
-        </div>
+        ${historyHTML(agg)}
       </section>
 
       <section>
@@ -965,7 +1029,15 @@
     const scrollToRecords = () => document.getElementById("records").scrollIntoView({ behavior: "smooth", block: "start" });
     const selectSpecies = (k) => { state.species = state.species === k ? null : k; renderRecords(); };
     app.querySelectorAll(".chip-like").forEach((c) => c.addEventListener("click", () => { selectSpecies(c.dataset.species); scrollToRecords(); }));
-    app.querySelectorAll("#timeline [data-species]").forEach((g) => g.addEventListener("click", () => { state.species = null; selectSpecies(g.dataset.species); }));
+    app.querySelectorAll("#timeline th[data-species]").forEach((g) => g.addEventListener("click", (ev) => {
+      if (ev.target.closest(".iso-toggle")) return;
+      state.species = null; selectSpecies(g.dataset.species); scrollToRecords();
+    }));
+    app.querySelectorAll("#timeline .iso-toggle").forEach((b) => b.addEventListener("click", () => {
+      const open = b.getAttribute("aria-expanded") !== "true";
+      b.setAttribute("aria-expanded", String(open));
+      app.querySelectorAll(`#timeline tr[data-iso-of="${CSS.escape(b.dataset.parent)}"]`).forEach((r) => { r.hidden = !open; });
+    }));
     app.querySelectorAll("#status-seg button").forEach((b) => b.addEventListener("click", () => {
       state.status = b.dataset.status;
       app.querySelectorAll("#status-seg button").forEach((x) => x.classList.toggle("on", x === b));
