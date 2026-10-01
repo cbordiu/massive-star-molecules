@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-10-01T13:40:24+00:00",
+ "generated": "2026-10-01T14:54:18+00:00",
  "corpus_query": "Query version 2 (docs/protocol.md, version 2 (2026-09-30)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\")",
  "stars": [
   {
@@ -18,7 +18,7 @@ window.ATLAS = {
    "resolved_by": "6 Cas",
    "name": "6 Cas",
    "otype": "**",
-   "type": "Evolved massive star",
+   "type": "Yellow hypergiant",
    "ra": "23 48 50.17",
    "dec": "+62 12 52.2",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20%20%206%20Cas",
@@ -128,7 +128,14 @@ window.ATLAS = {
      },
      "bibcode": "2023Galax..11...76K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "6 Cas",
+    "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "A"
   },
   {
    "id": "ah-sco",
@@ -707,7 +714,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...683A..19G"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "red supergiant",
+    "bibcode": "2022A&A...660A..94G"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
   },
   {
    "id": "alf-ori",
@@ -1053,7 +1067,13 @@ window.ATLAS = {
      },
      "bibcode": "2024MNRAS.527L..88D"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "ba-1-558",
@@ -1147,7 +1167,14 @@ window.ATLAS = {
      },
      "bibcode": "2025MNRAS.541.4049K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "J004320.97+414039.6",
+    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+   },
+   "simbad_type": "B[e] supergiant",
+   "sp_class": null
   },
   {
    "id": "ba-1-621",
@@ -1165,7 +1192,7 @@ window.ATLAS = {
    "resolved_by": "LGGS J004415.00+420156.2",
    "name": "BA 1-621",
    "otype": "s*b",
-   "type": "Blue supergiant",
+   "type": "B[e] supergiant",
    "ra": "00 44 14.98",
    "dec": "+42 01 56.1",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=BA%201-621",
@@ -1217,7 +1244,14 @@ window.ATLAS = {
      },
      "bibcode": "2025MNRAS.541.4049K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "B[e]SG",
+    "bibcode": "2025MNRAS.541.4049K"
+   },
+   "simbad_type": "Blue supergiant",
+   "sp_class": null
   },
   {
    "id": "ck-car",
@@ -1368,7 +1402,13 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...683A..19G"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
   },
   {
    "id": "eta-car",
@@ -1386,7 +1426,7 @@ window.ATLAS = {
    "resolved_by": "η Car",
    "name": "eta Car",
    "otype": "s*b",
-   "type": "Blue supergiant",
+   "type": "LBV",
    "ra": "10 45 03.54",
    "dec": "-59 41 03.9",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20eta%20Car",
@@ -1623,7 +1663,14 @@ window.ATLAS = {
      },
      "bibcode": "2022ApJ...939L..30B"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "luminous blue variable (LBV)",
+    "bibcode": "2022ApJ...939L..30B"
+   },
+   "simbad_type": "Blue supergiant",
+   "sp_class": null
   },
   {
    "id": "f01",
@@ -1638,7 +1685,7 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F01",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F01",
    "params": [
@@ -1874,7 +1921,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...681A..17D"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F01",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "M"
   },
   {
    "id": "f02",
@@ -1889,7 +1943,7 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F02",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F02",
    "params": [
@@ -2107,7 +2161,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...681A..17D"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F02",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "M"
   },
   {
    "id": "f03",
@@ -2122,7 +2183,7 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F03",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F03",
    "params": [
@@ -2358,7 +2419,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...681A..17D"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F03",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "M"
   },
   {
    "id": "f04",
@@ -2373,7 +2441,7 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F04",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F04",
    "params": [
@@ -2573,7 +2641,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...681A..17D"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F04",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "M"
   },
   {
    "id": "f05",
@@ -2588,10 +2663,17 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F05",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F05",
-   "params": []
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F05",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "f06",
@@ -2606,10 +2688,17 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F06",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F06",
-   "params": []
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F06",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "f07",
@@ -2624,10 +2713,17 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F07",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F07",
-   "params": []
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F07",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "f08",
@@ -2642,10 +2738,17 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F08",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F08",
-   "params": []
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F08",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "f09",
@@ -2660,10 +2763,17 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F09",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F09",
-   "params": []
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F09",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "f10",
@@ -2678,10 +2788,17 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F10",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F10",
-   "params": []
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F10",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "f11",
@@ -2696,10 +2813,17 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F11",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F11",
-   "params": []
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F11",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "f12",
@@ -2714,10 +2838,17 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F12",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F12",
-   "params": []
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F12",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "f13",
@@ -2732,7 +2863,7 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F13",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F13",
    "params": [
@@ -2932,7 +3063,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...681A..17D"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F13",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "M"
   },
   {
    "id": "f14",
@@ -2947,10 +3085,17 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F14",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "aliases": [],
    "ascii": "F14",
-   "params": []
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F14",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "f15",
@@ -2965,7 +3110,7 @@ window.ATLAS = {
    "distance_kpc": null,
    "resolved": false,
    "name": "F15",
-   "type": "Evolved massive star",
+   "type": "Post-red supergiant",
    "aliases": [],
    "ascii": "F15",
    "params": [
@@ -3005,7 +3150,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...681A..17D"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F15",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "fmr2006-15",
@@ -3023,7 +3175,7 @@ window.ATLAS = {
    "resolved_by": "[FMR2006] 15",
    "name": "[FMR2006] 15",
    "otype": "s?y",
-   "type": "Evolved massive star",
+   "type": "Yellow hypergiant",
    "ra": "18 37 57.79",
    "dec": "-06 52 32.0",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2015",
@@ -3197,7 +3349,14 @@ window.ATLAS = {
      },
      "bibcode": "2023Galax..11...76K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "[FMR2006] 15",
+    "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "G"
   },
   {
    "id": "hd-144812",
@@ -3323,7 +3482,13 @@ window.ATLAS = {
      },
      "bibcode": "2025MNRAS.540L..28K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*y"
+   },
+   "simbad_type": "Yellow hypergiant",
+   "sp_class": "F"
   },
   {
    "id": "hd-179821",
@@ -3341,7 +3506,7 @@ window.ATLAS = {
    "resolved_by": "HD 179821",
    "name": "HD 179821",
    "otype": "pA*",
-   "type": "Evolved massive star",
+   "type": "Yellow hypergiant",
    "ra": "19 13 58.60",
    "dec": "+00 07 31.9",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20179821",
@@ -3565,7 +3730,14 @@ window.ATLAS = {
      },
      "bibcode": "2023Galax..11...76K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "HD 179821",
+    "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "F"
   },
   {
    "id": "hd-269953",
@@ -3641,7 +3813,14 @@ window.ATLAS = {
      },
      "bibcode": "2022BAAA...63...65K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "yellow hypergiant candidate",
+    "bibcode": "2022BAAA...63...65K"
+   },
+   "simbad_type": "Yellow hypergiant",
+   "sp_class": null
   },
   {
    "id": "hd-38489",
@@ -3808,7 +3987,13 @@ window.ATLAS = {
      },
      "bibcode": "2023Galax..11...76K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*b"
+   },
+   "simbad_type": "Blue supergiant",
+   "sp_class": null
   },
   {
    "id": "hd-95687",
@@ -3958,7 +4143,13 @@ window.ATLAS = {
      },
      "bibcode": "2023A&A...669A..76G"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
   },
   {
    "id": "iras-18576+0341",
@@ -3976,7 +4167,7 @@ window.ATLAS = {
    "resolved_by": "AFGL 2298",
    "name": "IRAS 18576+0341",
    "otype": "s*b",
-   "type": "Blue supergiant",
+   "type": "LBV",
    "ra": "19 00 10.89",
    "dec": "+03 45 47.1",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2018576%2B0341",
@@ -4303,7 +4494,14 @@ window.ATLAS = {
      },
      "bibcode": "2023A&A...678A..55R"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "LBV (blue supergiant)",
+    "bibcode": "2023A&A...678A..55R"
+   },
+   "simbad_type": "Blue supergiant",
+   "sp_class": null
   },
   {
    "id": "irc-+10420",
@@ -4321,7 +4519,7 @@ window.ATLAS = {
    "resolved_by": "IRC +10420",
    "name": "IRC +10420",
    "otype": "pA*",
-   "type": "Evolved massive star",
+   "type": "Yellow hypergiant",
    "ra": "19 26 48.09",
    "dec": "+11 21 16.7",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRC%20%2B10420",
@@ -4433,7 +4631,14 @@ window.ATLAS = {
      },
      "bibcode": "2022MNRAS.510..383A"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "YHG",
+    "bibcode": "2022MNRAS.510..383A"
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "kw-sgr",
@@ -4977,7 +5182,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...683A..19G"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "red supergiant",
+    "bibcode": "2022A&A...660A..94G"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "lggs-j004229-87+410551-8",
@@ -4995,7 +5207,7 @@ window.ATLAS = {
    "resolved_by": "LGGS J004229.87+410551.8",
    "name": "LGGS J004229.87+410551.8",
    "otype": "s*b",
-   "type": "Blue supergiant",
+   "type": "LBV candidate",
    "ra": "00 42 29.86",
    "dec": "+41 05 51.7",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LGGS%20J004229.87%2B410551.8",
@@ -5042,7 +5254,14 @@ window.ATLAS = {
      },
      "bibcode": "2025MNRAS.541.4049K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "LBV in S Dor cycle?",
+    "bibcode": "2025MNRAS.541.4049K"
+   },
+   "simbad_type": "Blue supergiant",
+   "sp_class": null
   },
   {
    "id": "lha-120-s-12",
@@ -5193,7 +5412,13 @@ window.ATLAS = {
      },
      "bibcode": "2023Galax..11...76K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*b"
+   },
+   "simbad_type": "Blue supergiant",
+   "sp_class": null
   },
   {
    "id": "mu-cep",
@@ -5412,7 +5637,13 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...681A..17D"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "nml-cyg",
@@ -6083,7 +6314,14 @@ window.ATLAS = {
      },
      "bibcode": "2025A&A...698A.179D"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "red supergiant",
+    "bibcode": "2025A&A...698A.179D"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "rho-cas",
@@ -6101,7 +6339,7 @@ window.ATLAS = {
    "resolved_by": "ρ Cas",
    "name": "rho Cas",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "Yellow hypergiant",
    "ra": "23 54 23.03",
    "dec": "+57 29 57.7",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20rho%20Cas",
@@ -6498,7 +6736,14 @@ window.ATLAS = {
      },
      "bibcode": "2024ApJ...974..113A"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "F8-G2 Ia0",
+    "bibcode": "2024ApJ...974..113A"
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "F"
   },
   {
    "id": "stephenson-2-dfk-52",
@@ -6890,7 +7135,13 @@ window.ATLAS = {
      },
      "bibcode": "2025A&A...700L..11S"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "v460-car",
@@ -6908,7 +7159,7 @@ window.ATLAS = {
    "resolved_by": "V460 Car",
    "name": "V460 Car",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "07 59 37.54",
    "dec": "-60 35 13.4",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V460%20Car",
@@ -7041,7 +7292,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...683A..19G"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "V460 Car",
+    "reason": "2024A&A...683A..19G: 'interferometric data of the RSGs AH Sco, KW Sgr, V602 Car, CK Car, and V460 Car'; SIMBAD lists a long-period variable."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "v509-cas",
@@ -7059,7 +7317,7 @@ window.ATLAS = {
    "resolved_by": "V509 Cas",
    "name": "V509 Cas",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "Yellow hypergiant",
    "ra": "23 00 05.10",
    "dec": "+56 56 43.3",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V509%20Cas",
@@ -7189,7 +7447,14 @@ window.ATLAS = {
      },
      "bibcode": "2023Galax..11...76K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "V509 Cas",
+    "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "v602-car",
@@ -7450,7 +7715,13 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...683A..19G"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
   },
   {
    "id": "v838-mon",
@@ -7468,7 +7739,7 @@ window.ATLAS = {
    "resolved_by": "V838 Mon",
    "name": "V838 Mon",
    "otype": "CV*",
-   "type": "Evolved massive star",
+   "type": "Luminous red nova remnant",
    "ra": "07 04 04.82",
    "dec": "-03 50 50.6",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V838%20Mon",
@@ -7756,7 +8027,14 @@ window.ATLAS = {
      },
      "bibcode": "2023A&A...670A..13L"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "V838 Mon",
+    "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant."
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "vx-sgr",
@@ -8421,7 +8699,14 @@ window.ATLAS = {
      },
      "bibcode": "2024A&A...681A..50W"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "red supergiant",
+    "bibcode": "2022A&A...660A..94G"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "vy-cma",
@@ -9272,7 +9557,14 @@ window.ATLAS = {
      },
      "bibcode": "2024ApJ...971L..43R"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "RSG",
+    "bibcode": "2023A&A...669A..56Q"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "wb92a-895",
@@ -9418,7 +9710,14 @@ window.ATLAS = {
      },
      "bibcode": "2025MNRAS.541.4049K"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "J004621.08+421308.2",
+    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+   },
+   "simbad_type": "B[e] supergiant",
+   "sp_class": "A"
   },
   {
    "id": "wray-16-232",
@@ -9646,7 +9945,14 @@ window.ATLAS = {
      },
      "bibcode": "2025MNRAS.543.3214A"
     }
-   ]
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "WRAY 16-232",
+    "reason": "2025MNRAS.543.3214A: 'candidate luminous blue variable WRAY 16-232' (title); SIMBAD lists a Be star."
+   },
+   "simbad_type": "LBV candidate",
+   "sp_class": null
   }
  ],
  "species": {

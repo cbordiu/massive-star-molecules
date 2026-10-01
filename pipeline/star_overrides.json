@@ -1,8 +1,80 @@
 {
   "_doc": "Hand fixes for pipeline/promote.py, keyed by the target name as written in a paper. simbad_query: the string that resolves the name in SIMBAD. type: the class to show, when the paper is more specific than SIMBAD's object type. Every entry gives its reason.",
+  "6 Cas": {
+    "type": "Yellow hypergiant",
+    "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+  },
+  "[FMR2006] 15": {
+    "type": "Yellow hypergiant",
+    "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+  },
   "DFK 52": {
     "simbad_query": "Cl* Stephenson 2 DFK 52",
     "reason": "SIMBAD needs the cluster prefix; 2025A&A...700L..11S calls it Stephenson 2 DFK 52."
+  },
+  "F01": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F02": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F03": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F04": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F05": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F06": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F07": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F08": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F09": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F10": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F11": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F12": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F13": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F14": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "F15": {
+    "type": "Post-red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+  },
+  "HD 179821": {
+    "type": "Yellow hypergiant",
+    "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
   },
   "J004320.97+414039.6": {
     "type": "B[e] supergiant",
@@ -12,12 +84,24 @@
     "type": "B[e] supergiant",
     "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
   },
-  "WRAY 16-232": {
-    "type": "LBV candidate",
-    "reason": "2025MNRAS.543.3214A: 'candidate luminous blue variable WRAY 16-232' (title); SIMBAD lists a Be star."
+  "V460 Car": {
+    "type": "Red supergiant",
+    "reason": "2024A&A...683A..19G: 'interferometric data of the RSGs AH Sco, KW Sgr, V602 Car, CK Car, and V460 Car'; SIMBAD lists a long-period variable."
+  },
+  "V509 Cas": {
+    "type": "Yellow hypergiant",
+    "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+  },
+  "V838 Mon": {
+    "type": "Luminous red nova remnant",
+    "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant."
   },
   "VYCMa": {
     "simbad_query": "VY CMa",
     "reason": "2023A&A...669A..56Q writes the name without a space (VYCMa), which SIMBAD does not resolve."
+  },
+  "WRAY 16-232": {
+    "type": "LBV candidate",
+    "reason": "2025MNRAS.543.3214A: 'candidate luminous blue variable WRAY 16-232' (title); SIMBAD lists a Be star."
   }
 }
