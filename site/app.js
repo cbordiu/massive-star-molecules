@@ -266,117 +266,192 @@
   ];
   const inBand = (o, band) => (o.ghz || []).some(([a, b]) => b >= band.lo && a <= band.hi);
 
+  // Compare: chosen stars (or groups of stars by class) side by side, for a chosen set of molecules.
+  // Inventories only: what is reported toward each star; within a band, what was searched there.
   function viewCompare() {
-    const stars = A.stars.filter((s) => s.status === "curated");
-    const state = { iso: true, view: route.params?.get("view") === "band" ? "band" : "raw", band: route.params?.get("band") || "b6" };
-    const species = () => Object.values(A.species).filter((m) => state.iso || !m.isotopologue);
-    const cellsOf = (recs) => {
-      const cell = new Map();
+    const curated = A.stars.filter((s) => s.status === "curated");
+    const byIdC = Object.fromEntries(curated.map((s) => [s.id, s]));
+    const P = route.params || new URLSearchParams();
+    const list = (k) => (P.get(k) || "").split(",").map(decodeURIComponent).filter(Boolean);
+    const state = {
+      mode: P.get("mode") === "groups" ? "groups" : "stars",
+      stars: list("stars").filter((id) => byIdC[id]),
+      groups: list("groups"),
+      set: P.get("set") || "detected",
+      band: P.get("band") || "any",
+      iso: P.get("iso") !== "0",
+    };
+    const classes = [...new Set(curated.map((s) => s.type))].sort((a, b) => curated.filter((s) => s.type === b).length - curated.filter((s) => s.type === a).length || a.localeCompare(b));
+    state.groups = state.groups.filter((g) => classes.includes(g));
+    const MAX = 8;
+    const top20 = A.presets?.top20;
+    const spx = (k) => A.species[k] || top20?.species.find((x) => x.key === k) || sp(k);
+
+    const urlState = () => {
+      const q = new URLSearchParams();
+      if (state.mode === "groups") q.set("mode", "groups");
+      if (state.stars.length) q.set("stars", state.stars.join(","));
+      if (state.groups.length) q.set("groups", state.groups.join(","));
+      if (state.set !== "detected") q.set("set", state.set);
+      if (state.band !== "any") q.set("band", state.band);
+      if (!state.iso) q.set("iso", "0");
+      history.replaceState(null, "", `#/compare${q.toString() ? "?" + q : ""}`);
+    };
+
+    const band = () => BANDS.find((b) => b.id === state.band);
+    // the records that count: all, or (within a band) those linked to a search in the band
+    const recsFor = (starIds) => {
+      const b = band(), ids = new Set(starIds);
+      return A.records.filter((r) => ids.has(r.star) && (!b || (r.observations || []).some((j) => {
+        const o = paperOf[r.bibcode].by_star?.[r.star]?.observations?.[j];
+        return o && inBand(o, b);
+      })));
+    };
+    const observedIn = (id) => { const b = band(); return !b || searchesOf(id).some(({ o }) => inBand(o, b)); };
+    const best = (recs) => {  // species -> star -> {status, papers, maser}
+      const m = new Map();
       for (const r of recs) {
-        const k = `${r.species}|${r.star}`;
-        const c = cell.get(k) || { status: r.status, papers: new Set(), maser: true };
+        const row = m.get(r.species) || new Map(); m.set(r.species, row);
+        const c = row.get(r.star) || { status: r.status, papers: new Set(), maser: true };
         if (RANK[r.status] < RANK[c.status]) c.status = r.status;
         c.papers.add(r.bibcode);
         c.maser = c.maser && emissionOf(r) === "maser";
-        cell.set(k, c);
+        row.set(r.star, c);
       }
-      return cell;
+      return m;
     };
-    // rows grouped by family; `cellHTML(m, s)` fills each cell
-    const matrix = (keys, cols, cellHTML, headHTML) => {
-      const body = FAMILIES.map((f) => {
-        const rows = keys.filter((m) => m.family === f).sort((a, b) => a.parent.localeCompare(b.parent) || a.isotopologue - b.isotopologue || a.key.localeCompare(b.key));
+
+    // columns: stars, or groups (each a set of stars)
+    const columns = () => state.mode === "stars"
+      ? state.stars.map((id) => ({ id, label: byIdC[id].name, sub: byIdC[id].type, stars: [id], star: byIdC[id] }))
+      : state.groups.map((g) => ({ id: g, label: g, stars: curated.filter((s) => s.type === g).map((s) => s.id) }));
+
+    const rowKeys = (cells) => {
+      const keep = (k) => state.iso || !spx(k).isotopologue;
+      if (state.set === "top20") return (top20?.species || []).map((x) => x.key).filter(keep);
+      if (state.set === "all") return Object.keys(A.species).filter(keep);
+      if (state.set.startsWith("family:")) return Object.keys(A.species).filter((k) => spx(k).family === state.set.slice(7)).filter(keep);
+      return [...cells.keys()].filter((k) => [...cells.get(k).values()].some((c) => c.status === "detected")).filter(keep);
+    };
+
+    const starCell = (k, col, cells) => {
+      if (!observedIn(col.id)) return `<td class="cx-cell cx-na"></td>`;
+      const c = cells.get(k)?.get(col.id);
+      if (!c) {
+        if (!band()) return `<td class="cx-cell"></td>`;
+        return `<td class="cx-cell" data-tip="${esc(`<b>${spx(k).key}</b> · ${col.label}<br>Observed in ${band().label}, not reported`)}"><span class="glyph observed"></span></td>`;
+      }
+      const tip = `<b>${esc(spx(k).key)}</b> · ${esc(col.label)}<br>${STATUS_SHORT[c.status]}${c.maser ? " (maser lines only)" : ""}<br><span class='muted'>${[...c.papers].map((b) => esc(paperOf[b].label)).join("; ")}</span>`;
+      return `<td class="cx-cell" data-tip="${esc(tip)}"><a href="#/star/${col.id}?species=${encodeURIComponent(k)}">${glyph(c.status)}${c.maser ? `<span class="mz">m</span>` : ""}</a></td>`;
+    };
+    // a group cell: how many of the group's stars (observed in the band, if one is chosen) report a detection
+    const groupCell = (k, col, cells) => {
+      const pool = col.stars.filter(observedIn);
+      if (!pool.length) return `<td class="cx-cell cx-na"></td>`;
+      const row = cells.get(k) || new Map();
+      const det = pool.filter((id) => row.get(id)?.status === "detected");
+      const other = pool.filter((id) => row.has(id) && row.get(id).status !== "detected");
+      if (!det.length && !other.length) return `<td class="cx-cell"></td>`;
+      const name = (id) => esc(byIdC[id].name);
+      const tip = `<b>${esc(spx(k).key)}</b> · ${esc(col.label)}<br>Detected toward ${det.length} of ${pool.length} star${pool.length === 1 ? "" : "s"}${det.length ? `: ${det.map(name).join(", ")}` : ""}${other.length ? `<br><span class='muted'>Tentative or upper limit only: ${other.map(name).join(", ")}</span>` : ""}`;
+      const f = det.length / pool.length;
+      return `<td class="cx-cell cx-frac" data-tip="${esc(tip)}"><span class="cx-bar"><span style="width:${Math.max(f * 100, det.length ? 6 : 0)}%"></span></span><span class="cx-k">${det.length}<span class="muted">/${pool.length}</span></span></td>`;
+    };
+
+    const matrixHTML = () => {
+      const cols = columns();
+      if (!cols.length) return "";
+      const cells = best(recsFor(cols.flatMap((c) => c.stars)));
+      const keys = rowKeys(cells);
+      if (!keys.length) return `<div class="empty">No species in this set${band() ? ` within ${esc(band().long)}` : ""}.</div>`;
+      const cellFn = state.mode === "stars" ? starCell : groupCell;
+      const fams = [...FAMILIES, ...new Set(keys.map((k) => spx(k).family).filter((f) => !FAMILIES.includes(f)))];
+      const body = fams.map((f) => {
+        const rows = keys.filter((k) => spx(k).family === f).sort((a, b) => spx(a).parent.localeCompare(spx(b).parent) || spx(a).isotopologue - spx(b).isotopologue || a.localeCompare(b));
         if (!rows.length) return "";
-        return `<tr class="fam-head"><th colspan="${cols.length + 2}"><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}</th></tr>` + rows.map((m) => {
-          const cells = cols.map((s) => cellHTML(m, s));
-          return `<tr><th scope="row"><a href="#/molecule/${encodeURIComponent(m.key)}">${m.html}</a></th>${cells.map((c) => c.html).join("")}<td class="num muted">${cells.filter((c) => c.detected).length}</td></tr>`;
-        }).join("");
+        return `<tr class="cx-fam"><th colspan="${cols.length + 1}"><span class="fam-swatch" style="background:${famVar(f)}"></span>${esc(f)}</th></tr>`
+          + rows.map((k) => `<tr><th scope="row" class="cx-sp">${A.species[k] ? `<a href="#/molecule/${encodeURIComponent(k)}">${spx(k).html}</a>` : `<span class="muted" title="No record in the atlas">${spx(k).html}</span>`}</th>${cols.map((c) => cellFn(k, c, cells)).join("")}</tr>`).join("");
       }).join("");
-      return `<table class="matrix">
-        <thead><tr><th></th>${cols.map(headHTML).join("")}<th class="muted small">stars</th></tr></thead>
-        <tbody>${body}</tbody></table>`;
-    };
-    const reportedCell = (c, m, s, extra = "") => {
-      const tip = `<b>${esc(m.key)}</b> · ${esc(s.name)}<br>${STATUS_SHORT[c.status]}${c.maser ? " (maser lines only)" : ""} · ${c.papers.size} paper${c.papers.size > 1 ? "s" : ""}${extra}<br><span class='muted'>${[...c.papers].map((b) => esc(paperOf[b].label)).join("; ")}</span>`;
-      return { detected: c.status === "detected", html: `<td class="mx ${c.status}${c.maser ? " maser" : ""}" data-tip="${esc(tip)}"><a href="#/star/${s.id}?species=${encodeURIComponent(m.key)}">${glyph(c.status)}<span class="n">${c.papers.size}</span>${c.maser ? `<span class="mz">m</span>` : ""}</a></td>` };
-    };
-    const starHead = (s, sub = esc(s.type), tip = "") => `<th class="star-col"${tip ? ` data-tip="${esc(tip)}"` : ""}>${starIcon(s, 30)}<a href="#/star/${s.id}">${esc(s.name)}</a><div class="muted small">${sub}</div></th>`;
-
-    const rawHTML = () => {
-      const cell = cellsOf(A.records);
-      return matrix(species(), stars, (m, s) => {
-        const c = cell.get(`${m.key}|${s.id}`);
-        if (!c) return { html: `<td class="mx empty-cell" data-tip="${esc(`<b>${m.key}</b> · ${s.name}<br><span class='muted'>No record in the curated papers</span>`)}"><span class="dash">·</span></td>` };
-        return reportedCell(c, m, s);
-      }, (s) => starHead(s));
+      const detCount = (col) => [...cells.values()].filter((row) => col.stars.some((id) => row.get(id)?.status === "detected")).length;
+      const head = cols.map((c) => `<th class="cx-col">
+          <button class="cx-x" data-remove="${esc(c.id)}" aria-label="Remove ${esc(c.label)}">×</button>
+          ${c.star ? `<a class="cx-name" href="#/star/${c.id}">${starIcon(c.star, 22)}<span>${esc(c.label)}</span></a>` : `<span class="cx-name"><span>${esc(c.label)}</span></span>`}
+          <div class="cx-sub">${c.star ? esc(c.sub) : `${c.stars.filter(observedIn).length} star${c.stars.filter(observedIn).length === 1 ? "" : "s"}${band() ? ` observed in ${esc(band().label)}` : ""}`} · ${detCount(c)} detected</div>
+          ${band() && !c.stars.some(observedIn) ? `<div class="cx-sub">no search in ${esc(band().label)}</div>` : ""}</th>`).join("");
+      return `<div class="table-wrap"><table class="cx-matrix"><thead><tr><th></th>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
     };
 
-    const bandHTML = () => {
-      const band = BANDS.find((b) => b.id === state.band) || BANDS[3];
-      const anyCoverage = A.papers.some((p) => Object.values(p.by_star || {}).some((v) => v.has_coverage));
-      const searches = new Map(stars.map((s) => [s.id, searchesOf(s.id).filter(({ o }) => inBand(o, band))]));
-      const cols = stars.filter((s) => searches.get(s.id).length);
-      if (!cols.length) return `<div class="empty">${anyCoverage ? `No curated star has a recorded search in ${esc(band.long)}.` : "No search coverage has been extracted yet. Papers extracted before 2026-09-30 do not record their observations; this view fills in as they are re-extracted."}</div>`;
-      // a record counts in the band when one of the searches it names lies in the band
-      const recs = A.records.filter((r) => (r.observations || []).some((j) => {
-        const o = paperOf[r.bibcode].by_star?.[r.star]?.observations?.[j];
-        return o && inBand(o, band);
-      }));
-      const cell = cellsOf(recs);
-      const keys = species().filter((m) => cols.some((s) => cell.has(`${m.key}|${s.id}`)));
-      if (!keys.length) return `<div class="empty">Stars were observed in ${esc(band.long)}, but no record is linked to those searches yet.</div>`;
-      return matrix(keys, cols, (m, s) => {
-        const c = cell.get(`${m.key}|${s.id}`);
-        if (c) return reportedCell(c, m, s, ` in ${esc(band.label)}`);
-        return { html: `<td class="mx observed" data-tip="${esc(`<b>${m.key}</b> · ${s.name}<br>Observed in ${band.label}, not reported<br><span class='muted'>Its lines may lie outside the observed windows or below the sensitivity (see column header).</span>`)}"><span class="glyph observed" aria-label="observed, not reported"></span></td>` };
-      }, (s) => {
-        const ss = searches.get(s.id);
-        const tip = `<b>${esc(s.name)}</b> · searches in ${esc(band.label)}<br>` + ss.map(({ o, p }) => `${esc(p.label)}: ${esc(o.facility)}${o.spectral_coverage ? `, ${esc(o.spectral_coverage)}` : ""}${o.sensitivity ? `<br><span class='muted'>rms ${esc(o.sensitivity)}${o.beam ? ` · beam ${esc(o.beam)}` : ""}</span>` : ""}`).join("<br>");
-        return starHead(s, `${ss.length} search${ss.length === 1 ? "" : "es"}`, tip);
-      });
+    const quickPicks = () => {
+      const rank = curated.map((s) => [s, new Set(A.records.filter((r) => r.star === s.id && r.status === "detected").map((r) => r.species)).size]).sort((a, b) => b[1] - a[1]);
+      return rank.slice(0, 6).map(([s]) => `<button class="cx-pick" data-add="${s.id}">${starIcon(s, 18)}${esc(s.name)}</button>`).join("");
     };
 
     const render = () => {
-      const box = document.getElementById("matrix");
-      box.innerHTML = state.view === "raw" ? rawHTML() : bandHTML();
-      wireTooltips(box);
-      const band = BANDS.find((b) => b.id === state.band) || BANDS[3];
-      document.getElementById("cmp-lede").innerHTML = state.view === "raw"
-        ? "Which species have been reported toward which star, in any paper and at any wavelength. The number in each cell is how many papers report it; hover for the papers, click to see the records."
-        : `Only stars with a recorded search in ${esc(band.long)}, and only records from those searches. Each column header lists the facilities, sensitivities and beams behind it.`;
-      document.getElementById("cmp-note").innerHTML = state.view === "raw"
-        ? "“No record” means no paper in the curated corpus reports the species for that star. It is not a non-detection: the species may never have been searched for. Switch to <b>Within a band</b> to compare only stars observed in the same range."
-        : "A hollow ring means a paper observed this star somewhere in this band without reporting the species. Its lines may lie outside the observed windows, or the search may have been shallower (compare the sensitivities in the column headers). Band membership is parsed from each paper's stated coverage.";
-      document.getElementById("band-seg").hidden = state.view !== "band";
-      app.querySelectorAll(".legend .observed-key").forEach((e) => (e.hidden = state.view !== "band"));
-      app.querySelectorAll(".legend .norecord-key").forEach((e) => (e.hidden = state.view !== "raw"));
+      const isStars = state.mode === "stars";
+      const sel = isStars ? state.stars : state.groups;
+      app.querySelector("#cx-picker").innerHTML = isStars
+        ? `<input id="cx-add" class="cx-input" list="cx-stars" placeholder="${sel.length ? "Add a star…" : "Choose a star…"}" ${sel.length >= MAX ? "disabled" : ""} autocomplete="off">
+           <datalist id="cx-stars">${curated.filter((s) => !state.stars.includes(s.id)).map((s) => `<option value="${esc(s.name)}">${esc(s.type)}</option>`).join("")}</datalist>`
+        : `<select id="cx-add-group" class="cx-input" ${sel.length >= MAX ? "disabled" : ""}><option value="">${sel.length ? "Add a group…" : "Choose a group…"}</option>${classes.filter((g) => !state.groups.includes(g)).map((g) => `<option value="${esc(g)}">${esc(g)} (${curated.filter((s) => s.type === g).length})</option>`).join("")}</select>`;
+      const m = app.querySelector("#cx-matrix");
+      if (!sel.length) {
+        m.innerHTML = isStars
+          ? `<div class="cx-empty"><p>Choose a star to see its inventory, then add others to compare.</p><div class="cx-picks">${quickPicks()}</div></div>`
+          : `<div class="cx-empty"><p>Choose a group of stars by class, then add others: each cell counts the stars of the group with a detection.</p><div class="cx-picks">${classes.slice(0, 4).map((g) => `<button class="cx-pick" data-addgroup="${esc(g)}">${esc(g)}</button>`).join("")}</div></div>`;
+      } else {
+        m.innerHTML = matrixHTML();
+      }
+      wireTooltips(m);
+      app.querySelectorAll("[data-remove]").forEach((b) => b.addEventListener("click", () => {
+        const k = isStars ? "stars" : "groups";
+        state[k] = state[k].filter((x) => x !== b.dataset.remove); urlState(); render();
+      }));
+      app.querySelectorAll("[data-add]").forEach((b) => b.addEventListener("click", () => { state.stars.push(b.dataset.add); urlState(); render(); }));
+      app.querySelectorAll("[data-addgroup]").forEach((b) => b.addEventListener("click", () => { state.groups.push(b.dataset.addgroup); urlState(); render(); }));
+      const add = app.querySelector("#cx-add");
+      if (add) {
+        const pick = () => {
+          const v = add.value.trim().toLowerCase();
+          const s = curated.find((x) => !state.stars.includes(x.id) && [x.name, x.ascii, ...(x.aliases || [])].some((n) => (n || "").toLowerCase() === v));
+          if (s) { state.stars.push(s.id); urlState(); render(); app.querySelector("#cx-add")?.focus(); }
+        };
+        add.addEventListener("change", pick);
+        add.addEventListener("keydown", (e) => { if (e.key === "Enter") pick(); });
+      }
+      app.querySelector("#cx-add-group")?.addEventListener("change", (e) => { if (e.target.value) { state.groups.push(e.target.value); urlState(); render(); } });
+      app.querySelectorAll("#cx-mode button").forEach((b) => b.classList.toggle("on", b.dataset.mode === state.mode));
+      app.querySelectorAll("#cx-set button").forEach((b) => b.classList.toggle("on", b.dataset.set === state.set));
+      const fam = app.querySelector("#cx-family");
+      fam.classList.toggle("on", state.set.startsWith("family:"));
+      fam.value = state.set.startsWith("family:") ? state.set.slice(7) : "";
+      app.querySelector("#cx-note").innerHTML = (state.mode === "stars"
+        ? "A blank cell means no curated paper reports the species for that star; it is not a non-detection."
+        : "Each cell counts the group's stars with a detection of the species, out of the group's stars (observed in the band, if one is chosen). Counts of stars, not values: quantities are not compared across papers.")
+        + (band() ? ` Within ${esc(band().long)}: only records from searches in the band; a ring means the star was observed there and the species not reported.` : "")
+        + (state.set === "top20" && top20 ? ` Top 20: Splatalogue's list (as in the ALMA OT), retrieved ${esc(top20.retrieved)}; greyed species have no record in the atlas.` : "");
     };
+
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Compare</div>
-      <h1>Compare inventories</h1>
-      <div class="toolbar" style="margin-top:14px">
-        <div class="seg" role="group" aria-label="Comparison" id="view-seg"><button data-view="raw">What’s reported</button><button data-view="band">Within a band</button></div>
-        <div class="seg" role="group" aria-label="Isotopologues" id="iso-seg"><button data-iso="1" class="on">All isotopologues</button><button data-iso="0">Main species only</button></div>
+      <div class="toolbar"><h1 style="margin:0">Compare</h1>
+        <div class="seg" id="cx-mode" role="group" aria-label="Compare"><button data-mode="stars">Stars</button><button data-mode="groups">Groups</button></div></div>
+      <div class="cx-bar-top">
+        <div id="cx-picker"></div>
+        <div class="cx-controls">
+          <div class="seg" id="cx-set" role="group" aria-label="Molecules"><button data-set="detected">Detected</button><button data-set="all">All</button>${top20 ? `<button data-set="top20" title="Splatalogue's Top 20 list">Top 20</button>` : ""}</div>
+          <select id="cx-family" class="cx-input cx-small" aria-label="Molecules by family"><option value="">By family…</option>${FAMILIES.map((f) => `<option value="${esc(f)}">${esc(f)}</option>`).join("")}</select>
+          <select id="cx-band" class="cx-input cx-small" aria-label="Spectral band"><option value="any">Any wavelength</option>${BANDS.map((b) => `<option value="${b.id}"${state.band === b.id ? " selected" : ""}>${esc(b.label)} · ${esc(b.long)}</option>`).join("")}</select>
+          <label class="cx-toggle"><input type="checkbox" id="cx-iso"${state.iso ? " checked" : ""}> Isotopologues</label>
+        </div>
       </div>
-      <p class="lede" id="cmp-lede" style="margin:10px 0 14px"></p>
-      <div class="seg band-seg" role="group" aria-label="Spectral band" id="band-seg" hidden>${BANDS.map((b) => `<button data-band="${b.id}" title="${esc(b.long)}">${esc(b.label)}</button>`).join("")}</div>
-      <div class="toolbar">
-        <div class="legend"><span>${glyph("detected")}Detected</span><span>${glyph("tentative")}Tentative</span><span>${glyph("not_detected")}Upper limit only</span><span class="norecord-key"><span class="dash">·</span>&nbsp;No record</span><span><span class="mz">m</span>&nbsp;Maser lines only</span><span class="observed-key" hidden><span class="glyph observed"></span>Observed, not reported</span></div>
-      </div>
-      <div class="card"><div class="table-wrap" id="matrix"></div></div>
-      <p class="small muted" id="cmp-note" style="margin-top:10px"></p>`;
-    const sync = () => {
-      app.querySelectorAll("#view-seg button").forEach((x) => x.classList.toggle("on", x.dataset.view === state.view));
-      app.querySelectorAll("#band-seg button").forEach((x) => x.classList.toggle("on", x.dataset.band === state.band));
-    };
-    app.querySelectorAll("#view-seg button").forEach((b) => b.addEventListener("click", () => { state.view = b.dataset.view; sync(); render(); }));
-    app.querySelectorAll("#band-seg button").forEach((b) => b.addEventListener("click", () => { state.band = b.dataset.band; sync(); render(); }));
-    app.querySelectorAll("#iso-seg button").forEach((b) => b.addEventListener("click", () => {
-      state.iso = b.dataset.iso === "1";
-      app.querySelectorAll("#iso-seg button").forEach((x) => x.classList.toggle("on", x === b));
-      render();
-    }));
-    sync();
+      <div id="cx-matrix"></div>
+      <div class="cx-legend small"><span>${glyph("detected")}Detected</span><span>${glyph("tentative")}Tentative</span><span>${glyph("not_detected")}Upper limit</span><span><span class="mz">m</span> Maser lines only</span></div>
+      <p class="small muted" id="cx-note"></p>`;
+    app.querySelectorAll("#cx-mode button").forEach((b) => b.addEventListener("click", () => { state.mode = b.dataset.mode; urlState(); render(); }));
+    app.querySelectorAll("#cx-set button").forEach((b) => b.addEventListener("click", () => { state.set = b.dataset.set; urlState(); render(); }));
+    app.querySelector("#cx-family").addEventListener("change", (e) => { state.set = e.target.value ? `family:${e.target.value}` : "detected"; urlState(); render(); });
+    app.querySelector("#cx-band").addEventListener("change", (e) => { state.band = e.target.value; urlState(); render(); });
+    app.querySelector("#cx-iso").addEventListener("change", (e) => { state.iso = e.target.checked; urlState(); render(); });
     render();
   }
 
@@ -1128,7 +1203,7 @@
           ${classSourceHTML(s)}
           <div class="small" style="margin-top:12px;display:flex;gap:14px;flex-wrap:wrap">
             <a href="${esc(s.simbad)}" target="_blank" rel="noopener">SIMBAD ↗</a>
-            <a href="#/compare">Compare with other stars →</a>
+            <a href="#/compare?stars=${encodeURIComponent(s.id)}">Compare with other stars →</a>
           </div>
           ${info.blurb ? `<p class="small muted class-blurb">${esc(info.blurb)}</p>` : ""}
         </div>
@@ -1356,7 +1431,7 @@
             <td class="small">${esc(p.trans.join("; ")) || "—"}</td>
             <td class="small muted">${esc(p.fac.join("; ")) || "—"}</td></tr>`).join("")}</tbody></table></div></div>
         ${perStar.some((p) => !p.best) ? `<p class="small" style="margin-top:8px"><span class="muted">No record for ${plural(perStar.filter((p) => !p.best).length, "curated star")}:</span> ${perStar.filter((p) => !p.best).map((p) => `<a href="#/star/${p.s.id}">${esc(p.s.name)}</a>`).join(", ")}.</p>` : ""}
-        <p class="small muted" style="margin-top:8px">Stars are compared by what was found. Reported values stay with their papers (records below), because methods and assumptions differ. “No record” means no curated paper reports the species for that star, not that it was searched for and missed: <a href="#/compare?view=band">compare within a band</a> to see which stars were observed where.</p>
+        <p class="small muted" style="margin-top:8px">Stars are compared by what was found. Reported values stay with their papers (records below), because methods and assumptions differ. “No record” means no curated paper reports the species for that star, not that it was searched for and missed: <a href="#/compare?stars=${perStar.filter((p) => p.best).slice(0, 8).map((p) => encodeURIComponent(p.s.id)).join(",")}&amp;band=b6">compare within a band</a> to see which stars were observed where.</p>
       </section>
 
       ${transitions.size ? `<section><h2>Observed transitions</h2>

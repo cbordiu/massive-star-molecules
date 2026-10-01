@@ -245,6 +245,25 @@ def coverage_ghz(text: str) -> list[list[float]]:
     return out
 
 
+def species_entry(key: str, parent: str) -> dict:
+    return {"key": key, "parent": parent, "html": formula_html(key),
+            "name": NAMES.get(parent) or CLASSES.get(parent, {}).get("name", ""), "family": family(parent),
+            "isotopologue": key != parent, **metadata(key)}
+
+
+def presets_block() -> dict:
+    """Molecule presets of the Compare page: Splatalogue's Top 20 list (pipeline/presets/), with atlas keys."""
+    f = ROOT / "pipeline" / "presets" / "splatalogue_top20.json"
+    if not f.exists():
+        return {}
+    d = json.loads(f.read_text())
+    rows = []
+    for sp_ in d["species"]:
+        key, parent, _ = canonical(sp_["name"])
+        rows.append({**species_entry(key, parent), "as_listed": sp_["name"], "splatalogue_id": sp_.get("splatalogue_id")})
+    return {"top20": {"source": d["source"], "filter": d["filter"], "retrieved": d["retrieved"], "species": rows}}
+
+
 def method_block() -> dict:
     """What the Method page states, read from the pipeline's own sources so the page cannot drift from them:
     protocol version and changes and the exclusion codes (docs/protocol.md), the queries (queries.json),
@@ -394,12 +413,7 @@ def main() -> None:
             }
             for i, rec in enumerate(recs):
                 key, parent, variant = canonical(rec["species"])
-                species.setdefault(key, {
-                    "key": key, "parent": parent, "html": formula_html(key),
-                    "name": NAMES.get(parent) or CLASSES.get(parent, {}).get("name", ""), "family": family(parent),
-                    "isotopologue": key != parent,
-                    **metadata(key),
-                })
+                species.setdefault(key, species_entry(key, parent))
                 records.append({
                     "id": f"{p['bibcode']}#{star}#{i + 1}",
                     "star": star, "bibcode": p["bibcode"], "year": p["year"],
@@ -437,6 +451,7 @@ def main() -> None:
         "papers": papers,
         "records": records,
         "method": method_block(),
+        "presets": presets_block(),
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, indent=1) + ";\n")
