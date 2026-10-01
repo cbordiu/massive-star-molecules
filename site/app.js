@@ -986,13 +986,19 @@
     return chips.join("");
   }
 
-  function detectedDots(key) {
-    const curated = A.stars.filter((s) => s.status === "curated");
-    return `<span class="dots">${curated.map((s) => {
-      const rs = A.records.filter((r) => r.star === s.id && r.species === key);
-      const st = rs.length ? aggregate(rs)[0].status : null;
-      return `<span class="dot ${st || "none"}" style="--c:${tempColor(starTeff(s))}" title="${esc(s.name)}: ${st ? STATUS_SHORT[st] : "no record"}"></span>`;
-    }).join("")}</span>`;
+  // how many stars have a record of the species, by each star's best status (one dot per star does not scale)
+  function starCounts(key) {
+    const best = new Map();
+    for (const r of A.records) {
+      if (r.species !== key) continue;
+      const cur = best.get(r.star);
+      if (!cur || RANK[r.status] < RANK[cur]) best.set(r.star, r.status);
+    }
+    const n = { detected: 0, tentative: 0, not_detected: 0 };
+    for (const st of best.values()) n[st]++;
+    const parts = Object.keys(n).filter((st) => n[st]).map((st) =>
+      `<span class="sc" title="${esc(STATUS_SHORT[st])}: ${plural(n[st], "star")}">${glyph(st)}${n[st]}</span>`);
+    return `<span class="star-counts">${parts.join("")}<span class="small muted">${best.size === 1 ? "star" : "stars"}</span></span>`;
   }
 
   function viewMolecules() {
@@ -1000,7 +1006,7 @@
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Molecules</div>
       <h1>Molecules</h1>
-      <p class="lede" style="margin:10px 0 18px">Every species and isotopologue with at least one record in the atlas. The dots show the curated stars, each in its colour: filled where detected, outlined for tentative or upper limits.</p>
+      <p class="lede" style="margin:10px 0 18px">Every species and isotopologue with at least one record in the atlas. Each card counts the stars with a record of the species, by the best status any paper reports: detected, tentative, or upper limits only. Stars without a record are not counted.</p>
       <div style="max-width:520px;margin-bottom:26px">${searchBox("mq", "Filter molecules…")}</div>
       ${FAMILIES.map((f) => {
         const items = agg.filter((a) => sp(a.key).family === f).sort((a, b) => sp(a.key).parent.localeCompare(sp(b.key).parent) || sp(a.key).isotopologue - sp(b.key).isotopologue);
@@ -1012,7 +1018,7 @@
               <div class="f">${m.html}</div>
               <div class="n">${esc(m.name || (m.isotopologue ? `isotopologue of ${m.parent}` : ""))}</div>
               <div class="mol-card-meta">${m.mass ? `${m.mass.toFixed(2)} u · ` : ""}${m.n_atoms} atoms${m.charge ? " · ion" : ""}</div>
-              <div class="mol-card-foot">${detectedDots(a.key)}<span class="small muted">${plural(a.papers.size, "paper")}</span></div>
+              <div class="mol-card-foot">${starCounts(a.key)}<span class="small muted">${plural(a.papers.size, "paper")}</span></div>
             </a>`;
           }).join("")}</div></section>`;
       }).join("")}`;
@@ -1041,11 +1047,27 @@
     for (const r of recs) for (const t of r.transitions || []) {
       const k = normT(t);
       if (!k) continue;
-      const e = transitions.get(k) || { stars: new Set(), fac: new Set() };
+      const e = transitions.get(k) || { stars: new Set(), best: new Map(), fac: new Set(), spell: new Map() };
       e.stars.add(r.star);
+      const cur = e.best.get(r.star);
+      if (!cur || RANK[r.status] < RANK[cur]) e.best.set(r.star, r.status);
       if (r.facility) e.fac.add(r.facility);
+      e.spell.set(t.trim(), (e.spell.get(t.trim()) || 0) + 1);
       transitions.set(k, e);
     }
+    // shown as written: the most frequent spelling of each merged transition
+    const label = (e) => [...e.spell.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
+    const transRow = ([, e]) => {
+      const n = { detected: 0, tentative: 0, not_detected: 0 };
+      for (const st of e.best.values()) n[st]++;
+      const stars = [...e.best.entries()].map(([id, st]) => [byId[id], st]).sort((a, b) => RANK[a[1]] - RANK[b[1]] || a[0].name.localeCompare(b[0].name));
+      const others = [...e.spell.keys()].filter((x) => x !== label(e));
+      return `<tr>
+        <td><span class="tname">${esc(label(e))}</span>${others.length ? `<div class="small muted">also written ${others.map(esc).join("; ")}</div>` : ""}</td>
+        <td class="num" style="white-space:nowrap">${Object.keys(n).filter((st) => n[st]).map((st) => `<span class="sc" title="${esc(STATUS_SHORT[st])}">${glyph(st)}${n[st]}</span>`).join(" ")}</td>
+        <td class="small">${["detected", "tentative", "not_detected"].filter((g) => n[g]).map((g) => `<div>${g === "detected" ? "" : `<span class="muted">${STATUS_SHORT[g]}:</span> `}${stars.filter(([, status]) => status === g).map(([st]) => `<a href="#/star/${st.id}?species=${encodeURIComponent(key)}">${esc(st.name)}</a>`).join(", ")}</div>`).join("")}</td>
+        <td class="small muted">${esc([...e.fac].join("; "))}</td></tr>`;
+    };
     const ratios = recs.flatMap((r) => (r.quantities || []).filter((q) => q.kind === "isotopic_ratio" || q.kind === "abundance_ratio").map((q) => ({ r, q })));
 
     app.innerHTML = `
@@ -1070,18 +1092,21 @@
         <h2>Across the stars</h2>
         <div class="card"><div class="table-wrap"><table>
           <thead><tr><th>Star</th><th>Status</th><th>Papers</th><th>Transitions</th><th>Facilities</th></tr></thead>
-          <tbody>${perStar.map((p) => `<tr>
+          <tbody>${perStar.filter((p) => p.best).map((p) => `<tr>
             <td><span class="star-cell"><span class="dot detected" style="--c:${tempColor(starTeff(p.s))}"></span><a href="#/star/${p.s.id}?species=${encodeURIComponent(key)}">${esc(p.s.name)}</a></span><div class="small muted">${esc(p.s.type)}</div></td>
             <td>${p.best ? `<span class="status-cell">${glyph(p.best)}${STATUS_SHORT[p.best]}</span>` : `<span class="muted">No record</span>`}</td>
             <td class="num">${p.best ? new Set(p.rs.map((r) => r.bibcode)).size : "—"}</td>
             <td class="small">${esc(p.trans.join("; ")) || "—"}</td>
             <td class="small muted">${esc(p.fac.join("; ")) || "—"}</td></tr>`).join("")}</tbody></table></div></div>
+        ${perStar.some((p) => !p.best) ? `<p class="small" style="margin-top:8px"><span class="muted">No record for ${plural(perStar.filter((p) => !p.best).length, "curated star")}:</span> ${perStar.filter((p) => !p.best).map((p) => `<a href="#/star/${p.s.id}">${esc(p.s.name)}</a>`).join(", ")}.</p>` : ""}
         <p class="small muted" style="margin-top:8px">Stars are compared by what was found. Reported values stay with their papers (records below), because methods and assumptions differ. “No record” means no curated paper reports the species for that star, not that it was searched for and missed: <a href="#/compare?view=band">compare within a band</a> to see which stars were observed where.</p>
       </section>
 
       ${transitions.size ? `<section><h2>Observed transitions</h2>
-        <div class="trans">${[...transitions.entries()].sort((a, b) => b[1].stars.size - a[1].stars.size || a[0].localeCompare(b[0])).map(([t, e]) => `<span class="tchip" title="${esc([...e.fac].join("; "))}"><b>${esc(t)}</b><span class="dots">${curated.map((s) => `<span class="dot ${e.stars.has(s.id) ? "detected" : "none"}" style="--c:${tempColor(starTeff(s))}"></span>`).join("")}</span></span>`).join("")}</div>
-        <p class="small muted" style="margin-top:8px">Dots mark the stars where each transition was observed; hover for the facilities.</p></section>` : ""}
+        <div class="card"><div class="table-wrap"><table>
+          <thead><tr><th>Transition</th><th>Stars</th><th>Toward</th><th>Facilities</th></tr></thead>
+          <tbody>${[...transitions.entries()].sort((a, b) => b[1].stars.size - a[1].stars.size || label(a[1]).localeCompare(label(b[1]))).map(transRow).join("")}</tbody></table></div></div>
+        <p class="small muted" style="margin-top:8px">Each transition as the papers write it (spelling variants merged), with the stars toward which it was detected, tentatively detected or searched for without a detection.</p></section>` : ""}
 
       ${ratios.length ? `<section><h2>Ratios involving ${m.html}</h2><div class="ratios">${ratios.map(({ r, q }) => `<div class="ratio">
           <div class="ratio-v">${({ upper: "&lt; ", lower: "&gt; ", approx: "≈ " }[q.limit] || "")}${sci(q.value)}</div>
