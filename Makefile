@@ -34,7 +34,7 @@ site: audit    ## rebuild site/data/atlas.js
 	$(PY) pipeline/build_site.py
 
 serve: site    ## serve the static site on http://localhost:8765
-	cd site && $(PY) -m http.server 8765
+	$(PY) -m http.server 8765 --directory site
 
 test:          ## offline tests of the pipeline (no network, no model calls) and a syntax check of the site
 	$(PY) -m unittest discover -s tests -t tests
