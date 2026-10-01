@@ -6,10 +6,11 @@ You can explore and compare the chemical inventory of each star, and every
 number traces back to a verbatim quote and a page in the refereed paper it came from.
 
 **Status (2026-10-01):** being rebuilt by a systematic literature search
-(`docs/protocol.md`, version 4). Publication years 2025 and 2024 are done: 12
-included papers, 33 stars, 42 species, 168 records. 2017–2023 are searched
-and screened by the first screener; their human checks wait for the second
-screener (see Methodology). The hand-selected prototype (η Car, 15 papers,
+(`docs/protocol.md`, version 4). Publication years 2025 and 2024 were completed
+under protocol v3 (one screener): 12 included papers, 33 stars, 42 species,
+168 records. 2017–2023 are searched and screened by screener A. Screener B
+has not yet run on any year; every year's check waits for it (see
+Methodology). The hand-selected prototype (η Car, 15 papers,
 2006–2026) is archived in `archive/prototype-2026-09-30/` as a recall test.
 
 ## Why
@@ -111,10 +112,10 @@ exclusions by code, the recall check and the cost. Every model decision
 records its model, effort, CLI version, prompt and schema hashes, and token
 usage.
 
-**Implementation status of the second screener (2026-10-01):** adopted in
-protocol v4 but not yet in the scripts. Until it is, `make year` screens with
-A alone, and the gate and summaries follow v3. Years screened so far (2017–2025)
-get screener B retroactively, as described in `docs/protocol.md`.
+**Years screened before v4** (2017–2025, screener A alone) get screener B
+retroactively: `make year Y=<year>` keeps the search and A's decisions and
+runs only B. A check that already has verdicts gets new rows appended and its
+verdicts kept; an unfilled one is redrawn.
 
 ## Pipeline
 

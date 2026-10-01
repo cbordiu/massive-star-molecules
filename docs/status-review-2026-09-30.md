@@ -173,11 +173,15 @@ against the human verdicts.
   are kept, and any paper the new rows send to full text is extracted. For
   2017–2023 the check is regenerated with B's decisions before any verdict is
   filled.
-- **Implementation (pending at this date).** `llm.call` already routes `gpt-*`
-  models to the Codex CLI. Still needed: a screener letter in `screen.py`
-  and in each `screening.jsonl` line, union routing and disagreement rows in
-  `gate.py`, agreement and per-screener errors in `year_summary.py`, and tests.
-  Until then the gate and the summaries follow v3.
+- **Implementation (same day).** `screen.py --screener A|B` tags each
+  `screening.jsonl` line with `screener.id` (v3 lines, without one, are A).
+  `gate.py` routes on the union, marks disagreements `split`, samples joint
+  exclusions, and appends to a filled check instead of rewriting it; a
+  verdict keeps the meaning of the section it was given in, so a v3
+  "keep excluded" stands if B later passes the paper. `year_summary.py`
+  reports the 2×2 table, κ, per-screener errors and per-screener usage.
+  Tests in `tests/test_gate.py`. Until B has screened a year, its gate is
+  closed: 2024 and 2025 read "screening incomplete" until B runs on them.
 
 ## 1. Coverage: "curated" overstates what is there
 

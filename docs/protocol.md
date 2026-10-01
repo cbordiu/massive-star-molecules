@@ -21,8 +21,11 @@ Changes:
   correlated with the first's than a second Claude model would. Years screened
   under v3 (2017–2025) get screener B retroactively: for 2024 and 2025, whose
   checks have passed, papers that B passes and A excluded are added to the
-  check as new rows and existing verdicts are kept; for 2017–2023 the check is
-  regenerated before any verdict is filled.
+  check as new rows, the sample of joint exclusions is topped up to its size,
+  and existing verdicts are kept, each read by the section it was listed in;
+  for 2017–2023 the check is regenerated before any verdict is filled.
+  Implemented in `screen.py --screener A|B`, `gate.py` and `year_summary.py`
+  (2026-10-01); `make year Y=<year>` runs B on a year already screened by A.
 - **v3 (2026-09-30):** the human check follows screening directly and is an
   enforced gate: nothing reads a full text for a year whose check has not
   passed. Eligibility and extraction are one full-text read per paper, not
@@ -152,7 +155,7 @@ reported in the body.
 | Screener | Model | Interface |
 |---|---|---|
 | A | Claude Sonnet 5.5 (`claude-sonnet-5-5`), low effort | Claude Code print mode (`claude -p`) |
-| B | OpenAI gpt-6.1-sol (`gpt-6.1-sol`) | Codex CLI (`codex exec`) |
+| B | OpenAI gpt-6.1-sol (`gpt-6.1-sol`), medium effort | Codex CLI (`codex exec`) |
 
 - **Independence.** Both screeners get the same prompt
   (`pipeline/screen_prompt.md`), schema (`pipeline/screen_schema.json`),
@@ -207,7 +210,10 @@ Right after screening, the user reviews, in `human_check.md`:
   recorded seed.
 
 Each row gets `agree` or `overturn`, with a note for every overturn. Verdicts
-are on the paper, not on a screener. An overturned inclusion is dropped; an
+are on the paper, not on a screener, and read by the section the row is
+listed in: `agree` sends a paper listed as passed to full text and keeps a
+paper listed as excluded out. A filled check is never rewritten; rows a later
+screening adds are appended under their own heading. An overturned inclusion is dropped; an
 overturned exclusion is sent to full text. If more than one sampled joint
 exclusion is overturned, the criteria or prompt are fixed and the year is
 re-screened. `extract.py` refuses a year whose check has not passed.

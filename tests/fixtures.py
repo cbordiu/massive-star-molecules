@@ -76,18 +76,30 @@ def tempdir() -> Path:
     return Path(tempfile.mkdtemp(prefix="cse-atlas-test-"))
 
 
-def write_year(years: Path, year: int, decisions: dict[str, str]) -> Path:
-    """A searched and screened year: decisions {bibcode: include|maybe|exclude}."""
+def screening_line(bib: str, decision: str, screener: str | None = "A") -> dict:
+    code = {"include": "IN", "maybe": "MAYBE", "exclude": "EX-TARGET"}
+    who = {"model": f"test-{screener or 'v3'}"} | ({"id": screener} if screener else {})
+    return {"bibcode": bib, "decision": decision, "code": code[decision], "quote": f"q {screener}", "targets": [],
+            "reason": "r", "quote_check": "exact", "screener": who, "attempts": []}
+
+
+def write_year(years: Path, year: int, decisions: dict[str, str], b: dict[str, str] | None = None) -> Path:
+    """A searched year screened by A (`decisions` {bibcode: include|maybe|exclude}) and by B (`b`,
+    default the same decisions; pass {} to leave B unscreened)."""
     ydir = years / str(year)
     ydir.mkdir(parents=True)
     hits = [{"bibcode": b, "title": f"Title of {b}", "arxiv": None} for b in decisions]
     (ydir / "ads_results.json").write_text(json.dumps(
         {"year": year, "query_version": 3, "protocol": "test", "run": "now", "counts": {}, "hits": hits}))
-    code = {"include": "IN", "maybe": "MAYBE", "exclude": "EX-TARGET"}
-    (ydir / "screening.jsonl").write_text("".join(json.dumps(
-        {"bibcode": b, "decision": d, "code": code[d], "quote": "q", "targets": [], "reason": "r",
-         "quote_check": "exact", "screener": {"model": "test"}, "attempts": []}) + "\n" for b, d in decisions.items()))
+    b = decisions if b is None else b
+    lines = [screening_line(x, d, "A") for x, d in decisions.items()] + [screening_line(x, d, "B") for x, d in b.items()]
+    (ydir / "screening.jsonl").write_text("".join(json.dumps(l) + "\n" for l in lines))
     return ydir
+
+
+def add_screening(ydir: Path, decisions: dict[str, str], screener: str | None) -> None:
+    with (ydir / "screening.jsonl").open("a") as f:
+        f.writelines(json.dumps(screening_line(x, d, screener)) + "\n" for x, d in decisions.items())
 
 
 def fill_check(ydir: Path, verdicts: dict[str, str], default: str = "agree", note: str = "test note") -> None:

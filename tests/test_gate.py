@@ -1,5 +1,6 @@
-"""The human check after screening is a gate (pipeline/gate.py, docs/protocol.md v3)."""
+"""The human check after screening is a gate (pipeline/gate.py, docs/protocol.md v4: two screeners)."""
 
+import json
 import unittest
 
 import fixtures as F
@@ -91,6 +92,94 @@ class Gate(unittest.TestCase):
         st = gate.status(self.ydir)
         self.assertFalse(st["passed"])
         self.assertIn("re-screen", st["state"])
+
+
+class TwoScreeners(unittest.TestCase):
+    """Protocol v4: B screens independently; either one passing sends a paper to the check."""
+
+    def setUp(self):
+        self.d = decisions()
+        self.excl = sorted(b for b, v in self.d.items() if v == "exclude")
+        self.b = dict(self.d) | {self.excl[0]: "maybe"}  # B passes one paper A excluded
+        self.ydir = F.write_year(F.tempdir(), YEAR, self.d, self.b)
+        self.assertTrue(gate.write_check(self.ydir))
+
+    def test_not_drawn_until_b_has_screened_every_hit(self):
+        ydir = F.write_year(F.tempdir(), YEAR, self.d, b={})
+        self.assertFalse(gate.write_check(ydir))
+        st = gate.status(ydir)
+        self.assertFalse(st["passed"])
+        self.assertIn("screener B: 0/43", st["state"])
+
+    def test_paper_passed_by_either_is_listed_and_marked_split(self):
+        text = (self.ydir / "human_check.md").read_text()
+        row = next(l for l in text.splitlines() if self.excl[0] in l)
+        self.assertIn("**split** A exclude EX-TARGET; B maybe MAYBE", row)
+        self.assertEqual(gate.check_rows(self.ydir)[self.excl[0]][2], "pass")
+        F.fill_check(self.ydir, {})
+        self.assertIn(self.excl[0], gate.status(self.ydir)["to_fulltext"])
+
+    def test_sample_is_drawn_from_joint_exclusions_only(self):
+        rows = gate.check_rows(self.ydir)
+        sampled = [b for b, (_, _, sec) in rows.items() if sec == "exclusion"]
+        self.assertEqual(len(sampled), 10)  # 39 joint exclusions: minimum 10
+        self.assertNotIn(self.excl[0], sampled)
+
+    def test_errors_are_scored_per_screener(self):
+        F.fill_check(self.ydir, {self.excl[0]: "overturn"})  # the check drops B's extra pass
+        err = gate.screener_errors(self.ydir)
+        self.assertEqual(err["B"]["false_pass"], [self.excl[0]])
+        self.assertEqual(err["A"], {"checked": len(gate.read_check(self.ydir)), "false_pass": [], "false_exclusion": []})
+
+    def test_kappa(self):
+        self.assertAlmostEqual(gate.kappa([True, True, False, False], [True, False, False, False]), 0.5)
+        self.assertEqual(gate.kappa([True, False], [True, False]), 1.0)
+        self.assertIsNone(gate.kappa([False, False], [False, False]))
+
+
+class Retroactive(unittest.TestCase):
+    """Years checked under v3 (screener A alone) get B afterwards."""
+
+    def v3_year(self, fill: bool):
+        d = decisions()
+        ydir = F.write_year(F.tempdir(), YEAR, d, b={})
+        lines = map(json.loads, (ydir / "screening.jsonl").read_text().splitlines())  # v3 lines carry no screener id
+        (ydir / "screening.jsonl").write_text("".join(
+            json.dumps(F.screening_line(l["bibcode"], l["decision"], None)) + "\n" for l in lines))
+        F.add_screening(ydir, d, "B")
+        self.assertTrue(gate.write_check(ydir))
+        text = (ydir / "human_check.md").read_text().replace(gate.V4_MARK, "Drawn under v3:")
+        (ydir / "human_check.md").write_text(text)
+        if fill:
+            F.fill_check(ydir, {})
+        return d, ydir
+
+    def test_lines_without_an_id_are_screener_a(self):
+        d, ydir = self.v3_year(fill=False)
+        self.assertEqual(len(gate.screening(ydir, "A")), len(d))
+
+    def test_unfilled_v3_check_is_redrawn(self):
+        _, ydir = self.v3_year(fill=False)
+        self.assertTrue(gate.write_check(ydir))
+        self.assertIn(gate.V4_MARK, (ydir / "human_check.md").read_text())
+
+    def test_filled_check_is_extended_and_keeps_its_verdicts(self):
+        d, ydir = self.v3_year(fill=True)
+        before = gate.check_rows(ydir)
+        sampled = sorted(b for b, (_, _, sec) in before.items() if sec == "exclusion")
+        unsampled = next(b for b, v in sorted(d.items()) if v == "exclude" and b not in before)
+        F.add_screening(ydir, {unsampled: "include", sampled[0]: "maybe"}, "B")  # B re-run: two new passes
+        self.assertTrue(gate.write_check(ydir))
+        after = gate.check_rows(ydir)
+        self.assertEqual({b: after[b] for b in before}, before)  # verdicts and sections kept
+        self.assertEqual(after[unsampled][2], "pass")
+        self.assertEqual(sum(sec == "exclusion" and b != sampled[0] for b, (_, _, sec) in after.items()), 10)  # topped up
+        self.assertFalse(gate.status(ydir)["passed"])  # new rows wait for verdicts
+        self.assertFalse(gate.write_check(ydir))  # nothing more to add
+        F.fill_check(ydir, {sampled[0]: "agree"})
+        to_ft = gate.status(ydir)["to_fulltext"]
+        self.assertIn(unsampled, to_ft)
+        self.assertNotIn(sampled[0], to_ft)  # its v3 verdict (keep excluded) stands
 
 
 if __name__ == "__main__":

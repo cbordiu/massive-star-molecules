@@ -1,14 +1,19 @@
-"""Screening: title-and-abstract decisions for one year's hits (docs/protocol.md).
+"""Screening: title-and-abstract decisions for one year's hits (docs/protocol.md, v4).
 
-Each hit of corpus/years/<Y>/ads_results.json gets one model decision
+Each hit of corpus/years/<Y>/ads_results.json gets one decision from each of two
+independent screeners (gate.SCREENERS: A Claude Sonnet 5.5, B gpt-6.1-sol via
+the Codex CLI), run one screener at a time. Each sees only the prompt, the title
+and the abstract, never the other's decision. A decision is
 (include / maybe / exclude, with a reason code, a verbatim quote and the target
-stars), appended to corpus/years/<Y>/screening.jsonl as soon as it is made, so
-an interrupted run resumes where it stopped. The quote is string-matched
+stars), appended to corpus/years/<Y>/screening.jsonl as soon as it is made and
+tagged with its screener (`screener.id`), so an interrupted run resumes where
+that screener stopped. The quote is string-matched
 against the title and abstract (verify.normalize); the verdict is stored with
 the decision, never used to hide it. Every attempt's token usage is kept.
 
 Usage:
-    python pipeline/screen.py --year 2025 [--model claude-sonnet-5-5] [--effort low] [--workers 4]
+    python pipeline/screen.py --year 2025 --screener A [--workers 4]
+    python pipeline/screen.py --year 2025 --screener B
 """
 
 import argparse
@@ -25,6 +30,7 @@ from pathlib import Path
 import jsonschema
 
 import extract
+import gate
 import llm
 import verify
 from progress import log
@@ -82,10 +88,13 @@ def check(result: dict, bibcode: str, validator, schema: Path = SCHEMA) -> tuple
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--year", type=int, required=True)
-    ap.add_argument("--model", default=llm.DEFAULT_MODEL)
-    ap.add_argument("--effort", default="low", choices=["low", "medium", "high", "xhigh", "max"])
+    ap.add_argument("--screener", default="A", choices=sorted(gate.SCREENERS))
+    ap.add_argument("--model", help="override the screener's model (gate.SCREENERS)")
+    ap.add_argument("--effort", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
+    args.model = args.model or gate.SCREENERS[args.screener]["model"]
+    args.effort = args.effort or gate.SCREENERS[args.screener]["effort"]
 
     ydir = YEARS / str(args.year)
     hits = json.loads((ydir / "ads_results.json").read_text())["hits"]
@@ -94,14 +103,16 @@ def main() -> None:
         h["abstract"] = abstracts.get(h["bibcode"], "")
     out = ydir / "screening.jsonl"
     # a failed decision is retried on the next run; its line stays, and the new one supersedes it
-    done = {r["bibcode"] for r in map(json.loads, out.read_text().splitlines()) if r["decision"] != "failed"} if out.exists() else set()
+    done = {b for b, r in gate.screening(ydir, args.screener).items() if r["decision"] != "failed"}
     todo = [h for h in hits if h["bibcode"] not in done]
-    log("screen", f"{args.year}: {len(hits)} hits, {len(done)} already screened, {len(todo)} to do with {args.model}, "
-                  f"{args.workers} worker(s)")
+    log("screen", f"{args.year}: {len(hits)} hits, {len(done)} already screened by {args.screener}, {len(todo)} to do "
+                  f"with {args.model}, {args.workers} worker(s)")
 
     template = PROMPT.read_text()
     validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
-    screener = {"model": args.model, "effort": args.effort, "backend": f"Claude Code print mode, no tools ({llm.cli_version()})",
+    backend = (f"Codex CLI exec, read-only sandbox, tools disabled ({llm.codex_version()})" if args.model.startswith("gpt-")
+               else f"Claude Code print mode, no tools ({llm.cli_version()})")
+    screener = {"id": args.screener, "model": args.model, "effort": args.effort, "backend": backend,
                 "prompt_template_sha256": sha256(PROMPT), "schema_sha256": sha256(SCHEMA)}
     lock = threading.Lock()
 
@@ -128,7 +139,7 @@ def main() -> None:
         with lock:
             with out.open("a") as f:
                 f.write(json.dumps(line, ensure_ascii=False) + "\n")
-        log("screen", f"{line['decision']:8} {line.get('code', ''):10} {line.get('quote_check', ''):9} {hit['bibcode']}  {hit['title'][:60]}")
+        log("screen", f"{args.screener} {line['decision']:8} {line.get('code', ''):10} {line.get('quote_check', ''):9} {hit['bibcode']}  {hit['title'][:60]}")
 
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         list(pool.map(run, todo))

@@ -46,7 +46,7 @@ PROMPT = ROOT / "pipeline" / "prompt.md"
 SCHEMA = ROOT / "pipeline" / "schema.json"
 COMPLETENESS_PROMPT = ROOT / "pipeline" / "completeness_prompt.md"
 # Opus 5.5 for full-text extraction (recall pilot 2026-09-30: 28/28 key items vs Sonnet's 19/31);
-# screening stays on llm.DEFAULT_MODEL (Sonnet 5.5)
+# screening has its own two models (gate.SCREENERS)
 EXTRACT_MODEL = "claude-opus-5-5"
 COMPLETENESS_BACKOFF = [0, 20, 60]
 STARS = ROOT / "pipeline" / "stars.json"
