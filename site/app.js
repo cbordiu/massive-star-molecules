@@ -149,6 +149,31 @@
   }
 
   // ---------- views ----------
+  // Cards / List layout of a set of stars, shared by the home and Stars pages; one remembered choice.
+  const LAYOUT_KEY = "cse-star-layout";
+  const layoutSeg = () => `<div class="seg" role="group" aria-label="Layout" id="layout-seg"><button data-layout="cards">Cards</button><button data-layout="list">List</button></div>`;
+  function wireLayout(render) {
+    let layout = "cards";
+    try { if (localStorage.getItem(LAYOUT_KEY) === "list") layout = "list"; } catch (_) {}
+    const apply = () => {
+      render(layout);
+      app.querySelectorAll("#layout-seg button").forEach((b) => {
+        const on = b.dataset.layout === layout;
+        b.classList.toggle("on", on);
+        b.setAttribute("aria-pressed", String(on));
+      });
+      app.querySelectorAll(".star-list tbody tr[data-href]").forEach((tr) => tr.addEventListener("click", (e) => {
+        if (!e.target.closest("a, button")) location.hash = tr.dataset.href;
+      }));
+    };
+    app.querySelectorAll("#layout-seg button").forEach((b) => b.addEventListener("click", () => {
+      layout = b.dataset.layout;
+      try { localStorage.setItem(LAYOUT_KEY, layout); } catch (_) {}
+      apply();
+    }));
+    apply();
+  }
+
   function viewHome() {
     const curated = A.stars.filter((s) => s.status === "curated");
     const queued = A.stars.filter((s) => s.status !== "curated");
@@ -207,7 +232,7 @@
       <section>
         <div class="toolbar"><h2 style="margin:0">Curated stars</h2>
           <div class="toolbar-end">
-            <div class="seg" role="group" aria-label="Layout" id="layout-seg"><button data-layout="cards">Cards</button><button data-layout="list">List</button></div>
+            ${layoutSeg()}
             <a href="#/compare">Compare inventories →</a>
           </div>
         </div>
@@ -224,25 +249,7 @@
         </div>
       </section>`;
     wireSearch("q");
-    let layout = "cards";
-    try { if (localStorage.getItem("cse-star-layout") === "list") layout = "list"; } catch (_) {}
-    const renderLayout = () => {
-      document.getElementById("star-layout").innerHTML = layout === "list" ? listHTML() : cardsHTML();
-      app.querySelectorAll("#layout-seg button").forEach((b) => {
-        const on = b.dataset.layout === layout;
-        b.classList.toggle("on", on);
-        b.setAttribute("aria-pressed", String(on));
-      });
-      app.querySelectorAll(".star-list tbody tr").forEach((tr) => tr.addEventListener("click", (e) => {
-        if (!e.target.closest("a")) location.hash = tr.dataset.href;
-      }));
-    };
-    app.querySelectorAll("#layout-seg button").forEach((b) => b.addEventListener("click", () => {
-      layout = b.dataset.layout;
-      try { localStorage.setItem("cse-star-layout", layout); } catch (_) {}
-      renderLayout();
-    }));
-    renderLayout();
+    wireLayout((layout) => { document.getElementById("star-layout").innerHTML = layout === "list" ? listHTML() : cardsHTML(); });
   }
 
   // Spectral bands for the coverage-aware comparison, in GHz (ALMA band edges in the millimetre).
@@ -374,23 +381,77 @@
   }
 
   function viewStars() {
-    const card = (s) => {
-      const n = aggregate(A.records.filter((r) => r.star === s.id)).filter((a) => a.status === "detected").length;
-      const te = (s.params || []).find((p) => p.param === "teff" && typeof p.numeric === "number");
-      const lu = (s.params || []).find((p) => p.param === "luminosity" && typeof p.numeric === "number");
-      const di = (s.params || []).find((p) => p.param === "distance" && typeof p.numeric === "number");
-      const facts = [te && `T<sub>eff</sub> ${Math.round(te.numeric).toLocaleString("en-US").replace(/,/g, " ")} K`, lu && `log L ${lu.numeric.toFixed(2)}`, di && `${+di.numeric.toPrecision(2)} kpc`].filter(Boolean);
+    // one value per parameter, as on the cards: the first numeric value the papers give (not combined across papers)
+    const firstParam = (s, k) => (s.params || []).find((p) => p.param === k && typeof p.numeric === "number");
+    const nValues = (s, k) => (s.params || []).filter((p) => p.param === k).length;
+    const rows = A.stars.map((s) => {
+      const recs = A.records.filter((r) => r.star === s.id);
+      return { s, n: aggregate(recs).filter((a) => a.status === "detected").length, papers: new Set(recs.map((r) => r.bibcode)).size,
+        te: firstParam(s, "teff"), lu: firstParam(s, "luminosity"), di: firstParam(s, "distance") };
+    });
+    const fmt = { te: (p) => `${Math.round(p.numeric).toLocaleString("en-US").replace(/,/g, " ")} K`, lu: (p) => p.numeric.toFixed(2), di: (p) => `${+p.numeric.toPrecision(2)} kpc` };
+    const PK = { te: "teff", lu: "luminosity", di: "distance" };
+    const card = ({ s, n, te, lu, di }) => {
+      const facts = [te && `T<sub>eff</sub> ${fmt.te(te)}`, lu && `log L ${fmt.lu(lu)}`, di && fmt.di(di)].filter(Boolean);
       const body = `<div class="star-card-head">${starIcon(s, 44)}<div><div class="eyebrow">${esc(s.type)}</div><h3 style="margin:4px 0 2px">${esc(s.name)}</h3></div></div>
         <div class="small muted" style="margin-top:10px">${s.status === "curated" ? `${n} species detected${facts.length ? " · " + facts.join(" · ") : ""}` : "In curation queue"}</div>`;
       return s.status === "curated" ? `<a class="card pad star-card" href="#/star/${s.id}">${body}</a>` : `<div class="card pad" style="opacity:.65">${body}</div>`;
     };
+    const COLS = [
+      { k: "name", label: "Star", val: (r) => r.s.name.replace(/^[^\p{L}\p{N}]+/u, "") },  // "[FMR2006] 15" sorts under F
+      { k: "type", label: "Class", val: (r) => r.s.type },
+      { k: "n", label: "Detected", num: true, val: (r) => r.n },
+      { k: "papers", label: "Papers", num: true, val: (r) => r.papers },
+      { k: "te", label: "T<sub>eff</sub>", num: true, val: (r) => r.te?.numeric },
+      { k: "lu", label: "log L/L<sub>☉</sub>", num: true, val: (r) => r.lu?.numeric },
+      { k: "di", label: "Distance", num: true, val: (r) => r.di?.numeric },
+    ];
+    const sort = { k: "name", dir: 1 };
+    const sorted = (list) => {
+      const col = COLS.find((c) => c.k === sort.k);
+      return [...list].sort((a, b) => {
+        const x = col.val(a), y = col.val(b);
+        if (x == null || y == null) return (x == null) - (y == null);  // missing values last, either direction
+        return sort.dir * (col.num ? x - y : String(x).localeCompare(String(y), undefined, { numeric: true }));
+      });
+    };
+    const paramCell = (r, k) => {
+      const p = r[k];
+      if (!p) return `<td class="num muted">—</td>`;
+      const more = nValues(r.s, PK[k]) - 1;
+      const src = `${paperOf[p.bibcode]?.label || p.bibcode}${p.cited ? `, citing ${p.cited}` : ""}${more > 0 ? `; ${plural(more, "other value")} on the star page` : ""}`;
+      return `<td class="num" title="${esc(src)}">${fmt[k](p)}${more > 0 ? `<span class="muted small"> +${more}</span>` : ""}</td>`;
+    };
+    const listHTML = (list) => `<div class="card"><div class="table-wrap"><table class="star-list">
+        <thead><tr>${COLS.map((c) => `<th class="${c.num ? "num" : ""}" aria-sort="${sort.k === c.k ? (sort.dir > 0 ? "ascending" : "descending") : "none"}"><button class="sort" data-sort="${c.k}">${c.label}${sort.k === c.k ? (sort.dir > 0 ? " ▲" : " ▼") : ""}</button></th>`).join("")}</tr></thead>
+        <tbody>${sorted(list).map((r) => `<tr${r.s.status === "curated" ? ` data-href="#/star/${r.s.id}"` : ""}>
+          <td>${r.s.status === "curated" ? `<a class="star-list-name" href="#/star/${r.s.id}">${starIcon(r.s, 24)}<span>${esc(r.s.name)}</span></a>` : `<span class="star-list-name">${starIcon(r.s, 24)}<span>${esc(r.s.name)}</span></span>`}</td>
+          <td class="small muted">${esc(r.s.type)}</td>
+          <td class="num">${r.n}</td>
+          <td class="num">${r.papers}</td>
+          ${paramCell(r, "te")}${paramCell(r, "lu")}${paramCell(r, "di")}
+        </tr>`).join("")}</tbody></table></div></div>`;
+    const curated = rows.filter((r) => r.s.status === "curated"), queued = rows.filter((r) => r.s.status !== "curated");
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Stars</div>
-      <h1>Stars</h1>
-      <p class="lede" style="margin:10px 0 24px">Curated stars and the curation queue. Stellar parameters come from the curated papers, each with its source quote.</p>
-      <div class="grid grid-3">${A.stars.filter((s) => s.status === "curated").map(card).join("")}</div>
-      <h2 style="margin-top:34px">Curation queue</h2>
-      <div class="grid grid-3">${A.stars.filter((s) => s.status !== "curated").map(card).join("")}</div>`;
+      <div class="toolbar"><h1 style="margin:0">Stars</h1>${layoutSeg()}</div>
+      <p class="lede" style="margin:10px 0 24px">Curated stars and the curation queue. Stellar parameters come from the curated papers, each with its source quote. A star with several reported values shows the first here and all of them, with their papers, on its page.</p>
+      <div id="stars-curated"></div>
+      ${queued.length ? `<h2 style="margin-top:34px">Curation queue</h2><div id="stars-queued"></div>` : ""}`;
+    const render = (layout) => {
+      const fill = (id, list) => { const el = document.getElementById(id); if (el) el.innerHTML = layout === "list" ? listHTML(list) : `<div class="grid grid-3">${list.map(card).join("")}</div>`; };
+      fill("stars-curated", curated);
+      fill("stars-queued", queued);
+      app.querySelectorAll(".star-list button.sort").forEach((b) => b.addEventListener("click", () => {
+        sort.dir = sort.k === b.dataset.sort ? -sort.dir : 1;
+        sort.k = b.dataset.sort;
+        render(layout);
+      }));
+      app.querySelectorAll(".star-list tbody tr[data-href]").forEach((tr) => tr.addEventListener("click", (e) => {
+        if (!e.target.closest("a, button")) location.hash = tr.dataset.href;
+      }));
+    };
+    wireLayout(render);
   }
 
   function inventoryHTML(agg) {
