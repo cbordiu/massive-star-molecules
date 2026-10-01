@@ -43,7 +43,7 @@ Rows this check did not list before. The verdicts above are kept.
 
 | # | Bibcode | Title | Screening | Quote | Verdict | Note |
 |---|---|---|---|---|---|---|
-| 17 | 2025A&A...696A.200S | A new mass estimate method with hydrodynamical atmospheres for very massive WNh  | **split** A exclude EX-NOMOL; B maybe MAYBE | By fitting synthetic spectra derived from these models to multi-wavelength observations, we constrained the stellar and wind properties of R144 and R136a1. |  |  |
+| 17 | 2025A&A...696A.200S | A new mass estimate method with hydrodynamical atmospheres for very massive WNh  | **split** A exclude EX-NOMOL; B maybe MAYBE | By fitting synthetic spectra derived from these models to multi-wavelength observations, we constrained the stellar and wind properties of R144 and R136a1. | overturn | not relevant |
 
 ### Excluded by both screeners: sample top-up, 1 more for 10 of 53 (seed 2025)
 
@@ -51,4 +51,4 @@ Rows this check did not list before. The verdicts above are kept.
 
 | # | Bibcode | Title | Screening | Quote | Verdict | Note |
 |---|---|---|---|---|---|---|
-| 18 | 2025MNRAS.541.3913Y | Chemical abundances and small-scale gas kinematics in the local star-forming gal | A exclude EX-TARGET; B exclude EX-TARGET | We present a detailed spectroscopic study of ionized gas in the nearby (<inline-formula><tex-math>$D\sim 3.3$</tex-math></inline-formula> Mpc) dwarf galaxy NGC  |  |  |
+| 18 | 2025MNRAS.541.3913Y | Chemical abundances and small-scale gas kinematics in the local star-forming gal | A exclude EX-TARGET; B exclude EX-TARGET | We present a detailed spectroscopic study of ionized gas in the nearby (<inline-formula><tex-math>$D\sim 3.3$</tex-math></inline-formula> Mpc) dwarf galaxy NGC  | agree |  |
