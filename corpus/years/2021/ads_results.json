@@ -1,0 +1,843 @@
+{
+ "year": 2021,
+ "query_version": 2,
+ "protocol": "docs/protocol.md, version 2 (2026-09-30)",
+ "run": "2026-09-30T22:31:10+00:00",
+ "counts": {
+  "Q1": 40
+ },
+ "hits": [
+  {
+   "bibcode": "2021A&A...645A...5S",
+   "title": "Pre-supernova evolution, compact-object masses, and explosion properties of stripped binary stars",
+   "year": 2021,
+   "authors": [
+    "Schneider, F. R. N.",
+    "Podsiadlowski, Ph.",
+    "Müller, B."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "645",
+   "page": "A5",
+   "doi": "10.1051/0004-6361/202039219",
+   "doctype": "article",
+   "arxiv": "2008.08599",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...645A..54K",
+   "title": "It has to be cool: Supergiant progenitors of binary black hole mergers from common-envelope evolution",
+   "year": 2021,
+   "authors": [
+    "Klencki, Jakub",
+    "Nelemans, Gijs",
+    "Istrate, Alina G."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "645",
+   "page": "A54",
+   "doi": "10.1051/0004-6361/202038707",
+   "doctype": "article",
+   "arxiv": "2006.11286",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...645A.129Y",
+   "title": "Distances to molecular clouds in the second Galactic quadrant",
+   "year": 2021,
+   "authors": [
+    "Yan, Qing-Zeng",
+    "Yang, Ji",
+    "Sun, Yan"
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "645",
+   "page": "A129",
+   "doi": "10.1051/0004-6361/202039768",
+   "doctype": "article",
+   "arxiv": "2012.09500",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...646A..16R",
+   "title": "Discovery of O stars in the tidal Magellanic Bridge. Stellar parameters, abundances, and feedback of the nearest metal-poor massive stars and their implication for the Magellanic System ecology",
+   "year": 2021,
+   "authors": [
+    "Ramachandran, V.",
+    "Oskinova, L. M.",
+    "Hamann, W.-R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "646",
+   "page": "A16",
+   "doi": "10.1051/0004-6361/202039486",
+   "doctype": "article",
+   "arxiv": "2011.08006",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...647A.134B",
+   "title": "Massive stars in the Small Magellanic Cloud. Evolution, rotation, and surface abundances",
+   "year": 2021,
+   "authors": [
+    "Bouret, J.-C.",
+    "Martins, F.",
+    "Hillier, D. J."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "647",
+   "page": "A134",
+   "doi": "10.1051/0004-6361/202039890",
+   "doctype": "article",
+   "arxiv": "2101.09269",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...649A..56S",
+   "title": "X-ray emitting structures in the Vela SNR: ejecta anisotropies and progenitor stellar wind residuals",
+   "year": 2021,
+   "authors": [
+    "Sapienza, V.",
+    "Miceli, M.",
+    "Peres, G."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "649",
+   "page": "A56",
+   "doi": "10.1051/0004-6361/202140412",
+   "doctype": "article",
+   "arxiv": "2103.09637",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...650A.103D",
+   "title": "Studying the ISM at ∼10 pc scale in NGC 7793 with MUSE. II. Constraints on the oxygen abundance and ionising radiation escape",
+   "year": 2021,
+   "authors": [
+    "Della Bruna, Lorenza",
+    "Adamo, Angela",
+    "Lee, Janice C."
+   ],
+   "n_authors": 14,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "650",
+   "page": "A103",
+   "doi": "10.1051/0004-6361/202039402",
+   "doctype": "article",
+   "arxiv": "2104.08088",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...650A.128G",
+   "title": "Blue supergiants as tests for stellar physics",
+   "year": 2021,
+   "authors": [
+    "Georgy, Cyril",
+    "Saio, Hideyuki",
+    "Meynet, Georges"
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "650",
+   "page": "A128",
+   "doi": "10.1051/0004-6361/202040105",
+   "doctype": "article",
+   "arxiv": "2104.06278",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...650A.171O",
+   "title": "The peculiar nebula Simeis 57. II. Distance, nature and excitation",
+   "year": 2021,
+   "authors": [
+    "Oudshoorn, L. H. T.",
+    "Israel, F. P.",
+    "Brinchmann, J."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "650",
+   "page": "A171",
+   "doi": "10.1051/0004-6361/202039372",
+   "doctype": "article",
+   "arxiv": "2104.14585",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...650L..17K",
+   "title": "Atmosphere of Betelgeuse before and during the Great Dimming event revealed by tomography",
+   "year": 2021,
+   "authors": [
+    "Kravchenko, K.",
+    "Jorissen, A.",
+    "Van Eck, S."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "650",
+   "page": "L17",
+   "doi": "10.1051/0004-6361/202039801",
+   "doctype": "article",
+   "arxiv": "2104.08105",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...651A..35O",
+   "title": "Heavy-element Rydberg transition line emission from the post-giant-evolution star HD 101584",
+   "year": 2021,
+   "authors": [
+    "Olofsson, H.",
+    "Black, J. H.",
+    "Khouri, T."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "651",
+   "page": "A35",
+   "doi": "10.1051/0004-6361/202140537",
+   "doctype": "article",
+   "arxiv": "2105.00699",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...651A..37G",
+   "title": "MOLsphere and pulsations of the Galactic Center's red supergiant GCIRS 7 from VLTI/GRAVITY",
+   "year": 2021,
+   "authors": [
+    "GRAVITY Collaboration",
+    "Rodríguez-Coira, G.",
+    "Paumard, T."
+   ],
+   "n_authors": 58,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "651",
+   "page": "A37",
+   "doi": "10.1051/0004-6361/202039501",
+   "doctype": "article",
+   "arxiv": "2105.09832",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...651A..77C",
+   "title": "Gaseous nebulae and massive stars in the giant H I ring in Leo",
+   "year": 2021,
+   "authors": [
+    "Corbelli, Edvige",
+    "Mannucci, Filippo",
+    "Thilker, David"
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "651",
+   "page": "A77",
+   "doi": "10.1051/0004-6361/202140398",
+   "doctype": "article",
+   "arxiv": "2104.07133",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...653A.134B",
+   "title": "The luminous red nova AT 2018bwo in NGC 45 and its binary yellow supergiant progenitor",
+   "year": 2021,
+   "authors": [
+    "Blagorodnova, Nadejda",
+    "Klencki, Jakub",
+    "Pejcha, Ondřej"
+   ],
+   "n_authors": 15,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "653",
+   "page": "A134",
+   "doi": "10.1051/0004-6361/202140525",
+   "doctype": "article",
+   "arxiv": "2102.05662",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...654A.167U",
+   "title": "Modeling the remnants of core-collapse supernovae from luminous blue variable stars",
+   "year": 2021,
+   "authors": [
+    "Ustamujic, S.",
+    "Orlando, S.",
+    "Miceli, M."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "654",
+   "page": "A167",
+   "doi": "10.1051/0004-6361/202141569",
+   "doctype": "article",
+   "arxiv": "2108.01951",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...655A..32K",
+   "title": "V838 Monocerotis as seen by ALMA: A remnant of a binary merger in a triple system",
+   "year": 2021,
+   "authors": [
+    "Kamiński, Tomek",
+    "Tylenda, Romuald",
+    "Kiljan, Aleksandra"
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "655",
+   "page": "A32",
+   "doi": "10.1051/0004-6361/202141526",
+   "doctype": "article",
+   "arxiv": "2106.07427",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021AJ....161...98H",
+   "title": "The Mass-loss History of the Red Hypergiant VY CMa",
+   "year": 2021,
+   "authors": [
+    "Humphreys, Roberta M.",
+    "Davidson, Kris",
+    "Richards, A. M. S."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "161",
+   "page": "98",
+   "doi": "10.3847/1538-3881/abd316",
+   "doctype": "article",
+   "arxiv": "2012.08550",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021AJ....162..187M",
+   "title": "New Infrared Spectral Indices of Luminous Cold Stars: From Early K to M Types",
+   "year": 2021,
+   "authors": [
+    "Messineo, Maria",
+    "Figer, Donald F.",
+    "Kudritzki, Rolf-Peter"
+   ],
+   "n_authors": 7,
+   "pub": "The Astronomical Journal",
+   "volume": "162",
+   "page": "187",
+   "doi": "10.3847/1538-3881/ac116b",
+   "doctype": "article",
+   "arxiv": "2107.03707",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021ApJ...907...42N",
+   "title": "Terahertz Water Masers. II. Further SOFIA/GREAT Detections Toward Circumstellar Outflows, and a Multitransition Analysis",
+   "year": 2021,
+   "authors": [
+    "Neufeld, David A.",
+    "Menten, Karl M.",
+    "Durán, Carlos"
+   ],
+   "n_authors": 11,
+   "pub": "The Astrophysical Journal",
+   "volume": "907",
+   "page": "42",
+   "doi": "10.3847/1538-4357/abc628",
+   "doctype": "article",
+   "arxiv": "2011.01807",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021ApJ...908..241G",
+   "title": "Stromlo Stellar Tracks: Non-solar-scaled Abundances for Massive Stars",
+   "year": 2021,
+   "authors": [
+    "Grasha, K.",
+    "Roy, A.",
+    "Sutherland, R. S."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "908",
+   "page": "241",
+   "doi": "10.3847/1538-4357/abd6bf",
+   "doctype": "article",
+   "arxiv": "2101.01197",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021ApJ...908L..39C",
+   "title": "Heavy Elements Unveil the Non-primordial Origin of the Giant H I Ring in Leo",
+   "year": 2021,
+   "authors": [
+    "Corbelli, Edvige",
+    "Cresci, Giovanni",
+    "Mannucci, Filippo"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "908",
+   "page": "L39",
+   "doi": "10.3847/2041-8213/abdf64",
+   "doctype": "article",
+   "arxiv": "2101.10348",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021ApJ...911..101D",
+   "title": "Prospects for Multimessenger Observations of Thorne-Żytkow Objects",
+   "year": 2021,
+   "authors": [
+    "DeMarchi, Lindsay",
+    "Sanders, J. R.",
+    "Levesque, Emily M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "911",
+   "page": "101",
+   "doi": "10.3847/1538-4357/abebe1",
+   "doctype": "article",
+   "arxiv": "2103.03887",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021ApJ...920L..38S",
+   "title": "Molecules and Outflows in NML Cygni: New Insights from a 1 mm Spectral Line Survey",
+   "year": 2021,
+   "authors": [
+    "Singh, A. P.",
+    "Edwards, J. L.",
+    "Humphreys, R. M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "920",
+   "page": "L38",
+   "doi": "10.3847/2041-8213/ac2c7c",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021ApJ...922..177M",
+   "title": "Testing Evolutionary Models with Red Supergiant and Wolf-Rayet Populations",
+   "year": 2021,
+   "authors": [
+    "Massey, Philip",
+    "Neugent, Kathryn F.",
+    "Dorn-Wallenstein, Trevor Z."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "922",
+   "page": "177",
+   "doi": "10.3847/1538-4357/ac15f5",
+   "doctype": "article",
+   "arxiv": "2107.08304",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021ApJS..257...58D",
+   "title": "Physical and Chemical Properties of Wolf-Rayet Planetary Nebulae",
+   "year": 2021,
+   "authors": [
+    "Danehkar, A."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "257",
+   "page": "58",
+   "doi": "10.3847/1538-4365/ac2310",
+   "doctype": "article",
+   "arxiv": "2106.10762",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021AstBu..76..286C",
+   "title": "On the \"Sociality\" of Several White Hypergiants",
+   "year": 2021,
+   "authors": [
+    "Chentsov, E. L."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysical Bulletin",
+   "volume": "76",
+   "page": "286",
+   "doi": "10.1134/S1990341321030044",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021FrASS...7..119Z",
+   "title": "The Study of Key Reactions Shaping the Post-Main Sequence Evolution of Massive Stars in Underground Facilities",
+   "year": 2021,
+   "authors": [
+    "Ferraro, F.",
+    "Ciani, G. F.",
+    "Boeltzig, A."
+   ],
+   "n_authors": 5,
+   "pub": "Frontiers in Astronomy and Space Sciences",
+   "volume": "7",
+   "page": "119",
+   "doi": "10.3389/fspas.2020.617946",
+   "doctype": "article",
+   "arxiv": "2208.09283",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021JInst..1612009O",
+   "title": "Low cost equipment for astronomical spectroscopy",
+   "year": 2021,
+   "authors": [
+    "Odeh, Mohammad Sh."
+   ],
+   "n_authors": 1,
+   "pub": "Journal of Instrumentation",
+   "volume": "16",
+   "page": "T12009",
+   "doi": "10.1088/1748-0221/16/12/T12009",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.500.5500B",
+   "title": "A warm molecular ring in AG Car: composing the mass-loss puzzle",
+   "year": 2021,
+   "authors": [
+    "Bordiu, C.",
+    "Bufano, F.",
+    "Cerrigone, L."
+   ],
+   "n_authors": 12,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "500",
+   "page": "5500",
+   "doi": "10.1093/mnras/staa3606",
+   "doctype": "article",
+   "arxiv": "2011.08161",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.501.2487M",
+   "title": "Galactic extinction laws - II. Hidden in plain sight, a new interstellar absorption band at 7700 Å broader than any known DIB",
+   "year": 2021,
+   "authors": [
+    "Maíz Apellániz, J.",
+    "Barbá, R. H.",
+    "Caballero, J. A."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "501",
+   "page": "2487",
+   "doi": "10.1093/mnras/staa2371",
+   "doctype": "article",
+   "arxiv": "2008.00834",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.501.5350S",
+   "title": "New insights into the WR nebula M1-67 with SITELLE",
+   "year": 2021,
+   "authors": [
+    "Sévigny, Marcel",
+    "St-Louis, Nicole",
+    "Drissen, Laurent"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "501",
+   "page": "5350",
+   "doi": "10.1093/mnras/staa3971",
+   "doctype": "article",
+   "arxiv": "2101.02371",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.502L..40F",
+   "title": "Is GW190521 the merger of black holes from the first stellar generations?",
+   "year": 2021,
+   "authors": [
+    "Farrell, Eoin",
+    "Groh, Jose H.",
+    "Hirschi, Raphael"
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "502",
+   "page": "L40",
+   "doi": "10.1093/mnrasl/slaa196",
+   "doctype": "article",
+   "arxiv": "2009.06585",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.504..830G",
+   "title": "Analysis of physical processes in eruptive YSOs with near-infrared spectra and multiwavelength light curves",
+   "year": 2021,
+   "authors": [
+    "Guo, Zhen",
+    "Lucas, P. W.",
+    "Contreras Peña, C."
+   ],
+   "n_authors": 14,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "504",
+   "page": "830",
+   "doi": "10.1093/mnras/stab882",
+   "doctype": "article",
+   "arxiv": "2103.13335",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.506..919B",
+   "title": "Rare events of a peculiar thermonuclear supernova that precedes a core-collapse supernova",
+   "year": 2021,
+   "authors": [
+    "Bear, Ealeal",
+    "Soker, Noam"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "506",
+   "page": "919",
+   "doi": "10.1093/mnras/stab1694",
+   "doctype": "article",
+   "arxiv": "2103.07884",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.507.1229P",
+   "title": "Photometric, polarimetric, and spectroscopic studies of the luminous, slow-decaying Type Ib SN 2012au",
+   "year": 2021,
+   "authors": [
+    "Pandey, S. B.",
+    "Kumar, Amit",
+    "Kumar, Brajesh"
+   ],
+   "n_authors": 18,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "507",
+   "page": "1229",
+   "doi": "10.1093/mnras/stab1889",
+   "doctype": "article",
+   "arxiv": "2106.15856",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.508.2254R",
+   "title": "Planetary nebulae with Wolf-Rayet-type central stars - II. Dissecting the compact planetary nebula M 2-31 with GTC MEGARA",
+   "year": 2021,
+   "authors": [
+    "Rechy-García, J. S.",
+    "Toalá, J. A.",
+    "Cazzoli, S."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "508",
+   "page": "2254",
+   "doi": "10.1093/mnras/stab2531",
+   "doctype": "article",
+   "arxiv": "2108.10279",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.508.5757D",
+   "title": "The impact of winds on the spectral appearance of red supergiants",
+   "year": 2021,
+   "authors": [
+    "Davies, Ben",
+    "Plez, Bertrand"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "508",
+   "page": "5757",
+   "doi": "10.1093/mnras/stab2645",
+   "doctype": "article",
+   "arxiv": "2109.05884",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021NatAs...5.1240F",
+   "title": "The ramp-up of interstellar medium enrichment at z &gt; 4",
+   "year": 2021,
+   "authors": [
+    "Franco, M.",
+    "Coppin, K. E. K.",
+    "Geach, J. E."
+   ],
+   "n_authors": 10,
+   "pub": "Nature Astronomy",
+   "volume": "5",
+   "page": "1240",
+   "doi": "10.1038/s41550-021-01515-9",
+   "doctype": "article",
+   "arxiv": "2111.03074",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021OAP....34...70Y",
+   "title": "Actinium Abundances in Stellar Atmospheres",
+   "year": 2021,
+   "authors": [
+    "Yushchenko, V.",
+    "Gopka, V.",
+    "Yushchenko, A."
+   ],
+   "n_authors": 6,
+   "pub": "Odessa Astronomical Publications",
+   "volume": "34",
+   "page": "70",
+   "doi": "10.18524/1810-4215.2021.34.244288",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021PASJ...73S.201F",
+   "title": "Massive star formation in the Carina nebula complex and Gum 31. I. the Carina nebula complex",
+   "year": 2021,
+   "authors": [
+    "Fujita, Shinji",
+    "Sano, Hidetoshi",
+    "Enokiya, Rei"
+   ],
+   "n_authors": 13,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "73",
+   "page": "S201",
+   "doi": "10.1093/pasj/psaa078",
+   "doctype": "article",
+   "arxiv": "2003.13925",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

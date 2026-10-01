@@ -1,0 +1,835 @@
+{
+ "year": 2023,
+ "query_version": 2,
+ "protocol": "docs/protocol.md, version 2 (2026-09-30)",
+ "run": "2026-09-30T22:27:03+00:00",
+ "counts": {
+  "Q1": 40
+ },
+ "hits": [
+  {
+   "bibcode": "2023A&A...669A..56Q",
+   "title": "History of two mass loss processes in VY CMa. Fast outflows carving older ejecta",
+   "year": 2023,
+   "authors": [
+    "Quintana-Lacaci, G.",
+    "Velilla-Prieto, L.",
+    "Agúndez, M."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "669",
+   "page": "A56",
+   "doi": "10.1051/0004-6361/202244396",
+   "doctype": "article",
+   "arxiv": "2210.16135",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...669A..76G",
+   "title": "The effect of winds on atmospheric layers of red supergiants. I. Modelling for interferometric observations",
+   "year": 2023,
+   "authors": [
+    "González-Torà, G.",
+    "Wittkowski, M.",
+    "Davies, B."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "669",
+   "page": "A76",
+   "doi": "10.1051/0004-6361/202244503",
+   "doctype": "article",
+   "arxiv": "2210.14940",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...669A..86D",
+   "title": "Properties of luminous red supergiant stars in the Magellanic Clouds",
+   "year": 2023,
+   "authors": [
+    "de Wit, S.",
+    "Bonanos, A. Z.",
+    "Tramper, F."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "669",
+   "page": "A86",
+   "doi": "10.1051/0004-6361/202243394",
+   "doctype": "article",
+   "arxiv": "2209.11239",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...670A..13L",
+   "title": "V838 Mon: A slow waking up of Sleeping Beauty?",
+   "year": 2023,
+   "authors": [
+    "Liimets, T.",
+    "Kolka, I.",
+    "Kraus, M."
+   ],
+   "n_authors": 18,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "670",
+   "page": "A13",
+   "doi": "10.1051/0004-6361/202142959",
+   "doctype": "article",
+   "arxiv": "2211.06629",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...671A..62Q",
+   "title": "Merging binary black holes formed through double-core evolution",
+   "year": 2023,
+   "authors": [
+    "Qin, Y.",
+    "Hu, R.-C.",
+    "Meynet, G."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "671",
+   "page": "A62",
+   "doi": "10.1051/0004-6361/202244712",
+   "doctype": "article",
+   "arxiv": "2301.04918",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...671A..96M",
+   "title": "The VLT/SPHERE view of the ATOMIUM cool evolved star sample. I. Overview: Sample characterization through polarization analysis",
+   "year": 2023,
+   "authors": [
+    "Montargès, M.",
+    "Cannon, E.",
+    "de Koter, A."
+   ],
+   "n_authors": 35,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "671",
+   "page": "A96",
+   "doi": "10.1051/0004-6361/202245398",
+   "doctype": "article",
+   "arxiv": "2301.02081",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...671A.134A",
+   "title": "Stripped-envelope stars in different metallicity environments. II. Type I supernovae and compact remnants",
+   "year": 2023,
+   "authors": [
+    "Aguilera-Dena, David R.",
+    "Müller, Bernhard",
+    "Antoniadis, John"
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "671",
+   "page": "A134",
+   "doi": "10.1051/0004-6361/202243519",
+   "doctype": "article",
+   "arxiv": "2204.00025",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...671A.148M",
+   "title": "Identification of late-type Class I stars using Gaia DR3 Apsis parameters",
+   "year": 2023,
+   "authors": [
+    "Messineo, Maria"
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "671",
+   "page": "A148",
+   "doi": "10.1051/0004-6361/202245587",
+   "doctype": "article",
+   "arxiv": "2301.07415",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...673L...7C",
+   "title": "N-enhancement in GN-z11: First evidence for supermassive stars nucleosynthesis in proto-globular clusters-like conditions at high redshift?",
+   "year": 2023,
+   "authors": [
+    "Charbonnel, C.",
+    "Schaerer, D.",
+    "Prantzos, N."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "673",
+   "page": "L7",
+   "doi": "10.1051/0004-6361/202346410",
+   "doctype": "article",
+   "arxiv": "2303.07955",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...674A.125B",
+   "title": "ATOMIUM: Probing the inner wind of evolved O-rich stars with new, highly excited H<SUB>2</SUB>O and OH lines",
+   "year": 2023,
+   "authors": [
+    "Baudry, A.",
+    "Wong, K. T.",
+    "Etoka, S."
+   ],
+   "n_authors": 20,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "674",
+   "page": "A125",
+   "doi": "10.1051/0004-6361/202245193",
+   "doctype": "article",
+   "arxiv": "2305.03171",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...677A.114A",
+   "title": "A MUSE/VLT spatially resolved study of the emission structure of Green Pea galaxies",
+   "year": 2023,
+   "authors": [
+    "Arroyo-Polonio, A.",
+    "Iglesias-Páramo, J.",
+    "Kehrig, C."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "677",
+   "page": "A114",
+   "doi": "10.1051/0004-6361/202346192",
+   "doctype": "article",
+   "arxiv": "2309.09585",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...678A..55R",
+   "title": "The rich molecular environment of the luminous blue variable star AFGL 2298",
+   "year": 2023,
+   "authors": [
+    "Rizzo, J. R.",
+    "Bordiu, C.",
+    "Buemi, C."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "678",
+   "page": "A55",
+   "doi": "10.1051/0004-6361/202346980",
+   "doctype": "article",
+   "arxiv": "2307.11851",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...679A..36S",
+   "title": "Constraints on the multiplicity of the most massive stars known: R136 a1, a2, a3, and c",
+   "year": 2023,
+   "authors": [
+    "Shenar, T.",
+    "Sana, H.",
+    "Crowther, P. A."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "679",
+   "page": "A36",
+   "doi": "10.1051/0004-6361/202346930",
+   "doctype": "article",
+   "arxiv": "2309.13113",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...679A..83K",
+   "title": "The growth history of local M 33-mass bulgeless spiral galaxies",
+   "year": 2023,
+   "authors": [
+    "Kang, Xiaoyu",
+    "Kudritzki, Rolf-Peter",
+    "Zhang, Fenghui"
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "679",
+   "page": "A83",
+   "doi": "10.1051/0004-6361/202347677",
+   "doctype": "article",
+   "arxiv": "2309.07480",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...679L...9V",
+   "title": "Very massive stars and nitrogen-emitting galaxies",
+   "year": 2023,
+   "authors": [
+    "Vink, Jorick S."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "679",
+   "page": "L9",
+   "doi": "10.1051/0004-6361/202347827",
+   "doctype": "article",
+   "arxiv": "2310.10725",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...680A..22M",
+   "title": "Surface chemical composition of single WNh stars",
+   "year": 2023,
+   "authors": [
+    "Martins, Fabrice"
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "680",
+   "page": "A22",
+   "doi": "10.1051/0004-6361/202347909",
+   "doctype": "article",
+   "arxiv": "2310.06539",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...680A.101S",
+   "title": "The impact of convective criteria on the properties of massive stars",
+   "year": 2023,
+   "authors": [
+    "Sibony, Y.",
+    "Georgy, C.",
+    "Ekström, S."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "680",
+   "page": "A101",
+   "doi": "10.1051/0004-6361/202346638",
+   "doctype": "article",
+   "arxiv": "2310.18139",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023AJ....165..212A",
+   "title": "To Be or Not to Be: Alicante-8, a Cluster or Not?",
+   "year": 2023,
+   "authors": [
+    "Asa'd, Randa",
+    "Ivanov, V. D.",
+    "Negueruela, I."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "165",
+   "page": "212",
+   "doi": "10.3847/1538-3881/acc841",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023ApJ...943...18O",
+   "title": "Cool, Luminous, and Highly Variable Stars in the Magellanic Clouds. II. Spectroscopic and Environmental Analysis of Thorne-Żytkow Object and Super-AGB Star Candidates",
+   "year": 2023,
+   "authors": [
+    "O'Grady, Anna J. G.",
+    "Drout, Maria R.",
+    "Gaensler, B. M."
+   ],
+   "n_authors": 12,
+   "pub": "The Astrophysical Journal",
+   "volume": "943",
+   "page": "18",
+   "doi": "10.3847/1538-4357/aca655",
+   "doctype": "article",
+   "arxiv": "2211.12438",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023ApJ...943...95S",
+   "title": "Asteroseismology: Looking for Axions in the Red Supergiant Star Alpha Ori",
+   "year": 2023,
+   "authors": [
+    "Severino, Clara",
+    "Lopes, Ilídio"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "943",
+   "page": "95",
+   "doi": "10.3847/1538-4357/aca897",
+   "doctype": "article",
+   "arxiv": "2212.01890",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023ApJ...952...76M",
+   "title": "Chemical Abundances of a Sample of Oxygen-dominated Galaxies",
+   "year": 2023,
+   "authors": [
+    "Miranda-Pérez, B. E.",
+    "Hidalgo-Gámez, A. M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "952",
+   "page": "76",
+   "doi": "10.3847/1538-4357/acdb4b",
+   "doctype": "article",
+   "arxiv": "2307.14529",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023ApJ...953..146D",
+   "title": "Origin of Low-26Al/27Al Corundum/Hibonite Inclusions in Meteorites",
+   "year": 2023,
+   "authors": [
+    "Desch, Steven J.",
+    "Dunham, Emilie T.",
+    "Herbst, Ashley K."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "953",
+   "page": "146",
+   "doi": "10.3847/1538-4357/acdeed",
+   "doctype": "article",
+   "arxiv": "2307.07750",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023ApJ...954L...1S",
+   "title": "ALMA Reveals Hidden Morphologies in the Molecular Envelope of VY Canis Majoris",
+   "year": 2023,
+   "authors": [
+    "Singh, A. P.",
+    "Richards, A. M. S.",
+    "Humphreys, R. M."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "954",
+   "page": "L1",
+   "doi": "10.3847/2041-8213/ace7cb",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023ApJ...956...27M",
+   "title": "Left Ringing: Betelgeuse Illuminates the Connection between Convective Outbursts, Mode Switching, and Mass Ejection in Red Supergiants",
+   "year": 2023,
+   "authors": [
+    "MacLeod, Morgan",
+    "Antoni, Andrea",
+    "Huang, Caroline D."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "956",
+   "page": "27",
+   "doi": "10.3847/1538-4357/aced4b",
+   "doctype": "article",
+   "arxiv": "2305.09732",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023ApJ...959..100I",
+   "title": "JWST Identification of Extremely Low C/N Galaxies with [N/O] ≳ 0.5 at z 6-10 Evidencing the Early CNO-cycle Enrichment and a Connection with Globular Cluster Formation",
+   "year": 2023,
+   "authors": [
+    "Isobe, Yuki",
+    "Ouchi, Masami",
+    "Tominaga, Nozomu"
+   ],
+   "n_authors": 12,
+   "pub": "The Astrophysical Journal",
+   "volume": "959",
+   "page": "100",
+   "doi": "10.3847/1538-4357/ad09be",
+   "doctype": "article",
+   "arxiv": "2307.00710",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023ApJS..265...10Y",
+   "title": "Simultaneous Time-monitoring Observations of H<SUB>2</SUB>O and SiO Masers toward the Supergiant VX Sagittarii",
+   "year": 2023,
+   "authors": [
+    "Yoon, Dong-Hwan",
+    "Cho, Se-Hyung",
+    "Yang, Haneul"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "265",
+   "page": "10",
+   "doi": "10.3847/1538-4365/acac8c",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023ApJS..268...51L",
+   "title": "Grids of Wolf-Rayet Stars Using MESA with the k - ω Model: From 25 to 120 M <SUB>☉</SUB> at Z = 0.02",
+   "year": 2023,
+   "authors": [
+    "Li, Zhi",
+    "Li, Yan"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "268",
+   "page": "51",
+   "doi": "10.3847/1538-4365/aced88",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023BAAA...64..124B",
+   "title": "Linking massive stars to their natal molecular clouds: a preliminary analysis",
+   "year": 2023,
+   "authors": [
+    "Blanco, A. B.",
+    "Cichowolski, S.",
+    "Suad, L. A."
+   ],
+   "n_authors": 3,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "64",
+   "page": "124",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023FaDi..245..609Z",
+   "title": "Predicting observable infrared signatures of nanosilicates in the diffuse interstellar medium",
+   "year": 2023,
+   "authors": [
+    "Zeegers, Sascha T.",
+    "Guiu, Joan Mariñoso",
+    "Kemper, Francisca"
+   ],
+   "n_authors": 5,
+   "pub": "Faraday Discussions",
+   "volume": "245",
+   "page": "609",
+   "doi": "10.1039/D3FD00055A",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023Galax..11...76K",
+   "title": "Dense Molecular Environments of B[e] Supergiants and Yellow Hypergiants",
+   "year": 2023,
+   "authors": [
+    "Kraus, Michaela",
+    "Kourniotis, Michalis",
+    "Arias, María Laura"
+   ],
+   "n_authors": 5,
+   "pub": "Galaxies",
+   "volume": "11",
+   "page": "76",
+   "doi": "10.3390/galaxies11030076",
+   "doctype": "article",
+   "arxiv": "2306.10911",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023INASR...8..230K",
+   "title": "Massive stars in UV",
+   "year": 2023,
+   "authors": [
+    "Kholtygin, A. F."
+   ],
+   "n_authors": 1,
+   "pub": "INASAN Science Reports",
+   "volume": "8",
+   "page": "230",
+   "doi": "10.51194/INASAN.2023.8.5.005",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023MNRAS.518.1543W",
+   "title": "Chemical evolution of fluorine in the Milky Way",
+   "year": 2023,
+   "authors": [
+    "Womack, Kate A.",
+    "Vincenzo, Fiorenzo",
+    "Gibson, Brad K."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "518",
+   "page": "1543",
+   "doi": "10.1093/mnras/stac3180",
+   "doctype": "article",
+   "arxiv": "2211.00402",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023MNRAS.518.3211S",
+   "title": "Smoke on the wind: dust nucleation in the archetype colliding-wind pinwheel WR 104",
+   "year": 2023,
+   "authors": [
+    "Soulain, A.",
+    "Lamberts, A.",
+    "Millour, F."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "518",
+   "page": "3211",
+   "doi": "10.1093/mnras/stac2999",
+   "doctype": "article",
+   "arxiv": "2209.01884",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023MNRAS.522.2655G",
+   "title": "A MUSE view of the multiple interacting system HCG 31",
+   "year": 2023,
+   "authors": [
+    "Gómez-Espinoza, Diego A.",
+    "Torres-Flores, S.",
+    "Firpo, V."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "522",
+   "page": "2655",
+   "doi": "10.1093/mnras/stad1084",
+   "doctype": "article",
+   "arxiv": "2304.02857",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023MNRAS.524.1529S",
+   "title": "Very massive stars and pair-instability supernovae: mass-loss framework for low metallicity",
+   "year": 2023,
+   "authors": [
+    "Sabhahit, Gautham N.",
+    "Vink, Jorick S.",
+    "Sander, Andreas A. C."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "524",
+   "page": "1529",
+   "doi": "10.1093/mnras/stad1888",
+   "doctype": "article",
+   "arxiv": "2306.11785",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023MNRAS.526..534H",
+   "title": "Stellar wind yields of very massive stars",
+   "year": 2023,
+   "authors": [
+    "Higgins, Erin R.",
+    "Vink, Jorick S.",
+    "Hirschi, Raphael"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "526",
+   "page": "534",
+   "doi": "10.1093/mnras/stad2537",
+   "doctype": "article",
+   "arxiv": "2308.10941",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023MNRAS.526.4335W",
+   "title": "Evolutionary tracks of massive stars with different rotation and metallicity in neutrino H-R diagram",
+   "year": 2023,
+   "authors": [
+    "Wang, Hao",
+    "Zhu, Chunhua",
+    "Liu, Helei"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "526",
+   "page": "4335",
+   "doi": "10.1093/mnras/stad3071",
+   "doctype": "article",
+   "arxiv": "2310.02824",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023MNRAS.526L..26B",
+   "title": "A model for GN-z11: top-heavy stellar initial mass functions in forming galactic nuclei and ultra-compact dwarfs",
+   "year": 2023,
+   "authors": [
+    "Bekki, Kenji",
+    "Tsujimoto, Takuji"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "526",
+   "page": "L26",
+   "doi": "10.1093/mnrasl/slad108",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023SASS...42...87M",
+   "title": "A New Eruptive Variable in M33",
+   "year": 2023,
+   "authors": [
+    "Martin, John C."
+   ],
+   "n_authors": 1,
+   "pub": "42nd Annual Conference of the Society for Astronomical Sciences (SAS-2023)",
+   "volume": null,
+   "page": "87",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2023TJAA....4S.138K",
+   "title": "Formation and Evolution of Super Massive Stars",
+   "year": 2023,
+   "authors": [
+    "Koçak, Dolunay"
+   ],
+   "n_authors": 1,
+   "pub": "Turkish Journal of Astronomy and Astrophysics",
+   "volume": "4",
+   "page": "138",
+   "doi": "10.55064/tjaa.1203615",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

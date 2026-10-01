@@ -1,0 +1,676 @@
+{
+ "year": 2017,
+ "query_version": 2,
+ "protocol": "docs/protocol.md, version 2 (2026-09-30)",
+ "run": "2026-09-30T22:38:56+00:00",
+ "counts": {
+  "Q1": 32
+ },
+ "hits": [
+  {
+   "bibcode": "2017A&A...597A...9W",
+   "title": "VLTI/AMBER spectro-interferometry of the late-type supergiants V766 Cen (=HR 5171 A), σ Oph, BM Sco, and HD 206859",
+   "year": 2017,
+   "authors": [
+    "Wittkowski, M.",
+    "Arroyo-Torres, B.",
+    "Marcaide, J. M."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "597",
+   "page": "A9",
+   "doi": "10.1051/0004-6361/201629349",
+   "doctype": "article",
+   "arxiv": "1610.01927",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017A&A...597A..71S",
+   "title": "Metallicity dependence of envelope inflation in massive stars",
+   "year": 2017,
+   "authors": [
+    "Sanyal, D.",
+    "Langer, N.",
+    "Szécsi, D."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "597",
+   "page": "A71",
+   "doi": "10.1051/0004-6361/201629612",
+   "doctype": "article",
+   "arxiv": "1611.07280",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017A&A...597A..99W",
+   "title": "ALMA Compact Array observations of the Fried Egg nebula. Evidence for large-scale asymmetric mass-loss from the yellow hypergiant IRAS 17163-3907",
+   "year": 2017,
+   "authors": [
+    "Wallström, S. H. J.",
+    "Lagadec, E.",
+    "Muller, S."
+   ],
+   "n_authors": 15,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "597",
+   "page": "A99",
+   "doi": "10.1051/0004-6361/201628416",
+   "doctype": "article",
+   "arxiv": "1612.02510",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017A&A...599A..97H",
+   "title": "Insights into the chemical composition of the metal-poor Milky Way halo globular cluster <ASTROBJ>NGC 6426</ASTROBJ>",
+   "year": 2017,
+   "authors": [
+    "Hanke, M.",
+    "Koch, A.",
+    "Hansen, C. J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "599",
+   "page": "A97",
+   "doi": "10.1051/0004-6361/201629650",
+   "doctype": "article",
+   "arxiv": "1612.05989",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017A&A...602A..91B",
+   "title": "Studying the photometric and spectroscopic variability of the magnetic hot supergiant ζ Orionis Aa",
+   "year": 2017,
+   "authors": [
+    "Buysschaert, B.",
+    "Neiner, C.",
+    "Richardson, N. D."
+   ],
+   "n_authors": 17,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "602",
+   "page": "A91",
+   "doi": "10.1051/0004-6361/201630318",
+   "doctype": "article",
+   "arxiv": "1704.00576",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017A&A...603A..77H",
+   "title": "Simultaneous 183 GHz H<SUB>2</SUB>O maser and SiO observations towards evolved stars using APEX SEPIA Band 5",
+   "year": 2017,
+   "authors": [
+    "Humphreys, E. M. L.",
+    "Immer, K.",
+    "Gray, M. D."
+   ],
+   "n_authors": 13,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "603",
+   "page": "A77",
+   "doi": "10.1051/0004-6361/201730718",
+   "doctype": "article",
+   "arxiv": "1704.02133",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017A&A...603A..92V",
+   "title": "Magnetically aligned dust and SiO maser polarisation in the envelope of the red supergiant VY Canis Majoris",
+   "year": 2017,
+   "authors": [
+    "Vlemmings, W. H. T.",
+    "Khouri, T.",
+    "Martí-Vidal, I."
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "603",
+   "page": "A92",
+   "doi": "10.1051/0004-6361/201730735",
+   "doctype": "article",
+   "arxiv": "1703.02084",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017A&A...603A.120V",
+   "title": "Wolf-Rayet spin at low metallicity and its implication for black hole formation channels",
+   "year": 2017,
+   "authors": [
+    "Vink, Jorick S.",
+    "Harries, Tim J."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "603",
+   "page": "A120",
+   "doi": "10.1051/0004-6361/201730503",
+   "doctype": "article",
+   "arxiv": "1703.09857",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017A&A...608A..34G",
+   "title": "On the optically thick winds of Wolf-Rayet stars",
+   "year": 2017,
+   "authors": [
+    "Gräfener, G.",
+    "Owocki, S. P.",
+    "Grassitelli, L."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "608",
+   "page": "A34",
+   "doi": "10.1051/0004-6361/201731590",
+   "doctype": "article",
+   "arxiv": "1710.04543",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017AJ....154..186K",
+   "title": "Resolving the Circumstellar Environment of the Galactic B[e] Supergiant Star MWC 137 from Large to Small Scales",
+   "year": 2017,
+   "authors": [
+    "Kraus, Michaela",
+    "Liimets, Tiina",
+    "Cappa, Cristina E."
+   ],
+   "n_authors": 13,
+   "pub": "The Astronomical Journal",
+   "volume": "154",
+   "page": "186",
+   "doi": "10.3847/1538-3881/aa8df6",
+   "doctype": "article",
+   "arxiv": "1709.06439",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017AN....338..715S",
+   "title": "Suggestion for the search for TiH<SUB>2</SUB> molecule in an interstellar molecular cloud",
+   "year": 2017,
+   "authors": [
+    "Sharma, M. K.",
+    "Musrif, P. G.",
+    "Sharma, M."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomische Nachrichten",
+   "volume": "338",
+   "page": "715",
+   "doi": "10.1002/asna.201613142",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017Ap&SS.362..168K",
+   "title": "Suggestion for the detection of TiO<SUB>2</SUB> in interstellar medium",
+   "year": 2017,
+   "authors": [
+    "Kumar Sharma, Mohit",
+    "Sharma, Monika",
+    "Chandra, Suresh"
+   ],
+   "n_authors": 3,
+   "pub": "Astrophysics and Space Science",
+   "volume": "362",
+   "page": "168",
+   "doi": "10.1007/s10509-017-3152-6",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017ApJ...834..185K",
+   "title": "Characterizing the Population of Bright Infrared Sources in the Small Magellanic Cloud",
+   "year": 2017,
+   "authors": [
+    "Kraemer, K. E.",
+    "Sloan, G. C.",
+    "Wood, P. R."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "834",
+   "page": "185",
+   "doi": "10.3847/1538-4357/834/2/185",
+   "doctype": "article",
+   "arxiv": "1612.04849",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017ApJ...835...50J",
+   "title": "Fluorine in the Solar Neighborhood: No Evidence for the Neutrino Process",
+   "year": 2017,
+   "authors": [
+    "Jönsson, H.",
+    "Ryde, N.",
+    "Spitoni, E."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "835",
+   "page": "50",
+   "doi": "10.3847/1538-4357/835/1/50",
+   "doctype": "article",
+   "arxiv": "1612.04384",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017ApJ...836...65M",
+   "title": "Red Supergiants in the Inner Galaxy: Stellar Properties",
+   "year": 2017,
+   "authors": [
+    "Messineo, Maria",
+    "Zhu, Qingfeng",
+    "Menten, Karl M."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "836",
+   "page": "65",
+   "doi": "10.3847/1538-4357/836/1/65",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017ApJ...843L...2C",
+   "title": "Searching for Interstellar {{\\rm{C}}}_{60}^{+} Using a New Method for High Signal-to-noise HST/STIS Spectroscopy",
+   "year": 2017,
+   "authors": [
+    "Cordiner, M. A.",
+    "Cox, N. L. J.",
+    "Lallement, R."
+   ],
+   "n_authors": 12,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "843",
+   "page": "L2",
+   "doi": "10.3847/2041-8213/aa78f7",
+   "doctype": "article",
+   "arxiv": "1704.01501",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017ApJ...846...76T",
+   "title": "Hot Gas in the Wolf-Rayet Nebula NGC 3199",
+   "year": 2017,
+   "authors": [
+    "Toalá, J. A.",
+    "Marston, A. P.",
+    "Guerrero, M. A."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "846",
+   "page": "76",
+   "doi": "10.3847/1538-4357/aa8554",
+   "doctype": "article",
+   "arxiv": "1708.02177",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017ApJ...851...65D",
+   "title": "Dense Molecular Clumps in the Envelope of the Yellow Hypergiant IRC+10420",
+   "year": 2017,
+   "authors": [
+    "Dinh-V-Trung",
+    "Wong, Ka Tat",
+    "Lim, Jeremy"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "851",
+   "page": "65",
+   "doi": "10.3847/1538-4357/aa932b",
+   "doctype": "article",
+   "arxiv": "1710.05543",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017AstL...43..265U",
+   "title": "Spectroscopic studies of yellow supergiants in the Cepheid instability strip",
+   "year": 2017,
+   "authors": [
+    "Usenko, I. A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy Letters",
+   "volume": "43",
+   "page": "265",
+   "doi": "10.1134/S1063773717040090",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017JASS...34..199Y",
+   "title": "Chemical Composition of RM_1-390 - Large Magellanic Cloud Red Supergiant",
+   "year": 2017,
+   "authors": [
+    "Yushchenko, Alexander V.",
+    "Jeong, Yeuncheol",
+    "Gopka, Vira F."
+   ],
+   "n_authors": 6,
+   "pub": "Journal of Astronomy and Space Sciences",
+   "volume": "34",
+   "page": "199",
+   "doi": "10.5140/JASS.2017.34.3.199",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017KFNT...33e...3Y",
+   "title": "The peculiarities of chemical elements abundances in the atmosphere of PMMR23 - red supergiant of Small Magellanic Cloud, as a result of interstellar gas accretion",
+   "year": 2017,
+   "authors": [
+    "Yushchenko, A. V.",
+    "Gopka, V. F.",
+    "Shavrina, A. V."
+   ],
+   "n_authors": 11,
+   "pub": "Kinematika i Fizika Nebesnykh Tel",
+   "volume": "33",
+   "page": "3",
+   "doi": "10.15407/kfnt2017.05.003",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017KPCB...33..199Y",
+   "title": "Peculiarities of the abundance of chemical elements in the atmosphere of PMMR23-red supergiant in the Small Magellanic Cloud due to interstellar gas accretion",
+   "year": 2017,
+   "authors": [
+    "Yushchenko, A. V.",
+    "Gopka, V. F.",
+    "Shavrina, A. V."
+   ],
+   "n_authors": 11,
+   "pub": "Kinematics and Physics of Celestial Bodies",
+   "volume": "33",
+   "page": "199",
+   "doi": "10.3103/S0884591317050075",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017MNRAS.466...34L",
+   "title": "A study of the low-luminosity Type II-Plateau supernova 2008bk",
+   "year": 2017,
+   "authors": [
+    "Lisakov, S. M.",
+    "Dessart, Luc",
+    "Hillier, D. John"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "466",
+   "page": "34",
+   "doi": "10.1093/mnras/stw3035",
+   "doctype": "article",
+   "arxiv": "1611.06809",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017MNRAS.468.2416M",
+   "title": "Search for polycyclic aromatic hydrocarbons in the outflows from dust-producing Wolf-Rayet stars",
+   "year": 2017,
+   "authors": [
+    "Marchenko, Sergey V.",
+    "Moffat, A. F. J."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "468",
+   "page": "2416",
+   "doi": "10.1093/mnras/stx563",
+   "doctype": "article",
+   "arxiv": "1703.01236",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017MNRAS.468.2482L",
+   "title": "Searching for globular cluster-like abundance patterns in young massive clusters - II. Results from the Antennae galaxies",
+   "year": 2017,
+   "authors": [
+    "Lardo, C.",
+    "Cabrera-Ziri, I.",
+    "Davies, B."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "468",
+   "page": "2482",
+   "doi": "10.1093/mnras/stx628",
+   "doctype": "article",
+   "arxiv": "1703.04591",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017MNRAS.471.3245Y",
+   "title": "Instability, finite amplitude pulsation and mass-loss in models of massive OB-type stars",
+   "year": 2017,
+   "authors": [
+    "Yadav, Abhay Pratap",
+    "Glatzel, Wolfgang"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "471",
+   "page": "3245",
+   "doi": "10.1093/mnras/stx1808",
+   "doctype": "article",
+   "arxiv": "1802.01495",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017MNRAS.471.3529S",
+   "title": "The planetary nebula IC 4776 and its post-common-envelope binary central star",
+   "year": 2017,
+   "authors": [
+    "Sowicka, Paulina",
+    "Jones, David",
+    "Corradi, Romano L. M."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "471",
+   "page": "3529",
+   "doi": "10.1093/mnras/stx1697",
+   "doctype": "article",
+   "arxiv": "1706.08766",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017MNRAS.471.3599A",
+   "title": "Young LMC clusters: the role of red supergiants and multiple stellar populations in their integrated light and CMDs",
+   "year": 2017,
+   "authors": [
+    "Asa'd, Randa S.",
+    "Vazdekis, Alexandre",
+    "Cerviño, Miguel"
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "471",
+   "page": "3599",
+   "doi": "10.1093/mnras/stx1824",
+   "doctype": "article",
+   "arxiv": "1708.00369",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017Natur.548..310O",
+   "title": "Vigorous atmospheric motion in the red supergiant star Antares",
+   "year": 2017,
+   "authors": [
+    "Ohnaka, K.",
+    "Weigelt, G.",
+    "Hofmann, K.-H."
+   ],
+   "n_authors": 3,
+   "pub": "Nature",
+   "volume": "548",
+   "page": "310",
+   "doi": "10.1038/nature23445",
+   "doctype": "article",
+   "arxiv": "1708.06372",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017PASJ...69L...5F",
+   "title": "Formation of the young massive cluster R136 triggered by tidally-driven colliding H i flows",
+   "year": 2017,
+   "authors": [
+    "Fukui, Yasuo",
+    "Tsuge, Kisetsu",
+    "Sano, Hidetoshi"
+   ],
+   "n_authors": 7,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "69",
+   "page": "L5",
+   "doi": "10.1093/pasj/psx032",
+   "doctype": "article",
+   "arxiv": "1703.01075",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017PASJ...69L..10S",
+   "title": "Strong magnetic field generated by the extreme oxygen-rich red supergiant VY Canis Majoris",
+   "year": 2017,
+   "authors": [
+    "Shinnaga, Hiroko",
+    "Claussen, Mark J.",
+    "Yamamoto, Satoshi"
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "69",
+   "page": "L10",
+   "doi": "10.1093/pasj/psx110",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017TJPh...41..367S",
+   "title": "LIME: Semiautomated line measurement and identification from stellar spectra",
+   "year": 2017,
+   "authors": [
+    "Sahin, T."
+   ],
+   "n_authors": 1,
+   "pub": "Turkish Journal of Physics",
+   "volume": "41",
+   "page": "367",
+   "doi": "10.3906/fiz-1704-13",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

@@ -1,0 +1,847 @@
+{
+ "year": 2020,
+ "query_version": 2,
+ "protocol": "docs/protocol.md, version 2 (2026-09-30)",
+ "run": "2026-09-30T22:32:55+00:00",
+ "counts": {
+  "Q1": 40
+ },
+ "hits": [
+  {
+   "bibcode": "2020A&A...634A.118M",
+   "title": "The Tarantula Massive Binary Monitoring. III. Atmosphere analysis of double-lined spectroscopic systems",
+   "year": 2020,
+   "authors": [
+    "Mahy, L.",
+    "Sana, H.",
+    "Abdul-Masih, M."
+   ],
+   "n_authors": 20,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "634",
+   "page": "A118",
+   "doi": "10.1051/0004-6361/201936151",
+   "doctype": "article",
+   "arxiv": "1912.08107",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...635A.160C",
+   "title": "VLTI-PIONIER imaging of the red supergiant V602 Carinae",
+   "year": 2020,
+   "authors": [
+    "Climent, J. B.",
+    "Wittkowski, M.",
+    "Chiavassa, A."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "635",
+   "page": "A160",
+   "doi": "10.1051/0004-6361/201936734",
+   "doctype": "article",
+   "arxiv": "2002.09243",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...636A.104B",
+   "title": "Evolutionary roads leading to low effective spins, high black hole masses, and O1/O2 rates for LIGO/Virgo binary black holes",
+   "year": 2020,
+   "authors": [
+    "Belczynski, K.",
+    "Klencki, J.",
+    "Fields, C. E."
+   ],
+   "n_authors": 34,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "636",
+   "page": "A104",
+   "doi": "10.1051/0004-6361/201936528",
+   "doctype": "article",
+   "arxiv": "1706.07053",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...637A..64M",
+   "title": "COBRaS: The e-MERLIN 21 cm Legacy survey of Cygnus OB2",
+   "year": 2020,
+   "authors": [
+    "Morford, J. C.",
+    "Fenech, D. M.",
+    "Prinja, R. K."
+   ],
+   "n_authors": 15,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "637",
+   "page": "A64",
+   "doi": "10.1051/0004-6361/201731379",
+   "doctype": "article",
+   "arxiv": "2001.06363",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...638A..19B",
+   "title": "Submillimetre water masers at 437, 439, 471, and 474 GHz towards evolved stars. APEX observations and radiative transfer modelling",
+   "year": 2020,
+   "authors": [
+    "Bergman, P.",
+    "Humphreys, E. M. L."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "638",
+   "page": "A19",
+   "doi": "10.1051/0004-6361/202037774",
+   "doctype": "article",
+   "arxiv": "2005.12624",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...638A..55K",
+   "title": "Massive donors in interacting binaries: effect of metallicity",
+   "year": 2020,
+   "authors": [
+    "Klencki, Jakub",
+    "Nelemans, Gijs",
+    "Istrate, Alina G."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "638",
+   "page": "A55",
+   "doi": "10.1051/0004-6361/202037694",
+   "doctype": "article",
+   "arxiv": "2004.00628",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...639A.116Y",
+   "title": "Evolved massive stars at low metallicity. II. Red supergiant stars in the Small Magellanic Cloud",
+   "year": 2020,
+   "authors": [
+    "Yang, Ming",
+    "Bonanos, Alceste Z.",
+    "Jiang, Bi-Wei"
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "639",
+   "page": "A116",
+   "doi": "10.1051/0004-6361/201937168",
+   "doctype": "article",
+   "arxiv": "2005.10108",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...642A..67T",
+   "title": "Three-dimensional modeling from the onset of the SN to the full-fledged SNR. Role of an initial ejecta anisotropy on matter mixing",
+   "year": 2020,
+   "authors": [
+    "Tutone, A.",
+    "Orlando, S.",
+    "Miceli, M."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "642",
+   "page": "A67",
+   "doi": "10.1051/0004-6361/202038336",
+   "doctype": "article",
+   "arxiv": "2009.01157",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...644A..62C",
+   "title": "The historical record of massive star formation in Cygnus",
+   "year": 2020,
+   "authors": [
+    "Comerón, F.",
+    "Djupvik, A. A.",
+    "Schneider, N."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "644",
+   "page": "A62",
+   "doi": "10.1051/0004-6361/202039188",
+   "doctype": "article",
+   "arxiv": "2009.12779",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...644A.136A",
+   "title": "Three open clusters containing Cepheids: NGC 6649, NGC 6664, and Berkeley 55",
+   "year": 2020,
+   "authors": [
+    "Alonso-Santiago, J.",
+    "Negueruela, I.",
+    "Marco, A."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "644",
+   "page": "A136",
+   "doi": "10.1051/0004-6361/202038495",
+   "doctype": "article",
+   "arxiv": "2009.12418",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020AASP...10....7E",
+   "title": "Ammonia in circumstellar environment of V Cyg",
+   "year": 2020,
+   "authors": [
+    "Etmański, B.",
+    "Schmidt, M. R.",
+    "Szczerba, R."
+   ],
+   "n_authors": 3,
+   "pub": "Advances in Astronomy and Space Physics",
+   "volume": "10",
+   "page": "7",
+   "doi": "10.17721/2227-1481.10.7-11",
+   "doctype": "article",
+   "arxiv": "1911.09456",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020AJ....160...65M",
+   "title": "Massive Stars in Molecular Clouds Rich in High-energy Sources: The Bridge of G332.809-0.132 and CS 78 in NGC 6334",
+   "year": 2020,
+   "authors": [
+    "Messineo, Maria",
+    "Menten, Karl M.",
+    "Figer, Donald F."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "160",
+   "page": "65",
+   "doi": "10.3847/1538-3881/ab9950",
+   "doctype": "article",
+   "arxiv": "2007.11074",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...888..111O",
+   "title": "Matter Mixing in Aspherical Core-collapse Supernovae: Three-dimensional Simulations with Single-star and Binary Merger Progenitor Models for SN 1987A",
+   "year": 2020,
+   "authors": [
+    "Ono, Masaomi",
+    "Nagataki, Shigehiro",
+    "Ferrand, Gilles"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "888",
+   "page": "111",
+   "doi": "10.3847/1538-4357/ab5dba",
+   "doctype": "article",
+   "arxiv": "1912.02234",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...890...44B",
+   "title": "ALMA Observations Reveal No Preferred Outflow-filament and Outflow-magnetic Field Orientations in Protoclusters",
+   "year": 2020,
+   "authors": [
+    "Baug, T.",
+    "Wang, Ke",
+    "Liu, Tie"
+   ],
+   "n_authors": 15,
+   "pub": "The Astrophysical Journal",
+   "volume": "890",
+   "page": "44",
+   "doi": "10.3847/1538-4357/ab66b6",
+   "doctype": "article",
+   "arxiv": "1912.13240",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...890L..10K",
+   "title": "Systematic Variations of CO J = 2-1/1-0 Ratio and Their Implications in The Nearby Barred Spiral Galaxy M83",
+   "year": 2020,
+   "authors": [
+    "Koda, Jin",
+    "Sawada, Tsuyoshi",
+    "Sakamoto, Kazushi"
+   ],
+   "n_authors": 21,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "890",
+   "page": "L10",
+   "doi": "10.3847/2041-8213/ab70b7",
+   "doctype": "article",
+   "arxiv": "2001.11043",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...892L..23M",
+   "title": "CO, Water, and Tentative Methanol in η Carinae Approaching Periastron",
+   "year": 2020,
+   "authors": [
+    "Morris, Patrick W.",
+    "Charnley, Steven B.",
+    "Corcoran, Michael"
+   ],
+   "n_authors": 15,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "892",
+   "page": "L23",
+   "doi": "10.3847/2041-8213/ab784a",
+   "doctype": "article",
+   "arxiv": "2002.11053",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...893...37R",
+   "title": "Fluorine in the Solar Neighborhood: The Need for Several Cosmic Sources",
+   "year": 2020,
+   "authors": [
+    "Ryde, Nils",
+    "Jönsson, Henrik",
+    "Mace, Gregory"
+   ],
+   "n_authors": 17,
+   "pub": "The Astrophysical Journal",
+   "volume": "893",
+   "page": "37",
+   "doi": "10.3847/1538-4357/ab7eb1",
+   "doctype": "article",
+   "arxiv": "2003.04656",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...898...80Y",
+   "title": "Distances and Statistics of Local Molecular Clouds in the First Galactic Quadrant",
+   "year": 2020,
+   "authors": [
+    "Yan, Qing-Zeng",
+    "Yang, Ji",
+    "Su, Yang"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "898",
+   "page": "80",
+   "doi": "10.3847/1538-4357/ab9f9c",
+   "doctype": "article",
+   "arxiv": "2006.13654",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...900..138A",
+   "title": "Analysis of Red Supergiants in VDBH 222",
+   "year": 2020,
+   "authors": [
+    "Asa'd, Randa",
+    "Kovalev, M.",
+    "Davies, B."
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "900",
+   "page": "138",
+   "doi": "10.3847/1538-4357/aba439",
+   "doctype": "article",
+   "arxiv": "2007.06583",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...901...22S",
+   "title": "A Search for Light Hydrides in the Envelopes of Evolved Stars",
+   "year": 2020,
+   "authors": [
+    "Siebert, Mark A.",
+    "Simon, Ignacio",
+    "Shingledecker, Christopher N."
+   ],
+   "n_authors": 10,
+   "pub": "The Astrophysical Journal",
+   "volume": "901",
+   "page": "22",
+   "doi": "10.3847/1538-4357/abac0e",
+   "doctype": "article",
+   "arxiv": "2008.01100",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...901..135O",
+   "title": "Cool, Luminous, and Highly Variable Stars in the Magellanic Clouds from ASAS-SN: Implications for Thorne-Żytkow Objects and Super-asymptotic Giant Branch Stars",
+   "year": 2020,
+   "authors": [
+    "O'Grady, Anna J. G.",
+    "Drout, Maria R.",
+    "Shappee, B. J."
+   ],
+   "n_authors": 12,
+   "pub": "The Astrophysical Journal",
+   "volume": "901",
+   "page": "135",
+   "doi": "10.3847/1538-4357/abafad",
+   "doctype": "article",
+   "arxiv": "2008.06563",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...903...71E",
+   "title": "High-level Ab Initio Studies of the Spectroscopic Properties of Triatomic [Al, S, O]<SUP>x</SUP> (x = 0, +1) and Its Potential for Detection in Space",
+   "year": 2020,
+   "authors": [
+    "Esposito, Vincent J.",
+    "Trabelsi, Tarek",
+    "Francisco, Joseph S."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "903",
+   "page": "71",
+   "doi": "10.3847/1538-4357/abb8d1",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...904...34H",
+   "title": "The Spatially Resolved Bipolar Nebula of Sakurai's Object. II. Mapping the Planetary Nebula Expansion",
+   "year": 2020,
+   "authors": [
+    "Hinkle, Kenneth H.",
+    "Joyce, Richard R.",
+    "Matheson, Thomas"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "904",
+   "page": "34",
+   "doi": "10.3847/1538-4357/abbd9a",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...904..110D",
+   "title": "Rotational Spectra of Vibrationally Excited AlO and TiO in Oxygen-rich Stars",
+   "year": 2020,
+   "authors": [
+    "Danilovich, T.",
+    "Gottlieb, C. A.",
+    "Decin, L."
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "904",
+   "page": "110",
+   "doi": "10.3847/1538-4357/abc079",
+   "doctype": "article",
+   "arxiv": "2010.06485",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...905...34H",
+   "title": "The Photospheric Temperatures of Betelgeuse during the Great Dimming of 2019/2020: No New Dust Required",
+   "year": 2020,
+   "authors": [
+    "Harper, Graham M.",
+    "Guinan, Edward F.",
+    "Wasatonic, Richard"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "905",
+   "page": "34",
+   "doi": "10.3847/1538-4357/abc1f0",
+   "doctype": "article",
+   "arxiv": "2011.05982",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020CoBAO..67..232P",
+   "title": "INT monitoring survey of Local Group dwarf galaxies: star formation history and chemical enrichment",
+   "year": 2020,
+   "authors": [
+    "Parto, T.",
+    "Dehghani, Sh.",
+    "Javadi, A."
+   ],
+   "n_authors": 15,
+   "pub": "Communications of the Byurakan Astrophysical Observatory",
+   "volume": "67",
+   "page": "232",
+   "doi": "10.52526/25792776-2020.67.2-232",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020FrASS...7...70B",
+   "title": "Asteroseismology of high-mass stars: new insights of stellar interiors with space telescopes",
+   "year": 2020,
+   "authors": [
+    "Bowman, Dominic M."
+   ],
+   "n_authors": 1,
+   "pub": "Frontiers in Astronomy and Space Sciences",
+   "volume": "7",
+   "page": "70",
+   "doi": "10.3389/fspas.2020.578584",
+   "doctype": "article",
+   "arxiv": "2008.11162",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.492.4369T",
+   "title": "Type Ic supernova of a 22 M<SUB>☉</SUB> progenitor",
+   "year": 2020,
+   "authors": [
+    "Teffs, Jacob",
+    "Ertl, Thomas",
+    "Mazzali, Paolo"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "492",
+   "page": "4369",
+   "doi": "10.1093/mnras/staa123",
+   "doctype": "article",
+   "arxiv": "2001.07111",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.493.3548M",
+   "title": "Wind nebulae and supernova remnants of very massive stars",
+   "year": 2020,
+   "authors": [
+    "Meyer, D. M.-A.",
+    "Petrov, M.",
+    "Pohl, M."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "493",
+   "page": "3548",
+   "doi": "10.1093/mnras/staa554",
+   "doctype": "article",
+   "arxiv": "2002.08268",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.493.4308K",
+   "title": "Evidence of an evolved nature of MWC 349A",
+   "year": 2020,
+   "authors": [
+    "Kraus, M.",
+    "Arias, M. L.",
+    "Cidale, L. S."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "493",
+   "page": "4308",
+   "doi": "10.1093/mnras/staa519",
+   "doctype": "article",
+   "arxiv": "2002.07780",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.494...97S",
+   "title": "On the early evolution of massive star clusters: the case of cloud D1 and its embedded cluster in NGC 5253",
+   "year": 2020,
+   "authors": [
+    "Silich, Sergiy",
+    "Tenorio-Tagle, Guillermo",
+    "Martínez-González, Sergio"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "494",
+   "page": "97",
+   "doi": "10.1093/mnras/staa705",
+   "doctype": "article",
+   "arxiv": "2003.04379",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.495..417C",
+   "title": "The ISM local to the runaway star WR16",
+   "year": 2020,
+   "authors": [
+    "Cichowolski, S.",
+    "Duronea, N. U.",
+    "Suad, L. A."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "495",
+   "page": "417",
+   "doi": "10.1093/mnras/staa1153",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.495.2564J",
+   "title": "Exploring chemical homogeneity in dwarf galaxies: a VLT-MUSE study of JKB 18",
+   "year": 2020,
+   "authors": [
+    "James, Bethan L.",
+    "Kumari, Nimisha",
+    "Emerick, Andrew"
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "495",
+   "page": "2564",
+   "doi": "10.1093/mnras/staa1280",
+   "doctype": "article",
+   "arxiv": "2006.10768",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.496..870A",
+   "title": "Three generations of stars: a possible case of triggered star formation",
+   "year": 2020,
+   "authors": [
+    "Areal, M. B.",
+    "Buccino, A.",
+    "Paron, S."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "496",
+   "page": "870",
+   "doi": "10.1093/mnras/staa1543",
+   "doctype": "article",
+   "arxiv": "2006.00120",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.496.2726M",
+   "title": "Helium abundances and its radial gradient from the spectra of H II regions and ring nebulae of the Milky Way",
+   "year": 2020,
+   "authors": [
+    "Méndez-Delgado, J. E.",
+    "Esteban, C.",
+    "García-Rojas, J."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "496",
+   "page": "2726",
+   "doi": "10.1093/mnras/staa1705",
+   "doctype": "article",
+   "arxiv": "2006.06577",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.496.5455K",
+   "title": "Modelling spectra of MN112",
+   "year": 2020,
+   "authors": [
+    "Kostenkov, A.",
+    "Fabrika, S.",
+    "Sholukhova, O."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "496",
+   "page": "5455",
+   "doi": "10.1093/mnras/staa1824",
+   "doctype": "article",
+   "arxiv": "2009.13463",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.496L.122G",
+   "title": "Thermodynamics of dust condensation around the dimming Betelgeuse",
+   "year": 2020,
+   "authors": [
+    "Gupta, Anuj",
+    "Sahijpal, Sandeep"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "496",
+   "page": "L122",
+   "doi": "10.1093/mnrasl/slaa101",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.498.1638K",
+   "title": "Mapping the ionized gas of the metal-poor H II galaxy PHL 293B with MEGARA",
+   "year": 2020,
+   "authors": [
+    "Kehrig, C.",
+    "Iglesias-Páramo, J.",
+    "Vílchez, J. M."
+   ],
+   "n_authors": 17,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "498",
+   "page": "1638",
+   "doi": "10.1093/mnras/staa2299",
+   "doctype": "article",
+   "arxiv": "2009.11600",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.499L.116H",
+   "title": "The search for magnetic fields in two Wolf-Rayet stars and the discovery of a variable magnetic field in WR 55",
+   "year": 2020,
+   "authors": [
+    "Hubrig, S.",
+    "Schöller, M.",
+    "Cikota, A."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "499",
+   "page": "L116",
+   "doi": "10.1093/mnrasl/slaa170",
+   "doctype": "article",
+   "arxiv": "2010.00983",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020Natur.587..387H",
+   "title": "A blue ring nebula from a stellar merger several thousand years ago",
+   "year": 2020,
+   "authors": [
+    "Hoadley, Keri",
+    "Martin, D. Christopher",
+    "Metzger, Brian D."
+   ],
+   "n_authors": 10,
+   "pub": "Nature",
+   "volume": "587",
+   "page": "387",
+   "doi": "10.1038/s41586-020-2893-5",
+   "doctype": "article",
+   "arxiv": "2011.09589",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

@@ -1,0 +1,654 @@
+{
+ "year": 2019,
+ "query_version": 2,
+ "protocol": "docs/protocol.md, version 2 (2026-09-30)",
+ "run": "2026-09-30T22:34:37+00:00",
+ "counts": {
+  "Q1": 31
+ },
+ "hits": [
+  {
+   "bibcode": "2019A&A...623A...8K",
+   "title": "Low-metallicity massive single stars with rotation. II. Predicting spectra and spectral classes of chemically homogeneously evolving stars",
+   "year": 2019,
+   "authors": [
+    "Kubátová, B.",
+    "Szécsi, D.",
+    "Sander, A. A. C."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "623",
+   "page": "A8",
+   "doi": "10.1051/0004-6361/201834360",
+   "doctype": "article",
+   "arxiv": "1810.01267",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...623A..26P",
+   "title": "Are long gamma-ray bursts biased tracers of star formation? Clues from the host galaxies of the Swift/BAT6 complete sample of bright LGRBs. III. Stellar masses, star formation rates, and metallicities at z &gt; 1",
+   "year": 2019,
+   "authors": [
+    "Palmerio, J. T.",
+    "Vergani, S. D.",
+    "Salvaterra, R."
+   ],
+   "n_authors": 14,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "623",
+   "page": "A26",
+   "doi": "10.1051/0004-6361/201834179",
+   "doctype": "article",
+   "arxiv": "1901.02457",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...624A..75A",
+   "title": "Combined asteroseismology, spectroscopy, and astrometry of the CoRoT B2V target HD 170580",
+   "year": 2019,
+   "authors": [
+    "Aerts, C.",
+    "Pedersen, M. G.",
+    "Vermeyen, E."
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "624",
+   "page": "A75",
+   "doi": "10.1051/0004-6361/201834762",
+   "doctype": "article",
+   "arxiv": "1902.04093",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...625A.104R",
+   "title": "Testing massive star evolution, star formation history, and feedback at low metallicity. Spectroscopic analysis of OB stars in the SMC Wing",
+   "year": 2019,
+   "authors": [
+    "Ramachandran, V.",
+    "Hamann, W.-R.",
+    "Oskinova, L. M."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "625",
+   "page": "A104",
+   "doi": "10.1051/0004-6361/201935365",
+   "doctype": "article",
+   "arxiv": "1903.01762",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...627A.114K",
+   "title": "Massive dust clumps in the envelope of the red supergiant VY Canis Majoris",
+   "year": 2019,
+   "authors": [
+    "Kamiński, T."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "627",
+   "page": "A114",
+   "doi": "10.1051/0004-6361/201935408",
+   "doctype": "article",
+   "arxiv": "1903.09558",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...627A.151S",
+   "title": "The Wolf-Rayet binaries of the nitrogen sequence in the Large Magellanic Cloud. Spectroscopy, orbital analysis, formation, and evolution",
+   "year": 2019,
+   "authors": [
+    "Shenar, T.",
+    "Sablowski, D. P.",
+    "Hainich, R."
+   ],
+   "n_authors": 14,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "627",
+   "page": "A151",
+   "doi": "10.1051/0004-6361/201935684",
+   "doctype": "article",
+   "arxiv": "1905.09296",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...629A.117O",
+   "title": "Stellar population astrophysics (SPA) with the TNG. GIANO-B spectroscopy of red supergiants in Alicante 7 and Alicante 10",
+   "year": 2019,
+   "authors": [
+    "Origlia, L.",
+    "Dalessandro, E.",
+    "Sanna, N."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "629",
+   "page": "A117",
+   "doi": "10.1051/0004-6361/201936283",
+   "doctype": "article",
+   "arxiv": "1908.07779",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...631A..24L",
+   "title": "Period-luminosity diagram of long period variables in the Magellanic Clouds. New aspects revealed from Gaia Data Release 2",
+   "year": 2019,
+   "authors": [
+    "Lebzelter, T.",
+    "Trabucchi, M.",
+    "Mowlavi, N."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "631",
+   "page": "A24",
+   "doi": "10.1051/0004-6361/201936395",
+   "doctype": "article",
+   "arxiv": "1909.07924",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...631A..48V",
+   "title": "Pulsations, eruptions, and evolution of four yellow hypergiants",
+   "year": 2019,
+   "authors": [
+    "van Genderen, A. M.",
+    "Lobel, A.",
+    "Nieuwenhuijzen, H."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "631",
+   "page": "A48",
+   "doi": "10.1051/0004-6361/201834358",
+   "doctype": "article",
+   "arxiv": "1910.02460",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...631A.124A",
+   "title": "A comprehensive study of NGC 2345, a young open cluster with a low metallicity",
+   "year": 2019,
+   "authors": [
+    "Alonso-Santiago, J.",
+    "Negueruela, I.",
+    "Marco, A."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "631",
+   "page": "A124",
+   "doi": "10.1051/0004-6361/201936109",
+   "doctype": "article",
+   "arxiv": "1909.04967",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019A&A...632A..28K",
+   "title": "Tomography of cool giant and supergiant star atmospheres. II. Signature of convection in the atmosphere of the red supergiant star μ Cep",
+   "year": 2019,
+   "authors": [
+    "Kravchenko, K.",
+    "Chiavassa, A.",
+    "Van Eck, S."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "632",
+   "page": "A28",
+   "doi": "10.1051/0004-6361/201935809",
+   "doctype": "article",
+   "arxiv": "1910.04657",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019ApJ...872..103G",
+   "title": "Background Infrared Sources for Studying the Galactic Center’s Interstellar Gas",
+   "year": 2019,
+   "authors": [
+    "Geballe, T. R.",
+    "Lambrides, E.",
+    "Schlegelmilch, B."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "872",
+   "page": "103",
+   "doi": "10.3847/1538-4357/aafedc",
+   "doctype": "article",
+   "arxiv": "1902.03528",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019ApJ...874L..26H",
+   "title": "The Unexpected Spectrum of the Innermost Ejecta of the Red Hypergiant VY CMa",
+   "year": 2019,
+   "authors": [
+    "Humphreys, Roberta M.",
+    "Ziurys, L. M.",
+    "Bernal, J. J."
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "874",
+   "page": "L26",
+   "doi": "10.3847/2041-8213/ab11e5",
+   "doctype": "article",
+   "arxiv": "1903.08744",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019ApJ...876..116Q",
+   "title": "Hints of the Existence of C-rich Massive Evolved Stars",
+   "year": 2019,
+   "authors": [
+    "Quintana-Lacaci, Guillermo",
+    "Cernicharo, José",
+    "Agúndez, Marcelino"
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "876",
+   "page": "116",
+   "doi": "10.3847/1538-4357/ab133e",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019ApJ...881...16Y",
+   "title": "One-, Two-, and Three-dimensional Simulations of Oxygen-shell Burning Just before the Core Collapse of Massive Stars",
+   "year": 2019,
+   "authors": [
+    "Yoshida, Takashi",
+    "Takiwaki, Tomoya",
+    "Kotake, Kei"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "881",
+   "page": "16",
+   "doi": "10.3847/1538-4357/ab2b9d",
+   "doctype": "article",
+   "arxiv": "1903.07811",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019ApJ...885...68B",
+   "title": "Influence of Wolf-Rayet Stars on Surrounding Star-forming Molecular Clouds",
+   "year": 2019,
+   "authors": [
+    "Baug, T.",
+    "de Grijs, Richard",
+    "Dewangan, L. K."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "885",
+   "page": "68",
+   "doi": "10.3847/1538-4357/ab46be",
+   "doctype": "article",
+   "arxiv": "1909.01996",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019ApJ...887....4D",
+   "title": "Carnegie Supernova Project-II: Near-infrared Spectroscopic Diversity of Type II Supernovae",
+   "year": 2019,
+   "authors": [
+    "Davis, S.",
+    "Hsiao, E. Y.",
+    "Ashall, C."
+   ],
+   "n_authors": 27,
+   "pub": "The Astrophysical Journal",
+   "volume": "887",
+   "page": "4",
+   "doi": "10.3847/1538-4357/ab4c40",
+   "doctype": "article",
+   "arxiv": "1910.03410",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019Galax...7...79M",
+   "title": "The History Goes On: Century Long Study of Romano's Star",
+   "year": 2019,
+   "authors": [
+    "Maryeva, Olga",
+    "Viotti, Roberto F.",
+    "Koenigsberger, Gloria"
+   ],
+   "n_authors": 6,
+   "pub": "Galaxies",
+   "volume": "7",
+   "page": "79",
+   "doi": "10.3390/galaxies7030079",
+   "doctype": "article",
+   "arxiv": "1909.08765",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019M&PS...54.1647K",
+   "title": "Refractory inclusions in carbonaceous chondrites: Records of early solar system processes",
+   "year": 2019,
+   "authors": [
+    "Krot, Alexander N."
+   ],
+   "n_authors": 1,
+   "pub": "Meteoritics and Planetary Science",
+   "volume": "54",
+   "page": "1647",
+   "doi": "10.1111/maps.13350",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.482.1651B",
+   "title": "A slowly expanding torus associated with the candidate LBV MGE 042.0787+00.5084",
+   "year": 2019,
+   "authors": [
+    "Bordiu, Cristobal",
+    "Rizzo, J. Ricardo",
+    "Ritacco, Alessia"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "482",
+   "page": "1651",
+   "doi": "10.1093/mnras/sty2726",
+   "doctype": "article",
+   "arxiv": "1810.04897",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.482.3803P",
+   "title": "Optical spectroscopy of star-forming regions in dwarf Wolf-Rayet galaxies",
+   "year": 2019,
+   "authors": [
+    "Paswan, A.",
+    "Omar, A.",
+    "Jaiswal, S."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "482",
+   "page": "3803",
+   "doi": "10.1093/mnras/sty2933",
+   "doctype": "article",
+   "arxiv": "1810.12768",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.483..887D",
+   "title": "The surface abundances of red supergiants at core collapse",
+   "year": 2019,
+   "authors": [
+    "Davies, Ben",
+    "Dessart, Luc"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "483",
+   "page": "887",
+   "doi": "10.1093/mnras/sty3138",
+   "doctype": "article",
+   "arxiv": "1811.04087",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.483.3792K",
+   "title": "A new outburst of the yellow hypergiant star ρ Cas",
+   "year": 2019,
+   "authors": [
+    "Kraus, M.",
+    "Kolka, I.",
+    "Aret, A."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "483",
+   "page": "3792",
+   "doi": "10.1093/mnras/sty3375",
+   "doctype": "article",
+   "arxiv": "1812.03065",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.485.2417M",
+   "title": "NOEMA maps the CO J = 2 - 1 environment of the red supergiant μ Cep",
+   "year": 2019,
+   "authors": [
+    "Montargès, M.",
+    "Homan, W.",
+    "Keller, D."
+   ],
+   "n_authors": 11,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "485",
+   "page": "2417",
+   "doi": "10.1093/mnras/stz397",
+   "doctype": "article",
+   "arxiv": "1903.07129",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.485.5843K",
+   "title": "The effects of surface fossil magnetic fields on massive star evolution: I. Magnetic field evolution, mass-loss quenching, and magnetic braking",
+   "year": 2019,
+   "authors": [
+    "Keszthelyi, Z.",
+    "Meynet, G.",
+    "Georgy, C."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "485",
+   "page": "5843",
+   "doi": "10.1093/mnras/stz772",
+   "doctype": "article",
+   "arxiv": "1902.09333",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.489.2595H",
+   "title": "A CO-multilayer outer atmosphere for eight evolved stars revealed with VLTI/AMBER",
+   "year": 2019,
+   "authors": [
+    "Hadjara, M.",
+    "Cruzalèbes, P.",
+    "Nitschelm, C."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "489",
+   "page": "2595",
+   "doi": "10.1093/mnras/stz2240",
+   "doctype": "article",
+   "arxiv": "1909.03997",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.489.4497Y",
+   "title": "Chemical evolution of HC<SUB>3</SUB>N in dense molecular clouds",
+   "year": 2019,
+   "authors": [
+    "Yu, Naiping",
+    "Wang, Jun-Jie",
+    "Xu, Jin-Long"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "489",
+   "page": "4497",
+   "doi": "10.1093/mnras/stz2431",
+   "doctype": "article",
+   "arxiv": "1910.07222",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.490.1620K",
+   "title": "Heterogeneous evolution of the Galaxy and the origin of the short-lived nuclides in the early solar system",
+   "year": 2019,
+   "authors": [
+    "Kaur, Tejpreet",
+    "Sahijpal, Sandeep"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "490",
+   "page": "1620",
+   "doi": "10.1093/mnras/stz2720",
+   "doctype": "article",
+   "arxiv": "1909.10374",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.490.4307O",
+   "title": "Constraining ν-process production of fluorine through cosmic ray nucleosynthesis",
+   "year": 2019,
+   "authors": [
+    "Olive, Keith A.",
+    "Vangioni, Elisabeth"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "490",
+   "page": "4307",
+   "doi": "10.1093/mnras/stz2893",
+   "doctype": "article",
+   "arxiv": "1908.01723",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019NatAs...3..434F",
+   "title": "A hybrid envelope-stripping mechanism for massive stars from supernova nebular spectroscopy",
+   "year": 2019,
+   "authors": [
+    "Fang, Qiliang",
+    "Maeda, Keiichi",
+    "Kuncarayakti, Hanindyo"
+   ],
+   "n_authors": 5,
+   "pub": "Nature Astronomy",
+   "volume": "3",
+   "page": "434",
+   "doi": "10.1038/s41550-019-0710-6",
+   "doctype": "article",
+   "arxiv": "1808.04834",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2019SASS...38...53M",
+   "title": "Update on the M31 and M33 Luminous Stars Survey",
+   "year": 2019,
+   "authors": [
+    "Martin, J. C.",
+    "Kimball, Logan"
+   ],
+   "n_authors": 2,
+   "pub": "38th Annual Conference of the Society for Astronomical Sciences (SAS-2019)",
+   "volume": null,
+   "page": "53",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
