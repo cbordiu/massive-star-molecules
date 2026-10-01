@@ -381,6 +381,52 @@
       return `<div class="table-wrap"><table class="cx-matrix"><thead><tr><th></th>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
     };
 
+    // star picker: suggestions show the star (icon, name) and its class; matching by name or alias
+    const norm = (t) => (t || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9+]/g, "");
+    const wireStarCombo = (input, listEl) => {
+      let items = [], active = -1;
+      const open = (on) => { listEl.hidden = !on; input.setAttribute("aria-expanded", String(on)); };
+      const show = () => {
+        const q = norm(input.value);
+        items = curated.filter((s) => !state.stars.includes(s.id))
+          .map((s) => {
+            const names = [s.name, s.ascii, ...(s.names_seen || []), ...(s.aliases || [])].filter(Boolean);  // names_seen: as the papers write them
+            // one letter: the start of the star's own name; two or more: anywhere in any name or alias
+            const hit = !q ? s.name : q.length < 2 ? (norm(s.name).startsWith(q) ? s.name : null) : names.find((n) => norm(n).includes(q));
+            return hit ? { s, alias: hit !== s.name && hit !== s.ascii ? hit : "", rank: q && norm(s.name).startsWith(q) ? 0 : 1 } : null;
+          })
+          .filter(Boolean).sort((a, b) => a.rank - b.rank || a.s.name.localeCompare(b.s.name, undefined, { numeric: true })).slice(0, 8);
+        active = items.length ? 0 : -1;
+        listEl.innerHTML = items.length ? items.map(({ s, alias }, i) => `<li role="option" id="cx-opt-${i}" data-i="${i}" class="${i === active ? "on" : ""}">
+            ${starIcon(s, 18)}<span class="cx-opt-name">${esc(s.name)}</span>${alias ? `<span class="cx-opt-alias">${esc(alias)}</span>` : ""}<span class="cx-opt-type">${esc(s.type)}</span></li>`).join("")
+          : `<li class="cx-none">No curated star matches</li>`;
+        open(true);
+        listEl.querySelectorAll("li[data-i]").forEach((li) => li.addEventListener("mousedown", (e) => { e.preventDefault(); choose(+li.dataset.i); }));
+      };
+      const mark = () => {
+        listEl.querySelectorAll("li[data-i]").forEach((li) => li.classList.toggle("on", +li.dataset.i === active));
+        input.setAttribute("aria-activedescendant", active >= 0 ? `cx-opt-${active}` : "");
+      };
+      const choose = (i) => {
+        const it = items[i];
+        if (!it) return;
+        state.stars.push(it.s.id); urlState(); render();
+        app.querySelector("#cx-add")?.focus();
+      };
+      input.addEventListener("input", show);
+      input.addEventListener("focus", show);
+      input.addEventListener("blur", () => open(false));
+      input.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          e.preventDefault();
+          if (listEl.hidden) return show();
+          if (items.length) active = (active + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
+          mark();
+        } else if (e.key === "Enter") { e.preventDefault(); choose(active); }
+        else if (e.key === "Escape") open(false);
+      });
+    };
+
     const quickPicks = () => {
       const rank = curated.map((s) => [s, new Set(A.records.filter((r) => r.star === s.id && r.status === "detected").map((r) => r.species)).size]).sort((a, b) => b[1] - a[1]);
       return rank.slice(0, 6).map(([s]) => `<button class="cx-pick" data-add="${s.id}">${starIcon(s, 18)}${esc(s.name)}</button>`).join("");
@@ -390,8 +436,9 @@
       const isStars = state.mode === "stars";
       const sel = isStars ? state.stars : state.groups;
       app.querySelector("#cx-picker").innerHTML = isStars
-        ? `<input id="cx-add" class="cx-input" list="cx-stars" placeholder="${sel.length ? "Add a star…" : "Choose a star…"}" ${sel.length >= MAX ? "disabled" : ""} autocomplete="off">
-           <datalist id="cx-stars">${curated.filter((s) => !state.stars.includes(s.id)).map((s) => `<option value="${esc(s.name)}">${esc(s.type)}</option>`).join("")}</datalist>`
+        ? `<div class="cx-combo"><input id="cx-add" class="cx-input" role="combobox" aria-expanded="false" aria-controls="cx-suggest" aria-autocomplete="list"
+             placeholder="${sel.length ? "Add a star…" : "Choose a star…"}" ${sel.length >= MAX ? "disabled" : ""} autocomplete="off" spellcheck="false">
+           <ul id="cx-suggest" class="cx-suggest" role="listbox" hidden></ul></div>`
         : `<select id="cx-add-group" class="cx-input" ${sel.length >= MAX ? "disabled" : ""}><option value="">${sel.length ? "Add a group…" : "Choose a group…"}</option>${classes.filter((g) => !state.groups.includes(g)).map((g) => `<option value="${esc(g)}">${esc(g)} (${curated.filter((s) => s.type === g).length})</option>`).join("")}</select>`;
       const m = app.querySelector("#cx-matrix");
       if (!sel.length) {
@@ -409,15 +456,7 @@
       app.querySelectorAll("[data-add]").forEach((b) => b.addEventListener("click", () => { state.stars.push(b.dataset.add); urlState(); render(); }));
       app.querySelectorAll("[data-addgroup]").forEach((b) => b.addEventListener("click", () => { state.groups.push(b.dataset.addgroup); urlState(); render(); }));
       const add = app.querySelector("#cx-add");
-      if (add) {
-        const pick = () => {
-          const v = add.value.trim().toLowerCase();
-          const s = curated.find((x) => !state.stars.includes(x.id) && [x.name, x.ascii, ...(x.aliases || [])].some((n) => (n || "").toLowerCase() === v));
-          if (s) { state.stars.push(s.id); urlState(); render(); app.querySelector("#cx-add")?.focus(); }
-        };
-        add.addEventListener("change", pick);
-        add.addEventListener("keydown", (e) => { if (e.key === "Enter") pick(); });
-      }
+      if (add) wireStarCombo(add, app.querySelector("#cx-suggest"));
       app.querySelector("#cx-add-group")?.addEventListener("change", (e) => { if (e.target.value) { state.groups.push(e.target.value); urlState(); render(); } });
       app.querySelectorAll("#cx-mode button").forEach((b) => b.classList.toggle("on", b.dataset.mode === state.mode));
       app.querySelectorAll("#cx-set button").forEach((b) => b.classList.toggle("on", b.dataset.set === state.set));
