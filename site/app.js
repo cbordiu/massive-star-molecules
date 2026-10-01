@@ -1303,7 +1303,8 @@
       renderRecords();
     }));
     wireTooltips(app.querySelector(".star-hero"));
-    wireTooltips(document.getElementById("timeline"));
+    // the history charts exist only for stars with two papers or more
+    ["growth", "timeline"].forEach((id) => { const el = document.getElementById(id); if (el) wireTooltips(el); });
     renderRecords();
   }
 
