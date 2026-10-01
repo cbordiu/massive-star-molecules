@@ -9,6 +9,8 @@ import json
 import re
 from pathlib import Path
 
+from progress import log
+
 ROOT = Path(__file__).resolve().parent.parent
 EXTRACTIONS = ROOT / "extractions"
 OUT = ROOT / "site" / "data" / "atlas.js"
@@ -325,9 +327,9 @@ def main() -> None:
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, indent=1) + ";\n")
-    print(f"{len(records)} records, {len(species)} species, {len(papers)} papers -> {OUT.relative_to(ROOT)}")
+    log("site", f"{len(records)} records, {len(species)} species, {len(papers)} papers -> {OUT.relative_to(ROOT)}")
     for k, v in sorted(species.items()):
-        print(f"  {k:10s} parent={v['parent']:8s} {v['family']:12s} {v['html']}")
+        log("site", f"  {k:10s} parent={v['parent']:8s} {v['family']:12s} {v['html']}")
 
 
 if __name__ == "__main__":

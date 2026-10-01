@@ -31,6 +31,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import fetch_corpus
+from progress import log
 
 ROOT = Path(__file__).resolve().parent.parent
 YEARS = ROOT / "corpus" / "years"
@@ -129,9 +130,10 @@ def main() -> None:
             if sid not in ids:
                 ids.append(sid)
         paper_stars[bib] = ids
-        print(f"{bib}: {', '.join(f'{n} -> {i}' for n, i in zip(r['targets'], ids)) or 'no targets'}", flush=True)
+        log("promote", f"{bib}: {', '.join(f'{n} -> {i}' for n, i in zip(r['targets'], ids)) or 'no targets'}")
 
     STARS.write_text(json.dumps(sorted(stars.values(), key=lambda s: s["id"]), indent=1, ensure_ascii=False) + "\n")
+    log("promote", f"ADS metadata for {len(paper_stars)} paper(s)")
     papers = fetch_corpus.fetch_metadata(sorted(paper_stars)) if paper_stars else []
     for p in papers:
         p |= {"stars": paper_stars[p["bibcode"]], "target_ids": target_ids.get(p["bibcode"], {}),
@@ -141,7 +143,7 @@ def main() -> None:
     lines += [f"{p['bibcode']:20} {','.join(p['stars']):40} # {p['title'][:70]}" for p in papers]
     (ROOT / "corpus" / "bibcodes.txt").write_text("\n".join(lines) + "\n")
     unresolved = [s["id"] for s in stars.values() if not s.get("resolved")]
-    print(f"{len(papers)} papers, {len(stars)} stars" + (f"; unresolved in SIMBAD: {unresolved}" if unresolved else ""))
+    log("promote", f"{len(papers)} papers, {len(stars)} stars" + (f"; unresolved in SIMBAD: {unresolved}" if unresolved else ""))
 
 
 if __name__ == "__main__":

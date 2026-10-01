@@ -15,6 +15,8 @@ import time
 import urllib.request
 from pathlib import Path
 
+from progress import log
+
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS = ROOT / "corpus"
 FIELDS = "bibcode,title,year,doi,identifier,author,pub,volume,page,citation_count"
@@ -54,9 +56,9 @@ def download(paper: dict) -> None:
     subprocess.run(["curl", "-sL", "-A", "Mozilla/5.0", "-o", str(dest), url], check=True)
     if not dest.read_bytes().startswith(b"%PDF"):  # publishers often return an HTML page instead
         dest.unlink()
-        print(f"{paper['bibcode']}: NOT A PDF from {url} (add it to corpus/pdf/ by hand)")
+        log("fetch", f"{paper['bibcode']}: NOT A PDF from {url} (add it to corpus/pdf/ by hand)")
         return
-    print(f"{paper['bibcode']}: {url}")
+    log("fetch", f"{paper['bibcode']}: {url}")
     time.sleep(3)  # be polite to arXiv
 
 
@@ -75,6 +77,7 @@ def read_bibcodes() -> dict[str, dict]:
 
 def main() -> None:
     entries = read_bibcodes()
+    log("fetch", f"ADS metadata for {len(entries)} bibcode(s)")
     papers = fetch_metadata(list(entries))
     for p in papers:
         p.update(entries[p["bibcode"]])

@@ -25,6 +25,8 @@ import sys
 import time
 from pathlib import Path
 
+from progress import log
+
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "corpus" / "pdf"
 TEXT_DIR = ROOT / "corpus" / "text"
@@ -99,18 +101,19 @@ def main() -> None:
             out = TEXT_DIR / f"{bib}.md"
             if out.exists():
                 new = add_figure_text(fix_glyphs(out.read_text()), PDF_DIR / f"{bib}.pdf")
-                print(f"{bib}: +{len(new) - len(out.read_text()):,} chars of figure text")
+                log("pdf2md", f"{bib}: +{len(new) - len(out.read_text()):,} chars of figure text")
                 out.write_text(new)
         return
     for bib in bibs:
         out = TEXT_DIR / f"{bib}.md"
         if out.exists():
-            print(f"{bib}: exists")
+            log("pdf2md", f"{bib}: exists, skipped")
             continue
         conv = conv or converter()
+        log("pdf2md", f"{bib}: converting (Docling)")
         t0 = time.time()
         out.write_text(to_markdown(conv, PDF_DIR / f"{bib}.pdf"))
-        print(f"{bib}: {out.stat().st_size:,} bytes in {time.time() - t0:.0f} s", flush=True)
+        log("pdf2md", f"{bib}: {out.stat().st_size:,} bytes in {time.time() - t0:.0f} s")
 
 
 if __name__ == "__main__":

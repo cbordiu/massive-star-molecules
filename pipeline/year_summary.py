@@ -19,6 +19,7 @@ from pathlib import Path
 
 import bench_report
 import gate
+from progress import log
 
 ROOT = Path(__file__).resolve().parent.parent
 EXTRACTIONS = ROOT / "extractions"
@@ -119,9 +120,11 @@ def main() -> None:
           "List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed), "
           "failed attempts included.", ""]
     (ydir / "summary.md").write_text("\n".join(L))
-    print("\n".join(L[:4]))
+    for line in L[:4]:
+        if line:
+            log("summary", line)
     if drawn:
-        print(f"wrote corpus/years/{args.year}/human_check.md: fill its Verdict column")
+        log("summary", f"wrote corpus/years/{args.year}/human_check.md: fill its Verdict column")
 
 
 if __name__ == "__main__":

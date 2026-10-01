@@ -27,6 +27,7 @@ import jsonschema
 import extract
 import llm
 import verify
+from progress import log
 
 ROOT = Path(__file__).resolve().parent.parent
 YEARS = ROOT / "corpus" / "years"
@@ -95,7 +96,8 @@ def main() -> None:
     # a failed decision is retried on the next run; its line stays, and the new one supersedes it
     done = {r["bibcode"] for r in map(json.loads, out.read_text().splitlines()) if r["decision"] != "failed"} if out.exists() else set()
     todo = [h for h in hits if h["bibcode"] not in done]
-    print(f"{len(hits)} hits, {len(done)} already screened, {len(todo)} to do with {args.model}", flush=True)
+    log("screen", f"{args.year}: {len(hits)} hits, {len(done)} already screened, {len(todo)} to do with {args.model}, "
+                  f"{args.workers} worker(s)")
 
     template = PROMPT.read_text()
     validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
@@ -126,7 +128,7 @@ def main() -> None:
         with lock:
             with out.open("a") as f:
                 f.write(json.dumps(line, ensure_ascii=False) + "\n")
-        print(f"{line['decision']:8} {line.get('code', ''):10} {line.get('quote_check', ''):9} {hit['bibcode']}  {hit['title'][:60]}", flush=True)
+        log("screen", f"{line['decision']:8} {line.get('code', ''):10} {line.get('quote_check', ''):9} {hit['bibcode']}  {hit['title'][:60]}")
 
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         list(pool.map(run, todo))

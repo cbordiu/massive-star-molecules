@@ -36,6 +36,7 @@ from pathlib import Path
 import jsonschema
 
 import llm
+import progress
 
 ROOT = Path(__file__).resolve().parent.parent
 TEXT_DIR = ROOT / "corpus" / "text"
@@ -79,7 +80,10 @@ def build_prompt(bibcode: str) -> tuple[str, str, dict]:
     md_path = TEXT_DIR / f"{bibcode}.md"
     if not md_path.exists():
         import pdf_to_md
+        progress.log("pdf2md", f"{bibcode}: converting PDF to Markdown (Docling)")
+        t0 = time.time()
         md_path.write_text(pdf_to_md.to_markdown(pdf_to_md.converter(), pdf_to_md.PDF_DIR / f"{bibcode}.pdf"))
+        progress.log("pdf2md", f"{bibcode}: {md_path.stat().st_size:,} bytes in {time.time() - t0:.0f} s")
     template, md = PROMPT.read_text(), md_path.read_text()
     prompt = template.replace("{bibcode}", bibcode).replace("{markdown}", md)
     return template, prompt, {"markdown": {"chars": len(md), "sha256": sha256(md.encode())}}
@@ -190,11 +194,14 @@ def completeness_pass(bibcode: str, extraction: dict, model: str, effort: str | 
     schema = additions_schema()
     validator = jsonschema.Draft202012Validator(schema)
     attempts, add, result = [], None, {}
-    for wait in COMPLETENESS_BACKOFF:
+    for n, wait in enumerate(COMPLETENESS_BACKOFF, 1):
         time.sleep(wait)
+        progress.log("complete", f"{bibcode}: call {n}/{len(COMPLETENESS_BACKOFF)} to {model} (what the first answer left out)")
         t0 = time.time()
         result = llm.call(prompt, json.dumps(schema), model, effort)
         add, reason = check_additions(result, bibcode, validator, extraction)
+        if add is None:
+            progress.log("complete", f"{bibcode}: call {n} rejected after {time.time() - t0:.0f} s: {reason}")
         attempts.append({"at": now(), "seconds": round(time.time() - t0, 1), "ok": add is not None, "reason": reason,
                          "conversation_id": result.get("conversation_id"), "usage": result.get("usage"),
                          "events": result.get("events"), "models": result.get("models")})
@@ -212,11 +219,16 @@ def extract(bibcode: str, model: str, validator, effort: str | None = None, comp
     started = now()
     attempts = []
     extraction, result = None, {}
-    for wait in BACKOFF:
+    for n, wait in enumerate(BACKOFF, 1):
+        if wait:
+            progress.log("extract", f"{bibcode}: waiting {wait} s before call {n}")
         time.sleep(wait)
+        progress.log("extract", f"{bibcode}: call {n}/{len(BACKOFF)} to {model}, {sources['markdown']['chars']:,} chars of Markdown")
         t0 = time.time()
         result = llm.call(prompt, SCHEMA.read_text(), model, effort)
         extraction, reason = check_call(result, bibcode, validator)
+        if extraction is None:
+            progress.log("extract", f"{bibcode}: call {n} rejected after {time.time() - t0:.0f} s: {reason}")
         attempts.append({
             "at": now(), "seconds": round(time.time() - t0, 1), "ok": extraction is not None,
             "reason": reason, "conversation_id": result.get("conversation_id"),
@@ -264,6 +276,7 @@ def ensure_pdf(bibcode: str, arxiv: str | None) -> bool:
     pdf = ROOT / "corpus" / "pdf" / f"{bibcode}.pdf"
     pdf.parent.mkdir(parents=True, exist_ok=True)
     if not pdf.exists():
+        progress.log("fetch", f"{bibcode}: downloading PDF")
         fetch_corpus.download({"bibcode": bibcode, "arxiv": arxiv})
     return pdf.exists() and pdf.read_bytes().startswith(b"%PDF")
 
@@ -297,17 +310,18 @@ def main() -> None:
         FAILED_DIR.mkdir(exist_ok=True)
         validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text()))
         todo = [b for b in jobs if args.force or not has_valid(b)]
-        print(f"{args.year}: extracting {len(todo)} of {len(jobs)} paper(s) with {args.model}", flush=True)
+        progress.log("extract", f"{args.year}: extracting {len(todo)} of {len(jobs)} paper(s) with {args.model}, "
+                     f"{args.workers} worker(s)")
 
         def run(bibcode: str) -> None:
             if QUOTA_HIT.is_set():
-                print(f"SKIP   {bibcode}: quota exhausted", flush=True)
+                progress.log("extract", f"{bibcode}: SKIPPED, quota exhausted")
                 return
             if not ensure_pdf(bibcode, hits[bibcode].get("arxiv")):
                 (FAILED_DIR / f"{bibcode}.json").write_text(json.dumps(
                     {"bibcode": bibcode, "year": args.year, "ok": False, "outcome": "no_fulltext", "checked": now(),
                      "note": "no PDF from arXiv or the publisher; add it to corpus/pdf/ by hand and re-run"}, indent=1))
-                print(f"NO PDF {bibcode}", flush=True)
+                progress.log("fetch", f"{bibcode}: NO PDF (add it to corpus/pdf/ by hand)")
                 return
             res = extract(bibcode, args.model, validator, args.effort)
             res["year"] = args.year
@@ -316,28 +330,28 @@ def main() -> None:
                 (OUT_DIR / f"{bibcode}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
                 (FAILED_DIR / f"{bibcode}.json").unlink(missing_ok=True)
                 e, u = res["extraction"], res["provenance"]["usage"] or {}
-                print(f"OK     {bibcode}: {e['eligibility']['code']}, {len(e['targets'])} target(s), "
+                progress.log("extract", f"{bibcode}: OK, {e['eligibility']['code']}, {len(e['targets'])} target(s), "
                       f"{len(e['records'])} records, {len(e['stellar_parameters'])} parameters, attempt {n_att}, "
-                      f"{u.get('total_tokens', 0):,} tokens, ${u.get('cost_usd') or 0:.2f}", flush=True)
+                      f"{u.get('total_tokens', 0):,} tokens, ${u.get('cost_usd') or 0:.2f}")
                 c = res["provenance"].get("completeness")
                 if c:
                     cu = [a.get("usage") or {} for a in c["attempts"]]
-                    print(f"       completeness pass: {c['status']}, {len(c['added'])} addition(s), "
+                    progress.log("complete", f"{bibcode}: {c['status']}, {len(c['added'])} addition(s), "
                           f"{sum(x.get('total_tokens', 0) for x in cu):,} tokens, "
-                          f"${sum(x.get('cost_usd') or 0 for x in cu):.2f}", flush=True)
+                          f"${sum(x.get('cost_usd') or 0 for x in cu):.2f}")
             else:
                 (FAILED_DIR / f"{bibcode}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
-                print(f"FAILED {bibcode} after {n_att} attempts: {res['provenance']['attempts'][-1]['reason']}", flush=True)
+                progress.log("extract", f"{bibcode}: FAILED after {n_att} attempts: {res['provenance']['attempts'][-1]['reason']}")
 
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             list(pool.map(run, todo))
 
     if QUOTA_HIT.is_set():
-        print("QUOTA EXHAUSTED: batch stopped early; re-run the same command after the reset.")
+        progress.log("extract", "QUOTA EXHAUSTED: batch stopped early; re-run the same command after the reset.")
     missing = [b for b in jobs if not has_valid(b)]
-    print(f"coverage: {len(jobs) - len(missing)}/{len(jobs)} papers extracted")
+    progress.log("extract", f"coverage: {len(jobs) - len(missing)}/{len(jobs)} papers extracted")
     if missing:
-        print("missing: " + " ".join(missing))
+        progress.log("extract", "missing: " + " ".join(missing))
         sys.exit(1)
 
 

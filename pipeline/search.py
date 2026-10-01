@@ -23,6 +23,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from progress import log
+
 ROOT = Path(__file__).resolve().parent.parent
 YEARS = ROOT / "corpus" / "years"
 QUERIES = ROOT / "pipeline" / "queries.json"
@@ -55,7 +57,7 @@ def main() -> None:
 
     out = YEARS / str(args.year)
     if (out / "ads_results.json").exists() and not args.force:
-        print(f"{args.year} already identified ({out.relative_to(ROOT)}/ads_results.json); screening refers to it. "
+        log("search", f"{args.year} already identified ({out.relative_to(ROOT)}/ads_results.json); screening refers to it. "
               "Use --force to re-run identification.")
         return
     out.mkdir(parents=True, exist_ok=True)
@@ -67,6 +69,7 @@ def main() -> None:
     hits: dict[str, dict] = {}
     counts = {}
     for qid, q in queries.items():
+        log("search", f"{qid}: querying ADS")
         docs = ads(q)
         counts[qid] = len(docs)
         for d in docs:
@@ -80,7 +83,7 @@ def main() -> None:
                 "queries": [], "phase": 1,
             })
             h["queries"].append(qid)
-        print(f"{qid}: {len(docs)}", flush=True)
+        log("search", f"{qid}: {len(docs)} hits")
 
     results = {"year": args.year, "query_version": Q["version"], "protocol": Q["protocol"], "run": run,
                "counts": counts, "hits": sorted(hits.values(), key=lambda h: h["bibcode"])}
@@ -95,7 +98,7 @@ def main() -> None:
     for qid, q in queries.items():
         lines += [f"**{qid}**", "", "```", q, "```", ""]
     (out / "query.md").write_text("\n".join(lines))
-    print(f"{len(hits)} unique hits -> {out.relative_to(ROOT)}")
+    log("search", f"{len(hits)} unique hits -> {out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

@@ -27,6 +27,8 @@ import re
 import unicodedata
 from pathlib import Path
 
+from progress import log
+
 ROOT = Path(__file__).resolve().parent.parent
 TEXT_DIR = ROOT / "corpus" / "text"
 EXTRACTIONS = ROOT / "extractions"
@@ -174,7 +176,7 @@ def audit_file(path: Path) -> dict:
 
 def main() -> None:
     for path in sorted(EXTRACTIONS.glob("*.json")):
-        print(f"{path.stem}: {audit_file(path)}")
+        log("verify", f"{path.stem}: {audit_file(path)}")
 
 
 if __name__ == "__main__":

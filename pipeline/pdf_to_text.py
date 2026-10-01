@@ -13,6 +13,8 @@ import json
 import subprocess
 from pathlib import Path
 
+from progress import log
+
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "corpus" / "pdf"
 TEXT_DIR = ROOT / "corpus" / "text"
@@ -35,7 +37,7 @@ def main() -> None:
     for p in papers:
         pdf = PDF_DIR / f"{p['bibcode']}.pdf"
         if not pdf.exists() or not pdf.read_bytes().startswith(b"%PDF"):
-            print(f"{p['bibcode']}: NO FULL TEXT (missing or not a PDF)")
+            log("pdf2txt", f"{p['bibcode']}: NO FULL TEXT (missing or not a PDF)")
             continue
         for suffix, layout in ((".txt", False), (".layout.txt", True)):
             pages = pdf_to_pages(pdf, layout)
@@ -43,7 +45,7 @@ def main() -> None:
                 f"\n=== PAGE {i} ===\n{text}" for i, text in enumerate(pages, start=1)
             )
             (TEXT_DIR / f"{p['bibcode']}{suffix}").write_text(body)
-        print(f"{p['bibcode']}: {len(pages)} pages")
+        log("pdf2txt", f"{p['bibcode']}: {len(pages)} pages")
 
 
 if __name__ == "__main__":
