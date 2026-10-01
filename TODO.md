@@ -21,8 +21,13 @@ Open work, as of 2026-10-01. The long-term plan is in README "Roadmap".
 
 ## Data quality
 
-- [ ] **F01–F15** (the RSGC1 red supergiants of 2024A&A...681A..17D) are not
-  resolved in SIMBAD; add overrides in `pipeline/star_overrides.json`.
+- [ ] **F01–F15** (RSGC1, 2024A&A...681A..17D) have their class from the paper
+  (issue #4) but are still not resolved in SIMBAD, so they have no coordinates;
+  add `simbad_query` overrides "[FMR2006] N" (Figer et al. 2006 numbering), then
+  re-run `promote.py`. **F15 is probably the same star as [FMR2006] 15**, now a
+  separate entry (from 2023Galax..11...76K): the overrides would merge them.
+  The two papers class it differently (post-RSG vs YHG); decide which class the
+  merged star shows.
 - [ ] **Known-answer set** (`extractions/bench/known_answers.json`): check the
   draft by hand; it is the only measure of extraction recall.
 

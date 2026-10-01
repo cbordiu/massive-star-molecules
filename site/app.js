@@ -380,33 +380,91 @@
     render();
   }
 
+  // where a star's class comes from (pipeline/classify.py): the paper, a cited spectral type, or SIMBAD
+  function classSourceHTML(s) {
+    const src = s.type_source || {};
+    const why = src.from === "paper" ? `as the paper describes it: ${esc((src.reason || "").replace(/\.\s*$/, ""))}`
+      : src.from === "spectral_type" ? `from the cited spectral type <b>${esc(src.value)}</b> (${esc(paperOf[src.bibcode]?.label || src.bibcode || "")})`
+      : src.from === "simbad" ? `from SIMBAD (object type ${esc(src.otype || "")})` : "no class given by the papers or SIMBAD";
+    // "Evolved massive star" is the atlas's placeholder, not a SIMBAD class
+    const simbad = src.from !== "simbad" && s.simbad_type && s.simbad_type !== s.type && s.simbad_type !== "Evolved massive star"
+      ? ` SIMBAD lists ${esc(s.simbad_type)}.` : "";
+    return `<p class="small muted" style="margin:8px 0 0">Class ${why}.${simbad}</p>`;
+  }
+
   function viewStars() {
     // one value per parameter, as on the cards: the first numeric value the papers give (not combined across papers)
     const firstParam = (s, k) => (s.params || []).find((p) => p.param === k && typeof p.numeric === "number");
     const nValues = (s, k) => (s.params || []).filter((p) => p.param === k).length;
+    const sexa = (v, hours) => {  // "10 45 03.54" -> degrees
+      const m = String(v || "").trim().match(/^([+-]?)(\d+)\s+(\d+)\s+([\d.]+)/);
+      if (!m) return null;
+      const deg = (+m[2] + m[3] / 60 + m[4] / 3600) * (hours ? 15 : 1);
+      return m[1] === "-" ? -deg : deg;
+    };
+    // a reported mass as an interval, read from its value and limit
+    const massInterval = (p) => {
+      const r = String(p.value).match(/(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)/);
+      if (p.limit === "upper") return [-Infinity, p.numeric];
+      if (p.limit === "lower") return [p.numeric, Infinity];
+      return r ? [+r[1], +r[2]] : [p.numeric, p.numeric];
+    };
+    const searched = new Set(A.papers.flatMap((p) => Object.entries(p.by_star || {}).filter(([, v]) => (v.observations || []).length).map(([id]) => id)));
     const rows = A.stars.map((s) => {
       const recs = A.records.filter((r) => r.star === s.id);
-      return { s, n: aggregate(recs).filter((a) => a.status === "detected").length, papers: new Set(recs.map((r) => r.bibcode)).size,
-        te: firstParam(s, "teff"), lu: firstParam(s, "luminosity"), di: firstParam(s, "distance") };
+      const det = aggregate(recs).filter((a) => a.status === "detected");
+      return {
+        s, n: det.length, papers: new Set(recs.map((r) => r.bibcode)).size,
+        te: firstParam(s, "teff"), lu: firstParam(s, "luminosity"), di: firstParam(s, "distance"),
+        masses: (s.params || []).filter((p) => (p.param === "initial_mass" || p.param === "current_mass") && typeof p.numeric === "number"),
+        maser: recs.some((r) => emissionOf(r) !== "thermal"), search: searched.has(s.id),
+        fams: new Set(det.map((a) => sp(a.key).family)), ra: sexa(s.ra, true), dec: sexa(s.dec, false),
+      };
     });
+    const P = route.params || new URLSearchParams();
+    const f = {
+      cls: P.get("class") || "", sp: P.get("sp") || "", fam: P.get("family") || "",
+      mmin: P.get("mmin") || "", mmax: P.get("mmax") || "", nomass: P.get("nomass") === "1",
+      det: P.get("det") === "1", maser: P.get("maser") === "1", search: P.get("search") === "1",
+    };
+    const massActive = () => f.mmin !== "" || f.mmax !== "";
+    const massMatches = (r) => {
+      const lo = f.mmin === "" ? -Infinity : +f.mmin, hi = f.mmax === "" ? Infinity : +f.mmax;
+      return r.masses.filter((p) => { const [a, b] = massInterval(p); return b >= lo && a <= hi; });
+    };
+    const keep = (r) => (!f.cls || r.s.type === f.cls)
+      && (!f.sp || (f.sp === "none" ? !r.s.sp_class : r.s.sp_class === f.sp))
+      && (!f.fam || r.fams.has(f.fam))
+      && (!f.det || r.n > 0) && (!f.maser || r.maser) && (!f.search || r.search)
+      && (!massActive() || massMatches(r).length > 0 || (f.nomass && !r.masses.length));
     const fmt = { te: (p) => `${Math.round(p.numeric).toLocaleString("en-US").replace(/,/g, " ")} K`, lu: (p) => p.numeric.toFixed(2), di: (p) => `${+p.numeric.toPrecision(2)} kpc` };
     const PK = { te: "teff", lu: "luminosity", di: "distance" };
-    const card = ({ s, n, te, lu, di }) => {
+    const massText = (r) => {
+      const list = massActive() ? massMatches(r) : r.masses.slice(0, 1);
+      return list.map((p) => `${esc(p.value)} M☉ <span class="muted">(${esc(p.param === "initial_mass" ? "initial" : "current")}, ${esc(paperOf[p.bibcode]?.label || p.bibcode)})</span>`).join("; ");
+    };
+    const card = (r) => {
+      const { s, n, te, lu, di } = r;
       const facts = [te && `T<sub>eff</sub> ${fmt.te(te)}`, lu && `log L ${fmt.lu(lu)}`, di && fmt.di(di)].filter(Boolean);
       const body = `<div class="star-card-head">${starIcon(s, 44)}<div><div class="eyebrow">${esc(s.type)}</div><h3 style="margin:4px 0 2px">${esc(s.name)}</h3></div></div>
-        <div class="small muted" style="margin-top:10px">${s.status === "curated" ? `${n} species detected${facts.length ? " · " + facts.join(" · ") : ""}` : "In curation queue"}</div>`;
+        <div class="small muted" style="margin-top:10px">${s.status === "curated" ? `${n} species detected${facts.length ? " · " + facts.join(" · ") : ""}` : "In curation queue"}</div>
+        ${massActive() ? `<div class="small" style="margin-top:6px">${r.masses.length ? `Mass ${massText(r)}` : `<span class="muted">No mass reported</span>`}</div>` : ""}`;
       return s.status === "curated" ? `<a class="card pad star-card" href="#/star/${s.id}">${body}</a>` : `<div class="card pad" style="opacity:.65">${body}</div>`;
     };
     const COLS = [
       { k: "name", label: "Star", val: (r) => r.s.name.replace(/^[^\p{L}\p{N}]+/u, "") },  // "[FMR2006] 15" sorts under F
       { k: "type", label: "Class", val: (r) => r.s.type },
-      { k: "n", label: "Detected", num: true, val: (r) => r.n },
-      { k: "papers", label: "Papers", num: true, val: (r) => r.papers },
-      { k: "te", label: "T<sub>eff</sub>", num: true, val: (r) => r.te?.numeric },
-      { k: "lu", label: "log L/L<sub>☉</sub>", num: true, val: (r) => r.lu?.numeric },
+      { k: "n", label: "Detected", num: true, desc: true, val: (r) => r.n },
+      { k: "papers", label: "Papers", num: true, desc: true, val: (r) => r.papers },
+      { k: "te", label: "T<sub>eff</sub>", num: true, desc: true, val: (r) => r.te?.numeric },
+      { k: "lu", label: "log L/L<sub>☉</sub>", num: true, desc: true, val: (r) => r.lu?.numeric },
       { k: "di", label: "Distance", num: true, val: (r) => r.di?.numeric },
+      { k: "ra", label: "RA", num: true, hidden: true, val: (r) => r.ra },
+      { k: "dec", label: "Dec", num: true, hidden: true, val: (r) => r.dec },
     ];
-    const sort = { k: "name", dir: 1 };
+    const ORDERS = [["name", "Name"], ["ra", "RA"], ["dec", "Dec"], ["n", "Species detected"], ["papers", "Papers"], ["te", "T_eff"]];
+    const sort = { k: COLS.some((c) => c.k === P.get("order")) ? P.get("order") : "name", dir: 1 };
+    sort.dir = COLS.find((c) => c.k === sort.k).desc ? -1 : 1;
     const sorted = (list) => {
       const col = COLS.find((c) => c.k === sort.k);
       return [...list].sort((a, b) => {
@@ -423,34 +481,87 @@
       return `<td class="num" title="${esc(src)}">${fmt[k](p)}${more > 0 ? `<span class="muted small"> +${more}</span>` : ""}</td>`;
     };
     const listHTML = (list) => `<div class="card"><div class="table-wrap"><table class="star-list">
-        <thead><tr>${COLS.map((c) => `<th class="${c.num ? "num" : ""}" aria-sort="${sort.k === c.k ? (sort.dir > 0 ? "ascending" : "descending") : "none"}"><button class="sort" data-sort="${c.k}">${c.label}${sort.k === c.k ? (sort.dir > 0 ? " ▲" : " ▼") : ""}</button></th>`).join("")}</tr></thead>
+        <thead><tr>${COLS.filter((c) => !c.hidden).map((c) => `<th class="${c.num ? "num" : ""}" aria-sort="${sort.k === c.k ? (sort.dir > 0 ? "ascending" : "descending") : "none"}"><button class="sort" data-sort="${c.k}">${c.label}${sort.k === c.k ? (sort.dir > 0 ? " ▲" : " ▼") : ""}</button></th>`).join("")}${massActive() ? "<th>Mass (matching values)</th>" : ""}</tr></thead>
         <tbody>${sorted(list).map((r) => `<tr${r.s.status === "curated" ? ` data-href="#/star/${r.s.id}"` : ""}>
           <td>${r.s.status === "curated" ? `<a class="star-list-name" href="#/star/${r.s.id}">${starIcon(r.s, 24)}<span>${esc(r.s.name)}</span></a>` : `<span class="star-list-name">${starIcon(r.s, 24)}<span>${esc(r.s.name)}</span></span>`}</td>
           <td class="small muted">${esc(r.s.type)}</td>
           <td class="num">${r.n}</td>
           <td class="num">${r.papers}</td>
           ${paramCell(r, "te")}${paramCell(r, "lu")}${paramCell(r, "di")}
+          ${massActive() ? `<td class="small">${r.masses.length ? massText(r) : `<span class="muted">none reported</span>`}</td>` : ""}
         </tr>`).join("")}</tbody></table></div></div>`;
-    const curated = rows.filter((r) => r.s.status === "curated"), queued = rows.filter((r) => r.s.status !== "curated");
+    const count = (pred) => rows.filter(pred).length;
+    const opt = (v, label, cur) => `<option value="${esc(v)}"${v === cur ? " selected" : ""}>${label}</option>`;
+    const classes = [...new Set(rows.map((r) => r.s.type))].sort();
+    const spClasses = ["O", "B", "A", "F", "G", "K", "M"].filter((c) => rows.some((r) => r.s.sp_class === c));
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Stars</div>
       <div class="toolbar"><h1 style="margin:0">Stars</h1>${layoutSeg()}</div>
-      <p class="lede" style="margin:10px 0 24px">Curated stars and the curation queue. Stellar parameters come from the curated papers, each with its source quote. A star with several reported values shows the first here and all of them, with their papers, on its page.</p>
+      <p class="lede" style="margin:10px 0 18px">Curated stars and the curation queue. Stellar parameters come from the curated papers, each with its source quote. A star with several reported values shows the first here and all of them, with their papers, on its page.</p>
+      <div class="filters card pad" id="star-filters">
+        <label>Class <select id="f-class">${opt("", `All (${rows.length})`, f.cls)}${classes.map((c) => opt(c, `${esc(c)} (${count((r) => r.s.type === c)})`, f.cls)).join("")}</select></label>
+        <label>Spectral class <select id="f-sp">${opt("", "Any", f.sp)}${spClasses.map((c) => opt(c, `${c} (${count((r) => r.s.sp_class === c)})`, f.sp)).join("")}${opt("none", `No spectral type (${count((r) => !r.s.sp_class)})`, f.sp)}</select></label>
+        <label>Family detected <select id="f-family">${opt("", "Any", f.fam)}${FAMILIES.filter((fa) => rows.some((r) => r.fams.has(fa))).map((fa) => opt(fa, `${esc(fa)} (${count((r) => r.fams.has(fa))})`, f.fam)).join("")}</select></label>
+        <label>Mass (M☉) <input id="f-mmin" type="number" min="0" step="any" placeholder="min" value="${esc(f.mmin)}"> – <input id="f-mmax" type="number" min="0" step="any" placeholder="max" value="${esc(f.mmax)}"></label>
+        <label class="check"><input id="f-nomass" type="checkbox"${f.nomass ? " checked" : ""}> also stars with no mass reported</label>
+        <label class="check"><input id="f-det" type="checkbox"${f.det ? " checked" : ""}> with detections</label>
+        <label class="check"><input id="f-maser" type="checkbox"${f.maser ? " checked" : ""}> with masers</label>
+        <label class="check"><input id="f-search" type="checkbox"${f.search ? " checked" : ""}> with a recorded search</label>
+        <label>Order <select id="f-order">${ORDERS.map(([k, l]) => opt(k, l, sort.k)).join("")}</select></label>
+        <span class="filters-end"><span id="f-count" class="small"></span> <button id="f-clear" class="link-button small">Clear</button></span>
+      </div>
+      <p class="small muted" style="margin:6px 0 18px">Mass: a star matches if any paper reports a value in the range (an upper or lower limit, or a range, counts if it overlaps); the matching values are shown with their papers. Values are not combined across papers.</p>
       <div id="stars-curated"></div>
-      ${queued.length ? `<h2 style="margin-top:34px">Curation queue</h2><div id="stars-queued"></div>` : ""}`;
-    const render = (layout) => {
-      const fill = (id, list) => { const el = document.getElementById(id); if (el) el.innerHTML = layout === "list" ? listHTML(list) : `<div class="grid grid-3">${list.map(card).join("")}</div>`; };
-      fill("stars-curated", curated);
-      fill("stars-queued", queued);
+      <div id="stars-queued-wrap"></div>`;
+    let layout = "cards";
+    const urlState = () => {
+      const q = new URLSearchParams();
+      if (f.cls) q.set("class", f.cls);
+      if (f.sp) q.set("sp", f.sp);
+      if (f.fam) q.set("family", f.fam);
+      if (f.mmin !== "") q.set("mmin", f.mmin);
+      if (f.mmax !== "") q.set("mmax", f.mmax);
+      for (const k of ["nomass", "det", "maser", "search"]) if (f[k]) q.set(k, "1");
+      if (sort.k !== "name") q.set("order", sort.k);
+      const qs = q.toString();
+      history.replaceState(null, "", `#/stars${qs ? "?" + qs : ""}`);
+    };
+    const render = (lay = layout) => {
+      layout = lay;
+      const shown = rows.filter(keep);
+      const curated = sorted(shown.filter((r) => r.s.status === "curated")), queued = sorted(shown.filter((r) => r.s.status !== "curated"));
+      const body = (list) => !list.length ? `<div class="empty">No star matches these filters.</div>`
+        : layout === "list" ? listHTML(list) : `<div class="grid grid-3">${list.map(card).join("")}</div>`;
+      document.getElementById("stars-curated").innerHTML = body(curated);
+      document.getElementById("stars-queued-wrap").innerHTML = queued.length ? `<h2 style="margin-top:34px">Curation queue</h2>${body(queued)}` : "";
+      document.getElementById("f-count").textContent = `${shown.length} of ${rows.length} stars`;
       app.querySelectorAll(".star-list button.sort").forEach((b) => b.addEventListener("click", () => {
-        sort.dir = sort.k === b.dataset.sort ? -sort.dir : 1;
-        sort.k = b.dataset.sort;
-        render(layout);
+        const col = COLS.find((c) => c.k === b.dataset.sort);
+        sort.dir = sort.k === col.k ? -sort.dir : col.desc ? -1 : 1;
+        sort.k = col.k;
+        const o = document.getElementById("f-order");
+        if ([...o.options].some((x) => x.value === sort.k)) o.value = sort.k;
+        urlState(); render();
       }));
       app.querySelectorAll(".star-list tbody tr[data-href]").forEach((tr) => tr.addEventListener("click", (e) => {
         if (!e.target.closest("a, button")) location.hash = tr.dataset.href;
       }));
     };
+    const read = () => {
+      const v = (id) => document.getElementById(id);
+      Object.assign(f, { cls: v("f-class").value, sp: v("f-sp").value, fam: v("f-family").value, mmin: v("f-mmin").value, mmax: v("f-mmax").value,
+        nomass: v("f-nomass").checked, det: v("f-det").checked, maser: v("f-maser").checked, search: v("f-search").checked });
+      const k = v("f-order").value;
+      if (k !== sort.k) { sort.k = k; sort.dir = COLS.find((c) => c.k === k).desc ? -1 : 1; }
+      urlState(); render();
+    };
+    app.querySelectorAll("#star-filters select, #star-filters input").forEach((el) => el.addEventListener(el.type === "number" ? "input" : "change", read));
+    document.getElementById("f-clear").addEventListener("click", () => {
+      Object.assign(f, { cls: "", sp: "", fam: "", mmin: "", mmax: "", nomass: false, det: false, maser: false, search: false });
+      app.querySelectorAll("#star-filters select").forEach((el) => { el.value = el.id === "f-order" ? sort.k : ""; });
+      app.querySelectorAll("#star-filters input").forEach((el) => { if (el.type === "checkbox") el.checked = false; else el.value = ""; });
+      urlState(); render();
+    });
     wireLayout(render);
   }
 
@@ -678,7 +789,7 @@
   function starClass(type) {
     const t = (type || "").toLowerCase();
     if (t.includes("b[e]")) return "bes";
-    if (t.includes("yellow")) return "yhg";
+    if (t.includes("yellow") || t.includes("post-red")) return "yhg";
     if (t.includes("red supergiant")) return "rsg";
     if (t.includes("lbv")) return t.includes("candidate") ? "lbvc" : "lbv";
     return "other";
@@ -1007,13 +1118,14 @@
       <div class="star-hero card">
         <div class="star-hero-main">
           <div class="class-row">${starIcon(s, 64)}
-            <div><div class="eyebrow">${esc(info.label)}</div>
+            <div><div class="eyebrow">${esc(s.type || info.label)}</div>
               <h1 style="margin-top:2px">${esc(s.name)}</h1>
               ${aliases.length ? `<div class="aliases">${aliases.map(esc).join(" · ")}</div>` : ""}
             </div>
           </div>
           <p class="lede" style="margin:16px 0 14px">${esc(s.summary)}</p>
           <div class="star-meta">${spt ? `<span><b>${esc(spt.value)}</b></span>` : ""}<span>RA <b>${esc(s.ra)}</b></span><span>Dec <b>${esc(s.dec)}</b></span></div>
+          ${classSourceHTML(s)}
           <div class="small" style="margin-top:12px;display:flex;gap:14px;flex-wrap:wrap">
             <a href="${esc(s.simbad)}" target="_blank" rel="noopener">SIMBAD ↗</a>
             <a href="#/compare">Compare with other stars →</a>

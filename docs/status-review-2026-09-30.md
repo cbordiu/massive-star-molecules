@@ -214,6 +214,22 @@ concentrated on a few red supergiants.
   row; a matrix cell whose records are all maser-only shows an *m*. Maser
   detections count as detections in every view.
 
+## Ninth decision: a star's class comes from the papers (2026-10-01)
+
+Issue #4. 23 of 45 stars had only the generic "Evolved massive star", and
+SIMBAD's object type was wrong for several (post-AGB for HD 179821 and IRC
++10420, long-period variable for ρ Cas, blue supergiant for η Car).
+`pipeline/classify.py` (deterministic, used by `build_site.py`) sets the class
+in this order: the paper's own class for the target (a `type` in
+`pipeline/star_overrides.json`, with the quote as its reason); the class
+implied by a cited spectral type (a class word such as "YHG" or "LBV", or an MK
+type with a luminosity class: K/M I → RSG, F/G Ia0/Ia+ → YHG, F/G I → YSG,
+O/B/A I → BSG); SIMBAD's type; the generic class. An MK type without a
+luminosity class ("M5") implies no class. The star page states where the class
+comes from and SIMBAD's type when it differs. Result: no generic stars left
+(RSGC1 F01–F14 RSG and F15 post-RSG from 2024A&A...681A..17D; four YHGs from
+2023Galax..11...76K; V460 Car RSG; V838 Mon a luminous red nova remnant).
+
 ## 1. Coverage: "curated" overstates what is there
 
 | Star | Papers screened | Extracted | Pending | No full text |

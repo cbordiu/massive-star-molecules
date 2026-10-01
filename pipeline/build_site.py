@@ -9,6 +9,7 @@ import json
 import re
 from pathlib import Path
 
+import classify
 from progress import log
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -16,6 +17,7 @@ EXTRACTIONS = ROOT / "extractions"
 OUT = ROOT / "site" / "data" / "atlas.js"
 
 STARS = json.loads((ROOT / "pipeline" / "stars.json").read_text())
+OVERRIDES = ROOT / "pipeline" / "star_overrides.json"
 
 # Common names for the species most likely to appear; anything else falls back
 # to its formula.
@@ -336,6 +338,14 @@ def main() -> None:
         s["status"] = "curated" if s["id"] in with_records else "queued"
         f = ROOT / "star_params" / f"{s['id']}.json"
         s["params"] = (json.loads(f.read_text())["parameters"] if f.exists() else []) + stellar_params.get(s["id"], [])
+        # class from the papers first (issue #4); SIMBAD's type is kept for the star page when it differs
+        overrides = json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}
+        sptypes = [x for x in s["params"] if x.get("param") == "spectral_type"]
+        simbad_type = s.get("simbad_type", s.get("type"))
+        s["type"], s["type_source"] = classify.star_class({**s, "type": simbad_type}, overrides, sptypes)
+        s["simbad_type"] = simbad_type
+        parsed = [classify.parse_sptype(x.get("value", "")) for x in sptypes]
+        s["sp_class"] = next((x["temp"] for x in parsed if x["temp"]), None)  # temperature class, for the filter
     atlas = {
         "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "corpus_query": query,
