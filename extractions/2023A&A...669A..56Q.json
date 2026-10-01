@@ -1,0 +1,1101 @@
+{
+ "bibcode": "2023A&A...669A..56Q",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6a04a4a10b4a507df00b8a2f49e060f903c6252821459bc2affc61ca9d1ee675",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 67529,
+    "sha256": "b62ba6bae66e533ecda77854122f9626254cdfde055c9f0ca28e5990a9eff746"
+   }
+  },
+  "source_sha256": "b62ba6bae66e533ecda77854122f9626254cdfde055c9f0ca28e5990a9eff746",
+  "started": "2026-10-01T10:28:04+00:00",
+  "finished": "2026-10-01T10:29:16+00:00",
+  "conversation_id": "a52155b2-3896-4e61-8c4e-337d81ac8103",
+  "usage": {
+   "input_tokens": 34443,
+   "output_tokens": 5679,
+   "thinking_tokens": 2034,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 34441,
+   "total_tokens": 40122,
+   "cost_usd": 0.389116
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T10:28:54+00:00",
+    "seconds": 49.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a52155b2-3896-4e61-8c4e-337d81ac8103",
+    "usage": {
+     "input_tokens": 34443,
+     "output_tokens": 5679,
+     "thinking_tokens": 2034,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 34441,
+     "total_tokens": 40122,
+     "cost_usd": 0.389116
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "4df748c0c8df447a57854fdc42b4b97f0cbbf658b78798a90de3823ca994ba36",
+   "notes": "I added the H2O v=2 maser label from Table 1 and the Fig. 6 caption, the previously assumed 22 km/s systemic velocity, the 120–140 km/s outflow tip speed, and the 1.3–1.5e16 cm outflow extent.",
+   "added": [
+    "transition VYCMa H2O ortho-H2O 55;0-64;3, v=2",
+    "parameter VYCMa systemic_velocity=22",
+    "parameter VYCMa expansion_velocity=120-140",
+    "parameter VYCMa shell_size=1.3-1.5e16"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T10:29:16+00:00",
+     "seconds": 22.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "fcdbe548-4495-4f70-ad6c-d66646ed0bf8",
+     "usage": {
+      "input_tokens": 63344,
+      "output_tokens": 1873,
+      "thinking_tokens": 868,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 60035,
+      "total_tokens": 65217,
+      "cost_usd": 0.5184094
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2023A&A...669A..56Q",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA Band 6 maps of molecular line emission (NaCl, H2S, SiO, SO, SO2, H2O maser and others) from the ejecta of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)"
+   }
+  },
+  "targets": [
+   "VYCMa"
+  ],
+  "paper_notes": "The paper presents high-resolution ALMA Band 6 line and continuum maps of the red supergiant VY CMa, used to study the kinematics and 3D structure of slow, extended ejecta (SiO, SO, SO2) carved by fast H2S/NaCl outflows. Records are the species listed in Table 1 as observed lines. The paper derives no column densities or abundances. The Table 1 text is garbled, so the transitions were assigned to species following the column order as best as the text allows.",
+  "observations": [
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "216.20 - 235.45 GHz (four 1.875 GHz spw centred at 217.090, 219.974, 232.641, 234.516 GHz)",
+    "sensitivity": "~0.15 mJy/beam per channel (1.25-1.35 km/s)",
+    "beam": "29 x 25 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VYCMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "17-16 v=1",
+     "18-17",
+     "18-17 v=1"
+    ],
+    "region": "collimated fast outflows VY-A and VY-C",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "we observed that the interferometric maps of NaCl v = 0; 1 and H2S traced the collimated structures A and C observed in previous works"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-17"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "Na 37 Cl SO2 p-H2S SiS SiO SiS U SO2 NaCl"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "22;0-21;1"
+    ],
+    "region": "fast collimated outflows (VY-A, VY-C and at least six outflows)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "These structures are also clearly traced by certain species such as H2S or NaCl."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "5-4"
+    ],
+    "region": "extended quiescent ejecta and inner regions",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "12-11",
+     "12-11 v=1",
+     "13-12 v=1",
+     "13-12 v=2"
+    ],
+    "region": "extended ejecta",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "Si33S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13-12"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "56-45"
+    ],
+    "region": "extended ejecta with bubble-like cavities carved by fast outflows; also inner regions",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "In particular, SO presents a series of bubble-like structures in its ejecta."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "222;20-221;21",
+     "163;13-162;14",
+     "283;25-282;26",
+     "166;10-175;13",
+     "42;2-31;3"
+    ],
+    "region": "extended ejecta, swept-up material",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The emission of SiO and other species such as SO or SO2 is absent in those regions where H2S emission arises"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-1"
+    ],
+    "region": "extended ejecta",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "7-6"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "TiO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "192;18-191;19"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "AlCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "17-16"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "o-H2O U NaCl AlCl SiS SO2 SO2 NaCl SiS PN U SO2 U"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "5-4"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "ortho-H2O 55;0-64;3, v2=1 (232 GHz)"
+    ],
+    "region": "innermost envelope, close to the star; at least two inner outflows",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "We also obtained inteferometric maps of the maser emission of ortho-H2O 55;0 � 64;3, v2 = 1 at 232 GHz."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VYCMa",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "red supergiant"
+   },
+   {
+    "target": "VYCMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VYCMa",
+    "param": "systemic_velocity",
+    "value": "12",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from fitting the VY-C outflow, instead of the previously adopted 22 km/s"
+   },
+   {
+    "target": "VYCMa",
+    "param": "radius",
+    "value": "9.9e13",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VYCMa",
+    "param": "expansion_velocity",
+    "value": "30-40",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "slow, regular ejecta (typical range for this type of object)"
+   },
+   {
+    "target": "VYCMa",
+    "param": "shell_mass",
+    "value": "0.05",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.05,
+    "origin": "adopted",
+    "cited": "O'Gorman et al. 2015",
+    "note": "total mass of outflow C: dust mass from O'Gorman et al. 2015 with a gas-to-dust ratio of 200"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2023A&A...669A..56Q\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new ALMA Band 6 maps of molecular line emission (NaCl, H2S, SiO, SO, SO2, H2O maser and others) from the ejecta of the red supergiant VY CMa.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 1\",\"quote\":\"216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)\"}},\"targets\":[\"VYCMa\"],\"paper_notes\":\"The paper presents high-resolution ALMA Band 6 line and continuum maps of the red supergiant VY CMa, used to study the kinematics and 3D structure of slow, extended ejecta (SiO, SO, SO2) carved by fast H2S/NaCl outflows. Records are the species listed in Table 1 as observed lines. The paper derives no column densities or abundances. The Table 1 text is garbled, so the transitions were assigned to species following the column order as best as the text allows.\",\"observations\":[{\"targets\":[\"VYCMa\"],\"facility\":\"ALMA Band 6\",\"spectral_coverage\":\"216.20 - 235.45 GHz (four 1.875 GHz spw centred at 217.090, 219.974, 232.641, 234.516 GHz)\",\"sensitivity\":\"~0.15 mJy/beam per channel (1.25-1.35 km/s)\",\"beam\":\"29 x 25 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 1\",\"quote\":\"216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)\"}}],\"records\":[{\"target\":\"VYCMa\",\"species\":\"NaCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"17-16 v=1\",\"18-17\",\"18-17 v=1\"],\"region\":\"collimated fast outflows VY-A and VY-C\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"we observed that the interferometric maps of NaCl v = 0; 1 and H2S traced the collimated structures A and C observed in previous works\"}},{\"target\":\"VYCMa\",\"species\":\"Na37Cl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"16-17\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"Na 37 Cl SO2 p-H2S SiS SiO SiS U SO2 NaCl\"}},{\"target\":\"VYCMa\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"22;0-21;1\"],\"region\":\"fast collimated outflows (VY-A, VY-C and at least six outflows)\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"These structures are also clearly traced by certain species such as H2S or NaCl.\"}},{\"target\":\"VYCMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"5-4\"],\"region\":\"extended quiescent ejecta and inner regions\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission.\"}},{\"target\":\"VYCMa\",\"species\":\"SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"12-11\",\"12-11 v=1\",\"13-12 v=1\",\"13-12 v=2\"],\"region\":\"extended ejecta\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission.\"}},{\"target\":\"VYCMa\",\"species\":\"Si33S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"13-12\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O\"}},{\"target\":\"VYCMa\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"56-45\"],\"region\":\"extended ejecta with bubble-like cavities carved by fast outflows; also inner regions\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"In particular, SO presents a series of bubble-like structures in its ejecta.\"}},{\"target\":\"VYCMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"222;20-221;21\",\"163;13-162;14\",\"283;25-282;26\",\"166;10-175;13\",\"42;2-31;3\"],\"region\":\"extended ejecta, swept-up material\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The emission of SiO and other species such as SO or SO2 is absent in those regions where H2S emission arises\"}},{\"target\":\"VYCMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2-1\"],\"region\":\"extended ejecta\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission.\"}},{\"target\":\"VYCMa\",\"species\":\"AlOH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"7-6\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O\"}},{\"target\":\"VYCMa\",\"species\":\"TiO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"192;18-191;19\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O\"}},{\"target\":\"VYCMa\",\"species\":\"AlCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"17-16\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"o-H2O U NaCl AlCl SiS SO2 SO2 NaCl SiS PN U SO2 U\"}},{\"target\":\"VYCMa\",\"species\":\"PN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 1\",\"quote\":\"216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)\"}},{\"target\":\"VYCMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"ortho-H2O 55;0-64;3, v2=1 (232 GHz)\"],\"region\":\"innermost envelope, close to the star; at least two inner outflows\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.3\",\"quote\":\"We also obtained inteferometric maps of the maser emission of ortho-H2O 55;0 � 64;3, v2 = 1 at 232 GHz.\"}}],\"stellar_parameters\":[{\"target\":\"VYCMa\",\"param\":\"spectral_type\",\"value\":\"RSG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"red supergiant\"},{\"target\":\"VYCMa\",\"param\":\"distance\",\"value\":\"1.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012\",\"note\":\"\"},{\"target\":\"VYCMa\",\"param\":\"systemic_velocity\",\"value\":\"12\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":12,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from fitting the VY-C outflow, instead of the previously adopted 22 km/s\"},{\"target\":\"VYCMa\",\"param\":\"radius\",\"value\":\"9.9e13\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VYCMa\",\"param\":\"expansion_velocity\",\"value\":\"30-40\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":35,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"slow, regular ejecta (typical range for this type of object)\"},{\"target\":\"VYCMa\",\"param\":\"shell_mass\",\"value\":\"0.05\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.05,\"origin\":\"adopted\",\"cited\":\"O'Gorman et al. 2015\",\"note\":\"total mass of outflow C: dust mass from O'Gorman et al. 2015 with a gas-to-dust ratio of 200\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2023A&A...669A..56Q",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA Band 6 maps of molecular line emission (NaCl, H2S, SiO, SO, SO2, H2O maser and others) from the ejecta of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VYCMa"
+  ],
+  "paper_notes": "The paper presents high-resolution ALMA Band 6 line and continuum maps of the red supergiant VY CMa, used to study the kinematics and 3D structure of slow, extended ejecta (SiO, SO, SO2) carved by fast H2S/NaCl outflows. Records are the species listed in Table 1 as observed lines. The paper derives no column densities or abundances. The Table 1 text is garbled, so the transitions were assigned to species following the column order as best as the text allows.",
+  "observations": [
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "216.20 - 235.45 GHz (four 1.875 GHz spw centred at 217.090, 219.974, 232.641, 234.516 GHz)",
+    "sensitivity": "~0.15 mJy/beam per channel (1.25-1.35 km/s)",
+    "beam": "29 x 25 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VYCMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "17-16 v=1",
+     "18-17",
+     "18-17 v=1"
+    ],
+    "region": "collimated fast outflows VY-A and VY-C",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "we observed that the interferometric maps of NaCl v = 0; 1 and H2S traced the collimated structures A and C observed in previous works"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-17"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "Na 37 Cl SO2 p-H2S SiS SiO SiS U SO2 NaCl"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "22;0-21;1"
+    ],
+    "region": "fast collimated outflows (VY-A, VY-C and at least six outflows)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "These structures are also clearly traced by certain species such as H2S or NaCl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "5-4"
+    ],
+    "region": "extended quiescent ejecta and inner regions",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "12-11",
+     "12-11 v=1",
+     "13-12 v=1",
+     "13-12 v=2"
+    ],
+    "region": "extended ejecta",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "Si33S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13-12"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "56-45"
+    ],
+    "region": "extended ejecta with bubble-like cavities carved by fast outflows; also inner regions",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "In particular, SO presents a series of bubble-like structures in its ejecta."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "222;20-221;21",
+     "163;13-162;14",
+     "283;25-282;26",
+     "166;10-175;13",
+     "42;2-31;3"
+    ],
+    "region": "extended ejecta, swept-up material",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The emission of SiO and other species such as SO or SO2 is absent in those regions where H2S emission arises"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-1"
+    ],
+    "region": "extended ejecta",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "7-6"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "TiO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "192;18-191;19"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "AlCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "17-16"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "o-H2O U NaCl AlCl SiS SO2 SO2 NaCl SiS PN U SO2 U"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "5-4"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "ortho-H2O 55;0-64;3, v2=1 (232 GHz)",
+     "ortho-H2O 55;0-64;3, v=2"
+    ],
+    "region": "innermost envelope, close to the star; at least two inner outflows",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "We also obtained inteferometric maps of the maser emission of ortho-H2O 55;0 � 64;3, v2 = 1 at 232 GHz."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VYCMa",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "red supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "systemic_velocity",
+    "value": "12",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from fitting the VY-C outflow, instead of the previously adopted 22 km/s",
+    "audit": {
+     "tokens": [
+      "12"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "radius",
+    "value": "9.9e13",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "9.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "expansion_velocity",
+    "value": "30-40",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "slow, regular ejecta (typical range for this type of object)",
+    "audit": {
+     "tokens": [
+      "30",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "shell_mass",
+    "value": "0.05",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.05,
+    "origin": "adopted",
+    "cited": "O'Gorman et al. 2015",
+    "note": "total mass of outflow C: dust mass from O'Gorman et al. 2015 with a gas-to-dust ratio of 200",
+    "audit": {
+     "tokens": [
+      "0.05"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Decin et al. 2016; Richards et al. 2014",
+    "note": "previously assumed value, rejected in favour of 12 km/s",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "expansion_velocity",
+    "value": "120-140",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 130,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "velocity at the tip of the fast VY-C and VY-A outflows (Hubble-like law)",
+    "audit": {
+     "tokens": [
+      "120",
+      "140"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "shell_size",
+    "value": "1.3-1.5e16",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "extent of the VY-C and VY-A fast outflows (~0.7-0.8 arcsec)",
+    "audit": {
+     "tokens": [
+      "1.3",
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2023,
+ "audit_summary": {
+  "exact": 14
+ }
+}

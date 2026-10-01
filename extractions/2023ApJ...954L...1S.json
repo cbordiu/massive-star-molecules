@@ -1,0 +1,916 @@
+{
+ "bibcode": "2023ApJ...954L...1S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "4b6d9f1307138051f1947d2cb71135e180f0dbe6d526965c9c849597688faf8d",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 41567,
+    "sha256": "d2b62436321567c6eafee6896d31e80f69270e65790fba0f4b11b010e8aa8610"
+   }
+  },
+  "source_sha256": "d2b62436321567c6eafee6896d31e80f69270e65790fba0f4b11b010e8aa8610",
+  "started": "2026-10-01T10:30:49+00:00",
+  "finished": "2026-10-01T10:31:44+00:00",
+  "conversation_id": "559c50d8-b466-41f0-bd5b-c940b0114695",
+  "usage": {
+   "input_tokens": 26213,
+   "output_tokens": 4091,
+   "thinking_tokens": 730,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 21424,
+   "total_tokens": 30304,
+   "cost_usd": 0.2541774
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T10:31:26+00:00",
+    "seconds": 36.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "559c50d8-b466-41f0-bd5b-c940b0114695",
+    "usage": {
+     "input_tokens": 26213,
+     "output_tokens": 4091,
+     "thinking_tokens": 730,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 21424,
+     "total_tokens": 30304,
+     "cost_usd": 0.2541774
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "2234ebfc38ff5c8dd8ba6763ddeacc1d7403701b37c3a4acc300f047eb74e2de",
+   "notes": "I added two things that were missing: the range of outflow expansion velocities modelled with ESCAPADE from the CO line profiles (Vxz 29–40 km/s, from Table 1) to the 12CO record, and two envelope-size values as stellar parameters (the CO extent of about 14″ measured here, and the ~15″ 37 μm size quoted from Shenoy et al. 2016).",
+   "added": [
+    "quantity VY CMa 12CO other=29 - 40",
+    "parameter VY CMa shell_size=14",
+    "parameter VY CMa shell_size=15"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T10:31:44+00:00",
+     "seconds": 18.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "2874f7c7-c98f-4494-a016-719dca364533",
+     "usage": {
+      "input_tokens": 46059,
+      "output_tokens": 1427,
+      "thinking_tokens": 489,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 42750,
+      "total_tokens": 47486,
+      "cost_usd": 0.3712094
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2023ApJ...954L...1S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA Band 6 images and spectra of CO, HCN and other molecules in the circumstellar envelope of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The J = 2→1 transition of CO near 230 GHz and the J = 3→2 line of HCN at 265 GHz have been imaged in the envelope of the red hypergiant star, VY Canis Majoris (VY CMa), using the Atacama Large Millimeter Array (ALMA)"
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents ALMA Band 6 images of VY CMa (216–270 GHz) combined with ARO SMT data, focusing on CO J=2-1 and HCN J=3-2 outflow morphology, with preliminary 12C/13C ratios. Table B1 also lists 13CO, H13CN, SO2, SiO, PO, PN, NaCl and Na37Cl; one record was extracted per species.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6 (combined with ARO SMT via feathering)",
+    "spectral_coverage": "216-270 GHz",
+    "sensitivity": "<1 mJy rms per channel",
+    "beam": "0.2\"-1.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "covering frequencies 216-270 GHz in two array configurations, yielding high- and low-angular resolutions around 0 2 and 1 5"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2→1"
+    ],
+    "region": "Extended envelope: Arc 1, Arc 2, NW Arc, S Arc, SW Clump, S Knots, SE Loop, and the newly found NE Arc, NE Extension and E Bubble (out to ~9\")",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "22 - 38",
+      "error": "",
+      "limit": "range",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio",
+      "components": "Arc 2, NW Arc, SW Clump, NE Arc, NE Extension",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.3",
+       "quote": "As shown in Table 1, the ratios fall in the range 12 C/ 13 C ∼ 22-38."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Images for the 12 CO, J = 2→1 and HCN, J = 3→2 lines are shown in Figures 1 and 2, respectively"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "Arc 2, NW Arc, SW Clump, NE Arc, NE Extension",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| 13 CO      |           220.399 | J = 2 → 1                |                       1.3 |"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 3→2"
+    ],
+    "region": "Mostly near the star; faint in Arc 2, NW Arc and NE Arc; absent from Arc 1",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "HCN emission (Figure 2) is primarily located near the star and appears only faintly in some extended features (Arc 2, NW Arc and NE Arc)."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 3 → 2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| H 13 CN    |           259.012 | J = 3 → 2                |                       0.6 |"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "Jka,kc = 131,13 → 120,12"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| SO2        |           251.200 | Jka,kc = 131,13 → 120,12 |                      13.0 |"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 6 → 5"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| SiO        |           260.518 | J = 6 → 5                |                      14.2 |"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 11/2 → 9/2, e; Ω=1/2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| PO         |           239.954 | J = 11/2 → 9/2, e; Ω=1/2 |                      11.6 |"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 5 → 4"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| PN         |           234.936 | J = 5 → 4                |                       5.0 |"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 18 → 17"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| NaCl       |           234.252 | J = 18 → 17              |                       1.9 |"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 21 → 20"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| Na 37 Cl   |           267.366 | J = 21 → 20              |                       1.1 |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016; Dinh-V-Trung et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016; Dinh-V-Trung et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2-4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016; Dinh-V-Trung et al. 2022",
+    "note": "variable mass-loss rate"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "19.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "adopted",
+    "cited": "Tenenbaum et al. 2010",
+    "note": "VLSR"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2023ApJ...954L...1S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new ALMA Band 6 images and spectra of CO, HCN and other molecules in the circumstellar envelope of the red hypergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The J = 2→1 transition of CO near 230 GHz and the J = 3→2 line of HCN at 265 GHz have been imaged in the envelope of the red hypergiant star, VY Canis Majoris (VY CMa), using the Atacama Large Millimeter Array (ALMA)\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents ALMA Band 6 images of VY CMa (216–270 GHz) combined with ARO SMT data, focusing on CO J=2-1 and HCN J=3-2 outflow morphology, with preliminary 12C/13C ratios. Table B1 also lists 13CO, H13CN, SO2, SiO, PO, PN, NaCl and Na37Cl; one record was extracted per species.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ALMA Band 6 (combined with ARO SMT via feathering)\",\"spectral_coverage\":\"216-270 GHz\",\"sensitivity\":\"<1 mJy rms per channel\",\"beam\":\"0.2\\\"-1.5\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"covering frequencies 216-270 GHz in two array configurations, yielding high- and low-angular resolutions around 0 2 and 1 5\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2→1\"],\"region\":\"Extended envelope: Arc 1, Arc 2, NW Arc, S Arc, SW Clump, S Knots, SE Loop, and the newly found NE Arc, NE Extension and E Bubble (out to ~9\\\")\",\"facility\":\"ALMA Band 6 + ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"22 - 38\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"12C/13C\",\"method\":\"12CO/13CO line intensity ratio\",\"components\":\"Arc 2, NW Arc, SW Clump, NE Arc, NE Extension\",\"evidence\":{\"page\":5,\"location\":\"Sect. 4.3\",\"quote\":\"As shown in Table 1, the ratios fall in the range 12 C/ 13 C ∼ 22-38.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Images for the 12 CO, J = 2→1 and HCN, J = 3→2 lines are shown in Figures 1 and 2, respectively\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 → 1\"],\"region\":\"Arc 2, NW Arc, SW Clump, NE Arc, NE Extension\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table B1\",\"quote\":\"| 13 CO      |           220.399 | J = 2 → 1                |                       1.3 |\"}},{\"target\":\"VY CMa\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 3→2\"],\"region\":\"Mostly near the star; faint in Arc 2, NW Arc and NE Arc; absent from Arc 1\",\"facility\":\"ALMA Band 6 + ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"HCN emission (Figure 2) is primarily located near the star and appears only faintly in some extended features (Arc 2, NW Arc and NE Arc).\"}},{\"target\":\"VY CMa\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 3 → 2\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table B1\",\"quote\":\"| H 13 CN    |           259.012 | J = 3 → 2                |                       0.6 |\"}},{\"target\":\"VY CMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"Jka,kc = 131,13 → 120,12\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table B1\",\"quote\":\"| SO2        |           251.200 | Jka,kc = 131,13 → 120,12 |                      13.0 |\"}},{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 6 → 5\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table B1\",\"quote\":\"| SiO        |           260.518 | J = 6 → 5                |                      14.2 |\"}},{\"target\":\"VY CMa\",\"species\":\"PO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 11/2 → 9/2, e; Ω=1/2\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table B1\",\"quote\":\"| PO         |           239.954 | J = 11/2 → 9/2, e; Ω=1/2 |                      11.6 |\"}},{\"target\":\"VY CMa\",\"species\":\"PN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 5 → 4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table B1\",\"quote\":\"| PN         |           234.936 | J = 5 → 4                |                       5.0 |\"}},{\"target\":\"VY CMa\",\"species\":\"NaCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 18 → 17\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table B1\",\"quote\":\"| NaCl       |           234.252 | J = 18 → 17              |                       1.9 |\"}},{\"target\":\"VY CMa\",\"species\":\"Na37Cl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 21 → 20\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table B1\",\"quote\":\"| Na 37 Cl   |           267.366 | J = 21 → 20              |                       1.1 |\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":40,\"origin\":\"adopted\",\"cited\":\"Shenoy et al. 2016; Dinh-V-Trung et al. 2022\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Shenoy et al. 2016; Dinh-V-Trung et al. 2022\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2-4e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.0003,\"origin\":\"adopted\",\"cited\":\"Shenoy et al. 2016; Dinh-V-Trung et al. 2022\",\"note\":\"variable mass-loss rate\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"19.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":19,\"origin\":\"adopted\",\"cited\":\"Tenenbaum et al. 2010\",\"note\":\"VLSR\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2023ApJ...954L...1S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA Band 6 images and spectra of CO, HCN and other molecules in the circumstellar envelope of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The J = 2→1 transition of CO near 230 GHz and the J = 3→2 line of HCN at 265 GHz have been imaged in the envelope of the red hypergiant star, VY Canis Majoris (VY CMa), using the Atacama Large Millimeter Array (ALMA)"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents ALMA Band 6 images of VY CMa (216–270 GHz) combined with ARO SMT data, focusing on CO J=2-1 and HCN J=3-2 outflow morphology, with preliminary 12C/13C ratios. Table B1 also lists 13CO, H13CN, SO2, SiO, PO, PN, NaCl and Na37Cl; one record was extracted per species.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6 (combined with ARO SMT via feathering)",
+    "spectral_coverage": "216-270 GHz",
+    "sensitivity": "<1 mJy rms per channel",
+    "beam": "0.2\"-1.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "covering frequencies 216-270 GHz in two array configurations, yielding high- and low-angular resolutions around 0 2 and 1 5"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2→1"
+    ],
+    "region": "Extended envelope: Arc 1, Arc 2, NW Arc, S Arc, SW Clump, S Knots, SE Loop, and the newly found NE Arc, NE Extension and E Bubble (out to ~9\")",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "22 - 38",
+      "error": "",
+      "limit": "range",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio",
+      "components": "Arc 2, NW Arc, SW Clump, NE Arc, NE Extension",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.3",
+       "quote": "As shown in Table 1, the ratios fall in the range 12 C/ 13 C ∼ 22-38."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "29 - 40",
+      "error": "± 5",
+      "limit": "range",
+      "unit": "km s-1 (outflow expansion velocity Vxz)",
+      "method": "ESCAPADE non-LTE escape-probability modelling of CO line profiles",
+      "components": "3 outflows with modelled Vxz (Arc 1 39 ± 5, NW Arc 40 ± 5, NE Extension 29 ± 5), Table 1",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| NE extension | i          | 07:22:58.60                | -25.46.00.6 | -7                       | L                        | L                     | 29           | 29 ± 5           | -50 ± 10°         |"
+      },
+      "evidence_max": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| NW Arc       | e          | 07:22:58.06                | -25.46.01.8 | 48                       |                          | ∼40                   | 23           | 40 ± 5           | 80 ± 10°          |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Images for the 12 CO, J = 2→1 and HCN, J = 3→2 lines are shown in Figures 1 and 2, respectively"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "22 - 38",
+       "tokens": [
+        "22",
+        "38"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "29 - 40",
+       "tokens": [
+        "29",
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 4
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "Arc 2, NW Arc, SW Clump, NE Arc, NE Extension",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| 13 CO      |           220.399 | J = 2 → 1                |                       1.3 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 3→2"
+    ],
+    "region": "Mostly near the star; faint in Arc 2, NW Arc and NE Arc; absent from Arc 1",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "HCN emission (Figure 2) is primarily located near the star and appears only faintly in some extended features (Arc 2, NW Arc and NE Arc)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 3 → 2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| H 13 CN    |           259.012 | J = 3 → 2                |                       0.6 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "Jka,kc = 131,13 → 120,12"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| SO2        |           251.200 | Jka,kc = 131,13 → 120,12 |                      13.0 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 6 → 5"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| SiO        |           260.518 | J = 6 → 5                |                      14.2 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 11/2 → 9/2, e; Ω=1/2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| PO         |           239.954 | J = 11/2 → 9/2, e; Ω=1/2 |                      11.6 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 5 → 4"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| PN         |           234.936 | J = 5 → 4                |                       5.0 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 18 → 17"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| NaCl       |           234.252 | J = 18 → 17              |                       1.9 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 21 → 20"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table B1",
+     "quote": "| Na 37 Cl   |           267.366 | J = 21 → 20              |                       1.1 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016; Dinh-V-Trung et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016; Dinh-V-Trung et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2-4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016; Dinh-V-Trung et al. 2022",
+    "note": "variable mass-loss rate",
+    "audit": {
+     "tokens": [
+      "2",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "19.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "adopted",
+    "cited": "Tenenbaum et al. 2010",
+    "note": "VLSR",
+    "audit": {
+     "tokens": [
+      "19.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "14",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": 14,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total extent (diameter) of CO J=2-1 emission",
+    "audit": {
+     "tokens": [
+      "14"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "15",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Shenoy et al. (2016)",
+    "note": "envelope size in 37 μm image",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2023,
+ "audit_summary": {
+  "exact": 10
+ }
+}

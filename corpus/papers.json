@@ -1,5 +1,175 @@
 [
  {
+  "bibcode": "2023A&A...669A..56Q",
+  "title": "History of two mass loss processes in VY CMa. Fast outflows carving older ejecta",
+  "year": 2023,
+  "first_author": "Quintana-Lacaci, G.",
+  "second_author": "Velilla-Prieto, L.",
+  "n_authors": 7,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "669",
+  "page": "A56",
+  "doi": "10.1051/0004-6361/202244396",
+  "arxiv": "2210.16135",
+  "citations": 9,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VYCMa": "vy-cma"
+  },
+  "search_year": 2023,
+  "control": false
+ },
+ {
+  "bibcode": "2023A&A...669A..76G",
+  "title": "The effect of winds on atmospheric layers of red supergiants. I. Modelling for interferometric observations",
+  "year": 2023,
+  "first_author": "González-Torà, G.",
+  "second_author": "Wittkowski, M.",
+  "n_authors": 5,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "669",
+  "page": "A76",
+  "doi": "10.1051/0004-6361/202244503",
+  "arxiv": "2210.14940",
+  "citations": 11,
+  "stars": [
+   "hd-95687",
+   "v602-car"
+  ],
+  "target_ids": {
+   "HD 95687": "hd-95687",
+   "V602 Car": "v602-car"
+  },
+  "search_year": 2023,
+  "control": false
+ },
+ {
+  "bibcode": "2023A&A...670A..13L",
+  "title": "V838 Mon: A slow waking up of Sleeping Beauty?",
+  "year": 2023,
+  "first_author": "Liimets, T.",
+  "second_author": "Kolka, I.",
+  "n_authors": 18,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "670",
+  "page": "A13",
+  "doi": "10.1051/0004-6361/202142959",
+  "arxiv": "2211.06629",
+  "citations": 6,
+  "stars": [
+   "v838-mon"
+  ],
+  "target_ids": {
+   "V838 Mon": "v838-mon"
+  },
+  "search_year": 2023,
+  "control": false
+ },
+ {
+  "bibcode": "2023A&A...674A.125B",
+  "title": "ATOMIUM: Probing the inner wind of evolved O-rich stars with new, highly excited H<SUB>2</SUB>O and OH lines",
+  "year": 2023,
+  "first_author": "Baudry, A.",
+  "second_author": "Wong, K. T.",
+  "n_authors": 20,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "674",
+  "page": "A125",
+  "doi": "10.1051/0004-6361/202245193",
+  "arxiv": "2305.03171",
+  "citations": 24,
+  "stars": [
+   "ah-sco",
+   "kw-sgr",
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "AH Sco": "ah-sco",
+   "KW Sgr": "kw-sgr",
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2023,
+  "control": false
+ },
+ {
+  "bibcode": "2023A&A...678A..55R",
+  "title": "The rich molecular environment of the luminous blue variable star AFGL 2298",
+  "year": 2023,
+  "first_author": "Rizzo, J. R.",
+  "second_author": "Bordiu, C.",
+  "n_authors": 9,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "678",
+  "page": "A55",
+  "doi": "10.1051/0004-6361/202346980",
+  "arxiv": "2307.11851",
+  "citations": 4,
+  "stars": [
+   "iras-18576+0341"
+  ],
+  "target_ids": {
+   "AFGL 2298": "iras-18576+0341"
+  },
+  "search_year": 2023,
+  "control": false
+ },
+ {
+  "bibcode": "2023ApJ...954L...1S",
+  "title": "ALMA Reveals Hidden Morphologies in the Molecular Envelope of VY Canis Majoris",
+  "year": 2023,
+  "first_author": "Singh, A. P.",
+  "second_author": "Richards, A. M. S.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "954",
+  "page": "L1",
+  "doi": "10.3847/2041-8213/ace7cb",
+  "arxiv": null,
+  "citations": 17,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2023,
+  "control": false
+ },
+ {
+  "bibcode": "2023Galax..11...76K",
+  "title": "Dense Molecular Environments of B[e] Supergiants and Yellow Hypergiants",
+  "year": 2023,
+  "first_author": "Kraus, Michaela",
+  "second_author": "Kourniotis, Michalis",
+  "n_authors": 5,
+  "journal": "Galaxies",
+  "volume": "11",
+  "page": "76",
+  "doi": "10.3390/galaxies11030076",
+  "arxiv": "2306.10911",
+  "citations": 7,
+  "stars": [
+   "lha-120-s-12",
+   "hd-38489",
+   "fmr2006-15",
+   "hd-179821",
+   "6-cas",
+   "v509-cas"
+  ],
+  "target_ids": {
+   "LHA 120-S 12": "lha-120-s-12",
+   "LHA 120-S 134": "hd-38489",
+   "[FMR2006] 15": "fmr2006-15",
+   "HD 179821": "hd-179821",
+   "6 Cas": "6-cas",
+   "V509 Cas": "v509-cas"
+  },
+  "search_year": 2023,
+  "control": false
+ },
+ {
   "bibcode": "2024A&A...681A..17D",
   "title": "ALMA detection of CO rotational line emission in red supergiant stars of the massive young star cluster RSGC1. Determination of a new mass-loss rate prescription for red supergiants",
   "year": 2024,

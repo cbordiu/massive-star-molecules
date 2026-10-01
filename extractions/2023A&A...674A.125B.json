@@ -1,0 +1,1498 @@
+{
+ "bibcode": "2023A&A...674A.125B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "7200726f14292aeeb0a7585a6b8683a06529469e1b28c822bf76ca8fd1e81674",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 338330,
+    "sha256": "9279e9e7b3764da710189c3497e8bceb8a010cbce1ade84bcf6f5ae3cc767d26"
+   }
+  },
+  "source_sha256": "9279e9e7b3764da710189c3497e8bceb8a010cbce1ade84bcf6f5ae3cc767d26",
+  "started": "2026-10-01T10:36:08+00:00",
+  "finished": "2026-10-01T10:38:02+00:00",
+  "conversation_id": "172f9d08-4fe4-49d1-8692-10061d08acfc",
+  "usage": {
+   "input_tokens": 146591,
+   "output_tokens": 7520,
+   "thinking_tokens": 2360,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 141802,
+   "total_tokens": 154111,
+   "cost_usd": 1.2857814
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T10:37:10+00:00",
+    "seconds": 62.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "172f9d08-4fe4-49d1-8692-10061d08acfc",
+    "usage": {
+     "input_tokens": 146591,
+     "output_tokens": 7520,
+     "thinking_tokens": 2360,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 141802,
+     "total_tokens": 154111,
+     "cost_usd": 1.2857814
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "14ad69587ddaec97ebd4e4cda899833360c118ea025efb7b10695d47e9727d3c",
+   "notes": "Added not-detected H2 17O and H2 18O records for all three RSGs, the H2O and OH transitions that were searched but not detected, and angular-diameter stellar parameters.",
+   "added": [
+    "transition AH Sco H2O (1,0,0)-(0,2,0) 7(0,7)-8(3,6) 227.780 GHz (not detected)",
+    "transition AH Sco H2O (0,0,1)-(0,2,0) 8(3,5)-9(5,4) 230.192 GHz (not detected)",
+    "transition AH Sco H2O (0,0,1) 14(3,12)-13(4,9) 236.805 GHz (not detected)",
+    "transition AH Sco H2O (1,1,0)-(0,1,1) 4(2,2)-3(2,1) 244.330 GHz (not detected)",
+    "transition AH Sco H2O (0,2,0) 14(3,12)-13(4,9) 254.053 GHz (not detected)",
+    "transition AH Sco H2O (0,2,0)-(1,0,0) 10(7,3)-11(4,8) 262.556 GHz (not detected)",
+    "transition VX Sgr H2O (1,0,0)-(0,2,0) 7(0,7)-8(3,6) 227.780 GHz (not detected)",
+    "transition VX Sgr H2O (0,0,1)-(0,2,0) 8(3,5)-9(5,4) 230.192 GHz (not detected)",
+    "transition VX Sgr H2O (0,0,1) 14(3,12)-13(4,9) 236.805 GHz (not detected)",
+    "transition VX Sgr H2O (1,1,0)-(0,1,1) 4(2,2)-3(2,1) 244.330 GHz (not detected)",
+    "transition VX Sgr H2O (0,2,0) 14(3,12)-13(4,9) 254.053 GHz (not detected)",
+    "transition VX Sgr H2O (0,2,0)-(1,0,0) 10(7,3)-11(4,8) 262.556 GHz (not detected)",
+    "transition KW Sgr H2O (0,3,0) 8(3,6)-7(4,3) 222.014 GHz (not detected)",
+    "transition KW Sgr H2O (1,0,0)-(0,2,0) 7(0,7)-8(3,6) 227.780 GHz (not detected)",
+    "transition KW Sgr H2O (0,0,1)-(0,2,0) 8(3,5)-9(5,4) 230.192 GHz (not detected)",
+    "transition KW Sgr H2O (0,0,1) 14(3,12)-13(4,9) 236.805 GHz (not detected)",
+    "transition KW Sgr H2O (1,1,0)-(0,1,1) 4(2,2)-3(2,1) 244.330 GHz (not detected)",
+    "transition KW Sgr H2O (1,0,0)-(0,2,0) 7(4,3)-8(5,4) 252.172 GHz (not detected)",
+    "transition KW Sgr H2O (0,0,1) 3(1,3)-2(2,0) 254.040 GHz (not detected)",
+    "transition KW Sgr H2O (0,2,0) 14(3,12)-13(4,9) 254.053 GHz (not detected)",
+    "transition KW Sgr H2O (0,1,1)-(1,1,0) 7(3,4)-6(5,1) 254.235 GHz (not detected)",
+    "transition KW Sgr H2O (0,0,0) 13(6,8)-14(3,11) 259.952 GHz (not detected)",
+    "transition KW Sgr H2O (0,2,0)-(1,0,0) 10(7,3)-11(4,8) 262.556 GHz (not detected)",
+    "transition KW Sgr H2O (0,1,0) 7(7,1)-8(6,2) 262.898 GHz (not detected)",
+    "transition KW Sgr H2O (0,0,0) 21(4,17)-20(7,14) 266.574 GHz (not detected)",
+    "transition AH Sco OH v=0 J=33/2 (not detected)",
+    "transition AH Sco OH v=0 J=35/2 (not detected)",
+    "transition VX Sgr OH v=0 J=33/2 (not detected)",
+    "transition VX Sgr OH v=0 J=35/2 (not detected)",
+    "transition KW Sgr OH v=1 J=33/2",
+    "record AH Sco H2 17O (not_detected, 0 quantities)",
+    "record AH Sco H2 18O (not_detected, 0 quantities)",
+    "record KW Sgr H2 17O (not_detected, 0 quantities)",
+    "record KW Sgr H2 18O (not_detected, 0 quantities)",
+    "record VX Sgr H2 17O (not_detected, 0 quantities)",
+    "record VX Sgr H2 18O (not_detected, 0 quantities)",
+    "parameter AH Sco radius=5.8",
+    "parameter KW Sgr radius=3.9",
+    "parameter VX Sgr radius=8.8",
+    "parameter AH Sco radius=13.5",
+    "parameter VX Sgr radius=17.2"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T10:38:02+00:00",
+     "seconds": 52.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "f1b65090-e578-4e4c-a099-734efb9bb377",
+     "usage": {
+      "input_tokens": 289323,
+      "output_tokens": 5640,
+      "thinking_tokens": 1239,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 286014,
+      "total_tokens": 294963,
+      "cost_usd": 2.4015814
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2023A&A...674A.125B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA observations of H2O and OH (with 30SiO and SO2 also identified) in the inner winds of the red supergiants AH Sco, KW Sgr and VX Sgr.",
+   "evidence": {
+    "page": 39,
+    "location": "Sect. 11.2",
+    "quote": "The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr."
+   }
+  },
+  "targets": [
+   "AH Sco",
+   "KW Sgr",
+   "VX Sgr"
+  ],
+  "paper_notes": "ATOMIUM ALMA Band 6 survey of highly excited H2O and OH lines in 17 O-rich AGB stars and RSGs. Records are kept only for the three red supergiants (AH Sco, KW Sgr, VX Sgr); the AGB stars are outside the atlas scope. The ACA follow-up observed only AGB stars (and VY CMa, which the paper does not analyse), so it is not listed.",
+  "observations": [
+   {
+    "targets": [
+     "AH Sco",
+     "KW Sgr",
+     "VX Sgr"
+    ],
+    "facility": "ALMA main array Band 6 (extended, mid and compact configurations)",
+    "spectral_coverage": "213.83 to 269.71 GHz",
+    "sensitivity": "0.5-1 and ~2 mJy/beam for the high and medium resolutions",
+    "beam": "0.02-0.05\", 0.15-0.3\" and 1.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "In the present paper, we identify and analyze the H2O and OH lines falling in the observed bandwidth within the total frequency range covering from 213.83 to 269.71 GHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "AH Sco",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "(0,3,0) 8(3,6)-7(4,3) 222.014 GHz",
+     "(1,0,0)-(0,2,0) 7(4,3)-8(5,4) 252.172 GHz",
+     "(0,0,1) 3(1,3)-2(2,0) 254.040 GHz",
+     "(0,1,1)-(1,1,0) 7(3,4)-6(5,1) 254.235 GHz (uncertain)",
+     "(0,0,0) 13(6,8)-14(3,11) 259.952 GHz",
+     "(0,1,0) 7(7,1)-8(6,2) 262.898 GHz",
+     "(0,0,0) 21(4,17)-20(7,14) 266.574 GHz",
+     "(0,2,0) 6(5,2)-7(4,3) 268.149 GHz (maser)"
+    ],
+    "region": "inner wind, compact emission within a few to ~29 R* of the star; 268.149 GHz extension up to several hundred mas",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.6e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram, 268.149 GHz maser line excluded",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. 5.2",
+       "quote": "column densities N(H2O) �0.6, 2.2, 2.5 and 4.5�10 20 cm �2 in AH Sco, R Hya, S Pav and IRC+10011, respectively"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1000 - 1500",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "population diagram",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. 5.2",
+       "quote": "We derive Tex in the range �1000�1500 K for all sources"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 39,
+     "location": "Sect. 11.1",
+     "quote": "is masing in at least three stars (U Her, AH Sco, and IRC+10011) with brightness temperatures in the range 10 4 to 10 7 K"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=27/2 F=13-13, 14-14",
+     "v=0 J=29/2 F=14-14, 15-15",
+     "v=1 J=31/2, 33/2 (not detected)"
+    ],
+    "region": "compact or unresolved emission near the star, plus an asymmetric NE region beyond 10 R* in J=29/2",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 39,
+     "location": "Sect. 11.2",
+     "quote": "The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=6-5"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 42,
+     "location": "Appendix C",
+     "quote": "There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 6(3,3)-6(2,4)",
+     "v=0 24(2,22)-24(1,23) (possible blend)"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 42,
+     "location": "Appendix C",
+     "quote": "There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2"
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(0,2,0) 6(5,2)-7(4,3) 268.149 GHz"
+    ],
+    "region": "inner wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 4.1",
+     "quote": "two stars which are generally line-poor, U Del and the distant SRc variable KW Sgr, are weakly detected at 268.149 GHz only"
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=27/2",
+     "v=0 J=29/2",
+     "v=0 J=33/2",
+     "v=0 J=35/2",
+     "v=1 J=31/2, 33/2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 1",
+     "quote": "| KW Sgr    | SRc M4Ia                    | 17 52 00.7282              | �28 01 20.572                  |              2400 | 5.6 x 10 �6                   | 3.9            | 4.0                     | �4.4                    | y, n                 |"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(0,3,0) 8(3,6)-7(4,3) 222.014 GHz",
+     "(1,0,0)-(0,2,0) 7(4,3)-8(5,4) 252.172 GHz",
+     "(0,0,1) 3(1,3)-2(2,0) 254.040 GHz",
+     "(0,1,1)-(1,1,0) 7(3,4)-6(5,1) 254.235 GHz (uncertain)",
+     "(0,0,0) 13(6,8)-14(3,11) 259.952 GHz",
+     "(0,1,0) 7(7,1)-8(6,2) 262.898 GHz",
+     "(0,0,0) 21(4,17)-20(7,14) 266.574 GHz",
+     "(0,2,0) 6(5,2)-7(4,3) 268.149 GHz (time variable)"
+    ],
+    "region": "inner wind, compact emission near the star",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 4.1",
+     "quote": "the star with the lowest mass-loss rate, SPav, exhibits as many detected transitions as our highest mass-loss rate star, VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=27/2 F=13-13, 14-14",
+     "v=0 J=29/2 F=14-14, 15-15",
+     "v=1 J=31/2, 33/2 (not detected)"
+    ],
+    "region": "near the star, with an irregular southern structure beyond 10 R* in J=29/2",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 39,
+     "location": "Sect. 11.2",
+     "quote": "The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=6-5"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 42,
+     "location": "Appendix C",
+     "quote": "There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 6(3,3)-6(2,4)",
+     "v=0 24(2,22)-24(1,23) (possible blend)",
+     "v=0 9(5,5)-10(4,6)"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Fig. 13 caption",
+     "quote": "The weak feature near �20 kms �1 in the 2019 spectrum corresponds to the 3 = 0, JKa;Kc = 95;5 � 104;6 transition of SO2 at 268168.335 MHz"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AH Sco",
+    "param": "spectral_type",
+    "value": "SRc M5Ia-7Ib",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2260",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.26,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "VLBI or other works"
+   },
+   {
+    "target": "AH Sco",
+    "param": "mass_loss_rate",
+    "value": "1.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-06,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "−2.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -2.3,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "LSR, new value"
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "34-35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 34.5,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "terminal expansion velocity"
+   },
+   {
+    "target": "KW Sgr",
+    "param": "spectral_type",
+    "value": "SRc M4Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "distance",
+    "value": "2400",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.4,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "mass_loss_rate",
+    "value": "5.6e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.6e-06,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "systemic_velocity",
+    "value": "−4.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -4.4,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "LSR, new value"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "SRc M8.5Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1560",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.56,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6.1e-05,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "LSR, new value"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "34-35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 34.5,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "terminal expansion velocity"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2023A&A...674A.125B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ALMA observations of H2O and OH (with 30SiO and SO2 also identified) in the inner winds of the red supergiants AH Sco, KW Sgr and VX Sgr.\",\"evidence\":{\"page\":39,\"location\":\"Sect. 11.2\",\"quote\":\"The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr.\"}},\"targets\":[\"AH Sco\",\"KW Sgr\",\"VX Sgr\"],\"paper_notes\":\"ATOMIUM ALMA Band 6 survey of highly excited H2O and OH lines in 17 O-rich AGB stars and RSGs. Records are kept only for the three red supergiants (AH Sco, KW Sgr, VX Sgr); the AGB stars are outside the atlas scope. The ACA follow-up observed only AGB stars (and VY CMa, which the paper does not analyse), so it is not listed.\",\"observations\":[{\"targets\":[\"AH Sco\",\"KW Sgr\",\"VX Sgr\"],\"facility\":\"ALMA main array Band 6 (extended, mid and compact configurations)\",\"spectral_coverage\":\"213.83 to 269.71 GHz\",\"sensitivity\":\"0.5-1 and ~2 mJy/beam for the high and medium resolutions\",\"beam\":\"0.02-0.05\\\", 0.15-0.3\\\" and 1.0\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"In the present paper, we identify and analyze the H2O and OH lines falling in the observed bandwidth within the total frequency range covering from 213.83 to 269.71 GHz.\"}}],\"records\":[{\"target\":\"AH Sco\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"(0,3,0) 8(3,6)-7(4,3) 222.014 GHz\",\"(1,0,0)-(0,2,0) 7(4,3)-8(5,4) 252.172 GHz\",\"(0,0,1) 3(1,3)-2(2,0) 254.040 GHz\",\"(0,1,1)-(1,1,0) 7(3,4)-6(5,1) 254.235 GHz (uncertain)\",\"(0,0,0) 13(6,8)-14(3,11) 259.952 GHz\",\"(0,1,0) 7(7,1)-8(6,2) 262.898 GHz\",\"(0,0,0) 21(4,17)-20(7,14) 266.574 GHz\",\"(0,2,0) 6(5,2)-7(4,3) 268.149 GHz (maser)\"],\"region\":\"inner wind, compact emission within a few to ~29 R* of the star; 268.149 GHz extension up to several hundred mas\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.6e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"population diagram, 268.149 GHz maser line excluded\",\"evidence\":{\"page\":18,\"location\":\"Sect. 5.2\",\"quote\":\"column densities N(H2O) �0.6, 2.2, 2.5 and 4.5�10 20 cm �2 in AH Sco, R Hya, S Pav and IRC+10011, respectively\"}},{\"kind\":\"excitation_temperature\",\"value\":\"1000 - 1500\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"population diagram\",\"evidence\":{\"page\":18,\"location\":\"Sect. 5.2\",\"quote\":\"We derive Tex in the range �1000�1500 K for all sources\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":39,\"location\":\"Sect. 11.1\",\"quote\":\"is masing in at least three stars (U Her, AH Sco, and IRC+10011) with brightness temperatures in the range 10 4 to 10 7 K\"}},{\"target\":\"AH Sco\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=27/2 F=13-13, 14-14\",\"v=0 J=29/2 F=14-14, 15-15\",\"v=1 J=31/2, 33/2 (not detected)\"],\"region\":\"compact or unresolved emission near the star, plus an asymmetric NE region beyond 10 R* in J=29/2\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":39,\"location\":\"Sect. 11.2\",\"quote\":\"The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr.\"}},{\"target\":\"AH Sco\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=6-5\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":42,\"location\":\"Appendix C\",\"quote\":\"There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2\"}},{\"target\":\"AH Sco\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 6(3,3)-6(2,4)\",\"v=0 24(2,22)-24(1,23) (possible blend)\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":42,\"location\":\"Appendix C\",\"quote\":\"There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2\"}},{\"target\":\"KW Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(0,2,0) 6(5,2)-7(4,3) 268.149 GHz\"],\"region\":\"inner wind\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 4.1\",\"quote\":\"two stars which are generally line-poor, U Del and the distant SRc variable KW Sgr, are weakly detected at 268.149 GHz only\"}},{\"target\":\"KW Sgr\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=27/2\",\"v=0 J=29/2\",\"v=0 J=33/2\",\"v=0 J=35/2\",\"v=1 J=31/2, 33/2\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 1\",\"quote\":\"| KW Sgr    | SRc M4Ia                    | 17 52 00.7282              | �28 01 20.572                  |              2400 | 5.6 x 10 �6                   | 3.9            | 4.0                     | �4.4                    | y, n                 |\"}},{\"target\":\"VX Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(0,3,0) 8(3,6)-7(4,3) 222.014 GHz\",\"(1,0,0)-(0,2,0) 7(4,3)-8(5,4) 252.172 GHz\",\"(0,0,1) 3(1,3)-2(2,0) 254.040 GHz\",\"(0,1,1)-(1,1,0) 7(3,4)-6(5,1) 254.235 GHz (uncertain)\",\"(0,0,0) 13(6,8)-14(3,11) 259.952 GHz\",\"(0,1,0) 7(7,1)-8(6,2) 262.898 GHz\",\"(0,0,0) 21(4,17)-20(7,14) 266.574 GHz\",\"(0,2,0) 6(5,2)-7(4,3) 268.149 GHz (time variable)\"],\"region\":\"inner wind, compact emission near the star\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 4.1\",\"quote\":\"the star with the lowest mass-loss rate, SPav, exhibits as many detected transitions as our highest mass-loss rate star, VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=27/2 F=13-13, 14-14\",\"v=0 J=29/2 F=14-14, 15-15\",\"v=1 J=31/2, 33/2 (not detected)\"],\"region\":\"near the star, with an irregular southern structure beyond 10 R* in J=29/2\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":39,\"location\":\"Sect. 11.2\",\"quote\":\"The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=6-5\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":42,\"location\":\"Appendix C\",\"quote\":\"There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2\"}},{\"target\":\"VX Sgr\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 6(3,3)-6(2,4)\",\"v=0 24(2,22)-24(1,23) (possible blend)\",\"v=0 9(5,5)-10(4,6)\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":22,\"location\":\"Fig. 13 caption\",\"quote\":\"The weak feature near �20 kms �1 in the 2019 spectrum corresponds to the 3 = 0, JKa;Kc = 95;5 � 104;6 transition of SO2 at 268168.335 MHz\"}}],\"stellar_parameters\":[{\"target\":\"AH Sco\",\"param\":\"spectral_type\",\"value\":\"SRc M5Ia-7Ib\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AH Sco\",\"param\":\"distance\",\"value\":\"2260\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.26,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"VLBI or other works\"},{\"target\":\"AH Sco\",\"param\":\"mass_loss_rate\",\"value\":\"1.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000001,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"\"},{\"target\":\"AH Sco\",\"param\":\"systemic_velocity\",\"value\":\"−2.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-2.3,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"LSR, new value\"},{\"target\":\"AH Sco\",\"param\":\"expansion_velocity\",\"value\":\"34-35\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":34.5,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"terminal expansion velocity\"},{\"target\":\"KW Sgr\",\"param\":\"spectral_type\",\"value\":\"SRc M4Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"distance\",\"value\":\"2400\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.4,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"5.6e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000056,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"systemic_velocity\",\"value\":\"−4.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-4.4,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"LSR, new value\"},{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"SRc M8.5Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1560\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.56,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"6.1e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000061,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"LSR, new value\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"34-35\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":34.5,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. 2022\",\"note\":\"terminal expansion velocity\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2023A&A...674A.125B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA observations of H2O and OH (with 30SiO and SO2 also identified) in the inner winds of the red supergiants AH Sco, KW Sgr and VX Sgr.",
+   "evidence": {
+    "page": 39,
+    "location": "Sect. 11.2",
+    "quote": "The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 39
+   }
+  },
+  "targets": [
+   "AH Sco",
+   "KW Sgr",
+   "VX Sgr"
+  ],
+  "paper_notes": "ATOMIUM ALMA Band 6 survey of highly excited H2O and OH lines in 17 O-rich AGB stars and RSGs. Records are kept only for the three red supergiants (AH Sco, KW Sgr, VX Sgr); the AGB stars are outside the atlas scope. The ACA follow-up observed only AGB stars (and VY CMa, which the paper does not analyse), so it is not listed.",
+  "observations": [
+   {
+    "targets": [
+     "AH Sco",
+     "KW Sgr",
+     "VX Sgr"
+    ],
+    "facility": "ALMA main array Band 6 (extended, mid and compact configurations)",
+    "spectral_coverage": "213.83 to 269.71 GHz",
+    "sensitivity": "0.5-1 and ~2 mJy/beam for the high and medium resolutions",
+    "beam": "0.02-0.05\", 0.15-0.3\" and 1.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "In the present paper, we identify and analyze the H2O and OH lines falling in the observed bandwidth within the total frequency range covering from 213.83 to 269.71 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "AH Sco",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "(0,3,0) 8(3,6)-7(4,3) 222.014 GHz",
+     "(1,0,0)-(0,2,0) 7(4,3)-8(5,4) 252.172 GHz",
+     "(0,0,1) 3(1,3)-2(2,0) 254.040 GHz",
+     "(0,1,1)-(1,1,0) 7(3,4)-6(5,1) 254.235 GHz (uncertain)",
+     "(0,0,0) 13(6,8)-14(3,11) 259.952 GHz",
+     "(0,1,0) 7(7,1)-8(6,2) 262.898 GHz",
+     "(0,0,0) 21(4,17)-20(7,14) 266.574 GHz",
+     "(0,2,0) 6(5,2)-7(4,3) 268.149 GHz (maser)",
+     "(1,0,0)-(0,2,0) 7(0,7)-8(3,6) 227.780 GHz (not detected)",
+     "(0,0,1)-(0,2,0) 8(3,5)-9(5,4) 230.192 GHz (not detected)",
+     "(0,0,1) 14(3,12)-13(4,9) 236.805 GHz (not detected)",
+     "(1,1,0)-(0,1,1) 4(2,2)-3(2,1) 244.330 GHz (not detected)",
+     "(0,2,0) 14(3,12)-13(4,9) 254.053 GHz (not detected)",
+     "(0,2,0)-(1,0,0) 10(7,3)-11(4,8) 262.556 GHz (not detected)"
+    ],
+    "region": "inner wind, compact emission within a few to ~29 R* of the star; 268.149 GHz extension up to several hundred mas",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.6e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram, 268.149 GHz maser line excluded",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. 5.2",
+       "quote": "column densities N(H2O) �0.6, 2.2, 2.5 and 4.5�10 20 cm �2 in AH Sco, R Hya, S Pav and IRC+10011, respectively"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1000 - 1500",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "population diagram",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. 5.2",
+       "quote": "We derive Tex in the range �1000�1500 K for all sources"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 39,
+     "location": "Sect. 11.1",
+     "quote": "is masing in at least three stars (U Her, AH Sco, and IRC+10011) with brightness temperatures in the range 10 4 to 10 7 K"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 39
+     },
+     "values": [
+      {
+       "value": "0.6e20",
+       "tokens": [
+        "0.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1000 - 1500",
+       "tokens": [
+        "1000",
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=27/2 F=13-13, 14-14",
+     "v=0 J=29/2 F=14-14, 15-15",
+     "v=1 J=31/2, 33/2 (not detected)",
+     "v=0 J=33/2 (not detected)",
+     "v=0 J=35/2 (not detected)"
+    ],
+    "region": "compact or unresolved emission near the star, plus an asymmetric NE region beyond 10 R* in J=29/2",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 39,
+     "location": "Sect. 11.2",
+     "quote": "The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 39
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=6-5"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 42,
+     "location": "Appendix C",
+     "quote": "There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 42
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 6(3,3)-6(2,4)",
+     "v=0 24(2,22)-24(1,23) (possible blend)"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 42,
+     "location": "Appendix C",
+     "quote": "There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 42
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(0,2,0) 6(5,2)-7(4,3) 268.149 GHz",
+     "(0,3,0) 8(3,6)-7(4,3) 222.014 GHz (not detected)",
+     "(1,0,0)-(0,2,0) 7(0,7)-8(3,6) 227.780 GHz (not detected)",
+     "(0,0,1)-(0,2,0) 8(3,5)-9(5,4) 230.192 GHz (not detected)",
+     "(0,0,1) 14(3,12)-13(4,9) 236.805 GHz (not detected)",
+     "(1,1,0)-(0,1,1) 4(2,2)-3(2,1) 244.330 GHz (not detected)",
+     "(1,0,0)-(0,2,0) 7(4,3)-8(5,4) 252.172 GHz (not detected)",
+     "(0,0,1) 3(1,3)-2(2,0) 254.040 GHz (not detected)",
+     "(0,2,0) 14(3,12)-13(4,9) 254.053 GHz (not detected)",
+     "(0,1,1)-(1,1,0) 7(3,4)-6(5,1) 254.235 GHz (not detected)",
+     "(0,0,0) 13(6,8)-14(3,11) 259.952 GHz (not detected)",
+     "(0,2,0)-(1,0,0) 10(7,3)-11(4,8) 262.556 GHz (not detected)",
+     "(0,1,0) 7(7,1)-8(6,2) 262.898 GHz (not detected)",
+     "(0,0,0) 21(4,17)-20(7,14) 266.574 GHz (not detected)"
+    ],
+    "region": "inner wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 4.1",
+     "quote": "two stars which are generally line-poor, U Del and the distant SRc variable KW Sgr, are weakly detected at 268.149 GHz only"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=27/2",
+     "v=0 J=29/2",
+     "v=0 J=33/2",
+     "v=0 J=35/2",
+     "v=1 J=31/2, 33/2",
+     "v=1 J=33/2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 1",
+     "quote": "| KW Sgr    | SRc M4Ia                    | 17 52 00.7282              | �28 01 20.572                  |              2400 | 5.6 x 10 �6                   | 3.9            | 4.0                     | �4.4                    | y, n                 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(0,3,0) 8(3,6)-7(4,3) 222.014 GHz",
+     "(1,0,0)-(0,2,0) 7(4,3)-8(5,4) 252.172 GHz",
+     "(0,0,1) 3(1,3)-2(2,0) 254.040 GHz",
+     "(0,1,1)-(1,1,0) 7(3,4)-6(5,1) 254.235 GHz (uncertain)",
+     "(0,0,0) 13(6,8)-14(3,11) 259.952 GHz",
+     "(0,1,0) 7(7,1)-8(6,2) 262.898 GHz",
+     "(0,0,0) 21(4,17)-20(7,14) 266.574 GHz",
+     "(0,2,0) 6(5,2)-7(4,3) 268.149 GHz (time variable)",
+     "(1,0,0)-(0,2,0) 7(0,7)-8(3,6) 227.780 GHz (not detected)",
+     "(0,0,1)-(0,2,0) 8(3,5)-9(5,4) 230.192 GHz (not detected)",
+     "(0,0,1) 14(3,12)-13(4,9) 236.805 GHz (not detected)",
+     "(1,1,0)-(0,1,1) 4(2,2)-3(2,1) 244.330 GHz (not detected)",
+     "(0,2,0) 14(3,12)-13(4,9) 254.053 GHz (not detected)",
+     "(0,2,0)-(1,0,0) 10(7,3)-11(4,8) 262.556 GHz (not detected)"
+    ],
+    "region": "inner wind, compact emission near the star",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 4.1",
+     "quote": "the star with the lowest mass-loss rate, SPav, exhibits as many detected transitions as our highest mass-loss rate star, VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=27/2 F=13-13, 14-14",
+     "v=0 J=29/2 F=14-14, 15-15",
+     "v=1 J=31/2, 33/2 (not detected)",
+     "v=0 J=33/2 (not detected)",
+     "v=0 J=35/2 (not detected)"
+    ],
+    "region": "near the star, with an irregular southern structure beyond 10 R* in J=29/2",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 39,
+     "location": "Sect. 11.2",
+     "quote": "The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 39
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=6-5"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 42,
+     "location": "Appendix C",
+     "quote": "There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 42
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 6(3,3)-6(2,4)",
+     "v=0 24(2,22)-24(1,23) (possible blend)",
+     "v=0 9(5,5)-10(4,6)"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Fig. 13 caption",
+     "quote": "The weak feature near �20 kms �1 in the 2019 spectrum corresponds to the 3 = 0, JKa;Kc = 95;5 � 104;6 transition of SO2 at 268168.335 MHz"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 22
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "H2 17O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "H2 18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "H2 17O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "H2 18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2 17O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2 18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AH Sco",
+    "param": "spectral_type",
+    "value": "SRc M5Ia-7Ib",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2260",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.26,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "VLBI or other works",
+    "audit": {
+     "tokens": [
+      "2260"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "mass_loss_rate",
+    "value": "1.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-06,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10-6"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "−2.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -2.3,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "LSR, new value",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "34-35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 34.5,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "terminal expansion velocity",
+    "audit": {
+     "tokens": [
+      "34",
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "spectral_type",
+    "value": "SRc M4Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "distance",
+    "value": "2400",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.4,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "mass_loss_rate",
+    "value": "5.6e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.6e-06,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "systemic_velocity",
+    "value": "−4.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -4.4,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "LSR, new value",
+    "audit": {
+     "tokens": [
+      "4.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "SRc M8.5Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1560",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.56,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1560"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6.1e-05,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "LSR, new value",
+    "audit": {
+     "tokens": [
+      "5.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "34-35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 34.5,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. 2022",
+    "note": "terminal expansion velocity",
+    "audit": {
+     "tokens": [
+      "34",
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "radius",
+    "value": "5.8",
+    "unit": "mas (angular diameter 2R*)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Montargès et al. (2023)",
+    "note": "optical angular diameter",
+    "audit": {
+     "tokens": [
+      "5.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "radius",
+    "value": "3.9",
+    "unit": "mas (angular diameter 2R*)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Montargès et al. (2023)",
+    "note": "optical angular diameter",
+    "audit": {
+     "tokens": [
+      "3.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "8.8",
+    "unit": "mas (angular diameter 2R*)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Montargès et al. (2023)",
+    "note": "optical angular diameter",
+    "audit": {
+     "tokens": [
+      "8.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "radius",
+    "value": "13.5",
+    "unit": "mas (Band 6 uniform disk diameter)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radio continuum ~250 GHz",
+    "audit": {
+     "tokens": [
+      "13.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "17.2",
+    "unit": "mas (Band 6 uniform disk diameter)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radio continuum ~250 GHz",
+    "audit": {
+     "tokens": [
+      "17.2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2023,
+ "audit_summary": {
+  "exact": 16
+ }
+}

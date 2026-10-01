@@ -1,0 +1,2144 @@
+{
+ "bibcode": "2023Galax..11...76K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "80d402a22618eb497a2cb417bf3e646c63af9440eff204034cd53623ea83bc02",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 95104,
+    "sha256": "9154f48294cf534204c60b550b302b16066d70932619c0fa67304a9fa1bd07ab"
+   }
+  },
+  "source_sha256": "9154f48294cf534204c60b550b302b16066d70932619c0fa67304a9fa1bd07ab",
+  "started": "2026-10-01T10:33:19+00:00",
+  "finished": "2026-10-01T10:34:55+00:00",
+  "conversation_id": "00c1c1d3-aa13-4de2-abb5-22cfd1d85db4",
+  "usage": {
+   "input_tokens": 49365,
+   "output_tokens": 7614,
+   "thinking_tokens": 1188,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 44576,
+   "total_tokens": 56979,
+   "cost_usd": 0.5098534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T10:34:19+00:00",
+    "seconds": 60.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "00c1c1d3-aa13-4de2-abb5-22cfd1d85db4",
+    "usage": {
+     "input_tokens": 49365,
+     "output_tokens": 7614,
+     "thinking_tokens": 1188,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 44576,
+     "total_tokens": 56979,
+     "cost_usd": 0.5098534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b5b11bcfacb8aef1300d3699bb989a72043ac2ec4bba9f2921bee7da84250724",
+   "notes": "I added the 12CO/13CO ratios used as fixed model inputs and the CO ring distances from Table 4 for the two B[e] supergiants, plus missing stellar parameters: HD 179821 temperatures, spectral type and distance range; G0 spectral type for [FMR2006] 15; V509 Cas 8000 K temperature and ~4 kpc Gaia distance; and outflow velocities taken from the CO blue-shifts.",
+   "added": [
+    "quantity LHA 120-S 12 CO isotopic_ratio=20",
+    "quantity LHA 120-S 12 CO other=4.6e14",
+    "quantity LHA 120-S 134 CO isotopic_ratio=15",
+    "quantity LHA 120-S 134 CO other=5.9e14",
+    "parameter HD 179821 teff=6800 ± 100",
+    "parameter HD 179821 teff=5900",
+    "parameter HD 179821 teff=6600",
+    "parameter HD 179821 spectral_type=F3-5",
+    "parameter HD 179821 distance=1.5-6",
+    "parameter HD 179821 expansion_velocity=-43 ± 1",
+    "parameter [FMR2006] 15 spectral_type=G0 (±2 subtypes)",
+    "parameter [FMR2006] 15 expansion_velocity=-77",
+    "parameter V509 Cas teff=8000",
+    "parameter V509 Cas distance=∼4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T10:34:55+00:00",
+     "seconds": 36.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "8d8b932f-fde5-4aba-8263-a15acbb5184d",
+     "usage": {
+      "input_tokens": 96823,
+      "output_tokens": 3951,
+      "thinking_tokens": 1342,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 93514,
+      "total_tokens": 100774,
+      "cost_usd": 0.8278014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2023Galax..11...76K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new K-band spectra showing circumstellar CO first-overtone band emission or absorption in B[e] supergiants and yellow hypergiants.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.1",
+    "quote": "CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels)."
+   }
+  },
+  "targets": [
+   "LHA 120-S 12",
+   "LHA 120-S 134",
+   "[FMR2006] 15",
+   "HD 179821",
+   "6 Cas",
+   "V509 Cas"
+  ],
+  "paper_notes": "The paper presents Gemini Phoenix high-resolution and GNIRS medium-resolution K-band spectra of two LMC B[e] supergiants and four Galactic yellow hypergiants. CO bands are seen in emission in LHA 120-S 12, LHA 120-S 134 and [FMR2006] 15, and in blue-shifted absorption attributed to a gas shell or outflow in HD 179821; no CO is seen in 6 Cas or V509 Cas. The 12CO/13CO ratios for the B[e] supergiants are taken from earlier papers, so they are not extracted here.",
+  "observations": [
+   {
+    "targets": [
+     "LHA 120-S 12",
+     "LHA 120-S 134"
+    ],
+    "facility": "Gemini-South Phoenix K-band (first CO band head setting)",
+    "spectral_coverage": "2.291-2.300 µm",
+    "sensitivity": "SNR 35",
+    "beam": "",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| LHA 120-S 12  | B[e]SG  | 2004-12-20              | Phoenix      | 2.291-2.300       | 50,000 |    35 |"
+    }
+   },
+   {
+    "targets": [
+     "LHA 120-S 12",
+     "LHA 120-S 134"
+    ],
+    "facility": "Gemini-South Phoenix K-band (second CO band head setting)",
+    "spectral_coverage": "2.319-2.330 µm",
+    "sensitivity": "SNR 20",
+    "beam": "",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "|               |         | 2017-11-30              | Phoenix      | 2.319-2.330       | 50,000 |    20 |"
+    }
+   },
+   {
+    "targets": [
+     "[FMR2006] 15"
+    ],
+    "facility": "Gemini-North GNIRS K-band",
+    "spectral_coverage": "2.257-2.440 µm",
+    "sensitivity": "SNR 300",
+    "beam": "0.3\" slit",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| [FMR2006] 15  | YHG     | 2019-05-12              | GNIRS        | 2.257-2.440       |   5900 |   300 |"
+    }
+   },
+   {
+    "targets": [
+     "6 Cas"
+    ],
+    "facility": "Gemini-North GNIRS K-band",
+    "spectral_coverage": "2.232-2.453 µm",
+    "sensitivity": "SNR 100",
+    "beam": "0.10\" slit",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| 6 Cas         | YHG     | 2019-12-21              | GNIRS        | 2.232-2.453       |   5100 |   100 |"
+    }
+   },
+   {
+    "targets": [
+     "V509 Cas"
+    ],
+    "facility": "Gemini-North GNIRS K-band",
+    "spectral_coverage": "2.233-2.453 µm",
+    "sensitivity": "SNR 140",
+    "beam": "0.10\" slit",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| V509 Cas      | YHG     | 2019-12-21              | GNIRS        | 2.233-2.453       |   5100 |   140 |"
+    }
+   },
+   {
+    "targets": [
+     "HD 179821"
+    ],
+    "facility": "Gemini-North GNIRS K-band",
+    "spectral_coverage": "2.046-2.424 µm",
+    "sensitivity": "SNR 250",
+    "beam": "0.3\" slit",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| HD 179821     | YHG     | 2021-04-07              | GNIRS        | 2.046-2.424       |   5900 |   250 |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "LHA 120-S 12",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (v=2-0, v=3-1)"
+    ],
+    "region": "rotating molecular ring (circumstellar disk)",
+    "facility": "Gemini-South Phoenix",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "200",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (TCO)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 12  | 2800 ± 200 | 1.5 ± 0.2             | 27 ± 2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.5e21",
+      "error": "0.2e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 12  | 2800 ± 200 | 1.5 ± 0.2             | 27 ± 2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels)."
+    }
+   },
+   {
+    "target": "LHA 120-S 134",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (v=2-0, v=3-1)"
+    ],
+    "region": "rotating molecular ring (circumstellar disk)",
+    "facility": "Gemini-South Phoenix",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (TCO)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 134 | 2300 ± 100 | 2.0 ± 0.1             | 30 ± 1"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.0e21",
+      "error": "0.1e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 134 | 2300 ± 100 | 2.0 ± 0.1             | 30 ± 1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels)."
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "blue-shifted circumstellar gas, possibly a pole-on bipolar outflow or a ring around a companion",
+    "facility": "Gemini-North GNIRS",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000",
+      "error": "200",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE ring model (TCO)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| [FMR2006] 15  | 3000 ± 200 | 2.0 ± 0.2             | 20 ± 5"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.0e21",
+      "error": "0.2e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| [FMR2006] 15  | 3000 ± 200 | 2.0 ± 0.2             | 20 ± 5"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "2",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| [FMR2006] 15  | 3000 ± 200 | 2.0 ± 0.2             | 20 ± 5               | 15 ± 5             | 4 ± 2          |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "The star [FMR2006] 15 shows CO band emission overimposed on the atmospheric spectrum of a presumably late-type star."
+    }
+   },
+   {
+    "target": "HD 179821",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands (absorption)"
+    ],
+    "region": "blue-shifted cooler gas shell or outflow (about -43 km/s)",
+    "facility": "Gemini-North GNIRS",
+    "observations": [
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 4, HD 179821",
+     "quote": "It shows a hotter stellar photosphere along with CO absorption formed in a presumably cooler gas shell or outflow."
+    }
+   },
+   {
+    "target": "6 Cas",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "",
+    "facility": "Gemini-North GNIRS",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 4",
+     "quote": "The exception is 6 Cas, which has not been reported previously to have CO bands, and our own observations taken 25 years later also lack any CO band features."
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "",
+    "facility": "Gemini-North GNIRS",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. 4, V509 Cas",
+     "quote": "Since about 1988, the CO features have disappeared from the NIR spectra of V509 Cas, and our spectrum also shows no traces of molecular emission."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "LHA 120-S 12",
+    "param": "teff",
+    "value": "4.36",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 22909,
+    "origin": "adopted",
+    "cited": "[15]",
+    "note": ""
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "luminosity",
+    "value": "5.34 ± 0.04",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.34,
+    "origin": "adopted",
+    "cited": "[15]",
+    "note": ""
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "distance",
+    "value": "49.6 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 49.6,
+    "origin": "adopted",
+    "cited": "[77]",
+    "note": ""
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "radius",
+    "value": "30",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4"
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "initial_mass",
+    "value": "26",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks"
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks"
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "teff",
+    "value": "4.41",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 25704,
+    "origin": "adopted",
+    "cited": "[15]",
+    "note": ""
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "luminosity",
+    "value": "5.90 ± 0.06",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.9,
+    "origin": "adopted",
+    "cited": "[15]",
+    "note": ""
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "distance",
+    "value": "49.6 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 49.6,
+    "origin": "adopted",
+    "cited": "[77]",
+    "note": ""
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "radius",
+    "value": "44",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 44,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4"
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "initial_mass",
+    "value": "45",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks"
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks"
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "binarity",
+    "value": "possible Wolf-Rayet companion postulated",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[97]",
+    "note": ""
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "teff",
+    "value": "6850 ± 350",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6850,
+    "origin": "adopted",
+    "cited": "[71]",
+    "note": "Table 1 gives log Teff 3.84"
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "luminosity",
+    "value": "5.36 ± 0.15",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.36,
+    "origin": "adopted",
+    "cited": "[71]",
+    "note": ""
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "distance",
+    "value": "6.6 ± 0.9",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "[71]",
+    "note": ""
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "spectral_type",
+    "value": "G6 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[88]",
+    "note": "the paper suggests G0 (±2 subtypes) is more likely"
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "radius",
+    "value": "333",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 333,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4"
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks"
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "current_mass",
+    "value": "13",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 13,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks"
+   },
+   {
+    "target": "6 Cas",
+    "param": "teff",
+    "value": "3.93",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 8511,
+    "origin": "adopted",
+    "cited": "[78]",
+    "note": ""
+   },
+   {
+    "target": "6 Cas",
+    "param": "luminosity",
+    "value": "5.13",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.13,
+    "origin": "adopted",
+    "cited": "[78]",
+    "note": ""
+   },
+   {
+    "target": "6 Cas",
+    "param": "distance",
+    "value": "2.8 ± 0.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.8,
+    "origin": "adopted",
+    "cited": "[79]",
+    "note": ""
+   },
+   {
+    "target": "6 Cas",
+    "param": "spectral_type",
+    "value": "A3 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[79]",
+    "note": ""
+   },
+   {
+    "target": "6 Cas",
+    "param": "binarity",
+    "value": "A3 Ia + O9.5 II components, separated by about 1.5\"",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[79]",
+    "note": "not known whether the pair is bound"
+   },
+   {
+    "target": "V509 Cas",
+    "param": "teff",
+    "value": "3.90",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 7943,
+    "origin": "adopted",
+    "cited": "[63,80]",
+    "note": "about 8000 K since 2001"
+   },
+   {
+    "target": "V509 Cas",
+    "param": "luminosity",
+    "value": "5.60",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.6,
+    "origin": "adopted",
+    "cited": "[63,80]",
+    "note": ""
+   },
+   {
+    "target": "V509 Cas",
+    "param": "distance",
+    "value": "1.4 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.4,
+    "origin": "adopted",
+    "cited": "[62]",
+    "note": "from the HIPPARCOS parallax; the Gaia EDR3 parallax gives about 4 kpc"
+   },
+   {
+    "target": "V509 Cas",
+    "param": "binarity",
+    "value": "distant hot B1 main-sequence companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[107]",
+    "note": ""
+   },
+   {
+    "target": "HD 179821",
+    "param": "teff",
+    "value": "3.83",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 6761,
+    "origin": "adopted",
+    "cited": "[75,81]",
+    "note": "hot state; about 5900 K in 2017 [120]"
+   },
+   {
+    "target": "HD 179821",
+    "param": "luminosity",
+    "value": "5.30",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "[75,81]",
+    "note": ""
+   },
+   {
+    "target": "HD 179821",
+    "param": "distance",
+    "value": "5.3 ± 0.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "[81,82]",
+    "note": ""
+   },
+   {
+    "target": "HD 179821",
+    "param": "systemic_velocity",
+    "value": "84-88",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 86,
+    "origin": "adopted",
+    "cited": "[81,112,113]",
+    "note": "heliocentric"
+   },
+   {
+    "target": "HD 179821",
+    "param": "expansion_velocity",
+    "value": "∼35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "[112,122]",
+    "note": "cold molecular gas and dust shell"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2023Galax..11...76K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new K-band spectra showing circumstellar CO first-overtone band emission or absorption in B[e] supergiants and yellow hypergiants.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels).\"}},\"targets\":[\"LHA 120-S 12\",\"LHA 120-S 134\",\"[FMR2006] 15\",\"HD 179821\",\"6 Cas\",\"V509 Cas\"],\"paper_notes\":\"The paper presents Gemini Phoenix high-resolution and GNIRS medium-resolution K-band spectra of two LMC B[e] supergiants and four Galactic yellow hypergiants. CO bands are seen in emission in LHA 120-S 12, LHA 120-S 134 and [FMR2006] 15, and in blue-shifted absorption attributed to a gas shell or outflow in HD 179821; no CO is seen in 6 Cas or V509 Cas. The 12CO/13CO ratios for the B[e] supergiants are taken from earlier papers, so they are not extracted here.\",\"observations\":[{\"targets\":[\"LHA 120-S 12\",\"LHA 120-S 134\"],\"facility\":\"Gemini-South Phoenix K-band (first CO band head setting)\",\"spectral_coverage\":\"2.291-2.300 µm\",\"sensitivity\":\"SNR 35\",\"beam\":\"\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"| LHA 120-S 12  | B[e]SG  | 2004-12-20              | Phoenix      | 2.291-2.300       | 50,000 |    35 |\"}},{\"targets\":[\"LHA 120-S 12\",\"LHA 120-S 134\"],\"facility\":\"Gemini-South Phoenix K-band (second CO band head setting)\",\"spectral_coverage\":\"2.319-2.330 µm\",\"sensitivity\":\"SNR 20\",\"beam\":\"\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"|               |         | 2017-11-30              | Phoenix      | 2.319-2.330       | 50,000 |    20 |\"}},{\"targets\":[\"[FMR2006] 15\"],\"facility\":\"Gemini-North GNIRS K-band\",\"spectral_coverage\":\"2.257-2.440 µm\",\"sensitivity\":\"SNR 300\",\"beam\":\"0.3\\\" slit\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"| [FMR2006] 15  | YHG     | 2019-05-12              | GNIRS        | 2.257-2.440       |   5900 |   300 |\"}},{\"targets\":[\"6 Cas\"],\"facility\":\"Gemini-North GNIRS K-band\",\"spectral_coverage\":\"2.232-2.453 µm\",\"sensitivity\":\"SNR 100\",\"beam\":\"0.10\\\" slit\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"| 6 Cas         | YHG     | 2019-12-21              | GNIRS        | 2.232-2.453       |   5100 |   100 |\"}},{\"targets\":[\"V509 Cas\"],\"facility\":\"Gemini-North GNIRS K-band\",\"spectral_coverage\":\"2.233-2.453 µm\",\"sensitivity\":\"SNR 140\",\"beam\":\"0.10\\\" slit\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"| V509 Cas      | YHG     | 2019-12-21              | GNIRS        | 2.233-2.453       |   5100 |   140 |\"}},{\"targets\":[\"HD 179821\"],\"facility\":\"Gemini-North GNIRS K-band\",\"spectral_coverage\":\"2.046-2.424 µm\",\"sensitivity\":\"SNR 250\",\"beam\":\"0.3\\\" slit\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"| HD 179821     | YHG     | 2021-04-07              | GNIRS        | 2.046-2.424       |   5900 |   250 |\"}}],\"records\":[{\"target\":\"LHA 120-S 12\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (v=2-0, v=3-1)\"],\"region\":\"rotating molecular ring (circumstellar disk)\",\"facility\":\"Gemini-South Phoenix\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2800\",\"error\":\"200\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE rotating ring model (TCO)\",\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"| LHA 120-S 12  | 2800 ± 200 | 1.5 ± 0.2             | 27 ± 2\"}},{\"kind\":\"column_density\",\"value\":\"1.5e21\",\"error\":\"0.2e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE rotating ring model\",\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"| LHA 120-S 12  | 2800 ± 200 | 1.5 ± 0.2             | 27 ± 2\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels).\"}},{\"target\":\"LHA 120-S 134\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (v=2-0, v=3-1)\"],\"region\":\"rotating molecular ring (circumstellar disk)\",\"facility\":\"Gemini-South Phoenix\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2300\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE rotating ring model (TCO)\",\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"| LHA 120-S 134 | 2300 ± 100 | 2.0 ± 0.1             | 30 ± 1\"}},{\"kind\":\"column_density\",\"value\":\"2.0e21\",\"error\":\"0.1e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE rotating ring model\",\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"| LHA 120-S 134 | 2300 ± 100 | 2.0 ± 0.1             | 30 ± 1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels).\"}},{\"target\":\"[FMR2006] 15\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone bands\"],\"region\":\"blue-shifted circumstellar gas, possibly a pole-on bipolar outflow or a ring around a companion\",\"facility\":\"Gemini-North GNIRS\",\"observations\":[2],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"3000\",\"error\":\"200\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE ring model (TCO)\",\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"| [FMR2006] 15  | 3000 ± 200 | 2.0 ± 0.2             | 20 ± 5\"}},{\"kind\":\"column_density\",\"value\":\"2.0e21\",\"error\":\"0.2e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE ring model\",\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"| [FMR2006] 15  | 3000 ± 200 | 2.0 ± 0.2             | 20 ± 5\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"4\",\"error\":\"2\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE ring model\",\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"| [FMR2006] 15  | 3000 ± 200 | 2.0 ± 0.2             | 20 ± 5               | 15 ± 5             | 4 ± 2          |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1\",\"quote\":\"The star [FMR2006] 15 shows CO band emission overimposed on the atmospheric spectrum of a presumably late-type star.\"}},{\"target\":\"HD 179821\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone bands (absorption)\"],\"region\":\"blue-shifted cooler gas shell or outflow (about -43 km/s)\",\"facility\":\"Gemini-North GNIRS\",\"observations\":[5],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. 4, HD 179821\",\"quote\":\"It shows a hotter stellar photosphere along with CO absorption formed in a presumably cooler gas shell or outflow.\"}},{\"target\":\"6 Cas\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone bands\"],\"region\":\"\",\"facility\":\"Gemini-North GNIRS\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 4\",\"quote\":\"The exception is 6 Cas, which has not been reported previously to have CO bands, and our own observations taken 25 years later also lack any CO band features.\"}},{\"target\":\"V509 Cas\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone bands\"],\"region\":\"\",\"facility\":\"Gemini-North GNIRS\",\"observations\":[4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"Sect. 4, V509 Cas\",\"quote\":\"Since about 1988, the CO features have disappeared from the NIR spectra of V509 Cas, and our spectrum also shows no traces of molecular emission.\"}}],\"stellar_parameters\":[{\"target\":\"LHA 120-S 12\",\"param\":\"teff\",\"value\":\"4.36\",\"unit\":\"log Teff [K]\",\"limit\":\"none\",\"numeric\":22909,\"origin\":\"adopted\",\"cited\":\"[15]\",\"note\":\"\"},{\"target\":\"LHA 120-S 12\",\"param\":\"luminosity\",\"value\":\"5.34 ± 0.04\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.34,\"origin\":\"adopted\",\"cited\":\"[15]\",\"note\":\"\"},{\"target\":\"LHA 120-S 12\",\"param\":\"distance\",\"value\":\"49.6 ± 0.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":49.6,\"origin\":\"adopted\",\"cited\":\"[77]\",\"note\":\"\"},{\"target\":\"LHA 120-S 12\",\"param\":\"radius\",\"value\":\"30\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":30,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 4\"},{\"target\":\"LHA 120-S 12\",\"param\":\"initial_mass\",\"value\":\"26\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":26,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SYCLIST evolutionary tracks\"},{\"target\":\"LHA 120-S 12\",\"param\":\"current_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SYCLIST evolutionary tracks\"},{\"target\":\"LHA 120-S 134\",\"param\":\"teff\",\"value\":\"4.41\",\"unit\":\"log Teff [K]\",\"limit\":\"none\",\"numeric\":25704,\"origin\":\"adopted\",\"cited\":\"[15]\",\"note\":\"\"},{\"target\":\"LHA 120-S 134\",\"param\":\"luminosity\",\"value\":\"5.90 ± 0.06\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.9,\"origin\":\"adopted\",\"cited\":\"[15]\",\"note\":\"\"},{\"target\":\"LHA 120-S 134\",\"param\":\"distance\",\"value\":\"49.6 ± 0.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":49.6,\"origin\":\"adopted\",\"cited\":\"[77]\",\"note\":\"\"},{\"target\":\"LHA 120-S 134\",\"param\":\"radius\",\"value\":\"44\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":44,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 4\"},{\"target\":\"LHA 120-S 134\",\"param\":\"initial_mass\",\"value\":\"45\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":45,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SYCLIST evolutionary tracks\"},{\"target\":\"LHA 120-S 134\",\"param\":\"current_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":40,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SYCLIST evolutionary tracks\"},{\"target\":\"LHA 120-S 134\",\"param\":\"binarity\",\"value\":\"possible Wolf-Rayet companion postulated\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"[97]\",\"note\":\"\"},{\"target\":\"[FMR2006] 15\",\"param\":\"teff\",\"value\":\"6850 ± 350\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":6850,\"origin\":\"adopted\",\"cited\":\"[71]\",\"note\":\"Table 1 gives log Teff 3.84\"},{\"target\":\"[FMR2006] 15\",\"param\":\"luminosity\",\"value\":\"5.36 ± 0.15\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.36,\"origin\":\"adopted\",\"cited\":\"[71]\",\"note\":\"\"},{\"target\":\"[FMR2006] 15\",\"param\":\"distance\",\"value\":\"6.6 ± 0.9\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":6.6,\"origin\":\"adopted\",\"cited\":\"[71]\",\"note\":\"\"},{\"target\":\"[FMR2006] 15\",\"param\":\"spectral_type\",\"value\":\"G6 I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"[88]\",\"note\":\"the paper suggests G0 (±2 subtypes) is more likely\"},{\"target\":\"[FMR2006] 15\",\"param\":\"radius\",\"value\":\"333\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":333,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 4\"},{\"target\":\"[FMR2006] 15\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SYCLIST evolutionary tracks\"},{\"target\":\"[FMR2006] 15\",\"param\":\"current_mass\",\"value\":\"13\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":13,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SYCLIST evolutionary tracks\"},{\"target\":\"6 Cas\",\"param\":\"teff\",\"value\":\"3.93\",\"unit\":\"log Teff [K]\",\"limit\":\"none\",\"numeric\":8511,\"origin\":\"adopted\",\"cited\":\"[78]\",\"note\":\"\"},{\"target\":\"6 Cas\",\"param\":\"luminosity\",\"value\":\"5.13\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.13,\"origin\":\"adopted\",\"cited\":\"[78]\",\"note\":\"\"},{\"target\":\"6 Cas\",\"param\":\"distance\",\"value\":\"2.8 ± 0.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.8,\"origin\":\"adopted\",\"cited\":\"[79]\",\"note\":\"\"},{\"target\":\"6 Cas\",\"param\":\"spectral_type\",\"value\":\"A3 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"[79]\",\"note\":\"\"},{\"target\":\"6 Cas\",\"param\":\"binarity\",\"value\":\"A3 Ia + O9.5 II components, separated by about 1.5\\\"\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"[79]\",\"note\":\"not known whether the pair is bound\"},{\"target\":\"V509 Cas\",\"param\":\"teff\",\"value\":\"3.90\",\"unit\":\"log Teff [K]\",\"limit\":\"none\",\"numeric\":7943,\"origin\":\"adopted\",\"cited\":\"[63,80]\",\"note\":\"about 8000 K since 2001\"},{\"target\":\"V509 Cas\",\"param\":\"luminosity\",\"value\":\"5.60\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.6,\"origin\":\"adopted\",\"cited\":\"[63,80]\",\"note\":\"\"},{\"target\":\"V509 Cas\",\"param\":\"distance\",\"value\":\"1.4 ± 0.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.4,\"origin\":\"adopted\",\"cited\":\"[62]\",\"note\":\"from the HIPPARCOS parallax; the Gaia EDR3 parallax gives about 4 kpc\"},{\"target\":\"V509 Cas\",\"param\":\"binarity\",\"value\":\"distant hot B1 main-sequence companion\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"[107]\",\"note\":\"\"},{\"target\":\"HD 179821\",\"param\":\"teff\",\"value\":\"3.83\",\"unit\":\"log Teff [K]\",\"limit\":\"none\",\"numeric\":6761,\"origin\":\"adopted\",\"cited\":\"[75,81]\",\"note\":\"hot state; about 5900 K in 2017 [120]\"},{\"target\":\"HD 179821\",\"param\":\"luminosity\",\"value\":\"5.30\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"[75,81]\",\"note\":\"\"},{\"target\":\"HD 179821\",\"param\":\"distance\",\"value\":\"5.3 ± 0.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"[81,82]\",\"note\":\"\"},{\"target\":\"HD 179821\",\"param\":\"systemic_velocity\",\"value\":\"84-88\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":86,\"origin\":\"adopted\",\"cited\":\"[81,112,113]\",\"note\":\"heliocentric\"},{\"target\":\"HD 179821\",\"param\":\"expansion_velocity\",\"value\":\"∼35\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":35,\"origin\":\"adopted\",\"cited\":\"[112,122]\",\"note\":\"cold molecular gas and dust shell\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2023Galax..11...76K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new K-band spectra showing circumstellar CO first-overtone band emission or absorption in B[e] supergiants and yellow hypergiants.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.1",
+    "quote": "CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "LHA 120-S 12",
+   "LHA 120-S 134",
+   "[FMR2006] 15",
+   "HD 179821",
+   "6 Cas",
+   "V509 Cas"
+  ],
+  "paper_notes": "The paper presents Gemini Phoenix high-resolution and GNIRS medium-resolution K-band spectra of two LMC B[e] supergiants and four Galactic yellow hypergiants. CO bands are seen in emission in LHA 120-S 12, LHA 120-S 134 and [FMR2006] 15, and in blue-shifted absorption attributed to a gas shell or outflow in HD 179821; no CO is seen in 6 Cas or V509 Cas. The 12CO/13CO ratios for the B[e] supergiants are taken from earlier papers, so they are not extracted here.",
+  "observations": [
+   {
+    "targets": [
+     "LHA 120-S 12",
+     "LHA 120-S 134"
+    ],
+    "facility": "Gemini-South Phoenix K-band (first CO band head setting)",
+    "spectral_coverage": "2.291-2.300 µm",
+    "sensitivity": "SNR 35",
+    "beam": "",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| LHA 120-S 12  | B[e]SG  | 2004-12-20              | Phoenix      | 2.291-2.300       | 50,000 |    35 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "LHA 120-S 12",
+     "LHA 120-S 134"
+    ],
+    "facility": "Gemini-South Phoenix K-band (second CO band head setting)",
+    "spectral_coverage": "2.319-2.330 µm",
+    "sensitivity": "SNR 20",
+    "beam": "",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "|               |         | 2017-11-30              | Phoenix      | 2.319-2.330       | 50,000 |    20 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "[FMR2006] 15"
+    ],
+    "facility": "Gemini-North GNIRS K-band",
+    "spectral_coverage": "2.257-2.440 µm",
+    "sensitivity": "SNR 300",
+    "beam": "0.3\" slit",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| [FMR2006] 15  | YHG     | 2019-05-12              | GNIRS        | 2.257-2.440       |   5900 |   300 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "6 Cas"
+    ],
+    "facility": "Gemini-North GNIRS K-band",
+    "spectral_coverage": "2.232-2.453 µm",
+    "sensitivity": "SNR 100",
+    "beam": "0.10\" slit",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| 6 Cas         | YHG     | 2019-12-21              | GNIRS        | 2.232-2.453       |   5100 |   100 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "V509 Cas"
+    ],
+    "facility": "Gemini-North GNIRS K-band",
+    "spectral_coverage": "2.233-2.453 µm",
+    "sensitivity": "SNR 140",
+    "beam": "0.10\" slit",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| V509 Cas      | YHG     | 2019-12-21              | GNIRS        | 2.233-2.453       |   5100 |   140 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "HD 179821"
+    ],
+    "facility": "Gemini-North GNIRS K-band",
+    "spectral_coverage": "2.046-2.424 µm",
+    "sensitivity": "SNR 250",
+    "beam": "0.3\" slit",
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| HD 179821     | YHG     | 2021-04-07              | GNIRS        | 2.046-2.424       |   5900 |   250 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "LHA 120-S 12",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (v=2-0, v=3-1)"
+    ],
+    "region": "rotating molecular ring (circumstellar disk)",
+    "facility": "Gemini-South Phoenix",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "200",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (TCO)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 12  | 2800 ± 200 | 1.5 ± 0.2             | 27 ± 2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.5e21",
+      "error": "0.2e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 12  | 2800 ± 200 | 1.5 ± 0.2             | 27 ± 2"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "20",
+      "error": "2",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "adopted model input, derived by [20] (Phoenix spectra do not cover 13CO bands)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 12  | 2800 ± 200 | 1.5 ± 0.2             | 27 ± 2               | 3 ± 1              | 20 ± 2         |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4.6e14",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm (distance of CO-emitting ring from star, rCO/(sin i)^2)",
+      "method": "Keplerian rotation velocity with SYCLIST current stellar mass",
+      "evidence": {
+       "page": 10,
+       "location": "Table 4",
+       "quote": "| LHA 120-S 12  |        30 |         26 |                0.25 |        25 | 4.6 × 10 14         | 218.0               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "2800",
+       "tokens": [
+        "2800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e21",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.6e14",
+       "tokens": [
+        "4.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "LHA 120-S 134",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (v=2-0, v=3-1)"
+    ],
+    "region": "rotating molecular ring (circumstellar disk)",
+    "facility": "Gemini-South Phoenix",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (TCO)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 134 | 2300 ± 100 | 2.0 ± 0.1             | 30 ± 1"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.0e21",
+      "error": "0.1e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 134 | 2300 ± 100 | 2.0 ± 0.1             | 30 ± 1"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "15",
+      "error": "2",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "adopted model input, derived by [21] (Phoenix spectra do not cover 13CO bands)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| LHA 120-S 134 | 2300 ± 100 | 2.0 ± 0.1             | 30 ± 1               | 1.5 ± 0.5          | 15 ± 2         |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5.9e14",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm (distance of CO-emitting ring from star, rCO/(sin i)^2)",
+      "method": "Keplerian rotation velocity with SYCLIST current stellar mass",
+      "evidence": {
+       "page": 10,
+       "location": "Table 4",
+       "quote": "| LHA 120-S 134 |        44 |         45 |                0.36 |        40 | 5.9 × 10 14         | 192.7               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "2300",
+       "tokens": [
+        "2300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0e21",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.9e14",
+       "tokens": [
+        "5.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "blue-shifted circumstellar gas, possibly a pole-on bipolar outflow or a ring around a companion",
+    "facility": "Gemini-North GNIRS",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000",
+      "error": "200",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE ring model (TCO)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| [FMR2006] 15  | 3000 ± 200 | 2.0 ± 0.2             | 20 ± 5"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.0e21",
+      "error": "0.2e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| [FMR2006] 15  | 3000 ± 200 | 2.0 ± 0.2             | 20 ± 5"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "2",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| [FMR2006] 15  | 3000 ± 200 | 2.0 ± 0.2             | 20 ± 5               | 15 ± 5             | 4 ± 2          |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "The star [FMR2006] 15 shows CO band emission overimposed on the atmospheric spectrum of a presumably late-type star."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0e21",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 179821",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands (absorption)"
+    ],
+    "region": "blue-shifted cooler gas shell or outflow (about -43 km/s)",
+    "facility": "Gemini-North GNIRS",
+    "observations": [
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 4, HD 179821",
+     "quote": "It shows a hotter stellar photosphere along with CO absorption formed in a presumably cooler gas shell or outflow."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "6 Cas",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "",
+    "facility": "Gemini-North GNIRS",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 4",
+     "quote": "The exception is 6 Cas, which has not been reported previously to have CO bands, and our own observations taken 25 years later also lack any CO band features."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "",
+    "facility": "Gemini-North GNIRS",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. 4, V509 Cas",
+     "quote": "Since about 1988, the CO features have disappeared from the NIR spectra of V509 Cas, and our spectrum also shows no traces of molecular emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "LHA 120-S 12",
+    "param": "teff",
+    "value": "4.36",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 22909,
+    "origin": "adopted",
+    "cited": "[15]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.36"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "luminosity",
+    "value": "5.34 ± 0.04",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.34,
+    "origin": "adopted",
+    "cited": "[15]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.34",
+      "0.04"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "distance",
+    "value": "49.6 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 49.6,
+    "origin": "adopted",
+    "cited": "[77]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "49.6",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "radius",
+    "value": "30",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "initial_mass",
+    "value": "26",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 12",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "teff",
+    "value": "4.41",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 25704,
+    "origin": "adopted",
+    "cited": "[15]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.41"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "luminosity",
+    "value": "5.90 ± 0.06",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.9,
+    "origin": "adopted",
+    "cited": "[15]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.90",
+      "0.06"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "distance",
+    "value": "49.6 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 49.6,
+    "origin": "adopted",
+    "cited": "[77]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "49.6",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "radius",
+    "value": "44",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 44,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4",
+    "audit": {
+     "tokens": [
+      "44"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "initial_mass",
+    "value": "45",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 134",
+    "param": "binarity",
+    "value": "possible Wolf-Rayet companion postulated",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[97]",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "teff",
+    "value": "6850 ± 350",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6850,
+    "origin": "adopted",
+    "cited": "[71]",
+    "note": "Table 1 gives log Teff 3.84",
+    "audit": {
+     "tokens": [
+      "6850",
+      "350"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "luminosity",
+    "value": "5.36 ± 0.15",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.36,
+    "origin": "adopted",
+    "cited": "[71]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.36",
+      "0.15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "distance",
+    "value": "6.6 ± 0.9",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "[71]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.6",
+      "0.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "spectral_type",
+    "value": "G6 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[88]",
+    "note": "the paper suggests G0 (±2 subtypes) is more likely",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "radius",
+    "value": "333",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 333,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4",
+    "audit": {
+     "tokens": [
+      "333"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "current_mass",
+    "value": "13",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 13,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SYCLIST evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "13"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "6 Cas",
+    "param": "teff",
+    "value": "3.93",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 8511,
+    "origin": "adopted",
+    "cited": "[78]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.93"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "6 Cas",
+    "param": "luminosity",
+    "value": "5.13",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.13,
+    "origin": "adopted",
+    "cited": "[78]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.13"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "6 Cas",
+    "param": "distance",
+    "value": "2.8 ± 0.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.8,
+    "origin": "adopted",
+    "cited": "[79]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.8",
+      "0.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "6 Cas",
+    "param": "spectral_type",
+    "value": "A3 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[79]",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "6 Cas",
+    "param": "binarity",
+    "value": "A3 Ia + O9.5 II components, separated by about 1.5\"",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[79]",
+    "note": "not known whether the pair is bound",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "teff",
+    "value": "3.90",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 7943,
+    "origin": "adopted",
+    "cited": "[63,80]",
+    "note": "about 8000 K since 2001",
+    "audit": {
+     "tokens": [
+      "3.90"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "luminosity",
+    "value": "5.60",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.6,
+    "origin": "adopted",
+    "cited": "[63,80]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "distance",
+    "value": "1.4 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.4,
+    "origin": "adopted",
+    "cited": "[62]",
+    "note": "from the HIPPARCOS parallax; the Gaia EDR3 parallax gives about 4 kpc",
+    "audit": {
+     "tokens": [
+      "1.4",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "binarity",
+    "value": "distant hot B1 main-sequence companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[107]",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "teff",
+    "value": "3.83",
+    "unit": "log Teff [K]",
+    "limit": "none",
+    "numeric": 6761,
+    "origin": "adopted",
+    "cited": "[75,81]",
+    "note": "hot state; about 5900 K in 2017 [120]",
+    "audit": {
+     "tokens": [
+      "3.83"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "luminosity",
+    "value": "5.30",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "[75,81]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "distance",
+    "value": "5.3 ± 0.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "[81,82]",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.3",
+      "0.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "systemic_velocity",
+    "value": "84-88",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 86,
+    "origin": "adopted",
+    "cited": "[81,112,113]",
+    "note": "heliocentric",
+    "audit": {
+     "tokens": [
+      "84",
+      "88"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "expansion_velocity",
+    "value": "∼35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "[112,122]",
+    "note": "cold molecular gas and dust shell",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "teff",
+    "value": "6800 ± 100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6800,
+    "origin": "adopted",
+    "cited": "[81,114,115,120]",
+    "note": "between 1994 and 2008",
+    "audit": {
+     "tokens": [
+      "6800",
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "teff",
+    "value": "5900",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 5900,
+    "origin": "adopted",
+    "cited": "[120]",
+    "note": "in 2017",
+    "audit": {
+     "tokens": [
+      "5900"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "teff",
+    "value": "6600",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 6600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from K-band atomic lines, 2021 spectrum",
+    "audit": {
+     "tokens": [
+      "6600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "spectral_type",
+    "value": "F3-5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "[81,114,115]",
+    "note": "other classifications G5 [116], K4 [117]",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "distance",
+    "value": "1.5-6",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 3.75,
+    "origin": "adopted",
+    "cited": "",
+    "note": "literature range of distance estimates",
+    "audit": {
+     "tokens": [
+      "1.5",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "expansion_velocity",
+    "value": "-43 ± 1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 43,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "blue-shift of CO absorption bands, interpreted as outflow velocity",
+    "audit": {
+     "tokens": [
+      "43",
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "spectral_type",
+    "value": "G0 (±2 subtypes)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inferred from Teff 6850 K",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "[FMR2006] 15",
+    "param": "expansion_velocity",
+    "value": "-77",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 77,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "blue-shift of CO emission, interpreted as possible bipolar outflow",
+    "audit": {
+     "tokens": [
+      "77"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "teff",
+    "value": "8000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 8000,
+    "origin": "adopted",
+    "cited": "[62]",
+    "note": "since 2001, stabilized [63]",
+    "audit": {
+     "tokens": [
+      "8000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "distance",
+    "value": "∼4",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "[82]",
+    "note": "from Gaia EDR3 parallax",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2023,
+ "audit_summary": {
+  "exact": 6
+ }
+}

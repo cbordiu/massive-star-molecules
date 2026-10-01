@@ -1,11 +1,51 @@
 [
  {
+  "id": "6-cas",
+  "status": "queued",
+  "names_seen": [
+   "6 Cas"
+  ],
+  "found_in": [
+   "2023Galax..11...76K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "*   6 Cas",
+  "resolved_by": "6 Cas",
+  "name": "6 Cas",
+  "otype": "**",
+  "type": "Evolved massive star",
+  "ra": "23 48 50.17",
+  "dec": "+62 12 52.2",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20%20%206%20Cas",
+  "aliases": [
+   "6 Cas",
+   "STT 508",
+   "2MASS J23485014+6212522",
+   "ADS 17022 AB",
+   "AG+61 1486",
+   "AKARI-IRC-V1 J2348501+621252",
+   "ALS 13199",
+   "BD+61 2533",
+   "CCDM J23488+6213AB",
+   "CEL 5682",
+   "CSI+61 2533 1",
+   "CSV 8884",
+   "MWC 663",
+   "GC 33051",
+   "GCRV 23442"
+  ],
+  "ascii": "6 Cas"
+ },
+ {
   "id": "ah-sco",
   "status": "queued",
   "names_seen": [
    "AH Sco"
   ],
   "found_in": [
+   "2023A&A...674A.125B",
    "2024A&A...681A..50W",
    "2024A&A...683A..19G"
   ],
@@ -449,6 +489,35 @@
   "ascii": "F15"
  },
  {
+  "id": "fmr2006-15",
+  "status": "queued",
+  "names_seen": [
+   "[FMR2006] 15"
+  ],
+  "found_in": [
+   "2023Galax..11...76K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "[FMR2006] 15",
+  "resolved_by": "[FMR2006] 15",
+  "name": "[FMR2006] 15",
+  "otype": "s?y",
+  "type": "Evolved massive star",
+  "ra": "18 37 57.79",
+  "dec": "-06 52 32.0",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2015",
+  "aliases": [
+   "2MASS J18375778-0652320",
+   "Gaia DR2 4253016533679794688",
+   "Gaia DR3 4253016533679794688",
+   "TIC 6841338",
+   "[FMR2006] 15"
+  ],
+  "ascii": "[FMR2006] 15"
+ },
+ {
   "id": "hd-144812",
   "status": "queued",
   "names_seen": [
@@ -489,12 +558,167 @@
   "ascii": "HD 144812"
  },
  {
+  "id": "hd-179821",
+  "status": "queued",
+  "names_seen": [
+   "HD 179821"
+  ],
+  "found_in": [
+   "2023Galax..11...76K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD 179821",
+  "resolved_by": "HD 179821",
+  "name": "HD 179821",
+  "otype": "pA*",
+  "type": "Evolved massive star",
+  "ra": "19 13 58.60",
+  "dec": "+00 07 31.9",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20179821",
+  "aliases": [
+   "2MASS J19135861+0007319",
+   "AG+00 2316",
+   "AGKR 17147",
+   "AKARI-FIS-V1 J1913584+000728",
+   "AKARI-IRC-V1 J1913586+000730",
+   "BD-00 3679",
+   "GEN# +1.00179821",
+   "GSC 00463-03866",
+   "GSC2 N0201021387",
+   "Gaia DR1 4264026008007864192",
+   "Gaia DR2 4264026012336768000",
+   "Gaia DR3 4264026012336768000",
+   "HD 179821",
+   "HIC 94496",
+   "HIP 94496"
+  ],
+  "ascii": "HD 179821"
+ },
+ {
+  "id": "hd-38489",
+  "status": "queued",
+  "names_seen": [
+   "LHA 120-S 134"
+  ],
+  "found_in": [
+   "2023Galax..11...76K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD  38489",
+  "resolved_by": "LHA 120-S 134",
+  "name": "HD 38489",
+  "otype": "s*b",
+  "type": "Blue supergiant",
+  "ra": "05 40 13.32",
+  "dec": "-69 22 46.4",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20%2038489",
+  "aliases": [
+   "2MASS J05401333-6922464",
+   "2MASSI J0540133-692246",
+   "AP J05401333-6922464",
+   "ARDB 344",
+   "CPD-69 478",
+   "MWC 126",
+   "GCRV 25352",
+   "GEN# +1.00038489",
+   "GSC 09167-00596",
+   "GV 422",
+   "Gaia DR2 4657672306328206208",
+   "Gaia DR3 4657672306328206208",
+   "HD 38489",
+   "IRAS 05406-6924",
+   "IRSF J05401334-6922465"
+  ],
+  "ascii": "HD 38489"
+ },
+ {
+  "id": "hd-95687",
+  "status": "queued",
+  "names_seen": [
+   "HD 95687"
+  ],
+  "found_in": [
+   "2023A&A...669A..76G"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD  95687",
+  "resolved_by": "HD 95687",
+  "name": "HD 95687",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "11 01 35.75",
+  "dec": "-61 02 55.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20%2095687",
+  "aliases": [
+   "2E 2383",
+   "2E 1059.7-6045",
+   "2MASS J11013575-6102557",
+   "AAVSO 1057-60",
+   "BM V 252",
+   "CD-60 3316",
+   "CPC 20.1 3023",
+   "CPD-60 2459",
+   "GC 15155",
+   "GCRV 25984",
+   "GEN# +1.00095687",
+   "GSC 08958-02448",
+   "Gaia DR2 5337954993844276992",
+   "Gaia DR3 5337954993844276992",
+   "HD 95687"
+  ],
+  "ascii": "HD 95687"
+ },
+ {
+  "id": "iras-18576+0341",
+  "status": "queued",
+  "names_seen": [
+   "AFGL 2298"
+  ],
+  "found_in": [
+   "2023A&A...678A..55R"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "IRAS 18576+0341",
+  "resolved_by": "AFGL 2298",
+  "name": "IRAS 18576+0341",
+  "otype": "s*b",
+  "type": "Blue supergiant",
+  "ra": "19 00 10.89",
+  "dec": "+03 45 47.1",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2018576%2B0341",
+  "aliases": [
+   "2MASS J19001089+0345471",
+   "AKARI-FIS-V1 J1900111+034601",
+   "AKARI-IRC-V1 J1900108+034548",
+   "GLMP 855",
+   "IRAS 18576+0341",
+   "MSX6C G037.2772-00.2258",
+   "RAFGL 2298",
+   "SSTGLMC G037.277-00.227",
+   "TIC 228204295",
+   "UGPS J190010.89+034547.0",
+   "V1672 Aql",
+   "WISE J190010.88+034547.3",
+   "WISEA J190010.90+034547.2"
+  ],
+  "ascii": "IRAS 18576+0341"
+ },
+ {
   "id": "kw-sgr",
   "status": "queued",
   "names_seen": [
    "KW Sgr"
   ],
   "found_in": [
+   "2023A&A...674A.125B",
    "2024A&A...681A..50W",
    "2024A&A...683A..19G"
   ],
@@ -556,6 +780,45 @@
    "[V62] 234"
   ],
   "ascii": "LGGS J004229.87+410551.8"
+ },
+ {
+  "id": "lha-120-s-12",
+  "status": "queued",
+  "names_seen": [
+   "LHA 120-S 12"
+  ],
+  "found_in": [
+   "2023Galax..11...76K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "LHA 120-S  12",
+  "resolved_by": "LHA 120-S 12",
+  "name": "LHA 120-S 12",
+  "otype": "s*b",
+  "type": "Blue supergiant",
+  "ra": "04 57 36.77",
+  "dec": "-67 47 37.3",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LHA%20120-S%20%2012",
+  "aliases": [
+   "2MASS J04573676-6747373",
+   "AL 39",
+   "AP J04573676-6747373",
+   "ARDB 79",
+   "CSI-67-04577 1",
+   "GCRV 26616",
+   "GEN# +8.58670023",
+   "GSC 09161-00989",
+   "GV 122",
+   "Gaia DR1 4661559625345138944",
+   "Gaia DR2 4661559629674731776",
+   "Gaia DR3 4661559629674731776",
+   "LHA 120-S 12",
+   "OGLE BRIGHT-LMC-MISC-402",
+   "SK -67 23"
+  ],
+  "ascii": "LHA 120-S 12"
  },
  {
   "id": "mu-cep",
@@ -747,12 +1010,52 @@
   "ascii": "V460 Car"
  },
  {
+  "id": "v509-cas",
+  "status": "queued",
+  "names_seen": [
+   "V509 Cas"
+  ],
+  "found_in": [
+   "2023Galax..11...76K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* V509 Cas",
+  "resolved_by": "V509 Cas",
+  "name": "V509 Cas",
+  "otype": "LP*",
+  "type": "Evolved massive star",
+  "ra": "23 00 05.10",
+  "dec": "+56 56 43.3",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V509%20Cas",
+  "aliases": [
+   "2MASS J23000509+5656433",
+   "AAVSO 2255+56",
+   "AG+56 1666",
+   "BD+56 2923",
+   "FK5 3839",
+   "GC 32063",
+   "GCRV 14433",
+   "GEN# +1.00217476",
+   "GSC 03993-02269",
+   "Gaia DR2 2009856132592845568",
+   "Gaia DR3 2009856132592845568",
+   "HBHA 5706-41",
+   "HD 217476",
+   "HIC 113561",
+   "HIP 113561"
+  ],
+  "ascii": "V509 Cas"
+ },
+ {
   "id": "v602-car",
   "status": "queued",
   "names_seen": [
    "V602 Car"
   ],
   "found_in": [
+   "2023A&A...669A..76G",
    "2024A&A...683A..19G"
   ],
   "summary": "",
@@ -786,12 +1089,52 @@
   "ascii": "V602 Car"
  },
  {
+  "id": "v838-mon",
+  "status": "queued",
+  "names_seen": [
+   "V838 Mon"
+  ],
+  "found_in": [
+   "2023A&A...670A..13L"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* V838 Mon",
+  "resolved_by": "V838 Mon",
+  "name": "V838 Mon",
+  "otype": "CV*",
+  "type": "Evolved massive star",
+  "ra": "07 04 04.82",
+  "dec": "-03 50 50.6",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V838%20Mon",
+  "aliases": [
+   "2MASS J07040482-0350506",
+   "AAVSO 0659-03",
+   "DENIS J070404.8-035050",
+   "EQ J0704.0-0350",
+   "GSC 04822-00039",
+   "Gaia DR2 3107789548859766016",
+   "Gaia DR3 3107789548859766016",
+   "IRAS 07015-0346",
+   "NOVA Mon 2002",
+   "PSCz P07015-0346",
+   "TIC 33366214",
+   "UCAC4 431-026681",
+   "USNO-A2.0 0825-03833116",
+   "USNO-B1.0 0861-00120000",
+   "V838 Mon"
+  ],
+  "ascii": "V838 Mon"
+ },
+ {
   "id": "vx-sgr",
   "status": "queued",
   "names_seen": [
    "VX Sgr"
   ],
   "found_in": [
+   "2023A&A...674A.125B",
    "2024A&A...681A..17D",
    "2024A&A...681A..50W"
   ],
@@ -829,9 +1172,12 @@
   "id": "vy-cma",
   "status": "queued",
   "names_seen": [
-   "VY CMa"
+   "VY CMa",
+   "VYCMa"
   ],
   "found_in": [
+   "2023A&A...669A..56Q",
+   "2023ApJ...954L...1S",
    "2024AJ....167...94H",
    "2024ApJ...971L..43R"
   ],
@@ -863,7 +1209,13 @@
    "HIC 35793",
    "HIP 35793"
   ],
-  "ascii": "VY CMa"
+  "ascii": "VY CMa",
+  "overrides": {
+   "VYCMa": {
+    "simbad_query": "VY CMa",
+    "reason": "2023A&A...669A..56Q writes the name without a space (VYCMa), which SIMBAD does not resolve."
+   }
+  }
  },
  {
   "id": "wb92a-895",

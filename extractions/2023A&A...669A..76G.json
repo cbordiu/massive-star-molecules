@@ -1,0 +1,690 @@
+{
+ "bibcode": "2023A&A...669A..76G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "9542306c92218a6a168d34aaf077f010be8c95c46ef9e59604b82a5519e7c79e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 56914,
+    "sha256": "d6959c2ec666089cc641e28883e773ad693085978f9141e9023a7eb72ae1a2d2"
+   }
+  },
+  "source_sha256": "d6959c2ec666089cc641e28883e773ad693085978f9141e9023a7eb72ae1a2d2",
+  "started": "2026-10-01T10:28:12+00:00",
+  "finished": "2026-10-01T10:28:57+00:00",
+  "conversation_id": "8fdfd3dd-d566-49ba-8ff5-f2ac8334a67b",
+  "usage": {
+   "input_tokens": 32582,
+   "output_tokens": 3293,
+   "thinking_tokens": 870,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 27793,
+   "total_tokens": 35875,
+   "cost_usd": 0.2891694
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T10:28:42+00:00",
+    "seconds": 30.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "8fdfd3dd-d566-49ba-8ff5-f2ac8334a67b",
+    "usage": {
+     "input_tokens": 32582,
+     "output_tokens": 3293,
+     "thinking_tokens": 870,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 27793,
+     "total_tokens": 35875,
+     "cost_usd": 0.2891694
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "7af1797dc1ceb7ae01de808c33ed9f17660b18eebe189c5ac1b6d22ad6744ba2",
+   "notes": "Added the adopted fiducial wind terminal velocity (25 ± 5 km/s) as an expansion velocity for both targets; no molecular records or quantities were missing.",
+   "added": [
+    "parameter HD 95687 expansion_velocity=25 ± 5",
+    "parameter V602 Car expansion_velocity=25 ± 5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T10:28:57+00:00",
+     "seconds": 15.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "600c417a-b679-4787-8601-ae04c160bd15",
+     "usage": {
+      "input_tokens": 57977,
+      "output_tokens": 842,
+      "thinking_tokens": 230,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 57975,
+      "total_tokens": 58819,
+      "cost_usd": 0.48064799999999996
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2023A&A...669A..76G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses published VLTI/AMBER K-band spectra and visibilities of the RSGs HD 95687 and V602 Car, and models the extended CO and water molecular layers (MOLsphere) with a MARCS+wind model.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4",
+    "quote": "the flux is well reproduced in Figure 14, but the jVj 2 is still missing some extension, especially in the region � = 2:29 � 2:5�m. As mentioned, this region not only includes CO but also the presence of water."
+   }
+  },
+  "targets": [
+   "HD 95687",
+   "V602 Car"
+  ],
+  "paper_notes": "This is mainly a modelling paper (MARCS plus a semi-empirical wind). It compares synthetic spectra and visibilities with published VLTI/AMBER K-band data of HD 95687 and V602 Car, and reproduces the extended CO and H2O MOLsphere layers. CO and H2O records were extracted for each star without quantities, because the paper derives no molecular column densities or temperatures; the fitted mass-loss rates are recorded as stellar parameters.",
+  "observations": [
+   {
+    "targets": [
+     "HD 95687",
+     "V602 Car"
+    ],
+    "facility": "VLTI/AMBER medium-resolution mode (K-2.1 µm and K-2.3 µm)",
+    "spectral_coverage": "K − 2.1 µm and K − 2.3 µm bands",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4",
+     "quote": "using the AMBER medium-resolution mode (R ∼ 1500) in the\nK − 2.1 µm and K − 2.3 µm bands."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 95687",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "K-band CO bands (2.29-2.7 µm)"
+    ],
+    "region": "extended molecular atmosphere (MOLsphere)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4",
+     "quote": "For the temperature profile we use R.E., since the temperature inversion would either show depleted CO lines (λ =\n2.29 − 2.7 µm) for the spectra, which do not match with the observations"
+    }
+   },
+   {
+    "target": "HD 95687",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "water features 2.29-2.5 µm"
+    ],
+    "region": "extended molecular layers close to the stellar surface",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Fig. 13 caption",
+     "quote": "The best fit model for β and γ can reproduce the water features in λ = 2.29 − 2.5 µm with better accuracy than our initial"
+    }
+   },
+   {
+    "target": "V602 Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "K-band CO bands (2.29-2.7 µm)"
+    ],
+    "region": "extended molecular atmosphere (MOLsphere)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4",
+     "quote": "in the region λ = 2.29 − 2.5 µm. As mentioned, this region not\nonly includes CO but also the presence of water."
+    }
+   },
+   {
+    "target": "V602 Car",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "water features 2.29-2.5 µm"
+    ],
+    "region": "extended molecular layers",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4",
+     "quote": "The main difference between both MARCS+wind models can be found in the |V|2 water\nregion at λ = 2.29 − 2.5 µm, where the new γ and β fit better."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 95687",
+    "param": "luminosity",
+    "value": "4.8",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.8,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "MARCS model parameter"
+   },
+   {
+    "target": "HD 95687",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": ""
+   },
+   {
+    "target": "HD 95687",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": ""
+   },
+   {
+    "target": "HD 95687",
+    "param": "radius",
+    "value": "690",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "photospheric radius at tau_Ross=2/3"
+   },
+   {
+    "target": "HD 95687",
+    "param": "mass_loss_rate",
+    "value": "log Mdot = -5.50",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.16e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best fit of MARCS+wind model"
+   },
+   {
+    "target": "V602 Car",
+    "param": "luminosity",
+    "value": "5.1",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "MARCS model parameter"
+   },
+   {
+    "target": "V602 Car",
+    "param": "teff",
+    "value": "3400",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3400,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": ""
+   },
+   {
+    "target": "V602 Car",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": ""
+   },
+   {
+    "target": "V602 Car",
+    "param": "radius",
+    "value": "1015",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "photospheric radius at tau_Ross=2/3"
+   },
+   {
+    "target": "V602 Car",
+    "param": "mass_loss_rate",
+    "value": "log Mdot = -5.0",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best fit of MARCS+wind model"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2023A&A...669A..76G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses published VLTI/AMBER K-band spectra and visibilities of the RSGs HD 95687 and V602 Car, and models the extended CO and water molecular layers (MOLsphere) with a MARCS+wind model.\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4\",\"quote\":\"the flux is well reproduced in Figure 14, but the jVj 2 is still missing some extension, especially in the region � = 2:29 � 2:5�m. As mentioned, this region not only includes CO but also the presence of water.\"}},\"targets\":[\"HD 95687\",\"V602 Car\"],\"paper_notes\":\"This is mainly a modelling paper (MARCS plus a semi-empirical wind). It compares synthetic spectra and visibilities with published VLTI/AMBER K-band data of HD 95687 and V602 Car, and reproduces the extended CO and H2O MOLsphere layers. CO and H2O records were extracted for each star without quantities, because the paper derives no molecular column densities or temperatures; the fitted mass-loss rates are recorded as stellar parameters.\",\"observations\":[{\"targets\":[\"HD 95687\",\"V602 Car\"],\"facility\":\"VLTI/AMBER medium-resolution mode (K-2.1 µm and K-2.3 µm)\",\"spectral_coverage\":\"K − 2.1 µm and K − 2.3 µm bands\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"using the AMBER medium-resolution mode (R ∼ 1500) in the\\nK − 2.1 µm and K − 2.3 µm bands.\"}}],\"records\":[{\"target\":\"HD 95687\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"K-band CO bands (2.29-2.7 µm)\"],\"region\":\"extended molecular atmosphere (MOLsphere)\",\"facility\":\"VLTI/AMBER\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"For the temperature profile we use R.E., since the temperature inversion would either show depleted CO lines (λ =\\n2.29 − 2.7 µm) for the spectra, which do not match with the observations\"}},{\"target\":\"HD 95687\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"water features 2.29-2.5 µm\"],\"region\":\"extended molecular layers close to the stellar surface\",\"facility\":\"VLTI/AMBER\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":12,\"location\":\"Fig. 13 caption\",\"quote\":\"The best fit model for β and γ can reproduce the water features in λ = 2.29 − 2.5 µm with better accuracy than our initial\"}},{\"target\":\"V602 Car\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"K-band CO bands (2.29-2.7 µm)\"],\"region\":\"extended molecular atmosphere (MOLsphere)\",\"facility\":\"VLTI/AMBER\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4\",\"quote\":\"in the region λ = 2.29 − 2.5 µm. As mentioned, this region not\\nonly includes CO but also the presence of water.\"}},{\"target\":\"V602 Car\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"water features 2.29-2.5 µm\"],\"region\":\"extended molecular layers\",\"facility\":\"VLTI/AMBER\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4\",\"quote\":\"The main difference between both MARCS+wind models can be found in the |V|2 water\\nregion at λ = 2.29 − 2.5 µm, where the new γ and β fit better.\"}}],\"stellar_parameters\":[{\"target\":\"HD 95687\",\"param\":\"luminosity\",\"value\":\"4.8\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.8,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"HD 95687\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2015)\",\"note\":\"\"},{\"target\":\"HD 95687\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2015)\",\"note\":\"\"},{\"target\":\"HD 95687\",\"param\":\"radius\",\"value\":\"690\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2015)\",\"note\":\"photospheric radius at tau_Ross=2/3\"},{\"target\":\"HD 95687\",\"param\":\"mass_loss_rate\",\"value\":\"log Mdot = -5.50\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00000316,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit of MARCS+wind model\"},{\"target\":\"V602 Car\",\"param\":\"luminosity\",\"value\":\"5.1\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.1,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V602 Car\",\"param\":\"teff\",\"value\":\"3400\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3400,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2015)\",\"note\":\"\"},{\"target\":\"V602 Car\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2015)\",\"note\":\"\"},{\"target\":\"V602 Car\",\"param\":\"radius\",\"value\":\"1015\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2015)\",\"note\":\"photospheric radius at tau_Ross=2/3\"},{\"target\":\"V602 Car\",\"param\":\"mass_loss_rate\",\"value\":\"log Mdot = -5.0\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit of MARCS+wind model\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2023A&A...669A..76G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses published VLTI/AMBER K-band spectra and visibilities of the RSGs HD 95687 and V602 Car, and models the extended CO and water molecular layers (MOLsphere) with a MARCS+wind model.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4",
+    "quote": "the flux is well reproduced in Figure 14, but the jVj 2 is still missing some extension, especially in the region � = 2:29 � 2:5�m. As mentioned, this region not only includes CO but also the presence of water."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 9
+   }
+  },
+  "targets": [
+   "HD 95687",
+   "V602 Car"
+  ],
+  "paper_notes": "This is mainly a modelling paper (MARCS plus a semi-empirical wind). It compares synthetic spectra and visibilities with published VLTI/AMBER K-band data of HD 95687 and V602 Car, and reproduces the extended CO and H2O MOLsphere layers. CO and H2O records were extracted for each star without quantities, because the paper derives no molecular column densities or temperatures; the fitted mass-loss rates are recorded as stellar parameters.",
+  "observations": [
+   {
+    "targets": [
+     "HD 95687",
+     "V602 Car"
+    ],
+    "facility": "VLTI/AMBER medium-resolution mode (K-2.1 µm and K-2.3 µm)",
+    "spectral_coverage": "K − 2.1 µm and K − 2.3 µm bands",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4",
+     "quote": "using the AMBER medium-resolution mode (R ∼ 1500) in the\nK − 2.1 µm and K − 2.3 µm bands."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 8
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 95687",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "K-band CO bands (2.29-2.7 µm)"
+    ],
+    "region": "extended molecular atmosphere (MOLsphere)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4",
+     "quote": "For the temperature profile we use R.E., since the temperature inversion would either show depleted CO lines (λ =\n2.29 − 2.7 µm) for the spectra, which do not match with the observations"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HD 95687",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "water features 2.29-2.5 µm"
+    ],
+    "region": "extended molecular layers close to the stellar surface",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Fig. 13 caption",
+     "quote": "The best fit model for β and γ can reproduce the water features in λ = 2.29 − 2.5 µm with better accuracy than our initial"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V602 Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "K-band CO bands (2.29-2.7 µm)"
+    ],
+    "region": "extended molecular atmosphere (MOLsphere)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4",
+     "quote": "in the region λ = 2.29 − 2.5 µm. As mentioned, this region not\nonly includes CO but also the presence of water."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V602 Car",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "water features 2.29-2.5 µm"
+    ],
+    "region": "extended molecular layers",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4",
+     "quote": "The main difference between both MARCS+wind models can be found in the |V|2 water\nregion at λ = 2.29 − 2.5 µm, where the new γ and β fit better."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 95687",
+    "param": "luminosity",
+    "value": "4.8",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.8,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "MARCS model parameter",
+    "audit": {
+     "tokens": [
+      "4.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 95687",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 95687",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 95687",
+    "param": "radius",
+    "value": "690",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "photospheric radius at tau_Ross=2/3",
+    "audit": {
+     "tokens": [
+      "690"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 95687",
+    "param": "mass_loss_rate",
+    "value": "log Mdot = -5.50",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.16e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best fit of MARCS+wind model",
+    "audit": {
+     "tokens": [
+      "5.50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V602 Car",
+    "param": "luminosity",
+    "value": "5.1",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "MARCS model parameter",
+    "audit": {
+     "tokens": [
+      "5.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V602 Car",
+    "param": "teff",
+    "value": "3400",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3400,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V602 Car",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V602 Car",
+    "param": "radius",
+    "value": "1015",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2015)",
+    "note": "photospheric radius at tau_Ross=2/3",
+    "audit": {
+     "tokens": [
+      "1015"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V602 Car",
+    "param": "mass_loss_rate",
+    "value": "log Mdot = -5.0",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best fit of MARCS+wind model",
+    "audit": {
+     "tokens": [
+      "5.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 95687",
+    "param": "expansion_velocity",
+    "value": "25 ± 5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Richards & Yates (1998); van Loon et al. (2005); Beasor & Davies (2017)",
+    "note": "fiducial wind terminal velocity v_inf adopted in MARCS+wind model",
+    "audit": {
+     "tokens": [
+      "25",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V602 Car",
+    "param": "expansion_velocity",
+    "value": "25 ± 5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Richards & Yates (1998); van Loon et al. (2005); Beasor & Davies (2017)",
+    "note": "fiducial wind terminal velocity v_inf adopted in MARCS+wind model",
+    "audit": {
+     "tokens": [
+      "25",
+      "5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2023,
+ "audit_summary": {
+  "exact": 4
+ }
+}

@@ -15,5 +15,9 @@
   "WRAY 16-232": {
     "type": "LBV candidate",
     "reason": "2025MNRAS.543.3214A: 'candidate luminous blue variable WRAY 16-232' (title); SIMBAD lists a Be star."
+  },
+  "VYCMa": {
+    "simbad_query": "VY CMa",
+    "reason": "2023A&A...669A..56Q writes the name without a space (VYCMa), which SIMBAD does not resolve."
   }
 }
