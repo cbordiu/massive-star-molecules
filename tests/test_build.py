@@ -34,6 +34,17 @@ class Families(unittest.TestCase):
         self.assertEqual(build_site.metadata("C60")["n_atoms"], 60)
 
 
+class MethodBlock(unittest.TestCase):
+    """The Method page's data comes from the pipeline's own sources (protocol, queries, gate, year facts)."""
+
+    def test_real_repository(self):
+        m = build_site.method_block()
+        self.assertRegex(m["protocol"]["version"], r"^\d+$")
+        self.assertIn("EX-TARGET", [c["code"] for c in m["exclusion_codes"]])
+        self.assertEqual(set(m["screeners"]), {"A", "B"})
+        self.assertTrue(m["years"])  # method_block itself asserts that every passed paper lands in one box
+
+
 class Build(unittest.TestCase):
     def setUp(self):
         root = F.tempdir()

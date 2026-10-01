@@ -5,6 +5,7 @@ also works when opened straight from disk.
 """
 
 import datetime as dt
+from collections import Counter
 import json
 import re
 from pathlib import Path
@@ -244,6 +245,88 @@ def coverage_ghz(text: str) -> list[list[float]]:
     return out
 
 
+def method_block() -> dict:
+    """What the Method page states, read from the pipeline's own sources so the page cannot drift from them:
+    protocol version and changes and the exclusion codes (docs/protocol.md), the queries (queries.json),
+    the screeners (gate.py), the extraction contract hashes, and each year's flow (year_summary.facts)."""
+    import hashlib
+    import extract
+    import gate
+    import screen
+    import year_summary
+    sha = lambda f: hashlib.sha256(f.read_bytes()).hexdigest()
+    if not (ROOT / "docs" / "protocol.md").exists():  # a partial tree (the offline build tests)
+        return {}
+    proto = (ROOT / "docs" / "protocol.md").read_text()
+    version = re.search(r"^Version (\d+), (\d{4}-\d{2}-\d{2})", proto, re.M)
+    changes = [{"version": m.group(1), "date": m.group(2), "text": " ".join(m.group(3).split())}
+               for m in re.finditer(r"^- \*\*(v\d+(?: amendment)?) \((\d{4}-\d{2}-\d{2})\):\*\* (.+?\.)(?=\s)", proto, re.M | re.S)]
+    codes = [{"code": c, "meaning": m.strip()} for c, m in re.findall(r"^\| `(EX-[A-Z]+)` \| (.+?) \|$", proto, re.M)]
+    # full-text outcomes from the extraction files, whatever the state of the year's check (a check reopened
+    # for rows added later, e.g. the maser papers of v5, does not hide papers already in the atlas)
+    outcome = {}
+    for f in list(EXTRACTIONS.glob("*.json")) + list((EXTRACTIONS / "failed").glob("*.json")):
+        d = json.loads(f.read_text())
+        if "__" in f.name or "bibcode" not in d:
+            continue
+        kind = ("included" if d.get("ok") and d["extraction"]["eligibility"]["decision"] == "include" else
+                "excluded" if d.get("ok") else "no_fulltext" if d.get("outcome") == "no_fulltext" else None)
+        if kind and not (kind == "no_fulltext" and d["bibcode"] in outcome):
+            code = d["extraction"]["eligibility"]["code"] if kind == "excluded" else None
+            outcome[d["bibcode"]] = (int(d.get("year") or d["bibcode"][:4]), kind, code)
+    years = []
+    for ydir in sorted((ROOT / "corpus" / "years").iterdir(), reverse=True):
+        if not (ydir / "ads_results.json").exists():
+            continue
+        F = year_summary.facts(ydir)
+        st, scr, hits, ids = F["st"], F["scr"], F["hits"], F["ids"]
+        y = {"year": int(ydir.name), "query_version": F["res"].get("query_version"), "run": F["res"].get("run"),
+             "hits": len(hits), "screened": {s: len(F["mine"][s]) for s in ids},
+             "passed": {s: F["dec"][s]["include"] + F["dec"][s]["maybe"] for s in ids},
+             "codes": {s: dict(F["codes"][s]) for s in ids}, "check": st["state"], "check_passed": st["passed"],
+             "overturned_inclusions": len(st.get("overturned_inclusions", [])),
+             "overturned_exclusions": len(st.get("overturned_exclusions", [])), "sampled": st.get("sampled_exclusions"),
+             "to_fulltext": len(st["to_fulltext"]), "no_fulltext": len(F["no_ft"]), "excluded_fulltext": len(F["excluded"]),
+             "fulltext_codes": dict(F["ft_codes"]), "included": len(F["included"]), "pending": len(F["pending"]),
+             "done": F["done"], "either": len(F["passed"]) if F["passed"] is not None else None,
+             "joint": len(F["joint"]) if F["joint"] is not None else None,
+             "outcomes": {k: sum(1 for yy, kk, _ in outcome.values() if yy == int(ydir.name) and kk == k)
+                          for k in ("included", "excluded", "no_fulltext")}}
+        y["fulltext_codes"] = dict(Counter(c for yy, kk, c in outcome.values() if yy == int(ydir.name) and kk == "excluded"))
+        if F["passed"] is not None:
+            # every passed paper lands in one box: awaiting a verdict, dropped, or confirmed (plus overturned exclusions)
+            rows = gate.check_rows(ydir)
+            verdict = {bb: (v if v in ("agree", "overturn") else None, sec) for bb, (v, _, sec) in rows.items()}
+            confirmed = [bb for bb, (v, sec) in verdict.items() if v and gate.kept(v, sec)]
+            passed = set(F["passed"])
+            y |= {"awaiting_verdict": sum(1 for bb in passed if verdict.get(bb, (None,))[0] is None),
+                  "dropped": sum(1 for bb in passed if verdict.get(bb, (None, None)) == ("overturn", "pass")),
+                  "kept_out": sum(1 for bb in passed if verdict.get(bb, (None, None)) == ("agree", "exclusion")),
+                  "confirmed": len(confirmed), "confirmed_joint": sum(1 for bb in confirmed if bb not in passed),
+                  "awaiting_extraction": sum(1 for bb in confirmed if bb not in outcome)}
+            # either = awaiting + dropped + kept_out + confirmed passed papers
+            assert y["either"] == y["awaiting_verdict"] + y["dropped"] + y["kept_out"] + y["confirmed"] - y["confirmed_joint"], ydir.name
+            a = [gate.passes(scr["A"][b]) for b in sorted(hits)]
+            b_ = [gate.passes(scr["B"][b]) for b in sorted(hits)]
+            k = gate.kappa(a, b_)
+            y |= {"kappa": round(k, 2) if k is not None else None,
+                  "agree": {"both": sum(x and z for x, z in zip(a, b_)), "a_only": sum(x and not z for x, z in zip(a, b_)),
+                            "b_only": sum(z and not x for x, z in zip(a, b_)), "neither": sum(not (x or z) for x, z in zip(a, b_))}}
+        years.append(y)
+    queries = json.loads((ROOT / "pipeline" / "queries.json").read_text())
+    return {
+        "protocol": {"version": version.group(1) if version else None, "date": version.group(2) if version else None,
+                     "changes": changes},
+        "exclusion_codes": codes,
+        "queries": {"version": queries["version"], "filter": queries["filter"], "Q1": queries["Q1"], "Q2": queries["Q2"]},
+        "screeners": {k: {**v, "prompt_sha256": sha(screen.PROMPT), "schema_sha256": sha(screen.SCHEMA)} for k, v in gate.SCREENERS.items()},
+        "sample": {"all_up_to_hits": 30, "fraction": 0.1, "minimum": 10},
+        "extraction": {"model": extract.EXTRACT_MODEL, "prompt_sha256": sha(extract.PROMPT), "schema_sha256": sha(extract.SCHEMA),
+                       "completeness_prompt_sha256": sha(extract.COMPLETENESS_PROMPT)},
+        "years": years,
+    }
+
+
 def author_label(p: dict) -> str:
     last = p["first_author"].split(",")[0]
     if p["n_authors"] == 1:
@@ -353,6 +436,7 @@ def main() -> None:
         "species": dict(sorted(species.items())),
         "papers": papers,
         "records": records,
+        "method": method_block(),
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, indent=1) + ";\n")

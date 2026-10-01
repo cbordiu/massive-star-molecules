@@ -1192,7 +1192,7 @@
         </div>
         <div class="card" id="records"></div>
       </section>
-      <p class="small muted">Extracted by ${extractors.map(esc).join(", ") || "—"}${extractors.some((m) => m.startsWith("claude")) ? " (demo extraction; the production pipeline uses Gemini with the same schema and audit)" : ""}.</p>`;
+      <p class="small muted">Extracted by ${extractors.map(esc).join(", ") || "—"}.</p>`;
 
     const renderRecords = () => {
       const list = recs
@@ -1425,36 +1425,204 @@
   }
 
   function viewMethod() {
-    const models = [...new Set(A.papers.map((p) => p.provenance?.model).filter(Boolean))];
-    const prompts = [...new Set(A.papers.map((p) => p.provenance?.prompt_sha256?.slice(0, 12)).filter(Boolean))];
+    const M = A.method || {};
+    const REPO = "https://github.com/cbordiu/cse-atlas/blob/main/";
+    const src = (path, label = path) => `<a href="${REPO}${path}" target="_blank" rel="noopener"><code>${esc(label)}</code></a>`;
+    const years = M.years || [];
+    const both = years.filter((y) => y.either != null);  // years screened by both screeners
+    const sum = (list, f) => list.reduce((t, y) => t + (f(y) || 0), 0);
+    const span = (list) => list.length ? `${Math.min(...list.map((y) => y.year))}–${Math.max(...list.map((y) => y.year))}` : "—";
+    const models = [...new Set(A.records.map((r) => r.model).filter(Boolean))];
     const tally = A.records.reduce((t, r) => { const l = auditLevel(r); t[l] = (t[l] || 0) + 1; return t; }, {});
+    const sha = (h) => `<span class="hash" title="${esc(h || "")}">${esc((h || "").slice(0, 12))}…</span>`;
+    const scr = M.screeners || {};
+    const ex = M.extraction || {};
+    const samp = M.sample || { all_up_to_hits: 30, fraction: 0.1, minimum: 10 };
+
+    // pipeline overview: each stage with the file that records it
+    const stage = (n, title, what, file, human) => `<div class="pl-stage${human ? " human" : ""}"><div class="pl-n">${n}</div><div><b>${title}</b><div class="small muted">${what}</div><div class="small">${file}</div></div></div>`;
+    const pipeline = `<div class="pipeline">
+      ${stage(1, "Identification", "NASA ADS class query Q1, one publication year at a time", src("corpus/years", "corpus/years/<Y>/ads_results.json"))}
+      ${stage(2, "Screening ×2", `Title and abstract, two independent models: A ${esc(scr.A?.model || "")}, B ${esc(scr.B?.model || "")}`, src("corpus/years", "screening.jsonl"))}
+      ${stage(3, "Human check (gate)", "Every paper either screener passed, and a random sample of joint exclusions. Nothing is read in full before it passes.", src("corpus/years", "human_check.md"), true)}
+      ${stage(4, "Full text", "PDF (arXiv, else publisher) converted to Markdown with page markers and figure text", "corpus/text/ (local only)")}
+      ${stage(5, "Extraction", `One read per paper by ${esc(ex.model || "")}: eligibility, targets, records, searches, stellar parameters; then a completeness pass`, src("extractions", "extractions/<bibcode>.json"))}
+      ${stage(6, "Audit", "Deterministic string matching, no model: every quote on its page, every number in its quote", src("pipeline/verify.py"))}
+      ${stage(7, "Stars", "Targets resolved in SIMBAD; class from the papers", src("pipeline/classify.py", "promote.py · classify.py"))}
+      ${stage(8, "Site", "Records split by star; inventories compared, quantities kept with their paper", src("pipeline/build_site.py", "site/data/atlas.js"))}
+    </div>`;
+
+    // PRISMA-style flow, summed over the years screened by both screeners
+    const outc = (k) => sum(both, (y) => y.outcomes?.[k]);
+    const down = `<div></div><div class="fl-arrow" aria-hidden="true">↓</div><div></div>`;
+    const box = (title, n, note = "", cls = "") => `<div class="fl-box ${cls}"><div class="fl-n">${n}</div><div><b>${title}</b>${note ? `<div class="small muted">${note}</div>` : ""}</div></div>`;
+    const flow = both.length ? `<div class="flow">
+      <div class="fl-stage">Identification</div>
+      ${box("Records identified", sum(both, (y) => y.hits), `ADS Q1, ${span(both)}, unique hits`)}<div></div>
+      ${down}
+      <div class="fl-stage">Screening</div>
+      ${box("Passed by either screener", sum(both, (y) => y.either), `A passed ${sum(both, (y) => y.passed.A)}, B passed ${sum(both, (y) => y.passed.B)}; κ ${both.map((y) => `${y.year} ${y.kappa ?? "—"}`).join(", ")}`)}
+      ${box("Excluded by both screeners", sum(both, (y) => y.joint), "by reason code below; a random sample is checked by hand", "out")}
+      ${down}
+      <div class="fl-stage">Human check</div>
+      ${box("Confirmed for full text", sum(both, (y) => y.confirmed), `passed papers the check kept${sum(both, (y) => y.confirmed_joint) ? `, plus ${sum(both, (y) => y.confirmed_joint)} joint exclusion(s) overturned` : ""}; checks ${both.map((y) => `${y.year} ${y.check_passed ? "passed" : "reopened"}`).join(", ")}`)}
+      <div class="fl-side">${box("Dropped by the human check", sum(both, (y) => y.dropped), "overturned inclusions, each with a note", "out")}
+        ${sum(both, (y) => y.kept_out) ? box("Kept excluded by an earlier verdict", sum(both, (y) => y.kept_out), "passed by one screener after the check had kept it out", "out") : ""}
+        ${sum(both, (y) => y.awaiting_verdict) ? box("Awaiting a verdict", sum(both, (y) => y.awaiting_verdict), "rows added after the check was filled (maser papers of v5, second screener)", "out wait") : ""}</div>
+      ${down}
+      <div class="fl-stage">Eligibility (full text)</div>
+      ${box("Full text assessed", outc("included") + outc("excluded"), `${outc("no_fulltext")} without retrievable full text (an outcome, retried when a PDF is added)${sum(both, (y) => y.awaiting_extraction) ? `; ${sum(both, (y) => y.awaiting_extraction)} confirmed but not yet extracted` : ""}`)}
+      ${box("Excluded at full text", outc("excluded"), "with code and quote", "out")}
+      ${down}
+      <div class="fl-stage">Included</div>
+      ${box("Papers in the atlas", outc("included"), `${A.stars.filter((s) => s.status === "curated").length} stars, ${A.records.length} records`, "in")}<div></div>
+    </div>` : `<div class="empty">No year has been screened by both screeners yet.</div>`;
+
+    const yearRows = years.map((y) => `<tr>
+      <td><b>${y.year}</b></td><td class="num">${y.query_version ?? "—"}</td><td class="num">${y.hits}</td>
+      <td class="num">${y.passed.A ?? "—"}</td><td class="num">${y.screened.B ? y.passed.B : "—"}</td>
+      <td class="num">${y.either ?? "—"}</td><td class="num">${y.kappa ?? "—"}</td>
+      <td class="small">${esc(y.check)}</td>
+      <td class="num">${y.outcomes.included}</td><td class="num">${y.outcomes.excluded}</td><td class="num">${y.outcomes.no_fulltext}</td>
+      <td>${y.done ? `<span class="badge ok">done</span>` : `<span class="badge neutral">in progress</span>`}</td></tr>`).join("");
+
+    const codeCount = (code, who) => sum(years, (y) => who === "ft" ? y.fulltext_codes?.[code] : y.codes?.[who]?.[code]);
+    const codeRows = (M.exclusion_codes || []).map((c) => `<tr><td><code>${esc(c.code)}</code></td><td class="small">${esc(c.meaning)}</td>
+      <td class="num">${codeCount(c.code, "A")}</td><td class="num">${codeCount(c.code, "B")}</td><td class="num">${codeCount(c.code, "ft")}</td></tr>`).join("");
+
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Method</div>
       <h1>Method</h1>
-      <p class="lede" style="margin:10px 0 8px">The atlas separates what a model proposes from what can be checked. Nothing in the pipeline is trusted without a trace back to the source.</p>
-      <section><div class="card pad"><ol class="steps">
-        <li><b>Corpus.</b> Refereed papers are selected with a saved NASA ADS query, then screened by hand. Two negative controls (ALMA continuum imaging; telluric lines in ALMA spectra) are included on purpose and should produce no records.</li>
-        <li><b>Text.</b> Each paper (arXiv version when available) is converted to text with explicit page markers; page numbers refer to that PDF, and every record links to <code>pdf#page=N</code>.</li>
-        <li><b>Extraction.</b> ${models.map(esc).join(", ") || "Gemini"} reads each paper in an isolated workspace and returns records that follow a strict JSON schema. Each record carries a verbatim quote, its page and its location.</li>
-        <li><b>Audit.</b> A deterministic script, with no model involved, string-matches each quote against the source text (after Unicode and whitespace normalisation) and checks that each numerical value appears in its quote. Pages are corrected when the quote is found elsewhere.</li>
-        <li><b>Integration.</b> Records from all papers are merged per star; species names are normalised (isotopologues, ortho/para, vibrational states). When a quote fails the audit but the value is right, the integrator replaces it with the exact source span; the extractor’s original quote is kept and every amendment is logged with its reason.</li>
-        <li><b>Demo note.</b> η Car was extracted by Gemini 3.1 Pro (via the Antigravity CLI). The other four stars were extracted by Claude for this demo, under the same schema, rules and audit.</li>
-        <li><b>Review (next).</b> Flagged records go to a human review queue; a second model re-extracts independently and disagreements are escalated.</li>
-      </ol></div></section>
-      <section><h2>Current audit status</h2>
+      <p class="lede" style="margin:10px 0 8px">How papers enter the atlas and how every value is traced to its source. The search follows the stages of a systematic review (PRISMA 2020): identification, screening, eligibility, inclusion. This page is generated from the pipeline's own records (protocol version ${esc(M.protocol?.version || "?")}, ${esc(M.protocol?.date || "")}); the full protocol is ${src("docs/protocol.md")}.</p>
+
+      <nav class="toc small">${[["overview", "Overview"], ["flow", "Flow of papers"], ["eligibility", "Eligibility"], ["identification", "Identification"], ["screening", "Screening"], ["check", "Human check"], ["extraction", "Extraction"], ["audit", "Audit"], ["stars", "Stars and classes"], ["compare", "What is compared"], ["provenance", "Provenance"], ["changes", "Protocol changes"], ["limits", "Limitations"]].map(([id, l]) => `<a href="#/method" data-jump="${id}">${l}</a>`).join("")}</nav>
+
+      <section id="m-overview"><h2>Overview</h2>
+        <p>A model proposes, a script checks. Language models screen abstracts and read full texts, inside a locked-down call that can only return JSON matching a schema (no tools, no files, no web). Everything they return is checked by deterministic code or by a person, and each step leaves a file in the repository.</p>
+        ${pipeline}
+      </section>
+
+      <section id="m-flow"><h2>Flow of papers</h2>
+        <p class="small muted">Totals over the years screened by both screeners (${span(both)}). Full-text outcomes are counted from the extraction files, so a check reopened for rows added later (the maser papers of protocol v5) does not hide papers already in the atlas.</p>
+        ${flow}
+        <h3 style="margin-top:22px">By year</h3>
+        <div class="card"><div class="table-wrap"><table>
+          <thead><tr><th>Year</th><th class="num">Query v.</th><th class="num">Hits</th><th class="num">Passed A</th><th class="num">Passed B</th><th class="num">Either</th><th class="num">κ</th><th>Human check</th><th class="num">Included</th><th class="num">Excl. at full text</th><th class="num">No full text</th><th>Status</th></tr></thead>
+          <tbody>${yearRows}</tbody></table></div></div>
+        <p class="small muted" style="margin-top:8px">Each year's record is in <code>corpus/years/&lt;Y&gt;/</code>: the query and its run date, the raw ADS results, every screening decision, the human check, and a generated summary. Years run from 2025 backwards.</p>
+      </section>
+
+      <section id="m-eligibility"><h2>Eligibility criteria</h2>
+        <div class="card pad"><p style="margin-top:0">A paper is included if it reports <b>its own observations</b> (new data, or a reanalysis of existing data) of <b>molecules</b> (detections, tentative detections or upper limits) in the <b>circumstellar environment</b> of an <b>evolved massive star</b>.</p>
+        <dl class="kv">
+          <dt>Stars</dt><dd>Luminous blue variables and candidates, yellow hypergiants and post-red supergiants, red supergiants, B[e] supergiants, Wolf-Rayet stars, and other evolved massive stars. Galactic and extragalactic.</dd>
+          <dt>Environment</dt><dd>Winds, shells, ejecta, discs and tori, extended molecular atmospheres (MOLspheres); molecular gas in WR wind bubbles and ring nebulae, and swept-up gas associated with the star (its origin is recorded at extraction).</dd>
+          <dt>Molecules</dt><dd>Molecules and molecular ions, including PAHs and fullerenes. Not atoms, atomic ions, recombination lines or dust.</dd>
+          <dt>Masers</dt><dd>In scope from protocol v5: maser lines count as molecular observations, alone or with thermal lines, and are recorded for the inventory without quantities.</dd>
+          <dt>Papers</dt><dd>Refereed research articles.</dd>
+          <dt>Out of scope</dt><dd>Theory-only papers (models, simulations, laboratory work without observations of the star); molecules only cited from other work; photospheric bands used only for classification.</dd>
+        </dl></div>
+        <h3 style="margin-top:18px">Exclusion codes</h3>
+        <div class="card"><div class="table-wrap"><table>
+          <thead><tr><th>Code</th><th>Meaning</th><th class="num">Screener A</th><th class="num">Screener B</th><th class="num">At full text</th></tr></thead>
+          <tbody>${codeRows}</tbody></table></div></div>
+        <p class="small muted" style="margin-top:8px">Counts over all years. A screener gives the first code that applies, in the order of the screening prompt; the two screeners may give different codes to the same paper. <code>EX-MASER</code> is routed to full text from v5. An included paper has code <code>IN</code> (or <code>MAYBE</code> at screening).</p>
+      </section>
+
+      <section id="m-identification"><h2>Identification</h2>
+        <p>One NASA ADS query by stellar class (Q1), run once per publication year, restricted to refereed astronomy journal articles. The record of identification is the saved result list (bibcodes, titles, hit counts), not the query string, since ADS's index changes. Query version ${esc(M.queries?.version ?? "")}.</p>
+        <div class="eyebrow">Filter</div><pre class="code">${esc(M.queries?.filter || "")}</pre>
+        <div class="eyebrow">Q1, discovery by stellar class (phase 1)</div><pre class="code">${esc(M.queries?.Q1 || "")}</pre>
+        <div class="eyebrow">Q2, per discovered star (phase 2, after all years)</div><pre class="code">${esc(M.queries?.Q2 || "")}</pre>
+        <p class="small muted">No star gets a search of its own before it has been discovered by Q1, so every star in the corpus entered the same way. Phase 2 also checks the reference lists of all included papers. A recall check counts how many papers of the hand-selected prototype corpus Q1 returns for each year.</p>
+      </section>
+
+      <section id="m-screening"><h2>Screening</h2>
+        <div class="card"><div class="table-wrap"><table>
+          <thead><tr><th>Screener</th><th>Model</th><th>Effort</th><th>Prompt</th><th>Schema</th></tr></thead>
+          <tbody>${Object.entries(scr).map(([k, v]) => `<tr><td><b>${k}</b></td><td>${esc(v.model)}</td><td>${esc(v.effort)}</td><td>${sha(v.prompt_sha256)}</td><td>${sha(v.schema_sha256)}</td></tr>`).join("")}</tbody></table></div></div>
+        <ul class="small" style="margin-top:12px">
+          <li>Each screener decides every hit on its title and abstract: <b>include</b>, <b>maybe</b> or <b>exclude</b>, with a reason code, a verbatim quote (string-matched against the abstract) and the target stars as written. Screening leans towards <i>maybe</i>, because abstracts often leave out molecules reported in the body.</li>
+          <li>The screeners are independent: same prompt and schema, neither sees the other's decision, and neither is shown any list of known stars.</li>
+          <li>A paper goes to the human check if <b>either</b> screener passes it. Agreement is reported per year as Cohen's κ on the pass/exclude decision (table above).</li>
+          <li>Containment: Claude runs through Claude Code with no tools at all; the Codex CLI runs in a read-only sandbox with every tool, web search and plugin disabled, in an empty directory. An answer that shows any tool use is rejected.</li>
+        </ul>
+      </section>
+
+      <section id="m-check"><h2>Human check (gate)</h2>
+        <ul class="small">
+          <li>The check lists every paper that either screener passed, with both decisions (disagreements marked <i>split</i>), and a random sample of the papers both excluded: all of them in years with ${samp.all_up_to_hits} hits or fewer, otherwise ${Math.round(samp.fraction * 100)}% (minimum ${samp.minimum}), drawn with the year as seed.</li>
+          <li>Each row gets <i>agree</i> or <i>overturn</i>, with a note for every overturn. Verdicts are the user's; the pipeline never fills them.</li>
+          <li>More than one overturned joint exclusion fails the year: the criteria or prompt are fixed and the year is re-screened.</li>
+          <li>A filled check is never rewritten. Rows added later (a second screener, the maser papers of v5, a sample top-up) are appended under their own heading, and each verdict keeps the meaning of the section it was given in.</li>
+          <li>No full text of a year is read before its check passes (${src("pipeline/gate.py")}).</li>
+        </ul>
+      </section>
+
+      <section id="m-extraction"><h2>Full text and extraction</h2>
+        <p>One call per paper to ${esc(ex.model || "")}, under the extraction contract (${src("pipeline/prompt.md")} + ${src("pipeline/schema.json")}, whose hashes are stored with every extraction). It returns:</p>
+        <dl class="kv card pad">
+          <dt>Eligibility</dt><dd>Included, or excluded with a code, a verbatim quote and its page.</dd>
+          <dt>Targets</dt><dd>The evolved massive stars with eligible molecular data, as the paper names them.</dd>
+          <dt>Records</dt><dd>One per species (isotopologue) per target, with its status (detected, tentative, not detected), transitions, region, facility, the searches it came from, whether its lines are thermal or maser, and its own quote.</dd>
+          <dt>Quantities</dt><dd>Headline values only: the paper's summary value, or a min–max range across components with a quote for each end. No per-line intensities, widths or velocities, except the upper limit of a non-detection. Every value has its own quote containing the number as printed, and the method behind it.</dd>
+          <dt>Searches</dt><dd>Each observational setup (facility, spectral coverage, sensitivity, beam), with a quote, so that "not observed" can be told from "observed, not detected".</dd>
+          <dt>Stellar parameters</dt><dd>As the paper states them, cited (this paper, or the work it adopts them from); a script checks that each number appears in the paper.</dd>
+        </dl>
+        <p class="small muted">A second call (the completeness pass, ${src("pipeline/completeness_prompt.md", "completeness_prompt.md")}) gets the paper and the first answer and returns only what was left out; a script merges it without changing or dropping anything. The paper goes to the model as Markdown with page markers, tables with their headers, and the text inside figures. A paper with no retrievable PDF is recorded as <i>no full text</i>, an outcome, not an exclusion.</p>
+      </section>
+
+      <section id="m-audit"><h2>Audit</h2>
+        <p>${src("pipeline/verify.py")} is deterministic: string matching after Unicode and whitespace normalisation, no model. It checks that each quote is in the paper on its stated page (moving the page when the quote is found elsewhere), and that each number appears in its own quote; for a range, the minimum in one quote and the maximum in the other. Failures are shown on the site, never hidden. A quote is only changed through ${src("pipeline/amend.py")}, which keeps the original and logs the reason.</p>
         <div class="tiles">
           <div class="tile card"><div class="v">${tally.ok || 0}</div><div class="l"><span class="badge ok">Quote verified</span></div></div>
           <div class="tile card"><div class="v">${tally.warn || 0}</div><div class="l"><span class="badge warn">Needs a look</span></div></div>
           <div class="tile card"><div class="v">${tally.bad || 0}</div><div class="l"><span class="badge bad">Quote not found</span></div></div>
         </div>
-        <p class="small muted" style="margin-top:10px">A verified quote proves the text exists in the paper, not that the model interpreted it correctly. Scientific review is still required.</p>
+        <p class="small muted" style="margin-top:10px">A verified quote proves the text exists in the paper, not that the model read it correctly. Recall and meaning are measured against a hand-made known-answer set (${src("extractions/bench/known_answers.json", "known_answers.json")}, draft).</p>
       </section>
-      <section><h2>Corpus query</h2><pre class="code">${esc(A.corpus_query)}</pre></section>
-      <section><h2>Provenance</h2><dl class="kv card pad">
-        <dt>Extraction model</dt><dd>${models.map(esc).join(", ")}</dd>
-        <dt>Prompt hash</dt><dd class="hash">${prompts.map(esc).join(", ")}</dd>
+
+      <section id="m-stars"><h2>Stars and classes</h2>
+        <ul class="small">
+          <li>Target names are resolved in SIMBAD (${src("pipeline/promote.py")}); names SIMBAD does not resolve get a reasoned entry in ${src("pipeline/star_overrides.json", "star_overrides.json")}.</li>
+          <li>A star's class comes from the papers (${src("pipeline/classify.py")}), first that applies: the paper's own class for the target (an override with its quote); the class implied by a cited spectral type (a class word such as YHG or LBV, or an MK type with a luminosity class: K/M I → RSG, F/G Ia0/Ia+ → YHG, F/G I → YSG, O/B/A I → BSG); SIMBAD's object type; the generic class. Each star page says where its class comes from, and what SIMBAD lists when it differs.</li>
+          <li>Stellar parameters are listed per paper. Where a single value is shown (cards, lists, the star colour), it is the first value a paper gives, never a combination across papers.</li>
+        </ul>
+      </section>
+
+      <section id="m-compare"><h2>What is compared</h2>
+        <p class="small">Inventories are compared; quantities are not. Values from different papers rest on different methods (RADEX/LVG, LTE, analytical models) and assumptions (source size, H<sub>2</sub> reference, distance), so they are listed with their paper and method, never placed on a shared axis or combined. Ratios measured within one paper are shown as indications. "No record" (no paper reports the species for the star) is kept distinct from "not detected" (a paper searched and reports a non-detection), and the band comparison uses the recorded searches to tell "not observed" from "observed, not reported".</p>
+      </section>
+
+      <section id="m-provenance"><h2>Provenance</h2><dl class="kv card pad">
+        <dt>Protocol</dt><dd>Version ${esc(M.protocol?.version || "")} (${esc(M.protocol?.date || "")}), ${src("docs/protocol.md")}</dd>
+        <dt>Extraction model</dt><dd>${models.map(esc).join(", ")} (current default ${esc(ex.model || "")})</dd>
+        <dt>Extraction prompt</dt><dd>${sha(ex.prompt_sha256)}</dd>
+        <dt>Extraction schema</dt><dd>${sha(ex.schema_sha256)}</dd>
+        <dt>Completeness prompt</dt><dd>${sha(ex.completeness_prompt_sha256)}</dd>
+        <dt>Per extraction</dt><dd>Model, effort, CLI version, session id, prompt, schema and source hashes, token usage, every attempt.</dd>
+        <dt>History</dt><dd>One git commit per pipeline step: a contract change, a screening, a human check, an extraction batch. Model output is committed under the model's name, verdicts under the user's.</dd>
+        <dt>Copyright</dt><dd>Full texts stay local. Only facts, short verbatim quotes and links are published.</dd>
         <dt>Data built</dt><dd>${esc(A.generated)}</dd>
-      </dl></section>`;
+      </dl></section>
+
+      <section id="m-changes"><h2>Protocol changes</h2>
+        <div class="card pad"><ul class="small" style="margin:0">${(M.protocol?.changes || []).map((c) => `<li><b>${esc(c.version)}</b> (${esc(c.date)}): ${esc(c.text)}</li>`).join("")}</ul></div>
+        <p class="small muted" style="margin-top:8px">Each change is dated with its reason in ${src("docs/protocol.md")}; decisions behind the contract are in ${src("docs/status-review-2026-09-30.md", "status-review")}.</p>
+      </section>
+
+      <section id="m-limits"><h2>Limitations</h2>
+        <ul class="small">
+          <li>One database (NASA ADS). Phase 2 (name queries, reference lists) has not run yet; until it does, stars never described in class terms in an abstract cannot be discovered.</li>
+          <li>One extraction model. The audit checks that quotes exist, not that they were read correctly; a second, independent extraction waits for the known-answer set.</li>
+          <li>Discovery covers ${span(years.filter((y) => y.done))} so far${years.some((y) => !y.done) ? `; ${years.filter((y) => !y.done).map((y) => y.year).join(", ")} are in progress` : ""}.</li>
+          <li>The protocol is versioned in the repository but not registered externally.</li>
+        </ul>
+      </section>`;
+    app.querySelectorAll(".toc [data-jump]").forEach((a) => a.addEventListener("click", (e) => {
+      e.preventDefault();
+      document.getElementById(`m-${a.dataset.jump}`).scrollIntoView({ behavior: "smooth", block: "start" });
+    }));
   }
 
   // ---------- router ----------

@@ -57,16 +57,12 @@ def money(usd: float | None) -> str:
     return "no list price" if usd is None else f"${usd:.2f}"
 
 
-def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--year", type=int, required=True)
-    args = ap.parse_args()
-    ydir = gate.YEARS / str(args.year)
+def facts(ydir: Path) -> dict:
+    """Counts of one year's flow, read-only: the numbers of summary.md, also used by build_site.py (Method page)."""
     res = json.loads((ydir / "ads_results.json").read_text())
     hits = {h["bibcode"]: h for h in res["hits"]}
     scr = gate.screenings(ydir)
     ids = list(gate.SCREENERS)
-    drawn = gate.write_check(ydir)
     st = gate.status(ydir)
 
     # full-text outcomes: a good extraction, else a failure or missing PDF
@@ -89,8 +85,6 @@ def main() -> None:
     dec = {s: Counter(r["decision"] for r in mine[s].values()) for s in ids}
     codes = {s: Counter(r["code"] for r in mine[s].values() if r["decision"] == "exclude") for s in ids}
     ft_codes = Counter(d["extraction"]["eligibility"]["code"] for d in excluded.values())
-    known = [l.split()[0] for l in KNOWN.read_text().splitlines() if l[:4] == str(args.year)] if KNOWN.exists() else []
-    missed = [b for b in known if b not in hits]
     model_of = {s: next(iter(scr[s].values()))["screener"]["model"] if scr[s] else gate.SCREENERS[s]["model"]
                 for s in ids}
     s_use = {s: usage_of([a for r in scr[s].values() for a in r.get("attempts", [])], model_of[s]) for s in ids}
@@ -100,6 +94,19 @@ def main() -> None:
             atts = d["provenance"]["attempts"] + ((d["provenance"].get("completeness") or {}).get("attempts") or [])
             t, u = usage_of(atts, d["provenance"]["model"])
             x_tok, x_usd = x_tok + t, x_usd + u
+    return {"res": res, "hits": hits, "scr": scr, "ids": ids, "st": st, "outcomes": outcomes, "included": included, "excluded": excluded, "no_ft": no_ft, "pending": pending, "inc": inc, "passed": passed, "joint": joint, "done": done, "mine": mine, "dec": dec, "codes": codes, "ft_codes": ft_codes, "model_of": model_of, "s_use": s_use, "x_tok": x_tok, "x_usd": x_usd}
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--year", type=int, required=True)
+    args = ap.parse_args()
+    ydir = gate.YEARS / str(args.year)
+    drawn = gate.write_check(ydir)
+    F = facts(ydir)
+    (res, hits, scr, ids, st, outcomes, included, excluded, no_ft, pending, inc, passed, joint, done, mine, dec, codes, ft_codes, model_of, s_use, x_tok, x_usd) = (F[k] for k in ("res", "hits", "scr", "ids", "st", "outcomes", "included", "excluded", "no_ft", "pending", "inc", "passed", "joint", "done", "mine", "dec", "codes", "ft_codes", "model_of", "s_use", "x_tok", "x_usd"))
+    known = [l.split()[0] for l in KNOWN.read_text().splitlines() if l[:4] == str(args.year)] if KNOWN.exists() else []
+    missed = [b for b in known if b not in hits]
     step = (f"screen the remaining hits ({'; '.join(inc)}): python pipeline/screen.py --year {args.year} "
             "--screener <A|B>" if inc else
             "fill the Verdict column of human_check.md" if not st["passed"] else

@@ -499,3 +499,28 @@ table.star-list th button.sort:focus-visible { outline: 2px solid var(--accent);
 .star-list-name { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--ink); white-space: nowrap; }
 .star-list-species { min-width: 260px; }
 .star-list-species .famfill { margin: 0 0 8px; max-width: 320px; }
+
+/* Method page */
+.toc { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0 6px; }
+.pipeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-top: 12px; counter-reset: pl; }
+.pl-stage { display: flex; gap: 10px; align-items: flex-start; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; position: relative; }
+.pl-stage.human { border-color: var(--accent); background: var(--accent-wash); }
+.pl-n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--accent-wash); color: var(--accent-ink); font-weight: 600; font-size: 13px; display: grid; place-items: center; }
+.pl-stage.human .pl-n { background: var(--accent); color: var(--surface); }
+.flow { display: grid; grid-template-columns: 150px minmax(0, 1.4fr) minmax(0, 1fr); gap: 10px 14px; align-items: stretch; margin-top: 12px; }
+.fl-stage { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); align-self: center; }
+.fl-box { display: flex; gap: 12px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; }
+.fl-box.out { background: var(--surface-2); border-style: dashed; position: relative; }
+.fl-box.out::before { content: "→"; position: absolute; left: -13px; top: 50%; transform: translateY(-50%); color: var(--ink-2); font-size: 13px; }
+.fl-side { display: grid; gap: 8px; }
+.fl-box.wait { border-color: var(--warning, #c98500); }
+.fl-arrow { text-align: center; color: var(--ink-2); font-size: 16px; line-height: 1; margin: -4px 0; }
+.pl-stage code { word-break: break-all; }
+.fl-box.in { border-color: var(--accent); background: var(--accent-wash); }
+.fl-n { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; min-width: 44px; text-align: right; }
+@media (max-width: 720px) {
+  .flow { grid-template-columns: 1fr; }
+  .flow > div:empty { display: none; }
+  .fl-stage { margin-top: 8px; }
+  .fl-box.out::before { content: none; }
+}

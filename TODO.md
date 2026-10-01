@@ -31,12 +31,6 @@ Open work, as of 2026-10-01. The long-term plan is in README "Roadmap".
 - [ ] **Known-answer set** (`extractions/bench/known_answers.json`): check the
   draft by hand; it is the only measure of extraction recall.
 
-## Site
-
-- [ ] Stale model wording: the records table footer says "the production
-  pipeline uses Gemini", and the Method page has a "Demo note" about Gemini and
-  η Car; extraction runs on Claude Opus 5.5.
-
 ## Later
 
 - [ ] Phase 2 (`docs/protocol.md`): name queries for every discovered star and
