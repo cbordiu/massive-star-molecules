@@ -32,3 +32,23 @@ An overturned exclusion goes to full text. More than one overturn here means the
 | 14 | 2025ApJ...987..203G | Discovery of a Weak CN Spectral Absorption Feature in Red Supergiant Stars in th | exclude EX-PHOT | This absorption feature appears to be associated with the cyanogen (CN) molecule. | accept |  |
 | 15 | 2025ApJ...990..207L | Revisiting the Perseus Cluster. I. Resolving the Si/S/Ar/Ca Ratios by Stellar Co | exclude EX-THEORY | we explore the impact of the model parameters during the evolution of massive stars on the final explosive nucleosynthesis | accept |  |
 | 16 | 2025Galax..13...82Z | Molecules and Chemistry in Red Supergiants | exclude EX-CITED | Thus far, over 29 different molecules have been identified in the envelopes of RSGs. | accept |  |
+
+## Added for the second screener (docs/protocol.md, v4)
+
+Rows this check did not list before. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 17 | 2025A&A...696A.200S | A new mass estimate method with hydrodynamical atmospheres for very massive WNh  | **split** A exclude EX-NOMOL; B maybe MAYBE | By fitting synthetic spectra derived from these models to multi-wavelength observations, we constrained the stellar and wind properties of R144 and R136a1. |  |  |
+
+### Excluded by both screeners: sample top-up, 1 more for 10 of 53 (seed 2025)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 18 | 2025MNRAS.541.3913Y | Chemical abundances and small-scale gas kinematics in the local star-forming gal | A exclude EX-TARGET; B exclude EX-TARGET | We present a detailed spectroscopic study of ionized gas in the nearby (<inline-formula><tex-math>$D\sim 3.3$</tex-math></inline-formula> Mpc) dwarf galaxy NGC  |  |  |
