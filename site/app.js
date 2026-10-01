@@ -711,21 +711,28 @@
     }
     return `rgb(${stops[stops.length - 1][1]})`;
   }
-  // Icon colour: the first T_eff a paper reports, else neutral (a class-typical temperature is not shown as a colour).
+  // Icon colour: the first T_eff a paper reports, else the characteristic temperature of the star's class,
+  // else neutral (the generic "Evolved massive star" has no characteristic temperature).
   const reportedTeff = (s) => (s.params || []).find((p) => p.param === "teff" && typeof p.numeric === "number");
-  const starColor = (s) => (reportedTeff(s) ? tempColor(reportedTeff(s).numeric) : "var(--star-none)");
-  let starIconId = 0;
+  const classTeff = (type) => {
+    const cls = starClass(type);
+    if (cls !== "other") return CLASS_TEFF[cls];
+    if (/blue supergiant/i.test(type || "")) return 20000;
+    if (/wolf-rayet/i.test(type || "")) return 50000;
+    return null;
+  };
+  const starColor = (s) => {
+    const t = reportedTeff(s)?.numeric ?? classTeff(s.type);
+    return t ? tempColor(t) : "var(--star-none)";
+  };
   function starIcon(s, size = 64) {
-    const t = reportedTeff(s), c = starColor(s);
-    const id = `sg${++starIconId}`;
-    const title = t ? `Colour from T_eff ${Math.round(t.numeric)} K (${paperOf[t.bibcode]?.label || t.bibcode})` : "No T_eff reported: neutral colour";
+    const t = reportedTeff(s), ct = classTeff(s.type), c = starColor(s);
+    const title = t ? `Colour from T_eff ${Math.round(t.numeric)} K (${paperOf[t.bibcode]?.label || t.bibcode})`
+      : ct ? `No T_eff reported: colour of a typical ${s.type.toLowerCase()} (~${ct} K)` : "No T_eff reported and no class temperature: neutral colour";
+    // flat: a solid disc and a faint halo, no gradients
     return `<svg class="star-icon" viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true"><title>${esc(title)}</title>
-      <defs>
-        <radialGradient id="${id}h"><stop offset=".45" style="stop-color:${c};stop-opacity:.22"/><stop offset="1" style="stop-color:${c};stop-opacity:0"/></radialGradient>
-        <radialGradient id="${id}d" cx="40%" cy="36%" r="70%"><stop offset="0" style="stop-color:color-mix(in srgb, ${c} 45%, #fff)"/><stop offset=".55" style="stop-color:${c}"/><stop offset="1" style="stop-color:color-mix(in srgb, ${c} 82%, #000)"/></radialGradient>
-      </defs>
-      <circle cx="32" cy="32" r="30" fill="url(#${id}h)"/>
-      <circle cx="32" cy="32" r="17" fill="url(#${id}d)" style="stroke:color-mix(in srgb, ${c} 70%, var(--ink));stroke-opacity:.35;stroke-width:1.5"/>
+      <circle cx="32" cy="32" r="24" style="fill:${c};fill-opacity:.16"/>
+      <circle cx="32" cy="32" r="15" style="fill:${c};stroke:color-mix(in srgb, ${c} 75%, var(--ink));stroke-opacity:.25;stroke-width:1"/>
     </svg>`;
   }
 
