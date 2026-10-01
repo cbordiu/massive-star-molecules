@@ -711,18 +711,21 @@
     }
     return `rgb(${stops[stops.length - 1][1]})`;
   }
+  // Icon colour: the first T_eff a paper reports, else neutral (a class-typical temperature is not shown as a colour).
+  const reportedTeff = (s) => (s.params || []).find((p) => p.param === "teff" && typeof p.numeric === "number");
+  const starColor = (s) => (reportedTeff(s) ? tempColor(reportedTeff(s).numeric) : "var(--star-none)");
   let starIconId = 0;
   function starIcon(s, size = 64) {
-    const c = tempColor(starTeff(s));
+    const t = reportedTeff(s), c = starColor(s);
     const id = `sg${++starIconId}`;
-    return `<svg class="star-icon" viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true">
+    const title = t ? `Colour from T_eff ${Math.round(t.numeric)} K (${paperOf[t.bibcode]?.label || t.bibcode})` : "No T_eff reported: neutral colour";
+    return `<svg class="star-icon" viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true"><title>${esc(title)}</title>
       <defs>
-        <radialGradient id="${id}h" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="${c}" stop-opacity=".55"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>
-        <radialGradient id="${id}c" cx="42%" cy="40%" r="60%"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="${c}"/><stop offset="1" stop-color="${c}" stop-opacity=".9"/></radialGradient>
+        <radialGradient id="${id}h"><stop offset=".45" style="stop-color:${c};stop-opacity:.22"/><stop offset="1" style="stop-color:${c};stop-opacity:0"/></radialGradient>
+        <radialGradient id="${id}d" cx="40%" cy="36%" r="70%"><stop offset="0" style="stop-color:color-mix(in srgb, ${c} 45%, #fff)"/><stop offset=".55" style="stop-color:${c}"/><stop offset="1" style="stop-color:color-mix(in srgb, ${c} 82%, #000)"/></radialGradient>
       </defs>
       <circle cx="32" cy="32" r="30" fill="url(#${id}h)"/>
-      <path d="M32 6 L33.4 30.6 L58 32 L33.4 33.4 L32 58 L30.6 33.4 L6 32 L30.6 30.6 Z" fill="${c}" opacity=".55"/>
-      <circle cx="32" cy="32" r="11" fill="url(#${id}c)"/>
+      <circle cx="32" cy="32" r="17" fill="url(#${id}d)" style="stroke:color-mix(in srgb, ${c} 70%, var(--ink));stroke-opacity:.35;stroke-width:1.5"/>
     </svg>`;
   }
 
@@ -1228,7 +1231,7 @@
         <div class="card"><div class="table-wrap"><table>
           <thead><tr><th>Star</th><th>Status</th><th>Papers</th><th>Transitions</th><th>Facilities</th></tr></thead>
           <tbody>${perStar.filter((p) => p.best).map((p) => `<tr>
-            <td><span class="star-cell"><span class="dot detected" style="--c:${tempColor(starTeff(p.s))}"></span><a href="#/star/${p.s.id}?species=${encodeURIComponent(key)}">${esc(p.s.name)}</a></span><div class="small muted">${esc(p.s.type)}</div></td>
+            <td><span class="star-cell"><span class="dot detected" style="--c:${starColor(p.s)}"></span><a href="#/star/${p.s.id}?species=${encodeURIComponent(key)}">${esc(p.s.name)}</a></span><div class="small muted">${esc(p.s.type)}</div></td>
             <td>${p.best ? `<span class="status-cell">${glyph(p.best)}${STATUS_SHORT[p.best]}</span>` : `<span class="muted">No record</span>`}</td>
             <td class="num">${p.best ? new Set(p.rs.map((r) => r.bibcode)).size : "—"}</td>
             <td class="small">${esc(p.trans.join("; ")) || "—"}</td>
