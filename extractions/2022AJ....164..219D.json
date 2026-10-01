@@ -1,0 +1,546 @@
+{
+ "bibcode": "2022AJ....164..219D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "cf2317e3cc142bd74d99c3b8c10b324882929bf3bf2b594b9a76cc9ee73bae0c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 53319,
+    "sha256": "3b52cc038c73a89d988b0944de0d0ca867407e5271a955579c5a5ba68ccefcc4"
+   }
+  },
+  "source_sha256": "3b52cc038c73a89d988b0944de0d0ca867407e5271a955579c5a5ba68ccefcc4",
+  "started": "2026-10-01T12:59:30+00:00",
+  "finished": "2026-10-01T13:00:11+00:00",
+  "conversation_id": "bde62632-0d71-4360-b3ad-4a6256aa3deb",
+  "usage": {
+   "input_tokens": 27097,
+   "output_tokens": 2753,
+   "thinking_tokens": 821,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 27095,
+   "total_tokens": 29850,
+   "cost_usd": 0.271828
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T12:59:57+00:00",
+    "seconds": 27.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "bde62632-0d71-4360-b3ad-4a6256aa3deb",
+    "usage": {
+     "input_tokens": 27097,
+     "output_tokens": 2753,
+     "thinking_tokens": 821,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 27095,
+     "total_tokens": 29850,
+     "cost_usd": 0.271828
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "dfa09de3be356f4dda66792a95f8ad7a98692d7527a47cb67e529c66c5873d94",
+   "notes": "I added the M4 spectral type stated in Sect. 3 as a separate stellar-parameter entry; no molecular records or quantities were missing.",
+   "added": [
+    "parameter VY CMa spectral_type=M4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T13:00:11+00:00",
+     "seconds": 13.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "70c5cbc0-c616-44bf-9d55-371630482ed1",
+     "usage": {
+      "input_tokens": 46388,
+      "output_tokens": 829,
+      "thinking_tokens": 254,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 46386,
+      "total_tokens": 47217,
+      "cost_usd": 0.38767599999999997
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2022AJ....164..219D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new CFHT/ESPaDOnS optical spectropolarimetry of the red supergiant VY CMa, with TiO, ScO and VO emission bands that it attributes to absorption and scattering in the circumstellar envelope and dusty clumps.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The optical spectrum of VY CMa contains numerous emission features that are mainly due to molecular bands of TiO, ScO, and VO."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents high-resolution optical spectropolarimetry of VY CMa (CFHT ESPaDOnS, taken in 2006) and uses the depolarization across molecular bands to identify TiO, ScO and VO emission band heads, which it places in the circumstellar dusty clumps. One record was extracted per molecule; atomic lines were left out.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "CFHT ESPaDOnS spectropolarimeter (optical, R~64,000)",
+    "spectral_coverage": "",
+    "sensitivity": "rms noise in Q and U about 1% or less (0.25 Å bins); S/N ~60 at 590 nm to >300 at 850 nm",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The rms noise level in the Q and U spectra is about 1% or less for all the atomic and molecular features discussed in this paper."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "γ′ (0,0)",
+     "γ′ (1,1)",
+     "γ′ (0,1)",
+     "γ′ (1,2)",
+     "γ (1,0)",
+     "γ R1 1-0",
+     "γ R3 2-1",
+     "γ (2,1)",
+     "γ (3,2)",
+     "γ (4,3)",
+     "γ (0,0)",
+     "γ (1,1)",
+     "γ (0,1)",
+     "γ (1,2)",
+     "γ (2,3)",
+     "γ (3,4)"
+    ],
+    "region": "emission bands from dusty clumps in the innermost envelope; redshifted by scattering in the expanding envelope",
+    "facility": "CFHT ESPaDOnS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "600",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed for optically thin Boltzmann simulation of the 48TiO band spectrum (from Phillips & Davis 1987)",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3.2",
+       "quote": "common excitation temperature of T=600 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.2",
+     "quote": "The TiO molecule exhibits numerous features in the intensity and polarized spectrum of VY CMa."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "ScO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(0,0)"
+    ],
+    "region": "emission bands from the circumstellar dusty clumps",
+    "facility": "CFHT ESPaDOnS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "In Figure 1 we show the spectra of Stokes I, Q, and U in the wavelength region containing the bands of ScO at 6037 and 6080 Å"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "VO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(0,0)"
+    ],
+    "region": "emission bands, redshifted relative to the star",
+    "facility": "CFHT ESPaDOnS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "As shown in Table 1, most of the molecular bands of ScO, TiO, and VO are redshifted with respect to the central red supergiant star VY CMa."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.1-1.2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.15,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008) and Zhang et al. (2012)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2-4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wallerstein 1958",
+    "note": "the Results section also refers to spectral type M4"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "35-37",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 36,
+    "origin": "adopted",
+    "cited": "Bowers et al. 1983",
+    "note": "heliocentric, from maser observations"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2022AJ....164..219D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new CFHT/ESPaDOnS optical spectropolarimetry of the red supergiant VY CMa, with TiO, ScO and VO emission bands that it attributes to absorption and scattering in the circumstellar envelope and dusty clumps.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The optical spectrum of VY CMa contains numerous emission features that are mainly due to molecular bands of TiO, ScO, and VO.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents high-resolution optical spectropolarimetry of VY CMa (CFHT ESPaDOnS, taken in 2006) and uses the depolarization across molecular bands to identify TiO, ScO and VO emission band heads, which it places in the circumstellar dusty clumps. One record was extracted per molecule; atomic lines were left out.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"CFHT ESPaDOnS spectropolarimeter (optical, R~64,000)\",\"spectral_coverage\":\"\",\"sensitivity\":\"rms noise in Q and U about 1% or less (0.25 Å bins); S/N ~60 at 590 nm to >300 at 850 nm\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The rms noise level in the Q and U spectra is about 1% or less for all the atomic and molecular features discussed in this paper.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"γ′ (0,0)\",\"γ′ (1,1)\",\"γ′ (0,1)\",\"γ′ (1,2)\",\"γ (1,0)\",\"γ R1 1-0\",\"γ R3 2-1\",\"γ (2,1)\",\"γ (3,2)\",\"γ (4,3)\",\"γ (0,0)\",\"γ (1,1)\",\"γ (0,1)\",\"γ (1,2)\",\"γ (2,3)\",\"γ (3,4)\"],\"region\":\"emission bands from dusty clumps in the innermost envelope; redshifted by scattering in the expanding envelope\",\"facility\":\"CFHT ESPaDOnS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"600\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed for optically thin Boltzmann simulation of the 48TiO band spectrum (from Phillips & Davis 1987)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"common excitation temperature of T=600 K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"The TiO molecule exhibits numerous features in the intensity and polarized spectrum of VY CMa.\"}},{\"target\":\"VY CMa\",\"species\":\"ScO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(0,0)\"],\"region\":\"emission bands from the circumstellar dusty clumps\",\"facility\":\"CFHT ESPaDOnS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"In Figure 1 we show the spectra of Stokes I, Q, and U in the wavelength region containing the bands of ScO at 6037 and 6080 Å\"}},{\"target\":\"VY CMa\",\"species\":\"VO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(0,0)\"],\"region\":\"emission bands, redshifted relative to the star\",\"facility\":\"CFHT ESPaDOnS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"As shown in Table 1, most of the molecular bands of ScO, TiO, and VO are redshifted with respect to the central red supergiant star VY CMa.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.1-1.2\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":1.15,\"origin\":\"adopted\",\"cited\":\"Choi et al. (2008) and Zhang et al. (2012)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.48,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2-4e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.0003,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Wallerstein 1958\",\"note\":\"the Results section also refers to spectral type M4\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"35-37\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":36,\"origin\":\"adopted\",\"cited\":\"Bowers et al. 1983\",\"note\":\"heliocentric, from maser observations\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2022AJ....164..219D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new CFHT/ESPaDOnS optical spectropolarimetry of the red supergiant VY CMa, with TiO, ScO and VO emission bands that it attributes to absorption and scattering in the circumstellar envelope and dusty clumps.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The optical spectrum of VY CMa contains numerous emission features that are mainly due to molecular bands of TiO, ScO, and VO."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents high-resolution optical spectropolarimetry of VY CMa (CFHT ESPaDOnS, taken in 2006) and uses the depolarization across molecular bands to identify TiO, ScO and VO emission band heads, which it places in the circumstellar dusty clumps. One record was extracted per molecule; atomic lines were left out.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "CFHT ESPaDOnS spectropolarimeter (optical, R~64,000)",
+    "spectral_coverage": "",
+    "sensitivity": "rms noise in Q and U about 1% or less (0.25 Å bins); S/N ~60 at 590 nm to >300 at 850 nm",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The rms noise level in the Q and U spectra is about 1% or less for all the atomic and molecular features discussed in this paper."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "γ′ (0,0)",
+     "γ′ (1,1)",
+     "γ′ (0,1)",
+     "γ′ (1,2)",
+     "γ (1,0)",
+     "γ R1 1-0",
+     "γ R3 2-1",
+     "γ (2,1)",
+     "γ (3,2)",
+     "γ (4,3)",
+     "γ (0,0)",
+     "γ (1,1)",
+     "γ (0,1)",
+     "γ (1,2)",
+     "γ (2,3)",
+     "γ (3,4)"
+    ],
+    "region": "emission bands from dusty clumps in the innermost envelope; redshifted by scattering in the expanding envelope",
+    "facility": "CFHT ESPaDOnS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "600",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed for optically thin Boltzmann simulation of the 48TiO band spectrum (from Phillips & Davis 1987)",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3.2",
+       "quote": "common excitation temperature of T=600 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.2",
+     "quote": "The TiO molecule exhibits numerous features in the intensity and polarized spectrum of VY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "600",
+       "tokens": [
+        "600"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "ScO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(0,0)"
+    ],
+    "region": "emission bands from the circumstellar dusty clumps",
+    "facility": "CFHT ESPaDOnS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "In Figure 1 we show the spectra of Stokes I, Q, and U in the wavelength region containing the bands of ScO at 6037 and 6080 Å"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "VO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(0,0)"
+    ],
+    "region": "emission bands, redshifted relative to the star",
+    "facility": "CFHT ESPaDOnS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "As shown in Table 1, most of the molecular bands of ScO, TiO, and VO are redshifted with respect to the central red supergiant star VY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.1-1.2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.15,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008) and Zhang et al. (2012)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.1",
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2-4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wallerstein 1958",
+    "note": "the Results section also refers to spectral type M4",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "35-37",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 36,
+    "origin": "adopted",
+    "cited": "Bowers et al. 1983",
+    "note": "heliocentric, from maser observations",
+    "audit": {
+     "tokens": [
+      "35",
+      "37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stated in Sect. 3 (Results); the Introduction gives M5 (Wallerstein 1958)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2022,
+ "audit_summary": {
+  "exact": 3
+ }
+}

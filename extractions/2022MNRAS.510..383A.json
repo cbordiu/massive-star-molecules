@@ -1,0 +1,2552 @@
+{
+ "bibcode": "2022MNRAS.510..383A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "40347177439330f09ba4482614f9297b134f202cd98b15b2b9a0a9ba2bd18faf",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 114897,
+    "sha256": "682d4b0751f9be58ba0516c7d2ac760bc95edd4f74ce579b0fa030d50f214a4b"
+   }
+  },
+  "source_sha256": "682d4b0751f9be58ba0516c7d2ac760bc95edd4f74ce579b0fa030d50f214a4b",
+  "started": "2026-10-01T13:05:21+00:00",
+  "finished": "2026-10-01T13:07:22+00:00",
+  "conversation_id": "2162da02-60e7-4901-8795-682db567eac2",
+  "usage": {
+   "input_tokens": 56376,
+   "output_tokens": 12569,
+   "thinking_tokens": 3519,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 51587,
+   "total_tokens": 68945,
+   "cost_usd": 0.6650414
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T13:07:01+00:00",
+    "seconds": 99.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "2162da02-60e7-4901-8795-682db567eac2",
+    "usage": {
+     "input_tokens": 56376,
+     "output_tokens": 12569,
+     "thinking_tokens": 3519,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 51587,
+     "total_tokens": 68945,
+     "cost_usd": 0.6650414
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "e15641234d8bf9aa87f7a18aa7272426d47098d20d842755331614134cd5abb8",
+   "notes": "Added three NML Cyg stellar parameters: the assumed terminal velocity of 30 km/s, the model outer radius of 9e16 cm, and the directed-outflow mass-loss rates of 1.5–3.0e-4 Msun/yr (Table 4); no molecular records or quantities were missing.",
+   "added": [
+    "parameter NML Cyg expansion_velocity=30",
+    "parameter NML Cyg shell_size=9e16",
+    "parameter NML Cyg mass_loss_rate=1.5e-4 - 3.0e-4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T13:07:22+00:00",
+     "seconds": 21.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b07b748a-9d99-4394-9f70-ee214beb1aa1",
+     "usage": {
+      "input_tokens": 114168,
+      "output_tokens": 1523,
+      "thinking_tokens": 708,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 110859,
+      "total_tokens": 115691,
+      "cost_usd": 0.9180014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2022MNRAS.510..383A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new OSO 20m spectral-survey data and reanalysed archival JCMT and HIFI data of molecular lines from the circumstellar outflow of the red supergiant NML Cyg, plus OSO detections towards the yellow hypergiant IRC +10420.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3",
+    "quote": "We detected 15 emission lines from 10 molecular species and isotopologues towards NML Cyg with the OSO 20m radio telescope (Table 2)."
+   }
+  },
+  "targets": [
+   "NML Cyg",
+   "IRC +10420"
+  ],
+  "paper_notes": "The paper reports an OSO 20m 68–116 GHz survey of NML Cyg and IRC +10420. For NML Cyg it adds archival JCMT and HIFI lines, fits 49 lines from 15 species with three components and models 12CO in 3D with SHAPE/shapemol. Records hold the NML Cyg species with their isotopic ratios and CO model results, and the IRC +10420 detections and tentative detections from Table A2 and Fig. A2. The unnamed non-detections in Fig. A3 were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg",
+     "IRC +10420"
+    ],
+    "facility": "OSO 20m 3mm and 4mm receivers",
+    "spectral_coverage": "68 � 116GHz",
+    "sensitivity": "rms 5 � 10mK at 4 km s �1 (Tmb)",
+    "beam": "54\" (70 GHz) to 33\" (114 GHz)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "then be combined to generate a final spectrum covering the total frequency range 68 � 116GHz. The final spectra had rms noise levels of 5 � 10mK at a spectral resolution of 4 km s �1 ."
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "JCMT (archival, De Beck et al. 2010)",
+    "spectral_coverage": "12CO J=2-1, 3-2, 4-3, 6-5; 13CO J=2-1",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.4",
+     "quote": "Wemodelled the emission fromthe 12 CO𝐽 � 1�0� 2�1� 3�2� 4� 3, and 6 � 5 transitions, and compared the results to the observations from OSO, JCMT and HIFI."
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "Herschel HIFI (archival, Teyssier et al. 2012)",
+    "spectral_coverage": "lines in Table 2 (e.g. 12CO J=6-5, 10-9, 16-15; H2O, SO, NH3, H2S, OH lines)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.4",
+     "quote": "Higher excitation transitions that were available from the HIFI observations (𝐽 � 10 � 9 and 16 � 15) were not included"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3",
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "spherical wind plus blue-shifted, red-shifted and central directed outflows",
+    "facility": "OSO 20m, JCMT, Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "3.7",
+      "error": "8.1 (symbols garbled in source)",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We found 12 CO/ 13 CO� 3�7�8�1 andH 12 CN/H 13 CN� 9�3�1�5."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "assumed in SHAPE/shapemol model (lower limit enforced by opacity tables)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.4",
+       "quote": "led to a lower limit enforced on the 12 CO abundance at 𝑋 � 3 � 10 �4"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e-5 - 6e-5",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun yr-1 (spherical wind mass-loss rate)",
+      "method": "SHAPE/shapemol 3D radiative transfer, Models A and B",
+      "components": "Models A and B",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 3.4",
+       "quote": "Model A used a final spherical wind mass-loss rate of 3 � 10 �5 𝑀�yr �1 , and Model B used a higher final spherical wind mass-loss rate of 6 � 10 �5 𝑀�yr �1 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "spherical wind plus blue- and red-shifted components",
+    "facility": "OSO 20m, JCMT, Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=2-1",
+     "J=16-15",
+     "v=1 J=2-1",
+     "v=1 J=13-12",
+     "v=1 J=15-14"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "10.9",
+      "error": "0.9",
+      "limit": "none",
+      "unit": "28SiO/29SiO",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We found 28 SiO/ 29 SiO�10�9�0�9, 28 SiO/ 30 SiO�9�5�0�7, and 29 SiO/ 30 SiO�0�9 � 0�4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1.2",
+     "quote": "In the combined OSO and HIFI datasets, we investigated five 28 SiO emission lines"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=13-12",
+     "J=26-25"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "0.9",
+      "error": "0.4",
+      "limit": "none",
+      "unit": "29SiO/30SiO",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We found 28 SiO/ 29 SiO�10�9�0�9, 28 SiO/ 30 SiO�9�5�0�7, and 29 SiO/ 30 SiO�0�9 � 0�4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1.2",
+     "quote": "Clear fits to three components were found across all lines from 29 SiO and 30 SiO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=26-25"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1.2",
+     "quote": "Clear fits to three components were found across all lines from 29 SiO and 30 SiO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H12CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=13-12"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "9.3",
+      "error": "1.5",
+      "limit": "none",
+      "unit": "H12CN/H13CN",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We found 12 CO/ 13 CO� 3�7�8�1 andH 12 CN/H 13 CN� 9�3�1�5."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1.3",
+     "quote": "The emission from H 13 CN 𝐽 � 1 � 0 in the OSO observations (Fig. B11) could be fit with strong blue- and red-shifted components."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "o-H2O 1_10-1_01 v=0",
+     "o-H2O 3_12-2_21 v=0",
+     "o-H2O 3_21-3_12 v=0",
+     "p-H2O 1_11-0_00 v=0",
+     "p-H2O 4_22-4_13 v=0",
+     "p-H2O 6_33-6_24 v=0",
+     "o-H2O 1_10-1_01 v2=1",
+     "p-H2O 1_11-0_00 v2=1"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "8.7",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "H2 16O/H2 18O",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We derived H 16 2 O/H 18 2 O�8�7 � 0�5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.4",
+     "quote": "For the thermal emission lines of H 16 2 O, 𝑣m�b was found to range from �13 to �7kms �1 and 𝑣m�r was found to range from 5 to 23kms �1 ."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "p-H2 18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1_11-0_00 v2=1"
+    ],
+    "region": "dominated by central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.4",
+     "quote": "The emission from p-H 18 2 O 𝐽𝐾a�𝐾c � 11�1 � 00�0 �𝑣2 � 1� was found to be dominated by the central component"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N_J=2_2-1_1",
+     "2_3-1_2",
+     "3_2-2_1",
+     "13_14-12_13",
+     "12_12-11_11",
+     "13_13-12_12",
+     "15_16-14_15"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.5",
+     "quote": "We reproduced all SO emission lines well with three components."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "8_1,7-8_0,8",
+     "16_2,14-15_3,13",
+     "10_1,9-10_0,10"
+    ],
+    "region": "strong blue-shifted components",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.5",
+     "quote": "All three detected transitions of SO2 contain strong blue-shifted components"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5"
+    ],
+    "region": "strong central component",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.6",
+     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1_0-0_0"
+    ],
+    "region": "strong central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.6",
+     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3_1,2-2_2,1"
+    ],
+    "region": "strong central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.6",
+     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 N_J=2_3/2-1_1/2"
+    ],
+    "region": "strong central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.6",
+     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "C18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "analysing emission from e.g. C 18 O and Si 18 O, which were not detected in the OSO and HIFI spectra"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "Si18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "analysing emission from e.g. C 18 O and Si 18 O, which were not detected in the OSO and HIFI spectra"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 30 SiO    | 𝐽 � 2 � 1            |          6.1 |            84746.166 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 29 SiO    | 𝐽 � 2 � 1            |          6.2 |            85759.194 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 28 SiO    | 𝐽 � 2 � 1            |          6.3 |            86846.985 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| H 13 CN   | 𝐽 � 1 � 0            |          4.1 |            86339.921 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "H12CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| H 12 CN   | 𝐽 � 1 � 0            |          4.3 |            88631.602 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| HNC       | 𝐽 � 1 � 0            |          4.4 |            90663.568 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| CS        | 𝐽 � 2 � 1            |          7.1 |            97980.953 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N_J=2_3-1_2",
+     "N_J=3_2-2_1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| SO        | 𝑁𝐽 � 23 � 12         |          9.2 |            99299.870 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3_1,3-2_0,2"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| SO2       | 𝐽𝐾a�𝐾c � 31�3 � 20�2 |          7.7 |           104029.418 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 13 CO     | 𝐽 � 1 � 0            |          5.3 |           110201.354 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 12 CO     | 𝐽 � 1 � 0            |          5.5 |           115271.202 |"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "N2H+",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Fig. A2 caption",
+     "quote": "Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Fig. A2 caption",
+     "quote": "Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown"
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "PN",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Fig. A2 caption",
+     "quote": "Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009; Zhang et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "6e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.78,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009; Zhang et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "initial_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009; Zhang et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "4-5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00045,
+    "origin": "adopted",
+    "cited": "Gordon et al. 2018",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "3e-5 - 6e-5",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 4.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "spherical wind in 12CO SHAPE Models A and B, with assumed CO abundance 3e-4"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "2.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR from the central peak of the 658 GHz o-H2O v2=1 line"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "33",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 33,
+    "origin": "adopted",
+    "cited": "De Beck et al. 2010",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "30.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal velocity assumed in SHAPE models"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "YHG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "yellow hypergiant"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993; Tiffany et al. 2010",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993; Tiffany et al. 2010",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "initial_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993; Tiffany et al. 2010",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "0.3-1e-3",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00065,
+    "origin": "adopted",
+    "cited": "Knapp & Morris 1985; Oudmaijer et al. 1996; Castro-Carrizo et al. 2007; Dinh et al. 2009",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2022MNRAS.510..383A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new OSO 20m spectral-survey data and reanalysed archival JCMT and HIFI data of molecular lines from the circumstellar outflow of the red supergiant NML Cyg, plus OSO detections towards the yellow hypergiant IRC +10420.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"We detected 15 emission lines from 10 molecular species and isotopologues towards NML Cyg with the OSO 20m radio telescope (Table 2).\"}},\"targets\":[\"NML Cyg\",\"IRC +10420\"],\"paper_notes\":\"The paper reports an OSO 20m 68–116 GHz survey of NML Cyg and IRC +10420. For NML Cyg it adds archival JCMT and HIFI lines, fits 49 lines from 15 species with three components and models 12CO in 3D with SHAPE/shapemol. Records hold the NML Cyg species with their isotopic ratios and CO model results, and the IRC +10420 detections and tentative detections from Table A2 and Fig. A2. The unnamed non-detections in Fig. A3 were not extracted.\",\"observations\":[{\"targets\":[\"NML Cyg\",\"IRC +10420\"],\"facility\":\"OSO 20m 3mm and 4mm receivers\",\"spectral_coverage\":\"68 � 116GHz\",\"sensitivity\":\"rms 5 � 10mK at 4 km s �1 (Tmb)\",\"beam\":\"54\\\" (70 GHz) to 33\\\" (114 GHz)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"then be combined to generate a final spectrum covering the total frequency range 68 � 116GHz. The final spectra had rms noise levels of 5 � 10mK at a spectral resolution of 4 km s �1 .\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"JCMT (archival, De Beck et al. 2010)\",\"spectral_coverage\":\"12CO J=2-1, 3-2, 4-3, 6-5; 13CO J=2-1\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":11,\"location\":\"Sect. 3.4\",\"quote\":\"Wemodelled the emission fromthe 12 CO𝐽 � 1�0� 2�1� 3�2� 4� 3, and 6 � 5 transitions, and compared the results to the observations from OSO, JCMT and HIFI.\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"Herschel HIFI (archival, Teyssier et al. 2012)\",\"spectral_coverage\":\"lines in Table 2 (e.g. 12CO J=6-5, 10-9, 16-15; H2O, SO, NH3, H2S, OH lines)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":11,\"location\":\"Sect. 3.4\",\"quote\":\"Higher excitation transitions that were available from the HIFI observations (𝐽 � 10 � 9 and 16 � 15) were not included\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\",\"J=3-2\",\"J=4-3\",\"J=6-5\",\"J=10-9\",\"J=16-15\"],\"region\":\"spherical wind plus blue-shifted, red-shifted and central directed outflows\",\"facility\":\"OSO 20m, JCMT, Herschel HIFI\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"3.7\",\"error\":\"8.1 (symbols garbled in source)\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"frequency-corrected line intensity ratio\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We found 12 CO/ 13 CO� 3�7�8�1 andH 12 CN/H 13 CN� 9�3�1�5.\"}},{\"kind\":\"abundance\",\"value\":\"3e-4\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"relative to H2\",\"method\":\"assumed in SHAPE/shapemol model (lower limit enforced by opacity tables)\",\"evidence\":{\"page\":11,\"location\":\"Sect. 3.4\",\"quote\":\"led to a lower limit enforced on the 12 CO abundance at 𝑋 � 3 � 10 �4\"}},{\"kind\":\"other\",\"value\":\"3e-5 - 6e-5\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun yr-1 (spherical wind mass-loss rate)\",\"method\":\"SHAPE/shapemol 3D radiative transfer, Models A and B\",\"components\":\"Models A and B\",\"evidence\":{\"page\":12,\"location\":\"Sect. 3.4\",\"quote\":\"Model A used a final spherical wind mass-loss rate of 3 � 10 �5 𝑀�yr �1 , and Model B used a higher final spherical wind mass-loss rate of 6 � 10 �5 𝑀�yr �1 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN.\"}},{\"target\":\"NML Cyg\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\",\"J=6-5\",\"J=10-9\",\"J=16-15\"],\"region\":\"spherical wind plus blue- and red-shifted components\",\"facility\":\"OSO 20m, JCMT, Herschel HIFI\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN.\"}},{\"target\":\"NML Cyg\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"J=2-1\",\"J=16-15\",\"v=1 J=2-1\",\"v=1 J=13-12\",\"v=1 J=15-14\"],\"region\":\"central, blue- and red-shifted components\",\"facility\":\"OSO 20m, Herschel HIFI\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"10.9\",\"error\":\"0.9\",\"limit\":\"none\",\"unit\":\"28SiO/29SiO\",\"method\":\"frequency-corrected line intensity ratio\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We found 28 SiO/ 29 SiO�10�9�0�9, 28 SiO/ 30 SiO�9�5�0�7, and 29 SiO/ 30 SiO�0�9 � 0�4\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1.2\",\"quote\":\"In the combined OSO and HIFI datasets, we investigated five 28 SiO emission lines\"}},{\"target\":\"NML Cyg\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=13-12\",\"J=26-25\"],\"region\":\"central, blue- and red-shifted components\",\"facility\":\"OSO 20m, Herschel HIFI\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"0.9\",\"error\":\"0.4\",\"limit\":\"none\",\"unit\":\"29SiO/30SiO\",\"method\":\"frequency-corrected line intensity ratio\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We found 28 SiO/ 29 SiO�10�9�0�9, 28 SiO/ 30 SiO�9�5�0�7, and 29 SiO/ 30 SiO�0�9 � 0�4\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1.2\",\"quote\":\"Clear fits to three components were found across all lines from 29 SiO and 30 SiO.\"}},{\"target\":\"NML Cyg\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=26-25\"],\"region\":\"central, blue- and red-shifted components\",\"facility\":\"OSO 20m, Herschel HIFI\",\"observations\":[0,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1.2\",\"quote\":\"Clear fits to three components were found across all lines from 29 SiO and 30 SiO.\"}},{\"target\":\"NML Cyg\",\"species\":\"H12CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=13-12\"],\"region\":\"central, blue- and red-shifted components\",\"facility\":\"OSO 20m, Herschel HIFI\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"9.3\",\"error\":\"1.5\",\"limit\":\"none\",\"unit\":\"H12CN/H13CN\",\"method\":\"frequency-corrected line intensity ratio\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We found 12 CO/ 13 CO� 3�7�8�1 andH 12 CN/H 13 CN� 9�3�1�5.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN.\"}},{\"target\":\"NML Cyg\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"central, blue- and red-shifted components\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1.3\",\"quote\":\"The emission from H 13 CN 𝐽 � 1 � 0 in the OSO observations (Fig. B11) could be fit with strong blue- and red-shifted components.\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"o-H2O 1_10-1_01 v=0\",\"o-H2O 3_12-2_21 v=0\",\"o-H2O 3_21-3_12 v=0\",\"p-H2O 1_11-0_00 v=0\",\"p-H2O 4_22-4_13 v=0\",\"p-H2O 6_33-6_24 v=0\",\"o-H2O 1_10-1_01 v2=1\",\"p-H2O 1_11-0_00 v2=1\"],\"region\":\"central, blue- and red-shifted components\",\"facility\":\"Herschel HIFI\",\"observations\":[2],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"8.7\",\"error\":\"0.5\",\"limit\":\"none\",\"unit\":\"H2 16O/H2 18O\",\"method\":\"frequency-corrected line intensity ratio\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We derived H 16 2 O/H 18 2 O�8�7 � 0�5\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.1.4\",\"quote\":\"For the thermal emission lines of H 16 2 O, 𝑣m�b was found to range from �13 to �7kms �1 and 𝑣m�r was found to range from 5 to 23kms �1 .\"}},{\"target\":\"NML Cyg\",\"species\":\"p-H2 18O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"1_11-0_00 v2=1\"],\"region\":\"dominated by central component\",\"facility\":\"Herschel HIFI\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.1.4\",\"quote\":\"The emission from p-H 18 2 O 𝐽𝐾a�𝐾c � 11�1 � 00�0 �𝑣2 � 1� was found to be dominated by the central component\"}},{\"target\":\"NML Cyg\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N_J=2_2-1_1\",\"2_3-1_2\",\"3_2-2_1\",\"13_14-12_13\",\"12_12-11_11\",\"13_13-12_12\",\"15_16-14_15\"],\"region\":\"central, blue- and red-shifted components\",\"facility\":\"OSO 20m, Herschel HIFI\",\"observations\":[0,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.1.5\",\"quote\":\"We reproduced all SO emission lines well with three components.\"}},{\"target\":\"NML Cyg\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"8_1,7-8_0,8\",\"16_2,14-15_3,13\",\"10_1,9-10_0,10\"],\"region\":\"strong blue-shifted components\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.1.5\",\"quote\":\"All three detected transitions of SO2 contain strong blue-shifted components\"}},{\"target\":\"NML Cyg\",\"species\":\"SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\"],\"region\":\"strong central component\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.1.6\",\"quote\":\"We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits\"}},{\"target\":\"NML Cyg\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"1_0-0_0\"],\"region\":\"strong central component\",\"facility\":\"Herschel HIFI\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.1.6\",\"quote\":\"We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits\"}},{\"target\":\"NML Cyg\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"3_1,2-2_2,1\"],\"region\":\"strong central component\",\"facility\":\"Herschel HIFI\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.1.6\",\"quote\":\"We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits\"}},{\"target\":\"NML Cyg\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π1/2 N_J=2_3/2-1_1/2\"],\"region\":\"strong central component\",\"facility\":\"Herschel HIFI\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.1.6\",\"quote\":\"We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits\"}},{\"target\":\"NML Cyg\",\"species\":\"C18O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"OSO 20m, Herschel HIFI\",\"observations\":[0,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"analysing emission from e.g. C 18 O and Si 18 O, which were not detected in the OSO and HIFI spectra\"}},{\"target\":\"NML Cyg\",\"species\":\"Si18O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"OSO 20m, Herschel HIFI\",\"observations\":[0,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"analysing emission from e.g. C 18 O and Si 18 O, which were not detected in the OSO and HIFI spectra\"}},{\"target\":\"IRC +10420\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| 30 SiO    | 𝐽 � 2 � 1            |          6.1 |            84746.166 |\"}},{\"target\":\"IRC +10420\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| 29 SiO    | 𝐽 � 2 � 1            |          6.2 |            85759.194 |\"}},{\"target\":\"IRC +10420\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| 28 SiO    | 𝐽 � 2 � 1            |          6.3 |            86846.985 |\"}},{\"target\":\"IRC +10420\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| H 13 CN   | 𝐽 � 1 � 0            |          4.1 |            86339.921 |\"}},{\"target\":\"IRC +10420\",\"species\":\"H12CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| H 12 CN   | 𝐽 � 1 � 0            |          4.3 |            88631.602 |\"}},{\"target\":\"IRC +10420\",\"species\":\"HNC\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| HNC       | 𝐽 � 1 � 0            |          4.4 |            90663.568 |\"}},{\"target\":\"IRC +10420\",\"species\":\"CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| CS        | 𝐽 � 2 � 1            |          7.1 |            97980.953 |\"}},{\"target\":\"IRC +10420\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N_J=2_3-1_2\",\"N_J=3_2-2_1\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| SO        | 𝑁𝐽 � 23 � 12         |          9.2 |            99299.870 |\"}},{\"target\":\"IRC +10420\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"3_1,3-2_0,2\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| SO2       | 𝐽𝐾a�𝐾c � 31�3 � 20�2 |          7.7 |           104029.418 |\"}},{\"target\":\"IRC +10420\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| 13 CO     | 𝐽 � 1 � 0            |          5.3 |           110201.354 |\"}},{\"target\":\"IRC +10420\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"| 12 CO     | 𝐽 � 1 � 0            |          5.5 |           115271.202 |\"}},{\"target\":\"IRC +10420\",\"species\":\"N2H+\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Fig. A2 caption\",\"quote\":\"Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown\"}},{\"target\":\"IRC +10420\",\"species\":\"SiS\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Fig. A2 caption\",\"quote\":\"Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown\"}},{\"target\":\"IRC +10420\",\"species\":\"PN\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"OSO 20m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Fig. A2 caption\",\"quote\":\"Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"M6\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Schuster et al. 2009; Zhang et al. 2012\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"luminosity\",\"value\":\"6e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.78,\"origin\":\"adopted\",\"cited\":\"Schuster et al. 2009; Zhang et al. 2012\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"initial_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":40,\"origin\":\"adopted\",\"cited\":\"Schuster et al. 2009; Zhang et al. 2012\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1.6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.6,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"4-5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00045,\"origin\":\"adopted\",\"cited\":\"Gordon et al. 2018\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"3e-5 - 6e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.000045,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"spherical wind in 12CO SHAPE Models A and B, with assumed CO abundance 3e-4\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"2.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":2.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR from the central peak of the 658 GHz o-H2O v2=1 line\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"33\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":33,\"origin\":\"adopted\",\"cited\":\"De Beck et al. 2010\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"30.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":30.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity assumed in SHAPE models\"},{\"target\":\"IRC +10420\",\"param\":\"spectral_type\",\"value\":\"YHG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"yellow hypergiant\"},{\"target\":\"IRC +10420\",\"param\":\"distance\",\"value\":\"5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Jones et al. 1993; Tiffany et al. 2010\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Jones et al. 1993; Tiffany et al. 2010\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"initial_mass\",\"value\":\"50\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":50,\"origin\":\"adopted\",\"cited\":\"Jones et al. 1993; Tiffany et al. 2010\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"mass_loss_rate\",\"value\":\"0.3-1e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00065,\"origin\":\"adopted\",\"cited\":\"Knapp & Morris 1985; Oudmaijer et al. 1996; Castro-Carrizo et al. 2007; Dinh et al. 2009\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2022MNRAS.510..383A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new OSO 20m spectral-survey data and reanalysed archival JCMT and HIFI data of molecular lines from the circumstellar outflow of the red supergiant NML Cyg, plus OSO detections towards the yellow hypergiant IRC +10420.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3",
+    "quote": "We detected 15 emission lines from 10 molecular species and isotopologues towards NML Cyg with the OSO 20m radio telescope (Table 2)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [
+   "NML Cyg",
+   "IRC +10420"
+  ],
+  "paper_notes": "The paper reports an OSO 20m 68–116 GHz survey of NML Cyg and IRC +10420. For NML Cyg it adds archival JCMT and HIFI lines, fits 49 lines from 15 species with three components and models 12CO in 3D with SHAPE/shapemol. Records hold the NML Cyg species with their isotopic ratios and CO model results, and the IRC +10420 detections and tentative detections from Table A2 and Fig. A2. The unnamed non-detections in Fig. A3 were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg",
+     "IRC +10420"
+    ],
+    "facility": "OSO 20m 3mm and 4mm receivers",
+    "spectral_coverage": "68 � 116GHz",
+    "sensitivity": "rms 5 � 10mK at 4 km s �1 (Tmb)",
+    "beam": "54\" (70 GHz) to 33\" (114 GHz)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "then be combined to generate a final spectrum covering the total frequency range 68 � 116GHz. The final spectra had rms noise levels of 5 � 10mK at a spectral resolution of 4 km s �1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "JCMT (archival, De Beck et al. 2010)",
+    "spectral_coverage": "12CO J=2-1, 3-2, 4-3, 6-5; 13CO J=2-1",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.4",
+     "quote": "Wemodelled the emission fromthe 12 CO𝐽 � 1�0� 2�1� 3�2� 4� 3, and 6 � 5 transitions, and compared the results to the observations from OSO, JCMT and HIFI."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 11
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "Herschel HIFI (archival, Teyssier et al. 2012)",
+    "spectral_coverage": "lines in Table 2 (e.g. 12CO J=6-5, 10-9, 16-15; H2O, SO, NH3, H2S, OH lines)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.4",
+     "quote": "Higher excitation transitions that were available from the HIFI observations (𝐽 � 10 � 9 and 16 � 15) were not included"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 11
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3",
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "spherical wind plus blue-shifted, red-shifted and central directed outflows",
+    "facility": "OSO 20m, JCMT, Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "3.7",
+      "error": "8.1 (symbols garbled in source)",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We found 12 CO/ 13 CO� 3�7�8�1 andH 12 CN/H 13 CN� 9�3�1�5."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "assumed in SHAPE/shapemol model (lower limit enforced by opacity tables)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.4",
+       "quote": "led to a lower limit enforced on the 12 CO abundance at 𝑋 � 3 � 10 �4"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e-5 - 6e-5",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun yr-1 (spherical wind mass-loss rate)",
+      "method": "SHAPE/shapemol 3D radiative transfer, Models A and B",
+      "components": "Models A and B",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 3.4",
+       "quote": "Model A used a final spherical wind mass-loss rate of 3 � 10 �5 𝑀�yr �1 , and Model B used a higher final spherical wind mass-loss rate of 6 � 10 �5 𝑀�yr �1 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "3.7",
+       "tokens": [
+        "3.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-5 - 6e-5",
+       "tokens": [
+        "3",
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "spherical wind plus blue- and red-shifted components",
+    "facility": "OSO 20m, JCMT, Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=2-1",
+     "J=16-15",
+     "v=1 J=2-1",
+     "v=1 J=13-12",
+     "v=1 J=15-14"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "10.9",
+      "error": "0.9",
+      "limit": "none",
+      "unit": "28SiO/29SiO",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We found 28 SiO/ 29 SiO�10�9�0�9, 28 SiO/ 30 SiO�9�5�0�7, and 29 SiO/ 30 SiO�0�9 � 0�4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1.2",
+     "quote": "In the combined OSO and HIFI datasets, we investigated five 28 SiO emission lines"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "10.9",
+       "tokens": [
+        "10.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=13-12",
+     "J=26-25"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "0.9",
+      "error": "0.4",
+      "limit": "none",
+      "unit": "29SiO/30SiO",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We found 28 SiO/ 29 SiO�10�9�0�9, 28 SiO/ 30 SiO�9�5�0�7, and 29 SiO/ 30 SiO�0�9 � 0�4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1.2",
+     "quote": "Clear fits to three components were found across all lines from 29 SiO and 30 SiO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "0.9",
+       "tokens": [
+        "0.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=26-25"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1.2",
+     "quote": "Clear fits to three components were found across all lines from 29 SiO and 30 SiO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H12CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=13-12"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "9.3",
+      "error": "1.5",
+      "limit": "none",
+      "unit": "H12CN/H13CN",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We found 12 CO/ 13 CO� 3�7�8�1 andH 12 CN/H 13 CN� 9�3�1�5."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "9.3",
+       "tokens": [
+        "9.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1.3",
+     "quote": "The emission from H 13 CN 𝐽 � 1 � 0 in the OSO observations (Fig. B11) could be fit with strong blue- and red-shifted components."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "o-H2O 1_10-1_01 v=0",
+     "o-H2O 3_12-2_21 v=0",
+     "o-H2O 3_21-3_12 v=0",
+     "p-H2O 1_11-0_00 v=0",
+     "p-H2O 4_22-4_13 v=0",
+     "p-H2O 6_33-6_24 v=0",
+     "o-H2O 1_10-1_01 v2=1",
+     "p-H2O 1_11-0_00 v2=1"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "8.7",
+      "error": "0.5",
+      "limit": "none",
+      "unit": "H2 16O/H2 18O",
+      "method": "frequency-corrected line intensity ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "We derived H 16 2 O/H 18 2 O�8�7 � 0�5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.4",
+     "quote": "For the thermal emission lines of H 16 2 O, 𝑣m�b was found to range from �13 to �7kms �1 and 𝑣m�r was found to range from 5 to 23kms �1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "8.7",
+       "tokens": [
+        "8.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "p-H2 18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1_11-0_00 v2=1"
+    ],
+    "region": "dominated by central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.4",
+     "quote": "The emission from p-H 18 2 O 𝐽𝐾a�𝐾c � 11�1 � 00�0 �𝑣2 � 1� was found to be dominated by the central component"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N_J=2_2-1_1",
+     "2_3-1_2",
+     "3_2-2_1",
+     "13_14-12_13",
+     "12_12-11_11",
+     "13_13-12_12",
+     "15_16-14_15"
+    ],
+    "region": "central, blue- and red-shifted components",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.5",
+     "quote": "We reproduced all SO emission lines well with three components."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "8_1,7-8_0,8",
+     "16_2,14-15_3,13",
+     "10_1,9-10_0,10"
+    ],
+    "region": "strong blue-shifted components",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.5",
+     "quote": "All three detected transitions of SO2 contain strong blue-shifted components"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5"
+    ],
+    "region": "strong central component",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.6",
+     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1_0-0_0"
+    ],
+    "region": "strong central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.6",
+     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3_1,2-2_2,1"
+    ],
+    "region": "strong central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.6",
+     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 N_J=2_3/2-1_1/2"
+    ],
+    "region": "strong central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.1.6",
+     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "C18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "analysing emission from e.g. C 18 O and Si 18 O, which were not detected in the OSO and HIFI spectra"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "Si18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m, Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "analysing emission from e.g. C 18 O and Si 18 O, which were not detected in the OSO and HIFI spectra"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 30 SiO    | 𝐽 � 2 � 1            |          6.1 |            84746.166 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 29 SiO    | 𝐽 � 2 � 1            |          6.2 |            85759.194 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 28 SiO    | 𝐽 � 2 � 1            |          6.3 |            86846.985 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| H 13 CN   | 𝐽 � 1 � 0            |          4.1 |            86339.921 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "H12CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| H 12 CN   | 𝐽 � 1 � 0            |          4.3 |            88631.602 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| HNC       | 𝐽 � 1 � 0            |          4.4 |            90663.568 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| CS        | 𝐽 � 2 � 1            |          7.1 |            97980.953 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N_J=2_3-1_2",
+     "N_J=3_2-2_1"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| SO        | 𝑁𝐽 � 23 � 12         |          9.2 |            99299.870 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3_1,3-2_0,2"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| SO2       | 𝐽𝐾a�𝐾c � 31�3 � 20�2 |          7.7 |           104029.418 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 13 CO     | 𝐽 � 1 � 0            |          5.3 |           110201.354 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "| 12 CO     | 𝐽 � 1 � 0            |          5.5 |           115271.202 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "N2H+",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Fig. A2 caption",
+     "quote": "Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Fig. A2 caption",
+     "quote": "Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "PN",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "OSO 20m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Fig. A2 caption",
+     "quote": "Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009; Zhang et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "6e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.78,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009; Zhang et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "initial_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009; Zhang et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "4-5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00045,
+    "origin": "adopted",
+    "cited": "Gordon et al. 2018",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "3e-5 - 6e-5",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 4.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "spherical wind in 12CO SHAPE Models A and B, with assumed CO abundance 3e-4",
+    "audit": {
+     "tokens": [
+      "3",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "2.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR from the central peak of the 658 GHz o-H2O v2=1 line",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "33",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 33,
+    "origin": "adopted",
+    "cited": "De Beck et al. 2010",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "33"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "30.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal velocity assumed in SHAPE models",
+    "audit": {
+     "tokens": [
+      "30.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "YHG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "yellow hypergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993; Tiffany et al. 2010",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993; Tiffany et al. 2010",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "initial_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993; Tiffany et al. 2010",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "0.3-1e-3",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00065,
+    "origin": "adopted",
+    "cited": "Knapp & Morris 1985; Oudmaijer et al. 1996; Castro-Carrizo et al. 2007; Dinh et al. 2009",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "0.3",
+      "10-3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal outflow velocity assumed for the multi-component Gaussian fits and outflow geometry",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "9e16",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of all components in the SHAPE 12CO models (Table 4); spherical inner radius 0.4e16 cm",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "1.5e-4 - 3.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.000225,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mass-loss rates of the blue, red and central directed conical outflows in SHAPE Models A and B (Table 4)",
+    "audit": {
+     "tokens": [
+      "1.5",
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2022,
+ "audit_summary": {
+  "exact": 31
+ }
+}

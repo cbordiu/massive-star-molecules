@@ -45,6 +45,7 @@
    "AH Sco"
   ],
   "found_in": [
+   "2022A&A...660A..94G",
    "2023A&A...674A.125B",
    "2024A&A...681A..50W",
    "2024A&A...683A..19G"
@@ -232,6 +233,45 @@
    "PPM 357970"
   ],
   "ascii": "CK Car"
+ },
+ {
+  "id": "eta-car",
+  "status": "queued",
+  "names_seen": [
+   "η Car"
+  ],
+  "found_in": [
+   "2022ApJ...939L..30B"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "* eta Car",
+  "resolved_by": "η Car",
+  "name": "eta Car",
+  "otype": "s*b",
+  "type": "Blue supergiant",
+  "ra": "10 45 03.54",
+  "dec": "-59 41 03.9",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20eta%20Car",
+  "aliases": [
+   "eta Car",
+   "eta Car A",
+   "eta Car B",
+   "0FGL J1045.6-5937",
+   "1A 1044-59",
+   "1AGL J1043-5936",
+   "1AGL J1044-5937",
+   "1AGLR J1044-5944",
+   "1E 104306-5925.2",
+   "1ES 1043-59.4",
+   "1FGL J1045.2-5942",
+   "1FHL J1045.0-5943",
+   "1H 1045-597",
+   "1eRASS J104503.4-594103",
+   "2E 2318"
+  ],
+  "ascii": "eta Car"
  },
  {
   "id": "f01",
@@ -597,6 +637,45 @@
   "ascii": "HD 179821"
  },
  {
+  "id": "hd-269953",
+  "status": "queued",
+  "names_seen": [
+   "HD 269953"
+  ],
+  "found_in": [
+   "2022BAAA...63...65K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD 269953",
+  "resolved_by": "HD 269953",
+  "name": "HD 269953",
+  "otype": "s*y",
+  "type": "Yellow hypergiant",
+  "ra": "05 40 12.16",
+  "dec": "-69 40 04.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20269953",
+  "aliases": [
+   "2MASS J05401217-6940049",
+   "2MASSI J0540121-694005",
+   "AP J05401217-6940049",
+   "ARDB 345",
+   "CD-69 328",
+   "CPD-69 481",
+   "GCRV 24497",
+   "GEN# +1.00269953",
+   "GSC 09167-00459",
+   "GV 423",
+   "Gaia DR1 4657639110477898752",
+   "Gaia DR2 4657639114815408896",
+   "Gaia DR3 4657639114815408896",
+   "HD 269953",
+   "JP11 3768"
+  ],
+  "ascii": "HD 269953"
+ },
+ {
   "id": "hd-38489",
   "status": "queued",
   "names_seen": [
@@ -712,12 +791,52 @@
   "ascii": "IRAS 18576+0341"
  },
  {
+  "id": "irc-+10420",
+  "status": "queued",
+  "names_seen": [
+   "IRC +10420"
+  ],
+  "found_in": [
+   "2022MNRAS.510..383A"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "IRC +10420",
+  "resolved_by": "IRC +10420",
+  "name": "IRC +10420",
+  "otype": "pA*",
+  "type": "Evolved massive star",
+  "ra": "19 26 48.09",
+  "dec": "+11 21 16.7",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRC%20%2B10420",
+  "aliases": [
+   "2MASS J19264809+1121167",
+   "AAVSO 1922+11",
+   "AKARI-FIS-V1 J1926482+112130",
+   "DO 5752",
+   "GSC 01063-02082",
+   "Gaia DR2 4315620595459907456",
+   "Gaia DR3 4315620595459907456",
+   "IRAS 19244+1115",
+   "IRC +10420",
+   "JCMTSE J192648.3+112114",
+   "JCMTSF J192648.3+112114",
+   "MSX5C G047.0645-02.5405",
+   "RAFGL 2390",
+   "SV* SON 8102",
+   "TIC 375106780"
+  ],
+  "ascii": "IRC +10420"
+ },
+ {
   "id": "kw-sgr",
   "status": "queued",
   "names_seen": [
    "KW Sgr"
   ],
   "found_in": [
+   "2022A&A...660A..94G",
    "2023A&A...674A.125B",
    "2024A&A...681A..50W",
    "2024A&A...683A..19G"
@@ -866,6 +985,8 @@
    "NML Cyg"
   ],
   "found_in": [
+   "2022AJ....164..230S",
+   "2022MNRAS.510..383A",
    "2025A&A...698A.179D"
   ],
   "summary": "",
@@ -1134,6 +1255,7 @@
    "VX Sgr"
   ],
   "found_in": [
+   "2022A&A...660A..94G",
    "2023A&A...674A.125B",
    "2024A&A...681A..17D",
    "2024A&A...681A..50W"
@@ -1176,6 +1298,7 @@
    "VYCMa"
   ],
   "found_in": [
+   "2022AJ....164..219D",
    "2023A&A...669A..56Q",
    "2023ApJ...954L...1S",
    "2024AJ....167...94H",

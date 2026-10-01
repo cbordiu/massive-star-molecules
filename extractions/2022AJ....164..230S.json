@@ -1,0 +1,3248 @@
+{
+ "bibcode": "2022AJ....164..230S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6d727a81bc32dedf8ffa0a18ecc6482fc5bf0ac7744b4b4ff467d5e458f9f428",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 85217,
+    "sha256": "d45c5c01c18dd35c21eb67f2213b588b66adcd25afb180c46c589e5c7c054116"
+   }
+  },
+  "source_sha256": "d45c5c01c18dd35c21eb67f2213b588b66adcd25afb180c46c589e5c7c054116",
+  "started": "2026-10-01T13:01:44+00:00",
+  "finished": "2026-10-01T13:05:39+00:00",
+  "conversation_id": "203b805c-5fbd-4753-93da-ca2f9595969d",
+  "usage": {
+   "input_tokens": 43264,
+   "output_tokens": 15432,
+   "thinking_tokens": 3836,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 38475,
+   "total_tokens": 58696,
+   "cost_usd": 0.6174054
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T13:03:53+00:00",
+    "seconds": 129.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "203b805c-5fbd-4753-93da-ca2f9595969d",
+    "usage": {
+     "input_tokens": 43264,
+     "output_tokens": 15432,
+     "thinking_tokens": 3836,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 38475,
+     "total_tokens": 58696,
+     "cost_usd": 0.6174054
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "ef0a6f095917970180ab989d3112eb871b9c72c0400ffb3f28edc6d3fc70a387",
+   "notes": "Added the adopted ESCAPADE gas temperature (Tgas ~270 K, from a garbled Table 3 cell; 'Tgas' recorded as kinetic temperature) to the modelled species, and the H2O v2=1 and 29SiO v=2 maser lines (much weaker or not detected) as transitions on the existing records; no stellar parameters were missing.",
+   "added": [
+    "quantity NML Cyg CO kinetic_temperature=270",
+    "quantity NML Cyg SiO kinetic_temperature=270",
+    "quantity NML Cyg SiS kinetic_temperature=270",
+    "quantity NML Cyg SO kinetic_temperature=270",
+    "quantity NML Cyg SO2 kinetic_temperature=270",
+    "quantity NML Cyg CS kinetic_temperature=270",
+    "quantity NML Cyg CN kinetic_temperature=270",
+    "quantity NML Cyg NS kinetic_temperature=270",
+    "quantity NML Cyg NaCl kinetic_temperature=270",
+    "quantity NML Cyg PN kinetic_temperature=270",
+    "quantity NML Cyg PO kinetic_temperature=270",
+    "quantity NML Cyg AlO kinetic_temperature=270",
+    "quantity NML Cyg H2S kinetic_temperature=270",
+    "quantity NML Cyg HCN kinetic_temperature=270",
+    "quantity NML Cyg HNC kinetic_temperature=270",
+    "quantity NML Cyg HCO+ kinetic_temperature=270",
+    "transition NML Cyg H2O v2=1 (maser line; much weaker or not detected)",
+    "transition NML Cyg 29SiO v=2 (maser line; much weaker or not detected)"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T13:05:39+00:00",
+     "seconds": 106.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6718fbd5-9518-44ce-be7b-4735366e7aa8",
+     "usage": {
+      "input_tokens": 90753,
+      "output_tokens": 12010,
+      "thinking_tokens": 1275,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 87444,
+      "total_tokens": 102763,
+      "cost_usd": 0.9404214
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2022AJ....164..230S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents a new 1 mm line survey of the circumstellar envelope of the red supergiant/hypergiant NML Cyg and reports detections of many molecules.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In the survey, 104 emission lines were observed, arising from 17 different molecules and 4 unidentified features."
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "This is the ARO SMT 1 mm (214.5–285.5 GHz) line survey of NML Cyg. It detects 17 molecules plus their isotopologues and reports no detection of NO. ESCAPADE non-LTE modelling gives abundances for the spherical wind and isotope ratios; one record was extracted per species or isotopologue, with the red and blue outflows described under region.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO 10m SMT 1 mm (ALMA Band 6 SBS receiver)",
+    "spectral_coverage": "214.5-285.5 GHz",
+    "sensitivity": "1σ rms of ∼3 mK (TA*) at 2 MHz resolution",
+    "beam": "θb = 35″ -26″",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Each frequency setting was observed until at least a 1σ rms of ∼3 mK was achieved (2 MHz resolution)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2→1"
+    ],
+    "region": "spherical outflow plus red and blue collimated outflows",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE escape probability model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "From the ESCAPADE modeling, CO was found to have the highest abundance, relative to H2, in the survey, with f ∼3.5×10 -4 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2→1"
+    ],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5→4",
+     "J=6→5",
+     "v=1 J=5→4",
+     "v=1 J=6→5",
+     "v=2 J=6→5"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "8e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The silicon-containing molecules SiO and SiS are also prevalent, with f ∼ 8×10 -7 and 4.5×10 -7 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "250",
+      "error": "",
+      "limit": "lower",
+      "unit": "16O/18O",
+      "method": "from SiO and Si18O ESCAPADE abundances",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "From SiO, the survey suggests 16 O/ 18 O > 250, while"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6→5"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6→5"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "Si18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6→5",
+     "J=7→6"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 242,095.0             | Si 18 O    | J = 6 → 5                     | Spherical      | 0.004 ± 0.001             | 33.2 ± 5.0           | -0.3 ± 5.0        |"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=12→11",
+     "J=13→12",
+     "J=14→13",
+     "J=15→14",
+     "v=1 J=12→11",
+     "v=1 J=15→14"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The silicon-containing molecules SiO and SiS are also prevalent, with f ∼ 8×10 -7 and 4.5×10 -7 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "33",
+      "error": "±10",
+      "limit": "none",
+      "unit": "28Si/29Si",
+      "method": "from SiS isotopologue ESCAPADE abundances, spherical wind",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "yielding 28 Si/ 29 Si =33±10, 28 Si/ 30 Si =33±10, and 29 Si/ 30 Si =1.5±1.0 for the spherical wind"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13→12",
+     "J=14→13",
+     "J=15→14",
+     "J=16→15"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "1.5",
+      "error": "±1.0",
+      "limit": "none",
+      "unit": "29Si/30Si",
+      "method": "from SiS isotopologue ESCAPADE abundances",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "yielding 28 Si/ 29 Si =33±10, 28 Si/ 30 Si =33±10, and 29 Si/ 30 Si =1.5±1.0 for the spherical wind"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "30SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=14→13",
+     "J=16→15"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "33",
+      "error": "±10",
+      "limit": "none",
+      "unit": "28Si/30Si (relative to 30SiS)",
+      "method": "from SiS isotopologue ESCAPADE abundances",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "yielding 28 Si/ 29 Si =33±10, 28 Si/ 30 Si =33±10, and 29 Si/ 30 Si =1.5±1.0 for the spherical wind"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| 245,088.4                    | 30 SiS                  | J = 14 → 13                     | Spherical                     | 0.003 ± 0.002                             | 24.9 ± 5.0                       | -3.0 ± 5.0                       |"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "Si34S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13→12",
+     "J=15→14",
+     "J=16→15"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "50",
+      "error": "±25",
+      "limit": "none",
+      "unit": "32S/34S",
+      "method": "from SiS isotopologue ESCAPADE abundances",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "For NML Cyg, the survey suggests 32 S/ 34 S=50±25, as derived from SiS"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 229,500.8             | Si 34 S    | J = 13 → 12                   | Spherical      | 0.002 ± 0.001             | 25.2 ± 5.2           | -1.3 ± 5.2        |"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "NJ=55→44",
+     "NJ=56→45",
+     "NJ=65→54",
+     "NJ=66→55",
+     "NJ=67→56"
+    ],
+    "region": "spherical outflow plus red and blue collimated outflows",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Sulfur is principally contained in oxides ( f (SO) ∼3.5×10 -7 ; f (SO2) ∼ 6.5×10 -7 ) and hydrides ( f (H2S) ∼4.5×10 -6 )."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "34SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "NJ=56→45",
+     "NJ=76→65"
+    ],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "163,13→162,14",
+     "222,20→221,21",
+     "111,11→100,10",
+     "132,12→131,13",
+     "143,13→142,13",
+     "42,2→31,3",
+     "123,9→122,10",
+     "181,17→180,18",
+     "52,4→41,3",
+     "54,2→63,3",
+     "140,14→131,13",
+     "103,7→102,8",
+     "152,14→151,15",
+     "131,13→120,12",
+     "83,5→82,6",
+     "63,3→62,4",
+     "43,1→42,2",
+     "33,1→32,2",
+     "53,3→52,4",
+     "73,5→72,6",
+     "93,7→92,8",
+     "113,9→112,10",
+     "133,11→132,12",
+     "72,6→61,5",
+     "153,13→152,14",
+     "151,15→140,14",
+     "201,19→200,20",
+     "160,14→151,15"
+    ],
+    "region": "spherical outflow plus red and blue collimated outflows",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Sulfur is principally contained in oxides ( f (SO) ∼3.5×10 -7 ; f (SO2) ∼ 6.5×10 -7 ) and hydrides ( f (H2S) ∼4.5×10 -6 )."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "34SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "111,11→100,10",
+     "160,16→151,15"
+    ],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "143,12→133,11"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5→4"
+    ],
+    "region": "spherical outflow plus red and blue collimated outflows",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The abundances of the C-bearing species CS ( f ∼3.0×10 -8 ) and HNC ( f ∼ 2.0×10 -8 ) are about 1 order of magnitude lower."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N,J=2,3/2→1,1/2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "CN and HCN also contain significant amounts of carbon, with f ∼2.0×10 -7 and 3.6×10 -7 , respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=11/2→9/2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "NS is a minor sulfur-bearing constituent with f ∼ 2 × 10 -9 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1",
+     "quote": "It is also noteworthy that a major transition of NO exists in the 1 mm band, but is not observed, while lines of NS have been detected."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=17→16",
+     "J=18→17",
+     "J=19→18",
+     "J=20→19",
+     "J=21→20",
+     "v=1 J=19→18",
+     "v=1 J=22→21"
+    ],
+    "region": "inner envelope, router < 50 R* (narrow lines)",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The metal-bearing molecules AlO and NaCl have abundances of 6×10 -9 and 4.5×10 -9 (also see Table 4)."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3.85",
+      "error": "±0.30",
+      "limit": "none",
+      "unit": "35Cl/37Cl",
+      "method": "from NaCl and Na37Cl",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "From NaCl, the chlorine isotope ratio was determined to be 35 Cl/ 37 Cl =3.85±0.30."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=17→16",
+     "J=18→17",
+     "J=19→18",
+     "J=20→19",
+     "J=21→20",
+     "J=22→21"
+    ],
+    "region": "inner envelope",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5→4",
+     "J=6→5"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Phosphorus is well represented by PO, which has the highest abundance of the more refractory species ( f ∼10 -8 ), and also by PN ( f ∼ 3.0 × 10 -9 )."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=11/2→9/2, e; Ω=1/2",
+     "J=11/2→9/2, f; Ω=1/2",
+     "J=13/2→11/2, e; Ω=1/2",
+     "J=13/2→11/2, f; Ω=1/2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Phosphorus is well represented by PO, which has the highest abundance of the more refractory species ( f ∼10 -8 ), and also by PN ( f ∼ 3.0 × 10 -9 )."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=7→6"
+    ],
+    "region": "inner envelope, router < 50 R* (narrow lines)",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The metal-bearing molecules AlO and NaCl have abundances of 6×10 -9 and 4.5×10 -9 (also see Table 4)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v2=2 JKa,Kc=65,2→74,3"
+    ],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table 2",
+     "quote": "| 268,149.2           | H2O v2 = 2    | JKa,Kc = 65,2 → 74,3                 | Combined                | ∼0.002                                  | ∼34                   | ∼-1                               |"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc=22,0→21,1"
+    ],
+    "region": "spherical outflow, router ∼300 R*",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Sulfur is principally contained in oxides ( f (SO) ∼3.5×10 -7 ; f (SO2) ∼ 6.5×10 -7 ) and hydrides ( f (H2S) ∼4.5×10 -6 )."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2",
+     "v2=1 J=3→2"
+    ],
+    "region": "spherical outflow, router ∼320 R*",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.6e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "CN and HCN also contain significant amounts of carbon, with f ∼2.0×10 -7 and 3.6×10 -7 , respectively."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "18",
+      "error": "",
+      "limit": "lower",
+      "unit": "[HCN]/[HNC] (relative to HNC)",
+      "method": "ESCAPADE abundances",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The [HCN]/[HNC] ratio is >18."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "33",
+      "error": "±15",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "from HCN and H13CN ESCAPADE abundances, spherical outflow",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "From HCN, the survey data indicate 12 C/ 13 C=33±15 in the spherical outflow."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The abundances of the C-bearing species CS ( f ∼3.0×10 -8 ) and HNC ( f ∼ 2.0×10 -8 ) are about 1 order of magnitude lower."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2"
+    ],
+    "region": "red and blue collimated outflows (blended with SO2)",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Note that the one identified HCO + transition in the survey (J=3→2), is blended with SO2; confirming lines were observed by Pulliam et al. (2011)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Singh et al. 2021",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Netzer & Knapp 1987; Etoka & Diamond 2004",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.4e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 1997",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -1,
+    "origin": "adopted",
+    "cited": "Kemper et al. 2003; Etoka & Diamond 2004",
+    "note": "the NaCl lines confirm this value"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "16 ± 3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal expansion velocity"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Zubko et al. 2004",
+    "note": "T* assumed for the dust model"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2022AJ....164..230S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents a new 1 mm line survey of the circumstellar envelope of the red supergiant/hypergiant NML Cyg and reports detections of many molecules.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In the survey, 104 emission lines were observed, arising from 17 different molecules and 4 unidentified features.\"}},\"targets\":[\"NML Cyg\"],\"paper_notes\":\"This is the ARO SMT 1 mm (214.5–285.5 GHz) line survey of NML Cyg. It detects 17 molecules plus their isotopologues and reports no detection of NO. ESCAPADE non-LTE modelling gives abundances for the spherical wind and isotope ratios; one record was extracted per species or isotopologue, with the red and blue outflows described under region.\",\"observations\":[{\"targets\":[\"NML Cyg\"],\"facility\":\"ARO 10m SMT 1 mm (ALMA Band 6 SBS receiver)\",\"spectral_coverage\":\"214.5-285.5 GHz\",\"sensitivity\":\"1σ rms of ∼3 mK (TA*) at 2 MHz resolution\",\"beam\":\"θb = 35″ -26″\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Each frequency setting was observed until at least a 1σ rms of ∼3 mK was achieved (2 MHz resolution).\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2→1\"],\"region\":\"spherical outflow plus red and blue collimated outflows\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.5e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE escape probability model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"From the ESCAPADE modeling, CO was found to have the highest abundance, relative to H2, in the survey, with f ∼3.5×10 -4 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2→1\"],\"region\":\"\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl.\"}},{\"target\":\"NML Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5→4\",\"J=6→5\",\"v=1 J=5→4\",\"v=1 J=6→5\",\"v=2 J=6→5\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"8e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"The silicon-containing molecules SiO and SiS are also prevalent, with f ∼ 8×10 -7 and 4.5×10 -7 .\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"250\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"16O/18O\",\"method\":\"from SiO and Si18O ESCAPADE abundances\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4.3\",\"quote\":\"From SiO, the survey suggests 16 O/ 18 O > 250, while\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6→5\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl.\"}},{\"target\":\"NML Cyg\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6→5\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl.\"}},{\"target\":\"NML Cyg\",\"species\":\"Si18O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6→5\",\"J=7→6\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 242,095.0             | Si 18 O    | J = 6 → 5                     | Spherical      | 0.004 ± 0.001             | 33.2 ± 5.0           | -0.3 ± 5.0        |\"}},{\"target\":\"NML Cyg\",\"species\":\"SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=12→11\",\"J=13→12\",\"J=14→13\",\"J=15→14\",\"v=1 J=12→11\",\"v=1 J=15→14\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4.5e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"The silicon-containing molecules SiO and SiS are also prevalent, with f ∼ 8×10 -7 and 4.5×10 -7 .\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"33\",\"error\":\"±10\",\"limit\":\"none\",\"unit\":\"28Si/29Si\",\"method\":\"from SiS isotopologue ESCAPADE abundances, spherical wind\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4.3\",\"quote\":\"yielding 28 Si/ 29 Si =33±10, 28 Si/ 30 Si =33±10, and 29 Si/ 30 Si =1.5±1.0 for the spherical wind\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"29SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=13→12\",\"J=14→13\",\"J=15→14\",\"J=16→15\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"1.5\",\"error\":\"±1.0\",\"limit\":\"none\",\"unit\":\"29Si/30Si\",\"method\":\"from SiS isotopologue ESCAPADE abundances\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4.3\",\"quote\":\"yielding 28 Si/ 29 Si =33±10, 28 Si/ 30 Si =33±10, and 29 Si/ 30 Si =1.5±1.0 for the spherical wind\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl.\"}},{\"target\":\"NML Cyg\",\"species\":\"30SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=14→13\",\"J=16→15\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"33\",\"error\":\"±10\",\"limit\":\"none\",\"unit\":\"28Si/30Si (relative to 30SiS)\",\"method\":\"from SiS isotopologue ESCAPADE abundances\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4.3\",\"quote\":\"yielding 28 Si/ 29 Si =33±10, 28 Si/ 30 Si =33±10, and 29 Si/ 30 Si =1.5±1.0 for the spherical wind\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"| 245,088.4                    | 30 SiS                  | J = 14 → 13                     | Spherical                     | 0.003 ± 0.002                             | 24.9 ± 5.0                       | -3.0 ± 5.0                       |\"}},{\"target\":\"NML Cyg\",\"species\":\"Si34S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=13→12\",\"J=15→14\",\"J=16→15\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"50\",\"error\":\"±25\",\"limit\":\"none\",\"unit\":\"32S/34S\",\"method\":\"from SiS isotopologue ESCAPADE abundances\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4.3\",\"quote\":\"For NML Cyg, the survey suggests 32 S/ 34 S=50±25, as derived from SiS\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 229,500.8             | Si 34 S    | J = 13 → 12                   | Spherical      | 0.002 ± 0.001             | 25.2 ± 5.2           | -1.3 ± 5.2        |\"}},{\"target\":\"NML Cyg\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"NJ=55→44\",\"NJ=56→45\",\"NJ=65→54\",\"NJ=66→55\",\"NJ=67→56\"],\"region\":\"spherical outflow plus red and blue collimated outflows\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.5e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"Sulfur is principally contained in oxides ( f (SO) ∼3.5×10 -7 ; f (SO2) ∼ 6.5×10 -7 ) and hydrides ( f (H2S) ∼4.5×10 -6 ).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"34SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"NJ=56→45\",\"NJ=76→65\"],\"region\":\"\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl.\"}},{\"target\":\"NML Cyg\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"163,13→162,14\",\"222,20→221,21\",\"111,11→100,10\",\"132,12→131,13\",\"143,13→142,13\",\"42,2→31,3\",\"123,9→122,10\",\"181,17→180,18\",\"52,4→41,3\",\"54,2→63,3\",\"140,14→131,13\",\"103,7→102,8\",\"152,14→151,15\",\"131,13→120,12\",\"83,5→82,6\",\"63,3→62,4\",\"43,1→42,2\",\"33,1→32,2\",\"53,3→52,4\",\"73,5→72,6\",\"93,7→92,8\",\"113,9→112,10\",\"133,11→132,12\",\"72,6→61,5\",\"153,13→152,14\",\"151,15→140,14\",\"201,19→200,20\",\"160,14→151,15\"],\"region\":\"spherical outflow plus red and blue collimated outflows\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6.5e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"Sulfur is principally contained in oxides ( f (SO) ∼3.5×10 -7 ; f (SO2) ∼ 6.5×10 -7 ) and hydrides ( f (H2S) ∼4.5×10 -6 ).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"34SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"111,11→100,10\",\"160,16→151,15\"],\"region\":\"\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl.\"}},{\"target\":\"NML Cyg\",\"species\":\"SO18O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"143,12→133,11\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl.\"}},{\"target\":\"NML Cyg\",\"species\":\"CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5→4\"],\"region\":\"spherical outflow plus red and blue collimated outflows\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.0e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"The abundances of the C-bearing species CS ( f ∼3.0×10 -8 ) and HNC ( f ∼ 2.0×10 -8 ) are about 1 order of magnitude lower.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N,J=2,3/2→1,1/2\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.0e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"CN and HCN also contain significant amounts of carbon, with f ∼2.0×10 -7 and 3.6×10 -7 , respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"NS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=11/2→9/2\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"NS is a minor sulfur-bearing constituent with f ∼ 2 × 10 -9 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"NO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"It is also noteworthy that a major transition of NO exists in the 1 mm band, but is not observed, while lines of NS have been detected.\"}},{\"target\":\"NML Cyg\",\"species\":\"NaCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=17→16\",\"J=18→17\",\"J=19→18\",\"J=20→19\",\"J=21→20\",\"v=1 J=19→18\",\"v=1 J=22→21\"],\"region\":\"inner envelope, router < 50 R* (narrow lines)\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4.5e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"The metal-bearing molecules AlO and NaCl have abundances of 6×10 -9 and 4.5×10 -9 (also see Table 4).\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"3.85\",\"error\":\"±0.30\",\"limit\":\"none\",\"unit\":\"35Cl/37Cl\",\"method\":\"from NaCl and Na37Cl\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"From NaCl, the chlorine isotope ratio was determined to be 35 Cl/ 37 Cl =3.85±0.30.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"Na37Cl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=17→16\",\"J=18→17\",\"J=19→18\",\"J=20→19\",\"J=21→20\",\"J=22→21\"],\"region\":\"inner envelope\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl.\"}},{\"target\":\"NML Cyg\",\"species\":\"PN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5→4\",\"J=6→5\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.0e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"Phosphorus is well represented by PO, which has the highest abundance of the more refractory species ( f ∼10 -8 ), and also by PN ( f ∼ 3.0 × 10 -9 ).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"PO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=11/2→9/2, e; Ω=1/2\",\"J=11/2→9/2, f; Ω=1/2\",\"J=13/2→11/2, e; Ω=1/2\",\"J=13/2→11/2, f; Ω=1/2\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"Phosphorus is well represented by PO, which has the highest abundance of the more refractory species ( f ∼10 -8 ), and also by PN ( f ∼ 3.0 × 10 -9 ).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"AlO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=7→6\"],\"region\":\"inner envelope, router < 50 R* (narrow lines)\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"The metal-bearing molecules AlO and NaCl have abundances of 6×10 -9 and 4.5×10 -9 (also see Table 4).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v2=2 JKa,Kc=65,2→74,3\"],\"region\":\"\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table 2\",\"quote\":\"| 268,149.2           | H2O v2 = 2    | JKa,Kc = 65,2 → 74,3                 | Combined                | ∼0.002                                  | ∼34                   | ∼-1                               |\"}},{\"target\":\"NML Cyg\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JKa,Kc=22,0→21,1\"],\"region\":\"spherical outflow, router ∼300 R*\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4.5e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"Sulfur is principally contained in oxides ( f (SO) ∼3.5×10 -7 ; f (SO2) ∼ 6.5×10 -7 ) and hydrides ( f (H2S) ∼4.5×10 -6 ).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3→2\",\"v2=1 J=3→2\"],\"region\":\"spherical outflow, router ∼320 R*\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.6e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"CN and HCN also contain significant amounts of carbon, with f ∼2.0×10 -7 and 3.6×10 -7 , respectively.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"18\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"[HCN]/[HNC] (relative to HNC)\",\"method\":\"ESCAPADE abundances\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"The [HCN]/[HNC] ratio is >18.\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"33\",\"error\":\"±15\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"from HCN and H13CN ESCAPADE abundances, spherical outflow\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4.3\",\"quote\":\"From HCN, the survey data indicate 12 C/ 13 C=33±15 in the spherical outflow.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3→2\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl.\"}},{\"target\":\"NML Cyg\",\"species\":\"HNC\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3→2\"],\"region\":\"spherical outflow\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.0e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model, spherical outflow\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"The abundances of the C-bearing species CS ( f ∼3.0×10 -8 ) and HNC ( f ∼ 2.0×10 -8 ) are about 1 order of magnitude lower.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO.\"}},{\"target\":\"NML Cyg\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3→2\"],\"region\":\"red and blue collimated outflows (blended with SO2)\",\"facility\":\"ARO SMT 1 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Note that the one identified HCO + transition in the survey (J=3→2), is blended with SO2; confirming lines were observed by Pulliam et al. (2011).\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1.6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.6,\"origin\":\"adopted\",\"cited\":\"Singh et al. 2021\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"1e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0001,\"origin\":\"adopted\",\"cited\":\"Netzer & Knapp 1987; Etoka & Diamond 2004\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"radius\",\"value\":\"2.4e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. 1997\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"-1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-1,\"origin\":\"adopted\",\"cited\":\"Kemper et al. 2003; Etoka & Diamond 2004\",\"note\":\"the NaCl lines confirm this value\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"16 ± 3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":16,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal expansion velocity\"},{\"target\":\"NML Cyg\",\"param\":\"teff\",\"value\":\"2500\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"Zubko et al. 2004\",\"note\":\"T* assumed for the dust model\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2022AJ....164..230S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents a new 1 mm line survey of the circumstellar envelope of the red supergiant/hypergiant NML Cyg and reports detections of many molecules.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In the survey, 104 emission lines were observed, arising from 17 different molecules and 4 unidentified features."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "This is the ARO SMT 1 mm (214.5–285.5 GHz) line survey of NML Cyg. It detects 17 molecules plus their isotopologues and reports no detection of NO. ESCAPADE non-LTE modelling gives abundances for the spherical wind and isotope ratios; one record was extracted per species or isotopologue, with the red and blue outflows described under region.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO 10m SMT 1 mm (ALMA Band 6 SBS receiver)",
+    "spectral_coverage": "214.5-285.5 GHz",
+    "sensitivity": "1σ rms of ∼3 mK (TA*) at 2 MHz resolution",
+    "beam": "θb = 35″ -26″",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Each frequency setting was observed until at least a 1σ rms of ∼3 mK was achieved (2 MHz resolution)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2→1"
+    ],
+    "region": "spherical outflow plus red and blue collimated outflows",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE escape probability model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "From the ESCAPADE modeling, CO was found to have the highest abundance, relative to H2, in the survey, with f ∼3.5×10 -4 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.5e-4",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2→1"
+    ],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5→4",
+     "J=6→5",
+     "v=1 J=5→4",
+     "v=1 J=6→5",
+     "v=2 J=6→5"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "8e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The silicon-containing molecules SiO and SiS are also prevalent, with f ∼ 8×10 -7 and 4.5×10 -7 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "250",
+      "error": "",
+      "limit": "lower",
+      "unit": "16O/18O",
+      "method": "from SiO and Si18O ESCAPADE abundances",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "From SiO, the survey suggests 16 O/ 18 O > 250, while"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "8e-7",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "250",
+       "tokens": [
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6→5",
+     "v=2 (maser line; much weaker or not detected)"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6→5"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "Si18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6→5",
+     "J=7→6"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 242,095.0             | Si 18 O    | J = 6 → 5                     | Spherical      | 0.004 ± 0.001             | 33.2 ± 5.0           | -0.3 ± 5.0        |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=12→11",
+     "J=13→12",
+     "J=14→13",
+     "J=15→14",
+     "v=1 J=12→11",
+     "v=1 J=15→14"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The silicon-containing molecules SiO and SiS are also prevalent, with f ∼ 8×10 -7 and 4.5×10 -7 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "33",
+      "error": "±10",
+      "limit": "none",
+      "unit": "28Si/29Si",
+      "method": "from SiS isotopologue ESCAPADE abundances, spherical wind",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "yielding 28 Si/ 29 Si =33±10, 28 Si/ 30 Si =33±10, and 29 Si/ 30 Si =1.5±1.0 for the spherical wind"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "4.5e-7",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "33",
+       "tokens": [
+        "33"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13→12",
+     "J=14→13",
+     "J=15→14",
+     "J=16→15"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "1.5",
+      "error": "±1.0",
+      "limit": "none",
+      "unit": "29Si/30Si",
+      "method": "from SiS isotopologue ESCAPADE abundances",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "yielding 28 Si/ 29 Si =33±10, 28 Si/ 30 Si =33±10, and 29 Si/ 30 Si =1.5±1.0 for the spherical wind"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "1.5",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "30SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=14→13",
+     "J=16→15"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "33",
+      "error": "±10",
+      "limit": "none",
+      "unit": "28Si/30Si (relative to 30SiS)",
+      "method": "from SiS isotopologue ESCAPADE abundances",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "yielding 28 Si/ 29 Si =33±10, 28 Si/ 30 Si =33±10, and 29 Si/ 30 Si =1.5±1.0 for the spherical wind"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "| 245,088.4                    | 30 SiS                  | J = 14 → 13                     | Spherical                     | 0.003 ± 0.002                             | 24.9 ± 5.0                       | -3.0 ± 5.0                       |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "33",
+       "tokens": [
+        "33"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "Si34S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13→12",
+     "J=15→14",
+     "J=16→15"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "50",
+      "error": "±25",
+      "limit": "none",
+      "unit": "32S/34S",
+      "method": "from SiS isotopologue ESCAPADE abundances",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "For NML Cyg, the survey suggests 32 S/ 34 S=50±25, as derived from SiS"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 229,500.8             | Si 34 S    | J = 13 → 12                   | Spherical      | 0.002 ± 0.001             | 25.2 ± 5.2           | -1.3 ± 5.2        |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "NJ=55→44",
+     "NJ=56→45",
+     "NJ=65→54",
+     "NJ=66→55",
+     "NJ=67→56"
+    ],
+    "region": "spherical outflow plus red and blue collimated outflows",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Sulfur is principally contained in oxides ( f (SO) ∼3.5×10 -7 ; f (SO2) ∼ 6.5×10 -7 ) and hydrides ( f (H2S) ∼4.5×10 -6 )."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.5e-7",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "34SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "NJ=56→45",
+     "NJ=76→65"
+    ],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "163,13→162,14",
+     "222,20→221,21",
+     "111,11→100,10",
+     "132,12→131,13",
+     "143,13→142,13",
+     "42,2→31,3",
+     "123,9→122,10",
+     "181,17→180,18",
+     "52,4→41,3",
+     "54,2→63,3",
+     "140,14→131,13",
+     "103,7→102,8",
+     "152,14→151,15",
+     "131,13→120,12",
+     "83,5→82,6",
+     "63,3→62,4",
+     "43,1→42,2",
+     "33,1→32,2",
+     "53,3→52,4",
+     "73,5→72,6",
+     "93,7→92,8",
+     "113,9→112,10",
+     "133,11→132,12",
+     "72,6→61,5",
+     "153,13→152,14",
+     "151,15→140,14",
+     "201,19→200,20",
+     "160,14→151,15"
+    ],
+    "region": "spherical outflow plus red and blue collimated outflows",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Sulfur is principally contained in oxides ( f (SO) ∼3.5×10 -7 ; f (SO2) ∼ 6.5×10 -7 ) and hydrides ( f (H2S) ∼4.5×10 -6 )."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "6.5e-7",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "34SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "111,11→100,10",
+     "160,16→151,15"
+    ],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "143,12→133,11"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5→4"
+    ],
+    "region": "spherical outflow plus red and blue collimated outflows",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The abundances of the C-bearing species CS ( f ∼3.0×10 -8 ) and HNC ( f ∼ 2.0×10 -8 ) are about 1 order of magnitude lower."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.0e-8",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N,J=2,3/2→1,1/2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "CN and HCN also contain significant amounts of carbon, with f ∼2.0×10 -7 and 3.6×10 -7 , respectively."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "2.0e-7",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=11/2→9/2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "NS is a minor sulfur-bearing constituent with f ∼ 2 × 10 -9 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "2e-9",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1",
+     "quote": "It is also noteworthy that a major transition of NO exists in the 1 mm band, but is not observed, while lines of NS have been detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=17→16",
+     "J=18→17",
+     "J=19→18",
+     "J=20→19",
+     "J=21→20",
+     "v=1 J=19→18",
+     "v=1 J=22→21"
+    ],
+    "region": "inner envelope, router < 50 R* (narrow lines)",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The metal-bearing molecules AlO and NaCl have abundances of 6×10 -9 and 4.5×10 -9 (also see Table 4)."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3.85",
+      "error": "±0.30",
+      "limit": "none",
+      "unit": "35Cl/37Cl",
+      "method": "from NaCl and Na37Cl",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "From NaCl, the chlorine isotope ratio was determined to be 35 Cl/ 37 Cl =3.85±0.30."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "4.5e-9",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.85",
+       "tokens": [
+        "3.85"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=17→16",
+     "J=18→17",
+     "J=19→18",
+     "J=20→19",
+     "J=21→20",
+     "J=22→21"
+    ],
+    "region": "inner envelope",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5→4",
+     "J=6→5"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Phosphorus is well represented by PO, which has the highest abundance of the more refractory species ( f ∼10 -8 ), and also by PN ( f ∼ 3.0 × 10 -9 )."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.0e-9",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=11/2→9/2, e; Ω=1/2",
+     "J=11/2→9/2, f; Ω=1/2",
+     "J=13/2→11/2, e; Ω=1/2",
+     "J=13/2→11/2, f; Ω=1/2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Phosphorus is well represented by PO, which has the highest abundance of the more refractory species ( f ∼10 -8 ), and also by PN ( f ∼ 3.0 × 10 -9 )."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "1e-8",
+       "tokens": [
+        "10-8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": false
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=7→6"
+    ],
+    "region": "inner envelope, router < 50 R* (narrow lines)",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The metal-bearing molecules AlO and NaCl have abundances of 6×10 -9 and 4.5×10 -9 (also see Table 4)."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "6e-9",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v2=2 JKa,Kc=65,2→74,3",
+     "v2=1 (maser line; much weaker or not detected)"
+    ],
+    "region": "",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table 2",
+     "quote": "| 268,149.2           | H2O v2 = 2    | JKa,Kc = 65,2 → 74,3                 | Combined                | ∼0.002                                  | ∼34                   | ∼-1                               |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc=22,0→21,1"
+    ],
+    "region": "spherical outflow, router ∼300 R*",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "Sulfur is principally contained in oxides ( f (SO) ∼3.5×10 -7 ; f (SO2) ∼ 6.5×10 -7 ) and hydrides ( f (H2S) ∼4.5×10 -6 )."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "4.5e-6",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2",
+     "v2=1 J=3→2"
+    ],
+    "region": "spherical outflow, router ∼320 R*",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.6e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "CN and HCN also contain significant amounts of carbon, with f ∼2.0×10 -7 and 3.6×10 -7 , respectively."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "18",
+      "error": "",
+      "limit": "lower",
+      "unit": "[HCN]/[HNC] (relative to HNC)",
+      "method": "ESCAPADE abundances",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The [HCN]/[HNC] ratio is >18."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "33",
+      "error": "±15",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "from HCN and H13CN ESCAPADE abundances, spherical outflow",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3",
+       "quote": "From HCN, the survey data indicate 12 C/ 13 C=33±15 in the spherical outflow."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.6e-7",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "18",
+       "tokens": [
+        "18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "33",
+       "tokens": [
+        "33"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2"
+    ],
+    "region": "spherical outflow",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model, spherical outflow",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.1",
+       "quote": "The abundances of the C-bearing species CS ( f ∼3.0×10 -8 ) and HNC ( f ∼ 2.0×10 -8 ) are about 1 order of magnitude lower."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "2.0e-8",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2"
+    ],
+    "region": "red and blue collimated outflows (blended with SO2)",
+    "facility": "ARO SMT 1 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile in ESCAPADE model, Tgas ~270 (r/10^16 cm)^-γ with γ=0.5 (Table 3)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| g 270 r 10 16 ( ) | 0.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Note that the one identified HCO + transition in the survey (J=3→2), is blended with SO2; confirming lines were observed by Pulliam et al. (2011)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Singh et al. 2021",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Netzer & Knapp 1987; Etoka & Diamond 2004",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10-4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.4e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 1997",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -1,
+    "origin": "adopted",
+    "cited": "Kemper et al. 2003; Etoka & Diamond 2004",
+    "note": "the NaCl lines confirm this value",
+    "audit": {
+     "tokens": [
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "16 ± 3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal expansion velocity",
+    "audit": {
+     "tokens": [
+      "16",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Zubko et al. 2004",
+    "note": "T* assumed for the dust model",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2022,
+ "audit_summary": {
+  "exact": 30
+ }
+}

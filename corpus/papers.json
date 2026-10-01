@@ -1,5 +1,143 @@
 [
  {
+  "bibcode": "2022A&A...660A..94G",
+  "title": "ATOMIUM: ALMA tracing the origins of molecules in dust forming oxygen rich M-type stars. Motivation, sample, calibration, and initial results",
+  "year": 2022,
+  "first_author": "Gottlieb, C. A.",
+  "second_author": "Decin, L.",
+  "n_authors": 36,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "660",
+  "page": "A94",
+  "doi": "10.1051/0004-6361/202140431",
+  "arxiv": "2112.04399",
+  "citations": 49,
+  "stars": [
+   "ah-sco",
+   "kw-sgr",
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "AH Sco": "ah-sco",
+   "KW Sgr": "kw-sgr",
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2022,
+  "control": false
+ },
+ {
+  "bibcode": "2022AJ....164..219D",
+  "title": "High-resolution Linear Spectropolarimetry of Red Supergiant VY CMa: Identification of Atomic and Molecular Features",
+  "year": 2022,
+  "first_author": "Dinh-V-Trung",
+  "second_author": "Bao, N. T. T.",
+  "n_authors": 6,
+  "journal": "The Astronomical Journal",
+  "volume": "164",
+  "page": "219",
+  "doi": "10.3847/1538-3881/ac9237",
+  "arxiv": null,
+  "citations": 5,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2022,
+  "control": false
+ },
+ {
+  "bibcode": "2022AJ....164..230S",
+  "title": "The Arizona Radio Observatory 1 mm Spectral Survey of the Hypergiant Star NML Cygni (215-285 GHz)",
+  "year": 2022,
+  "first_author": "Singh, A. P.",
+  "second_author": "Edwards, J. L.",
+  "n_authors": 3,
+  "journal": "The Astronomical Journal",
+  "volume": "164",
+  "page": "230",
+  "doi": "10.3847/1538-3881/ac8df0",
+  "arxiv": null,
+  "citations": 13,
+  "stars": [
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 2022,
+  "control": false
+ },
+ {
+  "bibcode": "2022ApJ...939L..30B",
+  "title": "First Detection of Silicon-bearing Molecules in η Car",
+  "year": 2022,
+  "first_author": "Bordiu, C.",
+  "second_author": "Rizzo, J. R.",
+  "n_authors": 14,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "939",
+  "page": "L30",
+  "doi": "10.3847/2041-8213/ac9b10",
+  "arxiv": "2210.09774",
+  "citations": 10,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "η Car": "eta-car"
+  },
+  "search_year": 2022,
+  "control": false
+ },
+ {
+  "bibcode": "2022BAAA...63...65K",
+  "title": "Molecular environment of the yellow hypergiant star HD 269953",
+  "year": 2022,
+  "first_author": "Kraus, M.",
+  "second_author": "Arias, M. L.",
+  "n_authors": 5,
+  "journal": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+  "volume": "63",
+  "page": "65",
+  "doi": null,
+  "arxiv": null,
+  "citations": 4,
+  "stars": [
+   "hd-269953"
+  ],
+  "target_ids": {
+   "HD 269953": "hd-269953"
+  },
+  "search_year": 2022,
+  "control": false
+ },
+ {
+  "bibcode": "2022MNRAS.510..383A",
+  "title": "Multiple components in the molecular outflow of the red supergiant NML Cyg",
+  "year": 2022,
+  "first_author": "Andrews, H.",
+  "second_author": "De Beck, E.",
+  "n_authors": 3,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "510",
+  "page": "383",
+  "doi": "10.1093/mnras/stab3244",
+  "arxiv": "2111.03324",
+  "citations": 9,
+  "stars": [
+   "nml-cyg",
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg",
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 2022,
+  "control": false
+ },
+ {
   "bibcode": "2023A&A...669A..56Q",
   "title": "History of two mass loss processes in VY CMa. Fast outflows carving older ejecta",
   "year": 2023,

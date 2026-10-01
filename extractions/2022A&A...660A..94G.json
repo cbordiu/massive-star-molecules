@@ -1,0 +1,1559 @@
+{
+ "bibcode": "2022A&A...660A..94G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "1801aa452f1df71cdbbe69b5a184c76f976446a938bbdeb4151d47b0ead59e5a",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 414492,
+    "sha256": "67ed917a4c314b6bcb5922ab4c13056a1e30fad74d9411ca7b3b9f4c5e2ad499"
+   }
+  },
+  "source_sha256": "67ed917a4c314b6bcb5922ab4c13056a1e30fad74d9411ca7b3b9f4c5e2ad499",
+  "started": "2026-10-01T13:16:30+00:00",
+  "finished": "2026-10-01T13:18:12+00:00",
+  "conversation_id": "bb9de98b-38a5-4832-896f-64d6604ddd1d",
+  "usage": {
+   "input_tokens": 156314,
+   "output_tokens": 7995,
+   "thinking_tokens": 2731,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 151525,
+   "total_tokens": 164309,
+   "cost_usd": 1.3730654
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T13:17:38+00:00",
+    "seconds": 67.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "bb9de98b-38a5-4832-896f-64d6604ddd1d",
+    "usage": {
+     "input_tokens": 156314,
+     "output_tokens": 7995,
+     "thinking_tokens": 2731,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 151525,
+     "total_tokens": 164309,
+     "cost_usd": 1.3730654
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "53c64e7ca6d2d2bc0f796ba26f7da152b76f55785f2520bcb878bbb2b20fdfd6",
+   "notes": "Added stellar parameters only: tentative binarity (orbital-separation upper limits) for AH Sco and VX Sgr, VX Sgr v(CO) from all configurations, and Table 3 maximum velocities for AH Sco, KW Sgr and VX Sgr; no molecular records or quantities were missing.",
+   "added": [
+    "parameter AH Sco binarity=suspected companion; orbital separation 0.45-1.00 arcsec (tentative upper limit from wind kinematics)",
+    "parameter VX Sgr binarity=suspected companion; orbital separation 0.45-1.00 arcsec (tentative upper limit from wind kinematics)",
+    "parameter VX Sgr expansion_velocity=34.4",
+    "parameter VX Sgr expansion_velocity=66.5",
+    "parameter AH Sco expansion_velocity=52.0",
+    "parameter KW Sgr expansion_velocity=34.0"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T13:18:12+00:00",
+     "seconds": 33.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "c425c3d7-41a1-478d-a03b-b4f425951520",
+     "usage": {
+      "input_tokens": 309157,
+      "output_tokens": 1756,
+      "thinking_tokens": 600,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 305848,
+      "total_tokens": 310913,
+      "cost_usd": 2.4825734
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2022A&A...660A..94G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The ATOMIUM ALMA Band 6 survey includes three red supergiants (AH Sco, KW Sgr, VX Sgr) and reports their molecular line emission (CO, SiO, HCN, TiO, SO2 and SiS isotopologues), which it uses to study wind kinematics.",
+   "evidence": {
+    "page": 18,
+    "location": "Sect. 5.4.1",
+    "quote": "the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities."
+   }
+  },
+  "targets": [
+   "AH Sco",
+   "KW Sgr",
+   "VX Sgr"
+  ],
+  "paper_notes": "This is the overview paper for the ATOMIUM ALMA Band 6 survey of 17 O-rich AGB stars and red supergiants (RSGs). Records were extracted only for the three RSGs (AH Sco, KW Sgr, VX Sgr), covering the species the paper names for them in Tables 3–4 and the text (CO, SiO, HCN, TiO, 29Si34S, 34SO2). The paper derives only velocities, so the records carry no quantities; the AGB stars are out of scope.",
+  "observations": [
+   {
+    "targets": [
+     "AH Sco",
+     "KW Sgr",
+     "VX Sgr"
+    ],
+    "facility": "ALMA Band 6, extended configuration (C43-8/C43-9)",
+    "spectral_coverage": "213.83-269.71 GHz",
+    "sensitivity": "1.5-5 mJy/beam per ~1.3 km/s channel",
+    "beam": "~0.025\"-0.050\"",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The sensitivity ranged from 1.5mJy/beam to 5mJy/beam for C43-8/C43-9 and C435/C43-6."
+    }
+   },
+   {
+    "targets": [
+     "AH Sco",
+     "KW Sgr",
+     "VX Sgr"
+    ],
+    "facility": "ALMA Band 6, mid configuration (C43-5/C43-6)",
+    "spectral_coverage": "213.83-269.71 GHz",
+    "sensitivity": "1.5-5 mJy/beam per ~1.3 km/s channel",
+    "beam": "~0.13\"-0.24\"",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Data were obtained between 213.83 and 269.71GHz at high (∼0′′ . 025-0′′ .050), medium (∼0′′ . 13-0′′ .24), and low (∼1′′ ) angular resolution. The sensitivity per ∼1.3 km/s channel was 1.5-5 mJy/beam"
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "ALMA Band 6, compact configuration (C43-2)",
+    "spectral_coverage": "tunings e, f (spw 00, 01, 04, 05, 08, 09, 12, 13; SiO J=5-4, J=6-5, CO J=2-1)",
+    "sensitivity": "5 mJy/beam",
+    "beam": "~1\"",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "For the SiO observations in C43-2, the sensitivity was 5 mJy/beam."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "AH Sco",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "wind (mid and high resolution data only)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 5.4.1",
+     "quote": "the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5"
+    ],
+    "region": "inner wind; high-velocity SiO extends to 0.40\" (136 R*)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 5.4.2",
+     "quote": "The wind kinematic plots also show that the SiO velocities are greater than than those of CO in 15 of the 17 ATOMIUM sources (i.e., all sources except π1 Gru and RW Sco)"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| AH Sco(d)    | 23.0 (8)                 | -                        |               35.4 |                  52.0 | HCN J=3-2                  |                   5.8 | TiO v=1 Ω=1 J=7-6           |              3.8 | 5.0±0.9  |"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 Ω=1 J=7-6"
+    ],
+    "region": "inner wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| AH Sco(d)    | 23.0 (8)                 | -                        |               35.4 |                  52.0 | HCN J=3-2                  |                   5.8 | TiO v=1 Ω=1 J=7-6           |              3.8 | 5.0±0.9  |"
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "wind; detected in high-resolution data, not in medium-resolution data",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 35,
+     "location": "Fig. C.12 caption",
+     "quote": "Since the 12CO v=0 J=2-1 remains undetected in the medium-resolution data, the CO extent is deduced from the high-resolution data."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "inner wind; high-velocity SiO extends to 0.06\" (29 R*)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 5.4.1",
+     "quote": "Hence the CO extent plotted in Fig. C.12 is deduced from the high resolution data and some rotational transitions of SiO in the vibrational ground state which trace larger emission zones."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "29Si34S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 13 - 12"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| KWSgr(c,d)   | 27.0 (10)                | -                        |               27.7 |                  34.0 | SiO J=5-4                  |                   3.9 | 29Si34S J = 13 - 12         |              7.9 | -        |"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 5.4.1",
+     "quote": "the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5"
+    ],
+    "region": "inner wind; high-velocity SiO extends to 0.67\" (153 R*)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 39,
+     "location": "Fig. D.2 caption",
+     "quote": "12CO v=0 J=2-1 and 28SiO v=0 J=5-4 wind velocities of R Hya, π1 Gru, R Aql, IRC-10529, IRC+10011, and VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| VX Sgr       | 24.3 (5)                 | 32.9                     |               34.4 |                  66.5 | HCN J=3-2                  |                   4.0 | 34SO2 242,22-241,23         |              3.9 | 2.2±0.5  |"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "34SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "242,22-241,23"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| VX Sgr       | 24.3 (5)                 | 32.9                     |               34.4 |                  66.5 | HCN J=3-2                  |                   4.0 | 34SO2 242,22-241,23         |              3.9 | 2.2±0.5  |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AH Sco",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SRc variable"
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2260",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.26,
+    "origin": "adopted",
+    "cited": "Chen & Shen 2008",
+    "note": "maser parallax"
+   },
+   {
+    "target": "AH Sco",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AH Sco",
+    "param": "luminosity",
+    "value": "330000",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.52,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-2.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -2.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR"
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "35.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v(CO) from 12CO J=2-1"
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "23.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 23,
+    "origin": "adopted",
+    "cited": "Josselin et al. (1998)",
+    "note": "previous terminal velocity"
+   },
+   {
+    "target": "KW Sgr",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "mass_loss_rate",
+    "value": "5.6e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.6e-06,
+    "origin": "adopted",
+    "cited": "Vogt et al. (2016)",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "distance",
+    "value": "2400",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.4,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2013)",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "luminosity",
+    "value": "175700",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.24,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "systemic_velocity",
+    "value": "-4.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -4.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR"
+   },
+   {
+    "target": "KW Sgr",
+    "param": "expansion_velocity",
+    "value": "27.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 27.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v(CO)"
+   },
+   {
+    "target": "KW Sgr",
+    "param": "expansion_velocity",
+    "value": "27.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 27,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": "previous terminal velocity"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SRc variable"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6.1e-05,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1560",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.56,
+    "origin": "adopted",
+    "cited": "Chen et al. (2007)",
+    "note": "maser parallax"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "102300",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.01,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "32.9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 32.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vcom from compact CO J=2-1"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "24.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24.3,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": "previous terminal velocity"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2022A&A...660A..94G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The ATOMIUM ALMA Band 6 survey includes three red supergiants (AH Sco, KW Sgr, VX Sgr) and reports their molecular line emission (CO, SiO, HCN, TiO, SO2 and SiS isotopologues), which it uses to study wind kinematics.\",\"evidence\":{\"page\":18,\"location\":\"Sect. 5.4.1\",\"quote\":\"the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities.\"}},\"targets\":[\"AH Sco\",\"KW Sgr\",\"VX Sgr\"],\"paper_notes\":\"This is the overview paper for the ATOMIUM ALMA Band 6 survey of 17 O-rich AGB stars and red supergiants (RSGs). Records were extracted only for the three RSGs (AH Sco, KW Sgr, VX Sgr), covering the species the paper names for them in Tables 3–4 and the text (CO, SiO, HCN, TiO, 29Si34S, 34SO2). The paper derives only velocities, so the records carry no quantities; the AGB stars are out of scope.\",\"observations\":[{\"targets\":[\"AH Sco\",\"KW Sgr\",\"VX Sgr\"],\"facility\":\"ALMA Band 6, extended configuration (C43-8/C43-9)\",\"spectral_coverage\":\"213.83-269.71 GHz\",\"sensitivity\":\"1.5-5 mJy/beam per ~1.3 km/s channel\",\"beam\":\"~0.025\\\"-0.050\\\"\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"The sensitivity ranged from 1.5mJy/beam to 5mJy/beam for C43-8/C43-9 and C435/C43-6.\"}},{\"targets\":[\"AH Sco\",\"KW Sgr\",\"VX Sgr\"],\"facility\":\"ALMA Band 6, mid configuration (C43-5/C43-6)\",\"spectral_coverage\":\"213.83-269.71 GHz\",\"sensitivity\":\"1.5-5 mJy/beam per ~1.3 km/s channel\",\"beam\":\"~0.13\\\"-0.24\\\"\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Data were obtained between 213.83 and 269.71GHz at high (∼0′′ . 025-0′′ .050), medium (∼0′′ . 13-0′′ .24), and low (∼1′′ ) angular resolution. The sensitivity per ∼1.3 km/s channel was 1.5-5 mJy/beam\"}},{\"targets\":[\"VX Sgr\"],\"facility\":\"ALMA Band 6, compact configuration (C43-2)\",\"spectral_coverage\":\"tunings e, f (spw 00, 01, 04, 05, 08, 09, 12, 13; SiO J=5-4, J=6-5, CO J=2-1)\",\"sensitivity\":\"5 mJy/beam\",\"beam\":\"~1\\\"\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"For the SiO observations in C43-2, the sensitivity was 5 mJy/beam.\"}}],\"records\":[{\"target\":\"AH Sco\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"wind (mid and high resolution data only)\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Sect. 5.4.1\",\"quote\":\"the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities.\"}},{\"target\":\"AH Sco\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\",\"J=6-5\"],\"region\":\"inner wind; high-velocity SiO extends to 0.40\\\" (136 R*)\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Sect. 5.4.2\",\"quote\":\"The wind kinematic plots also show that the SiO velocities are greater than than those of CO in 15 of the 17 ATOMIUM sources (i.e., all sources except π1 Gru and RW Sco)\"}},{\"target\":\"AH Sco\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"wind\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Table 3\",\"quote\":\"| AH Sco(d)    | 23.0 (8)                 | -                        |               35.4 |                  52.0 | HCN J=3-2                  |                   5.8 | TiO v=1 Ω=1 J=7-6           |              3.8 | 5.0±0.9  |\"}},{\"target\":\"AH Sco\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1 Ω=1 J=7-6\"],\"region\":\"inner wind\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Table 3\",\"quote\":\"| AH Sco(d)    | 23.0 (8)                 | -                        |               35.4 |                  52.0 | HCN J=3-2                  |                   5.8 | TiO v=1 Ω=1 J=7-6           |              3.8 | 5.0±0.9  |\"}},{\"target\":\"KW Sgr\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"wind; detected in high-resolution data, not in medium-resolution data\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":35,\"location\":\"Fig. C.12 caption\",\"quote\":\"Since the 12CO v=0 J=2-1 remains undetected in the medium-resolution data, the CO extent is deduced from the high-resolution data.\"}},{\"target\":\"KW Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\"],\"region\":\"inner wind; high-velocity SiO extends to 0.06\\\" (29 R*)\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Sect. 5.4.1\",\"quote\":\"Hence the CO extent plotted in Fig. C.12 is deduced from the high resolution data and some rotational transitions of SiO in the vibrational ground state which trace larger emission zones.\"}},{\"target\":\"KW Sgr\",\"species\":\"29Si34S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 13 - 12\"],\"region\":\"wind\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Table 3\",\"quote\":\"| KWSgr(c,d)   | 27.0 (10)                | -                        |               27.7 |                  34.0 | SiO J=5-4                  |                   3.9 | 29Si34S J = 13 - 12         |              7.9 | -        |\"}},{\"target\":\"VX Sgr\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"wind\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Sect. 5.4.1\",\"quote\":\"the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities.\"}},{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\",\"J=6-5\"],\"region\":\"inner wind; high-velocity SiO extends to 0.67\\\" (153 R*)\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":39,\"location\":\"Fig. D.2 caption\",\"quote\":\"12CO v=0 J=2-1 and 28SiO v=0 J=5-4 wind velocities of R Hya, π1 Gru, R Aql, IRC-10529, IRC+10011, and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"wind\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Table 3\",\"quote\":\"| VX Sgr       | 24.3 (5)                 | 32.9                     |               34.4 |                  66.5 | HCN J=3-2                  |                   4.0 | 34SO2 242,22-241,23         |              3.9 | 2.2±0.5  |\"}},{\"target\":\"VX Sgr\",\"species\":\"34SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"242,22-241,23\"],\"region\":\"wind\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Table 3\",\"quote\":\"| VX Sgr       | 24.3 (5)                 | 32.9                     |               34.4 |                  66.5 | HCN J=3-2                  |                   4.0 | 34SO2 242,22-241,23         |              3.9 | 2.2±0.5  |\"}}],\"stellar_parameters\":[{\"target\":\"AH Sco\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"SRc variable\"},{\"target\":\"AH Sco\",\"param\":\"distance\",\"value\":\"2260\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.26,\"origin\":\"adopted\",\"cited\":\"Chen & Shen 2008\",\"note\":\"maser parallax\"},{\"target\":\"AH Sco\",\"param\":\"teff\",\"value\":\"3700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3700,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AH Sco\",\"param\":\"luminosity\",\"value\":\"330000\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.52,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AH Sco\",\"param\":\"systemic_velocity\",\"value\":\"-2.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-2.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR\"},{\"target\":\"AH Sco\",\"param\":\"expansion_velocity\",\"value\":\"35.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":35.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"v(CO) from 12CO J=2-1\"},{\"target\":\"AH Sco\",\"param\":\"expansion_velocity\",\"value\":\"23.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":23,\"origin\":\"adopted\",\"cited\":\"Josselin et al. (1998)\",\"note\":\"previous terminal velocity\"},{\"target\":\"KW Sgr\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"5.6e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000056,\"origin\":\"adopted\",\"cited\":\"Vogt et al. (2016)\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"distance\",\"value\":\"2400\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.4,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013)\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"teff\",\"value\":\"3700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3700,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"luminosity\",\"value\":\"175700\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.24,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"systemic_velocity\",\"value\":\"-4.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-4.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR\"},{\"target\":\"KW Sgr\",\"param\":\"expansion_velocity\",\"value\":\"27.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":27.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"v(CO)\"},{\"target\":\"KW Sgr\",\"param\":\"expansion_velocity\",\"value\":\"27.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":27,\"origin\":\"adopted\",\"cited\":\"Mauron & Josselin (2011)\",\"note\":\"previous terminal velocity\"},{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"SRc variable\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"6.1e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000061,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1560\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.56,\"origin\":\"adopted\",\"cited\":\"Chen et al. (2007)\",\"note\":\"maser parallax\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"luminosity\",\"value\":\"102300\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.01,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"32.9\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":32.9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vcom from compact CO J=2-1\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"24.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":24.3,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"previous terminal velocity\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2022A&A...660A..94G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The ATOMIUM ALMA Band 6 survey includes three red supergiants (AH Sco, KW Sgr, VX Sgr) and reports their molecular line emission (CO, SiO, HCN, TiO, SO2 and SiS isotopologues), which it uses to study wind kinematics.",
+   "evidence": {
+    "page": 18,
+    "location": "Sect. 5.4.1",
+    "quote": "the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 18
+   }
+  },
+  "targets": [
+   "AH Sco",
+   "KW Sgr",
+   "VX Sgr"
+  ],
+  "paper_notes": "This is the overview paper for the ATOMIUM ALMA Band 6 survey of 17 O-rich AGB stars and red supergiants (RSGs). Records were extracted only for the three RSGs (AH Sco, KW Sgr, VX Sgr), covering the species the paper names for them in Tables 3–4 and the text (CO, SiO, HCN, TiO, 29Si34S, 34SO2). The paper derives only velocities, so the records carry no quantities; the AGB stars are out of scope.",
+  "observations": [
+   {
+    "targets": [
+     "AH Sco",
+     "KW Sgr",
+     "VX Sgr"
+    ],
+    "facility": "ALMA Band 6, extended configuration (C43-8/C43-9)",
+    "spectral_coverage": "213.83-269.71 GHz",
+    "sensitivity": "1.5-5 mJy/beam per ~1.3 km/s channel",
+    "beam": "~0.025\"-0.050\"",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The sensitivity ranged from 1.5mJy/beam to 5mJy/beam for C43-8/C43-9 and C435/C43-6."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "AH Sco",
+     "KW Sgr",
+     "VX Sgr"
+    ],
+    "facility": "ALMA Band 6, mid configuration (C43-5/C43-6)",
+    "spectral_coverage": "213.83-269.71 GHz",
+    "sensitivity": "1.5-5 mJy/beam per ~1.3 km/s channel",
+    "beam": "~0.13\"-0.24\"",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Data were obtained between 213.83 and 269.71GHz at high (∼0′′ . 025-0′′ .050), medium (∼0′′ . 13-0′′ .24), and low (∼1′′ ) angular resolution. The sensitivity per ∼1.3 km/s channel was 1.5-5 mJy/beam"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "ALMA Band 6, compact configuration (C43-2)",
+    "spectral_coverage": "tunings e, f (spw 00, 01, 04, 05, 08, 09, 12, 13; SiO J=5-4, J=6-5, CO J=2-1)",
+    "sensitivity": "5 mJy/beam",
+    "beam": "~1\"",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "For the SiO observations in C43-2, the sensitivity was 5 mJy/beam."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "AH Sco",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "wind (mid and high resolution data only)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 5.4.1",
+     "quote": "the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5"
+    ],
+    "region": "inner wind; high-velocity SiO extends to 0.40\" (136 R*)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 5.4.2",
+     "quote": "The wind kinematic plots also show that the SiO velocities are greater than than those of CO in 15 of the 17 ATOMIUM sources (i.e., all sources except π1 Gru and RW Sco)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| AH Sco(d)    | 23.0 (8)                 | -                        |               35.4 |                  52.0 | HCN J=3-2                  |                   5.8 | TiO v=1 Ω=1 J=7-6           |              3.8 | 5.0±0.9  |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 Ω=1 J=7-6"
+    ],
+    "region": "inner wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| AH Sco(d)    | 23.0 (8)                 | -                        |               35.4 |                  52.0 | HCN J=3-2                  |                   5.8 | TiO v=1 Ω=1 J=7-6           |              3.8 | 5.0±0.9  |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "wind; detected in high-resolution data, not in medium-resolution data",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 35,
+     "location": "Fig. C.12 caption",
+     "quote": "Since the 12CO v=0 J=2-1 remains undetected in the medium-resolution data, the CO extent is deduced from the high-resolution data."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 35
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "inner wind; high-velocity SiO extends to 0.06\" (29 R*)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 5.4.1",
+     "quote": "Hence the CO extent plotted in Fig. C.12 is deduced from the high resolution data and some rotational transitions of SiO in the vibrational ground state which trace larger emission zones."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "29Si34S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 13 - 12"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| KWSgr(c,d)   | 27.0 (10)                | -                        |               27.7 |                  34.0 | SiO J=5-4                  |                   3.9 | 29Si34S J = 13 - 12         |              7.9 | -        |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 5.4.1",
+     "quote": "the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5"
+    ],
+    "region": "inner wind; high-velocity SiO extends to 0.67\" (153 R*)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 39,
+     "location": "Fig. D.2 caption",
+     "quote": "12CO v=0 J=2-1 and 28SiO v=0 J=5-4 wind velocities of R Hya, π1 Gru, R Aql, IRC-10529, IRC+10011, and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 39
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| VX Sgr       | 24.3 (5)                 | 32.9                     |               34.4 |                  66.5 | HCN J=3-2                  |                   4.0 | 34SO2 242,22-241,23         |              3.9 | 2.2±0.5  |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "34SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "242,22-241,23"
+    ],
+    "region": "wind",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 3",
+     "quote": "| VX Sgr       | 24.3 (5)                 | 32.9                     |               34.4 |                  66.5 | HCN J=3-2                  |                   4.0 | 34SO2 242,22-241,23         |              3.9 | 2.2±0.5  |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AH Sco",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SRc variable",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2260",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.26,
+    "origin": "adopted",
+    "cited": "Chen & Shen 2008",
+    "note": "maser parallax",
+    "audit": {
+     "tokens": [
+      "2260"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "luminosity",
+    "value": "330000",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.52,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "330000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-2.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -2.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "35.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v(CO) from 12CO J=2-1",
+    "audit": {
+     "tokens": [
+      "35.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "23.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 23,
+    "origin": "adopted",
+    "cited": "Josselin et al. (1998)",
+    "note": "previous terminal velocity",
+    "audit": {
+     "tokens": [
+      "23.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "mass_loss_rate",
+    "value": "5.6e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.6e-06,
+    "origin": "adopted",
+    "cited": "Vogt et al. (2016)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "distance",
+    "value": "2400",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.4,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2013)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "luminosity",
+    "value": "175700",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.24,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "175700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "systemic_velocity",
+    "value": "-4.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -4.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "4.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "expansion_velocity",
+    "value": "27.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 27.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v(CO)",
+    "audit": {
+     "tokens": [
+      "27.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "expansion_velocity",
+    "value": "27.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 27,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": "previous terminal velocity",
+    "audit": {
+     "tokens": [
+      "27.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SRc variable",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6.1e-05,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1560",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.56,
+    "origin": "adopted",
+    "cited": "Chen et al. (2007)",
+    "note": "maser parallax",
+    "audit": {
+     "tokens": [
+      "1560"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "102300",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.01,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "102300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "5.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "32.9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 32.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vcom from compact CO J=2-1",
+    "audit": {
+     "tokens": [
+      "32.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "24.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24.3,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": "previous terminal velocity",
+    "audit": {
+     "tokens": [
+      "24.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "binarity",
+    "value": "suspected companion; orbital separation 0.45-1.00 arcsec (tentative upper limit from wind kinematics)",
+    "unit": "arcsec",
+    "limit": "upper",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Sect. 5.4.2; passes persistence test at level 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "binarity",
+    "value": "suspected companion; orbital separation 0.45-1.00 arcsec (tentative upper limit from wind kinematics)",
+    "unit": "arcsec",
+    "limit": "upper",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Sect. 5.4.2; passes persistence test at level 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "34.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 34.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v(CO) from all ATOMIUM configurations of 12CO J=2-1 (Table 3)",
+    "audit": {
+     "tokens": [
+      "34.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "66.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 66.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum velocity vmax, from HCN J=3-2 (Table 3)",
+    "audit": {
+     "tokens": [
+      "66.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "52.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 52,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum velocity vmax, from HCN J=3-2 (Table 3)",
+    "audit": {
+     "tokens": [
+      "52.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "expansion_velocity",
+    "value": "34.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 34,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum velocity vmax, from SiO J=5-4 (Table 3)",
+    "audit": {
+     "tokens": [
+      "34.0"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2022,
+ "audit_summary": {
+  "exact": 11
+ }
+}
