@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-10-01T14:54:18+00:00",
+ "generated": "2026-10-01T15:05:12+00:00",
  "corpus_query": "Query version 2 (docs/protocol.md, version 2 (2026-09-30)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\")",
  "stars": [
   {
@@ -33495,5 +33495,582 @@ window.ATLAS = {
    "model": "claude-opus-5-5",
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   }
- ]
+ ],
+ "method": {
+  "protocol": {
+   "version": "5",
+   "date": "2026-10-01",
+   "changes": [
+    {
+     "version": "v5",
+     "date": "2026-10-01",
+     "text": "maser-only papers are in scope."
+    },
+    {
+     "version": "v4",
+     "date": "2026-10-01",
+     "text": "screening has two independent screeners: Claude Sonnet 5.5 (screener A, as before) and OpenAI gpt-6.1-sol through the Codex CLI (screener B)."
+    },
+    {
+     "version": "v3",
+     "date": "2026-09-30",
+     "text": "the human check follows screening directly and is an enforced gate: nothing reads a full text for a year whose check has not passed."
+    },
+    {
+     "version": "v2",
+     "date": "2026-09-30",
+     "text": "no starting set of stars."
+    },
+    {
+     "version": "v1 amendment",
+     "date": "2026-09-30",
+     "text": "abstracts are stored in a local, gitignored `abstracts.json` rather than in the committed results."
+    },
+    {
+     "version": "v1",
+     "date": "2026-09-30",
+     "text": "first version."
+    }
+   ]
+  },
+  "exclusion_codes": [
+   {
+    "code": "EX-NOMOL",
+    "meaning": "No molecular observations: continuum, atomic or ionised gas only"
+   },
+   {
+    "code": "EX-PHOT",
+    "meaning": "Photospheric molecular bands only (spectral classification, T_eff); MOLspheres are included"
+   },
+   {
+    "code": "EX-MASER",
+    "meaning": "Maser lines only. From v5 a screening code only: routed to full text, not an exclusion"
+   },
+   {
+    "code": "EX-THEORY",
+    "meaning": "Models, simulations or laboratory work without new or reanalysed observations of the star"
+   },
+   {
+    "code": "EX-CITED",
+    "meaning": "Molecules only cited from other works, including reviews"
+   },
+   {
+    "code": "EX-TARGET",
+    "meaning": "Not an evolved massive star (AGB, post-AGB, YSO, PN, low-mass star), or the star is only a comparison"
+   },
+   {
+    "code": "EX-ISM",
+    "meaning": "Molecular gas attributed to unrelated interstellar or foreground material"
+   },
+   {
+    "code": "EX-TYPE",
+    "meaning": "Not a research article (erratum, thesis, catalogue note, conference abstract)"
+   }
+  ],
+  "queries": {
+   "version": 2,
+   "filter": "collection:astronomy doctype:article property:refereed year:{year}",
+   "Q1": "abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\")",
+   "Q2": "(title:({names}) OR abs:({names})) abs:(molecul* OR \"CO\" OR SiO OR HCN OR NH3 OR ammonia OR \"H2\" OR H2O OR chemistry OR \"SO2\" OR \"SO\" OR submillimeter OR millimeter OR ALMA OR IRAM OR APEX OR SMA OR \"Plateau de Bure\" OR NOEMA OR Herschel OR JWST OR Spitzer)"
+  },
+  "screeners": {
+   "A": {
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "prompt_sha256": "e5ff90c29a3b347475a2a24e249b55e801fd11a34c3823058ff0b67f48c1e65f",
+    "schema_sha256": "74e55c6e3e241b34f11f7795ee4b9c593903f0be4912cd7657d3e41b89f90812"
+   },
+   "B": {
+    "model": "gpt-6.1-sol",
+    "effort": "medium",
+    "prompt_sha256": "e5ff90c29a3b347475a2a24e249b55e801fd11a34c3823058ff0b67f48c1e65f",
+    "schema_sha256": "74e55c6e3e241b34f11f7795ee4b9c593903f0be4912cd7657d3e41b89f90812"
+   }
+  },
+  "sample": {
+   "all_up_to_hits": 30,
+   "fraction": 0.1,
+   "minimum": 10
+  },
+  "extraction": {
+   "model": "claude-opus-5-5",
+   "prompt_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+   "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+   "completeness_prompt_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5"
+  },
+  "years": [
+   {
+    "year": 2025,
+    "query_version": 2,
+    "run": "2026-09-30T10:49:59+00:00",
+    "hits": 61,
+    "screened": {
+     "A": 61,
+     "B": 61
+    },
+    "passed": {
+     "A": 6,
+     "B": 7
+    },
+    "codes": {
+     "A": {
+      "EX-PHOT": 5,
+      "EX-THEORY": 19,
+      "EX-TARGET": 20,
+      "EX-NOMOL": 7,
+      "EX-ISM": 1,
+      "EX-CITED": 1,
+      "EX-MASER": 2
+     },
+     "B": {
+      "EX-THEORY": 10,
+      "EX-PHOT": 5,
+      "EX-TARGET": 30,
+      "EX-NOMOL": 5,
+      "EX-ISM": 1,
+      "EX-CITED": 2,
+      "EX-MASER": 1
+     }
+    },
+    "check": "pending: 18/20 rows reviewed",
+    "check_passed": false,
+    "overturned_inclusions": 2,
+    "overturned_exclusions": 0,
+    "sampled": 10,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": 10,
+    "joint": 51,
+    "outcomes": {
+     "included": 5,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 2,
+    "dropped": 2,
+    "kept_out": 1,
+    "confirmed": 5,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": 0.71,
+    "agree": {
+     "both": 6,
+     "a_only": 2,
+     "b_only": 2,
+     "neither": 51
+    }
+   },
+   {
+    "year": 2024,
+    "query_version": 2,
+    "run": "2026-09-30T22:04:49+00:00",
+    "hits": 61,
+    "screened": {
+     "A": 61,
+     "B": 61
+    },
+    "passed": {
+     "A": 9,
+     "B": 8
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 28,
+      "EX-THEORY": 18,
+      "EX-MASER": 2,
+      "EX-PHOT": 2,
+      "EX-NOMOL": 2
+     },
+     "B": {
+      "EX-TARGET": 31,
+      "EX-THEORY": 14,
+      "EX-MASER": 2,
+      "EX-PHOT": 4,
+      "EX-NOMOL": 2
+     }
+    },
+    "check": "pending: 18/21 rows reviewed",
+    "check_passed": false,
+    "overturned_inclusions": 1,
+    "overturned_exclusions": 0,
+    "sampled": 10,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {
+     "EX-PHOT": 1
+    },
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": 11,
+    "joint": 50,
+    "outcomes": {
+     "included": 7,
+     "excluded": 1,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 2,
+    "dropped": 1,
+    "kept_out": 0,
+    "confirmed": 8,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": 0.94,
+    "agree": {
+     "both": 10,
+     "a_only": 1,
+     "b_only": 0,
+     "neither": 50
+    }
+   },
+   {
+    "year": 2023,
+    "query_version": 2,
+    "run": "2026-09-30T22:27:03+00:00",
+    "hits": 40,
+    "screened": {
+     "A": 40,
+     "B": 40
+    },
+    "passed": {
+     "A": 9,
+     "B": 8
+    },
+    "codes": {
+     "A": {
+      "EX-PHOT": 3,
+      "EX-THEORY": 13,
+      "EX-TARGET": 10,
+      "EX-NOMOL": 4,
+      "EX-MASER": 1
+     },
+     "B": {
+      "EX-PHOT": 2,
+      "EX-TARGET": 16,
+      "EX-NOMOL": 5,
+      "EX-THEORY": 7,
+      "EX-MASER": 1,
+      "EX-ISM": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 2,
+    "overturned_exclusions": 1,
+    "sampled": 10,
+    "to_fulltext": 8,
+    "no_fulltext": 1,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 7,
+    "pending": 0,
+    "done": true,
+    "either": 10,
+    "joint": 30,
+    "outcomes": {
+     "included": 7,
+     "excluded": 0,
+     "no_fulltext": 1
+    },
+    "awaiting_verdict": 0,
+    "dropped": 2,
+    "kept_out": 0,
+    "confirmed": 8,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": 0.93,
+    "agree": {
+     "both": 9,
+     "a_only": 1,
+     "b_only": 0,
+     "neither": 30
+    }
+   },
+   {
+    "year": 2022,
+    "query_version": 2,
+    "run": "2026-09-30T22:29:03+00:00",
+    "hits": 51,
+    "screened": {
+     "A": 51,
+     "B": 51
+    },
+    "passed": {
+     "A": 9,
+     "B": 9
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 20,
+      "EX-THEORY": 10,
+      "EX-PHOT": 5,
+      "EX-NOMOL": 4,
+      "EX-ISM": 3
+     },
+     "B": {
+      "EX-TARGET": 22,
+      "EX-PHOT": 2,
+      "EX-NOMOL": 8,
+      "EX-ISM": 3,
+      "EX-THEORY": 7
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 4,
+    "overturned_exclusions": 0,
+    "sampled": 10,
+    "to_fulltext": 6,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 6,
+    "pending": 0,
+    "done": true,
+    "either": 10,
+    "joint": 41,
+    "outcomes": {
+     "included": 6,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 4,
+    "kept_out": 0,
+    "confirmed": 6,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": 0.87,
+    "agree": {
+     "both": 8,
+     "a_only": 1,
+     "b_only": 1,
+     "neither": 41
+    }
+   },
+   {
+    "year": 2021,
+    "query_version": 2,
+    "run": "2026-09-30T22:31:10+00:00",
+    "hits": 40,
+    "screened": {
+     "A": 40,
+     "B": 0
+    },
+    "passed": {
+     "A": 9,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 10,
+      "EX-TARGET": 12,
+      "EX-NOMOL": 3,
+      "EX-PHOT": 3,
+      "EX-MASER": 1,
+      "EX-ISM": 2
+     },
+     "B": {}
+    },
+    "check": "screening incomplete (screener B: 0/40 hits)",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": null,
+    "joint": null,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    }
+   },
+   {
+    "year": 2020,
+    "query_version": 2,
+    "run": "2026-09-30T22:32:55+00:00",
+    "hits": 40,
+    "screened": {
+     "A": 40,
+     "B": 0
+    },
+    "passed": {
+     "A": 7,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 14,
+      "EX-THEORY": 7,
+      "EX-NOMOL": 7,
+      "EX-PHOT": 3,
+      "EX-TYPE": 1,
+      "EX-ISM": 1
+     },
+     "B": {}
+    },
+    "check": "screening incomplete (screener B: 0/40 hits)",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": null,
+    "joint": null,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    }
+   },
+   {
+    "year": 2019,
+    "query_version": 2,
+    "run": "2026-09-30T22:34:37+00:00",
+    "hits": 31,
+    "screened": {
+     "A": 31,
+     "B": 0
+    },
+    "passed": {
+     "A": 9,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 8,
+      "EX-THEORY": 6,
+      "EX-NOMOL": 5,
+      "EX-PHOT": 2,
+      "EX-ISM": 1
+     },
+     "B": {}
+    },
+    "check": "screening incomplete (screener B: 0/31 hits)",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": null,
+    "joint": null,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    }
+   },
+   {
+    "year": 2018,
+    "query_version": 2,
+    "run": "2026-09-30T22:36:09+00:00",
+    "hits": 38,
+    "screened": {
+     "A": 38,
+     "B": 0
+    },
+    "passed": {
+     "A": 7,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 14,
+      "EX-NOMOL": 3,
+      "EX-TARGET": 12,
+      "EX-PHOT": 1,
+      "EX-MASER": 1
+     },
+     "B": {}
+    },
+    "check": "screening incomplete (screener B: 0/38 hits)",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": null,
+    "joint": null,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    }
+   },
+   {
+    "year": 2017,
+    "query_version": 2,
+    "run": "2026-09-30T22:38:56+00:00",
+    "hits": 32,
+    "screened": {
+     "A": 32,
+     "B": 0
+    },
+    "passed": {
+     "A": 12,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 5,
+      "EX-TARGET": 6,
+      "EX-NOMOL": 5,
+      "EX-PHOT": 3,
+      "EX-ISM": 1
+     },
+     "B": {}
+    },
+    "check": "screening incomplete (screener B: 0/32 hits)",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": null,
+    "joint": null,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    }
+   }
+  ]
+ }
 };
