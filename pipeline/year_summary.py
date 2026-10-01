@@ -24,6 +24,19 @@ from progress import log
 ROOT = Path(__file__).resolve().parent.parent
 EXTRACTIONS = ROOT / "extractions"
 KNOWN = ROOT / "archive" / "prototype-2026-09-30" / "corpus" / "bibcodes.txt"
+CORPUS = ROOT / "corpus" / "bibcodes.txt"
+SITE_DATA = ROOT / "site" / "data" / "atlas.js"
+
+
+def after_done(included: list[str]) -> str:
+    """The next step of a DONE year, from what the repo already holds."""
+    listed = {l.split()[0] for l in CORPUS.read_text().splitlines() if l and not l.startswith("#")} if CORPUS.exists() else set()
+    if not set(included) <= listed:
+        return "run pipeline/promote.py, then make site"
+    site = SITE_DATA.read_text() if SITE_DATA.exists() else ""
+    if any(f'"{b}"' not in site for b in included):
+        return "make site"
+    return "none (promoted, and in the site data)"
 
 
 def usage_of(attempts: list[dict], model: str) -> tuple[int, float | None]:
@@ -90,7 +103,7 @@ def main() -> None:
     step = (f"screen the remaining hits ({'; '.join(inc)}): python pipeline/screen.py --year {args.year} "
             "--screener <A|B>" if inc else
             "fill the Verdict column of human_check.md" if not st["passed"] else
-            f"run pipeline/extract.py --year {args.year}" if pending else "run pipeline/promote.py and make site")
+            f"run pipeline/extract.py --year {args.year}" if pending else after_done(sorted(included)))
 
     L = [f"# {args.year}: search, screening and extraction summary", "",
          f"Status: **{'DONE' if done else 'IN PROGRESS'}**. Next step: {step}.", "",
