@@ -1,5 +1,205 @@
 [
  {
+  "bibcode": "2024A&A...681A..17D",
+  "title": "ALMA detection of CO rotational line emission in red supergiant stars of the massive young star cluster RSGC1. Determination of a new mass-loss rate prescription for red supergiants",
+  "year": 2024,
+  "first_author": "Decin, L.",
+  "second_author": "Richards, A. M. S.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "681",
+  "page": "A17",
+  "doi": "10.1051/0004-6361/202244635",
+  "arxiv": "2303.09385",
+  "citations": 42,
+  "stars": [
+   "f01",
+   "f02",
+   "f03",
+   "f04",
+   "f13",
+   "f05",
+   "f06",
+   "f07",
+   "f08",
+   "f09",
+   "f10",
+   "f11",
+   "f12",
+   "f14",
+   "f15",
+   "alf-ori",
+   "mu-cep",
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "F01": "f01",
+   "F02": "f02",
+   "F03": "f03",
+   "F04": "f04",
+   "F13": "f13",
+   "F05": "f05",
+   "F06": "f06",
+   "F07": "f07",
+   "F08": "f08",
+   "F09": "f09",
+   "F10": "f10",
+   "F11": "f11",
+   "F12": "f12",
+   "F14": "f14",
+   "F15": "f15",
+   "α Ori": "alf-ori",
+   "µ Cep": "mu-cep",
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2024,
+  "control": false
+ },
+ {
+  "bibcode": "2024A&A...681A..50W",
+  "title": "ATOMIUM: Molecular inventory of 17 oxygen-rich evolved stars observed with ALMA",
+  "year": 2024,
+  "first_author": "Wallström, S. H. J.",
+  "second_author": "Danilovich, T.",
+  "n_authors": 38,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "681",
+  "page": "A50",
+  "doi": "10.1051/0004-6361/202347632",
+  "arxiv": "2312.03467",
+  "citations": 22,
+  "stars": [
+   "kw-sgr",
+   "ah-sco",
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "KW Sgr": "kw-sgr",
+   "AH Sco": "ah-sco",
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2024,
+  "control": false
+ },
+ {
+  "bibcode": "2024A&A...683A..19G",
+  "title": "The effect of winds on atmospheric layers of red supergiants II. Modelling VLTI/GRAVITY and MATISSE observations of AH Sco, KW Sgr, V602 Car, CK Car, and V460 Car",
+  "year": 2024,
+  "first_author": "González-Torà, G.",
+  "second_author": "Wittkowski, M.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "683",
+  "page": "A19",
+  "doi": "10.1051/0004-6361/202348047",
+  "arxiv": "2312.12521",
+  "citations": 8,
+  "stars": [
+   "ah-sco",
+   "kw-sgr",
+   "v602-car",
+   "ck-car",
+   "v460-car"
+  ],
+  "target_ids": {
+   "AH Sco": "ah-sco",
+   "KW Sgr": "kw-sgr",
+   "V602 Car": "v602-car",
+   "CK Car": "ck-car",
+   "V460 Car": "v460-car"
+  },
+  "search_year": 2024,
+  "control": false
+ },
+ {
+  "bibcode": "2024AJ....167...94H",
+  "title": "The Hidden Clumps in VY CMa Uncovered by the Atacama Large Millimeter/submillimeter Array",
+  "year": 2024,
+  "first_author": "Humphreys, Roberta M.",
+  "second_author": "Richards, A. M. S.",
+  "n_authors": 6,
+  "journal": "The Astronomical Journal",
+  "volume": "167",
+  "page": "94",
+  "doi": "10.3847/1538-3881/ad1dd7",
+  "arxiv": "2401.14467",
+  "citations": 15,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2024,
+  "control": false
+ },
+ {
+  "bibcode": "2024ApJ...971L..43R",
+  "title": "PO and PN in the Envelope of VY Canis Majoris: Elucidating the Chemistry and Origin of Phosphorus",
+  "year": 2024,
+  "first_author": "Ravi, R.",
+  "second_author": "Singh, A. P.",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "971",
+  "page": "L43",
+  "doi": "10.3847/2041-8213/ad6660",
+  "arxiv": null,
+  "citations": 5,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2024,
+  "control": false
+ },
+ {
+  "bibcode": "2024ApJ...974..113A",
+  "title": "CHARA Near-infrared Imaging of the Yellow Hypergiant Star ρ Cassiopeiae: Convection Cells and Circumstellar Envelope",
+  "year": 2024,
+  "first_author": "Anugu, Narsireddy",
+  "second_author": "Baron, Fabien",
+  "n_authors": 21,
+  "journal": "The Astrophysical Journal",
+  "volume": "974",
+  "page": "113",
+  "doi": "10.3847/1538-4357/ad6b2b",
+  "arxiv": "2408.02756",
+  "citations": 3,
+  "stars": [
+   "rho-cas"
+  ],
+  "target_ids": {
+   "ρ Cas": "rho-cas"
+  },
+  "search_year": 2024,
+  "control": false
+ },
+ {
+  "bibcode": "2024MNRAS.527L..88D",
+  "title": "Images of Betelgeuse with VLTI/MATISSE across the Great Dimming",
+  "year": 2024,
+  "first_author": "Drevon, J.",
+  "second_author": "Millour, F.",
+  "n_authors": 37,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "527",
+  "page": "L88",
+  "doi": "10.1093/mnrasl/slad138",
+  "arxiv": "2401.12404",
+  "citations": 12,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "Betelgeuse": "alf-ori"
+  },
+  "search_year": 2024,
+  "control": false
+ },
+ {
   "bibcode": "2025A&A...698A.179D",
   "title": "The circumstellar environment around the extreme Galactic red supergiant NML Cygni: Dense, dusty, and asymmetric",
   "year": 2025,

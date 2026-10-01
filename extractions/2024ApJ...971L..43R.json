@@ -1,0 +1,809 @@
+{
+ "bibcode": "2024ApJ...971L..43R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
+  "prompt_sha256": "4a28ed9a4a2c1993d3d678b7ee73870255deae9d98700d9bb265371a7f2e88ec",
+  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "sources": {
+   "markdown": {
+    "chars": 39558,
+    "sha256": "d3e44e9f227f3a4a643e3af940708ed61c472d184df476ee77f4f17819193b4a"
+   }
+  },
+  "source_sha256": "d3e44e9f227f3a4a643e3af940708ed61c472d184df476ee77f4f17819193b4a",
+  "started": "2026-09-30T22:18:25+00:00",
+  "finished": "2026-09-30T22:19:10+00:00",
+  "conversation_id": "9ab60ddc-c500-4456-ae3c-7680a36a2655",
+  "usage": {
+   "input_tokens": 26274,
+   "output_tokens": 3848,
+   "thinking_tokens": 645,
+   "cache_read_tokens": 4693,
+   "cache_write_tokens": 21579,
+   "total_tokens": 30122,
+   "cost_usd": 0.2505386
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T22:18:56+00:00",
+    "seconds": 30.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "9ab60ddc-c500-4456-ae3c-7680a36a2655",
+    "usage": {
+     "input_tokens": 26274,
+     "output_tokens": 3848,
+     "thinking_tokens": 645,
+     "cache_read_tokens": 4693,
+     "cache_write_tokens": 21579,
+     "total_tokens": 30122,
+     "cost_usd": 0.2505386
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
+   "prompt_sha256": "4056f3a85d343a1368931b31684cdc13a291d67d036d3e5c8b1aab38fb6f8158",
+   "notes": "Added the systemic velocity VLSR ∼20–21 km/s measured from the PO and PN lines; no molecular records or quantities were missing.",
+   "added": [
+    "parameter VY CMa systemic_velocity=20-21"
+   ],
+   "attempts": [
+    {
+     "at": "2026-09-30T22:19:10+00:00",
+     "seconds": 13.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "1f845da2-2330-42c7-9346-ed6671b93482",
+     "usage": {
+      "input_tokens": 46522,
+      "output_tokens": 1046,
+      "thinking_tokens": 415,
+      "cache_read_tokens": 3205,
+      "cache_write_tokens": 43315,
+      "total_tokens": 47568,
+      "cost_usd": 0.368089
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2024ApJ...971L..43R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA Band 6 images, combined with ARO SMT data, of PO, PN, NS and SiO in the circumstellar envelope of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The J = 5.5 → 4.5 and J = 5 → 4 transitions of PO and PN, respectively, have been imaged in the envelope of hypergiant star VY Canis Majoris (VY CMa) using the Atacama Large Millimeter/submillimeter Array with angular resolutions of 0 2 and 1 5"
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper combines ALMA Band 6 images with ARO SMT data to map PO and PN (plus NS and SiO) in the VY CMa envelope, and derives ESCAPADE non-LTE abundances for PO and PN. PN is split into two records, because the paper assigns the star-centred spherical emission (LTE chemistry) and the SW Fan/cloudlet emission (shock formation) different origins; HCN and the 12C/13C ratio are cited from Singh et al. 2023, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6 (two configurations) combined with ARO SMT",
+    "spectral_coverage": "216.0–269.3 GHz",
+    "sensitivity": "off-source rms noise per channel <1mJy",
+    "beam": "0.2\" and 1.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "These data are part of a set of observations covering molecular lines between 216.0 and 269.3 GHz"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "PO",
+    "status": "detected",
+    "transitions": [
+     "J = 5.5 → 4.5 e",
+     "J = 5.5 → 4.5 f"
+    ],
+    "region": "spherical, star-centred region with radius ~60 R* (0.5\"); absent from the SW Fan and the cloudlets",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.4e-7",
+      "error": "0.5e-7",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE radiative transfer (escape probability)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "The fractional abundances of PO and PN in the spherical source in the envelope of VY CMa are f = 1.4 (0.5) × 10 -7 and 4.4 (1.5) × 10 -8 , respectively, relative to H2."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "the emission of PO is confined to within 0.5″ of the star, or 60 R*, in a roughly circular shape"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PN",
+    "status": "detected",
+    "transitions": [
+     "J = 5 → 4"
+    ],
+    "region": "spherical, star-centred region (~60 R*)",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.4e-8",
+      "error": "1.5e-8",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE radiative transfer (escape probability)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "The fractional abundances of PO and PN in the spherical source in the envelope of VY CMa are f = 1.4 (0.5) × 10 -7 and 4.4 (1.5) × 10 -8 , respectively, relative to H2."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "PN emission has almost an identical distribution with a similar elongation."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PN",
+    "status": "detected",
+    "transitions": [
+     "J = 5 → 4"
+    ],
+    "region": "extended shocked material: SW Fan (~1.5–2\" southwest) and Cloudlets I–IV (1.25–2\" to the north, east and west)",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "0.2e-8 - 2.6e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE, asymmetric wind (cone) approximation for the SW Fan",
+      "components": "SW Fan and Cloudlets I–IV, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| ...        | Cloudlet II  | ∼0.2 ×10 -8         |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| ...        | SW Fan       | (2.6 ± 0.9) × 10 -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "However, PN also has weaker emission reaching 1 5 to the southwest, present in an outflow resembling a \"fan\" structure about 2″ across."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NS",
+    "status": "detected",
+    "transitions": [
+     "J = 5.5 → 4.5 e"
+    ],
+    "region": "SW Fan and Cloudlets I–IV",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "NS (dipole moment: 1.81D) is very prominent in the SW Fan and the four cloudlets and shows a remarkable similarity to PN."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J = 5 → 4 (v = 0)"
+    ],
+    "region": "SW Fan and other structures; not present in the cloudlets",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "SiO emission is clearly present in the SW Fan but not in the cloudlets, although it traces other structures."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "transitions": [
+     "J = 19 → 18, v = 1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Note that the f line has a weak, blue-shifted \"shoulder\" arising from the J = 19 → 18 transition of Na 37 Cl, v = 1."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.4e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": "R* = 1.4e14 cm; no conversion to R_sun is given"
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1140",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "20.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "VLSR based on CO spectra"
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3000-3500",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 3250,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "photospheric temperature"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2024ApJ...971L..43R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new ALMA Band 6 images, combined with ARO SMT data, of PO, PN, NS and SiO in the circumstellar envelope of the red hypergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The J = 5.5 → 4.5 and J = 5 → 4 transitions of PO and PN, respectively, have been imaged in the envelope of hypergiant star VY Canis Majoris (VY CMa) using the Atacama Large Millimeter/submillimeter Array with angular resolutions of 0 2 and 1 5\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper combines ALMA Band 6 images with ARO SMT data to map PO and PN (plus NS and SiO) in the VY CMa envelope, and derives ESCAPADE non-LTE abundances for PO and PN. PN is split into two records, because the paper assigns the star-centred spherical emission (LTE chemistry) and the SW Fan/cloudlet emission (shock formation) different origins; HCN and the 12C/13C ratio are cited from Singh et al. 2023, so they are not extracted.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ALMA Band 6 (two configurations) combined with ARO SMT\",\"spectral_coverage\":\"216.0–269.3 GHz\",\"sensitivity\":\"off-source rms noise per channel <1mJy\",\"beam\":\"0.2\\\" and 1.5\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"These data are part of a set of observations covering molecular lines between 216.0 and 269.3 GHz\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"PO\",\"status\":\"detected\",\"transitions\":[\"J = 5.5 → 4.5 e\",\"J = 5.5 → 4.5 f\"],\"region\":\"spherical, star-centred region with radius ~60 R* (0.5\\\"); absent from the SW Fan and the cloudlets\",\"facility\":\"ALMA Band 6 + ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.4e-7\",\"error\":\"0.5e-7\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE radiative transfer (escape probability)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"The fractional abundances of PO and PN in the spherical source in the envelope of VY CMa are f = 1.4 (0.5) × 10 -7 and 4.4 (1.5) × 10 -8 , respectively, relative to H2.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"the emission of PO is confined to within 0.5″ of the star, or 60 R*, in a roughly circular shape\"}},{\"target\":\"VY CMa\",\"species\":\"PN\",\"status\":\"detected\",\"transitions\":[\"J = 5 → 4\"],\"region\":\"spherical, star-centred region (~60 R*)\",\"facility\":\"ALMA Band 6 + ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4.4e-8\",\"error\":\"1.5e-8\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE radiative transfer (escape probability)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"The fractional abundances of PO and PN in the spherical source in the envelope of VY CMa are f = 1.4 (0.5) × 10 -7 and 4.4 (1.5) × 10 -8 , respectively, relative to H2.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"PN emission has almost an identical distribution with a similar elongation.\"}},{\"target\":\"VY CMa\",\"species\":\"PN\",\"status\":\"detected\",\"transitions\":[\"J = 5 → 4\"],\"region\":\"extended shocked material: SW Fan (~1.5–2\\\" southwest) and Cloudlets I–IV (1.25–2\\\" to the north, east and west)\",\"facility\":\"ALMA Band 6 + ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"0.2e-8 - 2.6e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE, asymmetric wind (cone) approximation for the SW Fan\",\"components\":\"SW Fan and Cloudlets I–IV, Table 2\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| ...        | Cloudlet II  | ∼0.2 ×10 -8         |\"},\"evidence_max\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| ...        | SW Fan       | (2.6 ± 0.9) × 10 -8 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"However, PN also has weaker emission reaching 1 5 to the southwest, present in an outflow resembling a \\\"fan\\\" structure about 2″ across.\"}},{\"target\":\"VY CMa\",\"species\":\"NS\",\"status\":\"detected\",\"transitions\":[\"J = 5.5 → 4.5 e\"],\"region\":\"SW Fan and Cloudlets I–IV\",\"facility\":\"ALMA Band 6 + ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"NS (dipole moment: 1.81D) is very prominent in the SW Fan and the four cloudlets and shows a remarkable similarity to PN.\"}},{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"J = 5 → 4 (v = 0)\"],\"region\":\"SW Fan and other structures; not present in the cloudlets\",\"facility\":\"ALMA Band 6 + ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"SiO emission is clearly present in the SW Fan but not in the cloudlets, although it traces other structures.\"}},{\"target\":\"VY CMa\",\"species\":\"Na37Cl\",\"status\":\"detected\",\"transitions\":[\"J = 19 → 18, v = 1\"],\"region\":\"\",\"facility\":\"ALMA Band 6 + ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Note that the f line has a weak, blue-shifted \\\"shoulder\\\" arising from the J = 19 → 18 transition of Na 37 Cl, v = 1.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":40,\"origin\":\"adopted\",\"cited\":\"Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1.4e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022\",\"note\":\"R* = 1.4e14 cm; no conversion to R_sun is given\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1140\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.14,\"origin\":\"adopted\",\"cited\":\"Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"20.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"VLSR based on CO spectra\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3000-3500\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":3250,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"photospheric temperature\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2024ApJ...971L..43R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA Band 6 images, combined with ARO SMT data, of PO, PN, NS and SiO in the circumstellar envelope of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The J = 5.5 → 4.5 and J = 5 → 4 transitions of PO and PN, respectively, have been imaged in the envelope of hypergiant star VY Canis Majoris (VY CMa) using the Atacama Large Millimeter/submillimeter Array with angular resolutions of 0 2 and 1 5"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper combines ALMA Band 6 images with ARO SMT data to map PO and PN (plus NS and SiO) in the VY CMa envelope, and derives ESCAPADE non-LTE abundances for PO and PN. PN is split into two records, because the paper assigns the star-centred spherical emission (LTE chemistry) and the SW Fan/cloudlet emission (shock formation) different origins; HCN and the 12C/13C ratio are cited from Singh et al. 2023, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6 (two configurations) combined with ARO SMT",
+    "spectral_coverage": "216.0–269.3 GHz",
+    "sensitivity": "off-source rms noise per channel <1mJy",
+    "beam": "0.2\" and 1.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "These data are part of a set of observations covering molecular lines between 216.0 and 269.3 GHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "PO",
+    "status": "detected",
+    "transitions": [
+     "J = 5.5 → 4.5 e",
+     "J = 5.5 → 4.5 f"
+    ],
+    "region": "spherical, star-centred region with radius ~60 R* (0.5\"); absent from the SW Fan and the cloudlets",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.4e-7",
+      "error": "0.5e-7",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE radiative transfer (escape probability)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "The fractional abundances of PO and PN in the spherical source in the envelope of VY CMa are f = 1.4 (0.5) × 10 -7 and 4.4 (1.5) × 10 -8 , respectively, relative to H2."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "the emission of PO is confined to within 0.5″ of the star, or 60 R*, in a roughly circular shape"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.4e-7",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PN",
+    "status": "detected",
+    "transitions": [
+     "J = 5 → 4"
+    ],
+    "region": "spherical, star-centred region (~60 R*)",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.4e-8",
+      "error": "1.5e-8",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE radiative transfer (escape probability)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "The fractional abundances of PO and PN in the spherical source in the envelope of VY CMa are f = 1.4 (0.5) × 10 -7 and 4.4 (1.5) × 10 -8 , respectively, relative to H2."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "PN emission has almost an identical distribution with a similar elongation."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "4.4e-8",
+       "tokens": [
+        "4.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PN",
+    "status": "detected",
+    "transitions": [
+     "J = 5 → 4"
+    ],
+    "region": "extended shocked material: SW Fan (~1.5–2\" southwest) and Cloudlets I–IV (1.25–2\" to the north, east and west)",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "0.2e-8 - 2.6e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE, asymmetric wind (cone) approximation for the SW Fan",
+      "components": "SW Fan and Cloudlets I–IV, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| ...        | Cloudlet II  | ∼0.2 ×10 -8         |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| ...        | SW Fan       | (2.6 ± 0.9) × 10 -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "However, PN also has weaker emission reaching 1 5 to the southwest, present in an outflow resembling a \"fan\" structure about 2″ across."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.2e-8 - 2.6e-8",
+       "tokens": [
+        "0.2",
+        "2.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 5
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NS",
+    "status": "detected",
+    "transitions": [
+     "J = 5.5 → 4.5 e"
+    ],
+    "region": "SW Fan and Cloudlets I–IV",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "NS (dipole moment: 1.81D) is very prominent in the SW Fan and the four cloudlets and shows a remarkable similarity to PN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "J = 5 → 4 (v = 0)"
+    ],
+    "region": "SW Fan and other structures; not present in the cloudlets",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "SiO emission is clearly present in the SW Fan but not in the cloudlets, although it traces other structures."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "transitions": [
+     "J = 19 → 18, v = 1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6 + ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Note that the f line has a weak, blue-shifted \"shoulder\" arising from the J = 19 → 18 transition of Na 37 Cl, v = 1."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.4e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": "R* = 1.4e14 cm; no conversion to R_sun is given",
+    "audit": {
+     "tokens": [
+      "1.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1140",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1140"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "20.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "VLSR based on CO spectra",
+    "audit": {
+     "tokens": [
+      "20.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3000-3500",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 3250,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "photospheric temperature",
+    "audit": {
+     "tokens": [
+      "3000",
+      "3500"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "20-21",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 20.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR velocity of PO and PN lines, stated as the systemic velocity of the star",
+    "audit": {
+     "tokens": [
+      "20",
+      "21"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2024,
+ "audit_summary": {
+  "exact": 6
+ }
+}

@@ -1,5 +1,86 @@
 [
  {
+  "id": "ah-sco",
+  "status": "queued",
+  "names_seen": [
+   "AH Sco"
+  ],
+  "found_in": [
+   "2024A&A...681A..50W",
+   "2024A&A...683A..19G"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* AH Sco",
+  "resolved_by": "AH Sco",
+  "name": "AH Sco",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "17 11 17.01",
+  "dec": "-32 19 30.7",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20AH%20Sco",
+  "aliases": [
+   "2MASS J17111702-3219308",
+   "AAVSO 1704-32",
+   "AN 223.1907",
+   "CD-32 12429",
+   "CPC 17 9041",
+   "CPD-32 4382",
+   "GEN# +1.00155161",
+   "GSC 07365-00527",
+   "Gaia DR2 5979926504430920192",
+   "Gaia DR3 5979926504430920192",
+   "HD 155161",
+   "HIC 84071",
+   "HIP 84071",
+   "IRAS 17080-3215",
+   "IRC -30282"
+  ],
+  "ascii": "AH Sco"
+ },
+ {
+  "id": "alf-ori",
+  "status": "queued",
+  "names_seen": [
+   "Betelgeuse",
+   "α Ori"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D",
+   "2024MNRAS.527L..88D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "* alf Ori",
+  "resolved_by": "α Ori",
+  "name": "alf Ori",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "05 55 10.30",
+  "dec": "+07 24 25.4",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20alf%20Ori",
+  "aliases": [
+   "58 Ori",
+   "alf Ori",
+   "H 639A",
+   "KAR 1",
+   "2MASS J05551028+0724255",
+   "AAVSO 0549+07",
+   "ADS 4506 AP",
+   "AG+07 681",
+   "BD+07 1055",
+   "CCDM J05552+0724AP",
+   "CSI+07 1055 1",
+   "EIC 108",
+   "FK5 224",
+   "GC 7451",
+   "GCRV 3679"
+  ],
+  "ascii": "alf Ori"
+ },
+ {
   "id": "ba-1-558",
   "status": "queued",
   "names_seen": [
@@ -74,6 +155,300 @@
   "ascii": "BA 1-621"
  },
  {
+  "id": "ck-car",
+  "status": "queued",
+  "names_seen": [
+   "CK Car"
+  ],
+  "found_in": [
+   "2024A&A...683A..19G"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* CK Car",
+  "resolved_by": "CK Car",
+  "name": "CK Car",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "10 24 25.35",
+  "dec": "-60 11 29.0",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20CK%20Car",
+  "aliases": [
+   "2MASS J10242536-6011289",
+   "AAVSO 1020-59",
+   "CD-59 3058",
+   "CPC 20 2972",
+   "CPD-59 2101",
+   "GC 14303",
+   "GCRV 27232",
+   "GSC 08956-01865",
+   "Gaia DR1 5254827443673628288",
+   "Gaia DR2 5254827443673628288",
+   "Gaia DR3 5254827443673628288",
+   "HD 90382",
+   "IRAS 10226-5956",
+   "LLNS 1082",
+   "PPM 357970"
+  ],
+  "ascii": "CK Car"
+ },
+ {
+  "id": "f01",
+  "status": "queued",
+  "names_seen": [
+   "F01"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F01",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F01"
+ },
+ {
+  "id": "f02",
+  "status": "queued",
+  "names_seen": [
+   "F02"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F02",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F02"
+ },
+ {
+  "id": "f03",
+  "status": "queued",
+  "names_seen": [
+   "F03"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F03",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F03"
+ },
+ {
+  "id": "f04",
+  "status": "queued",
+  "names_seen": [
+   "F04"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F04",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F04"
+ },
+ {
+  "id": "f05",
+  "status": "queued",
+  "names_seen": [
+   "F05"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F05",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F05"
+ },
+ {
+  "id": "f06",
+  "status": "queued",
+  "names_seen": [
+   "F06"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F06",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F06"
+ },
+ {
+  "id": "f07",
+  "status": "queued",
+  "names_seen": [
+   "F07"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F07",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F07"
+ },
+ {
+  "id": "f08",
+  "status": "queued",
+  "names_seen": [
+   "F08"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F08",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F08"
+ },
+ {
+  "id": "f09",
+  "status": "queued",
+  "names_seen": [
+   "F09"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F09",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F09"
+ },
+ {
+  "id": "f10",
+  "status": "queued",
+  "names_seen": [
+   "F10"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F10",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F10"
+ },
+ {
+  "id": "f11",
+  "status": "queued",
+  "names_seen": [
+   "F11"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F11",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F11"
+ },
+ {
+  "id": "f12",
+  "status": "queued",
+  "names_seen": [
+   "F12"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F12",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F12"
+ },
+ {
+  "id": "f13",
+  "status": "queued",
+  "names_seen": [
+   "F13"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F13",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F13"
+ },
+ {
+  "id": "f14",
+  "status": "queued",
+  "names_seen": [
+   "F14"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F14",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F14"
+ },
+ {
+  "id": "f15",
+  "status": "queued",
+  "names_seen": [
+   "F15"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "F15",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "F15"
+ },
+ {
   "id": "hd-144812",
   "status": "queued",
   "names_seen": [
@@ -114,6 +489,46 @@
   "ascii": "HD 144812"
  },
  {
+  "id": "kw-sgr",
+  "status": "queued",
+  "names_seen": [
+   "KW Sgr"
+  ],
+  "found_in": [
+   "2024A&A...681A..50W",
+   "2024A&A...683A..19G"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* KW Sgr",
+  "resolved_by": "KW Sgr",
+  "name": "KW Sgr",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "17 52 00.72",
+  "dec": "-28 01 20.5",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20KW%20Sgr",
+  "aliases": [
+   "2MASS J17520073-2801205",
+   "AAVSO 1745-28",
+   "CD-27 12032",
+   "GSC 06849-00057",
+   "Gaia DR2 4063462206570029312",
+   "Gaia DR3 4063462206570029312",
+   "HD 316496",
+   "HIC 87433",
+   "HIP 87433",
+   "IRAS 17488-2800",
+   "IRC -30326",
+   "JP11 309",
+   "RAFGL 2017",
+   "SV* HV 4477",
+   "TIC 131024903"
+  ],
+  "ascii": "KW Sgr"
+ },
+ {
   "id": "lggs-j004229-87+410551-8",
   "status": "queued",
   "names_seen": [
@@ -141,6 +556,45 @@
    "[V62] 234"
   ],
   "ascii": "LGGS J004229.87+410551.8"
+ },
+ {
+  "id": "mu-cep",
+  "status": "queued",
+  "names_seen": [
+   "µ Cep"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "* mu. Cep",
+  "resolved_by": "µ Cep",
+  "name": "mu. Cep",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "21 43 30.45",
+  "dec": "+58 46 48.1",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20mu.%20Cep",
+  "aliases": [
+   "mu. Cep",
+   "2MASS J21433045+5846480",
+   "AAVSO 2140+58",
+   "ADS 15271 A",
+   "AG+58 1378",
+   "BD+58 2316",
+   "CCDM J21435+5847A",
+   "CSI+58 2316 1",
+   "Cl Trumpler 37 1319",
+   "Trumpler 37 MMU 1319",
+   "DO 40029",
+   "GC 30440",
+   "GCRV 13658",
+   "GSC 03979-01616",
+   "Gaia DR2 2202630001591176064"
+  ],
+  "ascii": "mu. Cep"
  },
  {
   "id": "nml-cyg",
@@ -182,6 +636,45 @@
   "ascii": "NML Cyg"
  },
  {
+  "id": "rho-cas",
+  "status": "queued",
+  "names_seen": [
+   "ρ Cas"
+  ],
+  "found_in": [
+   "2024ApJ...974..113A"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "* rho Cas",
+  "resolved_by": "ρ Cas",
+  "name": "rho Cas",
+  "otype": "LP*",
+  "type": "Evolved massive star",
+  "ra": "23 54 23.03",
+  "dec": "+57 29 57.7",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20rho%20Cas",
+  "aliases": [
+   "7 Cas",
+   "rho Cas",
+   "2MASS J23542302+5729578",
+   "AAVSO 2349+56",
+   "AG+57 1709",
+   "AN 67.1901",
+   "BD+56 3111",
+   "DO 43798",
+   "CDS 1510",
+   "FK5 899",
+   "GC 33160",
+   "GCRV 14955",
+   "GEN# +1.00224014",
+   "GSC 04009-02605",
+   "Gaia DR2 1998148532776177664"
+  ],
+  "ascii": "rho Cas"
+ },
+ {
   "id": "stephenson-2-dfk-52",
   "status": "queued",
   "names_seen": [
@@ -213,6 +706,164 @@
    }
   },
   "ascii": "Stephenson 2 DFK 52"
+ },
+ {
+  "id": "v460-car",
+  "status": "queued",
+  "names_seen": [
+   "V460 Car"
+  ],
+  "found_in": [
+   "2024A&A...683A..19G"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* V460 Car",
+  "resolved_by": "V460 Car",
+  "name": "V460 Car",
+  "otype": "LP*",
+  "type": "Evolved massive star",
+  "ra": "07 59 37.54",
+  "dec": "-60 35 13.4",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V460%20Car",
+  "aliases": [
+   "2MASS J07593754-6035134",
+   "CD-60 2005",
+   "CPC 20.1 2029",
+   "CPD-60 1018",
+   "NGC 2516 AR 260",
+   "NGC 2516 DAC 64",
+   "NGC 2516 EGG B",
+   "NGC 2516 MMU 110",
+   "GC 10873",
+   "GCRV 5339",
+   "GEN# +2.25160110",
+   "GSC 08911-03387",
+   "Gaia DR2 5290818758516639104",
+   "Gaia DR3 5290818758516639104",
+   "HD 66342"
+  ],
+  "ascii": "V460 Car"
+ },
+ {
+  "id": "v602-car",
+  "status": "queued",
+  "names_seen": [
+   "V602 Car"
+  ],
+  "found_in": [
+   "2024A&A...683A..19G"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* V602 Car",
+  "resolved_by": "V602 Car",
+  "name": "V602 Car",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "11 13 29.97",
+  "dec": "-60 05 28.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V602%20Car",
+  "aliases": [
+   "2MASS J11132996-6005288",
+   "BM V 260",
+   "CD-59 3623",
+   "CPD-59 3213",
+   "GCRV 26025",
+   "GSC 08959-00707",
+   "Gaia DR2 5337759383848553984",
+   "Gaia DR3 5337759383861931904",
+   "HD 97671",
+   "IRAS 11113-5949",
+   "LLNS 4467",
+   "PPM 778373",
+   "TIC 467450857",
+   "TYC 8959-707-1",
+   "UCAC3 60-159611"
+  ],
+  "ascii": "V602 Car"
+ },
+ {
+  "id": "vx-sgr",
+  "status": "queued",
+  "names_seen": [
+   "VX Sgr"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D",
+   "2024A&A...681A..50W"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* VX Sgr",
+  "resolved_by": "VX Sgr",
+  "name": "VX Sgr",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 08 04.04",
+  "dec": "-22 13 26.6",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20VX%20Sgr",
+  "aliases": [
+   "2MASS J18080404-2213266",
+   "AAVSO 1802-22",
+   "AN 271.1904",
+   "BAaDE ce3a-00110",
+   "BD-22 4575",
+   "CD-22 12589",
+   "GEN# +1.00165674",
+   "GSC 06276-00721",
+   "Gaia DR2 4069737050648231424",
+   "Gaia DR3 4069737050648231424",
+   "HD 165674",
+   "HIC 88838",
+   "HIP 88838",
+   "IRAS 18050-2213",
+   "IRC -20431"
+  ],
+  "ascii": "VX Sgr"
+ },
+ {
+  "id": "vy-cma",
+  "status": "queued",
+  "names_seen": [
+   "VY CMa"
+  ],
+  "found_in": [
+   "2024AJ....167...94H",
+   "2024ApJ...971L..43R"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* VY CMa",
+  "resolved_by": "VY CMa",
+  "name": "VY CMa",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "07 22 58.32",
+  "dec": "-25 46 03.1",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20VY%20CMa",
+  "aliases": [
+   "B 719",
+   "2MASS J07225830-2546030",
+   "AAVSO 0718-25",
+   "ADS 6033 AB",
+   "AN 60.1931",
+   "CD-25 4441",
+   "CPD-25 2286",
+   "GCRV 4908",
+   "GCRV 27369",
+   "GCRV 27408",
+   "GEN# +1.00058061",
+   "GSC 06541-02525",
+   "HD 58061",
+   "HIC 35793",
+   "HIP 35793"
+  ],
+  "ascii": "VY CMa"
  },
  {
   "id": "wb92a-895",

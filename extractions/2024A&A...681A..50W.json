@@ -1,0 +1,3921 @@
+{
+ "bibcode": "2024A&A...681A..50W",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
+  "prompt_sha256": "3098e395804a75c6538f3350bb9604c95cee022899db4a3cb8b267f7e1aef28e",
+  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "sources": {
+   "markdown": {
+    "chars": 156948,
+    "sha256": "d4b4ea9e5a1307c61e2bbca9a8c1a0643675a12b4bea1b23b6036aea8ff94a26"
+   }
+  },
+  "source_sha256": "d4b4ea9e5a1307c61e2bbca9a8c1a0643675a12b4bea1b23b6036aea8ff94a26",
+  "started": "2026-09-30T22:16:35+00:00",
+  "finished": "2026-09-30T22:19:30+00:00",
+  "conversation_id": "5faca5fc-183a-4b1d-a967-799888615eef",
+  "usage": {
+   "input_tokens": 73949,
+   "output_tokens": 17911,
+   "thinking_tokens": 4754,
+   "cache_read_tokens": 4693,
+   "cache_write_tokens": 69254,
+   "total_tokens": 91860,
+   "cost_usd": 0.9131986
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T22:18:47+00:00",
+    "seconds": 131.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "5faca5fc-183a-4b1d-a967-799888615eef",
+    "usage": {
+     "input_tokens": 73949,
+     "output_tokens": 17911,
+     "thinking_tokens": 4754,
+     "cache_read_tokens": 4693,
+     "cache_write_tokens": 69254,
+     "total_tokens": 91860,
+     "cost_usd": 0.9131986
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
+   "prompt_sha256": "90e01155f42de4438cb5a39d1a6b4225862fdd737d92a7e80da494cbfe065632",
+   "notes": "Added non-detections for PO, NaCl, KCl (KW Sgr), C17O and AlCl (AH Sco, VX Sgr), plus RSG spectral types and Table 3 original literature mass-loss rates and distances.",
+   "added": [
+    "record KW Sgr PO (not_detected, 0 quantities)",
+    "record KW Sgr NaCl (not_detected, 0 quantities)",
+    "record KW Sgr KCl (not_detected, 0 quantities)",
+    "transition KW Sgr PO C17O",
+    "transition KW Sgr PO AlCl",
+    "record AH Sco C17O (not_detected, 0 quantities)",
+    "record VX Sgr C17O (not_detected, 0 quantities)",
+    "record AH Sco AlCl (not_detected, 0 quantities)",
+    "record VX Sgr AlCl (not_detected, 0 quantities)",
+    "parameter AH Sco spectral_type=RSG",
+    "parameter VX Sgr spectral_type=RSG",
+    "parameter AH Sco mass_loss_rate=8.0E-06",
+    "parameter KW Sgr mass_loss_rate=5.6E-06",
+    "parameter VX Sgr mass_loss_rate=6.1E-05",
+    "parameter AH Sco distance=2000",
+    "parameter KW Sgr distance=3000"
+   ],
+   "attempts": [
+    {
+     "at": "2026-09-30T22:19:30+00:00",
+     "seconds": 43.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "a166802b-1fc4-486b-9afa-6264a0117635",
+     "usage": {
+      "input_tokens": 154747,
+      "output_tokens": 4314,
+      "thinking_tokens": 1670,
+      "cache_read_tokens": 3205,
+      "cache_write_tokens": 151540,
+      "total_tokens": 159061,
+      "cost_usd": 1.299249
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2024A&A...681A..50W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "ATOMIUM ALMA Band 6 line survey reporting molecular detections in the circumstellar envelopes of a sample that includes three red supergiants (KW Sgr, AH Sco, VX Sgr).",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.1",
+    "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
+   }
+  },
+  "targets": [
+   "KW Sgr",
+   "AH Sco",
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper gives the molecular inventory from ALMA Band 6 (ATOMIUM) for 17 O-rich AGB stars and red supergiants. Records were extracted only for the three RSGs (KW Sgr, AH Sco, VX Sgr), using the detections the paper assigns to them in Fig. 1 and the text, plus the 29Si/30Si ratio from SiS isotopologues in VX Sgr. The AGB stars are outside the atlas scope.",
+  "observations": [
+   {
+    "targets": [
+     "KW Sgr",
+     "AH Sco",
+     "VX Sgr"
+    ],
+    "facility": "ALMA Band 6 (ATOMIUM, 16 tunings, three array configurations)",
+    "spectral_coverage": "∼213-270 GHz",
+    "sensitivity": "∼ 1-5 mJy per spectral channel (0.9765625 MHz, 1.1-1.4 km s-1)",
+    "beam": "∼0.02″-0.05″ (high), ∼0.2″-0.5″ (medium), ∼0.8″-1.4″ (low)",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The ATOMIUM ALMA Large Programme covers a frequency range of ∼213-270 GHz in 16 spectral tunings, with a total bandwidth of 27 GHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "KW Sgr",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "All sources show vibrationally excited (up to � = 4) lines of SiO except the line-poor KW Sgr (up to � = 2)"
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "NJ = 55 - 44",
+     "NJ = 65 - 54"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "The line-poor RSG KW Sgr was detected in SO but not in SO2."
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "SO2",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "The line-poor RSG KW Sgr was detected in SO but not in SO2."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "For example, in CO the smallest rmax of 29 R⋆ in the line-poor RSG KW Sgr is much smaller than the next smallest value of 530 R⋆ in AH Sco."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "all four sources show their 13 C isotopologues and the CO � = 1 transition"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "v2=0",
+     "v2=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2 J=5-4",
+     "v=3",
+     "v=4"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| AH Sco   | SiO � = 2 J = 5 - 4 |    214.089 | high       | 0.04             |        1.103 |"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "CS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "AlF",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "H2S",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "AlOH",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "AlO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "v=0 NJ = 55 - 44",
+     "v=0 NJ = 65 - 54",
+     "v=1 NJ = 67 - 56"
+    ],
+    "region": "centralized distribution",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.4.2",
+     "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "34SO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "33SO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "v=0 JKa,Kc = 140,14 - 131,13",
+     "v2=1",
+     "v2=2 (tentative)"
+    ],
+    "region": "centralized distribution",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "34SO2",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "PO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "PO in the vibrationally excited � = 1 transition, detected in the RSG AH Sco and the AGB stars IRC+10011, IRC10529, R Hya, and S Pav."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "TiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr."
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "OH",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "NaCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "KCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "NS",
+    "status": "tentative",
+    "transitions": [
+     "v=0 J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f",
+     "J = 11/2 - 9/2, Ω = 1/2, F = 11/2 - 9/2 f"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.6",
+     "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "all four sources show their 13 C isotopologues and the CO � = 1 transition"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "v2=0",
+     "v2=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "29SiS",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "± 1",
+      "limit": "none",
+      "unit": "29Si/30Si (29SiS/30SiS)",
+      "method": "integrated intensity ratio of optically thin v=0 lines, frequency corrected",
+      "evidence": {
+       "page": 15,
+       "location": "Table 6",
+       "quote": "| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.5",
+     "quote": "The high 29 Si/ 30 Si ratio of 4 ± 1 measured in VX Sgr is outside the range of almost all measured Si ratios in evolved stars and in the local galaxy in general."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "30SiS",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Table 6",
+     "quote": "| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "CS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "13CS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "AlF",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2S",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "AlOH",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "AlO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "v=0 NJ = 55 - 44",
+     "v=0 NJ = 65 - 54",
+     "v=1 NJ = 67 - 56"
+    ],
+    "region": "shell-like distribution",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.4.2",
+     "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "34SO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "33SO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "v=0 JKa,Kc = 140,14 - 131,13",
+     "v2=1",
+     "v1=1 (tentative)"
+    ],
+    "region": "shell-like distribution",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "34SO2",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "PO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "TiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "out to 65 R*",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "TiO2",
+    "status": "detected",
+    "transitions": [],
+    "region": "inner wind, 14 R* extent",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "Another surprising observation is that TiO extends further out than TiO2 in the only star where TiO2 is detected: the RSG VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "transitions": [
+     "v=0 doublets"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "OH is detected in 6/17 sources, of which five show both detected � = 0 doublets: R Aql, R Hya, S Pav, T Mic, and VX Sgr."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "NaCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "KCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "NS",
+    "status": "tentative",
+    "transitions": [
+     "v=0 J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f",
+     "J = 11/2 - 9/2, Ω = 1/2, F = 11/2 - 9/2 f"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.6",
+     "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "KW Sgr",
+    "param": "spectral_type",
+    "value": "M2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "RSG"
+   },
+   {
+    "target": "KW Sgr",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "radius",
+    "value": "7.0E+13",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 70000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from angular diameter and distance"
+   },
+   {
+    "target": "KW Sgr",
+    "param": "mass_loss_rate",
+    "value": "3.6E-06",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 3.6e-06,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": "scaled to new distance"
+   },
+   {
+    "target": "KW Sgr",
+    "param": "expansion_velocity",
+    "value": "27.7",
+    "unit": "km/s",
+    "limit": "none",
+    "numeric": 27.7,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": ""
+   },
+   {
+    "target": "KW Sgr",
+    "param": "distance",
+    "value": "2400",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.4,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2013)",
+    "note": ""
+   },
+   {
+    "target": "AH Sco",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": ""
+   },
+   {
+    "target": "AH Sco",
+    "param": "radius",
+    "value": "9.8E+13",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 98000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from angular diameter and distance"
+   },
+   {
+    "target": "AH Sco",
+    "param": "mass_loss_rate",
+    "value": "1.0E-05",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann (1990)",
+    "note": "scaled to new distance"
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "35.4",
+    "unit": "km/s",
+    "limit": "none",
+    "numeric": 35.4,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": ""
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2260",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.26,
+    "origin": "adopted",
+    "cited": "Chen & Shen (2008)",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1.0E+14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 100000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from angular diameter and distance"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.0E-05",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 6e-05,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": "scaled to new distance"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "32.9",
+    "unit": "km/s",
+    "limit": "none",
+    "numeric": 32.9,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1560",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.56,
+    "origin": "adopted",
+    "cited": "Chen et al. (2007)",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2024A&A...681A..50W\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"ATOMIUM ALMA Band 6 line survey reporting molecular detections in the circumstellar envelopes of a sample that includes three red supergiants (KW Sgr, AH Sco, VX Sgr).\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively.\"}},\"targets\":[\"KW Sgr\",\"AH Sco\",\"VX Sgr\"],\"paper_notes\":\"The paper gives the molecular inventory from ALMA Band 6 (ATOMIUM) for 17 O-rich AGB stars and red supergiants. Records were extracted only for the three RSGs (KW Sgr, AH Sco, VX Sgr), using the detections the paper assigns to them in Fig. 1 and the text, plus the 29Si/30Si ratio from SiS isotopologues in VX Sgr. The AGB stars are outside the atlas scope.\",\"observations\":[{\"targets\":[\"KW Sgr\",\"AH Sco\",\"VX Sgr\"],\"facility\":\"ALMA Band 6 (ATOMIUM, 16 tunings, three array configurations)\",\"spectral_coverage\":\"∼213-270 GHz\",\"sensitivity\":\"∼ 1-5 mJy per spectral channel (0.9765625 MHz, 1.1-1.4 km s-1)\",\"beam\":\"∼0.02″-0.05″ (high), ∼0.2″-0.5″ (medium), ∼0.8″-1.4″ (low)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1\",\"quote\":\"The ATOMIUM ALMA Large Programme covers a frequency range of ∼213-270 GHz in 16 spectral tunings, with a total bandwidth of 27 GHz.\"}}],\"records\":[{\"target\":\"KW Sgr\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines.\"}},{\"target\":\"KW Sgr\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.3.1\",\"quote\":\"13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.\"}},{\"target\":\"KW Sgr\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines.\"}},{\"target\":\"KW Sgr\",\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.3.1\",\"quote\":\"13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.\"}},{\"target\":\"KW Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\",\"v=2\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"All sources show vibrationally excited (up to � = 4) lines of SiO except the line-poor KW Sgr (up to � = 2)\"}},{\"target\":\"KW Sgr\",\"species\":\"29SiO\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.\"}},{\"target\":\"KW Sgr\",\"species\":\"30SiO\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.\"}},{\"target\":\"KW Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines.\"}},{\"target\":\"KW Sgr\",\"species\":\"SO\",\"status\":\"detected\",\"transitions\":[\"NJ = 55 - 44\",\"NJ = 65 - 54\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":13,\"location\":\"Sect. 3.4\",\"quote\":\"The line-poor RSG KW Sgr was detected in SO but not in SO2.\"}},{\"target\":\"KW Sgr\",\"species\":\"SO2\",\"status\":\"not_detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":13,\"location\":\"Sect. 3.4\",\"quote\":\"The line-poor RSG KW Sgr was detected in SO but not in SO2.\"}},{\"target\":\"AH Sco\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.2\",\"quote\":\"For example, in CO the smallest rmax of 29 R⋆ in the line-poor RSG KW Sgr is much smaller than the next smallest value of 530 R⋆ in AH Sco.\"}},{\"target\":\"AH Sco\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"all four sources show their 13 C isotopologues and the CO � = 1 transition\"}},{\"target\":\"AH Sco\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"v2=0\",\"v2=1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.3.1\",\"quote\":\"Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN.\"}},{\"target\":\"AH Sco\",\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.3.1\",\"quote\":\"13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.\"}},{\"target\":\"AH Sco\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\",\"v=2 J=5-4\",\"v=3\",\"v=4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| AH Sco   | SiO � = 2 J = 5 - 4 |    214.089 | high       | 0.04             |        1.103 |\"}},{\"target\":\"AH Sco\",\"species\":\"29SiO\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.\"}},{\"target\":\"AH Sco\",\"species\":\"30SiO\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.\"}},{\"target\":\"AH Sco\",\"species\":\"SiS\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Fig. 1\",\"quote\":\"| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |\"}},{\"target\":\"AH Sco\",\"species\":\"CS\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Fig. 1\",\"quote\":\"| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |\"}},{\"target\":\"AH Sco\",\"species\":\"AlF\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr\"}},{\"target\":\"AH Sco\",\"species\":\"H2S\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr.\"}},{\"target\":\"AH Sco\",\"species\":\"AlOH\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr.\"}},{\"target\":\"AH Sco\",\"species\":\"AlO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\",\"v=2\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.5\",\"quote\":\"AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr.\"}},{\"target\":\"AH Sco\",\"species\":\"SO\",\"status\":\"detected\",\"transitions\":[\"v=0 NJ = 55 - 44\",\"v=0 NJ = 65 - 54\",\"v=1 NJ = 67 - 56\"],\"region\":\"centralized distribution\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. 3.4.2\",\"quote\":\"The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM.\"}},{\"target\":\"AH Sco\",\"species\":\"34SO\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.5\",\"quote\":\"Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition.\"}},{\"target\":\"AH Sco\",\"species\":\"33SO\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.5\",\"quote\":\"Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition.\"}},{\"target\":\"AH Sco\",\"species\":\"SO2\",\"status\":\"detected\",\"transitions\":[\"v=0 JKa,Kc = 140,14 - 131,13\",\"v2=1\",\"v2=2 (tentative)\"],\"region\":\"centralized distribution\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively.\"}},{\"target\":\"AH Sco\",\"species\":\"34SO2\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr.\"}},{\"target\":\"AH Sco\",\"species\":\"H2O\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states.\"}},{\"target\":\"AH Sco\",\"species\":\"PO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"PO in the vibrationally excited � = 1 transition, detected in the RSG AH Sco and the AGB stars IRC+10011, IRC10529, R Hya, and S Pav.\"}},{\"target\":\"AH Sco\",\"species\":\"TiO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\",\"v=2\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr.\"}},{\"target\":\"AH Sco\",\"species\":\"OH\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Fig. 1\",\"quote\":\"| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |\"}},{\"target\":\"AH Sco\",\"species\":\"NaCl\",\"status\":\"not_detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr\"}},{\"target\":\"AH Sco\",\"species\":\"KCl\",\"status\":\"not_detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr\"}},{\"target\":\"AH Sco\",\"species\":\"NS\",\"status\":\"tentative\",\"transitions\":[\"v=0 J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f\",\"J = 11/2 - 9/2, Ω = 1/2, F = 11/2 - 9/2 f\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.6\",\"quote\":\"U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS\"}},{\"target\":\"VX Sgr\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"all four sources show their 13 C isotopologues and the CO � = 1 transition\"}},{\"target\":\"VX Sgr\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.3.1\",\"quote\":\"13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.\"}},{\"target\":\"VX Sgr\",\"species\":\"HCN\",\"status\":\"detected\",\"transitions\":[\"v2=0\",\"v2=1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.3.1\",\"quote\":\"Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN.\"}},{\"target\":\"VX Sgr\",\"species\":\"H13CN\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.3.1\",\"quote\":\"13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.\"}},{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.\"}},{\"target\":\"VX Sgr\",\"species\":\"29SiO\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.\"}},{\"target\":\"VX Sgr\",\"species\":\"30SiO\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.\"}},{\"target\":\"VX Sgr\",\"species\":\"SiS\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Fig. 1\",\"quote\":\"| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |\"}},{\"target\":\"VX Sgr\",\"species\":\"29SiS\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"4\",\"error\":\"± 1\",\"limit\":\"none\",\"unit\":\"29Si/30Si (29SiS/30SiS)\",\"method\":\"integrated intensity ratio of optically thin v=0 lines, frequency corrected\",\"evidence\":{\"page\":15,\"location\":\"Table 6\",\"quote\":\"| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. 3.5\",\"quote\":\"The high 29 Si/ 30 Si ratio of 4 ± 1 measured in VX Sgr is outside the range of almost all measured Si ratios in evolved stars and in the local galaxy in general.\"}},{\"target\":\"VX Sgr\",\"species\":\"30SiS\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Table 6\",\"quote\":\"| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |\"}},{\"target\":\"VX Sgr\",\"species\":\"CS\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql.\"}},{\"target\":\"VX Sgr\",\"species\":\"13CS\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql.\"}},{\"target\":\"VX Sgr\",\"species\":\"AlF\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr\"}},{\"target\":\"VX Sgr\",\"species\":\"H2S\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"AlOH\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.3.2\",\"quote\":\"AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"AlO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\",\"v=2\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.5\",\"quote\":\"AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"SO\",\"status\":\"detected\",\"transitions\":[\"v=0 NJ = 55 - 44\",\"v=0 NJ = 65 - 54\",\"v=1 NJ = 67 - 56\"],\"region\":\"shell-like distribution\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. 3.4.2\",\"quote\":\"The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM.\"}},{\"target\":\"VX Sgr\",\"species\":\"34SO\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.5\",\"quote\":\"Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition.\"}},{\"target\":\"VX Sgr\",\"species\":\"33SO\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.5\",\"quote\":\"Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition.\"}},{\"target\":\"VX Sgr\",\"species\":\"SO2\",\"status\":\"detected\",\"transitions\":[\"v=0 JKa,Kc = 140,14 - 131,13\",\"v2=1\",\"v1=1 (tentative)\"],\"region\":\"shell-like distribution\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively.\"}},{\"target\":\"VX Sgr\",\"species\":\"34SO2\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states.\"}},{\"target\":\"VX Sgr\",\"species\":\"PO\",\"status\":\"detected\",\"transitions\":[\"v=0\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Fig. 1\",\"quote\":\"| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |\"}},{\"target\":\"VX Sgr\",\"species\":\"TiO\",\"status\":\"detected\",\"transitions\":[\"v=0\",\"v=1\",\"v=2\"],\"region\":\"out to 65 R*\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"TiO2\",\"status\":\"detected\",\"transitions\":[],\"region\":\"inner wind, 14 R* extent\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.2\",\"quote\":\"Another surprising observation is that TiO extends further out than TiO2 in the only star where TiO2 is detected: the RSG VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"OH\",\"status\":\"detected\",\"transitions\":[\"v=0 doublets\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.6\",\"quote\":\"OH is detected in 6/17 sources, of which five show both detected � = 0 doublets: R Aql, R Hya, S Pav, T Mic, and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"NaCl\",\"status\":\"not_detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr\"}},{\"target\":\"VX Sgr\",\"species\":\"KCl\",\"status\":\"not_detected\",\"transitions\":[],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr\"}},{\"target\":\"VX Sgr\",\"species\":\"NS\",\"status\":\"tentative\",\"transitions\":[\"v=0 J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f\",\"J = 11/2 - 9/2, Ω = 1/2, F = 11/2 - 9/2 f\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.6\",\"quote\":\"U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS\"}}],\"stellar_parameters\":[{\"target\":\"KW Sgr\",\"param\":\"spectral_type\",\"value\":\"M2\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"RSG\"},{\"target\":\"KW Sgr\",\"param\":\"teff\",\"value\":\"3700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3700,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. (2022)\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"radius\",\"value\":\"7.0E+13\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":70000000000000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from angular diameter and distance\"},{\"target\":\"KW Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"3.6E-06\",\"unit\":\"M_sun/yr\",\"limit\":\"none\",\"numeric\":0.0000036,\"origin\":\"adopted\",\"cited\":\"Mauron & Josselin (2011)\",\"note\":\"scaled to new distance\"},{\"target\":\"KW Sgr\",\"param\":\"expansion_velocity\",\"value\":\"27.7\",\"unit\":\"km/s\",\"limit\":\"none\",\"numeric\":27.7,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. (2022)\",\"note\":\"\"},{\"target\":\"KW Sgr\",\"param\":\"distance\",\"value\":\"2400\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.4,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013)\",\"note\":\"\"},{\"target\":\"AH Sco\",\"param\":\"teff\",\"value\":\"3700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3700,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. (2022)\",\"note\":\"\"},{\"target\":\"AH Sco\",\"param\":\"radius\",\"value\":\"9.8E+13\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":98000000000000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from angular diameter and distance\"},{\"target\":\"AH Sco\",\"param\":\"mass_loss_rate\",\"value\":\"1.0E-05\",\"unit\":\"M_sun/yr\",\"limit\":\"none\",\"numeric\":0.00001,\"origin\":\"adopted\",\"cited\":\"Jura & Kleinmann (1990)\",\"note\":\"scaled to new distance\"},{\"target\":\"AH Sco\",\"param\":\"expansion_velocity\",\"value\":\"35.4\",\"unit\":\"km/s\",\"limit\":\"none\",\"numeric\":35.4,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. (2022)\",\"note\":\"\"},{\"target\":\"AH Sco\",\"param\":\"distance\",\"value\":\"2260\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.26,\"origin\":\"adopted\",\"cited\":\"Chen & Shen (2008)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. (2022)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"1.0E+14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":100000000000000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from angular diameter and distance\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"6.0E-05\",\"unit\":\"M_sun/yr\",\"limit\":\"none\",\"numeric\":0.00006,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"scaled to new distance\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"32.9\",\"unit\":\"km/s\",\"limit\":\"none\",\"numeric\":32.9,\"origin\":\"adopted\",\"cited\":\"Gottlieb et al. (2022)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1560\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.56,\"origin\":\"adopted\",\"cited\":\"Chen et al. (2007)\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2024A&A...681A..50W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "ATOMIUM ALMA Band 6 line survey reporting molecular detections in the circumstellar envelopes of a sample that includes three red supergiants (KW Sgr, AH Sco, VX Sgr).",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.1",
+    "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "KW Sgr",
+   "AH Sco",
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper gives the molecular inventory from ALMA Band 6 (ATOMIUM) for 17 O-rich AGB stars and red supergiants. Records were extracted only for the three RSGs (KW Sgr, AH Sco, VX Sgr), using the detections the paper assigns to them in Fig. 1 and the text, plus the 29Si/30Si ratio from SiS isotopologues in VX Sgr. The AGB stars are outside the atlas scope.",
+  "observations": [
+   {
+    "targets": [
+     "KW Sgr",
+     "AH Sco",
+     "VX Sgr"
+    ],
+    "facility": "ALMA Band 6 (ATOMIUM, 16 tunings, three array configurations)",
+    "spectral_coverage": "∼213-270 GHz",
+    "sensitivity": "∼ 1-5 mJy per spectral channel (0.9765625 MHz, 1.1-1.4 km s-1)",
+    "beam": "∼0.02″-0.05″ (high), ∼0.2″-0.5″ (medium), ∼0.8″-1.4″ (low)",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The ATOMIUM ALMA Large Programme covers a frequency range of ∼213-270 GHz in 16 spectral tunings, with a total bandwidth of 27 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "KW Sgr",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "All sources show vibrationally excited (up to � = 4) lines of SiO except the line-poor KW Sgr (up to � = 2)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "NJ = 55 - 44",
+     "NJ = 65 - 54"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "The line-poor RSG KW Sgr was detected in SO but not in SO2."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "SO2",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "The line-poor RSG KW Sgr was detected in SO but not in SO2."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "For example, in CO the smallest rmax of 29 R⋆ in the line-poor RSG KW Sgr is much smaller than the next smallest value of 530 R⋆ in AH Sco."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "all four sources show their 13 C isotopologues and the CO � = 1 transition"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "v2=0",
+     "v2=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2 J=5-4",
+     "v=3",
+     "v=4"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| AH Sco   | SiO � = 2 J = 5 - 4 |    214.089 | high       | 0.04             |        1.103 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "CS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "AlF",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "H2S",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "AlOH",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "AlO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "v=0 NJ = 55 - 44",
+     "v=0 NJ = 65 - 54",
+     "v=1 NJ = 67 - 56"
+    ],
+    "region": "centralized distribution",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.4.2",
+     "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "34SO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "33SO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "v=0 JKa,Kc = 140,14 - 131,13",
+     "v2=1",
+     "v2=2 (tentative)"
+    ],
+    "region": "centralized distribution",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "34SO2",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "PO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "PO in the vibrationally excited � = 1 transition, detected in the RSG AH Sco and the AGB stars IRC+10011, IRC10529, R Hya, and S Pav."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "TiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "OH",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "NaCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "KCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "NS",
+    "status": "tentative",
+    "transitions": [
+     "v=0 J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f",
+     "J = 11/2 - 9/2, Ω = 1/2, F = 11/2 - 9/2 f"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.6",
+     "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "all four sources show their 13 C isotopologues and the CO � = 1 transition"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "HCN",
+    "status": "detected",
+    "transitions": [
+     "v2=0",
+     "v2=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H13CN",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "29SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "30SiO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "29SiS",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "± 1",
+      "limit": "none",
+      "unit": "29Si/30Si (29SiS/30SiS)",
+      "method": "integrated intensity ratio of optically thin v=0 lines, frequency corrected",
+      "evidence": {
+       "page": 15,
+       "location": "Table 6",
+       "quote": "| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.5",
+     "quote": "The high 29 Si/ 30 Si ratio of 4 ± 1 measured in VX Sgr is outside the range of almost all measured Si ratios in evolved stars and in the local galaxy in general."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": [
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "30SiS",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Table 6",
+     "quote": "| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "CS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "13CS",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "AlF",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2S",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "AlOH",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.3.2",
+     "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "AlO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SO",
+    "status": "detected",
+    "transitions": [
+     "v=0 NJ = 55 - 44",
+     "v=0 NJ = 65 - 54",
+     "v=1 NJ = 67 - 56"
+    ],
+    "region": "shell-like distribution",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.4.2",
+     "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "34SO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "33SO",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.5",
+     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SO2",
+    "status": "detected",
+    "transitions": [
+     "v=0 JKa,Kc = 140,14 - 131,13",
+     "v2=1",
+     "v1=1 (tentative)"
+    ],
+    "region": "shell-like distribution",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "34SO2",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "PO",
+    "status": "detected",
+    "transitions": [
+     "v=0"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 1",
+     "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "TiO",
+    "status": "detected",
+    "transitions": [
+     "v=0",
+     "v=1",
+     "v=2"
+    ],
+    "region": "out to 65 R*",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "TiO2",
+    "status": "detected",
+    "transitions": [],
+    "region": "inner wind, 14 R* extent",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "Another surprising observation is that TiO extends further out than TiO2 in the only star where TiO2 is detected: the RSG VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "transitions": [
+     "v=0 doublets"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "OH is detected in 6/17 sources, of which five show both detected � = 0 doublets: R Aql, R Hya, S Pav, T Mic, and VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "NaCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "KCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "NS",
+    "status": "tentative",
+    "transitions": [
+     "v=0 J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f",
+     "J = 11/2 - 9/2, Ω = 1/2, F = 11/2 - 9/2 f"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.6",
+     "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "PO",
+    "status": "not_detected",
+    "transitions": [
+     "C17O",
+     "AlCl"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "Conversely, the six sources with no detected PO transitions - KW Sgr, π 1 Gru, SV Aqr, U Del, V PsA, and W Aql - also show the fewest detected H2O lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "NaCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Specifically the chlorine-bearing molecules KCl and NaCl are found only in IRC+10011, IRC-10529, and GY Aql."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "KCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Specifically the chlorine-bearing molecules KCl and NaCl are found only in IRC+10011, IRC-10529, and GY Aql."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "C17O",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "C17O",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "AlCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Furthermore, another chlorinebearing molecule, AlCl, is only found in the S-type star W Aql"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "AlCl",
+    "status": "not_detected",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Furthermore, another chlorinebearing molecule, AlCl, is only found in the S-type star W Aql"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "KW Sgr",
+    "param": "spectral_type",
+    "value": "M2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "RSG",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "radius",
+    "value": "7.0E+13",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 70000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from angular diameter and distance",
+    "audit": {
+     "tokens": [
+      "7.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "mass_loss_rate",
+    "value": "3.6E-06",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 3.6e-06,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": "scaled to new distance",
+    "audit": {
+     "tokens": [
+      "3.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "expansion_velocity",
+    "value": "27.7",
+    "unit": "km/s",
+    "limit": "none",
+    "numeric": 27.7,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "27.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "distance",
+    "value": "2400",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.4,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. (2013)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "radius",
+    "value": "9.8E+13",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 98000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from angular diameter and distance",
+    "audit": {
+     "tokens": [
+      "9.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "mass_loss_rate",
+    "value": "1.0E-05",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann (1990)",
+    "note": "scaled to new distance",
+    "audit": {
+     "tokens": [
+      "10-05"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "35.4",
+    "unit": "km/s",
+    "limit": "none",
+    "numeric": 35.4,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "35.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2260",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.26,
+    "origin": "adopted",
+    "cited": "Chen & Shen (2008)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2260"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1.0E+14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 100000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from angular diameter and distance",
+    "audit": {
+     "tokens": [
+      "1014"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.0E-05",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 6e-05,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": "scaled to new distance",
+    "audit": {
+     "tokens": [
+      "6.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "32.9",
+    "unit": "km/s",
+    "limit": "none",
+    "numeric": 32.9,
+    "origin": "adopted",
+    "cited": "Gottlieb et al. (2022)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "32.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1560",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.56,
+    "origin": "adopted",
+    "cited": "Chen et al. (2007)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1560"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Stellar type, Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Stellar type, Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "mass_loss_rate",
+    "value": "8.0E-06",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 8e-06,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann (1990)",
+    "note": "original literature value at D=2000 pc (Table 3), 60 um empirical formula",
+    "audit": {
+     "tokens": [
+      "8.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "mass_loss_rate",
+    "value": "5.6E-06",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 5.6e-06,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": "original literature value at D=3000 pc (Table 3), 60 um empirical formula",
+    "audit": {
+     "tokens": [
+      "5.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.1E-05",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 6.1e-05,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": "original literature value at D=1570 pc (Table 3), CO empirical formula",
+    "audit": {
+     "tokens": [
+      "6.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann (1990)",
+    "note": "old distance assumed in literature mass-loss rate (Table 3)",
+    "audit": {
+     "tokens": [
+      "2000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "param": "distance",
+    "value": "3000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 3,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": "old distance assumed in literature mass-loss rate (Table 3)",
+    "audit": {
+     "tokens": [
+      "3000"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2024,
+ "audit_summary": {
+  "exact": 71
+ }
+}

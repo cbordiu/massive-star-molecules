@@ -1,0 +1,82 @@
+{
+ "bibcode": "2024A&A...691L..15O",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
+  "prompt_sha256": "ceb45d5515c30a6484cf9d05fa70d109f36cc78b15b8ecf701caf7ac41caa34c",
+  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "sources": {
+   "markdown": {
+    "chars": 52301,
+    "sha256": "c0cb674f5a56cb03ff6d049742ce586f79b7372b97b14e600e39c8fd8e197bd4"
+   }
+  },
+  "source_sha256": "c0cb674f5a56cb03ff6d049742ce586f79b7372b97b14e600e39c8fd8e197bd4",
+  "started": "2026-09-30T22:16:31+00:00",
+  "finished": "2026-09-30T22:16:41+00:00",
+  "conversation_id": "bdc15e52-40d2-4901-93c4-e3ab8bc5a2db",
+  "usage": {
+   "input_tokens": 29503,
+   "output_tokens": 761,
+   "thinking_tokens": 237,
+   "cache_read_tokens": 4693,
+   "cache_write_tokens": 24808,
+   "total_tokens": 30264,
+   "cost_usd": 0.2146306
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T22:16:41+00:00",
+    "seconds": 9.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "bdc15e52-40d2-4901-93c4-e3ab8bc5a2db",
+    "usage": {
+     "input_tokens": 29503,
+     "output_tokens": 761,
+     "thinking_tokens": 237,
+     "cache_read_tokens": 4693,
+     "cache_write_tokens": 24808,
+     "total_tokens": 30264,
+     "cost_usd": 0.2146306
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2024A&A...691L..15O\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-PHOT\",\"reason\":\"The only molecular features are H2O absorption bands and a weak CO 2.3 µm band head in the red supergiant's near-infrared spectrum; the paper treats them as stellar-spectrum features and never analyses them as circumstellar gas.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"These (spectro)photometric data show the spectrum of the RSG with H2O absorption bands, as is indicated in Fig. 3a.\"}},\"targets\":[],\"paper_notes\":\"The paper presents VLTI/GRAVITY K-band interferometric imaging of the red supergiant WOH G64, along with near- and mid-infrared spectra and photometry, and interprets them as evidence of new hot dust forming close to the star. It mentions molecules only as photospheric H2O absorption and a weak CO band head in the stellar spectrum, with no circumstellar molecular analysis, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2024A&A...691L..15O",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-PHOT",
+   "reason": "The only molecular features are H2O absorption bands and a weak CO 2.3 µm band head in the red supergiant's near-infrared spectrum; the paper treats them as stellar-spectrum features and never analyses them as circumstellar gas.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 4",
+    "quote": "These (spectro)photometric data show the spectrum of the RSG with H2O absorption bands, as is indicated in Fig. 3a."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents VLTI/GRAVITY K-band interferometric imaging of the red supergiant WOH G64, along with near- and mid-infrared spectra and photometry, and interprets them as evidence of new hot dust forming close to the star. It mentions molecules only as photospheric H2O absorption and a weak CO band head in the stellar spectrum, with no circumstellar molecular analysis, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2024,
+ "audit_summary": {}
+}

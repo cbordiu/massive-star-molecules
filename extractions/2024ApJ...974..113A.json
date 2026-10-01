@@ -1,0 +1,743 @@
+{
+ "bibcode": "2024ApJ...974..113A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
+  "prompt_sha256": "10f323d17dfa0731e8b67400495da2af5eb066ebe8801951ca8bbd53675de72d",
+  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "sources": {
+   "markdown": {
+    "chars": 67634,
+    "sha256": "be4e80ef4d82f74e8d23bd36b6e71548f322e262b9ca3171fdfffa0b4b01a264"
+   }
+  },
+  "source_sha256": "be4e80ef4d82f74e8d23bd36b6e71548f322e262b9ca3171fdfffa0b4b01a264",
+  "started": "2026-09-30T22:19:27+00:00",
+  "finished": "2026-09-30T22:20:12+00:00",
+  "conversation_id": "70e25763-ceca-4173-8e84-59e02fe487dc",
+  "usage": {
+   "input_tokens": 36236,
+   "output_tokens": 2748,
+   "thinking_tokens": 507,
+   "cache_read_tokens": 4693,
+   "cache_write_tokens": 31541,
+   "total_tokens": 38984,
+   "cost_usd": 0.3082346
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T22:19:53+00:00",
+    "seconds": 26.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "70e25763-ceca-4173-8e84-59e02fe487dc",
+    "usage": {
+     "input_tokens": 36236,
+     "output_tokens": 2748,
+     "thinking_tokens": 507,
+     "cache_read_tokens": 4693,
+     "cache_write_tokens": 31541,
+     "total_tokens": 38984,
+     "cost_usd": 0.3082346
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
+   "prompt_sha256": "8b351b3394e471f8ac27bb09a50d270ebabf8fb05f4a23c46c2f4213cd34ab95",
+   "notes": "Added stellar parameters for ρ Cas: the Teff range, the log L range, five published distance estimates (two Gaia values the paper discards) and two more radius values (this paper's in au, plus the earlier 450 R_sun estimate from Stothers 2012); no molecular records were missing.",
+   "added": [
+    "parameter ρ Cas teff=5000 - 7250",
+    "parameter ρ Cas luminosity=5.48 - 5.72",
+    "parameter ρ Cas distance=3.1 ± 0.5",
+    "parameter ρ Cas distance=2810 +220 -190",
+    "parameter ρ Cas distance=2.5±0.3",
+    "parameter ρ Cas distance=1.1 +0.4 -0.2",
+    "parameter ρ Cas distance=6.7 +1.9 -1.6",
+    "parameter ρ Cas radius=2.6±0.3 to 3.3±0.5",
+    "parameter ρ Cas radius=450"
+   ],
+   "attempts": [
+    {
+     "at": "2026-09-30T22:20:12+00:00",
+     "seconds": 18.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "09bb59df-a797-4879-bf67-a5f362031059",
+     "usage": {
+      "input_tokens": 65263,
+      "output_tokens": 1849,
+      "thinking_tokens": 359,
+      "cache_read_tokens": 3205,
+      "cache_write_tokens": 62056,
+      "total_tokens": 67112,
+      "cost_usd": 0.534077
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2024ApJ...974..113A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own CHARA/MYSTIC K-band interferometric detection of CO first-overtone emission and attributes it to an extended circumstellar CO shell around the yellow hypergiant ρ Cas.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3",
+    "quote": "We measured the diameter of the molecular features of the CO first-overtone bands, and it is 2.91±0.19 mas. The extended structure observed above the photosphere (with a diameter of 2.08 +0.01 -0.02 mas) is interpreted as a circumstellar CO shell environment."
+   }
+  },
+  "targets": [
+   "ρ Cas"
+  ],
+  "paper_notes": "CHARA MIRC-X (H-band) and MYSTIC (K-band) interferometric imaging of the yellow hypergiant ρ Cas. CO first-overtone bandhead emission (2.3–2.38 µm) is detected and imaged as an extended circumstellar envelope, so one CO record is extracted; the H-band continuum data carry no molecular information.",
+  "observations": [
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "CHARA MYSTIC K-band (R=278)",
+    "spectral_coverage": "2.00 - 2.38 µm",
+    "sensitivity": "",
+    "beam": "~0.6 mas",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "In the H-band (λ = 1.50 - 1.74 µm) and K-band (2.00 - 2.38 µm) wavelength range, it provides angular resolutions of approximately λ/2B ∼ 0.5 and 0.6 milliarcseconds (mas), respectively."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "ρ Cas",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "first-overtone bandhead emission (λ = 2.3 - 2.38 µm)"
+    ],
+    "region": "extended circumstellar envelope/CO shell around the photosphere, asymmetric, radius 1.45 mas",
+    "facility": "CHARA MYSTIC K-band",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.91",
+      "error": "±0.19",
+      "limit": "none",
+      "unit": "mas (angular diameter of the CO-emitting circumstellar envelope)",
+      "method": "OITOOLS image reconstruction / model fit of the CO-band visibilities",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 5",
+       "quote": "The OITOOLS and SURFING software measure the outer diameter of the circumstellar envelope as 2.91± 0.19 mas and 2.96 mas, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 7",
+     "quote": "Our analysis also shows that the V 2 and ϕ data appear different in the CO bandhead emission lines (λ = 2.31 - 2.38 µm), leading to the detection of an extended circumstellar envelope of size with a diameter of 2.91 ± 0.19 mas."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "ρ Cas",
+    "param": "radius",
+    "value": "564-700",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": 632,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "for distance 2.5-3.1 kpc; LDD diameter 2.09±0.02 mas"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "shell_size",
+    "value": "780-970",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": 875,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "circumstellar envelope radius (1.45 mas) from CO-band imaging"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "spectral_type",
+    "value": "F8-G2 Ia0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Klochkova et al. (2014) Sblewski (2022)",
+    "note": ""
+   },
+   {
+    "target": "ρ Cas",
+    "param": "distance",
+    "value": "2.5 - 3.1",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 2.8,
+    "origin": "adopted",
+    "cited": "van Genderen et al. (2019) Gorlova et al. (2006)",
+    "note": ""
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "∼ 7000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 7000,
+    "origin": "adopted",
+    "cited": "Kraus et al. (2019) van Genderen et al. (2019)",
+    "note": "mean temperature; range 5000-7250 K (Lobel et al. 1998)"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "luminosity",
+    "value": "302-530",
+    "unit": "L/L_sun × 10^3",
+    "limit": "range",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "van Genderen et al. (2019)",
+    "note": "log(L/L_sun) ~5.48-5.72"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "current_mass",
+    "value": "∼ 40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Gorlova et al. (2006)",
+    "note": ""
+   },
+   {
+    "target": "ρ Cas",
+    "param": "age",
+    "value": "4 - 6",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Gorlova et al. (2006)",
+    "note": ""
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "5.4e-2",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 0.054,
+    "origin": "adopted",
+    "cited": "Lobel et al. 2003",
+    "note": "peak during the 2000-2001 outburst"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "shell_mass",
+    "value": "3e-2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.03,
+    "origin": "adopted",
+    "cited": "Lobel et al. (2003)",
+    "note": "gas shell formed within 200 days after 2000-2001 outburst"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "binarity",
+    "value": "no companion detected within 50 mas",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "PMOIRED grid search"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2024ApJ...974..113A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own CHARA/MYSTIC K-band interferometric detection of CO first-overtone emission and attributes it to an extended circumstellar CO shell around the yellow hypergiant ρ Cas.\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3\",\"quote\":\"We measured the diameter of the molecular features of the CO first-overtone bands, and it is 2.91±0.19 mas. The extended structure observed above the photosphere (with a diameter of 2.08 +0.01 -0.02 mas) is interpreted as a circumstellar CO shell environment.\"}},\"targets\":[\"ρ Cas\"],\"paper_notes\":\"CHARA MIRC-X (H-band) and MYSTIC (K-band) interferometric imaging of the yellow hypergiant ρ Cas. CO first-overtone bandhead emission (2.3–2.38 µm) is detected and imaged as an extended circumstellar envelope, so one CO record is extracted; the H-band continuum data carry no molecular information.\",\"observations\":[{\"targets\":[\"ρ Cas\"],\"facility\":\"CHARA MYSTIC K-band (R=278)\",\"spectral_coverage\":\"2.00 - 2.38 µm\",\"sensitivity\":\"\",\"beam\":\"~0.6 mas\",\"evidence\":{\"page\":5,\"location\":\"Sect. 2\",\"quote\":\"In the H-band (λ = 1.50 - 1.74 µm) and K-band (2.00 - 2.38 µm) wavelength range, it provides angular resolutions of approximately λ/2B ∼ 0.5 and 0.6 milliarcseconds (mas), respectively.\"}}],\"records\":[{\"target\":\"ρ Cas\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"first-overtone bandhead emission (λ = 2.3 - 2.38 µm)\"],\"region\":\"extended circumstellar envelope/CO shell around the photosphere, asymmetric, radius 1.45 mas\",\"facility\":\"CHARA MYSTIC K-band\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"2.91\",\"error\":\"±0.19\",\"limit\":\"none\",\"unit\":\"mas (angular diameter of the CO-emitting circumstellar envelope)\",\"method\":\"OITOOLS image reconstruction / model fit of the CO-band visibilities\",\"evidence\":{\"page\":13,\"location\":\"Sect. 5\",\"quote\":\"The OITOOLS and SURFING software measure the outer diameter of the circumstellar envelope as 2.91± 0.19 mas and 2.96 mas, respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 7\",\"quote\":\"Our analysis also shows that the V 2 and ϕ data appear different in the CO bandhead emission lines (λ = 2.31 - 2.38 µm), leading to the detection of an extended circumstellar envelope of size with a diameter of 2.91 ± 0.19 mas.\"}}],\"stellar_parameters\":[{\"target\":\"ρ Cas\",\"param\":\"radius\",\"value\":\"564-700\",\"unit\":\"R_sun\",\"limit\":\"range\",\"numeric\":632,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"for distance 2.5-3.1 kpc; LDD diameter 2.09±0.02 mas\"},{\"target\":\"ρ Cas\",\"param\":\"shell_size\",\"value\":\"780-970\",\"unit\":\"R_sun\",\"limit\":\"range\",\"numeric\":875,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"circumstellar envelope radius (1.45 mas) from CO-band imaging\"},{\"target\":\"ρ Cas\",\"param\":\"spectral_type\",\"value\":\"F8-G2 Ia0\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Klochkova et al. (2014) Sblewski (2022)\",\"note\":\"\"},{\"target\":\"ρ Cas\",\"param\":\"distance\",\"value\":\"2.5 - 3.1\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":2.8,\"origin\":\"adopted\",\"cited\":\"van Genderen et al. (2019) Gorlova et al. (2006)\",\"note\":\"\"},{\"target\":\"ρ Cas\",\"param\":\"teff\",\"value\":\"∼ 7000\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":7000,\"origin\":\"adopted\",\"cited\":\"Kraus et al. (2019) van Genderen et al. (2019)\",\"note\":\"mean temperature; range 5000-7250 K (Lobel et al. 1998)\"},{\"target\":\"ρ Cas\",\"param\":\"luminosity\",\"value\":\"302-530\",\"unit\":\"L/L_sun × 10^3\",\"limit\":\"range\",\"numeric\":5.62,\"origin\":\"adopted\",\"cited\":\"van Genderen et al. (2019)\",\"note\":\"log(L/L_sun) ~5.48-5.72\"},{\"target\":\"ρ Cas\",\"param\":\"current_mass\",\"value\":\"∼ 40\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":40,\"origin\":\"adopted\",\"cited\":\"Gorlova et al. (2006)\",\"note\":\"\"},{\"target\":\"ρ Cas\",\"param\":\"age\",\"value\":\"4 - 6\",\"unit\":\"Myr\",\"limit\":\"range\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Gorlova et al. (2006)\",\"note\":\"\"},{\"target\":\"ρ Cas\",\"param\":\"mass_loss_rate\",\"value\":\"5.4e-2\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":0.054,\"origin\":\"adopted\",\"cited\":\"Lobel et al. 2003\",\"note\":\"peak during the 2000-2001 outburst\"},{\"target\":\"ρ Cas\",\"param\":\"shell_mass\",\"value\":\"3e-2\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.03,\"origin\":\"adopted\",\"cited\":\"Lobel et al. (2003)\",\"note\":\"gas shell formed within 200 days after 2000-2001 outburst\"},{\"target\":\"ρ Cas\",\"param\":\"binarity\",\"value\":\"no companion detected within 50 mas\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"PMOIRED grid search\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2024ApJ...974..113A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own CHARA/MYSTIC K-band interferometric detection of CO first-overtone emission and attributes it to an extended circumstellar CO shell around the yellow hypergiant ρ Cas.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3",
+    "quote": "We measured the diameter of the molecular features of the CO first-overtone bands, and it is 2.91±0.19 mas. The extended structure observed above the photosphere (with a diameter of 2.08 +0.01 -0.02 mas) is interpreted as a circumstellar CO shell environment."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 7
+   }
+  },
+  "targets": [
+   "ρ Cas"
+  ],
+  "paper_notes": "CHARA MIRC-X (H-band) and MYSTIC (K-band) interferometric imaging of the yellow hypergiant ρ Cas. CO first-overtone bandhead emission (2.3–2.38 µm) is detected and imaged as an extended circumstellar envelope, so one CO record is extracted; the H-band continuum data carry no molecular information.",
+  "observations": [
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "CHARA MYSTIC K-band (R=278)",
+    "spectral_coverage": "2.00 - 2.38 µm",
+    "sensitivity": "",
+    "beam": "~0.6 mas",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "In the H-band (λ = 1.50 - 1.74 µm) and K-band (2.00 - 2.38 µm) wavelength range, it provides angular resolutions of approximately λ/2B ∼ 0.5 and 0.6 milliarcseconds (mas), respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "ρ Cas",
+    "species": "CO",
+    "status": "detected",
+    "transitions": [
+     "first-overtone bandhead emission (λ = 2.3 - 2.38 µm)"
+    ],
+    "region": "extended circumstellar envelope/CO shell around the photosphere, asymmetric, radius 1.45 mas",
+    "facility": "CHARA MYSTIC K-band",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.91",
+      "error": "±0.19",
+      "limit": "none",
+      "unit": "mas (angular diameter of the CO-emitting circumstellar envelope)",
+      "method": "OITOOLS image reconstruction / model fit of the CO-band visibilities",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 5",
+       "quote": "The OITOOLS and SURFING software measure the outer diameter of the circumstellar envelope as 2.91± 0.19 mas and 2.96 mas, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 7",
+     "quote": "Our analysis also shows that the V 2 and ϕ data appear different in the CO bandhead emission lines (λ = 2.31 - 2.38 µm), leading to the detection of an extended circumstellar envelope of size with a diameter of 2.91 ± 0.19 mas."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "2.91",
+       "tokens": [
+        "2.91"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "ρ Cas",
+    "param": "radius",
+    "value": "564-700",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": 632,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "for distance 2.5-3.1 kpc; LDD diameter 2.09±0.02 mas",
+    "audit": {
+     "tokens": [
+      "564",
+      "700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "shell_size",
+    "value": "780-970",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": 875,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "circumstellar envelope radius (1.45 mas) from CO-band imaging",
+    "audit": {
+     "tokens": [
+      "780",
+      "970"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "spectral_type",
+    "value": "F8-G2 Ia0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Klochkova et al. (2014) Sblewski (2022)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "distance",
+    "value": "2.5 - 3.1",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 2.8,
+    "origin": "adopted",
+    "cited": "van Genderen et al. (2019) Gorlova et al. (2006)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.5",
+      "3.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "∼ 7000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 7000,
+    "origin": "adopted",
+    "cited": "Kraus et al. (2019) van Genderen et al. (2019)",
+    "note": "mean temperature; range 5000-7250 K (Lobel et al. 1998)",
+    "audit": {
+     "tokens": [
+      "7000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "luminosity",
+    "value": "302-530",
+    "unit": "L/L_sun × 10^3",
+    "limit": "range",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "van Genderen et al. (2019)",
+    "note": "log(L/L_sun) ~5.48-5.72",
+    "audit": {
+     "tokens": [
+      "302",
+      "530"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "current_mass",
+    "value": "∼ 40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Gorlova et al. (2006)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "age",
+    "value": "4 - 6",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Gorlova et al. (2006)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "5.4e-2",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 0.054,
+    "origin": "adopted",
+    "cited": "Lobel et al. 2003",
+    "note": "peak during the 2000-2001 outburst",
+    "audit": {
+     "tokens": [
+      "5.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "shell_mass",
+    "value": "3e-2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.03,
+    "origin": "adopted",
+    "cited": "Lobel et al. (2003)",
+    "note": "gas shell formed within 200 days after 2000-2001 outburst",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "binarity",
+    "value": "no companion detected within 50 mas",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "PMOIRED grid search",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "5000 - 7250",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 6125,
+    "origin": "adopted",
+    "cited": "Lobel et al. (1998)",
+    "note": "temperature range, Table 1",
+    "audit": {
+     "tokens": [
+      "5000",
+      "7250"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "luminosity",
+    "value": "5.48 - 5.72",
+    "unit": "log L/L_sun",
+    "limit": "range",
+    "numeric": 5.6,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stated in text (Sect. 1)",
+    "audit": {
+     "tokens": [
+      "5.48",
+      "5.72"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "distance",
+    "value": "3.1 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "adopted",
+    "cited": "Zsoldos & Percy (1991)",
+    "note": "from interstellar absorption and absolute visual magnitude",
+    "audit": {
+     "tokens": [
+      "3.1",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "distance",
+    "value": "2810 +220 -190",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.81,
+    "origin": "adopted",
+    "cited": "Kusuno et al. (2013)",
+    "note": "Cas OB5 membership",
+    "audit": {
+     "tokens": [
+      "2810",
+      "220",
+      "190"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "distance",
+    "value": "2.5±0.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "van Genderen et al. (2019)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.5",
+      "0.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "distance",
+    "value": "1.1 +0.4 -0.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.1,
+    "origin": "adopted",
+    "cited": "Bailer-Jones et al. 2018",
+    "note": "Gaia DR2; disregarded by the paper",
+    "audit": {
+     "tokens": [
+      "1.1",
+      "0.4",
+      "0.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "distance",
+    "value": "6.7 +1.9 -1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "Bailer-Jones et al. 2021",
+    "note": "Gaia EDR3; disregarded by the paper",
+    "audit": {
+     "tokens": [
+      "6.7",
+      "1.9",
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "radius",
+    "value": "2.6±0.3 to 3.3±0.5",
+    "unit": "au",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "equivalent to 564-700 R_sun for 2.5-3.1 kpc",
+    "audit": {
+     "tokens": [
+      "2.6",
+      "0.3",
+      "3.3",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "radius",
+    "value": "450",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 450,
+    "origin": "adopted",
+    "cited": "Stothers 2012",
+    "note": "earlier estimate from luminosity and Teff",
+    "audit": {
+     "tokens": [
+      "450"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2024,
+ "audit_summary": {
+  "exact": 1
+ }
+}

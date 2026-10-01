@@ -1,0 +1,666 @@
+{
+ "bibcode": "2024AJ....167...94H",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
+  "prompt_sha256": "6d4a0eb56ba19c1765fffa442001afb77658b1a85b979d719f613af7e10d6c26",
+  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "sources": {
+   "markdown": {
+    "chars": 64135,
+    "sha256": "089b869338d11ecbf50ffa2e418ad17d1f1bffbe3357781a7c01beb923fa1988"
+   }
+  },
+  "source_sha256": "089b869338d11ecbf50ffa2e418ad17d1f1bffbe3357781a7c01beb923fa1988",
+  "started": "2026-09-30T22:17:26+00:00",
+  "finished": "2026-09-30T22:18:05+00:00",
+  "conversation_id": "ba76a39e-3855-4523-9fa9-236802fe59a4",
+  "usage": {
+   "input_tokens": 33216,
+   "output_tokens": 3166,
+   "thinking_tokens": 931,
+   "cache_read_tokens": 4693,
+   "cache_write_tokens": 28521,
+   "total_tokens": 36382,
+   "cost_usd": 0.2924346
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-09-30T22:17:52+00:00",
+    "seconds": 26.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "ba76a39e-3855-4523-9fa9-236802fe59a4",
+    "usage": {
+     "input_tokens": 33216,
+     "output_tokens": 3166,
+     "thinking_tokens": 931,
+     "cache_read_tokens": 4693,
+     "cache_write_tokens": 28521,
+     "total_tokens": 36382,
+     "cost_usd": 0.2924346
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
+   "prompt_sha256": "8341ce9194102b13d87e905b7a659787e3a714f5c59ef840d8821fcbf34f2eef",
+   "notes": "No molecular records were missing. I added three stellar parameters: the two distances behind the adopted weighted average (1.14 kpc from Choi et al. 2008 and 1.20 kpc from Zhang et al. 2017) and the lower limit of ≥0.05 M_sun on the total mass shed by the four ALMA clumps.",
+   "added": [
+    "parameter VY CMa distance=1.14 (+0.11 -0.09)",
+    "parameter VY CMa distance=1.20 (+0.13 -0.10)",
+    "parameter VY CMa shell_mass=0.05"
+   ],
+   "attempts": [
+    {
+     "at": "2026-09-30T22:18:05+00:00",
+     "seconds": 12.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "4fce9262-986b-4e2f-a568-d62e26d99b70",
+     "usage": {
+      "input_tokens": 59273,
+      "output_tokens": 972,
+      "thinking_tokens": 413,
+      "cache_read_tokens": 3205,
+      "cache_write_tokens": 56066,
+      "total_tokens": 60245,
+      "cost_usd": 0.468617
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2024AJ....167...94H",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own ALMA Band 6 12CO and 13CO J=2-1 image cubes of the circumstellar ejecta and clumps of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "Figure 2 shows the 12CO emission at the clumps in two representative channels."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper uses ALMA Band 6 continuum images and 12CO and 13CO J=2-1 cubes of VY CMa to study the proper motions, CO kinematics and masses of four dusty clumps, and the opaque outer CO ejecta. There are records for 12CO and 13CO only. HCN cubes are mentioned but no HCN results are given, and the 12C/13C ratios are cited from Paper I, so neither was extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6 (12CO J=2-1 cube)",
+    "spectral_coverage": "12CO J=2-1, center 230.513 GHz, VLSR -58.74 to +140.63 km s-1",
+    "sensitivity": "σrms 0.9 mJy per 1.27 km s-1 channel",
+    "beam": "265×251 mas 11◦",
+    "evidence": {
+     "page": 18,
+     "location": "Table A1",
+     "quote": "| 12CO         |          20211216 |          230.513 | 158        | 1.27                 | -58.74 to +140.63               | 3\".4           | 265×251 11◦                    |        0.9 |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6 (13CO J=2-1 cube)",
+    "spectral_coverage": "13CO J=2-1, center 220.379 GHz, VLSR -68.58 to +121.38 km s-1",
+    "sensitivity": "σrms 1.0 mJy per 1.33 km s-1 channel",
+    "beam": "257×241 mas 11◦",
+    "evidence": {
+     "page": 18,
+     "location": "Table A1",
+     "quote": "| 13CO         |          20211216 |          220.379 | 144        | 1.33                 | -68.58 to +121.38               | 3\".4           | 257×241 11◦                    |        1.0 |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "inner ejecta and ALMA clumps A–D (including a C–D arc-like outflow and new outflow B′), plus an older opaque outer ejecta shell at r ~ 3000–8000 AU",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Figure 2 shows the 12CO emission at the clumps in two representative channels."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "ALMA clumps A–D",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "In Table 3 we summarize the range of Doppler velocities measured toward each clump in the 12CO and 13CO image cubes."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.15",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.15,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008); Zhang et al. (2017)",
+    "note": "weighted average of the two, uncertainty ≈ ± 0.08 kpc"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22±1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR velocity from OH and SiO masers"
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "7",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.477,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "30 to 35",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 32.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "4 to 6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.0005,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994; Shenoy et al. 2016",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1e-3",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 0.001,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "effective rate from clumps and knots (≥0.07 M_sun) over 25–30 yr"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "30 to 40",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer CO ejecta at 5–6 arcsec"
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.07",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 0.07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total mass lost in six outflows during the 20th-century active period"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2024AJ....167...94H\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own ALMA Band 6 12CO and 13CO J=2-1 image cubes of the circumstellar ejecta and clumps of the red hypergiant VY CMa.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Figure 2 shows the 12CO emission at the clumps in two representative channels.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper uses ALMA Band 6 continuum images and 12CO and 13CO J=2-1 cubes of VY CMa to study the proper motions, CO kinematics and masses of four dusty clumps, and the opaque outer CO ejecta. There are records for 12CO and 13CO only. HCN cubes are mentioned but no HCN results are given, and the 12C/13C ratios are cited from Paper I, so neither was extracted.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ALMA Band 6 (12CO J=2-1 cube)\",\"spectral_coverage\":\"12CO J=2-1, center 230.513 GHz, VLSR -58.74 to +140.63 km s-1\",\"sensitivity\":\"σrms 0.9 mJy per 1.27 km s-1 channel\",\"beam\":\"265×251 mas 11◦\",\"evidence\":{\"page\":18,\"location\":\"Table A1\",\"quote\":\"| 12CO         |          20211216 |          230.513 | 158        | 1.27                 | -58.74 to +140.63               | 3\\\".4           | 265×251 11◦                    |        0.9 |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ALMA Band 6 (13CO J=2-1 cube)\",\"spectral_coverage\":\"13CO J=2-1, center 220.379 GHz, VLSR -68.58 to +121.38 km s-1\",\"sensitivity\":\"σrms 1.0 mJy per 1.33 km s-1 channel\",\"beam\":\"257×241 mas 11◦\",\"evidence\":{\"page\":18,\"location\":\"Table A1\",\"quote\":\"| 13CO         |          20211216 |          220.379 | 144        | 1.33                 | -68.58 to +121.38               | 3\\\".4           | 257×241 11◦                    |        1.0 |\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\"],\"region\":\"inner ejecta and ALMA clumps A–D (including a C–D arc-like outflow and new outflow B′), plus an older opaque outer ejecta shell at r ~ 3000–8000 AU\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Figure 2 shows the 12CO emission at the clumps in two representative channels.\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\"],\"region\":\"ALMA clumps A–D\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"In Table 3 we summarize the range of Doppler velocities measured toward each clump in the 12CO and 13CO image cubes.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.15\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.15,\"origin\":\"adopted\",\"cited\":\"Choi et al. (2008); Zhang et al. (2017)\",\"note\":\"weighted average of the two, uncertainty ≈ ± 0.08 kpc\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22±1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR velocity from OH and SiO masers\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"7\",\"unit\":\"AU\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.477,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"initial_mass\",\"value\":\"30 to 35\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":32.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"4 to 6e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.0005,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994; Shenoy et al. 2016\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"1e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"lower\",\"numeric\":0.001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"effective rate from clumps and knots (≥0.07 M_sun) over 25–30 yr\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"30 to 40\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":35,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer CO ejecta at 5–6 arcsec\"},{\"target\":\"VY CMa\",\"param\":\"shell_mass\",\"value\":\"0.07\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":0.07,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"total mass lost in six outflows during the 20th-century active period\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2024AJ....167...94H",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own ALMA Band 6 12CO and 13CO J=2-1 image cubes of the circumstellar ejecta and clumps of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "Figure 2 shows the 12CO emission at the clumps in two representative channels."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper uses ALMA Band 6 continuum images and 12CO and 13CO J=2-1 cubes of VY CMa to study the proper motions, CO kinematics and masses of four dusty clumps, and the opaque outer CO ejecta. There are records for 12CO and 13CO only. HCN cubes are mentioned but no HCN results are given, and the 12C/13C ratios are cited from Paper I, so neither was extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6 (12CO J=2-1 cube)",
+    "spectral_coverage": "12CO J=2-1, center 230.513 GHz, VLSR -58.74 to +140.63 km s-1",
+    "sensitivity": "σrms 0.9 mJy per 1.27 km s-1 channel",
+    "beam": "265×251 mas 11◦",
+    "evidence": {
+     "page": 18,
+     "location": "Table A1",
+     "quote": "| 12CO         |          20211216 |          230.513 | 158        | 1.27                 | -58.74 to +140.63               | 3\".4           | 265×251 11◦                    |        0.9 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6 (13CO J=2-1 cube)",
+    "spectral_coverage": "13CO J=2-1, center 220.379 GHz, VLSR -68.58 to +121.38 km s-1",
+    "sensitivity": "σrms 1.0 mJy per 1.33 km s-1 channel",
+    "beam": "257×241 mas 11◦",
+    "evidence": {
+     "page": 18,
+     "location": "Table A1",
+     "quote": "| 13CO         |          20211216 |          220.379 | 144        | 1.33                 | -68.58 to +121.38               | 3\".4           | 257×241 11◦                    |        1.0 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "inner ejecta and ALMA clumps A–D (including a C–D arc-like outflow and new outflow B′), plus an older opaque outer ejecta shell at r ~ 3000–8000 AU",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Figure 2 shows the 12CO emission at the clumps in two representative channels."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "ALMA clumps A–D",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "In Table 3 we summarize the range of Doppler velocities measured toward each clump in the 12CO and 13CO image cubes."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.15",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.15,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008); Zhang et al. (2017)",
+    "note": "weighted average of the two, uncertainty ≈ ± 0.08 kpc",
+    "audit": {
+     "tokens": [
+      "1.15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22±1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR velocity from OH and SiO masers",
+    "audit": {
+     "tokens": [
+      "22",
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "7",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.477,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "30 to 35",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 32.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "30",
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "4 to 6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.0005,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994; Shenoy et al. 2016",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1e-3",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 0.001,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "effective rate from clumps and knots (≥0.07 M_sun) over 25–30 yr",
+    "audit": {
+     "tokens": [
+      "10-3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "30 to 40",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer CO ejecta at 5–6 arcsec",
+    "audit": {
+     "tokens": [
+      "30",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.07",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 0.07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total mass lost in six outflows during the 20th-century active period",
+    "audit": {
+     "tokens": [
+      "0.07"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14 (+0.11 -0.09)",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008)",
+    "note": "one of the two distances in the adopted weighted average",
+    "audit": {
+     "tokens": [
+      "1.14",
+      "0.11",
+      "0.09"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.20 (+0.13 -0.10)",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. (2017)",
+    "note": "one of the two distances in the adopted weighted average",
+    "audit": {
+     "tokens": [
+      "1.20",
+      "0.13",
+      "0.10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.05",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 0.05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total mass (dust + gas, gas-to-dust ratio 200) shed by the four ALMA clumps during the active period",
+    "audit": {
+     "tokens": [
+      "0.05"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2024,
+ "audit_summary": {
+  "exact": 2
+ }
+}
