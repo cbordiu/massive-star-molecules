@@ -1,10 +1,28 @@
 # Literature search and screening protocol
 
-Version 3, 2026-09-30. Any change to this document is dated and versioned
+Version 4, 2026-10-01. Any change to this document is dated and versioned
 here; each year's records name the protocol and query version they were made
 under.
 
 Changes:
+- **v4 (2026-10-01):** screening has two independent screeners: Claude
+  Sonnet 5.5 (screener A, as before) and OpenAI gpt-6.1-sol through the Codex
+  CLI (screener B). Each decides every hit on its own, from the same prompt,
+  schema and criteria, without seeing the other's decision. A paper goes to
+  full text if either screener passes it. The human check covers every paper
+  either screener passes, flags the disagreements, and samples only the
+  exclusions both screeners agree on. Each year's summary reports the
+  agreement between the screeners (Cohen's κ) and each screener's errors
+  against the human verdicts. Extraction is unchanged (one model, Opus 5.5).
+  Reason: with one screener, an exclusion it got wrong outside the human
+  sample was never seen, and its error rate could not be measured; PRISMA 2020
+  (item 8) asks how many reviewers screened each record and whether they
+  worked independently. A second model from another family makes errors less
+  correlated with the first's than a second Claude model would. Years screened
+  under v3 (2017–2025) get screener B retroactively: for 2024 and 2025, whose
+  checks have passed, papers that B passes and A excluded are added to the
+  check as new rows and existing verdicts are kept; for 2017–2023 the check is
+  regenerated before any verdict is filled.
 - **v3 (2026-09-30):** the human check follows screening directly and is an
   enforced gate: nothing reads a full text for a year whose check has not
   passed. Eligibility and extraction are one full-text read per paper, not
@@ -33,8 +51,8 @@ inclusion. It runs in two phases:
 
 1. **Discovery.** One publication year at a time, from 2025 backwards, with the
    class query Q1 only, so it can stop and resume at any year boundary. Per
-   year: search → screening → **human check (gate)** → full-text extraction →
-   audit → star resolution. A year is **done** when its human check has passed
+   year: search → screening by two independent screeners → **human check
+   (gate)** → full-text extraction → audit → star resolution. A year is **done** when its human check has passed
    and every paper that passed screening has a full-text outcome.
 2. **Completion.** Once discovery is done for every year, every star studied by
    an included paper gets a name query Q2 over the whole year range, and the
@@ -126,9 +144,34 @@ merged silently into the query hits):
 
 ## Screening (title and abstract)
 
-Each hit gets one decision: **include**, **maybe** or **exclude**. Both
-*include* and *maybe* go on to full text; screening leans towards *maybe*,
-because abstracts often leave out molecules reported in the body.
+Each hit gets one decision from each of two screeners: **include**,
+**maybe** or **exclude**. Both *include* and *maybe* count as passing;
+screening leans towards *maybe*, because abstracts often leave out molecules
+reported in the body.
+
+| Screener | Model | Interface |
+|---|---|---|
+| A | Claude Sonnet 5.5 (`claude-sonnet-5-5`), low effort | Claude Code print mode (`claude -p`) |
+| B | OpenAI gpt-6.1-sol (`gpt-6.1-sol`) | Codex CLI (`codex exec`) |
+
+- **Independence.** Both screeners get the same prompt
+  (`pipeline/screen_prompt.md`), schema (`pipeline/screen_schema.json`),
+  title and abstract. Neither sees the other's decision, and neither is shown
+  any list of known stars.
+- **Containment.** Both calls go through `pipeline/llm.py`, in an empty
+  temporary directory, returning JSON only. Claude Code runs with no tools at
+  all. The Codex CLI has no such switch, so it runs in a read-only sandbox with
+  every tool, web search and plugin disabled one by one, and an answer that
+  shows any tool use is rejected.
+- **Routing.** A paper goes to full text if *either* screener passes it (the
+  union). A paper both screeners exclude goes to full text only if the human
+  check overturns the exclusion.
+- **Disagreement** means one screener passes the paper and the other excludes
+  it. Two exclusions with different codes are not a disagreement for routing,
+  but they are counted in the summary.
+- **Agreement** is reported per year and pooled over all years, on the binary
+  pass/exclude decision: the raw agreement, Cohen's κ, and the count of
+  disagreements in each direction.
 
 Every decision carries:
 - a **reason code** (below; `IN` for include, `MAYBE` for maybe);
@@ -136,7 +179,10 @@ Every decision carries:
   deterministic script, like the extraction quotes;
 - the **target stars**, as written in the paper. The screener is not shown
   any list of known stars. Names are resolved to objects in phase 2.
-- the **screener**: model and prompt hash, or a person.
+- the **screener**: its letter (A or B), model, effort, CLI version and
+  prompt and schema hashes, or a person.
+- the **usage** of every attempt (tokens; Claude Code also reports a
+  list-price equivalent, the Codex CLI does not).
 
 Exclusion reason codes:
 
@@ -154,15 +200,23 @@ Exclusion reason codes:
 ## Human check (gate)
 
 Right after screening, the user reviews, in `human_check.md`:
-- every paper screened *include* or *maybe* (confirm or overturn), and
-- a sample of the model's exclusions: all of them in years with 30 hits or
-  fewer, otherwise 10% (minimum 10), drawn at random with a recorded seed.
+- every paper that *either* screener passed (confirm or overturn), with both
+  decisions shown and the disagreements marked; and
+- a sample of the exclusions *both* screeners agree on: all of them in years
+  with 30 hits or fewer, otherwise 10% (minimum 10), drawn at random with a
+  recorded seed.
 
-Each row gets `agree` or `overturn`, with a note for every overturn. An
-overturned inclusion is dropped; an overturned exclusion is sent to full text.
-If more than one sampled exclusion is overturned, the criteria or prompt are
-fixed and the year is re-screened. `extract.py` refuses a year whose check
-has not passed.
+Each row gets `agree` or `overturn`, with a note for every overturn. Verdicts
+are on the paper, not on a screener. An overturned inclusion is dropped; an
+overturned exclusion is sent to full text. If more than one sampled joint
+exclusion is overturned, the criteria or prompt are fixed and the year is
+re-screened. `extract.py` refuses a year whose check has not passed.
+
+The verdicts score both screeners. For each screener, the summary reports the
+papers it passed that the check dropped, and the papers it excluded that the
+check kept (from disagreement rows and overturned joint exclusions). Errors
+among unsampled joint exclusions are estimated from the sample's overturn
+rate, and the estimate is reported with the number of papers it rests on.
 
 ## Full-text extraction (eligibility included)
 
@@ -207,9 +261,9 @@ corpus/years/<Y>/
   query.md          # query and protocol versions, exact strings, run date, hit counts per query
   ads_results.json  # raw ADS results: bibcode, title, metadata, queries that returned it
   abstracts.json    # the abstracts screened (local only, gitignored: publisher text)
-  screening.jsonl   # one line per hit: decision, code, quote, targets, screener
-  human_check.md    # the user's verdicts: all inclusions and a sample of exclusions
-  summary.md        # generated: flow counts, exclusions by code, recall check, gate status
+  screening.jsonl   # one line per hit and screener: decision, code, quote, targets, screener
+  human_check.md    # the user's verdicts: every paper either screener passed, a sample of joint exclusions
+  summary.md        # generated: flow counts, screener agreement and errors, exclusions by code, recall check, gate status
 ```
 and one file per paper that reached full text:
 ```
@@ -237,5 +291,8 @@ where it serves as the known-item recall test.
   `EX-TARGET` rather than excluded in the query.
 - Resolving names in phase 2 (SIMBAD, and names SIMBAD does not know, such as
   M31 catalogue designations) is specified before phase 2 starts.
+- The two screeners share a prompt, so a flaw in how the criteria are worded
+  reaches both. Agreement between them measures model disagreement, not
+  correctness; the human verdicts are what measure correctness.
 - A star never described in class terms by any paper cannot be discovered. The
   known-item recall of Q1 measures this limit.

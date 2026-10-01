@@ -53,6 +53,9 @@ and records point to them.
 - The human check is a gate (`pipeline/gate.py`, docs/protocol.md): never
   read full texts or run `extract.py` for a year whose `human_check.md` has
   not passed, and never fill in verdicts yourself; they are the user's.
+- Screening has two independent screeners (protocol v4: Sonnet 5.5 and
+  gpt-6.1-sol via Codex); each sees only the prompt and the abstract, never
+  the other's decision.
 - The top level of `extractions/` is the atlas. Experiments go in
   `extractions/bench/<model>/`, failures in `extractions/failed/`, superseded
   contracts in `extractions/v1/`, `v2/`. Only the top level is audited and built.

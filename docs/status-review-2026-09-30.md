@@ -144,6 +144,41 @@ weak point, so extraction (`extract.py`, default `EXTRACT_MODEL`) moves to
 Opus 5.5; screening stays on Sonnet 5.5. This supersedes the choice of Sonnet
 in the third decision.
 
+## Seventh decision: a second, independent screener (2026-10-01)
+
+Protocol v4 (`docs/protocol.md`). Screening gets a second screener: OpenAI
+gpt-6.1-sol through the Codex CLI (screener B), next to Claude Sonnet 5.5
+(screener A). B decides every hit on its own, from the same prompt, schema and
+abstract, without seeing A's decision. A paper goes to full text if either
+screener passes it. The human check covers every paper either one passes,
+with the disagreements marked, and samples only the exclusions both agree on.
+The year summary reports agreement (Cohen's κ) and each screener's errors
+against the human verdicts.
+
+- **Reason.** With one screener, a wrong exclusion outside the human sample
+  (10 of 52 in 2024) was never seen, and the screener's miss rate could not be
+  measured. PRISMA 2020 (item 8) asks how many reviewers screened each record
+  and whether they did so independently. A model from another family makes
+  errors less correlated with Sonnet's than a second Claude model would.
+- **Cost.** Screener A takes about $0.40–0.75 a year in list-price equivalent.
+  B runs on the ChatGPT/Codex subscription; the Codex CLI reports tokens but
+  no price, so only tokens are recorded for it. Routing on the union adds a
+  few papers a year to extraction, at about $1 each.
+- **Not changed.** Extraction keeps one model (Opus 5.5) plus the completeness
+  pass. A second extractor waits for the known-answer set, which is needed to
+  tell which of two disagreeing extractions is right.
+- **Retroactive.** 2017–2025 were screened by A alone under v3. For 2024 and
+  2025, whose checks have passed, B screens the same hits; papers that B
+  passes and A excluded are added to the check as new rows, existing verdicts
+  are kept, and any paper the new rows send to full text is extracted. For
+  2017–2023 the check is regenerated with B's decisions before any verdict is
+  filled.
+- **Implementation (pending at this date).** `llm.call` already routes `gpt-*`
+  models to the Codex CLI. Still needed: a screener letter in `screen.py`
+  and in each `screening.jsonl` line, union routing and disagreement rows in
+  `gate.py`, agreement and per-screener errors in `year_summary.py`, and tests.
+  Until then the gate and the summaries follow v3.
+
 ## 1. Coverage: "curated" overstates what is there
 
 | Star | Papers screened | Extracted | Pending | No full text |

@@ -5,7 +5,12 @@ environments of evolved massive stars (RSGs, YHGs, LBVs, B[e] supergiants, WRs).
 You can explore and compare the chemical inventory of each star, and every
 number traces back to a verbatim quote and a page in the refereed paper it came from.
 
-**Status:** prototype. One star (η Car) is curated, from 15 papers published 2006–2026.
+**Status (2026-10-01):** being rebuilt by a systematic literature search
+(`docs/protocol.md`, version 4). Publication years 2025 and 2024 are done: 12
+included papers, 33 stars, 42 species, 168 records. 2017–2023 are searched
+and screened by the first screener; their human checks wait for the second
+screener (see Methodology). The hand-selected prototype (η Car, 15 papers,
+2006–2026) is archived in `archive/prototype-2026-09-30/` as a recall test.
 
 ## Why
 
@@ -34,7 +39,7 @@ number traces back to a verbatim quote and a page in the refereed paper it came 
 1. **Trace every value, not just every paper.** Every quantity carries its own
    verbatim quote, page and location. A DOI only tells you which paper a value
    came from; the quote and page let you check it in seconds.
-2. **A model proposes, a script checks.** The model (Gemini) extracts. A
+2. **A model proposes, a script checks.** A model (Claude Opus 5.5) extracts. A
    deterministic script with no model involved checks that every quote exists
    in the source on the stated page, and that every number appears in its quote.
    Failures are shown on the site, never hidden.
@@ -62,6 +67,54 @@ number traces back to a verbatim quote and a page in the refereed paper it came 
 6. **Reproducible corpus.** Papers come from a saved NASA ADS query plus
    recorded manual selection, including *negative controls* that should yield
    nothing (`corpus/ads_query.txt`).
+
+## Methodology
+
+The corpus is built like a systematic review, following the PRISMA 2020
+stages (identification → screening → eligibility → inclusion). The full
+protocol, versioned and dated, is `docs/protocol.md`. Decisions and their
+reasons are in `docs/status-review-2026-09-30.md`.
+
+1. **Identification.** One NASA ADS query by stellar class (Q1), run once per
+   publication year, from 2025 backwards. It covers refereed astronomy journal
+   articles only. The saved result list, not the query string, is the record.
+2. **Screening, by two independent screeners.** Every hit is screened on
+   title and abstract by Claude Sonnet 5.5 (screener A) and, separately, by
+   OpenAI gpt-6.1-sol via the Codex CLI (screener B). Each returns include,
+   maybe or exclude, with a reason code, a verbatim quote (checked by script)
+   and the target stars. Both use the same prompt and criteria, and neither
+   sees the other's decision. A paper goes on if either screener passes it.
+3. **Human check (a gate).** The user confirms or overturns every paper either
+   screener passed, with disagreements marked. The user also checks a random
+   sample of the exclusions both screeners agree on: all of them up to 30 hits
+   a year, otherwise 10%, minimum 10, with a recorded seed. Nothing of a year
+   is read in full text until its check has passed (`pipeline/gate.py`).
+   Agreement between the screeners (Cohen's κ) and each screener's errors
+   against the verdicts are reported per year.
+4. **Full text: eligibility and extraction.** One read per paper by Claude
+   Opus 5.5 decides eligibility (with a code and quote) and extracts the
+   molecular records, the searches and the cited stellar parameters, under
+   the extraction contract (`pipeline/prompt.md`, `pipeline/schema.json`). A
+   second call adds what the first answer left out. Extraction has one model;
+   a second extractor waits for the known-answer set.
+5. **Audit.** A deterministic script (`pipeline/verify.py`, no model) checks
+   that every quote is in the paper on its stated page and that every number
+   is in its quote. It checks that a quote exists, not that it was read
+   correctly; the known-answer set (`extractions/bench/known_answers.json`)
+   measures recall and meaning.
+6. **Stars** are resolved in SIMBAD after extraction (`pipeline/promote.py`).
+7. **Completion (phase 2, after all years):** a name query for every
+   discovered star, and a check of the reference lists of all included papers.
+
+Each year's `corpus/years/<Y>/summary.md` gives the flow counts, the
+exclusions by code, the recall check and the cost. Every model decision
+records its model, effort, CLI version, prompt and schema hashes, and token
+usage.
+
+**Implementation status of the second screener (2026-10-01):** adopted in
+protocol v4 but not yet in the scripts. Until it is, `make year` screens with
+A alone, and the gate and summaries follow v3. Years screened so far (2017–2025)
+get screener B retroactively, as described in `docs/protocol.md`.
 
 ## Pipeline
 
@@ -102,9 +155,10 @@ screening**, then one full-text read per paper that decides eligibility and
 extracts everything, with every decision recorded and quoted. Years run from
 2025 backwards, and each run resumes where it stopped.
 
-**Requirements:** an ADS token in `~/.ads/dev_key`, Claude Code installed and
-logged in (the model calls run on your Claude subscription, not a paid API
-key), and the environment from `make venv`.
+**Requirements:** an ADS token in `~/.ads/dev_key`, Claude Code and the Codex
+CLI installed and logged in (the model calls run on your Claude and
+ChatGPT/Codex subscriptions, not on paid API keys), and the environment from
+`make venv`.
 
 **1. Search and screen a year:**
 
@@ -112,14 +166,14 @@ key), and the environment from `make venv`.
 make year Y=2025
 ```
 
-This searches ADS, screens every hit on its title and abstract, and writes
+This searches ADS, has both screeners decide every hit on its title and abstract, and writes
 `corpus/years/<Y>/summary.md` and `human_check.md`, then stops. If it is
 interrupted (a usage limit, a closed laptop), run the same command again;
 failed calls are retried and finished decisions are kept.
 
 **2. Check the screening (you):** in `corpus/years/<Y>/human_check.md`, fill
-the Verdict column with `agree` or `overturn` for every paper that passed
-screening and for the random sample of exclusions. Nothing of the year is read
+the Verdict column with `agree` or `overturn` for every paper that either
+screener passed and for the random sample of joint exclusions. Nothing of the year is read
 in full text until every row has a verdict; `extract.py` refuses otherwise.
 
 **3. Extract the year:**
@@ -137,7 +191,7 @@ website.
 **4. Commit** screening and extraction as data, authored by the model, and any
 code change separately (AGENTS.md).
 
-**How the model calls are contained** (`pipeline/llm.py`): each decision is one
+**How the model calls are contained** (`pipeline/llm.py`): each Claude decision is one
 `claude -p` call with no tools at all, so the model cannot read or write files,
 run commands or browse; it can only return JSON, which must match the stage's
 schema. Each call runs in an empty temporary directory with no MCP servers,
@@ -145,16 +199,21 @@ settings, hooks, plugins, skills or saved session, and with a fixed system
 prompt that treats paper text as data. All file handling is done by the
 pipeline's own scripts, and every quote is checked against the source by
 string matching. Each decision records the model, effort, CLI version, session
-id, prompt hash and token usage.
+id, prompt hash and token usage. The Codex CLI (screener B) has no "no
+tools" switch: it runs `codex exec` in a read-only sandbox in an empty
+directory, with every tool, web search and plugin disabled one by one, and an
+answer that shows any tool use is rejected.
 
-**Models:** screening runs on Claude Sonnet 5.5, full-text extraction on Claude
-Opus 5.5 (more complete in the recall pilot; see the sixth decision in
-`docs/status-review-2026-09-30.md`).
+**Models:** screening runs on Claude Sonnet 5.5 (A) and gpt-6.1-sol (B);
+full-text extraction runs on Claude Opus 5.5, which was more complete in the
+recall pilot. See the sixth and seventh decisions in
+`docs/status-review-2026-09-30.md`.
 
-**Usage:** a year takes roughly $5–7 in list-price equivalent (screening about
-$0.015 per abstract, about $1 per included paper for extraction with the
-completeness pass), which counts against your plan's usage limits rather than
-being billed.
+**Usage:** a year takes roughly $5–9 in list-price equivalent: screener A
+costs about $0.012 per abstract, and extraction with the completeness pass
+about $1 per paper (2024: $0.75 + $7.92). This counts against your plan's
+usage limits rather than being billed. Screener B uses the Codex
+subscription; the Codex CLI reports its tokens but no price.
 
 ### Files
 
@@ -194,8 +253,9 @@ Only facts, short quotes and links (DOI, arXiv, ADS) are published.
 
 ## Roadmap
 
-- [ ] Known-answer set: 10–15 papers extracted by hand; measure what Gemini gets right and what it misses before scaling.
-- [ ] Second-model cross-check (e.g. Claude) and a review queue for disagreements.
+- [ ] Known-answer set: 10–15 papers extracted by hand; measure what the extraction model gets right and what it misses before scaling.
+- [ ] Second, independent screener (gpt-6.1-sol, protocol v4): implement in `screen.py`, `gate.py` and `year_summary.py`, then re-screen 2017–2025.
+- [ ] Second extraction model and a review queue for disagreements, once the known-answer set can score them.
 - [ ] Identifiers: SIMBAD for stars, CDMS species tags for molecules, frequencies matched against Splatalogue.
 - [ ] Scale to the queued stars (AG Car, HD 87643, HR 5171 A, IRC +10420, AFGL 2343, VY CMa, AFGL 2298), then the ULISSES sample.
 - [x] Comparison views: raw inventory matrix, and a coverage-aware matrix per spectral band.
