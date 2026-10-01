@@ -20,8 +20,8 @@ changes how the paper is routed.
 The file is drawn once both screeners are complete. A check with no verdict
 and no note yet is redrawn; one with verdicts is never rewritten, only
 appended to: papers that pass and are not listed yet, and a top-up of the
-joint-exclusion sample. An exclusion verdict given to a maser-coded paper
-under the old rule (v1-v4) is asked again, as a passed paper. Only the user
+joint-exclusion sample. A maser-coded paper listed as an exclusion before v5
+and not overturned is asked again, as a passed paper. Only the user
 fills verdicts.
 
 The gate passes when both screeners are complete, the check lists every
@@ -125,8 +125,8 @@ def write_check(ydir: Path) -> bool:
     fresh = not path.exists() or not any(v or n for v, n in existing.values())
     if fresh:
         existing = {}
-    else:  # an exclusion verdict given under the maser rule of v1-v4 is asked again, as a passed paper
-        existing = {b: r for b, r in existing.items() if not (b in passed and maser_coded(scr, b)
+    else:  # a maser paper kept excluded under the rule of v1-v4 is asked again, as a passed paper
+        existing = {b: r for b, r in existing.items() if not (b in passed and maser_coded(scr, b) and r[0] != "overturn"
                                                               and check_rows(ydir)[b][2] == "exclusion")}
     n = sample_size(len(hits), len(joint))
     pool = [b for b in joint if b not in existing]

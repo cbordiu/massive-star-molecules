@@ -169,6 +169,24 @@ class Masers(unittest.TestCase):
         self.assertEqual(gate.check_rows(plain)[self.maser][2], "pass")
         self.assertFalse(gate.status(plain)["passed"])
 
+    def test_overturned_maser_exclusion_is_not_asked_again(self):
+        plain = F.write_year(F.tempdir(), YEAR, self.d)
+        gate.write_check(plain)
+        sampled = sorted(b for b, (_, _, sec) in gate.check_rows(plain).items() if sec == "exclusion")
+        lines = [json.loads(l) for l in (plain / "screening.jsonl").read_text().splitlines()]
+        for l in lines:
+            if l["bibcode"] == sampled[0]:
+                l["code"] = "EX-MASER"
+        F.fill_check(plain, {sampled[0]: "overturn"})
+        (plain / "screening.jsonl").write_text("".join(json.dumps(l) + "\n" for l in lines))
+        gate.write_check(plain)
+        rows = [l for l in (plain / "human_check.md").read_text().splitlines() if l.startswith(f"| ") and f"| {sampled[0]} |" in l]
+        self.assertEqual(len(rows), 1)
+        F.fill_check(plain, {sampled[0]: "overturn"})  # the sample top-up row
+        st = gate.status(plain)
+        self.assertTrue(st["passed"], st["state"])
+        self.assertIn(sampled[0], st["to_fulltext"])
+
     def test_unfilled_check_is_redrawn_only_when_it_changes(self):
         self.assertTrue(gate.write_check(self.ydir))
         self.assertFalse(gate.write_check(self.ydir))
