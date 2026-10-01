@@ -96,5 +96,12 @@ Authorship follows the kind of change:
   `git commit --author "Claude Opus 5.5 <noreply@anthropic.com>"`, with the
   model and run in the message.
 
-A commit mixing both is split into a code commit and a data commit.
+- **Verdicts** (`human_check.md`): the user is the author, no trailer. The
+  rows the pipeline draws go in with the verdicts; never commit a blanked copy.
+
+A year takes three data commits: search and screening (`screening.jsonl`,
+both screeners; one model as author, the other as a `Co-Authored-By:`
+trailer), the human check (user), and extraction with its promote and summary
+(the extraction model). A commit mixing code and data is split into a code
+commit and a data commit.
 Keep dated status lines (README "Status", review docs) in step with the data.
