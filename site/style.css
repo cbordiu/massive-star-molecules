@@ -24,6 +24,7 @@
   --fam-5: #e87ba4; /* O/H-bearing */
   --fam-6: #008300; /* P-bearing */
   --fam-7: #4a3aa7; /* Metal-bearing */
+  --fam-8: #8a5a2b; /* Large carbonaceous molecules */
   --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
@@ -39,7 +40,7 @@
     --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
     --accent: #3987e5; --accent-ink: #86b6ef; --accent-wash: #16263a;
     --good-ink: #0ca30c; --warning-ink: #fab219;
-    --fam-1: #3987e5; --fam-2: #d95926; --fam-3: #199e70; --fam-4: #c98500; --fam-5: #d55181; --fam-6: #008300; --fam-7: #9085e9;
+    --fam-1: #3987e5; --fam-2: #d95926; --fam-3: #199e70; --fam-4: #c98500; --fam-5: #d55181; --fam-6: #008300; --fam-7: #9085e9; --fam-8: #c48a55;
     --shadow: none;
   }
 }
@@ -50,7 +51,7 @@
   --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
   --accent: #3987e5; --accent-ink: #86b6ef; --accent-wash: #16263a;
   --good-ink: #0ca30c; --warning-ink: #fab219;
-  --fam-1: #3987e5; --fam-2: #d95926; --fam-3: #199e70; --fam-4: #c98500; --fam-5: #d55181; --fam-6: #008300; --fam-7: #9085e9;
+  --fam-1: #3987e5; --fam-2: #d95926; --fam-3: #199e70; --fam-4: #c98500; --fam-5: #d55181; --fam-6: #008300; --fam-7: #9085e9; --fam-8: #c48a55;
   --shadow: none;
 }
 

@@ -12,7 +12,8 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const byId = Object.fromEntries(A.stars.map((s) => [s.id, s]));
   const paperOf = Object.fromEntries(A.papers.map((p) => [p.bibcode, p]));
-  const FAMILIES = ["C-bearing", "N-bearing", "Si-bearing", "S-bearing", "O/H-bearing", "P-bearing", "Metal-bearing"];
+  // appended families keep the colours of the earlier ones (famVar is by position)
+  const FAMILIES = ["C-bearing", "N-bearing", "Si-bearing", "S-bearing", "O/H-bearing", "P-bearing", "Metal-bearing", "Large carbonaceous molecules"];
   const famVar = (f) => `var(--fam-${FAMILIES.indexOf(f) + 1})`;
   const STATUS = { detected: "Detected", tentative: "Tentative", not_detected: "Upper limit / not detected" };
   const STATUS_SHORT = { detected: "Detected", tentative: "Tentative", not_detected: "Not detected" };
@@ -1051,7 +1052,8 @@
   function molMetaChips(m) {
     const chips = [];
     if (m.mass) chips.push(`<span class="mchip"><span class="k">Mass</span>${m.mass.toFixed(3)} u</span>`);
-    chips.push(`<span class="mchip"><span class="k">Atoms</span>${m.n_atoms} · ${esc(m.shape)}${m.cyclic ? ", cyclic" : ""}</span>`);
+    chips.push(m.molecular_class ? `<span class="mchip"><span class="k">Class</span>${esc(m.name)}</span>`
+      : `<span class="mchip"><span class="k">Atoms</span>${m.n_atoms} · ${esc(m.shape)}${m.cyclic ? ", cyclic" : ""}</span>`);
     chips.push(`<span class="mchip"><span class="k">Elements</span>${(m.elements || []).map(esc).join(" ")}</span>`);
     if (m.charge) chips.push(`<span class="mchip"><span class="k">Charge</span>${m.charge > 0 ? "cation" : "anion"} (${m.charge > 0 ? "+" : "−"})</span>`);
     if ((m.isotopes || []).length) chips.push(`<span class="mchip"><span class="k">Rare isotopes</span>${m.isotopes.map((i) => esc(i).replace(/^(\d+)/, "<sup>$1</sup>")).join(", ")}</span>`);
@@ -1089,7 +1091,7 @@
             return `<a class="card mol-card" style="--fam:${famVar(f)}" href="#/molecule/${encodeURIComponent(a.key)}">
               <div class="f">${m.html}</div>
               <div class="n">${esc(m.name || (m.isotopologue ? `isotopologue of ${m.parent}` : ""))}</div>
-              <div class="mol-card-meta">${m.mass ? `${m.mass.toFixed(2)} u · ` : ""}${m.n_atoms} atoms${m.charge ? " · ion" : ""}</div>
+              <div class="mol-card-meta">${m.molecular_class ? "molecular class" : `${m.mass ? `${m.mass.toFixed(2)} u · ` : ""}${m.n_atoms} atoms${m.charge ? " · ion" : ""}`}</div>
               <div class="mol-card-foot">${starCounts(a.key)}<span class="small muted">${plural(a.papers.size, "paper")}</span></div>
             </a>`;
           }).join("")}</div></section>`;

@@ -36,7 +36,16 @@ NAMES = {
     "NaCl": "sodium chloride", "KCl": "potassium chloride", "SH": "mercapto radical", "SiC2": "silicon dicarbide",
     "FeO": "iron monoxide", "MgO": "magnesium monoxide", "CaO": "calcium monoxide", "VO": "vanadium monoxide", "ScO": "scandium monoxide", "HNCO": "isocyanic acid", "c-C3H2": "cyclopropenylidene",
     "CH3CN": "methyl cyanide", "SiC2": "silicon dicarbide", "H2CS": "thioformaldehyde",
+    "C60": "buckminsterfullerene", "C60+": "buckminsterfullerene cation", "C70": "fullerene C70",
 }
+
+# Names that are molecular classes, not formulas: no formula metadata is derived from them.
+CLASSES = {
+    "PAH": {"name": "polycyclic aromatic hydrocarbons", "elements": ["C", "H"]},
+}
+CLASS_ALIASES = {"PAHs": "PAH"}
+LARGE_C = "Large carbonaceous molecules"  # PAHs and fullerenes
+FULLERENE = re.compile(r"C(\d{2,})[+-]?")  # pure-carbon clusters, e.g. C60, C70, C60+
 
 _SUB = str.maketrans("₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻", "01234567890123456789+-")
 
@@ -64,6 +73,9 @@ def canonical(raw: str) -> tuple[str, str, str]:
     s = re.sub(r"[\^{}\s$_]", "", s)
     s = re.sub(r"\(.*?\)", "", s)
     s = re.sub(r"[^A-Za-z0-9+\-]", "", s)  # keys are used in URLs and HTML
+    s = CLASS_ALIASES.get(s, s)
+    if s in CLASSES:
+        return s, s, variant
     toks = tokenize(s)
     main = [t for t in toks if not (t[0] == "iso" and MAIN_ISOTOPE.get(t[2]) == t[1])]
     key = "".join(t[1] for t in main)
@@ -126,7 +138,10 @@ ELECTRON_MASS = 0.000549
 
 
 def metadata(key: str) -> dict:
-    """Exact, formula-derived properties of a species (no external data)."""
+    """Exact, formula-derived properties of a species (no external data); none for a molecular class."""
+    if key in CLASSES:
+        return {"mass": None, "n_atoms": None, "shape": "molecular class", "elements": CLASSES[key]["elements"],
+                "isotopes": [], "charge": 0, "cyclic": False, "molecular_class": True}
     toks = tokenize(key)
     atoms: list[tuple[str, str | None]] = []
     pending_iso = None
@@ -163,6 +178,9 @@ def metadata(key: str) -> dict:
 
 
 def family(parent: str) -> str:
+    m = FULLERENE.fullmatch(parent)
+    if parent in CLASSES or (m and int(m.group(1)) >= 20):
+        return LARGE_C
     elements = set(re.findall(r"[A-Z][a-z]?", parent))
     if elements & {"Na", "K", "Al", "Ti", "Fe", "Mg", "Ca", "V", "Sc", "Cr"}:
         return "Metal-bearing"
@@ -293,7 +311,7 @@ def main() -> None:
                 key, parent, variant = canonical(rec["species"])
                 species.setdefault(key, {
                     "key": key, "parent": parent, "html": formula_html(key),
-                    "name": NAMES.get(parent, ""), "family": family(parent),
+                    "name": NAMES.get(parent) or CLASSES.get(parent, {}).get("name", ""), "family": family(parent),
                     "isotopologue": key != parent,
                     **metadata(key),
                 })

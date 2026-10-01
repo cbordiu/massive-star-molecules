@@ -14,6 +14,26 @@ import promote
 import verify
 
 
+class Families(unittest.TestCase):
+    """Molecular classes are not formulas: PAHs and fullerenes are large carbonaceous molecules (issue #1)."""
+
+    def test_pah_and_fullerenes_are_large_carbonaceous(self):
+        for raw in ("PAH", "PAHs", "C60", "C70", "C60+"):
+            key, parent, _ = build_site.canonical(raw)
+            self.assertEqual(build_site.family(parent), "Large carbonaceous molecules", raw)
+        self.assertEqual(build_site.canonical("PAHs")[0], "PAH")
+
+    def test_pah_gets_no_formula_metadata(self):
+        m = build_site.metadata("PAH")
+        self.assertEqual((m["mass"], m["n_atoms"], m["elements"]), (None, None, ["C", "H"]))
+        self.assertTrue(m["molecular_class"])
+
+    def test_formulas_keep_their_families(self):
+        self.assertEqual(build_site.family("PN"), "P-bearing")
+        self.assertEqual(build_site.family("C2H"), "C-bearing")
+        self.assertEqual(build_site.metadata("C60")["n_atoms"], 60)
+
+
 class Build(unittest.TestCase):
     def setUp(self):
         root = F.tempdir()
