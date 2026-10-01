@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-10-01T15:05:12+00:00",
+ "generated": "2026-10-01T15:43:21+00:00",
  "corpus_query": "Query version 2 (docs/protocol.md, version 2 (2026-09-30)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\")",
  "stars": [
   {
@@ -34072,5 +34072,441 @@ window.ATLAS = {
     }
    }
   ]
+ },
+ "presets": {
+  "top20": {
+   "source": "https://splatalogue.online",
+   "filter": "top-20",
+   "retrieved": "2026-10-01",
+   "species": [
+    {
+     "key": "13C18O",
+     "parent": "CO",
+     "html": "<sup>13</sup>C<sup>18</sup>O",
+     "name": "carbon monoxide",
+     "family": "C-bearing",
+     "isotopologue": true,
+     "mass": 31.0025,
+     "n_atoms": 2,
+     "shape": "diatomic",
+     "elements": [
+      "C",
+      "O"
+     ],
+     "isotopes": [
+      "13C",
+      "18O"
+     ],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "13C18O",
+     "splatalogue_id": "14"
+    },
+    {
+     "key": "13C34S",
+     "parent": "CS",
+     "html": "<sup>13</sup>C<sup>34</sup>S",
+     "name": "carbon monosulfide",
+     "family": "S-bearing",
+     "isotopologue": true,
+     "mass": 46.9712,
+     "n_atoms": 2,
+     "shape": "diatomic",
+     "elements": [
+      "C",
+      "S"
+     ],
+     "isotopes": [
+      "13C",
+      "34S"
+     ],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "13C34S",
+     "splatalogue_id": "5"
+    },
+    {
+     "key": "13CH3OH",
+     "parent": "CH3OH",
+     "html": "<sup>13</sup>CH<sub>3</sub>OH",
+     "name": "methanol",
+     "family": "C-bearing",
+     "isotopologue": true,
+     "mass": 33.0296,
+     "n_atoms": 6,
+     "shape": "6-atomic",
+     "elements": [
+      "C",
+      "H",
+      "O"
+     ],
+     "isotopes": [
+      "13C"
+     ],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "13CH3OH",
+     "splatalogue_id": "319"
+    },
+    {
+     "key": "13CO",
+     "parent": "CO",
+     "html": "<sup>13</sup>CO",
+     "name": "carbon monoxide",
+     "family": "C-bearing",
+     "isotopologue": true,
+     "mass": 28.9983,
+     "n_atoms": 2,
+     "shape": "diatomic",
+     "elements": [
+      "C",
+      "O"
+     ],
+     "isotopes": [
+      "13C"
+     ],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "13CO",
+     "splatalogue_id": "4"
+    },
+    {
+     "key": "C18O",
+     "parent": "CO",
+     "html": "C<sup>18</sup>O",
+     "name": "carbon monoxide",
+     "family": "C-bearing",
+     "isotopologue": true,
+     "mass": 29.9992,
+     "n_atoms": 2,
+     "shape": "diatomic",
+     "elements": [
+      "C",
+      "O"
+     ],
+     "isotopes": [
+      "18O"
+     ],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "C18O",
+     "splatalogue_id": "245"
+    },
+    {
+     "key": "CH3OH",
+     "parent": "CH3OH",
+     "html": "CH<sub>3</sub>OH",
+     "name": "methanol",
+     "family": "C-bearing",
+     "isotopologue": false,
+     "mass": 32.0262,
+     "n_atoms": 6,
+     "shape": "6-atomic",
+     "elements": [
+      "C",
+      "H",
+      "O"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "CH3OH",
+     "splatalogue_id": "55"
+    },
+    {
+     "key": "CO",
+     "parent": "CO",
+     "html": "CO",
+     "name": "carbon monoxide",
+     "family": "C-bearing",
+     "isotopologue": false,
+     "mass": 27.9949,
+     "n_atoms": 2,
+     "shape": "diatomic",
+     "elements": [
+      "C",
+      "O"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "CO",
+     "splatalogue_id": "204"
+    },
+    {
+     "key": "CS",
+     "parent": "CS",
+     "html": "CS",
+     "name": "carbon monosulfide",
+     "family": "S-bearing",
+     "isotopologue": false,
+     "mass": 43.9721,
+     "n_atoms": 2,
+     "shape": "diatomic",
+     "elements": [
+      "C",
+      "S"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "CS",
+     "splatalogue_id": "6"
+    },
+    {
+     "key": "D13CO+",
+     "parent": "DCO+",
+     "html": "D<sup>13</sup>CO<sup>+</sup>",
+     "name": "",
+     "family": "C-bearing",
+     "isotopologue": true,
+     "mass": 31.0118,
+     "n_atoms": 3,
+     "shape": "triatomic",
+     "elements": [
+      "D",
+      "C",
+      "O"
+     ],
+     "isotopes": [
+      "13C"
+     ],
+     "charge": 1,
+     "cyclic": false,
+     "as_listed": "D13CO+",
+     "splatalogue_id": "7"
+    },
+    {
+     "key": "DCN",
+     "parent": "DCN",
+     "html": "DCN",
+     "name": "",
+     "family": "N-bearing",
+     "isotopologue": false,
+     "mass": 28.0172,
+     "n_atoms": 3,
+     "shape": "triatomic",
+     "elements": [
+      "D",
+      "C",
+      "N"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "DCN",
+     "splatalogue_id": "23"
+    },
+    {
+     "key": "H13CO+",
+     "parent": "HCO+",
+     "html": "H<sup>13</sup>CO<sup>+</sup>",
+     "name": "formyl cation",
+     "family": "C-bearing",
+     "isotopologue": true,
+     "mass": 30.0055,
+     "n_atoms": 3,
+     "shape": "triatomic",
+     "elements": [
+      "H",
+      "C",
+      "O"
+     ],
+     "isotopes": [
+      "13C"
+     ],
+     "charge": 1,
+     "cyclic": false,
+     "as_listed": "H13CO+",
+     "splatalogue_id": "38"
+    },
+    {
+     "key": "H2CO",
+     "parent": "H2CO",
+     "html": "H<sub>2</sub>CO",
+     "name": "formaldehyde",
+     "family": "C-bearing",
+     "isotopologue": false,
+     "mass": 30.0106,
+     "n_atoms": 4,
+     "shape": "tetratomic",
+     "elements": [
+      "H",
+      "C",
+      "O"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "H2CO",
+     "splatalogue_id": "194"
+    },
+    {
+     "key": "H2O",
+     "parent": "H2O",
+     "html": "H<sub>2</sub>O",
+     "name": "water",
+     "family": "O/H-bearing",
+     "isotopologue": false,
+     "mass": 18.0106,
+     "n_atoms": 3,
+     "shape": "triatomic",
+     "elements": [
+      "H",
+      "O"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "H2O",
+     "splatalogue_id": "418"
+    },
+    {
+     "key": "HC18O+",
+     "parent": "HCO+",
+     "html": "HC<sup>18</sup>O<sup>+</sup>",
+     "name": "formyl cation",
+     "family": "C-bearing",
+     "isotopologue": true,
+     "mass": 31.0064,
+     "n_atoms": 3,
+     "shape": "triatomic",
+     "elements": [
+      "H",
+      "C",
+      "O"
+     ],
+     "isotopes": [
+      "18O"
+     ],
+     "charge": 1,
+     "cyclic": false,
+     "as_listed": "HC18O+",
+     "splatalogue_id": "227"
+    },
+    {
+     "key": "HCN",
+     "parent": "HCN",
+     "html": "HCN",
+     "name": "hydrogen cyanide",
+     "family": "N-bearing",
+     "isotopologue": false,
+     "mass": 27.0109,
+     "n_atoms": 3,
+     "shape": "triatomic",
+     "elements": [
+      "H",
+      "C",
+      "N"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "HCN",
+     "splatalogue_id": "258"
+    },
+    {
+     "key": "HCO+",
+     "parent": "HCO+",
+     "html": "HCO<sup>+</sup>",
+     "name": "formyl cation",
+     "family": "C-bearing",
+     "isotopologue": false,
+     "mass": 29.0022,
+     "n_atoms": 3,
+     "shape": "triatomic",
+     "elements": [
+      "H",
+      "C",
+      "O"
+     ],
+     "isotopes": [],
+     "charge": 1,
+     "cyclic": false,
+     "as_listed": "HCO+",
+     "splatalogue_id": "15"
+    },
+    {
+     "key": "NH3",
+     "parent": "NH3",
+     "html": "NH<sub>3</sub>",
+     "name": "ammonia",
+     "family": "N-bearing",
+     "isotopologue": false,
+     "mass": 17.0265,
+     "n_atoms": 4,
+     "shape": "tetratomic",
+     "elements": [
+      "N",
+      "H"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "NH3",
+     "splatalogue_id": "638"
+    },
+    {
+     "key": "OH",
+     "parent": "OH",
+     "html": "OH",
+     "name": "hydroxyl",
+     "family": "O/H-bearing",
+     "isotopologue": false,
+     "mass": 17.0027,
+     "n_atoms": 2,
+     "shape": "diatomic",
+     "elements": [
+      "O",
+      "H"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "OH",
+     "splatalogue_id": "523"
+    },
+    {
+     "key": "SO2",
+     "parent": "SO2",
+     "html": "SO<sub>2</sub>",
+     "name": "sulfur dioxide",
+     "family": "S-bearing",
+     "isotopologue": false,
+     "mass": 63.9619,
+     "n_atoms": 3,
+     "shape": "triatomic",
+     "elements": [
+      "S",
+      "O"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "SO2",
+     "splatalogue_id": "80"
+    },
+    {
+     "key": "SiO",
+     "parent": "SiO",
+     "html": "SiO",
+     "name": "silicon monoxide",
+     "family": "Si-bearing",
+     "isotopologue": false,
+     "mass": 43.9718,
+     "n_atoms": 2,
+     "shape": "diatomic",
+     "elements": [
+      "Si",
+      "O"
+     ],
+     "isotopes": [],
+     "charge": 0,
+     "cyclic": false,
+     "as_listed": "SiO",
+     "splatalogue_id": "20"
+    }
+   ]
+  }
  }
 };
