@@ -1,0 +1,314 @@
+{
+ "bibcode": "2020ApJ...904..110D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c56c77ebef3d8c9dba0a65bb7e9b6333d6b5d80d35ebe26c82ad6e466ab10341",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 120639,
+    "sha256": "e7a29bf229d7c75e05dec6d520b2474de34b97980224a1eae884caf6c6f07735"
+   }
+  },
+  "source_sha256": "e7a29bf229d7c75e05dec6d520b2474de34b97980224a1eae884caf6c6f07735",
+  "started": "2026-10-02T09:47:17+00:00",
+  "finished": "2026-10-02T09:47:51+00:00",
+  "conversation_id": "d7a2ed31-c612-43f8-8cc5-efaa51cf8d5a",
+  "usage": {
+   "input_tokens": 55837,
+   "output_tokens": 1525,
+   "thinking_tokens": 412,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 51048,
+   "total_tokens": 57362,
+   "cost_usd": 0.43984940000000006
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T09:47:35+00:00",
+    "seconds": 17.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d7a2ed31-c612-43f8-8cc5-efaa51cf8d5a",
+    "usage": {
+     "input_tokens": 55837,
+     "output_tokens": 1525,
+     "thinking_tokens": 412,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 51048,
+     "total_tokens": 57362,
+     "cost_usd": 0.43984940000000006
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "bb12e20415791ce53b3dd8ef233f462fc77297c30b2a6ea9e09f51b3f03c55c9",
+   "notes": "Added a record for SO2, whose lines the paper notes in the SMA survey of VY CMa near the AlO N=9→8 v=1 line; no other quantities or stellar parameters for VY CMa are missing.",
+   "added": [
+    "record VY CMa SO2 (detected, 0 quantities)"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T09:47:51+00:00",
+     "seconds": 16.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "ae9040f8-bbd9-4e12-97f3-fc1c64269712",
+     "usage": {
+      "input_tokens": 102786,
+      "output_tokens": 1080,
+      "thinking_tokens": 396,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 99477,
+      "total_tokens": 103866,
+      "cost_usd": 0.8180854
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2020ApJ...904..110D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses SMA survey data of the red supergiant VY CMa and identifies vibrationally excited AlO rotational lines in its circumstellar environment.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "vibrationally excited AlO was observed towards the red supergiant VY CMa with the SMA"
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reanalyses the SMA 279.5–355 GHz survey of the red supergiant VY CMa and finds AlO in v=0, 1 and 2. It also reports ALMA data on AlO and TiO towards the AGB stars R Dor and IK Tau, which were not extracted because AGB stars are not evolved massive stars. For VY CMa only line parameters are given, with no physical quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SMA (eight-element, 1 mm spectral line survey)",
+    "spectral_coverage": "279.5 - 355 GHz",
+    "sensitivity": "",
+    "beam": "∼1′′",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "We began by searching for vibrationally excited AlO in the spectral line survey of VY CMa in the 279.5 - 355 GHz range observed with the eight element SMA at a modest sensitivity and angular resolution (∼1′′ ; Kami´nski et al. 2013a)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=8→7 v=0",
+     "N=8→7 v=1",
+     "N=8→7 v=2",
+     "N=9→8 v=0",
+     "N=9→8 v=1",
+     "N=9→8 v=2",
+     "v=3 (not observed)"
+    ],
+    "region": "central ~1\" beam centred on the continuum peak",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "Two successive rotational transitions of AlO in the ground vibrational state (N = 8 → 7 at 306 GHz, and N = 9 → 8 at 344 GHz) were covered in the SMA survey, and both were also observed in vibrationally excited levels"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Kami´nski et al. 2013a",
+    "note": "stellar LSR velocity"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2020ApJ...904..110D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses SMA survey data of the red supergiant VY CMa and identifies vibrationally excited AlO rotational lines in its circumstellar environment.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"vibrationally excited AlO was observed towards the red supergiant VY CMa with the SMA\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reanalyses the SMA 279.5–355 GHz survey of the red supergiant VY CMa and finds AlO in v=0, 1 and 2. It also reports ALMA data on AlO and TiO towards the AGB stars R Dor and IK Tau, which were not extracted because AGB stars are not evolved massive stars. For VY CMa only line parameters are given, with no physical quantities.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"SMA (eight-element, 1 mm spectral line survey)\",\"spectral_coverage\":\"279.5 - 355 GHz\",\"sensitivity\":\"\",\"beam\":\"∼1′′\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"We began by searching for vibrationally excited AlO in the spectral line survey of VY CMa in the 279.5 - 355 GHz range observed with the eight element SMA at a modest sensitivity and angular resolution (∼1′′ ; Kami´nski et al. 2013a).\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"AlO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=8→7 v=0\",\"N=8→7 v=1\",\"N=8→7 v=2\",\"N=9→8 v=0\",\"N=9→8 v=1\",\"N=9→8 v=2\",\"v=3 (not observed)\"],\"region\":\"central ~1\\\" beam centred on the continuum peak\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1\",\"quote\":\"Two successive rotational transitions of AlO in the ground vibrational state (N = 8 → 7 at 306 GHz, and N = 9 → 8 at 344 GHz) were covered in the SMA survey, and both were also observed in vibrationally excited levels\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"Kami´nski et al. 2013a\",\"note\":\"stellar LSR velocity\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2020ApJ...904..110D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses SMA survey data of the red supergiant VY CMa and identifies vibrationally excited AlO rotational lines in its circumstellar environment.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "vibrationally excited AlO was observed towards the red supergiant VY CMa with the SMA"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reanalyses the SMA 279.5–355 GHz survey of the red supergiant VY CMa and finds AlO in v=0, 1 and 2. It also reports ALMA data on AlO and TiO towards the AGB stars R Dor and IK Tau, which were not extracted because AGB stars are not evolved massive stars. For VY CMa only line parameters are given, with no physical quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SMA (eight-element, 1 mm spectral line survey)",
+    "spectral_coverage": "279.5 - 355 GHz",
+    "sensitivity": "",
+    "beam": "∼1′′",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "We began by searching for vibrationally excited AlO in the spectral line survey of VY CMa in the 279.5 - 355 GHz range observed with the eight element SMA at a modest sensitivity and angular resolution (∼1′′ ; Kami´nski et al. 2013a)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=8→7 v=0",
+     "N=8→7 v=1",
+     "N=8→7 v=2",
+     "N=9→8 v=0",
+     "N=9→8 v=1",
+     "N=9→8 v=2",
+     "v=3 (not observed)"
+    ],
+    "region": "central ~1\" beam centred on the continuum peak",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "Two successive rotational transitions of AlO in the ground vibrational state (N = 8 → 7 at 306 GHz, and N = 9 → 8 at 344 GHz) were covered in the SMA survey, and both were also observed in vibrationally excited levels"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "unresolved, central ~1\" SMA beam",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2.1",
+     "quote": "The corresponding lines of SO2 are much less prominent in the SMA survey of VY CMa than in the ALMA survey of R Dor, and did not preclude the identification of the N = 9 → 8 transition in the v = 1 level in VY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Kami´nski et al. 2013a",
+    "note": "stellar LSR velocity",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2020,
+ "audit_summary": {
+  "exact": 2
+ }
+}

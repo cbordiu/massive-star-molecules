@@ -1,0 +1,1312 @@
+{
+ "bibcode": "2020ApJ...892L..23M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6a4b943cbfb3b186dcedb94b9043dbb74c044c98f616f43a6144cd0412fd4d7d",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 90086,
+    "sha256": "cb6beeac90990b7d765a18b4e2dd7ade6c88b0c5740e1dac9e77e7629deae23c"
+   }
+  },
+  "source_sha256": "cb6beeac90990b7d765a18b4e2dd7ade6c88b0c5740e1dac9e77e7629deae23c",
+  "started": "2026-10-02T09:43:20+00:00",
+  "finished": "2026-10-02T09:45:59+00:00",
+  "conversation_id": "eec29704-9a2a-4002-bbb6-ea2791c55f15",
+  "usage": {
+   "input_tokens": 100106,
+   "output_tokens": 16660,
+   "thinking_tokens": 5441,
+   "cache_read_tokens": 44281,
+   "cache_write_tokens": 55821,
+   "total_tokens": 116766,
+   "cost_usd": 0.7886402
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T09:45:33+00:00",
+    "seconds": 132.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "eec29704-9a2a-4002-bbb6-ea2791c55f15",
+    "usage": {
+     "input_tokens": 100106,
+     "output_tokens": 16660,
+     "thinking_tokens": 5441,
+     "cache_read_tokens": 44281,
+     "cache_write_tokens": 55821,
+     "total_tokens": 116766,
+     "cost_usd": 0.7886402
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "e9507cc22af4b3040f60ae0d6d9700fc98fb0d9cc71fb4ba80c3ff617ff31c5a",
+   "notes": "Added the undetected CH3OH 229.76 GHz transition, the CH3OH ~0.3 K km/s integrated-intensity upper limit for the 987 GHz absorption, and the size of the central knot as an adopted shell_size for η Car.",
+   "added": [
+    "quantity η Car CH3OH integrated_intensity=0.3",
+    "transition η Car CH3OH E-symmetry line at 229.76 GHz (not detected, poor response at baseband edge)",
+    "parameter η Car shell_size=< 1 arcsec (0.01 pc)"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T09:45:59+00:00",
+     "seconds": 26.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "9ee45668-2f07-4c92-b44d-01d2536ad5f9",
+     "usage": {
+      "input_tokens": 84700,
+      "output_tokens": 2162,
+      "thinking_tokens": 1020,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 84698,
+      "total_tokens": 86862,
+      "cost_usd": 0.7208319999999999
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2020ApJ...892L..23M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA CO J=2-1 and probable CH3OH observations, plus Herschel/HIFI water detections, in the circumstellar torus and core of the LBV η Car.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We also report detections of water in Herschel/HIFI observations at 557 GHz and 988 GHz."
+   }
+  },
+  "targets": [
+   "η Car"
+  ],
+  "paper_notes": "The paper presents ALMA Band 6 maps of 12CO J=2-1 tracing the disrupted equatorial torus of η Car. It also reports a probable CH3OH 10(2)-9(3) A- feature (emission and absorption) centred on the binary and HIFI detections of ortho- and para-H2O, and lists CS, OCS, H2CS and C2S as not detected in HIFI scans. Excluded: 13CS (an alternative carrier the paper disfavours, not a non-detection), NH2 (explicitly not claimed) and CO core absorption values (probably foreground).",
+  "observations": [
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "ALMA Band 6 (12m array, 12CO J=2-1 tuning)",
+    "spectral_coverage": "12CO J = 2-1 tuning, 1.875 GHz bandwidth (includes CH3OH 231.28 GHz)",
+    "sensitivity": "σrms of 0.8 mJy over 40 km s-1",
+    "beam": "0.58\" x 0.46\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "the Band 6 receiver tuned to two frequencies, one for each of the 12 CO and 13 CO J = 2-1 lines."
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel HIFI Band 1b",
+    "spectral_coverage": "555.5 - 593.2 GHz",
+    "sensitivity": "RMS baseline noise of 20 mK at 2 km s-1",
+    "beam": "38.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "spectral scan in Mixer Band 1b (obsid 1342181171) over frequencies 555.5 - 593.2 GHz, covering the 556.936 GHz H2O 11,0-10,1 transition"
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel HIFI Band 4a",
+    "spectral_coverage": "950 - 1050 GHz",
+    "sensitivity": "RMS baseline noise of 30 mK at 2 km s-1",
+    "beam": "21.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "at a frequency redundancy of 4 over the range 950 - 1050 GHz, covering the 987.927 GHz H2O 20,2-11,1 line."
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel HIFI (all available mixer bands, S-bearing search)",
+    "spectral_coverage": "most HIFI mixer bands; 94 candidate lines with Eu ≤ 300 K",
+    "sensitivity": "10 - 50 mK baseline noise (3σ)",
+    "beam": "",
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "No features were detected to within 3σ of the 10 - 50 mK of baseline noise (varying by band)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Car",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "inner layers of the disrupted equatorial torus (Butterfly Nebula), three velocity components; weak narrow absorption toward the core, probably foreground",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "135-175",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX/LVG synthetic fits",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "The three main velocity components shown in Figure 1 can be reproduced with the same excitation temperatures Tex = 135-175 K and column densities N(CO) of a few 10 16 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.9e16 - 4.7e16",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX fits",
+      "components": "3 Butterfly velocity components (+72, +8, -71 km/s), Table 1",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "155 (20)                                                | 2.9 (0.7)"
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "155 (20)                                                | 4.7 (1.0)"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.2 - 5",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun of H2",
+      "method": "X-factor (CO/H2 ratios from AG Car to Milky Way ISM)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "Estimates range from 0.2 to 5 M⊙ of H2 at the extremes of the CO/H2 ratios determined for the LBV AG Car, and under typical Milky Way ISM conditions, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "The observed intensity distribution of 12 CO J = 2-1 emission peaks in three principal velocity ranges, centered at -70, -5, and +70 km s -1 (±10 km s -1 ), spanning a full-width at zero intensity (FWZI) range of -150 to +150 km s -1 ; see Figure 1."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CH3OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "10(2)-9(3) A- νt=0",
+     "5-6 νt=0 E (987.1024 GHz, tentative)"
+    ],
+    "region": "compact core, < 2\" (0.02 pc), centred on the binary; hot emitting gas and cooler absorbing layer",
+    "facility": "ALMA Band 6; Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (written as N(CH3OH) ≈ 1.5e-4 [3.0e22/N(H2)] cm-2)",
+      "method": "non-LTE RADEX fit to emission component; N(H2)=3.0e22 cm-2 adopted",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.3",
+       "quote": "The best fit to the emission component indicates very warm TB = 900 K conditions, with a total column density N(CH3OH) ≈ 1.5×10 -4 [3.0×10 22 /N(H2)] cm -2 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.2e17 - 6.0e17",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "components": "2 core components (absorption, emission), Table 1",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "12.0 (4.0) 60.0 (15.0)"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "110 - 700",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX (Tgas)",
+      "components": "absorbing layer (110 K) and emitting gas (700 K), Table 1",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "110 (30) 700 (100)"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1e3",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2O",
+      "method": "",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 6",
+       "quote": "The measured CH3OH/H2O abundance ratio is greater than 10 3"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.1",
+     "quote": "We attribute emission and prominent absorption observed at 231.28 GHz to the torsional ground state (νt = 0) transition of CH3OH 102 -93 A - ; see Figure 4."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "p-H2O 20,2-11,1"
+    ],
+    "region": "unresolved in HIFI beam; broad emission plus narrow absorption component, probably close to central source",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (approximate, ∼)",
+      "method": "RADEX; N(H2)=3.0e22 cm-2 adopted",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.2",
+       "quote": "The indicated abundances of ∼1 × 10 -9 [3.0×10 22 /N(H2)] cm -2 in η Car are very low"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "4.0e12 - 4.80e13",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "components": "o- and p-H2O model components 1 and 2, Table 2",
+      "evidence": {
+       "page": 11,
+       "location": "Table 2",
+       "quote": "4.80 (0.20) 1.30 (0.20) . . . . . . . . . . 2.10 (0.20) 0.40 (0.15)"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "7.0 - 110",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX (Tgas)",
+      "components": "o- and p-H2O model components, Table 2",
+      "evidence": {
+       "page": 11,
+       "location": "Table 2",
+       "quote": "110 (25) 7.0 (2.0) . . . . . . . 110 (25) 110 (25)"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2.3",
+      "error": "±0.4",
+      "limit": "none",
+      "unit": "ortho-to-para H2O ratio",
+      "method": "",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.3",
+       "quote": "The OPR of the water emission in η Car is estimated to be 2.3 ±0.4"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5.1",
+     "quote": "Figure 6 shows two features in our HIFI spectral scan observations which we identify as H2O 11,0-10,1 556.936 GHz and 20,2-11,1 987.927 GHz transitions."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HNCO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "unresolved",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Fig. 7 caption",
+     "quote": "The labeled HNCO and CH3OH are tentative identifications."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=11-10 and higher (Eu ≤ 300 K)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "No features were detected to within 3σ of the 10 - 50 mK of baseline noise (varying by band)."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "OCS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H2CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "C2S",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Car",
+    "param": "spectral_type",
+    "value": "B-type hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002; Mehner et al. 2010; Groh et al. 2012",
+    "note": "primary; companion O or Wolf-Rayet type"
+   },
+   {
+    "target": "η Car",
+    "param": "current_mass",
+    "value": "120",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 120,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002; Mehner et al. 2010; Groh et al. 2012",
+    "note": "primary; companion 25-45 M_sun"
+   },
+   {
+    "target": "η Car",
+    "param": "mass_loss_rate",
+    "value": "8.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00085,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002; Mehner et al. 2010; Groh et al. 2012",
+    "note": "primary"
+   },
+   {
+    "target": "η Car",
+    "param": "distance",
+    "value": "2.35",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.35,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": ""
+   },
+   {
+    "target": "η Car",
+    "param": "systemic_velocity",
+    "value": "-8.1±1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -8.1,
+    "origin": "adopted",
+    "cited": "Smith 2004",
+    "note": "heliocentric"
+   },
+   {
+    "target": "η Car",
+    "param": "binarity",
+    "value": "binary, e = 0.9, 5.54-year period, 1.54 AU at periastron",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli et al. 2008a,b, 2019",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2020ApJ...892L..23M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ALMA CO J=2-1 and probable CH3OH observations, plus Herschel/HIFI water detections, in the circumstellar torus and core of the LBV η Car.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We also report detections of water in Herschel/HIFI observations at 557 GHz and 988 GHz.\"}},\"targets\":[\"η Car\"],\"paper_notes\":\"The paper presents ALMA Band 6 maps of 12CO J=2-1 tracing the disrupted equatorial torus of η Car. It also reports a probable CH3OH 10(2)-9(3) A- feature (emission and absorption) centred on the binary and HIFI detections of ortho- and para-H2O, and lists CS, OCS, H2CS and C2S as not detected in HIFI scans. Excluded: 13CS (an alternative carrier the paper disfavours, not a non-detection), NH2 (explicitly not claimed) and CO core absorption values (probably foreground).\",\"observations\":[{\"targets\":[\"η Car\"],\"facility\":\"ALMA Band 6 (12m array, 12CO J=2-1 tuning)\",\"spectral_coverage\":\"12CO J = 2-1 tuning, 1.875 GHz bandwidth (includes CH3OH 231.28 GHz)\",\"sensitivity\":\"σrms of 0.8 mJy over 40 km s-1\",\"beam\":\"0.58\\\" x 0.46\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"the Band 6 receiver tuned to two frequencies, one for each of the 12 CO and 13 CO J = 2-1 lines.\"}},{\"targets\":[\"η Car\"],\"facility\":\"Herschel HIFI Band 1b\",\"spectral_coverage\":\"555.5 - 593.2 GHz\",\"sensitivity\":\"RMS baseline noise of 20 mK at 2 km s-1\",\"beam\":\"38.5\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.2\",\"quote\":\"spectral scan in Mixer Band 1b (obsid 1342181171) over frequencies 555.5 - 593.2 GHz, covering the 556.936 GHz H2O 11,0-10,1 transition\"}},{\"targets\":[\"η Car\"],\"facility\":\"Herschel HIFI Band 4a\",\"spectral_coverage\":\"950 - 1050 GHz\",\"sensitivity\":\"RMS baseline noise of 30 mK at 2 km s-1\",\"beam\":\"21.5\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.2\",\"quote\":\"at a frequency redundancy of 4 over the range 950 - 1050 GHz, covering the 987.927 GHz H2O 20,2-11,1 line.\"}},{\"targets\":[\"η Car\"],\"facility\":\"Herschel HIFI (all available mixer bands, S-bearing search)\",\"spectral_coverage\":\"most HIFI mixer bands; 94 candidate lines with Eu ≤ 300 K\",\"sensitivity\":\"10 - 50 mK baseline noise (3σ)\",\"beam\":\"\",\"evidence\":{\"page\":7,\"location\":\"Sect. 4.1\",\"quote\":\"No features were detected to within 3σ of the 10 - 50 mK of baseline noise (varying by band).\"}}],\"records\":[{\"target\":\"η Car\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"inner layers of the disrupted equatorial torus (Butterfly Nebula), three velocity components; weak narrow absorption toward the core, probably foreground\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"135-175\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"RADEX/LVG synthetic fits\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"The three main velocity components shown in Figure 1 can be reproduced with the same excitation temperatures Tex = 135-175 K and column densities N(CO) of a few 10 16 .\"}},{\"kind\":\"column_density\",\"value\":\"2.9e16 - 4.7e16\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"RADEX fits\",\"components\":\"3 Butterfly velocity components (+72, +8, -71 km/s), Table 1\",\"evidence\":{\"page\":7,\"location\":\"Table 1\",\"quote\":\"155 (20)                                                | 2.9 (0.7)\"},\"evidence_max\":{\"page\":7,\"location\":\"Table 1\",\"quote\":\"155 (20)                                                | 4.7 (1.0)\"}},{\"kind\":\"mass\",\"value\":\"0.2 - 5\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun of H2\",\"method\":\"X-factor (CO/H2 ratios from AG Car to Milky Way ISM)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"Estimates range from 0.2 to 5 M⊙ of H2 at the extremes of the CO/H2 ratios determined for the LBV AG Car, and under typical Milky Way ISM conditions, respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"The observed intensity distribution of 12 CO J = 2-1 emission peaks in three principal velocity ranges, centered at -70, -5, and +70 km s -1 (±10 km s -1 ), spanning a full-width at zero intensity (FWZI) range of -150 to +150 km s -1 ; see Figure 1.\"}},{\"target\":\"η Car\",\"species\":\"CH3OH\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"10(2)-9(3) A- νt=0\",\"5-6 νt=0 E (987.1024 GHz, tentative)\"],\"region\":\"compact core, < 2\\\" (0.02 pc), centred on the binary; hot emitting gas and cooler absorbing layer\",\"facility\":\"ALMA Band 6; Herschel HIFI\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.5e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2 (written as N(CH3OH) ≈ 1.5e-4 [3.0e22/N(H2)] cm-2)\",\"method\":\"non-LTE RADEX fit to emission component; N(H2)=3.0e22 cm-2 adopted\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.3\",\"quote\":\"The best fit to the emission component indicates very warm TB = 900 K conditions, with a total column density N(CH3OH) ≈ 1.5×10 -4 [3.0×10 22 /N(H2)] cm -2 .\"}},{\"kind\":\"column_density\",\"value\":\"1.2e17 - 6.0e17\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"RADEX\",\"components\":\"2 core components (absorption, emission), Table 1\",\"evidence\":{\"page\":7,\"location\":\"Table 1\",\"quote\":\"12.0 (4.0) 60.0 (15.0)\"}},{\"kind\":\"excitation_temperature\",\"value\":\"110 - 700\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"RADEX (Tgas)\",\"components\":\"absorbing layer (110 K) and emitting gas (700 K), Table 1\",\"evidence\":{\"page\":7,\"location\":\"Table 1\",\"quote\":\"110 (30) 700 (100)\"}},{\"kind\":\"abundance_ratio\",\"value\":\"1e3\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"relative to H2O\",\"method\":\"\",\"evidence\":{\"page\":11,\"location\":\"Sect. 6\",\"quote\":\"The measured CH3OH/H2O abundance ratio is greater than 10 3\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"We attribute emission and prominent absorption observed at 231.28 GHz to the torsional ground state (νt = 0) transition of CH3OH 102 -93 A - ; see Figure 4.\"}},{\"target\":\"η Car\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"o-H2O 11,0-10,1\",\"p-H2O 20,2-11,1\"],\"region\":\"unresolved in HIFI beam; broad emission plus narrow absorption component, probably close to central source\",\"facility\":\"Herschel HIFI\",\"observations\":[1,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2 (approximate, ∼)\",\"method\":\"RADEX; N(H2)=3.0e22 cm-2 adopted\",\"evidence\":{\"page\":10,\"location\":\"Sect. 5.2\",\"quote\":\"The indicated abundances of ∼1 × 10 -9 [3.0×10 22 /N(H2)] cm -2 in η Car are very low\"}},{\"kind\":\"column_density\",\"value\":\"4.0e12 - 4.80e13\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"RADEX\",\"components\":\"o- and p-H2O model components 1 and 2, Table 2\",\"evidence\":{\"page\":11,\"location\":\"Table 2\",\"quote\":\"4.80 (0.20) 1.30 (0.20) . . . . . . . . . . 2.10 (0.20) 0.40 (0.15)\"}},{\"kind\":\"excitation_temperature\",\"value\":\"7.0 - 110\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"RADEX (Tgas)\",\"components\":\"o- and p-H2O model components, Table 2\",\"evidence\":{\"page\":11,\"location\":\"Table 2\",\"quote\":\"110 (25) 7.0 (2.0) . . . . . . . 110 (25) 110 (25)\"}},{\"kind\":\"abundance_ratio\",\"value\":\"2.3\",\"error\":\"±0.4\",\"limit\":\"none\",\"unit\":\"ortho-to-para H2O ratio\",\"method\":\"\",\"evidence\":{\"page\":11,\"location\":\"Sect. 5.3\",\"quote\":\"The OPR of the water emission in η Car is estimated to be 2.3 ±0.4\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":9,\"location\":\"Sect. 5.1\",\"quote\":\"Figure 6 shows two features in our HIFI spectral scan observations which we identify as H2O 11,0-10,1 556.936 GHz and 20,2-11,1 987.927 GHz transitions.\"}},{\"target\":\"η Car\",\"species\":\"HNCO\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"unresolved\",\"facility\":\"Herschel HIFI\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Fig. 7 caption\",\"quote\":\"The labeled HNCO and CH3OH are tentative identifications.\"}},{\"target\":\"η Car\",\"species\":\"CS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=11-10 and higher (Eu ≤ 300 K)\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4.1\",\"quote\":\"No features were detected to within 3σ of the 10 - 50 mK of baseline noise (varying by band).\"}},{\"target\":\"η Car\",\"species\":\"OCS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4.1\",\"quote\":\"We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature.\"}},{\"target\":\"η Car\",\"species\":\"H2CS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4.1\",\"quote\":\"We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature.\"}},{\"target\":\"η Car\",\"species\":\"C2S\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4.1\",\"quote\":\"We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature.\"}}],\"stellar_parameters\":[{\"target\":\"η Car\",\"param\":\"spectral_type\",\"value\":\"B-type hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Pittard & Corcoran 2002; Mehner et al. 2010; Groh et al. 2012\",\"note\":\"primary; companion O or Wolf-Rayet type\"},{\"target\":\"η Car\",\"param\":\"current_mass\",\"value\":\"120\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":120,\"origin\":\"adopted\",\"cited\":\"Pittard & Corcoran 2002; Mehner et al. 2010; Groh et al. 2012\",\"note\":\"primary; companion 25-45 M_sun\"},{\"target\":\"η Car\",\"param\":\"mass_loss_rate\",\"value\":\"8.5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00085,\"origin\":\"adopted\",\"cited\":\"Pittard & Corcoran 2002; Mehner et al. 2010; Groh et al. 2012\",\"note\":\"primary\"},{\"target\":\"η Car\",\"param\":\"distance\",\"value\":\"2.35\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.35,\"origin\":\"adopted\",\"cited\":\"Smith 2006\",\"note\":\"\"},{\"target\":\"η Car\",\"param\":\"systemic_velocity\",\"value\":\"-8.1±1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-8.1,\"origin\":\"adopted\",\"cited\":\"Smith 2004\",\"note\":\"heliocentric\"},{\"target\":\"η Car\",\"param\":\"binarity\",\"value\":\"binary, e = 0.9, 5.54-year period, 1.54 AU at periastron\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Damineli et al. 2008a,b, 2019\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2020ApJ...892L..23M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA CO J=2-1 and probable CH3OH observations, plus Herschel/HIFI water detections, in the circumstellar torus and core of the LBV η Car.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We also report detections of water in Herschel/HIFI observations at 557 GHz and 988 GHz."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "η Car"
+  ],
+  "paper_notes": "The paper presents ALMA Band 6 maps of 12CO J=2-1 tracing the disrupted equatorial torus of η Car. It also reports a probable CH3OH 10(2)-9(3) A- feature (emission and absorption) centred on the binary and HIFI detections of ortho- and para-H2O, and lists CS, OCS, H2CS and C2S as not detected in HIFI scans. Excluded: 13CS (an alternative carrier the paper disfavours, not a non-detection), NH2 (explicitly not claimed) and CO core absorption values (probably foreground).",
+  "observations": [
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "ALMA Band 6 (12m array, 12CO J=2-1 tuning)",
+    "spectral_coverage": "12CO J = 2-1 tuning, 1.875 GHz bandwidth (includes CH3OH 231.28 GHz)",
+    "sensitivity": "σrms of 0.8 mJy over 40 km s-1",
+    "beam": "0.58\" x 0.46\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "the Band 6 receiver tuned to two frequencies, one for each of the 12 CO and 13 CO J = 2-1 lines."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel HIFI Band 1b",
+    "spectral_coverage": "555.5 - 593.2 GHz",
+    "sensitivity": "RMS baseline noise of 20 mK at 2 km s-1",
+    "beam": "38.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "spectral scan in Mixer Band 1b (obsid 1342181171) over frequencies 555.5 - 593.2 GHz, covering the 556.936 GHz H2O 11,0-10,1 transition"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel HIFI Band 4a",
+    "spectral_coverage": "950 - 1050 GHz",
+    "sensitivity": "RMS baseline noise of 30 mK at 2 km s-1",
+    "beam": "21.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "at a frequency redundancy of 4 over the range 950 - 1050 GHz, covering the 987.927 GHz H2O 20,2-11,1 line."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel HIFI (all available mixer bands, S-bearing search)",
+    "spectral_coverage": "most HIFI mixer bands; 94 candidate lines with Eu ≤ 300 K",
+    "sensitivity": "10 - 50 mK baseline noise (3σ)",
+    "beam": "",
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "No features were detected to within 3σ of the 10 - 50 mK of baseline noise (varying by band)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 7
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Car",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "inner layers of the disrupted equatorial torus (Butterfly Nebula), three velocity components; weak narrow absorption toward the core, probably foreground",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "135-175",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX/LVG synthetic fits",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "The three main velocity components shown in Figure 1 can be reproduced with the same excitation temperatures Tex = 135-175 K and column densities N(CO) of a few 10 16 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.9e16 - 4.7e16",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX fits",
+      "components": "3 Butterfly velocity components (+72, +8, -71 km/s), Table 1",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "155 (20)                                                | 2.9 (0.7)"
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "155 (20)                                                | 4.7 (1.0)"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.2 - 5",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun of H2",
+      "method": "X-factor (CO/H2 ratios from AG Car to Milky Way ISM)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "Estimates range from 0.2 to 5 M⊙ of H2 at the extremes of the CO/H2 ratios determined for the LBV AG Car, and under typical Milky Way ISM conditions, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "The observed intensity distribution of 12 CO J = 2-1 emission peaks in three principal velocity ranges, centered at -70, -5, and +70 km s -1 (±10 km s -1 ), spanning a full-width at zero intensity (FWZI) range of -150 to +150 km s -1 ; see Figure 1."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "135-175",
+       "tokens": [
+        "135",
+        "175"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.9e16 - 4.7e16",
+       "tokens": [
+        "2.9",
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 7
+       }
+      },
+      {
+       "value": "0.2 - 5",
+       "tokens": [
+        "0.2",
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CH3OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "10(2)-9(3) A- νt=0",
+     "5-6 νt=0 E (987.1024 GHz, tentative)",
+     "E-symmetry line at 229.76 GHz (not detected, poor response at baseband edge)"
+    ],
+    "region": "compact core, < 2\" (0.02 pc), centred on the binary; hot emitting gas and cooler absorbing layer",
+    "facility": "ALMA Band 6; Herschel HIFI",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (written as N(CH3OH) ≈ 1.5e-4 [3.0e22/N(H2)] cm-2)",
+      "method": "non-LTE RADEX fit to emission component; N(H2)=3.0e22 cm-2 adopted",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.3",
+       "quote": "The best fit to the emission component indicates very warm TB = 900 K conditions, with a total column density N(CH3OH) ≈ 1.5×10 -4 [3.0×10 22 /N(H2)] cm -2 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.2e17 - 6.0e17",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "components": "2 core components (absorption, emission), Table 1",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "12.0 (4.0) 60.0 (15.0)"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "110 - 700",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX (Tgas)",
+      "components": "absorbing layer (110 K) and emitting gas (700 K), Table 1",
+      "evidence": {
+       "page": 7,
+       "location": "Table 1",
+       "quote": "110 (30) 700 (100)"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1e3",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2O",
+      "method": "",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 6",
+       "quote": "The measured CH3OH/H2O abundance ratio is greater than 10 3"
+      }
+     },
+     {
+      "kind": "integrated_intensity",
+      "value": "0.3",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1",
+      "method": "upper limit on absorption at 987 GHz (HIFI), assuming methanol",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.2",
+       "quote": "While an upper integrated intensity limit of ∼0.3 K km s -1 could be placed on the excitation analysis of the absorbing gas, assuming it to be methanol"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.1",
+     "quote": "We attribute emission and prominent absorption observed at 231.28 GHz to the torsional ground state (νt = 0) transition of CH3OH 102 -93 A - ; see Figure 4."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1.5e-4",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e17 - 6.0e17",
+       "tokens": [
+        "1.2",
+        "6.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": false
+      },
+      {
+       "value": "110 - 700",
+       "tokens": [
+        "110",
+        "700"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e3",
+       "tokens": [
+        "103"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "0.3",
+       "tokens": [
+        "0.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "p-H2O 20,2-11,1"
+    ],
+    "region": "unresolved in HIFI beam; broad emission plus narrow absorption component, probably close to central source",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (approximate, ∼)",
+      "method": "RADEX; N(H2)=3.0e22 cm-2 adopted",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.2",
+       "quote": "The indicated abundances of ∼1 × 10 -9 [3.0×10 22 /N(H2)] cm -2 in η Car are very low"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "4.0e12 - 4.80e13",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "components": "o- and p-H2O model components 1 and 2, Table 2",
+      "evidence": {
+       "page": 11,
+       "location": "Table 2",
+       "quote": "4.80 (0.20) 1.30 (0.20) . . . . . . . . . . 2.10 (0.20) 0.40 (0.15)"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "7.0 - 110",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX (Tgas)",
+      "components": "o- and p-H2O model components, Table 2",
+      "evidence": {
+       "page": 11,
+       "location": "Table 2",
+       "quote": "110 (25) 7.0 (2.0) . . . . . . . 110 (25) 110 (25)"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2.3",
+      "error": "±0.4",
+      "limit": "none",
+      "unit": "ortho-to-para H2O ratio",
+      "method": "",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.3",
+       "quote": "The OPR of the water emission in η Car is estimated to be 2.3 ±0.4"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5.1",
+     "quote": "Figure 6 shows two features in our HIFI spectral scan observations which we identify as H2O 11,0-10,1 556.936 GHz and 20,2-11,1 987.927 GHz transitions."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1e-9",
+       "tokens": [
+        "10-9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": false
+      },
+      {
+       "value": "4.0e12 - 4.80e13",
+       "tokens": [
+        "4.0",
+        "4.80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "7.0 - 110",
+       "tokens": [
+        "7.0",
+        "110"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.3",
+       "tokens": [
+        "2.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HNCO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "unresolved",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Fig. 7 caption",
+     "quote": "The labeled HNCO and CH3OH are tentative identifications."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=11-10 and higher (Eu ≤ 300 K)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "No features were detected to within 3σ of the 10 - 50 mK of baseline noise (varying by band)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "OCS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H2CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "C2S",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1",
+     "quote": "We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Car",
+    "param": "spectral_type",
+    "value": "B-type hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002; Mehner et al. 2010; Groh et al. 2012",
+    "note": "primary; companion O or Wolf-Rayet type",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "current_mass",
+    "value": "120",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 120,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002; Mehner et al. 2010; Groh et al. 2012",
+    "note": "primary; companion 25-45 M_sun",
+    "audit": {
+     "tokens": [
+      "120"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "mass_loss_rate",
+    "value": "8.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00085,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002; Mehner et al. 2010; Groh et al. 2012",
+    "note": "primary",
+    "audit": {
+     "tokens": [
+      "8.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "distance",
+    "value": "2.35",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.35,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "systemic_velocity",
+    "value": "-8.1±1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -8.1,
+    "origin": "adopted",
+    "cited": "Smith 2004",
+    "note": "heliocentric",
+    "audit": {
+     "tokens": [
+      "8.1",
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "binarity",
+    "value": "binary, e = 0.9, 5.54-year period, 1.54 AU at periastron",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli et al. 2008a,b, 2019",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_size",
+    "value": "< 1 arcsec (0.01 pc)",
+    "unit": "arcsec",
+    "limit": "upper",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": "diameter of central knot/shell of dust and gas surrounding the binary, at 2.35 kpc",
+    "audit": {
+     "tokens": [
+      "1",
+      "0.01"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2020,
+ "audit_summary": {
+  "exact": 8
+ }
+}

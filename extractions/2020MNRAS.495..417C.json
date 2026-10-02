@@ -1,0 +1,951 @@
+{
+ "bibcode": "2020MNRAS.495..417C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "41e2d63fc5da082d75a9f6849c22bd1b5ff80e436744094fb4250e1ec5141334",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 68464,
+    "sha256": "3829a92714ec811c876f53cf3c4761dbdf2da3af50a451e19da7d9ee4ea28f28"
+   }
+  },
+  "source_sha256": "3829a92714ec811c876f53cf3c4761dbdf2da3af50a451e19da7d9ee4ea28f28",
+  "started": "2026-10-02T09:58:59+00:00",
+  "finished": "2026-10-02T09:59:56+00:00",
+  "conversation_id": "9ade5953-7ea5-44e1-9be3-2fea13359b25",
+  "usage": {
+   "input_tokens": 36915,
+   "output_tokens": 4682,
+   "thinking_tokens": 1406,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 32126,
+   "total_tokens": 41597,
+   "cost_usd": 0.3516134
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T09:59:38+00:00",
+    "seconds": 38.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "9ade5953-7ea5-44e1-9be3-2fea13359b25",
+    "usage": {
+     "input_tokens": 36915,
+     "output_tokens": 4682,
+     "thinking_tokens": 1406,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 32126,
+     "total_tokens": 41597,
+     "cost_usd": 0.3516134
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8b6636d559b6f0651a1f21ea0b2b9214165d3799abffc4997cb82046612b6104",
+   "notes": "I added the X-factor clump-mass ranges from Table 3 to both CO records, and the two other quoted distances (2.37 kpc and 2231 pc) as stellar parameters.",
+   "added": [
+    "quantity WR16 CO mass=1.3 - 10.4",
+    "quantity WR16 CO mass=3.9 - 8.8",
+    "parameter WR16 distance=2.37",
+    "parameter WR16 distance=2231"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T09:59:56+00:00",
+     "seconds": 17.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "dbd72294-dad9-4985-8a85-c5f42bdcf433",
+     "usage": {
+      "input_tokens": 67659,
+      "output_tokens": 1954,
+      "thinking_tokens": 537,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 64350,
+      "total_tokens": 69613,
+      "cost_usd": 0.5545494000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2020MNRAS.495..417C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ASTE CO(3-2) observations, plus a reanalysis of archival SEST CO(2-1) data, of molecular clumps around the Wolf-Rayet star WR16, including clumps it attributes to LBV-phase ejecta.",
+   "evidence": {
+    "page": 10,
+    "location": "Sect. 5",
+    "quote": "Based on their morphological correspondence with the optical and IR emission of the round nebula, the origin of clumps d, e, f, and g could be associated with mass eruptions of a stage previous to the WR phase, very likely a LBV stage."
+   }
+  },
+  "targets": [
+   "WR16"
+  ],
+  "paper_notes": "The paper maps CO(3-2) and searches for HCO+(4-3) with ASTE around WR16, then runs an LVG analysis that combines the ASTE data with archival SEST CO(2-1) data. CO is split into two records: clumps a–c (Component 1, gas swept up during the main sequence) and clumps d–g (associated with LBV ejecta in the round nebula). HCO+ was not detected.",
+  "observations": [
+   {
+    "targets": [
+     "WR16"
+    ],
+    "facility": "ASTE DASH345",
+    "spectral_coverage": "CO(3-2) (345.796 GHz) and HCO+(4-3) (356.734)",
+    "sensitivity": "",
+    "beam": "HPBW ∼22 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "We observed the lines CO(3-2) (345.796 GHz) and HCO + (4-3) (356.734) simultaneously in a region of ∼12 arcmin × 12 arcmin in size."
+    }
+   },
+   {
+    "targets": [
+     "WR16"
+    ],
+    "facility": "SEST",
+    "spectral_coverage": "CO(2-1)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "For the molecular analysis, we also used SEST CO(2-1) data that were kindly provided to us by A. P. Marston in 2008 (see Marston et al. 1999), and NANTEN CO(1-0) obtained in 2001 (see Paper I)."
+    }
+   },
+   {
+    "targets": [
+     "WR16"
+    ],
+    "facility": "NANTEN",
+    "spectral_coverage": "CO(1-0)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "For the molecular analysis, we also used SEST CO(2-1) data that were kindly provided to us by A. P. Marston in 2008 (see Marston et al. 1999), and NANTEN CO(1-0) obtained in 2001 (see Paper I)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR16",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2",
+     "J=2-1"
+    ],
+    "region": "Clumps d, e, f and g, at about -9.4 km/s, on the round nebula (Component 3); attributed to LBV-phase mass eruptions",
+    "facility": "ASTE DASH345; SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.9e16",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "LVG (MIRIAD), assumed Tk = 65 K",
+      "components": "4 clumps (d–g), Table 4, all lower limits; clump d is the most constraining",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| d       |       65 | ≳1.9                    | ≲130           | >2            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "65",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted from the dust temperature for the LVG analysis",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.3.2",
+       "quote": "On the other hand, for clumps d, e, f, and g, which are believed to be associated with the inner round nebula around WR16, a temperature of 65 K has been adopted (see Section 4.1)."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "10",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun (total molecular mass)",
+      "method": "LVG",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "The total mass of them being at least 10 M⊙, which is the range of masses expected to be released during the LBV phase."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "130",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-3 (H2 volume density)",
+      "method": "LVG; clump d is the most constraining of the clumps d–g upper limits",
+      "components": "4 clumps (d–g), Table 4",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| d       |       65 | ≳1.9                    | ≲130           | >2            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5",
+     "quote": "The velocity of these four clumps, around ∼-9.4 kms -1 , strongly suggests that they represent the CO(3-2) counterpart of the CO(1-0) structure identified in Paper I as Component 3."
+    }
+   },
+   {
+    "target": "WR16",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2",
+     "J=2-1",
+     "J=1-0"
+    ],
+    "region": "Clumps a, b and c, at -7.2 to -3.9 km/s (Component 1); interstellar gas swept up during the main sequence, or remains of the parental cloud",
+    "facility": "ASTE DASH345; SEST; NANTEN",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.4e16",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "LVG (MIRIAD), assumed Tk = 11 K",
+      "components": "3 clumps (a–c), Table 4, all lower limits; clump a is the most constraining",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| a       |       11 | ≳1.4                    | ≲13000         | >2            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "11",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted from the dust temperature of the arc feature",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| a       |       11 | ≳1.4                    | ≲13000         | >2            |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "8",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun (total molecular mass)",
+      "method": "LVG",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "Three molecular clumps were identified to be associated with this feature having a total mass of at least 8 M⊙."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3000",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-3 (H2 volume density)",
+      "method": "LVG; clump b is the most constraining of the clumps a–c upper limits",
+      "components": "3 clumps (a–c), Table 4",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| b       |       11 | ≳1.3                    | ≲3000          | >5            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.3.1",
+     "quote": "As can be seen from the figure, these clumps seem to be part of a larger structure (extending beyond the area covered with ASTE) which very likely corresponds to the molecular emission identified as component 1 in Paper I (see Fig. 2 there)."
+    }
+   },
+   {
+    "target": "WR16",
+    "species": "HCO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "Close environment of the nebula (ASTE map, ∼12 arcmin × 12 arcmin)",
+    "facility": "ASTE DASH345",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.3.1",
+     "quote": "It is worth mentioning that no emission of HCO + (4-3) was detected in any velocity range in our data set"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR16",
+    "param": "spectral_type",
+    "value": "WN8h",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": ""
+   },
+   {
+    "target": "WR16",
+    "param": "distance",
+    "value": "2655",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.655,
+    "origin": "adopted",
+    "cited": "Bailer-Jones et al. 2018",
+    "note": "+249 -210 pc; from Gaia DR2"
+   },
+   {
+    "target": "WR16",
+    "param": "mass_loss_rate",
+    "value": "3.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.2e-05,
+    "origin": "adopted",
+    "cited": "Crowther 2007",
+    "note": ""
+   },
+   {
+    "target": "WR16",
+    "param": "expansion_velocity",
+    "value": "630",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 630,
+    "origin": "adopted",
+    "cited": "Toalá et al. 2015",
+    "note": "wind terminal velocity v∞"
+   },
+   {
+    "target": "WR16",
+    "param": "shell_size",
+    "value": "3.5",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumed radius of the round nebula"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2020MNRAS.495..417C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ASTE CO(3-2) observations, plus a reanalysis of archival SEST CO(2-1) data, of molecular clumps around the Wolf-Rayet star WR16, including clumps it attributes to LBV-phase ejecta.\",\"evidence\":{\"page\":10,\"location\":\"Sect. 5\",\"quote\":\"Based on their morphological correspondence with the optical and IR emission of the round nebula, the origin of clumps d, e, f, and g could be associated with mass eruptions of a stage previous to the WR phase, very likely a LBV stage.\"}},\"targets\":[\"WR16\"],\"paper_notes\":\"The paper maps CO(3-2) and searches for HCO+(4-3) with ASTE around WR16, then runs an LVG analysis that combines the ASTE data with archival SEST CO(2-1) data. CO is split into two records: clumps a–c (Component 1, gas swept up during the main sequence) and clumps d–g (associated with LBV ejecta in the round nebula). HCO+ was not detected.\",\"observations\":[{\"targets\":[\"WR16\"],\"facility\":\"ASTE DASH345\",\"spectral_coverage\":\"CO(3-2) (345.796 GHz) and HCO+(4-3) (356.734)\",\"sensitivity\":\"\",\"beam\":\"HPBW ∼22 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"We observed the lines CO(3-2) (345.796 GHz) and HCO + (4-3) (356.734) simultaneously in a region of ∼12 arcmin × 12 arcmin in size.\"}},{\"targets\":[\"WR16\"],\"facility\":\"SEST\",\"spectral_coverage\":\"CO(2-1)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"For the molecular analysis, we also used SEST CO(2-1) data that were kindly provided to us by A. P. Marston in 2008 (see Marston et al. 1999), and NANTEN CO(1-0) obtained in 2001 (see Paper I).\"}},{\"targets\":[\"WR16\"],\"facility\":\"NANTEN\",\"spectral_coverage\":\"CO(1-0)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"For the molecular analysis, we also used SEST CO(2-1) data that were kindly provided to us by A. P. Marston in 2008 (see Marston et al. 1999), and NANTEN CO(1-0) obtained in 2001 (see Paper I).\"}}],\"records\":[{\"target\":\"WR16\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\",\"J=2-1\"],\"region\":\"Clumps d, e, f and g, at about -9.4 km/s, on the round nebula (Component 3); attributed to LBV-phase mass eruptions\",\"facility\":\"ASTE DASH345; SEST\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.9e16\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"cm-2\",\"method\":\"LVG (MIRIAD), assumed Tk = 65 K\",\"components\":\"4 clumps (d–g), Table 4, all lower limits; clump d is the most constraining\",\"evidence\":{\"page\":8,\"location\":\"Table 4\",\"quote\":\"| d       |       65 | ≳1.9                    | ≲130           | >2            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"65\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted from the dust temperature for the LVG analysis\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.3.2\",\"quote\":\"On the other hand, for clumps d, e, f, and g, which are believed to be associated with the inner round nebula around WR16, a temperature of 65 K has been adopted (see Section 4.1).\"}},{\"kind\":\"mass\",\"value\":\"10\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"M_sun (total molecular mass)\",\"method\":\"LVG\",\"evidence\":{\"page\":10,\"location\":\"Sect. 6\",\"quote\":\"The total mass of them being at least 10 M⊙, which is the range of masses expected to be released during the LBV phase.\"}},{\"kind\":\"other\",\"value\":\"130\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-3 (H2 volume density)\",\"method\":\"LVG; clump d is the most constraining of the clumps d–g upper limits\",\"components\":\"4 clumps (d–g), Table 4\",\"evidence\":{\"page\":8,\"location\":\"Table 4\",\"quote\":\"| d       |       65 | ≳1.9                    | ≲130           | >2            |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 5\",\"quote\":\"The velocity of these four clumps, around ∼-9.4 kms -1 , strongly suggests that they represent the CO(3-2) counterpart of the CO(1-0) structure identified in Paper I as Component 3.\"}},{\"target\":\"WR16\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\",\"J=2-1\",\"J=1-0\"],\"region\":\"Clumps a, b and c, at -7.2 to -3.9 km/s (Component 1); interstellar gas swept up during the main sequence, or remains of the parental cloud\",\"facility\":\"ASTE DASH345; SEST; NANTEN\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.4e16\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"cm-2\",\"method\":\"LVG (MIRIAD), assumed Tk = 11 K\",\"components\":\"3 clumps (a–c), Table 4, all lower limits; clump a is the most constraining\",\"evidence\":{\"page\":8,\"location\":\"Table 4\",\"quote\":\"| a       |       11 | ≳1.4                    | ≲13000         | >2            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"11\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted from the dust temperature of the arc feature\",\"evidence\":{\"page\":8,\"location\":\"Table 4\",\"quote\":\"| a       |       11 | ≳1.4                    | ≲13000         | >2            |\"}},{\"kind\":\"mass\",\"value\":\"8\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"M_sun (total molecular mass)\",\"method\":\"LVG\",\"evidence\":{\"page\":10,\"location\":\"Sect. 6\",\"quote\":\"Three molecular clumps were identified to be associated with this feature having a total mass of at least 8 M⊙.\"}},{\"kind\":\"other\",\"value\":\"3000\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-3 (H2 volume density)\",\"method\":\"LVG; clump b is the most constraining of the clumps a–c upper limits\",\"components\":\"3 clumps (a–c), Table 4\",\"evidence\":{\"page\":8,\"location\":\"Table 4\",\"quote\":\"| b       |       11 | ≳1.3                    | ≲3000          | >5            |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.3.1\",\"quote\":\"As can be seen from the figure, these clumps seem to be part of a larger structure (extending beyond the area covered with ASTE) which very likely corresponds to the molecular emission identified as component 1 in Paper I (see Fig. 2 there).\"}},{\"target\":\"WR16\",\"species\":\"HCO+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"Close environment of the nebula (ASTE map, ∼12 arcmin × 12 arcmin)\",\"facility\":\"ASTE DASH345\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.3.1\",\"quote\":\"It is worth mentioning that no emission of HCO + (4-3) was detected in any velocity range in our data set\"}}],\"stellar_parameters\":[{\"target\":\"WR16\",\"param\":\"spectral_type\",\"value\":\"WN8h\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van der Hucht 2001\",\"note\":\"\"},{\"target\":\"WR16\",\"param\":\"distance\",\"value\":\"2655\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.655,\"origin\":\"adopted\",\"cited\":\"Bailer-Jones et al. 2018\",\"note\":\"+249 -210 pc; from Gaia DR2\"},{\"target\":\"WR16\",\"param\":\"mass_loss_rate\",\"value\":\"3.2e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000032,\"origin\":\"adopted\",\"cited\":\"Crowther 2007\",\"note\":\"\"},{\"target\":\"WR16\",\"param\":\"expansion_velocity\",\"value\":\"630\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":630,\"origin\":\"adopted\",\"cited\":\"Toalá et al. 2015\",\"note\":\"wind terminal velocity v∞\"},{\"target\":\"WR16\",\"param\":\"shell_size\",\"value\":\"3.5\",\"unit\":\"pc\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"assumed radius of the round nebula\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2020MNRAS.495..417C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ASTE CO(3-2) observations, plus a reanalysis of archival SEST CO(2-1) data, of molecular clumps around the Wolf-Rayet star WR16, including clumps it attributes to LBV-phase ejecta.",
+   "evidence": {
+    "page": 10,
+    "location": "Sect. 5",
+    "quote": "Based on their morphological correspondence with the optical and IR emission of the round nebula, the origin of clumps d, e, f, and g could be associated with mass eruptions of a stage previous to the WR phase, very likely a LBV stage."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 10
+   }
+  },
+  "targets": [
+   "WR16"
+  ],
+  "paper_notes": "The paper maps CO(3-2) and searches for HCO+(4-3) with ASTE around WR16, then runs an LVG analysis that combines the ASTE data with archival SEST CO(2-1) data. CO is split into two records: clumps a–c (Component 1, gas swept up during the main sequence) and clumps d–g (associated with LBV ejecta in the round nebula). HCO+ was not detected.",
+  "observations": [
+   {
+    "targets": [
+     "WR16"
+    ],
+    "facility": "ASTE DASH345",
+    "spectral_coverage": "CO(3-2) (345.796 GHz) and HCO+(4-3) (356.734)",
+    "sensitivity": "",
+    "beam": "HPBW ∼22 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "We observed the lines CO(3-2) (345.796 GHz) and HCO + (4-3) (356.734) simultaneously in a region of ∼12 arcmin × 12 arcmin in size."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "WR16"
+    ],
+    "facility": "SEST",
+    "spectral_coverage": "CO(2-1)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "For the molecular analysis, we also used SEST CO(2-1) data that were kindly provided to us by A. P. Marston in 2008 (see Marston et al. 1999), and NANTEN CO(1-0) obtained in 2001 (see Paper I)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "WR16"
+    ],
+    "facility": "NANTEN",
+    "spectral_coverage": "CO(1-0)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "For the molecular analysis, we also used SEST CO(2-1) data that were kindly provided to us by A. P. Marston in 2008 (see Marston et al. 1999), and NANTEN CO(1-0) obtained in 2001 (see Paper I)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR16",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2",
+     "J=2-1"
+    ],
+    "region": "Clumps d, e, f and g, at about -9.4 km/s, on the round nebula (Component 3); attributed to LBV-phase mass eruptions",
+    "facility": "ASTE DASH345; SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.9e16",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "LVG (MIRIAD), assumed Tk = 65 K",
+      "components": "4 clumps (d–g), Table 4, all lower limits; clump d is the most constraining",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| d       |       65 | ≳1.9                    | ≲130           | >2            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "65",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted from the dust temperature for the LVG analysis",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.3.2",
+       "quote": "On the other hand, for clumps d, e, f, and g, which are believed to be associated with the inner round nebula around WR16, a temperature of 65 K has been adopted (see Section 4.1)."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "10",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun (total molecular mass)",
+      "method": "LVG",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "The total mass of them being at least 10 M⊙, which is the range of masses expected to be released during the LBV phase."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "130",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-3 (H2 volume density)",
+      "method": "LVG; clump d is the most constraining of the clumps d–g upper limits",
+      "components": "4 clumps (d–g), Table 4",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| d       |       65 | ≳1.9                    | ≲130           | >2            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5",
+     "quote": "The velocity of these four clumps, around ∼-9.4 kms -1 , strongly suggests that they represent the CO(3-2) counterpart of the CO(1-0) structure identified in Paper I as Component 3."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "1.9e16",
+       "tokens": [
+        "1.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "65",
+       "tokens": [
+        "65"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "130",
+       "tokens": [
+        "130"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "WR16",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2",
+     "J=2-1",
+     "J=1-0"
+    ],
+    "region": "Clumps a, b and c, at -7.2 to -3.9 km/s (Component 1); interstellar gas swept up during the main sequence, or remains of the parental cloud",
+    "facility": "ASTE DASH345; SEST; NANTEN",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.4e16",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "LVG (MIRIAD), assumed Tk = 11 K",
+      "components": "3 clumps (a–c), Table 4, all lower limits; clump a is the most constraining",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| a       |       11 | ≳1.4                    | ≲13000         | >2            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "11",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted from the dust temperature of the arc feature",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| a       |       11 | ≳1.4                    | ≲13000         | >2            |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "8",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun (total molecular mass)",
+      "method": "LVG",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "Three molecular clumps were identified to be associated with this feature having a total mass of at least 8 M⊙."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3000",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-3 (H2 volume density)",
+      "method": "LVG; clump b is the most constraining of the clumps a–c upper limits",
+      "components": "3 clumps (a–c), Table 4",
+      "evidence": {
+       "page": 8,
+       "location": "Table 4",
+       "quote": "| b       |       11 | ≳1.3                    | ≲3000          | >5            |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1.3 - 10.4",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun (H2 mass per clump)",
+      "method": "CO(3-2) integrated intensity with X = 1.6e20 cm-2 (K km s-1)-1, correction factor ~0.7",
+      "components": "4 clumps (d–g), Table 3",
+      "evidence": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "| d       |                0.65 |        0.37 |                      0.50 |                      1.2 |           1.3 |                 85 |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "| g       |                3.28 |        0.84 |                      0.91 |                      2.1 |          10.4 |                 50 |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3.9 - 8.8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun (H2 mass per clump)",
+      "method": "CO(3-2) integrated intensity with X = 1.6e20 cm-2 (K km s-1)-1, correction factor ~0.7",
+      "components": "3 clumps (a–c), Table 3",
+      "evidence": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "| a       |                1.19 |        0.51 |                      0.96 |                      2.2 |           3.9 |                105 |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "| b       |                2.76 |        0.77 |                      0.95 |                      2.1 |           8.8 |                 70 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.3.1",
+     "quote": "As can be seen from the figure, these clumps seem to be part of a larger structure (extending beyond the area covered with ASTE) which very likely corresponds to the molecular emission identified as component 1 in Paper I (see Fig. 2 there)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1.4e16",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11",
+       "tokens": [
+        "11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3 - 10.4",
+       "tokens": [
+        "1.3",
+        "10.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
+      },
+      {
+       "value": "3.9 - 8.8",
+       "tokens": [
+        "3.9",
+        "8.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "WR16",
+    "species": "HCO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "Close environment of the nebula (ASTE map, ∼12 arcmin × 12 arcmin)",
+    "facility": "ASTE DASH345",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.3.1",
+     "quote": "It is worth mentioning that no emission of HCO + (4-3) was detected in any velocity range in our data set"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR16",
+    "param": "spectral_type",
+    "value": "WN8h",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR16",
+    "param": "distance",
+    "value": "2655",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.655,
+    "origin": "adopted",
+    "cited": "Bailer-Jones et al. 2018",
+    "note": "+249 -210 pc; from Gaia DR2",
+    "audit": {
+     "tokens": [
+      "2655"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR16",
+    "param": "mass_loss_rate",
+    "value": "3.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.2e-05,
+    "origin": "adopted",
+    "cited": "Crowther 2007",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR16",
+    "param": "expansion_velocity",
+    "value": "630",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 630,
+    "origin": "adopted",
+    "cited": "Toalá et al. 2015",
+    "note": "wind terminal velocity v∞",
+    "audit": {
+     "tokens": [
+      "630"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR16",
+    "param": "shell_size",
+    "value": "3.5",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumed radius of the round nebula",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR16",
+    "param": "distance",
+    "value": "2.37",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.37,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "photometric distance; quoted, not the adopted value",
+    "audit": {
+     "tokens": [
+      "2.37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR16",
+    "param": "distance",
+    "value": "2231",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.231,
+    "origin": "adopted",
+    "cited": "Megier et al. 2009",
+    "note": "± 398 pc; from interstellar Ca II; quoted, not the adopted value",
+    "audit": {
+     "tokens": [
+      "2231"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2020,
+ "audit_summary": {
+  "exact": 3
+ }
+}

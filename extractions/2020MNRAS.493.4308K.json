@@ -1,0 +1,774 @@
+{
+ "bibcode": "2020MNRAS.493.4308K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "cb150f2a40eb7f8f3f23aa96377f9cae10be885fa7b7f9ccf5f78150f5ade068",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 40101,
+    "sha256": "12ad4a0d9d0dcece7384051c5abfe3426c3c8dddd2370a323b592b4c47906a5e"
+   }
+  },
+  "source_sha256": "12ad4a0d9d0dcece7384051c5abfe3426c3c8dddd2370a323b592b4c47906a5e",
+  "started": "2026-10-02T09:46:47+00:00",
+  "finished": "2026-10-02T09:47:31+00:00",
+  "conversation_id": "d7e487cf-7d83-4796-a96d-bc2348be32f5",
+  "usage": {
+   "input_tokens": 25336,
+   "output_tokens": 3898,
+   "thinking_tokens": 677,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 20547,
+   "total_tokens": 29234,
+   "cost_usd": 0.2433014
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T09:47:18+00:00",
+    "seconds": 31.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d7e487cf-7d83-4796-a96d-bc2348be32f5",
+    "usage": {
+     "input_tokens": 25336,
+     "output_tokens": 3898,
+     "thinking_tokens": 677,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 20547,
+     "total_tokens": 29234,
+     "cost_usd": 0.2433014
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "ddc2b7ca82df68edf5af6e51f78dc58f23fb6b920264ac87f508cc676f5e6793",
+   "notes": "Added two stellar parameters (the luminous blue variable classification proposed by Gvaramadze & Menten 2012 and the infrared nebula of up to 5 pc); no molecular records or quantities were missing.",
+   "added": [
+    "parameter MWC349A spectral_type=luminous blue variable",
+    "parameter MWC349A shell_size=5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T09:47:31+00:00",
+     "seconds": 13.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "52d71879-a643-484e-aa0c-c838c2e91c10",
+     "usage": {
+      "input_tokens": 43916,
+      "output_tokens": 1040,
+      "thinking_tokens": 340,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 40607,
+      "total_tokens": 44956,
+      "cost_usd": 0.3463254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2020MNRAS.493.4308K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New Gemini/GNIRS near-IR spectra detect 12CO and 13CO band emission from the circumstellar disc of MWC349A, an evolved massive star (B[e] supergiant), and search for SiO.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We find no signatures of SiO band emission, but detect CO band emission with considerably lower intensity and CO gas temperature compared to previous observations."
+   }
+  },
+  "targets": [
+   "MWC349A"
+  ],
+  "paper_notes": "The paper presents GNIRS K- and L-band spectra of MWC349A. It detects 12CO and 13CO first-overtone band heads from the disc and models them in LTE (T = 1500 K, N = 1e21 cm-2, 12CO/13CO = 4), and it finds no SiO band emission. The 1998 values are cited from Kraus et al. 2000 and are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "MWC349A"
+    ],
+    "facility": "Gemini-North GNIRS K-band medium resolution (R~6000)",
+    "spectral_coverage": "2.280 to 2.475µm",
+    "sensitivity": "",
+    "beam": "0.3\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "It covers the wavelength range from 2.280 to 2.475µm."
+    }
+   },
+   {
+    "targets": [
+     "MWC349A"
+    ],
+    "facility": "Gemini-North GNIRS K-band high resolution (R~18000)",
+    "spectral_coverage": "centred on 2.312 µm and 2.36µm",
+    "sensitivity": "S/N ~130",
+    "beam": "0.1\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "In the K-band the spectra were centred on 2.312 µm and 2.36µm to trace the molecular emission of the CO isotopes 12CO and 13CO, and in the L-band on 4.05µm to cover the region of the SiO bands."
+    }
+   },
+   {
+    "targets": [
+     "MWC349A"
+    ],
+    "facility": "Gemini-North GNIRS L-band high resolution (R~18000)",
+    "spectral_coverage": "centred on 4.05µm",
+    "sensitivity": "S/N ~280",
+    "beam": "0.1\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The high-resolution K- and L-band spectra achieved signal-to-noise ratios of ∼130 and ∼280, respectively."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "MWC349A",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "far side of the inner rim of the edge-on Keplerian disc",
+    "facility": "Gemini-North GNIRS K-band",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "200",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating-ring CO band model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "the best-fitting model is found for a gas temperature of TCO = 1500 ± 200K and a 12CO column density of NCO = (1.0 ± 0.5) × 1021 cm-2 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.0e21",
+      "error": "0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating-ring CO band model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "the best-fitting model is found for a gas temperature of TCO = 1500 ± 200K and a 12CO column density of NCO = (1.0 ± 0.5) × 1021 cm-2 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "1",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE CO band model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "The best-fitting model is obtained for an isotope ratio of 12CO/13CO = 4 ± 1."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The Kband displays emission lines from the Pfund series ranging from Pf (24) up to Pf (62), weak CO band emission, as well as emission from a few metallic lines."
+    }
+   },
+   {
+    "target": "MWC349A",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)"
+    ],
+    "region": "inner rim of the circumstellar disc",
+    "facility": "Gemini-North GNIRS K-band",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "200",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE model; temperature fixed from 12CO fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "the best-fitting model is found for a gas temperature of TCO = 1500 ± 200K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "The disagreement between model and observations indicates that a significant amount of 13CO is present in the spectrum."
+    }
+   },
+   {
+    "target": "MWC349A",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "",
+    "facility": "Gemini-North GNIRS L-band",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "No traces of emission from the SiO molecule are found (see bottom panel of Fig. 2)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "MWC349A",
+    "param": "spectral_type",
+    "value": "late O to about B0",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hartmann, Jaffe & Huchra 1980; Hofmann et al. 2002",
+    "note": ""
+   },
+   {
+    "target": "MWC349A",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification proposed from the 13CO enrichment"
+   },
+   {
+    "target": "MWC349A",
+    "param": "distance",
+    "value": "1.2-1.7",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 1.45,
+    "origin": "adopted",
+    "cited": "Cohen et al. 1985; Meyer, Nordsieck & Hoffman 2002",
+    "note": ""
+   },
+   {
+    "target": "MWC349A",
+    "param": "luminosity",
+    "value": "3e4-8e5",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.19,
+    "origin": "adopted",
+    "cited": "Cohen et al. 1985; Gvaramadze & Menten 2012",
+    "note": "numeric is the log midpoint"
+   },
+   {
+    "target": "MWC349A",
+    "param": "mass_loss_rate",
+    "value": "1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "adopted",
+    "cited": "Olnon 1975",
+    "note": ""
+   },
+   {
+    "target": "MWC349A",
+    "param": "expansion_velocity",
+    "value": "25-50",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 37.5,
+    "origin": "adopted",
+    "cited": "Altenhoff, Strittmatter & Wendker 1981",
+    "note": "ionised wind outflow velocity"
+   },
+   {
+    "target": "MWC349A",
+    "param": "binarity",
+    "value": "proposed companion MWC349B (B0 III) 2.4\" west; radial velocities argue against a bound system",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "White & Becker 1985; Drew et al. 2017",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2020MNRAS.493.4308K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New Gemini/GNIRS near-IR spectra detect 12CO and 13CO band emission from the circumstellar disc of MWC349A, an evolved massive star (B[e] supergiant), and search for SiO.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We find no signatures of SiO band emission, but detect CO band emission with considerably lower intensity and CO gas temperature compared to previous observations.\"}},\"targets\":[\"MWC349A\"],\"paper_notes\":\"The paper presents GNIRS K- and L-band spectra of MWC349A. It detects 12CO and 13CO first-overtone band heads from the disc and models them in LTE (T = 1500 K, N = 1e21 cm-2, 12CO/13CO = 4), and it finds no SiO band emission. The 1998 values are cited from Kraus et al. 2000 and are not extracted.\",\"observations\":[{\"targets\":[\"MWC349A\"],\"facility\":\"Gemini-North GNIRS K-band medium resolution (R~6000)\",\"spectral_coverage\":\"2.280 to 2.475µm\",\"sensitivity\":\"\",\"beam\":\"0.3\\\" slit\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"It covers the wavelength range from 2.280 to 2.475µm.\"}},{\"targets\":[\"MWC349A\"],\"facility\":\"Gemini-North GNIRS K-band high resolution (R~18000)\",\"spectral_coverage\":\"centred on 2.312 µm and 2.36µm\",\"sensitivity\":\"S/N ~130\",\"beam\":\"0.1\\\" slit\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"In the K-band the spectra were centred on 2.312 µm and 2.36µm to trace the molecular emission of the CO isotopes 12CO and 13CO, and in the L-band on 4.05µm to cover the region of the SiO bands.\"}},{\"targets\":[\"MWC349A\"],\"facility\":\"Gemini-North GNIRS L-band high resolution (R~18000)\",\"spectral_coverage\":\"centred on 4.05µm\",\"sensitivity\":\"S/N ~280\",\"beam\":\"0.1\\\" slit\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The high-resolution K- and L-band spectra achieved signal-to-noise ratios of ∼130 and ∼280, respectively.\"}}],\"records\":[{\"target\":\"MWC349A\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"far side of the inner rim of the edge-on Keplerian disc\",\"facility\":\"Gemini-North GNIRS K-band\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"200\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE rotating-ring CO band model fit\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"the best-fitting model is found for a gas temperature of TCO = 1500 ± 200K and a 12CO column density of NCO = (1.0 ± 0.5) × 1021 cm-2 .\"}},{\"kind\":\"column_density\",\"value\":\"1.0e21\",\"error\":\"0.5e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE rotating-ring CO band model fit\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"the best-fitting model is found for a gas temperature of TCO = 1500 ± 200K and a 12CO column density of NCO = (1.0 ± 0.5) × 1021 cm-2 .\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"4\",\"error\":\"1\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE CO band model fit\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"The best-fitting model is obtained for an isotope ratio of 12CO/13CO = 4 ± 1.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The Kband displays emission lines from the Pfund series ranging from Pf (24) up to Pf (62), weak CO band emission, as well as emission from a few metallic lines.\"}},{\"target\":\"MWC349A\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\"],\"region\":\"inner rim of the circumstellar disc\",\"facility\":\"Gemini-North GNIRS K-band\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"200\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE model; temperature fixed from 12CO fit\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"the best-fitting model is found for a gas temperature of TCO = 1500 ± 200K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"The disagreement between model and observations indicates that a significant amount of 13CO is present in the spectrum.\"}},{\"target\":\"MWC349A\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads\"],\"region\":\"\",\"facility\":\"Gemini-North GNIRS L-band\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"No traces of emission from the SiO molecule are found (see bottom panel of Fig. 2).\"}}],\"stellar_parameters\":[{\"target\":\"MWC349A\",\"param\":\"spectral_type\",\"value\":\"late O to about B0\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hartmann, Jaffe & Huchra 1980; Hofmann et al. 2002\",\"note\":\"\"},{\"target\":\"MWC349A\",\"param\":\"spectral_type\",\"value\":\"B[e] supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"classification proposed from the 13CO enrichment\"},{\"target\":\"MWC349A\",\"param\":\"distance\",\"value\":\"1.2-1.7\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":1.45,\"origin\":\"adopted\",\"cited\":\"Cohen et al. 1985; Meyer, Nordsieck & Hoffman 2002\",\"note\":\"\"},{\"target\":\"MWC349A\",\"param\":\"luminosity\",\"value\":\"3e4-8e5\",\"unit\":\"L_sun\",\"limit\":\"range\",\"numeric\":5.19,\"origin\":\"adopted\",\"cited\":\"Cohen et al. 1985; Gvaramadze & Menten 2012\",\"note\":\"numeric is the log midpoint\"},{\"target\":\"MWC349A\",\"param\":\"mass_loss_rate\",\"value\":\"1e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00001,\"origin\":\"adopted\",\"cited\":\"Olnon 1975\",\"note\":\"\"},{\"target\":\"MWC349A\",\"param\":\"expansion_velocity\",\"value\":\"25-50\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":37.5,\"origin\":\"adopted\",\"cited\":\"Altenhoff, Strittmatter & Wendker 1981\",\"note\":\"ionised wind outflow velocity\"},{\"target\":\"MWC349A\",\"param\":\"binarity\",\"value\":\"proposed companion MWC349B (B0 III) 2.4\\\" west; radial velocities argue against a bound system\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"White & Becker 1985; Drew et al. 2017\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2020MNRAS.493.4308K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New Gemini/GNIRS near-IR spectra detect 12CO and 13CO band emission from the circumstellar disc of MWC349A, an evolved massive star (B[e] supergiant), and search for SiO.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We find no signatures of SiO band emission, but detect CO band emission with considerably lower intensity and CO gas temperature compared to previous observations."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "MWC349A"
+  ],
+  "paper_notes": "The paper presents GNIRS K- and L-band spectra of MWC349A. It detects 12CO and 13CO first-overtone band heads from the disc and models them in LTE (T = 1500 K, N = 1e21 cm-2, 12CO/13CO = 4), and it finds no SiO band emission. The 1998 values are cited from Kraus et al. 2000 and are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "MWC349A"
+    ],
+    "facility": "Gemini-North GNIRS K-band medium resolution (R~6000)",
+    "spectral_coverage": "2.280 to 2.475µm",
+    "sensitivity": "",
+    "beam": "0.3\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "It covers the wavelength range from 2.280 to 2.475µm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "MWC349A"
+    ],
+    "facility": "Gemini-North GNIRS K-band high resolution (R~18000)",
+    "spectral_coverage": "centred on 2.312 µm and 2.36µm",
+    "sensitivity": "S/N ~130",
+    "beam": "0.1\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "In the K-band the spectra were centred on 2.312 µm and 2.36µm to trace the molecular emission of the CO isotopes 12CO and 13CO, and in the L-band on 4.05µm to cover the region of the SiO bands."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "MWC349A"
+    ],
+    "facility": "Gemini-North GNIRS L-band high resolution (R~18000)",
+    "spectral_coverage": "centred on 4.05µm",
+    "sensitivity": "S/N ~280",
+    "beam": "0.1\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The high-resolution K- and L-band spectra achieved signal-to-noise ratios of ∼130 and ∼280, respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "MWC349A",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "far side of the inner rim of the edge-on Keplerian disc",
+    "facility": "Gemini-North GNIRS K-band",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "200",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating-ring CO band model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "the best-fitting model is found for a gas temperature of TCO = 1500 ± 200K and a 12CO column density of NCO = (1.0 ± 0.5) × 1021 cm-2 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.0e21",
+      "error": "0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating-ring CO band model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "the best-fitting model is found for a gas temperature of TCO = 1500 ± 200K and a 12CO column density of NCO = (1.0 ± 0.5) × 1021 cm-2 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "1",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE CO band model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "The best-fitting model is obtained for an isotope ratio of 12CO/13CO = 4 ± 1."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The Kband displays emission lines from the Pfund series ranging from Pf (24) up to Pf (62), weak CO band emission, as well as emission from a few metallic lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0e21",
+       "tokens": [
+        "1021"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "MWC349A",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)"
+    ],
+    "region": "inner rim of the circumstellar disc",
+    "facility": "Gemini-North GNIRS K-band",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "200",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE model; temperature fixed from 12CO fit",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "the best-fitting model is found for a gas temperature of TCO = 1500 ± 200K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "The disagreement between model and observations indicates that a significant amount of 13CO is present in the spectrum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "MWC349A",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "",
+    "facility": "Gemini-North GNIRS L-band",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "No traces of emission from the SiO molecule are found (see bottom panel of Fig. 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "MWC349A",
+    "param": "spectral_type",
+    "value": "late O to about B0",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hartmann, Jaffe & Huchra 1980; Hofmann et al. 2002",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC349A",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification proposed from the 13CO enrichment",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC349A",
+    "param": "distance",
+    "value": "1.2-1.7",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 1.45,
+    "origin": "adopted",
+    "cited": "Cohen et al. 1985; Meyer, Nordsieck & Hoffman 2002",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.2",
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC349A",
+    "param": "luminosity",
+    "value": "3e4-8e5",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.19,
+    "origin": "adopted",
+    "cited": "Cohen et al. 1985; Gvaramadze & Menten 2012",
+    "note": "numeric is the log midpoint",
+    "audit": {
+     "tokens": [
+      "3",
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC349A",
+    "param": "mass_loss_rate",
+    "value": "1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "adopted",
+    "cited": "Olnon 1975",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10-5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC349A",
+    "param": "expansion_velocity",
+    "value": "25-50",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 37.5,
+    "origin": "adopted",
+    "cited": "Altenhoff, Strittmatter & Wendker 1981",
+    "note": "ionised wind outflow velocity",
+    "audit": {
+     "tokens": [
+      "25",
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC349A",
+    "param": "binarity",
+    "value": "proposed companion MWC349B (B0 III) 2.4\" west; radial velocities argue against a bound system",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "White & Becker 1985; Drew et al. 2017",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC349A",
+    "param": "spectral_type",
+    "value": "luminous blue variable",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Gvaramadze & Menten 2012",
+    "note": "proposed literature classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC349A",
+    "param": "shell_size",
+    "value": "5",
+    "unit": "pc",
+    "limit": "upper",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Gvaramadze & Menten 2012",
+    "note": "up to 5pc scale infrared nebula structure associated with the star",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2020,
+ "audit_summary": {
+  "exact": 3
+ }
+}
