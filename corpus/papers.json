@@ -1,5 +1,115 @@
 [
  {
+  "bibcode": "2021A&A...651A..37G",
+  "title": "MOLsphere and pulsations of the Galactic Center's red supergiant GCIRS 7 from VLTI/GRAVITY",
+  "year": 2021,
+  "first_author": "GRAVITY Collaboration",
+  "second_author": "Rodríguez-Coira, G.",
+  "n_authors": 58,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "651",
+  "page": "A37",
+  "doi": "10.1051/0004-6361/202039501",
+  "arxiv": "2105.09832",
+  "citations": 3,
+  "stars": [
+   "gcirs-7"
+  ],
+  "target_ids": {
+   "GCIRS 7": "gcirs-7"
+  },
+  "search_year": 2021,
+  "control": false
+ },
+ {
+  "bibcode": "2021A&A...655A..32K",
+  "title": "V838 Monocerotis as seen by ALMA: A remnant of a binary merger in a triple system",
+  "year": 2021,
+  "first_author": "Kamiński, Tomek",
+  "second_author": "Tylenda, Romuald",
+  "n_authors": 9,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "655",
+  "page": "A32",
+  "doi": "10.1051/0004-6361/202141526",
+  "arxiv": "2106.07427",
+  "citations": 34,
+  "stars": [
+   "v838-mon"
+  ],
+  "target_ids": {
+   "V838 Mon": "v838-mon"
+  },
+  "search_year": 2021,
+  "control": false
+ },
+ {
+  "bibcode": "2021ApJ...907...42N",
+  "title": "Terahertz Water Masers. II. Further SOFIA/GREAT Detections Toward Circumstellar Outflows, and a Multitransition Analysis",
+  "year": 2021,
+  "first_author": "Neufeld, David A.",
+  "second_author": "Menten, Karl M.",
+  "n_authors": 11,
+  "journal": "The Astrophysical Journal",
+  "volume": "907",
+  "page": "42",
+  "doi": "10.3847/1538-4357/abc628",
+  "arxiv": "2011.01807",
+  "citations": 6,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2021,
+  "control": false
+ },
+ {
+  "bibcode": "2021ApJ...920L..38S",
+  "title": "Molecules and Outflows in NML Cygni: New Insights from a 1 mm Spectral Line Survey",
+  "year": 2021,
+  "first_author": "Singh, A. P.",
+  "second_author": "Edwards, J. L.",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "920",
+  "page": "L38",
+  "doi": "10.3847/2041-8213/ac2c7c",
+  "arxiv": null,
+  "citations": 10,
+  "stars": [
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 2021,
+  "control": false
+ },
+ {
+  "bibcode": "2021MNRAS.500.5500B",
+  "title": "A warm molecular ring in AG Car: composing the mass-loss puzzle",
+  "year": 2021,
+  "first_author": "Bordiu, C.",
+  "second_author": "Bufano, F.",
+  "n_authors": 12,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "500",
+  "page": "5500",
+  "doi": "10.1093/mnras/staa3606",
+  "arxiv": "2011.08161",
+  "citations": 7,
+  "stars": [
+   "ag-car"
+  ],
+  "target_ids": {
+   "AG Car": "ag-car"
+  },
+  "search_year": 2021,
+  "control": false
+ },
+ {
   "bibcode": "2022A&A...660A..94G",
   "title": "ATOMIUM: ALMA tracing the origins of molecules in dust forming oxygen rich M-type stars. Motivation, sample, calibration, and initial results",
   "year": 2022,

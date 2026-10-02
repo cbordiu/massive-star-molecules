@@ -39,6 +39,45 @@
   "ascii": "6 Cas"
  },
  {
+  "id": "ag-car",
+  "status": "queued",
+  "names_seen": [
+   "AG Car"
+  ],
+  "found_in": [
+   "2021MNRAS.500.5500B"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* AG Car",
+  "resolved_by": "AG Car",
+  "name": "AG Car",
+  "otype": "WR*",
+  "type": "Wolf-Rayet star",
+  "ra": "10 56 11.57",
+  "dec": "-60 27 12.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20AG%20Car",
+  "aliases": [
+   "2MASS J10561158-6027128",
+   "AAVSO 1052-59",
+   "ALS 2035",
+   "AN 96.1914",
+   "CD-59 3430",
+   "CEL 3763",
+   "CPC 20.1 2994",
+   "CPD-59 2860",
+   "MWC 216",
+   "ESO 128-21",
+   "GAL 289.182-00.696",
+   "GC 15044",
+   "GCRV 27197",
+   "GEN# +1.00094910",
+   "GSC 08958-03996"
+  ],
+  "ascii": "AG Car"
+ },
+ {
   "id": "ah-sco",
   "status": "queued",
   "names_seen": [
@@ -558,6 +597,45 @@
   "ascii": "[FMR2006] 15"
  },
  {
+  "id": "gcirs-7",
+  "status": "queued",
+  "names_seen": [
+   "GCIRS 7"
+  ],
+  "found_in": [
+   "2021A&A...651A..37G"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "GCIRS 7",
+  "resolved_by": "GCIRS 7",
+  "name": "GCIRS 7",
+  "otype": "LP*",
+  "type": "Evolved massive star",
+  "ra": "17 45 39.98",
+  "dec": "-29 00 22.2",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GCIRS%207",
+  "aliases": [
+   "2MASS J17454004-2900225",
+   "AP J17454004-2900225",
+   "BHA 13",
+   "GCIRS 7",
+   "GC IRS 7",
+   "Gal Center IRS 7",
+   "Galactic Center IRS 7",
+   "Sgr A IRS 7",
+   "SSTGC 525210",
+   "TIC 321993603",
+   "[BSD96] 66",
+   "[CRG2001b] 1",
+   "[DFM2002] 9",
+   "[FGK2003] 416",
+   "[GPE2000] 5.75"
+  ],
+  "ascii": "GCIRS 7"
+ },
+ {
   "id": "hd-144812",
   "status": "queued",
   "names_seen": [
@@ -985,6 +1063,7 @@
    "NML Cyg"
   ],
   "found_in": [
+   "2021ApJ...920L..38S",
    "2022AJ....164..230S",
    "2022MNRAS.510..383A",
    "2025A&A...698A.179D"
@@ -1216,6 +1295,7 @@
    "V838 Mon"
   ],
   "found_in": [
+   "2021A&A...655A..32K",
    "2023A&A...670A..13L"
   ],
   "summary": "",
@@ -1298,6 +1378,7 @@
    "VYCMa"
   ],
   "found_in": [
+   "2021ApJ...907...42N",
    "2022AJ....164..219D",
    "2023A&A...669A..56Q",
    "2023ApJ...954L...1S",

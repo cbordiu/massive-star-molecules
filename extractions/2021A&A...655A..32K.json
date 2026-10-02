@@ -1,0 +1,1305 @@
+{
+ "bibcode": "2021A&A...655A..32K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "7716cd14b7e415ae4e754a9b431dab2e9d22a3068691d2f7dd0fd1eac554139d",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 105532,
+    "sha256": "10d1bada8a87b70f0b9765d648982baed0bd950cb86ccd6c19a4efd4018dec32"
+   }
+  },
+  "source_sha256": "10d1bada8a87b70f0b9765d648982baed0bd950cb86ccd6c19a4efd4018dec32",
+  "started": "2026-10-01T16:53:16+00:00",
+  "finished": "2026-10-01T16:55:00+00:00",
+  "conversation_id": "614bb519-d8aa-489e-90be-8997c8fcd4da",
+  "usage": {
+   "input_tokens": 106251,
+   "output_tokens": 10437,
+   "thinking_tokens": 1954,
+   "cache_read_tokens": 54701,
+   "cache_write_tokens": 51546,
+   "total_tokens": 116688,
+   "cost_usd": 0.6320642
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T16:54:41+00:00",
+    "seconds": 85.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "614bb519-d8aa-489e-90be-8997c8fcd4da",
+    "usage": {
+     "input_tokens": 106251,
+     "output_tokens": 10437,
+     "thinking_tokens": 1954,
+     "cache_read_tokens": 54701,
+     "cache_write_tokens": 51546,
+     "total_tokens": 116688,
+     "cost_usd": 0.6320642
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "fa593c605a3476aa2544aa8f62230264699205410b93f246c90c29cea7df4439",
+   "notes": "I added six stellar parameters for V838 Mon: its M-supergiant spectral type, an age under 25 Myr, systemic velocities of 53 km/s (LSR) and about +70 km/s (CO model), a CO shell radius of 679 au and an average ejecta speed of 150 km/s; no molecular records were missing.",
+   "added": [
+    "parameter V838 Mon spectral_type=M type \"supergiant\"",
+    "parameter V838 Mon age=<25",
+    "parameter V838 Mon systemic_velocity=53",
+    "parameter V838 Mon systemic_velocity=+70",
+    "parameter V838 Mon shell_size=679",
+    "parameter V838 Mon expansion_velocity=150"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-01T16:55:00+00:00",
+     "seconds": 19.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b2d57f4c-888f-44c2-9a89-1f4fc2af3819",
+     "usage": {
+      "input_tokens": 94873,
+      "output_tokens": 1646,
+      "thinking_tokens": 543,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 91564,
+      "total_tokens": 96519,
+      "cost_usd": 0.7661014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2021A&A...655A..32K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA molecular-line maps of the circumstellar remnant and wind of V838 Mon. V838 Mon is a red-nova merger remnant of B-type stars that the paper treats as a red-supergiant analog, so it counts as an evolved massive star.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 4",
+    "quote": "These include features of common oxides, SiO, CO, SO (along with 34 SO), and SO2, and of H2S."
+   }
+  },
+  "targets": [
+   "V838 Mon"
+  ],
+  "paper_notes": "The paper presents high-resolution ALMA Band 6 maps of V838 Mon's merger remnant, in continuum and in lines of CO, SiO, SO, 34SO, SO2, H2S, AlOH, 13CO and 29SiS, with C18O not detected. Records cover the species the paper itself observed; the SiO masers are only cited from other work, so they are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz",
+    "sensitivity": "continuum 9.8 µJy per beam",
+    "beam": "28x25 mas (natural weighting)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations were executed in band 6 and covered frequencies 215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "merger ejecta and clumpy wind, extended to ~115 mas (679 au) radius, farther toward the B companion",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "30 - 170",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "brightness temperatures per synthesized beam taken as a rough measure of Tex, assuming beam filling factor of one",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "Brightness temperatures (per synthesized beam) of CO 2-1 are of 30-170K."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1e20",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "radiative transfer, per beam",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "We find column densities per beam of 10 20 cm"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.1",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (H2 mass)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "they yield an overall mass of H2 of 0.1M"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "40",
+      "error": "",
+      "limit": "lower",
+      "unit": "12CO/13CO",
+      "method": "LTE spectral simulation",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "we find a line ratio 12 CO/ 13 CO to be larger than about 40."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e6",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (H2 density near the B star, approximate)",
+      "method": "from CO observations",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 7.3.1",
+       "quote": "From CO observations we estimate that the H2 density near the B star is about 10 6 cm"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "These include features of common oxides, SiO, CO, SO (along with 34 SO), and SO2, and of H2S."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "13CO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "blended with AlOH 7-6",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "We additionally tentatively detected rare isotopologues of 13 CO and 29 SiS."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "C18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "80",
+      "error": "",
+      "limit": "upper",
+      "unit": "CO/C18O",
+      "method": "LTE spectral simulation",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "inner and outer shells of the ejecta, with a cone-shaped void in the north-western part behind the B companion",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "Emission of the SiO 5-4 line is nearly equally bright and extended as that of CO 2-1."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N,J=5,6-4,5"
+    ],
+    "region": "concentrated north-east of V838 Mon",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The SO emission is concentrated north-east from the position of V838Mon and only weak emission is seen west of component M."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "34SO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "N,J=5,6-4,5"
+    ],
+    "region": "similar to SO, north-east of V838 Mon",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "A similar emission distribution is seen in the corresponding line of 34 SO, but at a much lower S/N."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "22(2,20)-22(1,21)",
+     "22(7,15)-23(6,18)"
+    ],
+    "region": "interaction region north-west of V838 Mon, near the B companion (blended with H2S)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The emission region corresponding to the blend of SO2 and H2S has very similar characteristics to that of AlOH."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2(2,0)-2(1,1)"
+    ],
+    "region": "interaction region north-west of V838 Mon, near the B companion (blended with SO2)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The emission region corresponding to the blend of SO2 and H2S has very similar characteristics to that of AlOH."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=7-6"
+    ],
+    "region": "clumpy emission peaking north-west of V838 Mon, between component B and the dust clump",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "A newly detected species is AlOH which is observed through its J=7-6 transition (Apponi et al. 1993)"
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "29SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "We additionally tentatively detected rare isotopologues of 13 CO and 29 SiS."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "5.9",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.9,
+    "origin": "adopted",
+    "cited": "Sparks et al. 2008; Ortiz-León et al. 2020",
+    "note": ""
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "3300",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3300,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "2012 X-SHOOTER spectrum"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "2020 SALT spectrum"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "luminosity",
+    "value": "2.3e4",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 4.36,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "RADMC-3D SED model"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "464",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 464,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "RADMC-3D SED model"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "54",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 54,
+    "origin": "adopted",
+    "cited": "Kamiński et al. 2018",
+    "note": "LSR"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "50",
+    "unit": "km s-1",
+    "limit": "upper",
+    "numeric": 50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal velocity of wind from SALT spectra"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "230",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 230,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximal radial velocity of molecular ejecta from the CO 2-1 line width (±20)"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.1",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular (H2) mass of the remnant"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "B3V companion at projected separation ~225-250 au; triple system with a merged inner binary",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "orbital period ~1000 yr"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "initial_mass",
+    "value": "8.0",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2005",
+    "note": "primary in the merger, with a 0.4 M_sun secondary"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2021A&A...655A..32K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ALMA molecular-line maps of the circumstellar remnant and wind of V838 Mon. V838 Mon is a red-nova merger remnant of B-type stars that the paper treats as a red-supergiant analog, so it counts as an evolved massive star.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"These include features of common oxides, SiO, CO, SO (along with 34 SO), and SO2, and of H2S.\"}},\"targets\":[\"V838 Mon\"],\"paper_notes\":\"The paper presents high-resolution ALMA Band 6 maps of V838 Mon's merger remnant, in continuum and in lines of CO, SiO, SO, 34SO, SO2, H2S, AlOH, 13CO and 29SiS, with C18O not detected. Records cover the species the paper itself observed; the SiO masers are only cited from other work, so they are not recorded.\",\"observations\":[{\"targets\":[\"V838 Mon\"],\"facility\":\"ALMA Band 6\",\"spectral_coverage\":\"215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz\",\"sensitivity\":\"continuum 9.8 µJy per beam\",\"beam\":\"28x25 mas (natural weighting)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The observations were executed in band 6 and covered frequencies 215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz\"}}],\"records\":[{\"target\":\"V838 Mon\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"merger ejecta and clumpy wind, extended to ~115 mas (679 au) radius, farther toward the B companion\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"30 - 170\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"brightness temperatures per synthesized beam taken as a rough measure of Tex, assuming beam filling factor of one\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"Brightness temperatures (per synthesized beam) of CO 2-1 are of 30-170K.\"}},{\"kind\":\"column_density\",\"value\":\"1e20\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"radiative transfer, per beam\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"We find column densities per beam of 10 20 cm\"}},{\"kind\":\"mass\",\"value\":\"0.1\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (H2 mass)\",\"method\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"they yield an overall mass of H2 of 0.1M\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"40\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"12CO/13CO\",\"method\":\"LTE spectral simulation\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"we find a line ratio 12 CO/ 13 CO to be larger than about 40.\"}},{\"kind\":\"other\",\"value\":\"1e6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-3 (H2 density near the B star, approximate)\",\"method\":\"from CO observations\",\"evidence\":{\"page\":11,\"location\":\"Sect. 7.3.1\",\"quote\":\"From CO observations we estimate that the H2 density near the B star is about 10 6 cm\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"These include features of common oxides, SiO, CO, SO (along with 34 SO), and SO2, and of H2S.\"}},{\"target\":\"V838 Mon\",\"species\":\"13CO\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"blended with AlOH 7-6\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"We additionally tentatively detected rare isotopologues of 13 CO and 29 SiS.\"}},{\"target\":\"V838 Mon\",\"species\":\"C18O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"80\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"CO/C18O\",\"method\":\"LTE spectral simulation\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80.\"}},{\"target\":\"V838 Mon\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\"],\"region\":\"inner and outer shells of the ejecta, with a cone-shaped void in the north-western part behind the B companion\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"Emission of the SiO 5-4 line is nearly equally bright and extended as that of CO 2-1.\"}},{\"target\":\"V838 Mon\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N,J=5,6-4,5\"],\"region\":\"concentrated north-east of V838 Mon\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"The SO emission is concentrated north-east from the position of V838Mon and only weak emission is seen west of component M.\"}},{\"target\":\"V838 Mon\",\"species\":\"34SO\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"N,J=5,6-4,5\"],\"region\":\"similar to SO, north-east of V838 Mon\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"A similar emission distribution is seen in the corresponding line of 34 SO, but at a much lower S/N.\"}},{\"target\":\"V838 Mon\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"22(2,20)-22(1,21)\",\"22(7,15)-23(6,18)\"],\"region\":\"interaction region north-west of V838 Mon, near the B companion (blended with H2S)\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"The emission region corresponding to the blend of SO2 and H2S has very similar characteristics to that of AlOH.\"}},{\"target\":\"V838 Mon\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2(2,0)-2(1,1)\"],\"region\":\"interaction region north-west of V838 Mon, near the B companion (blended with SO2)\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"The emission region corresponding to the blend of SO2 and H2S has very similar characteristics to that of AlOH.\"}},{\"target\":\"V838 Mon\",\"species\":\"AlOH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=7-6\"],\"region\":\"clumpy emission peaking north-west of V838 Mon, between component B and the dust clump\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"A newly detected species is AlOH which is observed through its J=7-6 transition (Apponi et al. 1993)\"}},{\"target\":\"V838 Mon\",\"species\":\"29SiS\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"J=13-12\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"We additionally tentatively detected rare isotopologues of 13 CO and 29 SiS.\"}}],\"stellar_parameters\":[{\"target\":\"V838 Mon\",\"param\":\"distance\",\"value\":\"5.9\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5.9,\"origin\":\"adopted\",\"cited\":\"Sparks et al. 2008; Ortiz-León et al. 2020\",\"note\":\"\"},{\"target\":\"V838 Mon\",\"param\":\"teff\",\"value\":\"3300\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3300,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"2012 X-SHOOTER spectrum\"},{\"target\":\"V838 Mon\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"2020 SALT spectrum\"},{\"target\":\"V838 Mon\",\"param\":\"luminosity\",\"value\":\"2.3e4\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":4.36,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"RADMC-3D SED model\"},{\"target\":\"V838 Mon\",\"param\":\"radius\",\"value\":\"464\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":464,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"RADMC-3D SED model\"},{\"target\":\"V838 Mon\",\"param\":\"systemic_velocity\",\"value\":\"54\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":54,\"origin\":\"adopted\",\"cited\":\"Kamiński et al. 2018\",\"note\":\"LSR\"},{\"target\":\"V838 Mon\",\"param\":\"expansion_velocity\",\"value\":\"50\",\"unit\":\"km s-1\",\"limit\":\"upper\",\"numeric\":50,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity of wind from SALT spectra\"},{\"target\":\"V838 Mon\",\"param\":\"expansion_velocity\",\"value\":\"230\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":230,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"maximal radial velocity of molecular ejecta from the CO 2-1 line width (±20)\"},{\"target\":\"V838 Mon\",\"param\":\"shell_mass\",\"value\":\"0.1\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":0.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"molecular (H2) mass of the remnant\"},{\"target\":\"V838 Mon\",\"param\":\"binarity\",\"value\":\"B3V companion at projected separation ~225-250 au; triple system with a merged inner binary\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"orbital period ~1000 yr\"},{\"target\":\"V838 Mon\",\"param\":\"initial_mass\",\"value\":\"8.0\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":8,\"origin\":\"adopted\",\"cited\":\"Tylenda et al. 2005\",\"note\":\"primary in the merger, with a 0.4 M_sun secondary\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2021A&A...655A..32K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA molecular-line maps of the circumstellar remnant and wind of V838 Mon. V838 Mon is a red-nova merger remnant of B-type stars that the paper treats as a red-supergiant analog, so it counts as an evolved massive star.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 4",
+    "quote": "These include features of common oxides, SiO, CO, SO (along with 34 SO), and SO2, and of H2S."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "V838 Mon"
+  ],
+  "paper_notes": "The paper presents high-resolution ALMA Band 6 maps of V838 Mon's merger remnant, in continuum and in lines of CO, SiO, SO, 34SO, SO2, H2S, AlOH, 13CO and 29SiS, with C18O not detected. Records cover the species the paper itself observed; the SiO masers are only cited from other work, so they are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz",
+    "sensitivity": "continuum 9.8 µJy per beam",
+    "beam": "28x25 mas (natural weighting)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations were executed in band 6 and covered frequencies 215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "merger ejecta and clumpy wind, extended to ~115 mas (679 au) radius, farther toward the B companion",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "30 - 170",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "brightness temperatures per synthesized beam taken as a rough measure of Tex, assuming beam filling factor of one",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "Brightness temperatures (per synthesized beam) of CO 2-1 are of 30-170K."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1e20",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "radiative transfer, per beam",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "We find column densities per beam of 10 20 cm"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.1",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (H2 mass)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "they yield an overall mass of H2 of 0.1M"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "40",
+      "error": "",
+      "limit": "lower",
+      "unit": "12CO/13CO",
+      "method": "LTE spectral simulation",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "we find a line ratio 12 CO/ 13 CO to be larger than about 40."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e6",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (H2 density near the B star, approximate)",
+      "method": "from CO observations",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 7.3.1",
+       "quote": "From CO observations we estimate that the H2 density near the B star is about 10 6 cm"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "These include features of common oxides, SiO, CO, SO (along with 34 SO), and SO2, and of H2S."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "30 - 170",
+       "tokens": [
+        "30",
+        "170"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e20",
+       "tokens": [
+        "1020"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": false
+      },
+      {
+       "value": "0.1",
+       "tokens": [
+        "0.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e6",
+       "tokens": [
+        "106"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "13CO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "blended with AlOH 7-6",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "We additionally tentatively detected rare isotopologues of 13 CO and 29 SiS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "C18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "80",
+      "error": "",
+      "limit": "upper",
+      "unit": "CO/C18O",
+      "method": "LTE spectral simulation",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "80",
+       "tokens": [
+        "80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "inner and outer shells of the ejecta, with a cone-shaped void in the north-western part behind the B companion",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "Emission of the SiO 5-4 line is nearly equally bright and extended as that of CO 2-1."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N,J=5,6-4,5"
+    ],
+    "region": "concentrated north-east of V838 Mon",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The SO emission is concentrated north-east from the position of V838Mon and only weak emission is seen west of component M."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "34SO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "N,J=5,6-4,5"
+    ],
+    "region": "similar to SO, north-east of V838 Mon",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "A similar emission distribution is seen in the corresponding line of 34 SO, but at a much lower S/N."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "22(2,20)-22(1,21)",
+     "22(7,15)-23(6,18)"
+    ],
+    "region": "interaction region north-west of V838 Mon, near the B companion (blended with H2S)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The emission region corresponding to the blend of SO2 and H2S has very similar characteristics to that of AlOH."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2(2,0)-2(1,1)"
+    ],
+    "region": "interaction region north-west of V838 Mon, near the B companion (blended with SO2)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The emission region corresponding to the blend of SO2 and H2S has very similar characteristics to that of AlOH."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=7-6"
+    ],
+    "region": "clumpy emission peaking north-west of V838 Mon, between component B and the dust clump",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "A newly detected species is AlOH which is observed through its J=7-6 transition (Apponi et al. 1993)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "29SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "We additionally tentatively detected rare isotopologues of 13 CO and 29 SiS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "5.9",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.9,
+    "origin": "adopted",
+    "cited": "Sparks et al. 2008; Ortiz-León et al. 2020",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "3300",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3300,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "2012 X-SHOOTER spectrum",
+    "audit": {
+     "tokens": [
+      "3300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "2020 SALT spectrum",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "luminosity",
+    "value": "2.3e4",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 4.36,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "RADMC-3D SED model",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "464",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 464,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "RADMC-3D SED model",
+    "audit": {
+     "tokens": [
+      "464"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "54",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 54,
+    "origin": "adopted",
+    "cited": "Kamiński et al. 2018",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "54"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "50",
+    "unit": "km s-1",
+    "limit": "upper",
+    "numeric": 50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal velocity of wind from SALT spectra",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "230",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 230,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximal radial velocity of molecular ejecta from the CO 2-1 line width (±20)",
+    "audit": {
+     "tokens": [
+      "230"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.1",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular (H2) mass of the remnant",
+    "audit": {
+     "tokens": [
+      "0.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "B3V companion at projected separation ~225-250 au; triple system with a merged inner binary",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "orbital period ~1000 yr",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "initial_mass",
+    "value": "8.0",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2005",
+    "note": "primary in the merger, with a 0.4 M_sun secondary",
+    "audit": {
+     "tokens": [
+      "8.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "M type \"supergiant\"",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "with a main-sequence B3V companion (VV Cep-type system)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "age",
+    "value": "<25",
+    "unit": "Myr",
+    "limit": "upper",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Kamiński 2008; Afşar & Bond 2007",
+    "note": "age of the merging progenitor stars",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "53",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 53,
+    "origin": "adopted",
+    "cited": "Kamiński et al. 2018",
+    "note": "LSR, SiO maser velocity (71 km/s heliocentric)",
+    "audit": {
+     "tokens": [
+      "53"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "+70",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 70,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "systemic velocity that best reproduces the CO line profiles in the RADMC-3D model",
+    "audit": {
+     "tokens": [
+      "70"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_size",
+    "value": "679",
+    "unit": "au",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of CO emission at the 5σ contour (115±5 mas), extending up to 170 mas toward the companion; all lines combined reach 1086 au at 3σ",
+    "audit": {
+     "tokens": [
+      "679"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "150",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 150,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumed average speed of the molecular and dusty merger ejecta",
+    "audit": {
+     "tokens": [
+      "150"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2021,
+ "audit_summary": {
+  "exact": 10
+ }
+}

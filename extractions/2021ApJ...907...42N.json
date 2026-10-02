@@ -1,0 +1,354 @@
+{
+ "bibcode": "2021ApJ...907...42N",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "f1d2f699ff2158c7d896790b316e8b38573b6ad5f5bc553d4fe243cc610bff11",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 63006,
+    "sha256": "733d2160bb9f744a198fff4a23083287a3f8ba2e4d93d373f0460b1e8e740d8d"
+   }
+  },
+  "source_sha256": "733d2160bb9f744a198fff4a23083287a3f8ba2e4d93d373f0460b1e8e740d8d",
+  "started": "2026-10-01T16:54:43+00:00",
+  "finished": "2026-10-01T16:55:29+00:00",
+  "conversation_id": "8c26d91d-bde3-4058-a6bd-e89333c8361b",
+  "usage": {
+   "input_tokens": 32577,
+   "output_tokens": 3687,
+   "thinking_tokens": 1227,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 27788,
+   "total_tokens": 36264,
+   "cost_usd": 0.2970094
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-01T16:55:14+00:00",
+    "seconds": 31.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "8c26d91d-bde3-4058-a6bd-e89333c8361b",
+    "usage": {
+     "input_tokens": 32577,
+     "output_tokens": 3687,
+     "thinking_tokens": 1227,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 27788,
+     "total_tokens": 36264,
+     "cost_usd": 0.2970094
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "70e5bdae8c58ea69dc9b011ef1f432cb9182bbb5d7670b1734e74255b79e71c7",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-10-01T16:55:29+00:00",
+     "seconds": 14.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "43a60d05-5c9c-4bf6-bb05-e841a43154b2",
+     "usage": {
+      "input_tokens": 57449,
+      "output_tokens": 955,
+      "thinking_tokens": 501,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 54140,
+      "total_tokens": 58404,
+      "cost_usd": 0.4528894
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2021ApJ...907...42N\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new APEX and Effelsberg observations of water maser lines toward the red supergiant VY CMa.\",\"evidence\":{\"page\":28,\"location\":\"Sect. 5\",\"quote\":\"Toward o Cet, R Crt and U Ori, and toward the red supergiant star VY Canis Majorae from which 1.296 THz line emission was reported in Paper I, we have also observed several lower-frequency water maser transitions.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports SOFIA/GREAT, APEX and Effelsberg observations of H2O maser lines toward AGB stars and the RSG VY CMa; only VY CMa, observed here at 22–471 GHz, is an evolved massive star. The lines are masers, so no quantities are kept, although the model gives n(H2O)/n(H2) = 2.35e-4 for VY CMa. A faint SiO v=2 J=4-3 maser contribution from the image sideband is also recorded.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"Effelsberg 100-m 22 GHz receiver\",\"spectral_coverage\":\"22.23508 GHz 616-523 transition\",\"sensitivity\":\"\",\"beam\":\"about 40′′\",\"evidence\":{\"page\":9,\"location\":\"Sect. 2.3\",\"quote\":\"We used the Effelsberg 100-m telescope to observe the 22.23508 GHz 616-523 transition toward the three sources targeted by SOFIA plus VY CMa.\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"APEX SEPIA180\",\"spectral_coverage\":\"183.3101 GHz H2O line (signal sideband); 171.2752 GHz SiO in image sideband\",\"sensitivity\":\"\",\"beam\":\"34′′\",\"evidence\":{\"page\":8,\"location\":\"Sect. 2.2\",\"quote\":\"For our observations of the 183.3101 GHz H2O line, the SEPIA180 receiver was tuned so that the center of its upper (signal) side band corresponded to the rest frequency of this line with an adjustment for a source's LSR velocity.\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"APEX FLASH+\",\"spectral_coverage\":\"321, 325, 437, 439, 471, and 475 GHz transitions\",\"sensitivity\":\"\",\"beam\":\"13′′ at 475 GHz\",\"evidence\":{\"page\":28,\"location\":\"Sect. 5\",\"quote\":\"the 183, 321, 325, 437, 439, 471, and 475 GHz transitions, observed using the APEX 12 m telescope\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"616 - 523\",\"313 - 220\",\"1029 - 936\",\"515 - 422\",\"753 - 660\",\"643 - 550\",\"642 - 551\"],\"region\":\"circumstellar outflow\",\"facility\":\"Effelsberg 100-m; APEX SEPIA180 and FLASH+\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"Footnote 7\",\"quote\":\"With the new APEX observations reported here, all ten of transitions listed in Table 2 have now been detected toward VY CMa.\"}},{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v = 2, J -4-3\"],\"region\":\"unresolved\",\"facility\":\"APEX SEPIA180 (image sideband)\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 2.2\",\"quote\":\"one can notice the very faint contribution of the SiO line at velocities < 15 km s-1 , lower than any H2O emission.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1200 ± 115\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"adopted\",\"cited\":\"Zhang et al. (2012)\",\"note\":\"VLBI parallax\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M5eIbp(C6,3)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"17.6 ± 1.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17.6,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"44\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":44,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2090e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000209,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1, 2090 in units of 1e-7 M_sun/yr\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"14.4e13\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"R* in model, Table 4\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"T* of assumed temperature profile in model, Table 4\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2021ApJ...907...42N",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new APEX and Effelsberg observations of water maser lines toward the red supergiant VY CMa.",
+   "evidence": {
+    "page": 28,
+    "location": "Sect. 5",
+    "quote": "Toward o Cet, R Crt and U Ori, and toward the red supergiant star VY Canis Majorae from which 1.296 THz line emission was reported in Paper I, we have also observed several lower-frequency water maser transitions."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 28
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports SOFIA/GREAT, APEX and Effelsberg observations of H2O maser lines toward AGB stars and the RSG VY CMa; only VY CMa, observed here at 22–471 GHz, is an evolved massive star. The lines are masers, so no quantities are kept, although the model gives n(H2O)/n(H2) = 2.35e-4 for VY CMa. A faint SiO v=2 J=4-3 maser contribution from the image sideband is also recorded.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Effelsberg 100-m 22 GHz receiver",
+    "spectral_coverage": "22.23508 GHz 616-523 transition",
+    "sensitivity": "",
+    "beam": "about 40′′",
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 2.3",
+     "quote": "We used the Effelsberg 100-m telescope to observe the 22.23508 GHz 616-523 transition toward the three sources targeted by SOFIA plus VY CMa."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 9
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "APEX SEPIA180",
+    "spectral_coverage": "183.3101 GHz H2O line (signal sideband); 171.2752 GHz SiO in image sideband",
+    "sensitivity": "",
+    "beam": "34′′",
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 2.2",
+     "quote": "For our observations of the 183.3101 GHz H2O line, the SEPIA180 receiver was tuned so that the center of its upper (signal) side band corresponded to the rest frequency of this line with an adjustment for a source's LSR velocity."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 8
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "APEX FLASH+",
+    "spectral_coverage": "321, 325, 437, 439, 471, and 475 GHz transitions",
+    "sensitivity": "",
+    "beam": "13′′ at 475 GHz",
+    "evidence": {
+     "page": 28,
+     "location": "Sect. 5",
+     "quote": "the 183, 321, 325, 437, 439, 471, and 475 GHz transitions, observed using the APEX 12 m telescope"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 28
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616 - 523",
+     "313 - 220",
+     "1029 - 936",
+     "515 - 422",
+     "753 - 660",
+     "643 - 550",
+     "642 - 551"
+    ],
+    "region": "circumstellar outflow",
+    "facility": "Effelsberg 100-m; APEX SEPIA180 and FLASH+",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Footnote 7",
+     "quote": "With the new APEX observations reported here, all ten of transitions listed in Table 2 have now been detected toward VY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 2, J -4-3"
+    ],
+    "region": "unresolved",
+    "facility": "APEX SEPIA180 (image sideband)",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 2.2",
+     "quote": "one can notice the very faint contribution of the SiO line at velocities < 15 km s-1 , lower than any H2O emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1200 ± 115",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. (2012)",
+    "note": "VLBI parallax",
+    "audit": {
+     "tokens": [
+      "1200",
+      "115"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5eIbp(C6,3)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "17.6 ± 1.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.6,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "17.6",
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "44",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 44,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "44"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2090e-7",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.000209,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1, 2090 in units of 1e-7 M_sun/yr",
+    "audit": {
+     "tokens": [
+      "2090"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "14.4e13",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "R* in model, Table 4",
+    "audit": {
+     "tokens": [
+      "14.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "",
+    "note": "T* of assumed temperature profile in model, Table 4",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2021,
+ "audit_summary": {
+  "exact": 2
+ }
+}

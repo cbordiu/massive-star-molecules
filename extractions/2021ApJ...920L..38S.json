@@ -1,0 +1,2913 @@
+{
+ "bibcode": "2021ApJ...920L..38S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5e106d3a9e6634005c8b298eb1ea9f1faf4056d3c60c7cd32913e18ac4301bb3",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 37722,
+    "sha256": "7fb0d71ae264deaf421ed3039ef08ad16c19f0ef88fc311991e4bc0111195149"
+   }
+  },
+  "source_sha256": "7fb0d71ae264deaf421ed3039ef08ad16c19f0ef88fc311991e4bc0111195149",
+  "started": "2026-10-02T07:43:52+00:00",
+  "finished": "2026-10-02T07:47:20+00:00",
+  "conversation_id": "eeecad39-df83-411e-b427-104c588e7a02",
+  "usage": {
+   "input_tokens": 61925,
+   "output_tokens": 18493,
+   "thinking_tokens": 2695,
+   "cache_read_tokens": 25461,
+   "cache_write_tokens": 36460,
+   "total_tokens": 80418,
+   "cost_usd": 0.6666482
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T07:46:13+00:00",
+    "seconds": 140.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "eeecad39-df83-411e-b427-104c588e7a02",
+    "usage": {
+     "input_tokens": 61925,
+     "output_tokens": 18493,
+     "thinking_tokens": 2695,
+     "cache_read_tokens": 25461,
+     "cache_write_tokens": 36460,
+     "total_tokens": 80418,
+     "cost_usd": 0.6666482
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b1a5cda58d6120ad7c829cffc4cc6ede33b38646d2ab39d9ec2b6b79d9b65f90",
+   "notes": "I added three things: peak H2 densities from Table 2 (as 'other') for the SO2, SO, CS, CO and HCO+ outflow records; the adopted 270 K gas kinetic temperature at r = 1e16 cm (an ESCAPADE model input) for every modelled species; and stellar parameters for shell/outflow sizes, the heliocentric velocity and the outflow timescale.",
+   "added": [
+    "quantity NML Cyg SO2 other=3.5e6 - 4.0e6",
+    "quantity NML Cyg SO other=3.5e6 - 4.0e6",
+    "quantity NML Cyg CS other=3.5e6 - 4.0e6",
+    "quantity NML Cyg CO other=5.5e5 - 7.5e5",
+    "quantity NML Cyg HCO+ other=1.0e5 - 1.5e5",
+    "quantity NML Cyg HCO+ kinetic_temperature=270",
+    "quantity NML Cyg CO kinetic_temperature=270",
+    "quantity NML Cyg SiO kinetic_temperature=270",
+    "quantity NML Cyg SiS kinetic_temperature=270",
+    "quantity NML Cyg SO kinetic_temperature=270",
+    "quantity NML Cyg SO2 kinetic_temperature=270",
+    "quantity NML Cyg CS kinetic_temperature=270",
+    "quantity NML Cyg CN kinetic_temperature=270",
+    "quantity NML Cyg NS kinetic_temperature=270",
+    "quantity NML Cyg H2S kinetic_temperature=270",
+    "quantity NML Cyg NaCl kinetic_temperature=270",
+    "quantity NML Cyg PN kinetic_temperature=270",
+    "quantity NML Cyg PO kinetic_temperature=270",
+    "quantity NML Cyg AlO kinetic_temperature=270",
+    "quantity NML Cyg HCN kinetic_temperature=270",
+    "quantity NML Cyg HNC kinetic_temperature=270",
+    "parameter NML Cyg shell_size=3",
+    "parameter NML Cyg shell_size=5",
+    "parameter NML Cyg systemic_velocity=-22",
+    "parameter NML Cyg age=1200-1300"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T07:47:20+00:00",
+     "seconds": 67.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "0cdd2ac5-afe5-4cdc-a72d-a36c59f7e339",
+     "usage": {
+      "input_tokens": 50433,
+      "output_tokens": 8437,
+      "thinking_tokens": 1386,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 50431,
+      "total_tokens": 58870,
+      "cost_usd": 0.5721959999999999
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2021ApJ...920L..38S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports a new ARO SMT 1 mm spectral line survey of the circumstellar envelope of the red hypergiant NML Cyg, with 17 molecules detected and modelled.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Over 100 spectral lines were detected, arising from 17 different molecules, including the carbon-bearing species CO, HCN, HCO + , CN, and HNC; sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO."
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper presents an ARO SMT 1 mm (214.5–285.5 GHz) spectral survey of NML Cyg and uses ESCAPADE non-LTE models to derive abundances for the spherical wind and for the blue- and redshifted asymmetric outflows. The asymmetric outflows of SO2, SO, CS and CO get their own records, as does HCO+ (reanalysed archival data). NH3, OH and CO2 are only cited, so they get no records. The 13C/29Si/30Si isotopologues are mentioned only as a group without being named, so they get no separate records.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 10m, ALMA Band 6 SBS SIS receiver, filter bank 1 MHz",
+    "spectral_coverage": "214.5-285.5 GHz",
+    "sensitivity": "1σ rms  3 mK",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "A sensitive (1σ rms  3 mK) 1 mm spectral survey (214.5-285.5 GHz) of the oxygen-rich circumstellar envelope of the red hypergiant NML Cygni (NML Cyg) has been conducted using the Sub-millimeter Telescope (SMT) of the Arizona Radio Observatory (ARO)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2→1"
+    ],
+    "region": "spherical wind (router ~330 R*)",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE escape probability model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "CO has the highest with f ∼3.5×10 -4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2→1"
+    ],
+    "region": "blue- and redshifted asymmetric outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "5.0e-5 - 9.0e-5",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 5.5 × 10 5  | 5.0 × 10 -5 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 7.5 × 10 5  | 9.0 × 10 -5 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "For SO, SO2, CS, and CO, a three-component fit was carried out, with central (spherical, as described), blueshifted and redshifted features (Adande et al. 2013)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5→4",
+     "J=6→5"
+    ],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "8e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "SiO and SiS are also prevalent, with f∼8×10 -7 and 3.5×10 -7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "SiO and SiS are also prevalent, with f∼8×10 -7 and 3.5×10 -7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "f (SO)∼3.5×10 -7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "blue- and redshifted asymmetric outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.5e-8 - 3.0e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 3.5 × 10 6  | 1.5 × 10 -8 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 4.0 × 10 6  | 3.0 × 10 -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "The asymmetric outflows are best traced in SO2 and SO, as for VY CMa."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "15(1,15)→14(0,14)",
+     "6(2,4)→5(1,5)",
+     "11(3,9)→11(2,10)"
+    ],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "f (SO2)∼6.5×10 -7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "15(1,15)→14(0,14)",
+     "6(2,4)→5(1,5)",
+     "11(3,9)→11(2,10)"
+    ],
+    "region": "blue- and redshifted asymmetric outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.2e-8 - 5.5e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 3.5 × 10 6  | 1.2 × 10 -8 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 4.0 × 10 6  | 5.5 × 10 -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Nevertheless, both line profiles exhibit a blueshifted spike-like component near -20kms -1 and a broader redshifted feature at ∼15kms -1 , as well as more symmetric emission at the LSR velocity of the star."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| CS         | 1             | 3.0 × 10     |           -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "|        5 | CS         | 1             | 3.0 × 10     |           -8 | 170               | 1.4              |"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "blue- and redshifted asymmetric outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.0e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE three-component fit",
+      "components": "same value in blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 4.0 × 10 6  | 1.0 × 10 -9 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "For SO, SO2, CS, and CO, a three-component fit was carried out, with central (spherical, as described), blueshifted and redshifted features (Adande et al. 2013)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "CN and HCN carry nonnegligible amounts of carbon: f∼2.0× 10 -7 and 3.6×10 -7 , respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "including the carbon-bearing species CO, HCN, HCO + , CN, and HNC"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "NS is a minor carrier with f ∼10 -9"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "New identifications include NaCl, AlO, and NS."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "f (H2S)∼4.5×10 -6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "inner envelope (router ~45 R*)",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| NaCl       | 12 a          | 4.5 × 10     |           -9 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "New identifications include NaCl, AlO, and NS."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| PN b       | 2             | 3.0 × 10     |           -9 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "While the PN transition appears Gaussian in shape, the two stronger SO2 lines"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "PO is the highest abundance (∼10 -8 )"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "|       11 | PO b       | 4             | 1.0 × 10     |           -8 | 280               | 2.3              |"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "inner envelope (router ~25 R*)",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model (rough estimate, ~)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| AlO        | 1             | ∼6 × 10      |           -9 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "New identifications include NaCl, AlO, and NS."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2"
+    ],
+    "region": "spherical wind (router ~320 R*)",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.6e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "CN and HCN carry nonnegligible amounts of carbon: f∼2.0× 10 -7 and 3.6×10 -7 , respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| HNC        | 1             | 2.0 × 10     |           -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "including the carbon-bearing species CO, HCN, HCO + , CN, and HNC"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "blue- and redshifted asymmetric outflows only",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.5e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE two-component fit (reanalysis of Pulliam et al. 2011 data)",
+      "components": "same value in blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 1.5 × 10 5  | 2.5 × 10 -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "HCO + is blended with SO2 in this survey, but other uncontaminated transitions appear to be present only in the asymmetric flows (Pulliam et al. 2011)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "|       17 | H2O        | 1             | L            |              | L                 | L                |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Nagayama et al. 2008; Schuster et al. 2009",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009",
+    "note": "average mass-loss rate assumed in the modelling"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012a",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.4e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Nagayama et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012a",
+    "note": "T* assumed for the dust temperature estimate"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "16±3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average over most molecules; NaCl and AlO 9-10 km/s"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "VLSR used for the observations"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-1-3±2",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "central velocity of the spherical component"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2021ApJ...920L..38S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports a new ARO SMT 1 mm spectral line survey of the circumstellar envelope of the red hypergiant NML Cyg, with 17 molecules detected and modelled.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Over 100 spectral lines were detected, arising from 17 different molecules, including the carbon-bearing species CO, HCN, HCO + , CN, and HNC; sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO.\"}},\"targets\":[\"NML Cyg\"],\"paper_notes\":\"The paper presents an ARO SMT 1 mm (214.5–285.5 GHz) spectral survey of NML Cyg and uses ESCAPADE non-LTE models to derive abundances for the spherical wind and for the blue- and redshifted asymmetric outflows. The asymmetric outflows of SO2, SO, CS and CO get their own records, as does HCO+ (reanalysed archival data). NH3, OH and CO2 are only cited, so they get no records. The 13C/29Si/30Si isotopologues are mentioned only as a group without being named, so they get no separate records.\",\"observations\":[{\"targets\":[\"NML Cyg\"],\"facility\":\"ARO SMT 10m, ALMA Band 6 SBS SIS receiver, filter bank 1 MHz\",\"spectral_coverage\":\"214.5-285.5 GHz\",\"sensitivity\":\"1σ rms  3 mK\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"A sensitive (1σ rms  3 mK) 1 mm spectral survey (214.5-285.5 GHz) of the oxygen-rich circumstellar envelope of the red hypergiant NML Cygni (NML Cyg) has been conducted using the Sub-millimeter Telescope (SMT) of the Arizona Radio Observatory (ARO).\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2→1\"],\"region\":\"spherical wind (router ~330 R*)\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.5e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE escape probability model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"CO has the highest with f ∼3.5×10 -4\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5).\"}},{\"target\":\"NML Cyg\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2→1\"],\"region\":\"blue- and redshifted asymmetric outflows\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"5.0e-5 - 9.0e-5\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE three-component fit\",\"components\":\"blue and red outflows, Table 2\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 5.5 × 10 5  | 5.0 × 10 -5 |\"},\"evidence_max\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 7.5 × 10 5  | 9.0 × 10 -5 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"For SO, SO2, CS, and CO, a three-component fit was carried out, with central (spherical, as described), blueshifted and redshifted features (Adande et al. 2013).\"}},{\"target\":\"NML Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5→4\",\"J=6→5\"],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"8e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"SiO and SiS are also prevalent, with f∼8×10 -7 and 3.5×10 -7\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5).\"}},{\"target\":\"NML Cyg\",\"species\":\"SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.5e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"SiO and SiS are also prevalent, with f∼8×10 -7 and 3.5×10 -7\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO\"}},{\"target\":\"NML Cyg\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.5e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"f (SO)∼3.5×10 -7\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO\"}},{\"target\":\"NML Cyg\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"blue- and redshifted asymmetric outflows\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.5e-8 - 3.0e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE three-component fit\",\"components\":\"blue and red outflows, Table 2\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 3.5 × 10 6  | 1.5 × 10 -8 |\"},\"evidence_max\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 4.0 × 10 6  | 3.0 × 10 -8 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"The asymmetric outflows are best traced in SO2 and SO, as for VY CMa.\"}},{\"target\":\"NML Cyg\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"15(1,15)→14(0,14)\",\"6(2,4)→5(1,5)\",\"11(3,9)→11(2,10)\"],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6.5e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"f (SO2)∼6.5×10 -7\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO\"}},{\"target\":\"NML Cyg\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"15(1,15)→14(0,14)\",\"6(2,4)→5(1,5)\",\"11(3,9)→11(2,10)\"],\"region\":\"blue- and redshifted asymmetric outflows\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.2e-8 - 5.5e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE three-component fit\",\"components\":\"blue and red outflows, Table 2\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 3.5 × 10 6  | 1.2 × 10 -8 |\"},\"evidence_max\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 4.0 × 10 6  | 5.5 × 10 -8 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Nevertheless, both line profiles exhibit a blueshifted spike-like component near -20kms -1 and a broader redshifted feature at ∼15kms -1 , as well as more symmetric emission at the LSR velocity of the star.\"}},{\"target\":\"NML Cyg\",\"species\":\"CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.0e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| CS         | 1             | 3.0 × 10     |           -8 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"|        5 | CS         | 1             | 3.0 × 10     |           -8 | 170               | 1.4              |\"}},{\"target\":\"NML Cyg\",\"species\":\"CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"blue- and redshifted asymmetric outflows\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.0e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE three-component fit\",\"components\":\"same value in blue and red outflows, Table 2\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 4.0 × 10 6  | 1.0 × 10 -9 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"For SO, SO2, CS, and CO, a three-component fit was carried out, with central (spherical, as described), blueshifted and redshifted features (Adande et al. 2013).\"}},{\"target\":\"NML Cyg\",\"species\":\"CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.0e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"CN and HCN carry nonnegligible amounts of carbon: f∼2.0× 10 -7 and 3.6×10 -7 , respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"including the carbon-bearing species CO, HCN, HCO + , CN, and HNC\"}},{\"target\":\"NML Cyg\",\"species\":\"NS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"NS is a minor carrier with f ∼10 -9\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"New identifications include NaCl, AlO, and NS.\"}},{\"target\":\"NML Cyg\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4.5e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"f (H2S)∼4.5×10 -6\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO\"}},{\"target\":\"NML Cyg\",\"species\":\"NaCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"inner envelope (router ~45 R*)\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4.5e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| NaCl       | 12 a          | 4.5 × 10     |           -9 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"New identifications include NaCl, AlO, and NS.\"}},{\"target\":\"NML Cyg\",\"species\":\"PN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.0e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| PN b       | 2             | 3.0 × 10     |           -9 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"While the PN transition appears Gaussian in shape, the two stronger SO2 lines\"}},{\"target\":\"NML Cyg\",\"species\":\"PO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"PO is the highest abundance (∼10 -8 )\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"|       11 | PO b       | 4             | 1.0 × 10     |           -8 | 280               | 2.3              |\"}},{\"target\":\"NML Cyg\",\"species\":\"AlO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"inner envelope (router ~25 R*)\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model (rough estimate, ~)\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| AlO        | 1             | ∼6 × 10      |           -9 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"New identifications include NaCl, AlO, and NS.\"}},{\"target\":\"NML Cyg\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3→2\"],\"region\":\"spherical wind (router ~320 R*)\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.6e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"CN and HCN carry nonnegligible amounts of carbon: f∼2.0× 10 -7 and 3.6×10 -7 , respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5).\"}},{\"target\":\"NML Cyg\",\"species\":\"HNC\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spherical wind\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.0e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE model\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| HNC        | 1             | 2.0 × 10     |           -8 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"including the carbon-bearing species CO, HCN, HCO + , CN, and HNC\"}},{\"target\":\"NML Cyg\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"blue- and redshifted asymmetric outflows only\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.5e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE two-component fit (reanalysis of Pulliam et al. 2011 data)\",\"components\":\"same value in blue and red outflows, Table 2\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 1.5 × 10 5  | 2.5 × 10 -8 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"HCO + is blended with SO2 in this survey, but other uncontaminated transitions appear to be present only in the asymmetric flows (Pulliam et al. 2011).\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"|       17 | H2O        | 1             | L            |              | L                 | L                |\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"red hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"current_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":40,\"origin\":\"adopted\",\"cited\":\"Nagayama et al. 2008; Schuster et al. 2009\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"1e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0001,\"origin\":\"adopted\",\"cited\":\"Schuster et al. 2009\",\"note\":\"average mass-loss rate assumed in the modelling\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1.6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.6,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012a\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"radius\",\"value\":\"2.4e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Nagayama et al. 2008\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"teff\",\"value\":\"2500\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012a\",\"note\":\"T* assumed for the dust temperature estimate\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"16±3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":16,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"average over most molecules; NaCl and AlO 9-10 km/s\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"-5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"VLSR used for the observations\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"-1-3±2\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":-2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"central velocity of the spherical component\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2021ApJ...920L..38S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports a new ARO SMT 1 mm spectral line survey of the circumstellar envelope of the red hypergiant NML Cyg, with 17 molecules detected and modelled.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Over 100 spectral lines were detected, arising from 17 different molecules, including the carbon-bearing species CO, HCN, HCO + , CN, and HNC; sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper presents an ARO SMT 1 mm (214.5–285.5 GHz) spectral survey of NML Cyg and uses ESCAPADE non-LTE models to derive abundances for the spherical wind and for the blue- and redshifted asymmetric outflows. The asymmetric outflows of SO2, SO, CS and CO get their own records, as does HCO+ (reanalysed archival data). NH3, OH and CO2 are only cited, so they get no records. The 13C/29Si/30Si isotopologues are mentioned only as a group without being named, so they get no separate records.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 10m, ALMA Band 6 SBS SIS receiver, filter bank 1 MHz",
+    "spectral_coverage": "214.5-285.5 GHz",
+    "sensitivity": "1σ rms  3 mK",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "A sensitive (1σ rms  3 mK) 1 mm spectral survey (214.5-285.5 GHz) of the oxygen-rich circumstellar envelope of the red hypergiant NML Cygni (NML Cyg) has been conducted using the Sub-millimeter Telescope (SMT) of the Arizona Radio Observatory (ARO)."
+    },
+    "audit": {
+     "verdict": "fuzzy",
+     "page": 1,
+     "similarity": 1.0
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2→1"
+    ],
+    "region": "spherical wind (router ~330 R*)",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE escape probability model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "CO has the highest with f ∼3.5×10 -4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3.5e-4",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2→1"
+    ],
+    "region": "blue- and redshifted asymmetric outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "5.0e-5 - 9.0e-5",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 5.5 × 10 5  | 5.0 × 10 -5 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 7.5 × 10 5  | 9.0 × 10 -5 |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5.5e5 - 7.5e5",
+      "error": "",
+      "limit": "range",
+      "unit": "peak H2 density n(H2)peak (cm-3 assumed; unit not printed)",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 5.5 × 10 5  | 5.0 × 10 -5 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 7.5 × 10 5  | 9.0 × 10 -5 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "For SO, SO2, CS, and CO, a three-component fit was carried out, with central (spherical, as described), blueshifted and redshifted features (Adande et al. 2013)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "5.0e-5 - 9.0e-5",
+       "tokens": [
+        "5.0",
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 5
+       }
+      },
+      {
+       "value": "5.5e5 - 7.5e5",
+       "tokens": [
+        "5.5",
+        "7.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 5
+       }
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5→4",
+     "J=6→5"
+    ],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "8e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "SiO and SiS are also prevalent, with f∼8×10 -7 and 3.5×10 -7"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "8e-7",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "SiO and SiS are also prevalent, with f∼8×10 -7 and 3.5×10 -7"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "3.5e-7",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "f (SO)∼3.5×10 -7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "3.5e-7",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "blue- and redshifted asymmetric outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.5e-8 - 3.0e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 3.5 × 10 6  | 1.5 × 10 -8 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 4.0 × 10 6  | 3.0 × 10 -8 |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3.5e6 - 4.0e6",
+      "error": "",
+      "limit": "range",
+      "unit": "peak H2 density n(H2)peak (cm-3 assumed; unit not printed)",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 3.5 × 10 6  | 1.5 × 10 -8 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 4.0 × 10 6  | 3.0 × 10 -8 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "The asymmetric outflows are best traced in SO2 and SO, as for VY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1.5e-8 - 3.0e-8",
+       "tokens": [
+        "1.5",
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 5
+       }
+      },
+      {
+       "value": "3.5e6 - 4.0e6",
+       "tokens": [
+        "3.5",
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 5
+       }
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "15(1,15)→14(0,14)",
+     "6(2,4)→5(1,5)",
+     "11(3,9)→11(2,10)"
+    ],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.5e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "f (SO2)∼6.5×10 -7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "6.5e-7",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "15(1,15)→14(0,14)",
+     "6(2,4)→5(1,5)",
+     "11(3,9)→11(2,10)"
+    ],
+    "region": "blue- and redshifted asymmetric outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.2e-8 - 5.5e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 3.5 × 10 6  | 1.2 × 10 -8 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 4.0 × 10 6  | 5.5 × 10 -8 |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3.5e6 - 4.0e6",
+      "error": "",
+      "limit": "range",
+      "unit": "peak H2 density n(H2)peak (cm-3 assumed; unit not printed)",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 3.5 × 10 6  | 1.2 × 10 -8 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 4.0 × 10 6  | 5.5 × 10 -8 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Nevertheless, both line profiles exhibit a blueshifted spike-like component near -20kms -1 and a broader redshifted feature at ∼15kms -1 , as well as more symmetric emission at the LSR velocity of the star."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.2e-8 - 5.5e-8",
+       "tokens": [
+        "1.2",
+        "5.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 5
+       }
+      },
+      {
+       "value": "3.5e6 - 4.0e6",
+       "tokens": [
+        "3.5",
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 5
+       }
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| CS         | 1             | 3.0 × 10     |           -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "|        5 | CS         | 1             | 3.0 × 10     |           -8 | 170               | 1.4              |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.0e-8",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "blue- and redshifted asymmetric outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.0e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE three-component fit",
+      "components": "same value in blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 4.0 × 10 6  | 1.0 × 10 -9 |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3.5e6 - 4.0e6",
+      "error": "",
+      "limit": "range",
+      "unit": "peak H2 density n(H2)peak (cm-3 assumed; unit not printed)",
+      "method": "ESCAPADE three-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 3.5 × 10 6  | 1.0 × 10 -9 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 4.0 × 10 6  | 1.0 × 10 -9 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "For SO, SO2, CS, and CO, a three-component fit was carried out, with central (spherical, as described), blueshifted and redshifted features (Adande et al. 2013)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "1.0e-9",
+       "tokens": [
+        "10-9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": false
+      },
+      {
+       "value": "3.5e6 - 4.0e6",
+       "tokens": [
+        "3.5",
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 5
+       }
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "CN and HCN carry nonnegligible amounts of carbon: f∼2.0× 10 -7 and 3.6×10 -7 , respectively."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "including the carbon-bearing species CO, HCN, HCO + , CN, and HNC"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "2.0e-7",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "NS is a minor carrier with f ∼10 -9"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "New identifications include NaCl, AlO, and NS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1e-9",
+       "tokens": [
+        "10-9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": false
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "f (H2S)∼4.5×10 -6"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "4.5e-6",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "inner envelope (router ~45 R*)",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4.5e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| NaCl       | 12 a          | 4.5 × 10     |           -9 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "New identifications include NaCl, AlO, and NS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "4.5e-9",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| PN b       | 2             | 3.0 × 10     |           -9 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "While the PN transition appears Gaussian in shape, the two stronger SO2 lines"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3.0e-9",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "PO is the highest abundance (∼10 -8 )"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "|       11 | PO b       | 4             | 1.0 × 10     |           -8 | 280               | 2.3              |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "1e-8",
+       "tokens": [
+        "10-8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": false
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "inner envelope (router ~25 R*)",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model (rough estimate, ~)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| AlO        | 1             | ∼6 × 10      |           -9 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "New identifications include NaCl, AlO, and NS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "6e-9",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3→2"
+    ],
+    "region": "spherical wind (router ~320 R*)",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.6e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "CN and HCN carry nonnegligible amounts of carbon: f∼2.0× 10 -7 and 3.6×10 -7 , respectively."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3.6e-7",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spherical wind",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE model",
+      "evidence": {
+       "page": 4,
+       "location": "Table 1",
+       "quote": "| HNC        | 1             | 2.0 × 10     |           -8 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "including the carbon-bearing species CO, HCN, HCO + , CN, and HNC"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "2.0e-8",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "blue- and redshifted asymmetric outflows only",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.5e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "ESCAPADE two-component fit (reanalysis of Pulliam et al. 2011 data)",
+      "components": "same value in blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 1.5 × 10 5  | 2.5 × 10 -8 |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.0e5 - 1.5e5",
+      "error": "",
+      "limit": "range",
+      "unit": "peak H2 density n(H2)peak (cm-3 assumed; unit not printed)",
+      "method": "ESCAPADE two-component fit",
+      "components": "blue and red outflows, Table 2",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 1.0 × 10 5  | 2.5 × 10 -8 |"
+      },
+      "evidence_max": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| 1.5 × 10 5  | 2.5 × 10 -8 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas kinetic temperature profile (Zubko et al. 2004), value at r=1e16 cm, ESCAPADE model input",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "Here 270 K is the gas kinetic temperature at r=10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "HCO + is blended with SO2 in this survey, but other uncontaminated transitions appear to be present only in the asymmetric flows (Pulliam et al. 2011)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "2.5e-8",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0e5 - 1.5e5",
+       "tokens": [
+        "105",
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 5
+       }
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "|       17 | H2O        | 1             | L            |              | L                 | L                |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Nagayama et al. 2008; Schuster et al. 2009",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009",
+    "note": "average mass-loss rate assumed in the modelling",
+    "audit": {
+     "tokens": [
+      "10-4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012a",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.4e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Nagayama et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012a",
+    "note": "T* assumed for the dust temperature estimate",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "16±3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average over most molecules; NaCl and AlO 9-10 km/s",
+    "audit": {
+     "tokens": [
+      "16",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "VLSR used for the observations",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-1-3±2",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "central velocity of the spherical component",
+    "audit": {
+     "tokens": [
+      "1",
+      "3",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "3",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum radius of the spherical outflow in CO (~330 R*)",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "5",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "extent of the red outflow (~650 R*); blue outflow ~4 arcsec (~500 R*)",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -22,
+    "origin": "adopted",
+    "cited": "",
+    "note": "heliocentric velocity corresponding to the adopted VLSR = -5 km/s",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "age",
+    "value": "1200-1300",
+    "unit": "yr",
+    "limit": "upper",
+    "numeric": 1250,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "upper limit to the timescale of the asymmetric outflows, not a stellar age",
+    "audit": {
+     "tokens": [
+      "1200",
+      "1300"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2021,
+ "audit_summary": {
+  "exact": 21
+ }
+}
