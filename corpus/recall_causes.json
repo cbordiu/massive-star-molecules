@@ -1,0 +1,32 @@
+{
+ "2017ApJ...842...79M": {
+  "missed_in": 3,
+  "fixed_in": 4,
+  "cause": "query gap: the abstract writes 12CO and 13CO, which ADS indexes as words that the term \"CO\" does not match"
+ },
+ "2018A&A...612A..48W": {
+  "missed_in": 2,
+  "cause": "the abstract names no stellar class, only \"evolved stars\" and the star names; left to phase 2, a name query"
+ },
+ "2018MNRAS.474.4988S": {
+  "missed_in": 2,
+  "cause": "the abstract names no stellar class, only η Car (\"the massive star Eta Carinae\"); left to phase 2, a name query"
+ },
+ "2019MNRAS.490.1570B": {
+  "missed_in": 2,
+  "cause": "the abstract names no stellar class, only η Car; left to phase 2, a name query"
+ },
+ "2020MNRAS.499.5269G": {
+  "missed_in": 2,
+  "fixed_in": 3,
+  "cause": "query gap: the abstract's \"evolved massive binary star\" does not match the exact phrase \"evolved massive star\""
+ },
+ "2022ApJ...935...76Z": {
+  "missed_in": 2,
+  "cause": "the abstract names no stellar class, only η Car; left to phase 2, a name query"
+ },
+ "2022MNRAS.517...47A": {
+  "missed_in": 2,
+  "cause": "the abstract names no stellar class, only η Car; left to phase 2, a name query (the telluric negative control)"
+ }
+}

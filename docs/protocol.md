@@ -1,10 +1,36 @@
 # Literature search and screening protocol
 
-Version 5, 2026-10-01. Any change to this document is dated and versioned
+Version 7, 2026-10-02. Any change to this document is dated and versioned
 here; each year's records name the protocol and query version they were made
 under.
 
 Changes:
+- **v7 (2026-10-02):** query version 4. The molecule terms of Q1 and Q2
+  add `12CO` and `13CO`. Reason: the recall check of 2017 missed
+  2017ApJ...842...79M (η Car, Homunculus), whose abstract names its class
+  ("luminous blue variable") but writes its molecules as <SUP>12</SUP>CO and
+  <SUP>13</SUP>CO; ADS indexes these as `12co` and `13co`, which the term
+  "CO" does not match. Over 2017–2025 (ADS, 2026-10-02) the terms add 3 Q1
+  hits: that paper, 2025AJ....169..230H (VY CMa) and one off topic. Q2 gets
+  the same terms, since it has not run yet. As for v6, every year searched is
+  searched again, earlier decisions stand, and only new hits are screened; the
+  2017 paper no longer tests Q1.
+- **v6 (2026-10-02):** query version 3. Q1 adds the class phrase
+  "evolved massive binary". Reason: the recall check of 2020 missed
+  2020MNRAS.499.5269G (η Car, Herschel lines), whose abstract calls the star
+  "the evolved massive binary star", which the exact phrase "evolved massive
+  star" does not match. Looser forms were tested in ADS (2026-10-02, 2017–2025)
+  and rejected: `"evolved massive"` added 49 hits, 48 of them off topic, because
+  ADS stems it to match "evolution of massive" (galaxies, white dwarfs, black
+  holes); proximity operators are refused inside the Q1 field query. The
+  added phrase brings 3 hits over 2017–2025: that paper and two on massive
+  binaries. Every year already searched is searched again under v3; hits
+  screened under v2 keep their decisions and verdicts, and only the new hits
+  are screened and, if they pass, added to the human check. The 2019 miss,
+  2019MNRAS.490.1570B (η Car, ALMA), names no stellar class at all and is
+  left to phase 2 (a name query); Q1 takes no star names (v2). Because the
+  change was made to catch a known paper, that paper no longer tests Q1: the
+  2020 summary keeps the miss under v2 and its cause.
 - **v5 (2026-10-01):** maser-only papers are in scope. Maser lines count as
   molecular observations; they are recorded for the inventory (species,
   transitions, facility, searches) with `emission: maser` and no quantities,
@@ -119,7 +145,7 @@ year's `query.md`. The record of identification is the **result list**
 (bibcodes, titles, abstracts, hit counts), not the query string: ADS's index
 changes, so re-running the same string later can return different hits.
 
-**Query version 2** (Q1 and Q2 strings unchanged from version 1; what changed is when Q2 runs)
+**Query version 4** (v7, 2026-10-02: Q1 and Q2 add the molecule terms 12CO and 13CO; v6: Q1 adds "evolved massive binary". Version 2 had the Q1 and Q2 strings of version 1 and changed when Q2 runs)
 
 Both queries are restricted to ADS's astronomy collection and journal articles.
 Without that filter, "LBV" (laminar burning velocity), "RSG" and "ammonia" pull
@@ -132,10 +158,11 @@ collection:astronomy doctype:article property:refereed year:Y
 abs:("luminous blue variable" OR LBV OR "yellow hypergiant" OR hypergiant
      OR "yellow supergiant" OR "post-red supergiant" OR "red supergiant" OR RSG
      OR "B[e] supergiant" OR "B[e] star" OR "sgB[e]" OR "Wolf-Rayet" OR "WR star"
-     OR "WR nebula" OR "ring nebula" OR "evolved massive star" OR "massive evolved star")
+     OR "WR nebula" OR "ring nebula" OR "evolved massive star" OR "massive evolved star"
+     OR "evolved massive binary")
 abs:(molecul* OR "CO" OR "carbon monoxide" OR SiO OR HCN OR HNC OR "HCO+" OR "N2H+"
      OR NH3 OR ammonia OR H2O OR water OR "SO" OR SO2 OR "CN" OR "H2" OR TiO OR AlO
-     OR chemistry OR bandhead OR "band head")
+     OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO)
 ```
 
 Q2, per object (phase 2), for every star studied by an included paper. Its names
@@ -145,7 +172,7 @@ query:
 ```
 collection:astronomy doctype:article property:refereed year:Y
 (title:(<names>) OR abs:(<names>))
-abs:(molecul* OR "CO" OR SiO OR HCN OR NH3 OR ammonia OR "H2" OR H2O OR chemistry
+abs:(molecul* OR "CO" OR 12CO OR 13CO OR SiO OR HCN OR NH3 OR ammonia OR "H2" OR H2O OR chemistry
      OR "SO2" OR "SO" OR submillimeter OR millimeter OR ALMA OR IRAM OR APEX OR SMA
      OR "Plateau de Bure" OR NOEMA OR Herschel OR JWST OR Spitzer)
 ```

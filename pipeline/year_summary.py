@@ -25,6 +25,9 @@ ROOT = Path(__file__).resolve().parent.parent
 EXTRACTIONS = ROOT / "extractions"
 KNOWN = ROOT / "archive" / "prototype-2026-09-30" / "corpus" / "bibcodes.txt"
 CORPUS = ROOT / "corpus" / "bibcodes.txt"
+# Causes of recall-check misses, recorded by hand (docs/protocol.md, "Recall check"); a miss fixed by a later
+# query version stays listed, since a query changed to catch a paper no longer tests it.
+RECALL_CAUSES = ROOT / "corpus" / "recall_causes.json"
 SITE_DATA = ROOT / "site" / "data" / "atlas.js"
 
 
@@ -176,9 +179,7 @@ def main() -> None:
     if no_ft:
         L += ["## No full text", "", *[f"- {b}: {hits[b]['title'][:80]}" for b in no_ft], ""]
     L += ["## Recall check (Q1 alone)", "",
-          (f"{len(known) - len(missed)} of the {len(known)} prototype-corpus papers from {args.year} are among the Q1 hits"
-           + (f"; missed: {', '.join(missed)} (cause to record: query gap, or left to phase 2)." if missed else ".")
-           if known else f"No prototype-corpus papers from {args.year} to test against."), "",
+          recall_line(args.year, known, missed, res["query_version"]), "",
           "## Cost", "",
           "Screening: " + "; ".join(f"{s} ({model_of[s]}) {s_use[s][0]:,} tokens, {money(s_use[s][1])}" for s in ids)
           + f". Extraction: {x_tok:,} tokens, ${x_usd:.2f}. "
@@ -190,6 +191,21 @@ def main() -> None:
             log("summary", line)
     if drawn:
         log("summary", f"wrote corpus/years/{args.year}/human_check.md: fill its Verdict column")
+
+
+def recall_line(year: int, known: list[str], missed: list[str], version) -> str:
+    if not known:
+        return f"No prototype-corpus papers from {year} to test against."
+    causes = json.loads(RECALL_CAUSES.read_text()) if RECALL_CAUSES.exists() else {}
+    line = f"{len(known) - len(missed)} of the {len(known)} prototype-corpus papers from {year} are among the Q1 hits"
+    line += "; missed: " + "; ".join(f"{b} ({causes[b]['cause'] if b in causes else 'cause to record: query gap, or left to phase 2'})"
+                                     for b in missed) + "." if missed else "."
+    fixed = [b for b in known if b not in missed and b in causes]
+    for b in fixed:
+        c = causes[b]
+        line += (f" {b} is found since query version {c['fixed_in']}, made to catch it, so it no longer tests Q1;"
+                 f" missed under version {c['missed_in']}: {c['cause']}.")
+    return line
 
 
 if __name__ == "__main__":
