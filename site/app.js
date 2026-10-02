@@ -506,6 +506,86 @@
     return `<p class="small muted" style="margin:8px 0 0">Class ${why}.${simbad}</p>`;
   }
 
+  // ---------- sky map ----------
+  // J2000 equatorial to Galactic (degrees), with the IAU north Galactic pole and l of the north celestial pole.
+  const D2R = Math.PI / 180;
+  function toGalactic(ra, dec) {
+    const [ap, dp, lncp] = [192.85948 * D2R, 27.12825 * D2R, 122.93192 * D2R];
+    const a = ra * D2R, d = dec * D2R;
+    const sb = Math.sin(dp) * Math.sin(d) + Math.cos(dp) * Math.cos(d) * Math.cos(a - ap);
+    const b = Math.asin(sb);
+    const y = Math.cos(d) * Math.sin(a - ap), x = Math.cos(dp) * Math.sin(d) - Math.sin(dp) * Math.cos(d) * Math.cos(a - ap);
+    const l = (lncp - Math.atan2(y, x)) / D2R;
+    return { l: ((l % 360) + 360) % 360, b: b / D2R };
+  }
+  // Aitoff projection, l = 0 at the centre and increasing to the left (as on the sky)
+  function aitoff(l, b) {
+    const lam = -((((l + 180) % 360) + 360) % 360 - 180) * D2R, phi = b * D2R;
+    const al = Math.acos(Math.cos(phi) * Math.cos(lam / 2));
+    const k = al < 1e-9 ? 1 : al / Math.sin(al);
+    return [2 * Math.cos(phi) * Math.sin(lam / 2) * k, Math.sin(phi) * k];  // x in [-π, π], y in [-π/2, π/2]
+  }
+  // All-sky map of stars with coordinates. Colour as the star icons, area by species detected.
+  function skyMapSVG(list) {
+    const W = 720, H = 372, cx = W / 2 - 12, cy = 176, sx = (W / 2 - 40) / Math.PI, sy = sx;
+    const P = (l, b) => { const [x, y] = aitoff(l, b); return [cx + x * sx, cy - y * sy]; };
+    const line = (pts) => pts.map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(1)},${y.toFixed(1)}`).join("");
+    const range = (a, z, st) => Array.from({ length: Math.round((z - a) / st) + 1 }, (_, i) => a + i * st);
+    let g = "";
+    g += `<path class="sky-bg" d="${line(range(-90, 90, 3).map((b) => P(180.0001, b)).concat(range(90, -90, -3).map((b) => P(179.9999, b))))}Z"/>`;
+    for (const b of [-60, -30, 30, 60]) g += `<path class="gridline" d="${line(range(0.0001, 359.9999, 360 / 120).map((l) => P(l, b)))}"/>`;
+    for (const l of [60, 120, 240, 300]) g += `<path class="gridline" d="${line(range(-90, 90, 3).map((b) => P(l, b)))}"/>`;
+    g += `<path class="sky-plane" d="${line(range(0.0001, 359.9999, 3).map((l) => P(l, 0)))}"/>`;
+    // celestial equator, split where it crosses the map edge at l = 180
+    const wrap = (l) => ((l + 180) % 360 + 360) % 360 - 180;
+    const eq = range(0, 360, 1).map((ra) => { const d = toGalactic(ra, 0); return { lw: wrap(d.l), p: P(d.l, d.b) }; });
+    let seg = [], eqPath = "";
+    eq.forEach(({ lw, p }, i) => {
+      if (i && Math.abs(lw - eq[i - 1].lw) > 180) { eqPath += line(seg); seg = []; }
+      seg.push(p);
+    });
+    eqPath += line(seg);
+    g += `<path class="sky-eq" d="${eqPath}"/>`;
+    const eqLab = P(toGalactic(97, 0).l, toGalactic(97, 0).b);
+    g += `<text class="sky-note" x="${(eqLab[0] + 6).toFixed(1)}" y="${(eqLab[1] - 4).toFixed(1)}">Dec 0°</text>`;
+    // longitudes labelled above the plane, away from the stars crowding it; latitudes at the right edge
+    for (const l of [0, 60, 120, 240, 300]) { const [x, y] = P(l, 18); g += `<text class="axis-label" x="${(x + 3).toFixed(1)}" y="${y.toFixed(1)}">l ${l}°</text>`; }
+    for (const b of [-60, -30, 0, 30, 60]) { const [x, y] = P(180.001, b); g += `<text class="axis-label" x="${(x + 5).toFixed(1)}" y="${(y + 4).toFixed(1)}">${b > 0 ? "+" : b < 0 ? "−" : ""}${Math.abs(b)}°</text>`; }
+    for (const [name, l, b] of [["LMC", 280.47, -32.89], ["SMC", 302.81, -44.33]]) {
+      const [x, y] = P(l, b); g += `<text class="sky-note" x="${(x + 10).toFixed(1)}" y="${(y + 16).toFixed(1)}">${name}</text>`;
+    }
+    const pts = list.map((r) => ({ r, ...toGalactic(r.ra, r.dec) })).sort((a, b) => b.r.n - a.r.n);  // big under small
+    const rad = (n) => 3.2 + 2.1 * Math.sqrt(n);
+    const labelled = new Set(pts.filter((q) => q.r.n > 0).slice(0, 8).map((q) => q.r.s.id));
+    const placed = [];
+    let dots = "", labels = "";
+    for (const q of pts) {
+      const [x, y] = P(q.l, q.b), { s, n } = q.r, c = starColor(s);
+      const tip = `<b>${esc(s.name)}</b><br>${esc(s.type)}<br>${plural(n, "species")} detected<br><span class="muted">l ${q.l.toFixed(1)}°, b ${q.b >= 0 ? "+" : "−"}${Math.abs(q.b).toFixed(1)}°</span>`;
+      dots += `<a href="#/star/${s.id}" data-tip="${esc(tip)}" aria-label="${esc(s.name)}"><circle class="sky-star" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad(n).toFixed(1)}" style="fill:${c}"/><circle class="hit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${Math.max(rad(n), 9).toFixed(1)}"/></a>`;
+      if (labelled.has(s.id)) {
+        // try right, left, above, below; if all collide, step down and draw a leader line to the dot
+        const w = 7 * s.name.length, R = rad(n) + 4;
+        const box = (lx, ly, anchor) => { const x0 = anchor === "start" ? lx : anchor === "end" ? lx - w : lx - w / 2; return [x0, ly - 10, x0 + w, ly + 3]; };
+        const free = (b) => !placed.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+        const cands = [[x + R, y + 4, "start"], [x - R, y + 4, "end"], [x, y - R - 2, "middle"], [x, y + R + 11, "middle"]];
+        let pick = cands.find(([lx, ly, an]) => free(box(lx, ly, an)));
+        let lead = false;
+        if (!pick) {
+          let ly = y + R + 11;
+          while (!free(box(x + R, ly, "start"))) ly += 13;
+          pick = [x + R, ly, "start"]; lead = true;
+        }
+        const [lx, ly, an] = pick;
+        placed.push(box(lx, ly, an));
+        if (lead) labels += `<line class="sky-lead" x1="${x.toFixed(1)}" y1="${(y + rad(n)).toFixed(1)}" x2="${(lx - 2).toFixed(1)}" y2="${(ly - 4).toFixed(1)}"/>`;
+        labels += `<text class="sky-label" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${an}">${esc(s.name)}</text>`;
+      }
+    }
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="All-sky map of the stars in Galactic coordinates">${g}${dots}${labels}
+      <text class="axis-title" x="${cx}" y="${H - 4}" text-anchor="middle">Galactic coordinates, Aitoff projection: l = 0° at the centre, increasing to the left</text></svg>`;
+  }
+
   function viewStars() {
     // one value per parameter, as on the cards: the first numeric value the papers give (not combined across papers)
     const firstParam = (s, k) => (s.params || []).find((p) => p.param === k && typeof p.numeric === "number");
@@ -625,6 +705,10 @@
         <span class="filters-end"><span id="f-count" class="small"></span> <button id="f-clear" class="link-button small">Clear</button></span>
       </div>
       <p class="small muted" style="margin:6px 0 18px">Mass: a star matches if any paper reports a value in the range (an upper or lower limit, or a range, counts if it overlaps); the matching values are shown with their papers. Values are not combined across papers.</p>
+      <section style="margin-top:0">
+        <div class="card pad sky-card"><div class="chart sky" id="stars-map"></div>
+          <p class="small muted" id="stars-map-note" style="margin:6px 0 0"></p></div>
+      </section>
       <div id="stars-curated"></div>
       <div id="stars-queued-wrap"></div>`;
     let layout = "cards";
@@ -649,6 +733,13 @@
       document.getElementById("stars-curated").innerHTML = body(curated);
       document.getElementById("stars-queued-wrap").innerHTML = queued.length ? `<h2 style="margin-top:34px">Curation queue</h2>${body(queued)}` : "";
       document.getElementById("f-count").textContent = `${shown.length} of ${rows.length} stars`;
+      const located = shown.filter((r) => r.ra != null && r.dec != null);
+      const map = document.getElementById("stars-map");
+      map.innerHTML = skyMapSVG(located);
+      wireTooltips(map);
+      const missing = shown.length - located.length;
+      document.getElementById("stars-map-note").innerHTML = `${plural(located.length, "star")} with coordinates, following the filters above. Colour as the star icons (from T<sub>eff</sub>); dot area grows with the species detected; the eight richest are named.`
+        + (missing ? ` ${missing} ${missing === 1 ? "star has" : "stars have"} no coordinates yet (not resolved in SIMBAD): ${shown.filter((r) => r.ra == null || r.dec == null).map((r) => esc(r.s.name)).join(", ")}.` : "");
       app.querySelectorAll(".star-list button.sort").forEach((b) => b.addEventListener("click", () => {
         const col = COLS.find((c) => c.k === b.dataset.sort);
         sort.dir = sort.k === col.k ? -sort.dir : col.desc ? -1 : 1;
