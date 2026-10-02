@@ -1,0 +1,605 @@
+{
+ "bibcode": "2019ApJ...874L..26H",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c1ff96dbd82ec92ff87422bbe0db48f30d8697b6516a6e44ad54f45aad8c23ac",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 31774,
+    "sha256": "6773bbed6f33a5fca7ff2cda9ed2c955477838f593f178a3cdbe694b08d33857"
+   }
+  },
+  "source_sha256": "6773bbed6f33a5fca7ff2cda9ed2c955477838f593f178a3cdbe694b08d33857",
+  "started": "2026-10-02T10:45:44+00:00",
+  "finished": "2026-10-02T10:46:30+00:00",
+  "conversation_id": "5ebb5beb-de41-4521-8973-e99b9363a209",
+  "usage": {
+   "input_tokens": 21963,
+   "output_tokens": 2450,
+   "thinking_tokens": 461,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 17174,
+   "total_tokens": 24413,
+   "cost_usd": 0.18735739999999998
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T10:46:09+00:00",
+    "seconds": 24.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "5ebb5beb-de41-4521-8973-e99b9363a209",
+    "usage": {
+     "input_tokens": 21963,
+     "output_tokens": 2450,
+     "thinking_tokens": 461,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 17174,
+     "total_tokens": 24413,
+     "cost_usd": 0.18735739999999998
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "445cf659c30331aafbd3d11db40a9b1797061d6a19e6464b610c1ffe40a61e74",
+   "notes": "Added the missing TiO 'A-X 2' transition from Table 2 and three cited clump masses (SW Clump and Clump C) as shell_mass stellar parameters.",
+   "added": [
+    "transition VY CMa TiO A-X 2",
+    "parameter VY CMa shell_mass=5e-3",
+    "parameter VY CMa shell_mass=2.5e-3",
+    "parameter VY CMa shell_mass=0.1"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T10:46:30+00:00",
+     "seconds": 21.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "241dcfd4-bdbb-49f0-bd75-030348be9d89",
+     "usage": {
+      "input_tokens": 36178,
+      "output_tokens": 2321,
+      "thinking_tokens": 550,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 32869,
+      "total_tokens": 38499,
+      "cost_usd": 0.3100414
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2019ApJ...874L..26H",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New HST/STIS spectra show TiO and VO molecular emission in circumstellar knots a few hundred AU from the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4",
+    "quote": "These spectra are definitive evidence for the presence of VO in circumstellar ejecta 100s of AU from the central star."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents HST/STIS G750M spectra of the innermost knots of VY CMa. It identifies TiO (A-X and E-X) and VO (B-X) electronic emission bands in the clumps west of the star, and fits a temperature to each by spectral simulation. TiO2 is only cited from De Beck et al. 2015, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "HST/STIS CCD G750M (tilt 7795 Å)",
+    "spectral_coverage": "G750M tilt 7795 Å",
+    "sensitivity": "",
+    "beam": "0.1\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "We used the STIS/CCD with the G750M grating at tilts 7795˚A and 8561˚A to measure the K I emission lines at 7665˚A and 7699˚A and the Ca II absorption triplet (8498,8542,8662˚A)."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "HST/STIS CCD G750M (tilt 8561 Å)",
+    "spectral_coverage": "G750M tilt 8561 Å",
+    "sensitivity": "",
+    "beam": "0.1\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "We used the STIS/CCD with the G750M grating at tilts 7795˚A and 8561˚A to measure the K I emission lines at 7665˚A and 7699˚A and the Ca II absorption triplet (8498,8542,8662˚A)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "VO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "B-X (0,0)",
+     "B-X (1,1)",
+     "B-X (0,1)"
+    ],
+    "region": "small clumps/knots ~0.3\" west of the star (W1 knots A, B, W2 knot), 100s of AU from the star",
+    "facility": "HST/STIS G750M",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "450",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "pGopher simulation of B-X (0,0) spectrum",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "The simulation reproduces the observed spectrum quite well, assuming a temperature of ∼ 450 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4",
+     "quote": "We identify VO bandheads of the B4Π-X4Σ electronic transition."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X R3 (0,1)",
+     "A-X R2 (0,1)",
+     "A-X R1 (0,1)",
+     "A-X R1 (1,2)",
+     "A-X R2 (2,3)",
+     "A-X R1 (2,3)",
+     "E-X (0,0)"
+    ],
+    "region": "small clumps/knots west of the star (W1 knots A, B, W2 knot)",
+    "facility": "HST/STIS G750M",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "simulation of A-X (0,1) fine-structure features",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "The simulation assumes a temperature of ∼ 350 K."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "250",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "simulation of E-X (0,0) band",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4",
+       "quote": "The TiO E-X spectrum was best reproduced assuming T ∼ 250 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4",
+     "quote": "For TiO, the A3Φ-X3∆ electronic band is prominent with numerous sharp R-branch (∆ J = +1) bandheads with less intense P and Q features arising from the (0,1), (1,2) and (2,3) vibrational sequence."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.477,
+    "origin": "adopted",
+    "cited": "",
+    "note": "used in excitation estimate"
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "",
+    "note": "used in excitation estimate"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2019ApJ...874L..26H\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New HST/STIS spectra show TiO and VO molecular emission in circumstellar knots a few hundred AU from the red hypergiant VY CMa.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4\",\"quote\":\"These spectra are definitive evidence for the presence of VO in circumstellar ejecta 100s of AU from the central star.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents HST/STIS G750M spectra of the innermost knots of VY CMa. It identifies TiO (A-X and E-X) and VO (B-X) electronic emission bands in the clumps west of the star, and fits a temperature to each by spectral simulation. TiO2 is only cited from De Beck et al. 2015, so it was not extracted.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"HST/STIS CCD G750M (tilt 7795 Å)\",\"spectral_coverage\":\"G750M tilt 7795 Å\",\"sensitivity\":\"\",\"beam\":\"0.1\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"We used the STIS/CCD with the G750M grating at tilts 7795˚A and 8561˚A to measure the K I emission lines at 7665˚A and 7699˚A and the Ca II absorption triplet (8498,8542,8662˚A).\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"HST/STIS CCD G750M (tilt 8561 Å)\",\"spectral_coverage\":\"G750M tilt 8561 Å\",\"sensitivity\":\"\",\"beam\":\"0.1\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"We used the STIS/CCD with the G750M grating at tilts 7795˚A and 8561˚A to measure the K I emission lines at 7665˚A and 7699˚A and the Ca II absorption triplet (8498,8542,8662˚A).\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"VO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"B-X (0,0)\",\"B-X (1,1)\",\"B-X (0,1)\"],\"region\":\"small clumps/knots ~0.3\\\" west of the star (W1 knots A, B, W2 knot), 100s of AU from the star\",\"facility\":\"HST/STIS G750M\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"450\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"pGopher simulation of B-X (0,0) spectrum\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4\",\"quote\":\"The simulation reproduces the observed spectrum quite well, assuming a temperature of ∼ 450 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4\",\"quote\":\"We identify VO bandheads of the B4Π-X4Σ electronic transition.\"}},{\"target\":\"VY CMa\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"A-X R3 (0,1)\",\"A-X R2 (0,1)\",\"A-X R1 (0,1)\",\"A-X R1 (1,2)\",\"A-X R2 (2,3)\",\"A-X R1 (2,3)\",\"E-X (0,0)\"],\"region\":\"small clumps/knots west of the star (W1 knots A, B, W2 knot)\",\"facility\":\"HST/STIS G750M\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"350\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"simulation of A-X (0,1) fine-structure features\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4\",\"quote\":\"The simulation assumes a temperature of ∼ 350 K.\"}},{\"kind\":\"excitation_temperature\",\"value\":\"250\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"simulation of E-X (0,0) band\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"The TiO E-X spectrum was best reproduced assuming T ∼ 250 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4\",\"quote\":\"For TiO, the A3Φ-X3∆ electronic band is prominent with numerous sharp R-branch (∆ J = +1) bandheads with less intense P and Q features arising from the (0,1), (1,2) and (2,3) vibrational sequence.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.477,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"used in excitation estimate\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":3500,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"used in excitation estimate\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2019ApJ...874L..26H",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New HST/STIS spectra show TiO and VO molecular emission in circumstellar knots a few hundred AU from the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4",
+    "quote": "These spectra are definitive evidence for the presence of VO in circumstellar ejecta 100s of AU from the central star."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents HST/STIS G750M spectra of the innermost knots of VY CMa. It identifies TiO (A-X and E-X) and VO (B-X) electronic emission bands in the clumps west of the star, and fits a temperature to each by spectral simulation. TiO2 is only cited from De Beck et al. 2015, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "HST/STIS CCD G750M (tilt 7795 Å)",
+    "spectral_coverage": "G750M tilt 7795 Å",
+    "sensitivity": "",
+    "beam": "0.1\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "We used the STIS/CCD with the G750M grating at tilts 7795˚A and 8561˚A to measure the K I emission lines at 7665˚A and 7699˚A and the Ca II absorption triplet (8498,8542,8662˚A)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "HST/STIS CCD G750M (tilt 8561 Å)",
+    "spectral_coverage": "G750M tilt 8561 Å",
+    "sensitivity": "",
+    "beam": "0.1\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "We used the STIS/CCD with the G750M grating at tilts 7795˚A and 8561˚A to measure the K I emission lines at 7665˚A and 7699˚A and the Ca II absorption triplet (8498,8542,8662˚A)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "VO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "B-X (0,0)",
+     "B-X (1,1)",
+     "B-X (0,1)"
+    ],
+    "region": "small clumps/knots ~0.3\" west of the star (W1 knots A, B, W2 knot), 100s of AU from the star",
+    "facility": "HST/STIS G750M",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "450",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "pGopher simulation of B-X (0,0) spectrum",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "The simulation reproduces the observed spectrum quite well, assuming a temperature of ∼ 450 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4",
+     "quote": "We identify VO bandheads of the B4Π-X4Σ electronic transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "450",
+       "tokens": [
+        "450"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X R3 (0,1)",
+     "A-X R2 (0,1)",
+     "A-X R1 (0,1)",
+     "A-X R1 (1,2)",
+     "A-X R2 (2,3)",
+     "A-X R1 (2,3)",
+     "E-X (0,0)",
+     "A-X 2"
+    ],
+    "region": "small clumps/knots west of the star (W1 knots A, B, W2 knot)",
+    "facility": "HST/STIS G750M",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "simulation of A-X (0,1) fine-structure features",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "The simulation assumes a temperature of ∼ 350 K."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "250",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "simulation of E-X (0,0) band",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4",
+       "quote": "The TiO E-X spectrum was best reproduced assuming T ∼ 250 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4",
+     "quote": "For TiO, the A3Φ-X3∆ electronic band is prominent with numerous sharp R-branch (∆ J = +1) bandheads with less intense P and Q features arising from the (0,1), (1,2) and (2,3) vibrational sequence."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "350",
+       "tokens": [
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "250",
+       "tokens": [
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.477,
+    "origin": "adopted",
+    "cited": "",
+    "note": "used in excitation estimate",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "",
+    "note": "used in excitation estimate",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "5e-3",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 0.005,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2013; Gordon et al 2019",
+    "note": "minimum mass (dust + gas) of the SW Clump",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "2.5e-3",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 0.0025,
+    "origin": "adopted",
+    "cited": "O'Gorman et al. 2015",
+    "note": "total mass of ALMA Clump C",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.1",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.1,
+    "origin": "adopted",
+    "cited": "Vlemmings et al. 2017",
+    "note": "total mass of Clump C implied by dust mass > 1.2e-3 M_sun",
+    "audit": {
+     "tokens": [
+      "0.1"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2019,
+ "audit_summary": {
+  "exact": 2
+ }
+}

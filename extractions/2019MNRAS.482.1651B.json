@@ -1,0 +1,1317 @@
+{
+ "bibcode": "2019MNRAS.482.1651B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d3c5aaf996f88ca0b0fce456803f085c90bc7e4c9cb16b1008d568859b797478",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 70742,
+    "sha256": "7c47d03a496c506efc5e689487c9e81d23392dd2a69366fa72bea04814e374e2"
+   }
+  },
+  "source_sha256": "7c47d03a496c506efc5e689487c9e81d23392dd2a69366fa72bea04814e374e2",
+  "started": "2026-10-02T10:47:18+00:00",
+  "finished": "2026-10-02T10:48:35+00:00",
+  "conversation_id": "70f59838-1f7c-493d-b9ae-b92f527c6f70",
+  "usage": {
+   "input_tokens": 36221,
+   "output_tokens": 6803,
+   "thinking_tokens": 2149,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 31432,
+   "total_tokens": 43024,
+   "cost_usd": 0.38848140000000003
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T10:48:14+00:00",
+    "seconds": 55.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "70f59838-1f7c-493d-b9ae-b92f527c6f70",
+    "usage": {
+     "input_tokens": 36221,
+     "output_tokens": 6803,
+     "thinking_tokens": 2149,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 31432,
+     "total_tokens": 43024,
+     "cost_usd": 0.38848140000000003
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "a6b1729317459899425b5e95d1770d3e29ae17b7ae0e7965d64c1e23cfdafff2",
+   "notes": "Added to the CO record the LIME best-fit T0 (70 K) and H2 density (800 cm-3) and the RADEX N(CO)/N(13CO) ratio of 5-7, plus the alternative 10 kpc distance and the torus mass and age the paper gives for that distance.",
+   "added": [
+    "quantity MGE 042.0787+00.5084 CO kinetic_temperature=70",
+    "quantity MGE 042.0787+00.5084 CO other=800",
+    "parameter MGE 042.0787+00.5084 distance=10",
+    "parameter MGE 042.0787+00.5084 shell_mass=9.6",
+    "parameter MGE 042.0787+00.5084 age=2.4e5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T10:48:35+00:00",
+     "seconds": 21.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "acdb2206-ca44-4397-9d71-b3253eb27518",
+     "usage": {
+      "input_tokens": 67999,
+      "output_tokens": 2057,
+      "thinking_tokens": 538,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 64690,
+      "total_tokens": 70056,
+      "cost_usd": 0.5593294
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2019MNRAS.482.1651B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new IRAM 30-m CO and 13CO maps of a circumstellar molecular torus around the candidate LBV MGE 042.0787+00.5084.",
+   "evidence": {
+    "page": 12,
+    "location": "Sect. 5",
+    "quote": "We report the first detection of CO gas associated with the candidate LBV MGE 042.0787+00.5084 forming a circumstellar structure that encloses the infrared nebula."
+   }
+  },
+  "targets": [
+   "MGE 042.0787+00.5084"
+  ],
+  "paper_notes": "The paper reports IRAM 30-m EMIR maps of CO and 13CO J=1-0 and J=2-1 around the candidate LBV. The lines trace a slowly expanding circumstellar torus, which the authors analyse with LTE, RADEX and LIME modelling. C18O was detected only in an unrelated southeastern cloud, so it is recorded as not detected in the structure; C17O was not detected anywhere.",
+  "observations": [
+   {
+    "targets": [
+     "MGE 042.0787+00.5084"
+    ],
+    "facility": "IRAM 30-m EMIR E090 (3 mm), FTS",
+    "spectral_coverage": "CO J=1-0 (115.27 GHz), 13CO J=1-0 (110.20 GHz); also covering C18O and C17O",
+    "sensitivity": "rms 25 mK (CO 1-0), 10 mK (13CO 1-0), Tmb, at ~0.5 km/s",
+    "beam": "HPBW 21.3\"–22.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| CO J = 1 ! 0   |       115.27 |            0.51 |         21.3 |         25 |"
+    }
+   },
+   {
+    "targets": [
+     "MGE 042.0787+00.5084"
+    ],
+    "facility": "IRAM 30-m EMIR E230 (1.3 mm), FTS",
+    "spectral_coverage": "CO J=2-1 (230.54 GHz), 13CO J=2-1 (220.40 GHz)",
+    "sensitivity": "rms 30 mK (CO 2-1), 20 mK (13CO 2-1), Tmb, at ~0.26 km/s",
+    "beam": "HPBW 10.7\"–11.2\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| CO J = 2 ! 1   |       230.54 |            0.26 |         10.7 |         30 |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "MGE 042.0787+00.5084",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "expanding circumstellar torus (main ring) and northwestern clump, (+13.4,+17.4) km/s",
+    "facility": "IRAM 30-m EMIR",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.1e15",
+      "error": "0.6",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE (same value for clump and torus)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Clump |            11.2 | 1.0 (0.2)              |          11.6 | 6.1 (0.6)            |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.2e15 - 8.3e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX/LVG",
+      "components": "clump and torus, Tk = 10-70 K, Table 3",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| 30               | 1.0 (0.2)                    | 1.2 (0.2)                      | 0.04          | 0.12          | 6.2 (1.8)                    | 0.19          | 0.56          |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| 10               | 7.2 (1.4)                    | 1.2 (0.1)                      | 0.05          | 0.11          | 8.3 (1.2)                    | 0.35          | 0.7           |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "9 - 12",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE, 2-1/1-0 line ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2.1",
+       "quote": "The derived excitation temperatures -between 9 and 12 K- and column densities - all in the range of 10 15 cm�2 - are summarized in Table 2."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "10 - 100",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX/LVG (10-70 K torus, 10-100 K clump)",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 5",
+       "quote": "only kinetic temperatures in the range 10-70 K for the torus and 10-100 K for the clump are consistent with the observed line intensities and ratios."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5 - 7",
+      "error": "",
+      "limit": "range",
+      "unit": "12CO/13CO",
+      "method": "line intensity ratio",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 5",
+       "quote": "The measured [12CO/13CO] ratio was rather low, in the range from 5 to 7 in most of the structure."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted canonical value",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.3.2",
+       "quote": "adopting a canonical relative abundance of X(CO) = 10�4 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.6",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "from N(CO), X(CO)=1e-4, d=2.5 kpc, Tk=50 K",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 5",
+       "quote": "we derived a mass of molecular gas of 0.6 M�"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 5",
+     "quote": "We found significant emission of CO and 13CO J = 1 ! 0 and J = 2 ! 1 in the velocity range (+13.4, +17.4) kms�1 , tracing a structure with a clear circumstellar distribution."
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "expanding circumstellar torus (main ring) and northwestern clump",
+    "facility": "IRAM 30-m EMIR",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e15",
+      "error": "0.2",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, optically thin (same value for clump and torus)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Clump |            11.2 | 1.0 (0.2)              |          11.6 | 6.1 (0.6)            |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.0e15 - 1.3e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX/LVG",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2.2",
+       "quote": "We find 13CO column densities in the range 1.0-1.3�10 15 cm�2 , which only differ by 10-20% from those of the LTE analysis."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "9 - 12",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE, 2-1/1-0 line ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2.1",
+       "quote": "The derived excitation temperatures -between 9 and 12 K- and column densities - all in the range of 10 15 cm�2 - are summarized in Table 2."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "10 - 100",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX/LVG (10-70 K torus, 10-100 K clump)",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 5",
+       "quote": "only kinetic temperatures in the range 10-70 K for the torus and 10-100 K for the clump are consistent with the observed line intensities and ratios."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e3",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (H2 volume density, order of magnitude)",
+      "method": "RADEX/LVG",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "obtaining densities of H2 in the order of 10 3 cm�3 and kinetic temperatures below 100 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 5",
+     "quote": "We found significant emission of CO and 13CO J = 1 ! 0 and J = 2 ! 1 in the velocity range (+13.4, +17.4) kms�1 , tracing a structure with a clear circumstellar distribution."
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "species": "C18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "circumstellar structure (detected only in an unrelated southeastern cloud)",
+    "facility": "IRAM 30-m EMIR E090",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 4.3.2",
+     "quote": "However, the non-detection of C18O in the structure supports the 13CO overproduction hypothesis."
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "species": "C17O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30-m EMIR E090",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "C18O was detected only towards the southeast of the source, and C17O was not detected at any position."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "spectral_type",
+    "value": "candidate LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Flagey et al. 2014",
+    "note": ""
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "distance",
+    "value": "2.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "adopted conservative compromise distance"
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "near kinematic distance"
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "distance",
+    "value": "11.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 11.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "far kinematic distance"
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "distance",
+    "value": "3.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Gaia DR2 Bayesian geometric distance, +2.2/-1.3"
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "systemic_velocity",
+    "value": "15.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 15.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR velocity of the molecular structure"
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "expansion_velocity",
+    "value": "3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fitting LIME model A"
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "expansion_velocity",
+    "value": "1.2-1.4",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 1.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from PV diagrams; coarse lower limit"
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "mass_loss_rate",
+    "value": "0.8-1.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average over dynamical age, d=2.5 kpc"
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "shell_mass",
+    "value": "0.6",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total molecular gas mass, ±0.1, d=2.5 kpc"
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "shell_size",
+    "value": "0.18",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "deprojected torus radius at 2.5 kpc; angular size 35\"x21\""
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "age",
+    "value": "6e4",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 60000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of torus"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2019MNRAS.482.1651B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new IRAM 30-m CO and 13CO maps of a circumstellar molecular torus around the candidate LBV MGE 042.0787+00.5084.\",\"evidence\":{\"page\":12,\"location\":\"Sect. 5\",\"quote\":\"We report the first detection of CO gas associated with the candidate LBV MGE 042.0787+00.5084 forming a circumstellar structure that encloses the infrared nebula.\"}},\"targets\":[\"MGE 042.0787+00.5084\"],\"paper_notes\":\"The paper reports IRAM 30-m EMIR maps of CO and 13CO J=1-0 and J=2-1 around the candidate LBV. The lines trace a slowly expanding circumstellar torus, which the authors analyse with LTE, RADEX and LIME modelling. C18O was detected only in an unrelated southeastern cloud, so it is recorded as not detected in the structure; C17O was not detected anywhere.\",\"observations\":[{\"targets\":[\"MGE 042.0787+00.5084\"],\"facility\":\"IRAM 30-m EMIR E090 (3 mm), FTS\",\"spectral_coverage\":\"CO J=1-0 (115.27 GHz), 13CO J=1-0 (110.20 GHz); also covering C18O and C17O\",\"sensitivity\":\"rms 25 mK (CO 1-0), 10 mK (13CO 1-0), Tmb, at ~0.5 km/s\",\"beam\":\"HPBW 21.3\\\"–22.3\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| CO J = 1 ! 0   |       115.27 |            0.51 |         21.3 |         25 |\"}},{\"targets\":[\"MGE 042.0787+00.5084\"],\"facility\":\"IRAM 30-m EMIR E230 (1.3 mm), FTS\",\"spectral_coverage\":\"CO J=2-1 (230.54 GHz), 13CO J=2-1 (220.40 GHz)\",\"sensitivity\":\"rms 30 mK (CO 2-1), 20 mK (13CO 2-1), Tmb, at ~0.26 km/s\",\"beam\":\"HPBW 10.7\\\"–11.2\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| CO J = 2 ! 1   |       230.54 |            0.26 |         10.7 |         30 |\"}}],\"records\":[{\"target\":\"MGE 042.0787+00.5084\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"expanding circumstellar torus (main ring) and northwestern clump, (+13.4,+17.4) km/s\",\"facility\":\"IRAM 30-m EMIR\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.1e15\",\"error\":\"0.6\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE (same value for clump and torus)\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| Clump |            11.2 | 1.0 (0.2)              |          11.6 | 6.1 (0.6)            |\"}},{\"kind\":\"column_density\",\"value\":\"6.2e15 - 8.3e15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"RADEX/LVG\",\"components\":\"clump and torus, Tk = 10-70 K, Table 3\",\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"| 30               | 1.0 (0.2)                    | 1.2 (0.2)                      | 0.04          | 0.12          | 6.2 (1.8)                    | 0.19          | 0.56          |\"},\"evidence_max\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"| 10               | 7.2 (1.4)                    | 1.2 (0.1)                      | 0.05          | 0.11          | 8.3 (1.2)                    | 0.35          | 0.7           |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"9 - 12\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"LTE, 2-1/1-0 line ratio\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.2.1\",\"quote\":\"The derived excitation temperatures -between 9 and 12 K- and column densities - all in the range of 10 15 cm�2 - are summarized in Table 2.\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"10 - 100\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"RADEX/LVG (10-70 K torus, 10-100 K clump)\",\"evidence\":{\"page\":12,\"location\":\"Sect. 5\",\"quote\":\"only kinetic temperatures in the range 10-70 K for the torus and 10-100 K for the clump are consistent with the observed line intensities and ratios.\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"5 - 7\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"12CO/13CO\",\"method\":\"line intensity ratio\",\"evidence\":{\"page\":12,\"location\":\"Sect. 5\",\"quote\":\"The measured [12CO/13CO] ratio was rather low, in the range from 5 to 7 in most of the structure.\"}},{\"kind\":\"abundance\",\"value\":\"1e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"adopted canonical value\",\"evidence\":{\"page\":10,\"location\":\"Sect. 4.3.2\",\"quote\":\"adopting a canonical relative abundance of X(CO) = 10�4 .\"}},{\"kind\":\"mass\",\"value\":\"0.6\",\"error\":\"0.1\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"from N(CO), X(CO)=1e-4, d=2.5 kpc, Tk=50 K\",\"evidence\":{\"page\":12,\"location\":\"Sect. 5\",\"quote\":\"we derived a mass of molecular gas of 0.6 M�\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":12,\"location\":\"Sect. 5\",\"quote\":\"We found significant emission of CO and 13CO J = 1 ! 0 and J = 2 ! 1 in the velocity range (+13.4, +17.4) kms�1 , tracing a structure with a clear circumstellar distribution.\"}},{\"target\":\"MGE 042.0787+00.5084\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"expanding circumstellar torus (main ring) and northwestern clump\",\"facility\":\"IRAM 30-m EMIR\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.0e15\",\"error\":\"0.2\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, optically thin (same value for clump and torus)\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| Clump |            11.2 | 1.0 (0.2)              |          11.6 | 6.1 (0.6)            |\"}},{\"kind\":\"column_density\",\"value\":\"1.0e15 - 1.3e15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"RADEX/LVG\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.2.2\",\"quote\":\"We find 13CO column densities in the range 1.0-1.3�10 15 cm�2 , which only differ by 10-20% from those of the LTE analysis.\"}},{\"kind\":\"excitation_temperature\",\"value\":\"9 - 12\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"LTE, 2-1/1-0 line ratio\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.2.1\",\"quote\":\"The derived excitation temperatures -between 9 and 12 K- and column densities - all in the range of 10 15 cm�2 - are summarized in Table 2.\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"10 - 100\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"RADEX/LVG (10-70 K torus, 10-100 K clump)\",\"evidence\":{\"page\":12,\"location\":\"Sect. 5\",\"quote\":\"only kinetic temperatures in the range 10-70 K for the torus and 10-100 K for the clump are consistent with the observed line intensities and ratios.\"}},{\"kind\":\"other\",\"value\":\"1e3\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-3 (H2 volume density, order of magnitude)\",\"method\":\"RADEX/LVG\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"obtaining densities of H2 in the order of 10 3 cm�3 and kinetic temperatures below 100 K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":12,\"location\":\"Sect. 5\",\"quote\":\"We found significant emission of CO and 13CO J = 1 ! 0 and J = 2 ! 1 in the velocity range (+13.4, +17.4) kms�1 , tracing a structure with a clear circumstellar distribution.\"}},{\"target\":\"MGE 042.0787+00.5084\",\"species\":\"C18O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"circumstellar structure (detected only in an unrelated southeastern cloud)\",\"facility\":\"IRAM 30-m EMIR E090\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 4.3.2\",\"quote\":\"However, the non-detection of C18O in the structure supports the 13CO overproduction hypothesis.\"}},{\"target\":\"MGE 042.0787+00.5084\",\"species\":\"C17O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRAM 30-m EMIR E090\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"C18O was detected only towards the southeast of the source, and C17O was not detected at any position.\"}}],\"stellar_parameters\":[{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"spectral_type\",\"value\":\"candidate LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Flagey et al. 2014\",\"note\":\"\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"distance\",\"value\":\"2.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"adopted conservative compromise distance\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"distance\",\"value\":\"1.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"near kinematic distance\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"distance\",\"value\":\"11.4\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":11.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"far kinematic distance\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"distance\",\"value\":\"3.8\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Gaia DR2 Bayesian geometric distance, +2.2/-1.3\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"systemic_velocity\",\"value\":\"15.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":15.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR velocity of the molecular structure\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"expansion_velocity\",\"value\":\"3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best-fitting LIME model A\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"expansion_velocity\",\"value\":\"1.2-1.4\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":1.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from PV diagrams; coarse lower limit\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"mass_loss_rate\",\"value\":\"0.8-1.2e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"average over dynamical age, d=2.5 kpc\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"shell_mass\",\"value\":\"0.6\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"total molecular gas mass, ±0.1, d=2.5 kpc\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"shell_size\",\"value\":\"0.18\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"deprojected torus radius at 2.5 kpc; angular size 35\\\"x21\\\"\"},{\"target\":\"MGE 042.0787+00.5084\",\"param\":\"age\",\"value\":\"6e4\",\"unit\":\"yr\",\"limit\":\"none\",\"numeric\":60000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"dynamical age of torus\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2019MNRAS.482.1651B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new IRAM 30-m CO and 13CO maps of a circumstellar molecular torus around the candidate LBV MGE 042.0787+00.5084.",
+   "evidence": {
+    "page": 12,
+    "location": "Sect. 5",
+    "quote": "We report the first detection of CO gas associated with the candidate LBV MGE 042.0787+00.5084 forming a circumstellar structure that encloses the infrared nebula."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 12
+   }
+  },
+  "targets": [
+   "MGE 042.0787+00.5084"
+  ],
+  "paper_notes": "The paper reports IRAM 30-m EMIR maps of CO and 13CO J=1-0 and J=2-1 around the candidate LBV. The lines trace a slowly expanding circumstellar torus, which the authors analyse with LTE, RADEX and LIME modelling. C18O was detected only in an unrelated southeastern cloud, so it is recorded as not detected in the structure; C17O was not detected anywhere.",
+  "observations": [
+   {
+    "targets": [
+     "MGE 042.0787+00.5084"
+    ],
+    "facility": "IRAM 30-m EMIR E090 (3 mm), FTS",
+    "spectral_coverage": "CO J=1-0 (115.27 GHz), 13CO J=1-0 (110.20 GHz); also covering C18O and C17O",
+    "sensitivity": "rms 25 mK (CO 1-0), 10 mK (13CO 1-0), Tmb, at ~0.5 km/s",
+    "beam": "HPBW 21.3\"–22.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| CO J = 1 ! 0   |       115.27 |            0.51 |         21.3 |         25 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "MGE 042.0787+00.5084"
+    ],
+    "facility": "IRAM 30-m EMIR E230 (1.3 mm), FTS",
+    "spectral_coverage": "CO J=2-1 (230.54 GHz), 13CO J=2-1 (220.40 GHz)",
+    "sensitivity": "rms 30 mK (CO 2-1), 20 mK (13CO 2-1), Tmb, at ~0.26 km/s",
+    "beam": "HPBW 10.7\"–11.2\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| CO J = 2 ! 1   |       230.54 |            0.26 |         10.7 |         30 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "MGE 042.0787+00.5084",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "expanding circumstellar torus (main ring) and northwestern clump, (+13.4,+17.4) km/s",
+    "facility": "IRAM 30-m EMIR",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.1e15",
+      "error": "0.6",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE (same value for clump and torus)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Clump |            11.2 | 1.0 (0.2)              |          11.6 | 6.1 (0.6)            |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.2e15 - 8.3e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX/LVG",
+      "components": "clump and torus, Tk = 10-70 K, Table 3",
+      "evidence": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| 30               | 1.0 (0.2)                    | 1.2 (0.2)                      | 0.04          | 0.12          | 6.2 (1.8)                    | 0.19          | 0.56          |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 3",
+       "quote": "| 10               | 7.2 (1.4)                    | 1.2 (0.1)                      | 0.05          | 0.11          | 8.3 (1.2)                    | 0.35          | 0.7           |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "9 - 12",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE, 2-1/1-0 line ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2.1",
+       "quote": "The derived excitation temperatures -between 9 and 12 K- and column densities - all in the range of 10 15 cm�2 - are summarized in Table 2."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "10 - 100",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX/LVG (10-70 K torus, 10-100 K clump)",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 5",
+       "quote": "only kinetic temperatures in the range 10-70 K for the torus and 10-100 K for the clump are consistent with the observed line intensities and ratios."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5 - 7",
+      "error": "",
+      "limit": "range",
+      "unit": "12CO/13CO",
+      "method": "line intensity ratio",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 5",
+       "quote": "The measured [12CO/13CO] ratio was rather low, in the range from 5 to 7 in most of the structure."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted canonical value",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.3.2",
+       "quote": "adopting a canonical relative abundance of X(CO) = 10�4 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.6",
+      "error": "0.1",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "from N(CO), X(CO)=1e-4, d=2.5 kpc, Tk=50 K",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 5",
+       "quote": "we derived a mass of molecular gas of 0.6 M�"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LIME non-LTE torus model, best-fit reference temperature T0 at r0 (CO J=2-1)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.3.4",
+       "quote": "The three models show a preference towards warm, low density solutions, as they reach the best fit for �0 = 0:8�10 3 cm�3 and T0 = 70 K."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "800",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (reference H2 density at r0)",
+      "method": "LIME non-LTE torus model best fit, Table 5",
+      "evidence": {
+       "page": 12,
+       "location": "Table 5",
+       "quote": "| �0 [cm�3 ]     |                    800 |                    800 |                    800 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 5",
+     "quote": "We found significant emission of CO and 13CO J = 1 ! 0 and J = 2 ! 1 in the velocity range (+13.4, +17.4) kms�1 , tracing a structure with a clear circumstellar distribution."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": [
+      {
+       "value": "6.1e15",
+       "tokens": [
+        "6.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.2e15 - 8.3e15",
+       "tokens": [
+        "6.2",
+        "8.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 9
+       }
+      },
+      {
+       "value": "9 - 12",
+       "tokens": [
+        "9",
+        "12"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10 - 100",
+       "tokens": [
+        "10",
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5 - 7",
+       "tokens": [
+        "5",
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": false
+      },
+      {
+       "value": "0.6",
+       "tokens": [
+        "0.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "800",
+       "tokens": [
+        "800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "expanding circumstellar torus (main ring) and northwestern clump",
+    "facility": "IRAM 30-m EMIR",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e15",
+      "error": "0.2",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, optically thin (same value for clump and torus)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Clump |            11.2 | 1.0 (0.2)              |          11.6 | 6.1 (0.6)            |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.0e15 - 1.3e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX/LVG",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2.2",
+       "quote": "We find 13CO column densities in the range 1.0-1.3�10 15 cm�2 , which only differ by 10-20% from those of the LTE analysis."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "9 - 12",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE, 2-1/1-0 line ratio",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2.1",
+       "quote": "The derived excitation temperatures -between 9 and 12 K- and column densities - all in the range of 10 15 cm�2 - are summarized in Table 2."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "10 - 100",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "RADEX/LVG (10-70 K torus, 10-100 K clump)",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 5",
+       "quote": "only kinetic temperatures in the range 10-70 K for the torus and 10-100 K for the clump are consistent with the observed line intensities and ratios."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e3",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (H2 volume density, order of magnitude)",
+      "method": "RADEX/LVG",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "obtaining densities of H2 in the order of 10 3 cm�3 and kinetic temperatures below 100 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 5",
+     "quote": "We found significant emission of CO and 13CO J = 1 ! 0 and J = 2 ! 1 in the velocity range (+13.4, +17.4) kms�1 , tracing a structure with a clear circumstellar distribution."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": [
+      {
+       "value": "1.0e15",
+       "tokens": [
+        "1015"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": false
+      },
+      {
+       "value": "1.0e15 - 1.3e15",
+       "tokens": [
+        "1015",
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      },
+      {
+       "value": "9 - 12",
+       "tokens": [
+        "9",
+        "12"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10 - 100",
+       "tokens": [
+        "10",
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e3",
+       "tokens": [
+        "103"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "species": "C18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "circumstellar structure (detected only in an unrelated southeastern cloud)",
+    "facility": "IRAM 30-m EMIR E090",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 4.3.2",
+     "quote": "However, the non-detection of C18O in the structure supports the 13CO overproduction hypothesis."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "species": "C17O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30-m EMIR E090",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "C18O was detected only towards the southeast of the source, and C17O was not detected at any position."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "spectral_type",
+    "value": "candidate LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Flagey et al. 2014",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "distance",
+    "value": "2.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "adopted conservative compromise distance",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "near kinematic distance",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "distance",
+    "value": "11.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 11.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "far kinematic distance",
+    "audit": {
+     "tokens": [
+      "11.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "distance",
+    "value": "3.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Gaia DR2 Bayesian geometric distance, +2.2/-1.3",
+    "audit": {
+     "tokens": [
+      "3.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "systemic_velocity",
+    "value": "15.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 15.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR velocity of the molecular structure",
+    "audit": {
+     "tokens": [
+      "15.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "expansion_velocity",
+    "value": "3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fitting LIME model A",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "expansion_velocity",
+    "value": "1.2-1.4",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 1.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from PV diagrams; coarse lower limit",
+    "audit": {
+     "tokens": [
+      "1.2",
+      "1.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "mass_loss_rate",
+    "value": "0.8-1.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average over dynamical age, d=2.5 kpc",
+    "audit": {
+     "tokens": [
+      "0.8",
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "shell_mass",
+    "value": "0.6",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total molecular gas mass, ±0.1, d=2.5 kpc",
+    "audit": {
+     "tokens": [
+      "0.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "shell_size",
+    "value": "0.18",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "deprojected torus radius at 2.5 kpc; angular size 35\"x21\"",
+    "audit": {
+     "tokens": [
+      "0.18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "age",
+    "value": "6e4",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 60000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of torus",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "distance",
+    "value": "10",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "larger possible distance considered (e.g. 10 kpc), deemed less likely",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "shell_mass",
+    "value": "9.6",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 9.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular gas mass of torus if d = 10 kpc, ±1.6",
+    "audit": {
+     "tokens": [
+      "9.6"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "MGE 042.0787+00.5084",
+    "param": "age",
+    "value": "2.4e5",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 240000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age if d = 10 kpc, Vexp = 3 km/s",
+    "audit": {
+     "tokens": [
+      "2.4"
+     ],
+     "in_paper": false
+    }
+   }
+  ]
+ },
+ "year": 2019,
+ "audit_summary": {
+  "exact": 4
+ }
+}

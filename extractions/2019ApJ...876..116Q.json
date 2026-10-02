@@ -1,0 +1,1356 @@
+{
+ "bibcode": "2019ApJ...876..116Q",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2ac60f1a8a320d70b0c17cf74d1688143fb26d08f984e8fab95f4104020f9a3c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 55774,
+    "sha256": "1994682b81bea24e022a82853cec32160804b219b1223ff40f887b9e9e55996c"
+   }
+  },
+  "source_sha256": "1994682b81bea24e022a82853cec32160804b219b1223ff40f887b9e9e55996c",
+  "started": "2026-10-02T10:45:32+00:00",
+  "finished": "2026-10-02T10:47:27+00:00",
+  "conversation_id": "dd731f74-1403-47f7-81f3-cf604a76856b",
+  "usage": {
+   "input_tokens": 69255,
+   "output_tokens": 9626,
+   "thinking_tokens": 1201,
+   "cache_read_tokens": 36561,
+   "cache_write_tokens": 32690,
+   "total_tokens": 78881,
+   "cost_usd": 0.46136819999999995
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T10:46:44+00:00",
+    "seconds": 72.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "dd731f74-1403-47f7-81f3-cf604a76856b",
+    "usage": {
+     "input_tokens": 69255,
+     "output_tokens": 9626,
+     "thinking_tokens": 1201,
+     "cache_read_tokens": 36561,
+     "cache_write_tokens": 32690,
+     "total_tokens": 78881,
+     "cost_usd": 0.46136819999999995
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "7b431991355a9387de30223d86362d28d528349ab97846abc526c422f4024900",
+   "notes": "Added stellar parameters only: luminosities from the vexp relation, the literature distances the paper reviews, Yuasa's systemic velocity, the Table 1 and peak mass-loss rates, model outer radii, SED blackbody radii and episode timescales; no molecular species or quantities were missing.",
+   "added": [
+    "parameter IRC+10401 luminosity=5.1",
+    "parameter AFGL 2233 luminosity=5.3",
+    "parameter IRC+10401 distance=670",
+    "parameter AFGL 2233 distance=910",
+    "parameter IRC+10401 distance=2.49",
+    "parameter AFGL 2233 distance=4.0",
+    "parameter AFGL 2233 systemic_velocity=6",
+    "parameter IRC+10401 mass_loss_rate=1.2e-5",
+    "parameter AFGL 2233 mass_loss_rate=1.5e-3",
+    "parameter AFGL 2233 mass_loss_rate=1.5e-4",
+    "parameter IRC+10401 shell_size=3.2e17",
+    "parameter AFGL 2233 shell_size=5e18",
+    "parameter IRC+10401 radius=1e15",
+    "parameter AFGL 2233 radius=1e15",
+    "parameter IRC+10401 age=3700",
+    "parameter AFGL 2233 age=50e3"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T10:47:27+00:00",
+     "seconds": 42.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b1ed4c70-847e-4e48-9943-ba08734b966c",
+     "usage": {
+      "input_tokens": 119884,
+      "output_tokens": 4913,
+      "thinking_tokens": 745,
+      "cache_read_tokens": 61710,
+      "cache_write_tokens": 58168,
+      "total_tokens": 124797,
+      "cost_usd": 0.57597
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2019ApJ...876..116Q",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new PdBI and IRAM 30 m CO J=1-0 and J=2-1 observations of the circumstellar envelopes of IRC+10401 and AFGL 2233. It argues that both are massive evolved stars, with AFGL 2233 likely a red supergiant.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 2",
+    "quote": "We have obtained interferometric 12 CO J=2-1 and J= 1-0 maps with the Plateau de Bure interferometer of IRC +10401 and AFGL 2233."
+   }
+  },
+  "targets": [
+   "IRC+10401",
+   "AFGL 2233"
+  ],
+  "paper_notes": "The paper maps CO J=1-0 and J=2-1 with PdBI, merged with IRAM 30 m OTF and single-dish data, toward two high-expansion-velocity C-rich evolved stars, and models the emission with LVG (MADEX) to get mass-loss histories and envelope masses. One CO record was extracted per target; the HCN, SiO and line-survey molecules are only cited or left for future papers, so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "AFGL 2233"
+    ],
+    "facility": "PdBI 3 mm (merged with IRAM 30 m OTF)",
+    "spectral_coverage": "CO J=1-0",
+    "sensitivity": "σ=5.9 mJy beam -1",
+    "beam": "3 6×2 4",
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 1 caption",
+     "quote": "The contours correspond to steps of 0.5 K (=7.9σ). The rms of the map is σ=5.9 mJy beam -1 ."
+    }
+   },
+   {
+    "targets": [
+     "AFGL 2233"
+    ],
+    "facility": "PdBI 1 mm (merged with IRAM 30 m OTF)",
+    "spectral_coverage": "CO J=2-1",
+    "sensitivity": "σ=51 mJy beam -1",
+    "beam": "2 2×1 3",
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 2 caption",
+     "quote": "The contours correspond to steps of 2.2 K (=5σ). The rms of the map is σ=51 mJy beam -1 ."
+    }
+   },
+   {
+    "targets": [
+     "IRC+10401"
+    ],
+    "facility": "PdBI 3 mm (merged with IRAM 30 m OTF)",
+    "spectral_coverage": "CO J=1-0",
+    "sensitivity": "σ=31 mJy beam -1",
+    "beam": "3 2×3 1",
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 3 caption",
+     "quote": "The rms of the map is σ=31 mJy beam -1 ."
+    }
+   },
+   {
+    "targets": [
+     "IRC+10401"
+    ],
+    "facility": "PdBI 1 mm (merged with IRAM 30 m OTF)",
+    "spectral_coverage": "CO J=2-1",
+    "sensitivity": "σ=49 mJy beam -1",
+    "beam": "1 8×1 2",
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 4 caption",
+     "quote": "The rms of the map is σ=49 mJy beam -1 ."
+    }
+   },
+   {
+    "targets": [
+     "IRC+10401",
+     "AFGL 2233"
+    ],
+    "facility": "IRAM 30 m single-dish",
+    "spectral_coverage": "CO J=1-0, CO J=2-1",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 6 caption",
+     "quote": "Top left: CO J=1-0 line profile obtained with the IRAM 30 m telescope for IRC+10401. Top right: CO J=2-1 line profile obtained with the IRAM 30 m telescope for IRC+10401."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10401",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope; spherical inner shell, elongated NE-SW outer layers; single shell in the model",
+    "facility": "PdBI + IRAM 30 m",
+    "observations": [
+     2,
+     3,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.5e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, Msun yr-1",
+      "method": "LVG model (MADEX) of CO",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 6",
+       "quote": "The formation of the molecular envelope around IRC +10401 can be seen as a single mass-loss episode that lasted ∼3700 yr, with an average rate of 1.5×10 -5 Me yr -1 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.044",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total ejecta mass, approximate)",
+      "method": "LVG model (MADEX) of CO",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 6",
+       "quote": "The total masses of the ejecta derived for these two objects are ∼0.044 Mefor IRC+10401 and ∼1.7 Mefor AFGL 2233."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "155",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model, T16 = temperature at 1e16 cm in the power-law profile",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "|       1 | 1×10 14  | 3.2×10 17 | 1.2×10 -5      |                28 |       155 |  0.6 |       2.73 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The merged interferometric maps obtained for AFGL 2233 for the CO J=1-0 and J=2-1 transitions are presented in Figures 1 and 2, respectively, while those corresponding to IRC +10401 are shown in Figures 3 and 4."
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "mainly spherical circumstellar envelope; 4 model shells forming two mass-loss episodes (a recent inner ejection and an older extended one)",
+    "facility": "PdBI + IRAM 30 m",
+    "observations": [
+     0,
+     1,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.5e-4 - 1.5e-3",
+      "error": "",
+      "limit": "range",
+      "unit": "peak mass-loss rate, Msun yr-1",
+      "method": "LVG model (MADEX) of CO",
+      "components": "two mass-loss episodes",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 6",
+       "quote": "The mass-loss rate of these episodes has peaks of 1.5×10 -4 Me yr -1 and 1.5×10 -3 Me yr -1 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1.7",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total ejecta mass, approximate)",
+      "method": "LVG model (MADEX) of CO",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 6",
+       "quote": "The total masses of the ejecta derived for these two objects are ∼0.044 Mefor IRC+10401 and ∼1.7 Mefor AFGL 2233."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "100 - 550",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LVG model temperature power law",
+      "components": "first shell ∼400-100 K, second ejection ∼550-150 K",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 6",
+       "quote": "the kinetic temperatures reached in the first shell fall in the range ∼400-100K, while the second mass ejection presents temperatures in the range ∼550-150K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The merged interferometric maps obtained for AFGL 2233 for the CO J=1-0 and J=2-1 transitions are presented in Figures 1 and 2, respectively, while those corresponding to IRC +10401 are shown in Figures 3 and 4."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC+10401",
+    "param": "luminosity",
+    "value": "4.1",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED integration at 1.1 kpc"
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "luminosity",
+    "value": "5.4",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED integration at 4.16 kpc"
+   },
+   {
+    "target": "IRC+10401",
+    "param": "distance",
+    "value": "1.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.1,
+    "origin": "adopted",
+    "cited": "Gaia Collaboration et al. 2018",
+    "note": "Gaia DR2, ±0.3 kpc"
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "distance",
+    "value": "4.16",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.16,
+    "origin": "adopted",
+    "cited": "Yuasa et al. 1999",
+    "note": ""
+   },
+   {
+    "target": "IRC+10401",
+    "param": "systemic_velocity",
+    "value": "16.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "systemic_velocity",
+    "value": "2.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC+10401",
+    "param": "expansion_velocity",
+    "value": "28",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 28,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "expansion_velocity",
+    "value": "32",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 32,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC+10401",
+    "param": "mass_loss_rate",
+    "value": "1.5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average"
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "mass_loss_rate",
+    "value": "6e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.006,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "as stated in Conclusions; Sect. 6 gives peaks of 1.5e-4 and 1.5e-3"
+   },
+   {
+    "target": "IRC+10401",
+    "param": "shell_mass",
+    "value": "0.044",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.044,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total ejecta mass"
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "shell_mass",
+    "value": "1.7",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 1.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total ejecta mass"
+   },
+   {
+    "target": "IRC+10401",
+    "param": "initial_mass",
+    "value": "5-9",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "initial_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "probable classification"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2019ApJ...876..116Q\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new PdBI and IRAM 30 m CO J=1-0 and J=2-1 observations of the circumstellar envelopes of IRC+10401 and AFGL 2233. It argues that both are massive evolved stars, with AFGL 2233 likely a red supergiant.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We have obtained interferometric 12 CO J=2-1 and J= 1-0 maps with the Plateau de Bure interferometer of IRC +10401 and AFGL 2233.\"}},\"targets\":[\"IRC+10401\",\"AFGL 2233\"],\"paper_notes\":\"The paper maps CO J=1-0 and J=2-1 with PdBI, merged with IRAM 30 m OTF and single-dish data, toward two high-expansion-velocity C-rich evolved stars, and models the emission with LVG (MADEX) to get mass-loss histories and envelope masses. One CO record was extracted per target; the HCN, SiO and line-survey molecules are only cited or left for future papers, so they were not extracted.\",\"observations\":[{\"targets\":[\"AFGL 2233\"],\"facility\":\"PdBI 3 mm (merged with IRAM 30 m OTF)\",\"spectral_coverage\":\"CO J=1-0\",\"sensitivity\":\"σ=5.9 mJy beam -1\",\"beam\":\"3 6×2 4\",\"evidence\":{\"page\":3,\"location\":\"Fig. 1 caption\",\"quote\":\"The contours correspond to steps of 0.5 K (=7.9σ). The rms of the map is σ=5.9 mJy beam -1 .\"}},{\"targets\":[\"AFGL 2233\"],\"facility\":\"PdBI 1 mm (merged with IRAM 30 m OTF)\",\"spectral_coverage\":\"CO J=2-1\",\"sensitivity\":\"σ=51 mJy beam -1\",\"beam\":\"2 2×1 3\",\"evidence\":{\"page\":3,\"location\":\"Fig. 2 caption\",\"quote\":\"The contours correspond to steps of 2.2 K (=5σ). The rms of the map is σ=51 mJy beam -1 .\"}},{\"targets\":[\"IRC+10401\"],\"facility\":\"PdBI 3 mm (merged with IRAM 30 m OTF)\",\"spectral_coverage\":\"CO J=1-0\",\"sensitivity\":\"σ=31 mJy beam -1\",\"beam\":\"3 2×3 1\",\"evidence\":{\"page\":3,\"location\":\"Fig. 3 caption\",\"quote\":\"The rms of the map is σ=31 mJy beam -1 .\"}},{\"targets\":[\"IRC+10401\"],\"facility\":\"PdBI 1 mm (merged with IRAM 30 m OTF)\",\"spectral_coverage\":\"CO J=2-1\",\"sensitivity\":\"σ=49 mJy beam -1\",\"beam\":\"1 8×1 2\",\"evidence\":{\"page\":4,\"location\":\"Fig. 4 caption\",\"quote\":\"The rms of the map is σ=49 mJy beam -1 .\"}},{\"targets\":[\"IRC+10401\",\"AFGL 2233\"],\"facility\":\"IRAM 30 m single-dish\",\"spectral_coverage\":\"CO J=1-0, CO J=2-1\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":7,\"location\":\"Fig. 6 caption\",\"quote\":\"Top left: CO J=1-0 line profile obtained with the IRAM 30 m telescope for IRC+10401. Top right: CO J=2-1 line profile obtained with the IRAM 30 m telescope for IRC+10401.\"}}],\"records\":[{\"target\":\"IRC+10401\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"circumstellar envelope; spherical inner shell, elongated NE-SW outer layers; single shell in the model\",\"facility\":\"PdBI + IRAM 30 m\",\"observations\":[2,3,4],\"quantities\":[{\"kind\":\"other\",\"value\":\"1.5e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"mass-loss rate, Msun yr-1\",\"method\":\"LVG model (MADEX) of CO\",\"evidence\":{\"page\":6,\"location\":\"Sect. 6\",\"quote\":\"The formation of the molecular envelope around IRC +10401 can be seen as a single mass-loss episode that lasted ∼3700 yr, with an average rate of 1.5×10 -5 Me yr -1 .\"}},{\"kind\":\"mass\",\"value\":\"0.044\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"Msun (total ejecta mass, approximate)\",\"method\":\"LVG model (MADEX) of CO\",\"evidence\":{\"page\":7,\"location\":\"Sect. 6\",\"quote\":\"The total masses of the ejecta derived for these two objects are ∼0.044 Mefor IRC+10401 and ∼1.7 Mefor AFGL 2233.\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"155\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LVG model, T16 = temperature at 1e16 cm in the power-law profile\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"|       1 | 1×10 14  | 3.2×10 17 | 1.2×10 -5      |                28 |       155 |  0.6 |       2.73 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"The merged interferometric maps obtained for AFGL 2233 for the CO J=1-0 and J=2-1 transitions are presented in Figures 1 and 2, respectively, while those corresponding to IRC +10401 are shown in Figures 3 and 4.\"}},{\"target\":\"AFGL 2233\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"mainly spherical circumstellar envelope; 4 model shells forming two mass-loss episodes (a recent inner ejection and an older extended one)\",\"facility\":\"PdBI + IRAM 30 m\",\"observations\":[0,1,4],\"quantities\":[{\"kind\":\"other\",\"value\":\"1.5e-4 - 1.5e-3\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"peak mass-loss rate, Msun yr-1\",\"method\":\"LVG model (MADEX) of CO\",\"components\":\"two mass-loss episodes\",\"evidence\":{\"page\":6,\"location\":\"Sect. 6\",\"quote\":\"The mass-loss rate of these episodes has peaks of 1.5×10 -4 Me yr -1 and 1.5×10 -3 Me yr -1 .\"}},{\"kind\":\"mass\",\"value\":\"1.7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"Msun (total ejecta mass, approximate)\",\"method\":\"LVG model (MADEX) of CO\",\"evidence\":{\"page\":7,\"location\":\"Sect. 6\",\"quote\":\"The total masses of the ejecta derived for these two objects are ∼0.044 Mefor IRC+10401 and ∼1.7 Mefor AFGL 2233.\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"100 - 550\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"LVG model temperature power law\",\"components\":\"first shell ∼400-100 K, second ejection ∼550-150 K\",\"evidence\":{\"page\":6,\"location\":\"Sect. 6\",\"quote\":\"the kinetic temperatures reached in the first shell fall in the range ∼400-100K, while the second mass ejection presents temperatures in the range ∼550-150K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"The merged interferometric maps obtained for AFGL 2233 for the CO J=1-0 and J=2-1 transitions are presented in Figures 1 and 2, respectively, while those corresponding to IRC +10401 are shown in Figures 3 and 4.\"}}],\"stellar_parameters\":[{\"target\":\"IRC+10401\",\"param\":\"luminosity\",\"value\":\"4.1\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SED integration at 1.1 kpc\"},{\"target\":\"AFGL 2233\",\"param\":\"luminosity\",\"value\":\"5.4\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SED integration at 4.16 kpc\"},{\"target\":\"IRC+10401\",\"param\":\"distance\",\"value\":\"1.1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.1,\"origin\":\"adopted\",\"cited\":\"Gaia Collaboration et al. 2018\",\"note\":\"Gaia DR2, ±0.3 kpc\"},{\"target\":\"AFGL 2233\",\"param\":\"distance\",\"value\":\"4.16\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":4.16,\"origin\":\"adopted\",\"cited\":\"Yuasa et al. 1999\",\"note\":\"\"},{\"target\":\"IRC+10401\",\"param\":\"systemic_velocity\",\"value\":\"16.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":16.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL 2233\",\"param\":\"systemic_velocity\",\"value\":\"2.8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":2.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC+10401\",\"param\":\"expansion_velocity\",\"value\":\"28\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":28,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL 2233\",\"param\":\"expansion_velocity\",\"value\":\"32\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":32,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC+10401\",\"param\":\"mass_loss_rate\",\"value\":\"1.5e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000015,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"average\"},{\"target\":\"AFGL 2233\",\"param\":\"mass_loss_rate\",\"value\":\"6e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.006,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"as stated in Conclusions; Sect. 6 gives peaks of 1.5e-4 and 1.5e-3\"},{\"target\":\"IRC+10401\",\"param\":\"shell_mass\",\"value\":\"0.044\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":0.044,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"total ejecta mass\"},{\"target\":\"AFGL 2233\",\"param\":\"shell_mass\",\"value\":\"1.7\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":1.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"total ejecta mass\"},{\"target\":\"IRC+10401\",\"param\":\"initial_mass\",\"value\":\"5-9\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL 2233\",\"param\":\"initial_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":20,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL 2233\",\"param\":\"spectral_type\",\"value\":\"RSG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"probable classification\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2019ApJ...876..116Q",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new PdBI and IRAM 30 m CO J=1-0 and J=2-1 observations of the circumstellar envelopes of IRC+10401 and AFGL 2233. It argues that both are massive evolved stars, with AFGL 2233 likely a red supergiant.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 2",
+    "quote": "We have obtained interferometric 12 CO J=2-1 and J= 1-0 maps with the Plateau de Bure interferometer of IRC +10401 and AFGL 2233."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "IRC+10401",
+   "AFGL 2233"
+  ],
+  "paper_notes": "The paper maps CO J=1-0 and J=2-1 with PdBI, merged with IRAM 30 m OTF and single-dish data, toward two high-expansion-velocity C-rich evolved stars, and models the emission with LVG (MADEX) to get mass-loss histories and envelope masses. One CO record was extracted per target; the HCN, SiO and line-survey molecules are only cited or left for future papers, so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "AFGL 2233"
+    ],
+    "facility": "PdBI 3 mm (merged with IRAM 30 m OTF)",
+    "spectral_coverage": "CO J=1-0",
+    "sensitivity": "σ=5.9 mJy beam -1",
+    "beam": "3 6×2 4",
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 1 caption",
+     "quote": "The contours correspond to steps of 0.5 K (=7.9σ). The rms of the map is σ=5.9 mJy beam -1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "AFGL 2233"
+    ],
+    "facility": "PdBI 1 mm (merged with IRAM 30 m OTF)",
+    "spectral_coverage": "CO J=2-1",
+    "sensitivity": "σ=51 mJy beam -1",
+    "beam": "2 2×1 3",
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 2 caption",
+     "quote": "The contours correspond to steps of 2.2 K (=5σ). The rms of the map is σ=51 mJy beam -1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "IRC+10401"
+    ],
+    "facility": "PdBI 3 mm (merged with IRAM 30 m OTF)",
+    "spectral_coverage": "CO J=1-0",
+    "sensitivity": "σ=31 mJy beam -1",
+    "beam": "3 2×3 1",
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 3 caption",
+     "quote": "The rms of the map is σ=31 mJy beam -1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "IRC+10401"
+    ],
+    "facility": "PdBI 1 mm (merged with IRAM 30 m OTF)",
+    "spectral_coverage": "CO J=2-1",
+    "sensitivity": "σ=49 mJy beam -1",
+    "beam": "1 8×1 2",
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 4 caption",
+     "quote": "The rms of the map is σ=49 mJy beam -1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "IRC+10401",
+     "AFGL 2233"
+    ],
+    "facility": "IRAM 30 m single-dish",
+    "spectral_coverage": "CO J=1-0, CO J=2-1",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 7,
+     "location": "Fig. 6 caption",
+     "quote": "Top left: CO J=1-0 line profile obtained with the IRAM 30 m telescope for IRC+10401. Top right: CO J=2-1 line profile obtained with the IRAM 30 m telescope for IRC+10401."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 7
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10401",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope; spherical inner shell, elongated NE-SW outer layers; single shell in the model",
+    "facility": "PdBI + IRAM 30 m",
+    "observations": [
+     2,
+     3,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.5e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, Msun yr-1",
+      "method": "LVG model (MADEX) of CO",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 6",
+       "quote": "The formation of the molecular envelope around IRC +10401 can be seen as a single mass-loss episode that lasted ∼3700 yr, with an average rate of 1.5×10 -5 Me yr -1 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.044",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total ejecta mass, approximate)",
+      "method": "LVG model (MADEX) of CO",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 6",
+       "quote": "The total masses of the ejecta derived for these two objects are ∼0.044 Mefor IRC+10401 and ∼1.7 Mefor AFGL 2233."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "155",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model, T16 = temperature at 1e16 cm in the power-law profile",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "|       1 | 1×10 14  | 3.2×10 17 | 1.2×10 -5      |                28 |       155 |  0.6 |       2.73 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The merged interferometric maps obtained for AFGL 2233 for the CO J=1-0 and J=2-1 transitions are presented in Figures 1 and 2, respectively, while those corresponding to IRC +10401 are shown in Figures 3 and 4."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.5e-5",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.044",
+       "tokens": [
+        "0.044"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "155",
+       "tokens": [
+        "155"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 6,
+        "similarity": 1.0
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "mainly spherical circumstellar envelope; 4 model shells forming two mass-loss episodes (a recent inner ejection and an older extended one)",
+    "facility": "PdBI + IRAM 30 m",
+    "observations": [
+     0,
+     1,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.5e-4 - 1.5e-3",
+      "error": "",
+      "limit": "range",
+      "unit": "peak mass-loss rate, Msun yr-1",
+      "method": "LVG model (MADEX) of CO",
+      "components": "two mass-loss episodes",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 6",
+       "quote": "The mass-loss rate of these episodes has peaks of 1.5×10 -4 Me yr -1 and 1.5×10 -3 Me yr -1 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1.7",
+      "error": "",
+      "limit": "none",
+      "unit": "Msun (total ejecta mass, approximate)",
+      "method": "LVG model (MADEX) of CO",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 6",
+       "quote": "The total masses of the ejecta derived for these two objects are ∼0.044 Mefor IRC+10401 and ∼1.7 Mefor AFGL 2233."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "100 - 550",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LVG model temperature power law",
+      "components": "first shell ∼400-100 K, second ejection ∼550-150 K",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 6",
+       "quote": "the kinetic temperatures reached in the first shell fall in the range ∼400-100K, while the second mass ejection presents temperatures in the range ∼550-150K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The merged interferometric maps obtained for AFGL 2233 for the CO J=1-0 and J=2-1 transitions are presented in Figures 1 and 2, respectively, while those corresponding to IRC +10401 are shown in Figures 3 and 4."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.5e-4 - 1.5e-3",
+       "tokens": [
+        "1.5",
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.7",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100 - 550",
+       "tokens": [
+        "100",
+        "550"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC+10401",
+    "param": "luminosity",
+    "value": "4.1",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED integration at 1.1 kpc",
+    "audit": {
+     "tokens": [
+      "4.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "luminosity",
+    "value": "5.4",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED integration at 4.16 kpc",
+    "audit": {
+     "tokens": [
+      "5.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "distance",
+    "value": "1.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.1,
+    "origin": "adopted",
+    "cited": "Gaia Collaboration et al. 2018",
+    "note": "Gaia DR2, ±0.3 kpc",
+    "audit": {
+     "tokens": [
+      "1.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "distance",
+    "value": "4.16",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.16,
+    "origin": "adopted",
+    "cited": "Yuasa et al. 1999",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.16"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "systemic_velocity",
+    "value": "16.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "16.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "systemic_velocity",
+    "value": "2.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "expansion_velocity",
+    "value": "28",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 28,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "28"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "expansion_velocity",
+    "value": "32",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 32,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "32"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "mass_loss_rate",
+    "value": "1.5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "mass_loss_rate",
+    "value": "6e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.006,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "as stated in Conclusions; Sect. 6 gives peaks of 1.5e-4 and 1.5e-3",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "shell_mass",
+    "value": "0.044",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.044,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total ejecta mass",
+    "audit": {
+     "tokens": [
+      "0.044"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "shell_mass",
+    "value": "1.7",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 1.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total ejecta mass",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "initial_mass",
+    "value": "5-9",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5",
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "initial_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "probable classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "luminosity",
+    "value": "5.1",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 5.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "first-approximation estimate from the vexp-luminosity relation, vexp ~28 km s-1",
+    "audit": {
+     "tokens": [
+      "5.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "luminosity",
+    "value": "5.3",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "first-approximation estimate from the vexp-luminosity relation, vexp 32 km s-1",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "distance",
+    "value": "670",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.67,
+    "origin": "adopted",
+    "cited": "Loup et al. (1993)",
+    "note": "assumes L=1e4 Lsun; not adopted by this paper",
+    "audit": {
+     "tokens": [
+      "670"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "distance",
+    "value": "910",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.91,
+    "origin": "adopted",
+    "cited": "Loup et al. (1993)",
+    "note": "assumes L=1e4 Lsun; not adopted by this paper",
+    "audit": {
+     "tokens": [
+      "910"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "distance",
+    "value": "2.49",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.49,
+    "origin": "adopted",
+    "cited": "Yuasa et al. (1999)",
+    "note": "derived from the galactic rotation model; not adopted by this paper",
+    "audit": {
+     "tokens": [
+      "2.49"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "distance",
+    "value": "4.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "Gaia Collaboration et al. 2016, 2018",
+    "note": "Gaia DR2, ±4.7 kpc; not adopted by this paper",
+    "audit": {
+     "tokens": [
+      "4.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "systemic_velocity",
+    "value": "6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Yuasa et al. (1999)",
+    "note": "value used by Yuasa et al.; this paper finds 2.8",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "mass_loss_rate",
+    "value": "1.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.2e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fit single shell from the LVG model, Table 1",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "mass_loss_rate",
+    "value": "1.5e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0015,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "peak of the recent ejection (~120 to ~10 yr ago)",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "mass_loss_rate",
+    "value": "1.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00015,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "peak of the older episode (~50e3 yr ago)",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "shell_size",
+    "value": "3.2e17",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "model outer radius Rout, Table 1",
+    "audit": {
+     "tokens": [
+      "3.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "shell_size",
+    "value": "5e18",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of the outermost model shell, Table 2",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "radius",
+    "value": "1e15",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the SED blackbody fit (TBB=800 K), used as the central source in the model",
+    "audit": {
+     "tokens": [
+      "1015"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "radius",
+    "value": "1e15",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the warm SED blackbody (TBB=1000 K); cold component 3e15 cm at 330 K",
+    "audit": {
+     "tokens": [
+      "1015"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10401",
+    "param": "age",
+    "value": "3700",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "duration of the single mass-loss episode",
+    "audit": {
+     "tokens": [
+      "3700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2233",
+    "param": "age",
+    "value": "50e3",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "start of the first mass-loss episode (~50×10^3 yr ago)",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2019,
+ "audit_summary": {
+  "exact": 2
+ }
+}

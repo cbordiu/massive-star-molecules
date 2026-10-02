@@ -1,0 +1,1149 @@
+{
+ "bibcode": "2019A&A...627A.114K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "9fe2a50d9697dd5d039d575e0a70d5bc4d570864a6c3ae7b1bae4c6f2a3a899d",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 83135,
+    "sha256": "298ecab81aeaa6b155eda3cc2727a44ed028b8f76532c4457d08d4d693711148"
+   }
+  },
+  "source_sha256": "298ecab81aeaa6b155eda3cc2727a44ed028b8f76532c4457d08d4d693711148",
+  "started": "2026-10-02T10:45:40+00:00",
+  "finished": "2026-10-02T10:46:43+00:00",
+  "conversation_id": "9df6425a-6edb-4580-af7d-2cfd1fe48f56",
+  "usage": {
+   "input_tokens": 38377,
+   "output_tokens": 5231,
+   "thinking_tokens": 1093,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33588,
+   "total_tokens": 43608,
+   "cost_usd": 0.3742894
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T10:46:23+00:00",
+    "seconds": 43.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "9df6425a-6edb-4580-af7d-2cfd1fe48f56",
+    "usage": {
+     "input_tokens": 38377,
+     "output_tokens": 5231,
+     "thinking_tokens": 1093,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33588,
+     "total_tokens": 43608,
+     "cost_usd": 0.3742894
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "1c8ac1877063c83faef7d0819b1f86d6fd01a619106bd18847407a635f147c08",
+   "notes": "Added Tex ≳300 K lower limits (emission components) to CO and SO, and stellar parameters for dust mass-loss rate, binarity and 3200 K photospheric temperature.",
+   "added": [
+    "quantity VY CMa CO excitation_temperature=300",
+    "quantity VY CMa SO excitation_temperature=300",
+    "parameter VY CMa mass_loss_rate=5e-6",
+    "parameter VY CMa binarity=earlier binarity claims never confirmed; no evidence of embedded companion",
+    "parameter VY CMa teff=3200"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T10:46:43+00:00",
+     "seconds": 19.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "796fbc64-ed73-46b7-a9ec-126a6ee62935",
+     "usage": {
+      "input_tokens": 71159,
+      "output_tokens": 1880,
+      "thinking_tokens": 508,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 67850,
+      "total_tokens": 73039,
+      "cost_usd": 0.5810694
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2019A&A...627A.114K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA molecular absorption and emission spectra (SO2, NS, SO, CO, SiS, SiO) in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.4",
+    "quote": "Pure absorption is seen in lines of SO2 and NS. Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents ALMA Band 6 and 7 continuum maps of VY CMa's dusty clumps plus 3D radiative-transfer modelling. Molecular data are limited to an LTE analysis of absorption lines (SO2, NS, SO, CO) toward clump C with Tex=52 K, emission lines of CO, SO, SiS and SiO, and CO/HCO+ spectra toward the clumps. These were extracted as records.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "220.6-224.3, 235.2-237.1, 238.1-240.0GHz",
+    "sensitivity": "27 µJy (continuum, beam 173x133 mas)",
+    "beam": "173x133 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations covered the spectral ranges 220.6-224.3, 235.2-237.1, 238.1-240.0GHz at a channel binning of about 1.3"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 7",
+    "spectral_coverage": "343.6-345.4, 345.5-347.2, 355.5-357.3, 357.3-359.2GHz",
+    "sensitivity": "206 µJy (continuum, beam 115x98 mas)",
+    "beam": "115x98 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The spectral setup covered four ranges: 343.6-345.4, 345.5-347.2, 355.5-357.3, 357.3-359.2GHz"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "absorbing gas in front of clump C, blue-shifted by ~27 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "52",
+      "error": "3σ range 37-67 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, CASSIS, single Tex for all absorbing species",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "Pure absorption is seen in lines of SO2 and NS."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "absorbing gas in front of clump C, blue-shifted by ~27 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "52",
+      "error": "3σ range 37-67 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, CASSIS, single Tex for all absorbing species",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "Pure absorption is seen in lines of SO2 and NS."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "absorption toward clump C plus emission components at +16 and 43 km/s along the line of sight",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "52",
+      "error": "3σ range 37-67 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, CASSIS, absorption component",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3-2"
+    ],
+    "region": "envelope; absorption toward clump C, emission toward clumps and SW Clump",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "52",
+      "error": "3σ range 37-67 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, CASSIS, absorption component",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "emission along the line of sight toward clump C, at +16 and 43 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "arising in gas of higher excitation (Tex &300 K)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "emission along the line of sight toward clump C, at +16 and 43 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "arising in gas of higher excitation (Tex &300 K)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "apertures toward the continuum clumps",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "We extracted and examined molecular spectra of several species (e.g., CO 3-2 and HCO + 4-3) in apertures placed at the location of the main continuum clumps."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. (2012)",
+    "note": "model input"
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2.7e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.43,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. (2012)",
+    "note": "model input"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": "1.17 kpc also used for scales"
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "17",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0006,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016",
+    "note": "average over >1200 yr"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "60",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 60,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "adopted outflow terminal velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Kamiński et al. 2013",
+    "note": "LSR"
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.7",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 0.7,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016",
+    "note": "envelope mass traced in continuum"
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.47",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.47,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total dust mass in RADMC-3D model, 98% in clump C"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2019A&A...627A.114K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ALMA molecular absorption and emission spectra (SO2, NS, SO, CO, SiS, SiO) in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"Pure absorption is seen in lines of SO2 and NS. Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents ALMA Band 6 and 7 continuum maps of VY CMa's dusty clumps plus 3D radiative-transfer modelling. Molecular data are limited to an LTE analysis of absorption lines (SO2, NS, SO, CO) toward clump C with Tex=52 K, emission lines of CO, SO, SiS and SiO, and CO/HCO+ spectra toward the clumps. These were extracted as records.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ALMA Band 6\",\"spectral_coverage\":\"220.6-224.3, 235.2-237.1, 238.1-240.0GHz\",\"sensitivity\":\"27 µJy (continuum, beam 173x133 mas)\",\"beam\":\"173x133 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The observations covered the spectral ranges 220.6-224.3, 235.2-237.1, 238.1-240.0GHz at a channel binning of about 1.3\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ALMA Band 7\",\"spectral_coverage\":\"343.6-345.4, 345.5-347.2, 355.5-357.3, 357.3-359.2GHz\",\"sensitivity\":\"206 µJy (continuum, beam 115x98 mas)\",\"beam\":\"115x98 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The spectral setup covered four ranges: 343.6-345.4, 345.5-347.2, 355.5-357.3, 357.3-359.2GHz\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"absorbing gas in front of clump C, blue-shifted by ~27 km/s\",\"facility\":\"ALMA Band 7\",\"observations\":[1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"52\",\"error\":\"3σ range 37-67 K\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE, CASSIS, single Tex for all absorbing species\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"Pure absorption is seen in lines of SO2 and NS.\"}},{\"target\":\"VY CMa\",\"species\":\"NS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"absorbing gas in front of clump C, blue-shifted by ~27 km/s\",\"facility\":\"ALMA Band 7\",\"observations\":[1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"52\",\"error\":\"3σ range 37-67 K\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE, CASSIS, single Tex for all absorbing species\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"Pure absorption is seen in lines of SO2 and NS.\"}},{\"target\":\"VY CMa\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"absorption toward clump C plus emission components at +16 and 43 km/s along the line of sight\",\"facility\":\"ALMA Band 7\",\"observations\":[1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"52\",\"error\":\"3σ range 37-67 K\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE, CASSIS, absorption component\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2.\"}},{\"target\":\"VY CMa\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"3-2\"],\"region\":\"envelope; absorption toward clump C, emission toward clumps and SW Clump\",\"facility\":\"ALMA Band 7\",\"observations\":[1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"52\",\"error\":\"3σ range 37-67 K\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE, CASSIS, absorption component\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2.\"}},{\"target\":\"VY CMa\",\"species\":\"SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"emission along the line of sight toward clump C, at +16 and 43 km/s\",\"facility\":\"ALMA Band 7\",\"observations\":[1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"300\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"arising in gas of higher excitation (Tex &300 K)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation\"}},{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"emission along the line of sight toward clump C, at +16 and 43 km/s\",\"facility\":\"ALMA Band 7\",\"observations\":[1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"300\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"arising in gas of higher excitation (Tex &300 K)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.4\",\"quote\":\"In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation\"}},{\"target\":\"VY CMa\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4-3\"],\"region\":\"apertures toward the continuum clumps\",\"facility\":\"ALMA Band 7\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.3\",\"quote\":\"We extracted and examined molecular spectra of several species (e.g., CO 3-2 and HCO + 4-3) in apertures placed at the location of the main continuum clumps.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. (2012)\",\"note\":\"model input\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"2.7e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.43,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. (2012)\",\"note\":\"model input\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012\",\"note\":\"1.17 kpc also used for scales\"},{\"target\":\"VY CMa\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"17\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":17,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"6e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0006,\"origin\":\"adopted\",\"cited\":\"Shenoy et al. 2016\",\"note\":\"average over >1200 yr\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"60\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":60,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"adopted outflow terminal velocity\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"Kamiński et al. 2013\",\"note\":\"LSR\"},{\"target\":\"VY CMa\",\"param\":\"shell_mass\",\"value\":\"0.7\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":0.7,\"origin\":\"adopted\",\"cited\":\"Shenoy et al. 2016\",\"note\":\"envelope mass traced in continuum\"},{\"target\":\"VY CMa\",\"param\":\"shell_mass\",\"value\":\"0.47\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.47,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"total dust mass in RADMC-3D model, 98% in clump C\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2019A&A...627A.114K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA molecular absorption and emission spectra (SO2, NS, SO, CO, SiS, SiO) in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.4",
+    "quote": "Pure absorption is seen in lines of SO2 and NS. Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents ALMA Band 6 and 7 continuum maps of VY CMa's dusty clumps plus 3D radiative-transfer modelling. Molecular data are limited to an LTE analysis of absorption lines (SO2, NS, SO, CO) toward clump C with Tex=52 K, emission lines of CO, SO, SiS and SiO, and CO/HCO+ spectra toward the clumps. These were extracted as records.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "220.6-224.3, 235.2-237.1, 238.1-240.0GHz",
+    "sensitivity": "27 µJy (continuum, beam 173x133 mas)",
+    "beam": "173x133 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations covered the spectral ranges 220.6-224.3, 235.2-237.1, 238.1-240.0GHz at a channel binning of about 1.3"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 7",
+    "spectral_coverage": "343.6-345.4, 345.5-347.2, 355.5-357.3, 357.3-359.2GHz",
+    "sensitivity": "206 µJy (continuum, beam 115x98 mas)",
+    "beam": "115x98 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The spectral setup covered four ranges: 343.6-345.4, 345.5-347.2, 355.5-357.3, 357.3-359.2GHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "absorbing gas in front of clump C, blue-shifted by ~27 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "52",
+      "error": "3σ range 37-67 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, CASSIS, single Tex for all absorbing species",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "Pure absorption is seen in lines of SO2 and NS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "52",
+       "tokens": [
+        "52"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "absorbing gas in front of clump C, blue-shifted by ~27 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "52",
+      "error": "3σ range 37-67 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, CASSIS, single Tex for all absorbing species",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "Pure absorption is seen in lines of SO2 and NS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "52",
+       "tokens": [
+        "52"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "absorption toward clump C plus emission components at +16 and 43 km/s along the line of sight",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "52",
+      "error": "3σ range 37-67 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, CASSIS, absorption component",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "emission components at +16 and 43 km/s toward clump C",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation (Tex &300 K)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "52",
+       "tokens": [
+        "52"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "300",
+       "tokens": [
+        "300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3-2"
+    ],
+    "region": "envelope; absorption toward clump C, emission toward clumps and SW Clump",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "52",
+      "error": "3σ range 37-67 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, CASSIS, absorption component",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "Single excitation temperature was assumed for all species and best agreement with observations was found at Tex=52K"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "emission components at +16 and 43 km/s toward clump C",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation (Tex &300 K)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "52",
+       "tokens": [
+        "52"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "300",
+       "tokens": [
+        "300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "emission along the line of sight toward clump C, at +16 and 43 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "arising in gas of higher excitation (Tex &300 K)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "300",
+       "tokens": [
+        "300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "emission along the line of sight toward clump C, at +16 and 43 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.4",
+       "quote": "arising in gas of higher excitation (Tex &300 K)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.4",
+     "quote": "In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "300",
+       "tokens": [
+        "300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "apertures toward the continuum clumps",
+    "facility": "ALMA Band 7",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "We extracted and examined molecular spectra of several species (e.g., CO 3-2 and HCO + 4-3) in apertures placed at the location of the main continuum clumps."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. (2012)",
+    "note": "model input",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2.7e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.43,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. (2012)",
+    "note": "model input",
+    "audit": {
+     "tokens": [
+      "2.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": "1.17 kpc also used for scales",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "17",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0006,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016",
+    "note": "average over >1200 yr",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "60",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 60,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "adopted outflow terminal velocity",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Kamiński et al. 2013",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.7",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 0.7,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016",
+    "note": "envelope mass traced in continuum",
+    "audit": {
+     "tokens": [
+      "0.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.47",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.47,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total dust mass in RADMC-3D model, 98% in clump C",
+    "audit": {
+     "tokens": [
+      "0.47"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "5e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5e-06,
+    "origin": "adopted",
+    "cited": "O'Gorman et al. 2015",
+    "note": "dust mass-loss rate of steady outflow (feature VY)",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "binarity",
+    "value": "earlier binarity claims never confirmed; no evidence of embedded companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3200",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3200,
+    "origin": "adopted",
+    "cited": "",
+    "note": "cool photospheric gas temperature mentioned in discussion",
+    "audit": {
+     "tokens": [
+      "3200"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2019,
+ "audit_summary": {
+  "exact": 7
+ }
+}
