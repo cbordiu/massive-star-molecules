@@ -326,6 +326,10 @@ pre.code { font-family: var(--mono); font-size: 12px; background: var(--surface-
 
 .footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
 .footer-inner { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; padding-top: 18px; padding-bottom: 18px; }
+/* icons inline on the text baseline: an inline-flex box would take its baseline from the svg and drop the name */
+.footer .credits a, .footer .credit { white-space: nowrap; }
+.footer .credits a { color: var(--ink-2); }
+.foot-icon { width: 13px; height: 13px; fill: currentColor; vertical-align: -2px; margin-right: 4px; }
 
 @media (forced-colors: active) {
   .chip::before, .mol-card::before, .fam-swatch { forced-color-adjust: none; }
