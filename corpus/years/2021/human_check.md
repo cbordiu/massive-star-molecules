@@ -39,3 +39,15 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 19 | 2021MNRAS.502L..40F | Is GW190521 the merger of black holes from the first stellar generations? | A exclude EX-THEORY; B exclude EX-TARGET | We present a series of new stellar evolution models at zero and low metallicity computed with the GENEVA and MESA stellar evolution codes | agree |  |
 | 20 | 2021NatAs...5.1240F | The ramp-up of interstellar medium enrichment at z &gt; 4 | A exclude EX-TARGET; B exclude EX-TARGET | we report the detection of HF (signal-to-noise ratio of 8) in absorption in a gravitationally lensed dusty star-forming galaxy at redshift z = 4.4 | agree |  |
 | 21 | 2021PASJ...73S.201F | Massive star formation in the Carina nebula complex and Gum 31. I. the Carina ne | A exclude EX-ISM; B exclude EX-ISM | We focused on massive-star-forming regions associated with the CNC including the three star clusters Tr 14, Tr 15, and Tr 16, and the isolated WR-star HD 92740. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 22 | 2021ApJ...914..117T | SOFIA FEEDBACK Survey: Exploring the Dynamics of the Stellar Wind-Driven Shell o | A maybe MAYBE; B include IN | making the Wolf-Rayet star WR 20a a likely candidate responsible for the shell's reacceleration | agree |  |
