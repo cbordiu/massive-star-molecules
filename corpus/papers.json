@@ -1,5 +1,271 @@
 [
  {
+  "bibcode": "2019A&A...627A.114K",
+  "title": "Massive dust clumps in the envelope of the red supergiant VY Canis Majoris",
+  "year": 2019,
+  "first_author": "Kamiński, T.",
+  "second_author": null,
+  "n_authors": 1,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "627",
+  "page": "A114",
+  "doi": "10.1051/0004-6361/201935408",
+  "arxiv": "1903.09558",
+  "citations": 27,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2019,
+  "control": false
+ },
+ {
+  "bibcode": "2019ApJ...874L..26H",
+  "title": "The Unexpected Spectrum of the Innermost Ejecta of the Red Hypergiant VY CMa",
+  "year": 2019,
+  "first_author": "Humphreys, Roberta M.",
+  "second_author": "Ziurys, L. M.",
+  "n_authors": 9,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "874",
+  "page": "L26",
+  "doi": "10.3847/2041-8213/ab11e5",
+  "arxiv": "1903.08744",
+  "citations": 26,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2019,
+  "control": false
+ },
+ {
+  "bibcode": "2019ApJ...876..116Q",
+  "title": "Hints of the Existence of C-rich Massive Evolved Stars",
+  "year": 2019,
+  "first_author": "Quintana-Lacaci, Guillermo",
+  "second_author": "Cernicharo, José",
+  "n_authors": 9,
+  "journal": "The Astrophysical Journal",
+  "volume": "876",
+  "page": "116",
+  "doi": "10.3847/1538-4357/ab133e",
+  "arxiv": null,
+  "citations": 2,
+  "stars": [
+   "case-181",
+   "case-176"
+  ],
+  "target_ids": {
+   "IRC+10401": "case-181",
+   "AFGL 2233": "case-176"
+  },
+  "search_year": 2019,
+  "control": false
+ },
+ {
+  "bibcode": "2019MNRAS.482.1651B",
+  "title": "A slowly expanding torus associated with the candidate LBV MGE 042.0787+00.5084",
+  "year": 2019,
+  "first_author": "Bordiu, Cristobal",
+  "second_author": "Rizzo, J. Ricardo",
+  "n_authors": 3,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "482",
+  "page": "1651",
+  "doi": "10.1093/mnras/sty2726",
+  "arxiv": "1810.04897",
+  "citations": 6,
+  "stars": [
+   "mge-042-0787+00-5084"
+  ],
+  "target_ids": {
+   "MGE 042.0787+00.5084": "mge-042-0787+00-5084"
+  },
+  "search_year": 2019,
+  "control": false
+ },
+ {
+  "bibcode": "2019MNRAS.485.2417M",
+  "title": "NOEMA maps the CO J = 2 - 1 environment of the red supergiant μ Cep",
+  "year": 2019,
+  "first_author": "Montargès, M.",
+  "second_author": "Homan, W.",
+  "n_authors": 11,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "485",
+  "page": "2417",
+  "doi": "10.1093/mnras/stz397",
+  "arxiv": "1903.07129",
+  "citations": 27,
+  "stars": [
+   "mu-cep"
+  ],
+  "target_ids": {
+   "µ Cep": "mu-cep"
+  },
+  "search_year": 2019,
+  "control": false
+ },
+ {
+  "bibcode": "2019MNRAS.489.2595H",
+  "title": "A CO-multilayer outer atmosphere for eight evolved stars revealed with VLTI/AMBER",
+  "year": 2019,
+  "first_author": "Hadjara, M.",
+  "second_author": "Cruzalèbes, P.",
+  "n_authors": 6,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "489",
+  "page": "2595",
+  "doi": "10.1093/mnras/stz2240",
+  "arxiv": "1909.03997",
+  "citations": 9,
+  "stars": [
+   "alf-sco"
+  ],
+  "target_ids": {
+   "α Sco": "alf-sco"
+  },
+  "search_year": 2019,
+  "control": false
+ },
+ {
+  "bibcode": "2020A&A...638A..19B",
+  "title": "Submillimetre water masers at 437, 439, 471, and 474 GHz towards evolved stars. APEX observations and radiative transfer modelling",
+  "year": 2020,
+  "first_author": "Bergman, P.",
+  "second_author": "Humphreys, E. M. L.",
+  "n_authors": 2,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "638",
+  "page": "A19",
+  "doi": "10.1051/0004-6361/202037774",
+  "arxiv": "2005.12624",
+  "citations": 10,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2020,
+  "control": false
+ },
+ {
+  "bibcode": "2020ApJ...892L..23M",
+  "title": "CO, Water, and Tentative Methanol in η Carinae Approaching Periastron",
+  "year": 2020,
+  "first_author": "Morris, Patrick W.",
+  "second_author": "Charnley, Steven B.",
+  "n_authors": 15,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "892",
+  "page": "L23",
+  "doi": "10.3847/2041-8213/ab784a",
+  "arxiv": "2002.11053",
+  "citations": 13,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "η Car": "eta-car"
+  },
+  "search_year": 2020,
+  "control": false
+ },
+ {
+  "bibcode": "2020ApJ...901...22S",
+  "title": "A Search for Light Hydrides in the Envelopes of Evolved Stars",
+  "year": 2020,
+  "first_author": "Siebert, Mark A.",
+  "second_author": "Simon, Ignacio",
+  "n_authors": 10,
+  "journal": "The Astrophysical Journal",
+  "volume": "901",
+  "page": "22",
+  "doi": "10.3847/1538-4357/abac0e",
+  "arxiv": "2008.01100",
+  "citations": 6,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2020,
+  "control": false
+ },
+ {
+  "bibcode": "2020ApJ...904..110D",
+  "title": "Rotational Spectra of Vibrationally Excited AlO and TiO in Oxygen-rich Stars",
+  "year": 2020,
+  "first_author": "Danilovich, T.",
+  "second_author": "Gottlieb, C. A.",
+  "n_authors": 9,
+  "journal": "The Astrophysical Journal",
+  "volume": "904",
+  "page": "110",
+  "doi": "10.3847/1538-4357/abc079",
+  "arxiv": "2010.06485",
+  "citations": 21,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2020,
+  "control": false
+ },
+ {
+  "bibcode": "2020MNRAS.493.4308K",
+  "title": "Evidence of an evolved nature of MWC 349A",
+  "year": 2020,
+  "first_author": "Kraus, M.",
+  "second_author": "Arias, M. L.",
+  "n_authors": 4,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "493",
+  "page": "4308",
+  "doi": "10.1093/mnras/staa519",
+  "arxiv": "2002.07780",
+  "citations": 17,
+  "stars": [
+   "mwc-349a"
+  ],
+  "target_ids": {
+   "MWC349A": "mwc-349a"
+  },
+  "search_year": 2020,
+  "control": false
+ },
+ {
+  "bibcode": "2020MNRAS.495..417C",
+  "title": "The ISM local to the runaway star WR16",
+  "year": 2020,
+  "first_author": "Cichowolski, S.",
+  "second_author": "Duronea, N. U.",
+  "n_authors": 6,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "495",
+  "page": "417",
+  "doi": "10.1093/mnras/staa1153",
+  "arxiv": null,
+  "citations": 8,
+  "stars": [
+   "hd-86161"
+  ],
+  "target_ids": {
+   "WR16": "hd-86161"
+  },
+  "search_year": 2020,
+  "control": false
+ },
+ {
   "bibcode": "2021A&A...651A..37G",
   "title": "MOLsphere and pulsations of the Galactic Center's red supergiant GCIRS 7 from VLTI/GRAVITY",
   "year": 2021,
@@ -386,6 +652,28 @@
   "control": false
  },
  {
+  "bibcode": "2023ApJS..265...10Y",
+  "title": "Simultaneous Time-monitoring Observations of H<SUB>2</SUB>O and SiO Masers toward the Supergiant VX Sagittarii",
+  "year": 2023,
+  "first_author": "Yoon, Dong-Hwan",
+  "second_author": "Cho, Se-Hyung",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal Supplement Series",
+  "volume": "265",
+  "page": "10",
+  "doi": "10.3847/1538-4365/acac8c",
+  "arxiv": null,
+  "citations": 2,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2023,
+  "control": false
+ },
+ {
   "bibcode": "2023Galax..11...76K",
   "title": "Dense Molecular Environments of B[e] Supergiants and Yellow Hypergiants",
   "year": 2023,
@@ -662,6 +950,28 @@
   "control": false
  },
  {
+  "bibcode": "2025AJ....169..230H",
+  "title": "The Infrared-bright SW Knots in the Complex Ejecta of VY CMa",
+  "year": 2025,
+  "first_author": "Humphreys, Roberta M.",
+  "second_author": "Jones, Terry J.",
+  "n_authors": 7,
+  "journal": "The Astronomical Journal",
+  "volume": "169",
+  "page": "230",
+  "doi": "10.3847/1538-3881/adbbf1",
+  "arxiv": "2503.01995",
+  "citations": 4,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2025,
+  "control": false
+ },
+ {
   "bibcode": "2025MNRAS.540L..28K",
   "title": "HD 144812: a transition-phase massive star in a binary system",
   "year": 2025,
@@ -729,6 +1039,28 @@
   ],
   "target_ids": {
    "WRAY 16-232": "wray-16-232"
+  },
+  "search_year": 2025,
+  "control": false
+ },
+ {
+  "bibcode": "2025PASJ...77..459S",
+  "title": "First VLBI imaging of SiO v = 0, J = 1→0 masers in VY Canis Majoris",
+  "year": 2025,
+  "first_author": "Shinnaga, Hiroko",
+  "second_author": "Oyadomari, Miyako",
+  "n_authors": 11,
+  "journal": "Publications of the Astronomical Society of Japan",
+  "volume": "77",
+  "page": "459",
+  "doi": "10.1093/pasj/psaf013",
+  "arxiv": "2503.05250",
+  "citations": 1,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
   },
   "search_year": 2025,
   "control": false

@@ -161,6 +161,45 @@
   "ascii": "alf Ori"
  },
  {
+  "id": "alf-sco",
+  "status": "queued",
+  "names_seen": [
+   "α Sco"
+  ],
+  "found_in": [
+   "2019MNRAS.489.2595H"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "* alf Sco",
+  "resolved_by": "α Sco",
+  "name": "alf Sco",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "16 29 24.45",
+  "dec": "-26 25 55.2",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20alf%20Sco",
+  "aliases": [
+   "21 Sco",
+   "alf Sco",
+   "alf Sco A",
+   "GNT 1A",
+   "2MASS J16292443-2625549",
+   "AAVSO 1623-26",
+   "ADS 10074 A",
+   "CCDM J16294-2626A",
+   "CD-26 11359",
+   "CMC 184415",
+   "CPD-26 5648",
+   "CSI-26 11359 21",
+   "CSI-26 11359 23",
+   "Ced 132",
+   "DG 141"
+  ],
+  "ascii": "alf Sco"
+ },
+ {
   "id": "ba-1-558",
   "status": "queued",
   "names_seen": [
@@ -235,6 +274,84 @@
   "ascii": "BA 1-621"
  },
  {
+  "id": "case-176",
+  "status": "queued",
+  "names_seen": [
+   "AFGL 2233"
+  ],
+  "found_in": [
+   "2019ApJ...876..116Q"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "Case  176",
+  "resolved_by": "AFGL 2233",
+  "name": "Case 176",
+  "otype": "C*",
+  "type": "Evolved massive star",
+  "ra": "18 42 24.87",
+  "dec": "-02 17 27.0",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Case%20%20176",
+  "aliases": [
+   "2MASS J18422486-0217271",
+   "AKARI-FIS-V1 J1842249-021706",
+   "AKARI-IRC-V1 J1842249-021726",
+   "C* 2642",
+   "CGCS 4077",
+   "Case 176",
+   "DENIS J184224.8-021727",
+   "Gaia DR2 4259526638970008192",
+   "Gaia DR3 4259526638970008192",
+   "IRAS 18398-0220",
+   "IRC +00365",
+   "MSX5C G029.8653+00.9615",
+   "NSV 11233",
+   "OGLE DG1008.31.13087",
+   "OGLE GD-LPV-20207"
+  ],
+  "ascii": "Case 176"
+ },
+ {
+  "id": "case-181",
+  "status": "queued",
+  "names_seen": [
+   "IRC+10401"
+  ],
+  "found_in": [
+   "2019ApJ...876..116Q"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "Case  181",
+  "resolved_by": "IRC+10401",
+  "name": "Case 181",
+  "otype": "C*",
+  "type": "Evolved massive star",
+  "ra": "19 03 18.42",
+  "dec": "+07 30 45.3",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Case%20%20181",
+  "aliases": [
+   "2MASS J19031844+0730453",
+   "AKARI-IRC-V1 J1903184+073045",
+   "ATO J285.8268+07.5126",
+   "C* 2694",
+   "CGCS 4162",
+   "Case 181",
+   "Gaia DR2 4307024647892552576",
+   "Gaia DR3 4307024647892552576",
+   "IRAS 19008+0726",
+   "IRC +10401",
+   "Kiso C4-51",
+   "NSV 11689",
+   "RAFGL 2310",
+   "TIC 223292070",
+   "UCAC4 488-095127"
+  ],
+  "ascii": "Case 181"
+ },
+ {
   "id": "ck-car",
   "status": "queued",
   "names_seen": [
@@ -280,6 +397,7 @@
    "η Car"
   ],
   "found_in": [
+   "2020ApJ...892L..23M",
    "2022ApJ...939L..30B"
   ],
   "summary": "",
@@ -793,6 +911,45 @@
   "ascii": "HD 38489"
  },
  {
+  "id": "hd-86161",
+  "status": "queued",
+  "names_seen": [
+   "WR16"
+  ],
+  "found_in": [
+   "2020MNRAS.495..417C"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD  86161",
+  "resolved_by": "WR16",
+  "name": "HD 86161",
+  "otype": "WR*",
+  "type": "Wolf-Rayet star",
+  "ra": "09 54 52.90",
+  "dec": "-57 43 38.2",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20%2086161",
+  "aliases": [
+   "2MASS J09545291-5743382",
+   "ALS 1374",
+   "CD-57 2898",
+   "CPC 20 2772",
+   "CPD-57 2420",
+   "GC 13663",
+   "GEN# +1.00086161",
+   "GSC 08606-00333",
+   "Gaia DR1 5259375573521905664",
+   "Gaia DR2 5259375577836135168",
+   "Gaia DR3 5259375577836135168",
+   "HD 86161",
+   "HIC 48617",
+   "HIP 48617",
+   "Hen 3-342"
+  ],
+  "ascii": "HD 86161"
+ },
+ {
   "id": "hd-95687",
   "status": "queued",
   "names_seen": [
@@ -1018,12 +1175,30 @@
   "ascii": "LHA 120-S 12"
  },
  {
+  "id": "mge-042-0787+00-5084",
+  "status": "queued",
+  "names_seen": [
+   "MGE 042.0787+00.5084"
+  ],
+  "found_in": [
+   "2019MNRAS.482.1651B"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "MGE 042.0787+00.5084",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "MGE 042.0787+00.5084"
+ },
+ {
   "id": "mu-cep",
   "status": "queued",
   "names_seen": [
    "µ Cep"
   ],
   "found_in": [
+   "2019MNRAS.485.2417M",
    "2024A&A...681A..17D"
   ],
   "summary": "",
@@ -1055,6 +1230,36 @@
    "Gaia DR2 2202630001591176064"
   ],
   "ascii": "mu. Cep"
+ },
+ {
+  "id": "mwc-349a",
+  "status": "queued",
+  "names_seen": [
+   "MWC349A"
+  ],
+  "found_in": [
+   "2020MNRAS.493.4308K"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "EM* MWC  349A",
+  "resolved_by": "MWC349A",
+  "name": "MWC 349A",
+  "otype": "Or*",
+  "type": "Evolved massive star",
+  "ra": "20 32 45.52",
+  "dec": "+40 39 36.6",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=EM%2A%20MWC%20%20349A",
+  "aliases": [
+   "SKF 1866A",
+   "MWC 349A",
+   "Gaia DR2 2067727788940487424",
+   "Gaia DR3 2067727788940487424",
+   "SDSS J203245.51+403936.6",
+   "WDS J20328+4040A"
+  ],
+  "ascii": "MWC 349A"
  },
  {
   "id": "nml-cyg",
@@ -1335,8 +1540,10 @@
    "VX Sgr"
   ],
   "found_in": [
+   "2020A&A...638A..19B",
    "2022A&A...660A..94G",
    "2023A&A...674A.125B",
+   "2023ApJS..265...10Y",
    "2024A&A...681A..17D",
    "2024A&A...681A..50W"
   ],
@@ -1378,12 +1585,18 @@
    "VYCMa"
   ],
   "found_in": [
+   "2019A&A...627A.114K",
+   "2019ApJ...874L..26H",
+   "2020ApJ...901...22S",
+   "2020ApJ...904..110D",
    "2021ApJ...907...42N",
    "2022AJ....164..219D",
    "2023A&A...669A..56Q",
    "2023ApJ...954L...1S",
    "2024AJ....167...94H",
-   "2024ApJ...971L..43R"
+   "2024ApJ...971L..43R",
+   "2025AJ....169..230H",
+   "2025PASJ...77..459S"
   ],
   "summary": "",
   "distance_kpc": null,
