@@ -283,10 +283,10 @@ def ensure_pdf(bibcode: str, arxiv: str | None) -> bool:
     import fetch_corpus
     pdf = ROOT / "corpus" / "pdf" / f"{bibcode}.pdf"
     pdf.parent.mkdir(parents=True, exist_ok=True)
-    if not pdf.exists():
+    if not fetch_corpus.complete_pdf(pdf):
         progress.log("fetch", f"{bibcode}: downloading PDF")
         fetch_corpus.download({"bibcode": bibcode, "arxiv": arxiv})
-    return pdf.exists() and pdf.read_bytes().startswith(b"%PDF")
+    return fetch_corpus.complete_pdf(pdf)
 
 
 def has_valid(bibcode: str) -> bool:

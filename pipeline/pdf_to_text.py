@@ -13,6 +13,7 @@ import json
 import subprocess
 from pathlib import Path
 
+import fetch_corpus
 from progress import log
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,8 +37,8 @@ def main() -> None:
     papers = json.loads((ROOT / "corpus" / "papers.json").read_text())
     for p in papers:
         pdf = PDF_DIR / f"{p['bibcode']}.pdf"
-        if not pdf.exists() or not pdf.read_bytes().startswith(b"%PDF"):
-            log("pdf2txt", f"{p['bibcode']}: NO FULL TEXT (missing or not a PDF)")
+        if not fetch_corpus.complete_pdf(pdf):
+            log("pdf2txt", f"{p['bibcode']}: NO FULL TEXT (missing, not a PDF, or incomplete)")
             continue
         for suffix, layout in ((".txt", False), (".layout.txt", True)):
             pages = pdf_to_pages(pdf, layout)

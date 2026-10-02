@@ -47,16 +47,28 @@ def fetch_metadata(bibcodes: list[str]) -> list[dict]:
     return sorted(out, key=lambda x: (x["year"], x["bibcode"]))
 
 
+def complete_pdf(path: Path) -> bool:
+    """A whole PDF: the header, and the end-of-file marker near the end. A download cut off midway keeps
+    its header, so checking the header alone lets a truncated file through (2021ApJ...914..117T, 2026-10-02)."""
+    if not path.exists():
+        return False
+    data = path.read_bytes()
+    return data.startswith(b"%PDF") and b"%%EOF" in data[-2048:]
+
+
 def download(paper: dict) -> None:
     dest = CORPUS / "pdf" / f"{paper['bibcode']}.pdf"
-    if dest.exists():
+    if complete_pdf(dest):
         return
+    if dest.exists():
+        log("fetch", f"{paper['bibcode']}: incomplete PDF, downloading again")
+        dest.unlink()
     url = (f"https://arxiv.org/pdf/{paper['arxiv']}" if paper["arxiv"]
            else f"https://ui.adsabs.harvard.edu/link_gateway/{paper['bibcode']}/PUB_PDF")
     subprocess.run(["curl", "-sL", "-A", "Mozilla/5.0", "-o", str(dest), url], check=True)
-    if not dest.read_bytes().startswith(b"%PDF"):  # publishers often return an HTML page instead
+    if not complete_pdf(dest):  # publishers often return an HTML page instead; a download can be cut off
         dest.unlink()
-        log("fetch", f"{paper['bibcode']}: NOT A PDF from {url} (add it to corpus/pdf/ by hand)")
+        log("fetch", f"{paper['bibcode']}: NOT A COMPLETE PDF from {url} (add it to corpus/pdf/ by hand)")
         return
     log("fetch", f"{paper['bibcode']}: {url}")
     time.sleep(3)  # be polite to arXiv
