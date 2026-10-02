@@ -507,6 +507,12 @@
   }
 
   // ---------- sky map ----------
+  const sexa = (v, hours) => {  // "10 45 03.54" -> degrees
+    const m = String(v || "").trim().match(/^([+-]?)(\d+)\s+(\d+)\s+([\d.]+)/);
+    if (!m) return null;
+    const deg = (+m[2] + m[3] / 60 + m[4] / 3600) * (hours ? 15 : 1);
+    return m[1] === "-" ? -deg : deg;
+  };
   // J2000 equatorial to Galactic (degrees), with the IAU north Galactic pole and l of the north celestial pole.
   const D2R = Math.PI / 180;
   function toGalactic(ra, dec) {
@@ -524,6 +530,24 @@
     const al = Math.acos(Math.cos(phi) * Math.cos(lam / 2));
     const k = al < 1e-9 ? 1 : al / Math.sin(al);
     return [2 * Math.cos(phi) * Math.sin(lam / 2) * k, Math.sin(phi) * k];  // x in [-π, π], y in [-π/2, π/2]
+  }
+  // A label next to a dot of radius r at (x, y): right, left, above or below, whichever is free of the labels
+  // in `placed` (boxes, updated); if none is, stepped down with a leader line to the dot.
+  function placeLabel(placed, x, y, r, name, cls = "sky-label") {
+    const w = 7 * name.length, R = r + 4;
+    const box = (lx, ly, an) => { const x0 = an === "start" ? lx : an === "end" ? lx - w : lx - w / 2; return [x0, ly - 10, x0 + w, ly + 3]; };
+    const free = (b) => !placed.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+    let pick = [[x + R, y + 4, "start"], [x - R, y + 4, "end"], [x, y - R - 2, "middle"], [x, y + R + 11, "middle"]].find(([lx, ly, an]) => free(box(lx, ly, an)));
+    let lead = "";
+    if (!pick) {
+      let ly = y + R + 11;
+      while (!free(box(x + R, ly, "start"))) ly += 13;
+      pick = [x + R, ly, "start"];
+      lead = `<line class="sky-lead" x1="${x.toFixed(1)}" y1="${(y + r).toFixed(1)}" x2="${(x + R - 2).toFixed(1)}" y2="${(ly - 4).toFixed(1)}"/>`;
+    }
+    const [lx, ly, an] = pick;
+    placed.push(box(lx, ly, an));
+    return `${lead}<text class="${cls}" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${an}">${esc(name)}</text>`;
   }
   // All-sky map of stars with coordinates. Colour as the star icons, area by species detected.
   function skyMapSVG(list) {
@@ -563,24 +587,7 @@
       const [x, y] = P(q.l, q.b), { s, n } = q.r, c = starColor(s);
       const tip = `<b>${esc(s.name)}</b><br>${esc(s.type)}<br>${plural(n, "species")} detected<br><span class="muted">l ${q.l.toFixed(1)}°, b ${q.b >= 0 ? "+" : "−"}${Math.abs(q.b).toFixed(1)}°</span>`;
       dots += `<a href="#/star/${s.id}" data-tip="${esc(tip)}" aria-label="${esc(s.name)}"><circle class="sky-star" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad(n).toFixed(1)}" style="fill:${c}"/><circle class="hit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${Math.max(rad(n), 9).toFixed(1)}"/></a>`;
-      if (labelled.has(s.id)) {
-        // try right, left, above, below; if all collide, step down and draw a leader line to the dot
-        const w = 7 * s.name.length, R = rad(n) + 4;
-        const box = (lx, ly, anchor) => { const x0 = anchor === "start" ? lx : anchor === "end" ? lx - w : lx - w / 2; return [x0, ly - 10, x0 + w, ly + 3]; };
-        const free = (b) => !placed.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
-        const cands = [[x + R, y + 4, "start"], [x - R, y + 4, "end"], [x, y - R - 2, "middle"], [x, y + R + 11, "middle"]];
-        let pick = cands.find(([lx, ly, an]) => free(box(lx, ly, an)));
-        let lead = false;
-        if (!pick) {
-          let ly = y + R + 11;
-          while (!free(box(x + R, ly, "start"))) ly += 13;
-          pick = [x + R, ly, "start"]; lead = true;
-        }
-        const [lx, ly, an] = pick;
-        placed.push(box(lx, ly, an));
-        if (lead) labels += `<line class="sky-lead" x1="${x.toFixed(1)}" y1="${(y + rad(n)).toFixed(1)}" x2="${(lx - 2).toFixed(1)}" y2="${(ly - 4).toFixed(1)}"/>`;
-        labels += `<text class="sky-label" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${an}">${esc(s.name)}</text>`;
-      }
+      if (labelled.has(s.id)) labels += placeLabel(placed, x, y, rad(n), s.name);
     }
     return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="All-sky map of the stars in Galactic coordinates">${g}${dots}${labels}
       <text class="axis-title" x="${cx}" y="${H - 4}" text-anchor="middle">Galactic coordinates, Aitoff projection: l = 0° at the centre, increasing to the left</text></svg>`;
@@ -590,12 +597,6 @@
     // one value per parameter, as on the cards: the first numeric value the papers give (not combined across papers)
     const firstParam = (s, k) => (s.params || []).find((p) => p.param === k && typeof p.numeric === "number");
     const nValues = (s, k) => (s.params || []).filter((p) => p.param === k).length;
-    const sexa = (v, hours) => {  // "10 45 03.54" -> degrees
-      const m = String(v || "").trim().match(/^([+-]?)(\d+)\s+(\d+)\s+([\d.]+)/);
-      if (!m) return null;
-      const deg = (+m[2] + m[3] / 60 + m[4] / 3600) * (hours ? 15 : 1);
-      return m[1] === "-" ? -deg : deg;
-    };
     // a reported mass as an interval, read from its value and limit
     const massInterval = (p) => {
       const r = String(p.value).match(/(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)/);
@@ -705,10 +706,6 @@
         <span class="filters-end"><span id="f-count" class="small"></span> <button id="f-clear" class="link-button small">Clear</button></span>
       </div>
       <p class="small muted" style="margin:6px 0 18px">Mass: a star matches if any paper reports a value in the range (an upper or lower limit, or a range, counts if it overlaps); the matching values are shown with their papers. Values are not combined across papers.</p>
-      <section style="margin-top:0">
-        <div class="card pad sky-card"><div class="chart sky" id="stars-map"></div>
-          <p class="small muted" id="stars-map-note" style="margin:6px 0 0"></p></div>
-      </section>
       <div id="stars-curated"></div>
       <div id="stars-queued-wrap"></div>`;
     let layout = "cards";
@@ -733,13 +730,6 @@
       document.getElementById("stars-curated").innerHTML = body(curated);
       document.getElementById("stars-queued-wrap").innerHTML = queued.length ? `<h2 style="margin-top:34px">Curation queue</h2>${body(queued)}` : "";
       document.getElementById("f-count").textContent = `${shown.length} of ${rows.length} stars`;
-      const located = shown.filter((r) => r.ra != null && r.dec != null);
-      const map = document.getElementById("stars-map");
-      map.innerHTML = skyMapSVG(located);
-      wireTooltips(map);
-      const missing = shown.length - located.length;
-      document.getElementById("stars-map-note").innerHTML = `${plural(located.length, "star")} with coordinates, following the filters above. Colour as the star icons (from T<sub>eff</sub>); dot area grows with the species detected; the eight richest are named.`
-        + (missing ? ` ${missing} ${missing === 1 ? "star has" : "stars have"} no coordinates yet (not resolved in SIMBAD): ${shown.filter((r) => r.ra == null || r.dec == null).map((r) => esc(r.s.name)).join(", ")}.` : "");
       app.querySelectorAll(".star-list button.sort").forEach((b) => b.addEventListener("click", () => {
         const col = COLS.find((c) => c.k === b.dataset.sort);
         sort.dir = sort.k === col.k ? -sort.dir : col.desc ? -1 : 1;
@@ -1583,6 +1573,161 @@
     wireTable(app);
   }
 
+  // ---------- visualizations ----------
+  // Summary graphics of the inventories. Counts and presence only: no quantity from a paper is placed on an axis.
+  function elementGridHTML(stars) {
+    const recsOf = new Map(stars.map((s) => [s.id, A.records.filter((r) => r.star === s.id)]));
+    const best = (recs, el) => recs.filter((r) => (sp(r.species).elements || []).includes(el))
+      .reduce((b, r) => (b === null || RANK[r.status] < RANK[b] ? r.status : b), null);
+    const elements = [...new Set(A.records.flatMap((r) => sp(r.species).elements || []))];
+    const nDet = (el) => stars.filter((s) => best(recsOf.get(s.id), el) === "detected").length;
+    elements.sort((a, b) => nDet(b) - nDet(a) || a.localeCompare(b));
+    const rows = stars.map((s) => {
+      const recs = recsOf.get(s.id);
+      const cells = elements.map((el) => best(recs, el));
+      return { s, recs, cells, n: cells.filter((c) => c === "detected").length };
+    }).filter((r) => r.recs.length);
+    const groups = [...new Set(rows.map((r) => r.s.type))].sort((a, b) => rows.filter((r) => r.s.type === b).length - rows.filter((r) => r.s.type === a).length || a.localeCompare(b));
+    const body = groups.map((g) => {
+      const list = rows.filter((r) => r.s.type === g).sort((a, b) => b.n - a.n || a.s.name.localeCompare(b.s.name));
+      return `<tr class="fam-head"><th colspan="${elements.length + 1}">${esc(g)} <span class="muted">· ${list.length}</span></th></tr>`
+        + list.map((r) => `<tr><th scope="row"><a href="#/star/${r.s.id}">${esc(r.s.name)}</a></th>${r.cells.map((st, i) => {
+          if (!st) return `<td class="mx el"><span class="dash" aria-label="no record">·</span></td>`;
+          const carriers = [...new Set(r.recs.filter((x) => (sp(x.species).elements || []).includes(elements[i])).map((x) => x.species))];
+          const tip = `<b>${esc(r.s.name)}</b> · ${esc(elements[i])}<br>${carriers.map((k) => sp(k).html).join(", ")}<br><span class="muted">${STATUS_SHORT[st]} (best status)</span>`;
+          return `<td class="mx el ${st}" data-tip="${esc(tip)}"><a href="#/star/${r.s.id}" aria-label="${esc(`${elements[i]}: ${STATUS_SHORT[st]}`)}">${glyph(st)}</a></td>`;
+        }).join("")}</tr>`).join("");
+    }).join("");
+    return `<div class="card"><div class="table-wrap"><table class="matrix el-grid">
+      <thead><tr><th></th>${elements.map((el) => `<th title="${nDet(el)} stars with a detection">${esc(el)}<div class="small muted">${nDet(el)}</div></th>`).join("")}</tr></thead>
+      <tbody>${body}</tbody></table></div></div>`;
+  }
+
+  function moleculeBarsHTML(iso, all) {
+    const bestByStar = new Map();
+    for (const r of A.records) {
+      if (!iso && sp(r.species).isotopologue) continue;
+      const m = bestByStar.get(r.species) || new Map();
+      const cur = m.get(r.star);
+      if (!cur || RANK[r.status] < RANK[cur]) m.set(r.star, r.status);
+      bestByStar.set(r.species, m);
+    }
+    const items = [...bestByStar.entries()].map(([k, m]) => {
+      const n = { detected: 0, tentative: 0, not_detected: 0 };
+      for (const st of m.values()) n[st]++;
+      return { k, n, total: m.size };
+    }).sort((a, b) => b.n.detected - a.n.detected || b.n.tentative - a.n.tentative || b.total - a.total || a.k.localeCompare(b.k));
+    const shown = all ? items : items.slice(0, 20);
+    const max = Math.max(...items.map((i) => i.total));
+    const rows = shown.map(({ k, n, total }) => {
+      const seg = (st) => n[st] ? `<span class="mb-seg ${st}" style="width:${(n[st] / max * 100).toFixed(2)}%"></span>` : "";
+      const tip = `<b>${sp(k).html}</b><br>${["detected", "tentative", "not_detected"].filter((st) => n[st]).map((st) => `${STATUS_SHORT[st]}: ${plural(n[st], "star")}`).join("<br>")}`;
+      return `<a class="mb-row" href="#/molecule/${encodeURIComponent(k)}" data-tip="${esc(tip)}">
+        <span class="mb-name">${sp(k).html}</span>
+        <span class="mb-track">${seg("detected")}${seg("tentative")}${seg("not_detected")}</span>
+        <span class="mb-n">${n.detected}${total > n.detected ? `<span class="muted"> / ${total}</span>` : ""}</span></a>`;
+    }).join("");
+    return { html: `<div class="mb">${rows}</div>`, more: items.length - shown.length, total: items.length };
+  }
+
+  function attentionSVG(stars) {
+    const pts = stars.map((s) => {
+      const recs = A.records.filter((r) => r.star === s.id);
+      return { s, x: new Set(recs.map((r) => r.bibcode)).size, y: aggregate(recs).filter((a) => a.status === "detected").length };
+    }).filter((p) => p.x > 0);
+    const W = 720, H = 360, L = 48, R = 16, T = 14, B = 44;
+    // y on log(1 + n): most stars have one to three species, a few have tens
+    const xm = Math.max(...pts.map((p) => p.x)) + 1, yMax = Math.max(...pts.map((p) => p.y));
+    const yt = [0, 1, 2, 5, 10, 20, 50, 100].filter((v, i, a) => v <= yMax || a[i - 1] < yMax);
+    const ym = Math.log1p(yt[yt.length - 1]);
+    const X = (v) => L + (v / xm) * (W - L - R), Y = (v) => H - B - (Math.log1p(v) / ym) * (H - T - B);
+    let g = "";
+    g += yt.map((v) => `<line class="gridline" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text class="axis-label" x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`).join("");
+    for (let v = 1; v < xm; v++) g += `<text class="axis-label" x="${X(v)}" y="${H - B + 18}" text-anchor="middle">${v}</text>`;
+    g += `<line class="axis" x1="${L}" x2="${W - R}" y1="${Y(0)}" y2="${Y(0)}"/>`;
+    const groups = new Map();
+    for (const p of pts) { const k = `${p.x},${p.y}`; (groups.get(k) || groups.set(k, []).get(k)).push(p); }
+    let dots = "", labels = "";
+    const placed = yt.map((v) => [L - 34, Y(v) - 10, L, Y(v) + 4]);  // keep labels off the tick labels
+    for (const list of [...groups.values()].sort((a, b) => b.length - a.length)) {
+      const { x, y } = list[0], cx = X(x), cy = Y(y);
+      const tip = list.length === 1 ? `<b>${esc(list[0].s.name)}</b><br>${esc(list[0].s.type)}<br>${plural(y, "species")} detected · ${plural(x, "paper")}`
+        : `<b>${list.length} stars</b> · ${plural(y, "species")} detected · ${plural(x, "paper")}<br>${list.map((p) => esc(p.s.name)).join(", ")}`;
+      if (list.length === 1) {
+        const s = list[0].s;
+        dots += `<a href="#/star/${s.id}" data-tip="${esc(tip)}"><circle class="at-dot" cx="${cx}" cy="${cy}" r="6" style="fill:${starColor(s)}"/><circle class="hit" cx="${cx}" cy="${cy}" r="11"/></a>`;
+        if (y >= 7) labels += placeLabel(placed, cx, cy, 6, s.name, "sky-label at-label");
+      } else {
+        const r = 6 + 1.6 * Math.sqrt(list.length - 1);
+        dots += `<g data-tip="${esc(tip)}"><circle class="at-group" cx="${cx}" cy="${cy}" r="${r.toFixed(1)}"/><text class="at-n" x="${cx}" y="${cy + 4}" text-anchor="middle">${list.length}</text><circle class="hit" cx="${cx}" cy="${cy}" r="${Math.max(r, 11)}"/></g>`;
+      }
+    }
+    g += `<text class="axis-title" x="${(L + W - R) / 2}" y="${H - 6}" text-anchor="middle">Papers in the atlas with a record of the star</text>`;
+    g += `<text class="axis-title" transform="translate(13,${(T + H - B) / 2}) rotate(-90)" text-anchor="middle">Species detected (log scale)</text>`;
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Species detected against papers, one dot per star">${g}${dots}${labels}</svg>`;
+  }
+
+  function viewViz() {
+    const curated = A.stars.filter((s) => s.status === "curated");
+    const types = [...new Set(curated.map((s) => s.type))].sort();
+    const state = { type: "", iso: false, all: false };
+    app.innerHTML = `
+      <div class="crumbs"><a href="#/">Atlas</a> / Visualizations</div>
+      <h1>Visualizations</h1>
+      <p class="lede" style="margin:10px 0 8px">Summary graphics of the inventories: where the stars are, which elements and molecules are seen around them, and how much each star has been observed. They count records and show presence; values from different papers are never placed on a shared axis.</p>
+
+      <section>
+        <div class="toolbar"><h2 style="margin:0">Where the stars are</h2>
+          <label class="small">Class <select id="vz-type" class="cx-input cx-small"><option value="">All (${curated.length})</option>${types.map((t) => `<option value="${esc(t)}">${esc(t)} (${curated.filter((s) => s.type === t).length})</option>`).join("")}</select></label></div>
+        <div class="card pad sky-card"><div class="chart sky" id="vz-map"></div>
+          <p class="small muted" id="vz-map-note" style="margin:6px 0 0"></p></div>
+      </section>
+
+      <section>
+        <h2>Elements seen around each star</h2>
+        <p class="small muted" style="margin:-4px 0 12px">A cell is filled when a molecule carrying the element has a record toward the star, with its best status; a dot means no record of any such molecule (not covered, or not reported). Columns are ordered by the number of stars with a detection. Many stars have only CO, so C and O dominate: this is what was searched as much as what is there.</p>
+        <div class="legend small" style="margin-bottom:10px"><span>${glyph("detected")}Detected</span><span>${glyph("tentative")}Tentative only</span><span>${glyph("not_detected")}Non-detections only</span><span><span class="dash">·</span>No record</span></div>
+        <div id="vz-elements">${elementGridHTML(curated)}</div>
+      </section>
+
+      <section>
+        <div class="toolbar"><h2 style="margin:0">Most-detected molecules</h2>
+          <label class="cx-toggle small"><input type="checkbox" id="vz-iso"> Isotopologues</label></div>
+        <p class="small muted" style="margin:-4px 0 12px">Stars per species, by the best status any paper reports for the star: <span class="mb-key detected"></span> detected, <span class="mb-key tentative"></span> tentative only, <span class="mb-key not_detected"></span> non-detections only. The number is stars with a detection, out of stars with any record.</p>
+        <div class="card pad" id="vz-mols"></div>
+      </section>
+
+      <section>
+        <h2>Inventory and attention</h2>
+        <p class="small muted" style="margin:-4px 0 12px">One dot per star: species detected against the papers in the atlas that report on it. Stars sharing a point are drawn as one grey dot with their number. The richest inventories belong to the most-observed stars, so a short inventory often means few searches rather than poor chemistry. Only the years extracted so far are counted.</p>
+        <div class="card pad"><div class="chart at" id="vz-att">${attentionSVG(curated)}</div></div>
+      </section>`;
+
+    const renderMap = () => {
+      const list = curated.filter((s) => !state.type || s.type === state.type).map((s) => {
+        const det = aggregate(A.records.filter((r) => r.star === s.id)).filter((a) => a.status === "detected");
+        return { s, n: det.length, ra: sexa(s.ra, true), dec: sexa(s.dec, false) };
+      });
+      const located = list.filter((r) => r.ra != null && r.dec != null), missing = list.filter((r) => r.ra == null || r.dec == null);
+      const map = document.getElementById("vz-map");
+      map.innerHTML = skyMapSVG(located);
+      wireTooltips(map);
+      document.getElementById("vz-map-note").innerHTML = `${plural(located.length, "star")} with coordinates. Colour as the star icons (from T<sub>eff</sub>); dot area grows with the species detected; the eight richest are named.`
+        + (missing.length ? ` ${missing.length} ${missing.length === 1 ? "star has" : "stars have"} no coordinates yet (not resolved in SIMBAD): ${missing.map((r) => esc(r.s.name)).join(", ")}.` : "");
+    };
+    const renderMols = () => {
+      const box = document.getElementById("vz-mols"), m = moleculeBarsHTML(state.iso, state.all);
+      box.innerHTML = m.html + (m.more || state.all ? `<button class="link-button small" id="vz-more" style="margin-top:10px">${state.all ? "Show the top 20" : `Show all ${m.total}`}</button>` : "");
+      wireTooltips(box);
+      document.getElementById("vz-more")?.addEventListener("click", () => { state.all = !state.all; renderMols(); });
+    };
+    document.getElementById("vz-type").addEventListener("change", (e) => { state.type = e.target.value; renderMap(); });
+    document.getElementById("vz-iso").addEventListener("change", (e) => { state.iso = e.target.checked; renderMols(); });
+    renderMap(); renderMols();
+    wireTooltips(document.getElementById("vz-elements"));
+    wireTooltips(document.getElementById("vz-att"));
+  }
+
   function viewPapers() {
     const starName = (id) => byId[id]?.name || id;
     const rows = [...A.papers].sort((a, b) => b.year - a.year).map((p) => {
@@ -1838,7 +1983,7 @@
     route.params = new URLSearchParams(query);
     setActiveNav(name);
     tooltip.hidden = true;
-    const views = { "": viewHome, stars: viewStars, star: () => viewStar(decodeURIComponent(arg)), molecules: viewMolecules, compare: viewCompare, molecule: () => viewMolecule(decodeURIComponent(arg)), papers: viewPapers, method: viewMethod };
+    const views = { "": viewHome, stars: viewStars, star: () => viewStar(decodeURIComponent(arg)), molecules: viewMolecules, compare: viewCompare, molecule: () => viewMolecule(decodeURIComponent(arg)), papers: viewPapers, visualizations: viewViz, method: viewMethod };
     (views[name] || viewHome)();
     window.scrollTo(0, 0);
   }
