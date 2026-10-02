@@ -1,10 +1,10 @@
 {
  "year": 2024,
- "query_version": 2,
- "protocol": "docs/protocol.md, version 2 (2026-09-30)",
- "run": "2026-09-30T22:04:49+00:00",
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-02T18:33:55+00:00",
  "counts": {
-  "Q1": 61
+  "Q1": 62
  },
  "hits": [
   {
@@ -983,6 +983,25 @@
    "doi": "10.3847/1538-4357/ad8349",
    "doctype": "article",
    "arxiv": "2410.13119",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2024BSRSL..93...58R",
+   "title": "Caught in flagrante delicto: Evidence for past mass transfer in massive binaries?",
+   "year": 2024,
+   "authors": [
+    "Rauw, G."
+   ],
+   "n_authors": 1,
+   "pub": "Bulletin de la Societe Royale des Sciences de Liege",
+   "volume": "93",
+   "page": "58",
+   "doi": "10.25518/0037-9565.12266",
+   "doctype": "article",
+   "arxiv": "2411.00793",
    "queries": [
     "Q1"
    ],

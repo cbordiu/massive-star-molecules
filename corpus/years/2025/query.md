@@ -1,17 +1,17 @@
 # Identification, 2025
 
-Run 2026-09-30T10:49:59+00:00 (NASA ADS API). Query version 2; protocol: docs/protocol.md, version 2 (2026-09-30).
+Run 2026-10-02T18:34:21+00:00 (NASA ADS API). Query version 4; protocol: docs/protocol.md, version 7 (2026-10-02).
 
-Unique hits: **61**.
+Unique hits: **62**.
 
 | Query | Hits |
 |---|---:|
-| Q1 | 61 |
+| Q1 | 62 |
 
 ## Exact strings
 
 **Q1**
 
 ```
-collection:astronomy doctype:article property:refereed year:2025 abs:("luminous blue variable" OR LBV OR "yellow hypergiant" OR hypergiant OR "yellow supergiant" OR "post-red supergiant" OR "red supergiant" OR RSG OR "B[e] supergiant" OR "B[e] star" OR "sgB[e]" OR "Wolf-Rayet" OR "WR star" OR "WR nebula" OR "ring nebula" OR "evolved massive star" OR "massive evolved star") abs:(molecul* OR "CO" OR "carbon monoxide" OR SiO OR HCN OR HNC OR "HCO+" OR "N2H+" OR NH3 OR ammonia OR H2O OR water OR "SO" OR SO2 OR "CN" OR "H2" OR TiO OR AlO OR chemistry OR bandhead OR "band head")
+collection:astronomy doctype:article property:refereed year:2025 abs:("luminous blue variable" OR LBV OR "yellow hypergiant" OR hypergiant OR "yellow supergiant" OR "post-red supergiant" OR "red supergiant" OR RSG OR "B[e] supergiant" OR "B[e] star" OR "sgB[e]" OR "Wolf-Rayet" OR "WR star" OR "WR nebula" OR "ring nebula" OR "evolved massive star" OR "massive evolved star" OR "evolved massive binary") abs:(molecul* OR "CO" OR "carbon monoxide" OR SiO OR HCN OR HNC OR "HCO+" OR "N2H+" OR NH3 OR ammonia OR H2O OR water OR "SO" OR SO2 OR "CN" OR "H2" OR TiO OR AlO OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO)
 ```

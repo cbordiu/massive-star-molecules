@@ -1,10 +1,10 @@
 {
  "year": 2025,
- "query_version": 2,
- "protocol": "docs/protocol.md, version 2 (2026-09-30)",
- "run": "2026-09-30T10:49:59+00:00",
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-02T18:34:21+00:00",
  "counts": {
-  "Q1": 61
+  "Q1": 62
  },
  "hits": [
   {
@@ -545,6 +545,27 @@
    "doi": "10.1051/0004-6361/202556304",
    "doctype": "article",
    "arxiv": "2507.05803",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2025AJ....169..230H",
+   "title": "The Infrared-bright SW Knots in the Complex Ejecta of VY CMa",
+   "year": 2025,
+   "authors": [
+    "Humphreys, Roberta M.",
+    "Jones, Terry J.",
+    "Davidson, Kris"
+   ],
+   "n_authors": 7,
+   "pub": "The Astronomical Journal",
+   "volume": "169",
+   "page": "230",
+   "doi": "10.3847/1538-3881/adbbf1",
+   "doctype": "article",
+   "arxiv": "2503.01995",
    "queries": [
     "Q1"
    ],

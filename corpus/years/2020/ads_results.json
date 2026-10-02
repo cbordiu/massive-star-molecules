@@ -1,10 +1,10 @@
 {
  "year": 2020,
- "query_version": 2,
- "protocol": "docs/protocol.md, version 2 (2026-09-30)",
- "run": "2026-09-30T22:32:55+00:00",
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-02T18:33:21+00:00",
  "counts": {
-  "Q1": 40
+  "Q1": 41
  },
  "hits": [
   {
@@ -796,6 +796,27 @@
    "doi": "10.1093/mnras/staa2299",
    "doctype": "article",
    "arxiv": "2009.11600",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.499.5269G",
+   "title": "Eta carinae and the homunculus: far infrared/submillimetre spectral lines detected with the Herschel Space Observatory",
+   "year": 2020,
+   "authors": [
+    "Gull, T. R.",
+    "Morris, P. W.",
+    "Black, J. H."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "499",
+   "page": "5269",
+   "doi": "10.1093/mnras/staa3113",
+   "doctype": "article",
+   "arxiv": "2010.02351",
    "queries": [
     "Q1"
    ],

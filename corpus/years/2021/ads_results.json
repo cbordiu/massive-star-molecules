@@ -1,10 +1,10 @@
 {
  "year": 2021,
- "query_version": 2,
- "protocol": "docs/protocol.md, version 2 (2026-09-30)",
- "run": "2026-09-30T22:31:10+00:00",
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-02T18:33:28+00:00",
  "counts": {
-  "Q1": 40
+  "Q1": 41
  },
  "hits": [
   {
@@ -464,6 +464,27 @@
    "doi": "10.3847/1538-4357/abebe1",
    "doctype": "article",
    "arxiv": "2103.03887",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2021ApJ...914..117T",
+   "title": "SOFIA FEEDBACK Survey: Exploring the Dynamics of the Stellar Wind-Driven Shell of RCW 49",
+   "year": 2021,
+   "authors": [
+    "Tiwari, M.",
+    "Karim, R.",
+    "Pound, M. W."
+   ],
+   "n_authors": 16,
+   "pub": "The Astrophysical Journal",
+   "volume": "914",
+   "page": "117",
+   "doi": "10.3847/1538-4357/abf6ce",
+   "doctype": "article",
+   "arxiv": "2104.04276",
    "queries": [
     "Q1"
    ],

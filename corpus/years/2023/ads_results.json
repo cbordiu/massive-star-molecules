@@ -1,8 +1,8 @@
 {
  "year": 2023,
- "query_version": 2,
- "protocol": "docs/protocol.md, version 2 (2026-09-30)",
- "run": "2026-09-30T22:27:03+00:00",
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-02T18:33:49+00:00",
  "counts": {
   "Q1": 40
  },

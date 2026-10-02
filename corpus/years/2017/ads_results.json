@@ -1,10 +1,10 @@
 {
  "year": 2017,
- "query_version": 2,
- "protocol": "docs/protocol.md, version 2 (2026-09-30)",
- "run": "2026-09-30T22:38:56+00:00",
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-02T18:32:46+00:00",
  "counts": {
-  "Q1": 32
+  "Q1": 34
  },
  "hits": [
   {
@@ -238,6 +238,26 @@
    "phase": 1
   },
   {
+   "bibcode": "2017ARep...61..833T",
+   "title": "Formation of close binary black holes merging due to gravitational-wave radiation",
+   "year": 2017,
+   "authors": [
+    "Tutukov, A. V.",
+    "Cherepashchuk, A. M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy Reports",
+   "volume": "61",
+   "page": "833",
+   "doi": "10.1134/S1063772917100092",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
    "bibcode": "2017Ap&SS.362..168K",
    "title": "Suggestion for the detection of TiO<SUB>2</SUB> in interstellar medium",
    "year": 2017,
@@ -316,6 +336,27 @@
    "doi": "10.3847/1538-4357/836/1/65",
    "doctype": "article",
    "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2017ApJ...842...79M",
+   "title": "η Carinae's Dusty Homunculus Nebula from Near-infrared to Submillimeter Wavelengths: Mass, Composition, and Evidence for Fading Opacity",
+   "year": 2017,
+   "authors": [
+    "Morris, Patrick W.",
+    "Gull, Theodore R.",
+    "Hillier, D. John"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "842",
+   "page": "79",
+   "doi": "10.3847/1538-4357/aa71b3",
+   "doctype": "article",
+   "arxiv": "1706.05112",
    "queries": [
     "Q1"
    ],
