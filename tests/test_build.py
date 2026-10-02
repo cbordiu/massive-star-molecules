@@ -112,6 +112,19 @@ class Parsing(unittest.TestCase):
         self.assertEqual(c("345.8 GHz"), [[345.8, 345.8]])
         self.assertEqual(c("J=3-2 and 6-5 lines"), [])
         self.assertAlmostEqual(c("2.29–2.45 µm")[0][0], 122364.269, places=2)
+        self.assertAlmostEqual(c("2.2 \U0001D707m - 2.4 \U0001D707m")[0][0], 124913.524, places=2)
+        self.assertAlmostEqual(c("3.98-4.15 \U0001D707m")[0][1], 75324.738, places=2)
+        self.assertAlmostEqual(c("4500 - 9000 Å")[0][0], 333102.731, places=2)
+        self.assertEqual(c("G750M tilt 7795 Å"), [[384595.841, 384595.841]])  # 'G750M' is a name, not a number
+        self.assertEqual(c("CO J=2-1"), [])
+        self.assertEqual(c("12CO J=2-1, center 230.513 GHz, VLSR -58.74 to +140.63 km s-1"), [[230.513, 230.513]])
+        self.assertEqual(c("216.20 - 235.45 GHz (four 1.875 GHz spw centred at 217.090, 219.974 GHz)"),
+                         [[216.2, 235.45], [217.09, 217.09], [219.974, 219.974]])
+        self.assertEqual(c("343.6-345.4, 355.5-357.3GHz"), [[343.6, 345.4], [355.5, 357.3]])
+        self.assertEqual(c("1.875 GHz line spw covering CO(2-1) at 230.538 GHz"), [[230.538, 230.538]])
+        self.assertAlmostEqual(c("1.8 < λ < 2.4µm")[0][1], 166551.366, places=2)
+        self.assertEqual(c("CO 4-3 461.0407 GHz"), [[461.041, 461.041]])
+        self.assertEqual(c("±90 kms-1 centred on the CO J = 2 - 1 line at 230.538 GHz"), [[230.538, 230.538]])
 
     def test_species_canonical(self):
         self.assertEqual(build_site.canonical("12CO")[0], "CO")

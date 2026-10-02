@@ -219,24 +219,44 @@ def formula_html(key: str) -> str:
 C_UM_GHZ = 299792.458  # c in µm·GHz: nu[GHz] = C_UM_GHZ / lambda[µm]
 _TO_GHZ = {"thz": lambda v: v * 1e3, "ghz": lambda v: v, "mhz": lambda v: v / 1e3,
            "µm": lambda v: C_UM_GHZ / v, "um": lambda v: C_UM_GHZ / v, "μm": lambda v: C_UM_GHZ / v,
-           "micron": lambda v: C_UM_GHZ / v, "mm": lambda v: C_UM_GHZ / (v * 1e3)}
+           "micron": lambda v: C_UM_GHZ / v, "mm": lambda v: C_UM_GHZ / (v * 1e3),
+           "nm": lambda v: C_UM_GHZ / (v / 1e3), "å": lambda v: C_UM_GHZ / (v / 1e4)}
 _NUM = r"\d+(?:\.\d+)?"
+_UNIT = r"thz|ghz|mhz|µm|μm|um|microns?|mm|nm|å"
 
 
 def coverage_ghz(text: str) -> list[list[float]]:
     """Frequency ranges in GHz from a coverage string as written, e.g.
     '211.4–215.2 and 226.8–230.6 GHz', '217.00..218.87 GHz', '2.29–2.45 µm',
-    '345.8 GHz'. A number
-    without its own unit takes the next unit in the string ('211–215 and
-    227–231 GHz'). Unparsable text gives [] and the search is left out of the
-    band comparison."""
-    out, pending = [], []
-    for m in re.finditer(rf"({_NUM})\s*(?:\.\.|[-–—−]|to)\s*({_NUM})|({_NUM})|(thz|ghz|mhz|µm|μm|um|microns?|mm)\b", text or "", re.I):
+    '345.8 GHz', '4500 - 9000 Å', '2.2 𝜇m - 2.4 𝜇m'. Numbers without their own
+    unit take the next unit only when nothing but list separators comes between
+    ('211–215 and 227–231 GHz'), so the 12 of '12CO' and the 2-1 of 'J=2-1' are
+    not frequencies; a width ('1.875 GHz spw', '2 GHz wide') is not a range
+    either. Unparsable text gives [] and the search is left out of the band
+    comparison."""
+    text = (text or "").replace("\U0001D707", "µ").replace("Å", "å")  # mathematical italic mu (𝜇), ångström sign
+    # '2.2 µm - 2.4 µm': the unit written on both ends of a range
+    text = re.sub(rf"({_NUM})\s*({_UNIT})\s*([-–—−]|to)\s*({_NUM})\s*\2", r"\1\3\4 \2", text, flags=re.I)
+    text = re.sub(rf"({_NUM})\s*<\s*[λν]\s*<\s*({_NUM})", r"\1-\2", text)  # '1.8 < λ < 2.4µm'
+    end = rf"(?!\d)(?!(?!(?:{_UNIT})(?![a-z]))[A-Za-z])"  # a number may touch its unit ('240.0GHz'), no other letter
+    num = rf"(?<![A-Za-z\d.=])({_NUM}){end}"  # not part of a name ('G750M', '12CO') or a quantum number ('J=2-1')
+    unit = rf"(?<![A-Za-z])({_UNIT})(?![a-z])"
+    token = re.compile(rf"{num}\s*(?:\.\.|[-–—−\ufffd]|to)\s*({_NUM}){end}|{num}|{unit}", re.I)
+    separator = re.compile(r"[\s,;/&]*(?:(?:and|or)[\s,;/&]*)?", re.I)
+    width = re.compile(r"\s*(?:(?:line\s+)?spws?|wide|band\s*width|bandwidth|width|resolution|channels?)\b", re.I)
+    out, pending, pos = [], [], 0
+    for m in token.finditer(text):
+        gap = text[pos:m.start()]
+        # numbers apart by more than a list separator, or by bare space ('CO 4-3 461.04 GHz'), are unrelated
+        if not separator.fullmatch(gap) or (pending and not m.group(4) and not gap.strip()):
+            pending = []
+        pos = m.end()
         if m.group(4):
             conv = _TO_GHZ[m.group(4).lower().rstrip("s")]
-            for lo, hi in pending:
-                a, b = sorted((conv(lo), conv(hi)))
-                out.append([round(a, 3), round(b, 3)])
+            if not width.match(text, pos):
+                for lo, hi in pending:
+                    a, b = sorted((conv(lo), conv(hi)))
+                    out.append([round(a, 3), round(b, 3)])
             pending = []
         elif m.group(1):
             pending.append((float(m.group(1)), float(m.group(2))))
