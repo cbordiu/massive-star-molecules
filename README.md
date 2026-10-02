@@ -6,11 +6,11 @@ You can explore and compare the chemical inventory of each star, and every
 number traces back to a verbatim quote and a page in the refereed paper it came from.
 
 **Status (2026-10-02):** being rebuilt by a systematic literature search
-(`docs/protocol.md`, version 5). 2021–2025 are screened by both screeners
-and extracted: 30 included papers, 47 stars, 61 species, 364 records; the
-maser papers of 2024 and 2025 (in scope from v5) wait for the human check.
-2017–2020 are screened by screener A only
-(see Methodology). The hand-selected prototype (η Car, 15 papers,
+(`docs/protocol.md`, version 7; query version 4). 2017–2025 are screened by
+both screeners. 2019, 2021, 2022, 2023 and 2025 are extracted, 2020 all but
+one paper added by query v3: 45 included papers, 53 stars, 67 species, 416
+records. 2018 waits for extraction, 2017 for the human check, and 2024 for
+three human-check rows added in v5 (see Methodology). The hand-selected prototype (η Car, 15 papers,
 2006–2026) is archived in `archive/prototype-2026-09-30/` as a recall test.
 
 ## Why
