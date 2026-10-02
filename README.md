@@ -5,11 +5,11 @@ environments of evolved massive stars (RSGs, YHGs, LBVs, B[e] supergiants, WRs).
 You can explore and compare the chemical inventory of each star, and every
 number traces back to a verbatim quote and a page in the refereed paper it came from.
 
-**Status (2026-10-01):** being rebuilt by a systematic literature search
-(`docs/protocol.md`, version 5). 2025 and 2024 are screened by both screeners
-and extracted: 12 included papers, 33 stars, 42 species, 168 records; their
-maser papers (in scope from v5) wait for the human check. 2023 is screened by
-both screeners, its check pending. 2017–2022 are screened by screener A only
+**Status (2026-10-02):** being rebuilt by a systematic literature search
+(`docs/protocol.md`, version 5). 2021–2025 are screened by both screeners
+and extracted: 30 included papers, 47 stars, 61 species, 364 records; the
+maser papers of 2024 and 2025 (in scope from v5) wait for the human check.
+2017–2020 are screened by screener A only
 (see Methodology). The hand-selected prototype (η Car, 15 papers,
 2006–2026) is archived in `archive/prototype-2026-09-30/` as a recall test.
 
@@ -255,7 +255,7 @@ Only facts, short quotes and links (DOI, arXiv, ADS) are published.
 ## Roadmap
 
 - [ ] Known-answer set: 10–15 papers extracted by hand; measure what the extraction model gets right and what it misses before scaling.
-- [x] Second, independent screener (gpt-6.1-sol, protocol v4), run on 2023–2025; 2017–2022 still to run.
+- [x] Second, independent screener (gpt-6.1-sol, protocol v4), run on 2021–2025; 2017–2020 still to run.
 - [ ] Second extraction model and a review queue for disagreements, once the known-answer set can score them.
 - [ ] Identifiers: SIMBAD for stars, CDMS species tags for molecules, frequencies matched against Splatalogue.
 - [ ] Scale to the queued stars (AG Car, HD 87643, HR 5171 A, IRC +10420, AFGL 2343, VY CMa, AFGL 2298), then the ULISSES sample.

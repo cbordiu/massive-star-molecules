@@ -1,6 +1,6 @@
 # TODO
 
-Open work, as of 2026-10-01. The long-term plan is in README "Roadmap".
+Open work, as of 2026-10-02. The long-term plan is in README "Roadmap".
 
 ## Discovery, by year
 
@@ -16,7 +16,7 @@ Open work, as of 2026-10-01. The long-term plan is in README "Roadmap".
 - [ ] **2025 human check, rows 19–20** (added for protocol v5): maser papers
   2025PASJ...77..459S and 2025PASJ...77..733T (split: B says EX-TARGET). Then
   `make extract-year Y=2025`.
-- [ ] **2017–2022:** screener B (`make year Y=<year>`, ~11k Codex tokens per
+- [ ] **2017–2020:** screener B (`make year Y=<year>`, ~11k Codex tokens per
   abstract), the human check, then extraction (~$1 per paper).
 
 ## Data quality
@@ -28,6 +28,12 @@ Open work, as of 2026-10-01. The long-term plan is in README "Roadmap".
   separate entry (from 2023Galax..11...76K): the overrides would merge them.
   The two papers class it differently (post-RSG vs YHG); decide which class the
   merged star shows.
+- [ ] **2021ApJ...920L..38S** (NML Cyg, 1 mm survey): review the
+  isotopologues. The paper reports 13C, 29Si and 30Si isotopologues of CO,
+  HCN, SiO and SiS, but the extraction (re-run 2026-10-02) has no isotopologue
+  record; the interrupted first run had only 13CO and H13CN, from one general
+  sentence. Decide whether such lists should give records (a prompt change is a
+  contract change) or add them by re-run.
 - [ ] **Known-answer set** (`extractions/bench/known_answers.json`): check the
   draft by hand; it is the only measure of extraction recall.
 
