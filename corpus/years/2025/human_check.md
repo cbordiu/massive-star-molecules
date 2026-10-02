@@ -52,3 +52,28 @@ Rows this check did not list before. The verdicts above are kept.
 | # | Bibcode | Title | Screening | Quote | Verdict | Note |
 |---|---|---|---|---|---|---|
 | 18 | 2025MNRAS.541.3913Y | Chemical abundances and small-scale gas kinematics in the local star-forming gal | A exclude EX-TARGET; B exclude EX-TARGET | We present a detailed spectroscopic study of ionized gas in the nearby (<inline-formula><tex-math>$D\sim 3.3$</tex-math></inline-formula> Mpc) dwarf galaxy NGC  | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 19 | 2025PASJ...77..459S | First VLBI imaging of SiO v = 0, J = 1→0 masers in VY Canis Majoris | **maser** A exclude EX-MASER; B exclude EX-MASER | We have achieved the first VLBI detections of the ground vibrational state (v = 0) <SUP>28</SUP>SiO (hereafter, SiO) and <SUP>29</SUP>SiO masers | agree |  |
+| 20 | 2025PASJ...77..733T | Nuclear stellar disk-like nature in the kinematics of SiO maser stars around Sag | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | We used the archive data in the SiO <inline-formula><tex-math>$v=1$</tex-math></inline-formula>, J = 2─1 emission line | overturn | Sgr A* paper |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 21 | 2025AJ....169..230H | The Infrared-bright SW Knots in the Complex Ejecta of VY CMa | A include IN; B include IN | we combine the proper motions from the Hubble Space Telescope images, and infrared fluxes from 2 to 12 μm with the <SUP>12</SUP>CO images from ALMA | agree |  |
