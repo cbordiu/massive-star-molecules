@@ -34,6 +34,29 @@ Open work, as of 2026-10-02. The long-term plan is in README "Roadmap".
   record; the interrupted first run had only 13CO and H13CN, from one general
   sentence. Decide whether such lists should give records (a prompt change is a
   contract change) or add them by re-run.
+- [ ] **2021MNRAS.500.5500B** (AG Car): the two "isotopic ratios" are wrong.
+  R12/13 = 25 ± 4 is a CO/13CO J=2-1 line-intensity ratio, not 12C/13C; the
+  ≈ 30 from N(CO)/N(13CO) is the isotopic ratio, but is shown as exact. Both
+  sit on the 13CO record, not CO (the numerator), and the completeness pass
+  added the second quantity of a kind the record already had. Proposed: the
+  prompt says line ratios are not `isotopic_ratio` (contract change), the
+  completeness merge in `extract.py` refuses a duplicate kind, then re-run.
+- [ ] **2023A&A...678A..55R** (IRAS 18576+0341): N2H+ has two records from the
+  same paper, one detected and one not detected. Check whether these are two
+  regions or an extraction error (one record per species per target).
+- [ ] **Disagreements between papers**: nothing compares papers, and the
+  overview pages (molecule cards, Compare matrix, star summaries) show the best
+  status per star and species, so "detected" hides a non-detection elsewhere.
+  Add a deterministic check in `build_site.py` (no model) that flags every
+  star-species pair whose papers disagree, and show it with each paper's
+  search (band, sensitivity, beam) instead of resolving it. Cases on
+  2026-10-02: NML Cyg Si18O (detected 2022AJ....164..230S, not detected
+  2022MNRAS.510..383A) and C18O (not detected 2022MNRAS.510..383A, detected
+  2025A&A...698A.179D).
+- [ ] **Contested detections** (contract change): papers that confirm or
+  dispute an earlier report ("we do not confirm the X reported by Y") are not
+  captured. Add a field for it, with quote and the cited paper; useful for the
+  review of early-type supergiants.
 - [ ] **Known-answer set** (`extractions/bench/known_answers.json`): check the
   draft by hand; it is the only measure of extraction recall.
 
