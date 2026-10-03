@@ -1,18 +1,18 @@
 # TODO
 
-Open work, as of 2026-10-02. The long-term plan is in README "Roadmap".
+Open work, as of 2026-10-03. The long-term plan is in README "Roadmap".
 
 ## Discovery, by year
 
-- [ ] **2024 human check, rows 20–22** (added for protocol v5): maser papers
-  2024A&A...688A.143M and 2024AJ....168...53Y (the earlier "agree" is asked
-  again), and a sample top-up, 2024MNRAS.528L..38D. Then
-  `make extract-year Y=2024`.
+- [ ] **2024:** extract the two maser papers passed in the human check of rows
+  20–22, 2024A&A...688A.143M and 2024AJ....168...53Y: `make extract-year Y=2024`.
 - [ ] **2017 human check** (25 rows, both screeners done; the η Car paper
   2017ApJ...842...79M came in with query v4). Then `make extract-year Y=2017`.
-- [ ] **2018:** human check passed; `make extract-year Y=2018` (~$1 per paper).
-- [ ] **2020:** extract 2020MNRAS.499.5269G (η Car, Herschel; added by query
-  v3, verdict given): `make extract-year Y=2020` (only that paper).
+- [ ] **2016 human check** (22 rows, both screeners done). Then
+  `make extract-year Y=2016`.
+- [ ] **2012–2015:** searched and screened by A, not yet committed; screener B
+  stopped on the Codex usage limit (2015: 4 hits failed). Run screener B, commit
+  the search and screening, then the human check.
 - [ ] **Phase 2** will need to recover the prototype papers whose abstracts name
   no stellar class (2018MNRAS.474.4988S, 2018A&A...612A..48W,
   2019MNRAS.490.1570B, 2022ApJ...935...76Z, 2022MNRAS.517...47A;
