@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-10-03T11:30:19+00:00",
+ "generated": "2026-10-03T12:40:28+00:00",
  "corpus_query": "Query version 4 (docs/protocol.md, version 7 (2026-10-02)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -3925,7 +3925,7 @@ window.ATLAS = {
    "sp_class": "B"
   },
   {
-   "id": "f01",
+   "id": "fmr2006-1",
    "status": "curated",
    "names_seen": [
     "F01"
@@ -3935,11 +3935,30 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "F01",
+   "resolved": true,
+   "simbad_id": "[FMR2006]  1",
+   "resolved_by": "[FMR2006] 1",
+   "name": "[FMR2006] 1",
+   "otype": "s*r",
    "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F01",
+   "ra": "18 37 56.30",
+   "dec": "-06 52 32.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%201",
+   "aliases": [
+    "2MASS J18375629-0652322",
+    "Gaia DR2 4252922697215235456",
+    "Gaia DR3 4252922697215235456",
+    "TIC 6841341",
+    "[FMR2006] 1"
+   ],
+   "overrides": {
+    "F01": {
+     "simbad_query": "[FMR2006] 1",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F01 at 18 37 56.29 -06 52 32.2, within 0.31\" of [FMR2006] 1 (18 37 56.30 -06 52 32.1); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 1",
    "params": [
     {
      "target": "F01",
@@ -4177,858 +4196,13 @@ window.ATLAS = {
    "type_source": {
     "from": "paper",
     "name": "F01",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F01 at 18 37 56.29 -06 52 32.2, within 0.31\" of [FMR2006] 1 (18 37 56.30 -06 52 32.1); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": "M"
   },
   {
-   "id": "f02",
-   "status": "curated",
-   "names_seen": [
-    "F02"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F02",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F02",
-   "params": [
-    {
-     "target": "F02",
-     "param": "luminosity",
-     "value": "5.56",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 5.56,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "5.56"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "teff",
-     "value": "3660",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 3660,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "3660"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "spectral_type",
-     "value": "M2",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "radius",
-     "value": "1500",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 1500,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "1500"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "systemic_velocity",
-     "value": "120.5",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 120.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "120.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "expansion_velocity",
-     "value": "10",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 10,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "10"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "mass_loss_rate",
-     "value": "1.8e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 1.8e-06,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "1.8"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "mass_loss_rate",
-     "value": "5.18e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 5.18e-06,
-     "origin": "adopted",
-     "cited": "Beasor et al. (2020)",
-     "note": "SED-based Ṁ_SED",
-     "audit": {
-      "tokens": [
-       "5.18"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "distance",
-     "value": "6600",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": 6.6,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 distance",
-     "audit": {
-      "tokens": [
-       "6600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "initial_mass",
-     "value": "25",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 25,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008; Beasor et al. 2020",
-     "note": "cluster RSGs",
-     "audit": {
-      "tokens": [
-       "25"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "age",
-     "value": "12",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 12,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 cluster age",
-     "audit": {
-      "tokens": [
-       "12"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "shell_size",
-     "value": "400",
-     "unit": "R_star",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "CO envelope radius",
-     "audit": {
-      "tokens": [
-       "400"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    }
-   ],
-   "type_source": {
-    "from": "paper",
-    "name": "F02",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "f03",
-   "status": "curated",
-   "names_seen": [
-    "F03"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F03",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F03",
-   "params": [
-    {
-     "target": "F03",
-     "param": "luminosity",
-     "value": "5.24",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 5.24,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "5.24"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "teff",
-     "value": "3450",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 3450,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "3450"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "spectral_type",
-     "value": "M5",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "radius",
-     "value": "1200",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 1200,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "1200"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "systemic_velocity",
-     "value": "123.5",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 123.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "123.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "expansion_velocity",
-     "value": "13",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 13,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "13"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "mass_loss_rate",
-     "value": "3.2e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 3.2e-06,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "3.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "luminosity",
-     "value": "5.33",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 5.33,
-     "origin": "adopted",
-     "cited": "Beasor et al. (2020)",
-     "note": "updated luminosity, alternative to Davies et al. 2008",
-     "audit": {
-      "tokens": [
-       "5.33"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "mass_loss_rate",
-     "value": "4.18e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 4.18e-06,
-     "origin": "adopted",
-     "cited": "Beasor et al. (2020)",
-     "note": "SED-based Ṁ_SED",
-     "audit": {
-      "tokens": [
-       "4.18"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "distance",
-     "value": "6600",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": 6.6,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 distance",
-     "audit": {
-      "tokens": [
-       "6600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "initial_mass",
-     "value": "25",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 25,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008; Beasor et al. 2020",
-     "note": "cluster RSGs",
-     "audit": {
-      "tokens": [
-       "25"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "age",
-     "value": "12",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 12,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 cluster age",
-     "audit": {
-      "tokens": [
-       "12"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "shell_size",
-     "value": "600",
-     "unit": "R_star",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "CO envelope radius",
-     "audit": {
-      "tokens": [
-       "600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    }
-   ],
-   "type_source": {
-    "from": "paper",
-    "name": "F03",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "f04",
-   "status": "curated",
-   "names_seen": [
-    "F04"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F04",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F04",
-   "params": [
-    {
-     "target": "F04",
-     "param": "luminosity",
-     "value": "5.32",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 5.32,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "5.32"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "teff",
-     "value": "3752",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 3752,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "3752"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "spectral_type",
-     "value": "M1",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "radius",
-     "value": "1100",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 1100,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "1100"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "systemic_velocity",
-     "value": "123.5",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 123.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "123.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "expansion_velocity",
-     "value": "15",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 15,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "15"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "mass_loss_rate",
-     "value": "4.0e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 4e-06,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "4.0"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "distance",
-     "value": "6600",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": 6.6,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 distance",
-     "audit": {
-      "tokens": [
-       "6600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "initial_mass",
-     "value": "25",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 25,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008; Beasor et al. 2020",
-     "note": "cluster RSGs",
-     "audit": {
-      "tokens": [
-       "25"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "age",
-     "value": "12",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 12,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 cluster age",
-     "audit": {
-      "tokens": [
-       "12"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F04",
-     "param": "shell_size",
-     "value": "600",
-     "unit": "R_star",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "CO envelope radius",
-     "audit": {
-      "tokens": [
-       "600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    }
-   ],
-   "type_source": {
-    "from": "paper",
-    "name": "F04",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "f05",
-   "status": "curated",
-   "names_seen": [
-    "F05"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F05",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F05",
-   "params": [],
-   "type_source": {
-    "from": "paper",
-    "name": "F05",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "f06",
-   "status": "curated",
-   "names_seen": [
-    "F06"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F06",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F06",
-   "params": [],
-   "type_source": {
-    "from": "paper",
-    "name": "F06",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "f07",
-   "status": "curated",
-   "names_seen": [
-    "F07"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F07",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F07",
-   "params": [],
-   "type_source": {
-    "from": "paper",
-    "name": "F07",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "f08",
-   "status": "curated",
-   "names_seen": [
-    "F08"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F08",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F08",
-   "params": [],
-   "type_source": {
-    "from": "paper",
-    "name": "F08",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "f09",
-   "status": "curated",
-   "names_seen": [
-    "F09"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F09",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F09",
-   "params": [],
-   "type_source": {
-    "from": "paper",
-    "name": "F09",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "f10",
+   "id": "fmr2006-10",
    "status": "curated",
    "names_seen": [
     "F10"
@@ -5038,22 +4212,41 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "F10",
+   "resolved": true,
+   "simbad_id": "[FMR2006] 10",
+   "resolved_by": "[FMR2006] 10",
+   "name": "[FMR2006] 10",
+   "otype": "s*r",
    "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F10",
+   "ra": "18 37 59.54",
+   "dec": "-06 53 31.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2010",
+   "aliases": [
+    "2MASS J18375952-0653319",
+    "Gaia DR2 4252875761812621056",
+    "Gaia DR3 4252875761812621056",
+    "TIC 6841551",
+    "[FMR2006] 10"
+   ],
+   "overrides": {
+    "F10": {
+     "simbad_query": "[FMR2006] 10",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F10 at 18 37 59.53 -06 53 31.9, within 0.31\" of [FMR2006] 10 (18 37 59.54 -06 53 31.9); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 10",
    "params": [],
    "type_source": {
     "from": "paper",
     "name": "F10",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F10 at 18 37 59.53 -06 53 31.9, within 0.31\" of [FMR2006] 10 (18 37 59.54 -06 53 31.9); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
-   "id": "f11",
+   "id": "fmr2006-11",
    "status": "curated",
    "names_seen": [
     "F11"
@@ -5063,22 +4256,41 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "F11",
+   "resolved": true,
+   "simbad_id": "[FMR2006] 11",
+   "resolved_by": "[FMR2006] 11",
+   "name": "[FMR2006] 11",
+   "otype": "s*r",
    "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F11",
+   "ra": "18 37 51.73",
+   "dec": "-06 51 49.8",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2011",
+   "aliases": [
+    "2MASS J18375172-0651499",
+    "Gaia DR2 4252922972093145728",
+    "Gaia DR3 4252922972093145728",
+    "TIC 6841206",
+    "[FMR2006] 11"
+   ],
+   "overrides": {
+    "F11": {
+     "simbad_query": "[FMR2006] 11",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F11 at 18 37 51.72 -06 51 49.9, within 0.31\" of [FMR2006] 11 (18 37 51.73 -06 51 49.8); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 11",
    "params": [],
    "type_source": {
     "from": "paper",
     "name": "F11",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F11 at 18 37 51.72 -06 51 49.9, within 0.31\" of [FMR2006] 11 (18 37 51.73 -06 51 49.8); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
-   "id": "f12",
+   "id": "fmr2006-12",
    "status": "curated",
    "names_seen": [
     "F12"
@@ -5088,244 +4300,42 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "F12",
+   "resolved": true,
+   "simbad_id": "[FMR2006] 12",
+   "resolved_by": "[FMR2006] 12",
+   "name": "[FMR2006] 12",
+   "otype": "s*r",
    "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F12",
+   "ra": "18 38 03.31",
+   "dec": "-06 52 45.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2012",
+   "aliases": [
+    "2MASS J18380330-0652451",
+    "Gaia DR2 4252969628319080320",
+    "Gaia DR3 4252969628319080320",
+    "SSTGLMC G025.2878-00.1746",
+    "TIC 6841374",
+    "[FMR2006] 12"
+   ],
+   "overrides": {
+    "F12": {
+     "simbad_query": "[FMR2006] 12",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F12 at 18 38 03.30 -06 52 45.1, within 0.31\" of [FMR2006] 12 (18 38 03.31 -06 52 45.1); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 12",
    "params": [],
    "type_source": {
     "from": "paper",
     "name": "F12",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F12 at 18 38 03.30 -06 52 45.1, within 0.31\" of [FMR2006] 12 (18 38 03.31 -06 52 45.1); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
-   "id": "f13",
-   "status": "curated",
-   "names_seen": [
-    "F13"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F13",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F13",
-   "params": [
-    {
-     "target": "F13",
-     "param": "luminosity",
-     "value": "5.45",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 5.45,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "5.45"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "teff",
-     "value": "3590",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 3590,
-     "origin": "adopted",
-     "cited": "Messineo et al. (2021)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "3590"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "spectral_type",
-     "value": "M3",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Messineo et al. (2021)",
-     "note": "classified K2 by Davies et al. 2008",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "radius",
-     "value": "1430",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 1430,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "1430"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "systemic_velocity",
-     "value": "123.5",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 123.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "123.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "expansion_velocity",
-     "value": "22",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 22,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "22"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "mass_loss_rate",
-     "value": "42e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 4.2e-05,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "42"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "distance",
-     "value": "6600",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": 6.6,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 distance",
-     "audit": {
-      "tokens": [
-       "6600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "initial_mass",
-     "value": "25",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 25,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008; Beasor et al. 2020",
-     "note": "cluster RSGs",
-     "audit": {
-      "tokens": [
-       "25"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "age",
-     "value": "12",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 12,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 cluster age",
-     "audit": {
-      "tokens": [
-       "12"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F13",
-     "param": "shell_size",
-     "value": "350",
-     "unit": "R_star",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "CO envelope radius",
-     "audit": {
-      "tokens": [
-       "350"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    }
-   ],
-   "type_source": {
-    "from": "paper",
-    "name": "F13",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "f14",
+   "id": "fmr2006-14",
    "status": "curated",
    "names_seen": [
     "F14"
@@ -5335,18 +4345,38 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "F14",
+   "resolved": true,
+   "simbad_id": "[FMR2006] 14",
+   "resolved_by": "[FMR2006] 14",
+   "name": "[FMR2006] 14",
+   "otype": "s*r",
    "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "F14",
+   "ra": "18 37 47.65",
+   "dec": "-06 53 02.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2014",
+   "aliases": [
+    "2MASS J18374764-0653023",
+    "Gaia DR2 4252922628495761536",
+    "Gaia DR3 4252922628495761536",
+    "SSTGLMC G025.2538-00.1193",
+    "TIC 6841438",
+    "[FMR2006] 14"
+   ],
+   "overrides": {
+    "F14": {
+     "simbad_query": "[FMR2006] 14",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F14 at 18 37 47.63 -06 53 02.3, within 0.31\" of [FMR2006] 14 (18 37 47.65 -06 53 02.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 14",
    "params": [],
    "type_source": {
     "from": "paper",
     "name": "F14",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F14 at 18 37 47.63 -06 53 02.3, within 0.31\" of [FMR2006] 14 (18 37 47.65 -06 53 02.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -5592,6 +4622,1004 @@ window.ATLAS = {
    },
    "simbad_type": "Evolved massive star",
    "sp_class": "G"
+  },
+  {
+   "id": "fmr2006-2",
+   "status": "curated",
+   "names_seen": [
+    "F02"
+   ],
+   "found_in": [
+    "2024A&A...681A..17D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "[FMR2006]  2",
+   "resolved_by": "[FMR2006] 2",
+   "name": "[FMR2006] 2",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 37 55.29",
+   "dec": "-06 52 48.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%202",
+   "aliases": [
+    "2MASS J18375528-0652484",
+    "Gaia DR2 4252922697215235200",
+    "Gaia DR3 4252922697215235200",
+    "TIC 6841387",
+    "[FMR2006] 2"
+   ],
+   "overrides": {
+    "F02": {
+     "simbad_query": "[FMR2006] 2",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F02 at 18 37 55.28 -06 52 48.4, within 0.31\" of [FMR2006] 2 (18 37 55.29 -06 52 48.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 2",
+   "params": [
+    {
+     "target": "F02",
+     "param": "luminosity",
+     "value": "5.56",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.56,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "5.56"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "teff",
+     "value": "3660",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3660,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3660"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "spectral_type",
+     "value": "M2",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "radius",
+     "value": "1500",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 1500,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1500"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "systemic_velocity",
+     "value": "120.5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 120.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "120.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "expansion_velocity",
+     "value": "10",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 10,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "10"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "mass_loss_rate",
+     "value": "1.8e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 1.8e-06,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "mass_loss_rate",
+     "value": "5.18e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 5.18e-06,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "SED-based Ṁ_SED",
+     "audit": {
+      "tokens": [
+       "5.18"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "distance",
+     "value": "6600",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 6.6,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 distance",
+     "audit": {
+      "tokens": [
+       "6600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "initial_mass",
+     "value": "25",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 25,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008; Beasor et al. 2020",
+     "note": "cluster RSGs",
+     "audit": {
+      "tokens": [
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "age",
+     "value": "12",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 12,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 cluster age",
+     "audit": {
+      "tokens": [
+       "12"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "shell_size",
+     "value": "400",
+     "unit": "R_star",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO envelope radius",
+     "audit": {
+      "tokens": [
+       "400"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F02",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F02 at 18 37 55.28 -06 52 48.4, within 0.31\" of [FMR2006] 2 (18 37 55.29 -06 52 48.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "fmr2006-3",
+   "status": "curated",
+   "names_seen": [
+    "F03"
+   ],
+   "found_in": [
+    "2024A&A...681A..17D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "[FMR2006]  3",
+   "resolved_by": "[FMR2006] 3",
+   "name": "[FMR2006] 3",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 37 59.74",
+   "dec": "-06 53 49.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%203",
+   "aliases": [
+    "2MASS J18375973-0653494",
+    "Gaia DR2 4252875693093143296",
+    "Gaia DR3 4252875693093143296",
+    "TIC 6841610",
+    "[FMR2006] 3"
+   ],
+   "overrides": {
+    "F03": {
+     "simbad_query": "[FMR2006] 3",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F03 at 18 37 59.72 -06 53 49.4, within 0.31\" of [FMR2006] 3 (18 37 59.74 -06 53 49.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 3",
+   "params": [
+    {
+     "target": "F03",
+     "param": "luminosity",
+     "value": "5.24",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.24,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "5.24"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "teff",
+     "value": "3450",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3450,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3450"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "spectral_type",
+     "value": "M5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "radius",
+     "value": "1200",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 1200,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1200"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "systemic_velocity",
+     "value": "123.5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 123.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "123.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "expansion_velocity",
+     "value": "13",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 13,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "13"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "mass_loss_rate",
+     "value": "3.2e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 3.2e-06,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "luminosity",
+     "value": "5.33",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.33,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "updated luminosity, alternative to Davies et al. 2008",
+     "audit": {
+      "tokens": [
+       "5.33"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "mass_loss_rate",
+     "value": "4.18e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 4.18e-06,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "SED-based Ṁ_SED",
+     "audit": {
+      "tokens": [
+       "4.18"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "distance",
+     "value": "6600",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 6.6,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 distance",
+     "audit": {
+      "tokens": [
+       "6600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "initial_mass",
+     "value": "25",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 25,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008; Beasor et al. 2020",
+     "note": "cluster RSGs",
+     "audit": {
+      "tokens": [
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "age",
+     "value": "12",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 12,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 cluster age",
+     "audit": {
+      "tokens": [
+       "12"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "shell_size",
+     "value": "600",
+     "unit": "R_star",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO envelope radius",
+     "audit": {
+      "tokens": [
+       "600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F03",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F03 at 18 37 59.72 -06 53 49.4, within 0.31\" of [FMR2006] 3 (18 37 59.74 -06 53 49.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "fmr2006-4",
+   "status": "curated",
+   "names_seen": [
+    "F04"
+   ],
+   "found_in": [
+    "2024A&A...681A..17D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "[FMR2006]  4",
+   "resolved_by": "[FMR2006] 4",
+   "name": "[FMR2006] 4",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 37 50.89",
+   "dec": "-06 53 38.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%204",
+   "aliases": [
+    "2MASS J18375090-0653382",
+    "Gaia DR2 4252922559776282112",
+    "Gaia DR3 4252922559776282112",
+    "MSX6C G025.2512-00.1357",
+    "TIC 6841578",
+    "[FMR2006] 4"
+   ],
+   "overrides": {
+    "F04": {
+     "simbad_query": "[FMR2006] 4",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F04 at 18 37 50.90 -06 53 38.2, within 0.31\" of [FMR2006] 4 (18 37 50.89 -06 53 38.3); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 4",
+   "params": [
+    {
+     "target": "F04",
+     "param": "luminosity",
+     "value": "5.32",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.32,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "5.32"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "teff",
+     "value": "3752",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3752,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3752"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "spectral_type",
+     "value": "M1",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "radius",
+     "value": "1100",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 1100,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1100"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "systemic_velocity",
+     "value": "123.5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 123.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "123.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "expansion_velocity",
+     "value": "15",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 15,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "15"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "mass_loss_rate",
+     "value": "4.0e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 4e-06,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "4.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "distance",
+     "value": "6600",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 6.6,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 distance",
+     "audit": {
+      "tokens": [
+       "6600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "initial_mass",
+     "value": "25",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 25,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008; Beasor et al. 2020",
+     "note": "cluster RSGs",
+     "audit": {
+      "tokens": [
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "age",
+     "value": "12",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 12,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 cluster age",
+     "audit": {
+      "tokens": [
+       "12"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F04",
+     "param": "shell_size",
+     "value": "600",
+     "unit": "R_star",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO envelope radius",
+     "audit": {
+      "tokens": [
+       "600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F04",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F04 at 18 37 50.90 -06 53 38.2, within 0.31\" of [FMR2006] 4 (18 37 50.89 -06 53 38.3); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "fmr2006-5",
+   "status": "curated",
+   "names_seen": [
+    "F05"
+   ],
+   "found_in": [
+    "2024A&A...681A..17D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "[FMR2006]  5",
+   "resolved_by": "[FMR2006] 5",
+   "name": "[FMR2006] 5",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 37 55.52",
+   "dec": "-06 52 12.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%205",
+   "aliases": [
+    "2MASS J18375550-0652122",
+    "Gaia DR2 4253016602399274240",
+    "Gaia DR3 4253016602399274240",
+    "TIC 6841273",
+    "[FMR2006] 5"
+   ],
+   "overrides": {
+    "F05": {
+     "simbad_query": "[FMR2006] 5",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F05 at 18 37 55.50 -06 52 12.2, within 0.31\" of [FMR2006] 5 (18 37 55.52 -06 52 12.2); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 5",
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F05",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F05 at 18 37 55.50 -06 52 12.2, within 0.31\" of [FMR2006] 5 (18 37 55.52 -06 52 12.2); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "fmr2006-6",
+   "status": "curated",
+   "names_seen": [
+    "F06"
+   ],
+   "found_in": [
+    "2024A&A...681A..17D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "[FMR2006]  6",
+   "resolved_by": "[FMR2006] 6",
+   "name": "[FMR2006] 6",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 37 57.46",
+   "dec": "-06 53 25.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%206",
+   "aliases": [
+    "2MASS J18375745-0653253",
+    "Gaia DR2 4252875761812621824",
+    "Gaia DR3 4252875761812621824",
+    "TIC 6841528",
+    "[FMR2006] 6"
+   ],
+   "overrides": {
+    "F06": {
+     "simbad_query": "[FMR2006] 6",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F06 at 18 37 57.45 -06 53 25.3, within 0.31\" of [FMR2006] 6 (18 37 57.46 -06 53 25.3); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 6",
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F06",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F06 at 18 37 57.45 -06 53 25.3, within 0.31\" of [FMR2006] 6 (18 37 57.46 -06 53 25.3); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "fmr2006-7",
+   "status": "curated",
+   "names_seen": [
+    "F07"
+   ],
+   "found_in": [
+    "2024A&A...681A..17D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "[FMR2006]  7",
+   "resolved_by": "[FMR2006] 7",
+   "name": "[FMR2006] 7",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 37 54.32",
+   "dec": "-06 52 34.7",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%207",
+   "aliases": [
+    "2MASS J18375430-0652347",
+    "Gaia DR2 4252922697215236864",
+    "Gaia DR3 4252922697215236864",
+    "TIC 6841347",
+    "[FMR2006] 7"
+   ],
+   "overrides": {
+    "F07": {
+     "simbad_query": "[FMR2006] 7",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F07 at 18 37 54.31 -06 52 34.7, within 0.31\" of [FMR2006] 7 (18 37 54.32 -06 52 34.7); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 7",
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F07",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F07 at 18 37 54.31 -06 52 34.7, within 0.31\" of [FMR2006] 7 (18 37 54.32 -06 52 34.7); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "fmr2006-8",
+   "status": "curated",
+   "names_seen": [
+    "F08"
+   ],
+   "found_in": [
+    "2024A&A...681A..17D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "[FMR2006]  8",
+   "resolved_by": "[FMR2006] 8",
+   "name": "[FMR2006] 8",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 37 55.19",
+   "dec": "-06 52 10.8",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%208",
+   "aliases": [
+    "2MASS J18375519-0652107",
+    "Gaia DR2 4252922765922798464",
+    "Gaia DR3 4252922765922798464",
+    "TIC 6841267",
+    "[FMR2006] 8"
+   ],
+   "overrides": {
+    "F08": {
+     "simbad_query": "[FMR2006] 8",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F08 at 18 37 55.19 -06 52 10.7, within 0.31\" of [FMR2006] 8 (18 37 55.19 -06 52 10.8); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 8",
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F08",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F08 at 18 37 55.19 -06 52 10.7, within 0.31\" of [FMR2006] 8 (18 37 55.19 -06 52 10.8); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "fmr2006-9",
+   "status": "curated",
+   "names_seen": [
+    "F09"
+   ],
+   "found_in": [
+    "2024A&A...681A..17D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "[FMR2006]  9",
+   "resolved_by": "[FMR2006] 9",
+   "name": "[FMR2006] 9",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 37 57.77",
+   "dec": "-06 52 22.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%209",
+   "aliases": [
+    "2MASS J18375777-0652222",
+    "Gaia DR2 4253016533679795200",
+    "Gaia DR3 4253016533679795200",
+    "TIC 6841310",
+    "[FMR2006] 9"
+   ],
+   "overrides": {
+    "F09": {
+     "simbad_query": "[FMR2006] 9",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F09 at 18 37 57.77 -06 52 22.2, within 0.31\" of [FMR2006] 9 (18 37 57.77 -06 52 22.2); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "[FMR2006] 9",
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "F09",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F09 at 18 37 57.77 -06 52 22.2, within 0.31\" of [FMR2006] 9 (18 37 57.77 -06 52 22.2); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
   },
   {
    "id": "gcirs-7",
@@ -11371,6 +11399,249 @@ window.ATLAS = {
     "from": "spectral_type",
     "value": "red supergiant",
     "bibcode": "2025A&A...698A.179D"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "oh-025-284-00-156",
+   "status": "curated",
+   "names_seen": [
+    "F13"
+   ],
+   "found_in": [
+    "2024A&A...681A..17D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "OH 025.284-00.156",
+   "resolved_by": "[FMR2006] 13",
+   "name": "OH 025.284-00.156",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 37 58.90",
+   "dec": "-06 52 32.0",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=OH%20025.284-00.156",
+   "aliases": [
+    "2MASS J18375890-0652321",
+    "Gaia DR2 4253016533679794048",
+    "Gaia DR3 4253016533679794048",
+    "MSX6C G025.2830-00.1562",
+    "OH 025.284-00.156",
+    "TIC 6841339",
+    "[FMR2006] 13"
+   ],
+   "overrides": {
+    "F13": {
+     "simbad_query": "[FMR2006] 13",
+     "type": "Red supergiant",
+     "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F13 at 18 37 58.90 -06 52 32.1, within 0.31\" of [FMR2006] 13 (18 37 58.90 -06 52 32.0); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+    }
+   },
+   "ascii": "OH 025.284-00.156",
+   "params": [
+    {
+     "target": "F13",
+     "param": "luminosity",
+     "value": "5.45",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.45,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "5.45"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "teff",
+     "value": "3590",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3590,
+     "origin": "adopted",
+     "cited": "Messineo et al. (2021)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3590"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "spectral_type",
+     "value": "M3",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Messineo et al. (2021)",
+     "note": "classified K2 by Davies et al. 2008",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "radius",
+     "value": "1430",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 1430,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1430"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "systemic_velocity",
+     "value": "123.5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 123.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "123.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "expansion_velocity",
+     "value": "22",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 22,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "22"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "mass_loss_rate",
+     "value": "42e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 4.2e-05,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "42"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "distance",
+     "value": "6600",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 6.6,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 distance",
+     "audit": {
+      "tokens": [
+       "6600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "initial_mass",
+     "value": "25",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 25,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008; Beasor et al. 2020",
+     "note": "cluster RSGs",
+     "audit": {
+      "tokens": [
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "age",
+     "value": "12",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 12,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 cluster age",
+     "audit": {
+      "tokens": [
+       "12"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F13",
+     "param": "shell_size",
+     "value": "350",
+     "unit": "R_star",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO envelope radius",
+     "audit": {
+      "tokens": [
+       "350"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "F13",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F13 at 18 37 58.90 -06 52 32.1, within 0.31\" of [FMR2006] 13 (18 37 58.90 -06 52 32.0); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
@@ -23562,40 +23833,40 @@ window.ATLAS = {
    "arxiv": "2303.09385",
    "citations": 42,
    "stars": [
-    "f01",
-    "f02",
-    "f03",
-    "f04",
-    "f13",
-    "f05",
-    "f06",
-    "f07",
-    "f08",
-    "f09",
-    "f10",
-    "f11",
-    "f12",
-    "f14",
+    "fmr2006-1",
+    "fmr2006-2",
+    "fmr2006-3",
+    "fmr2006-4",
+    "oh-025-284-00-156",
+    "fmr2006-5",
+    "fmr2006-6",
+    "fmr2006-7",
+    "fmr2006-8",
+    "fmr2006-9",
+    "fmr2006-10",
+    "fmr2006-11",
+    "fmr2006-12",
+    "fmr2006-14",
     "fmr2006-15",
     "alf-ori",
     "mu-cep",
     "vx-sgr"
    ],
    "target_ids": {
-    "F01": "f01",
-    "F02": "f02",
-    "F03": "f03",
-    "F04": "f04",
-    "F13": "f13",
-    "F05": "f05",
-    "F06": "f06",
-    "F07": "f07",
-    "F08": "f08",
-    "F09": "f09",
-    "F10": "f10",
-    "F11": "f11",
-    "F12": "f12",
-    "F14": "f14",
+    "F01": "fmr2006-1",
+    "F02": "fmr2006-2",
+    "F03": "fmr2006-3",
+    "F04": "fmr2006-4",
+    "F13": "oh-025-284-00-156",
+    "F05": "fmr2006-5",
+    "F06": "fmr2006-6",
+    "F07": "fmr2006-7",
+    "F08": "fmr2006-8",
+    "F09": "fmr2006-9",
+    "F10": "fmr2006-10",
+    "F11": "fmr2006-11",
+    "F12": "fmr2006-12",
+    "F14": "fmr2006-14",
     "F15": "fmr2006-15",
     "α Ori": "alf-ori",
     "µ Cep": "mu-cep",
@@ -23607,7 +23878,7 @@ window.ATLAS = {
    "pdf_url": "https://arxiv.org/pdf/2303.09385",
    "fulltext": false,
    "by_star": {
-    "f01": {
+    "fmr2006-1": {
      "status": "done",
      "observations": [
       {
@@ -23708,7 +23979,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f02": {
+    "fmr2006-2": {
      "status": "done",
      "observations": [
       {
@@ -23809,7 +24080,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f03": {
+    "fmr2006-3": {
      "status": "done",
      "observations": [
       {
@@ -23910,7 +24181,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f04": {
+    "fmr2006-4": {
      "status": "done",
      "observations": [
       {
@@ -24011,7 +24282,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f13": {
+    "oh-025-284-00-156": {
      "status": "done",
      "observations": [
       {
@@ -24112,7 +24383,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f05": {
+    "fmr2006-5": {
      "status": "done",
      "observations": [
       {
@@ -24213,7 +24484,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f06": {
+    "fmr2006-6": {
      "status": "done",
      "observations": [
       {
@@ -24314,7 +24585,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f07": {
+    "fmr2006-7": {
      "status": "done",
      "observations": [
       {
@@ -24415,7 +24686,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f08": {
+    "fmr2006-8": {
      "status": "done",
      "observations": [
       {
@@ -24516,7 +24787,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f09": {
+    "fmr2006-9": {
      "status": "done",
      "observations": [
       {
@@ -24617,7 +24888,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f10": {
+    "fmr2006-10": {
      "status": "done",
      "observations": [
       {
@@ -24718,7 +24989,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f11": {
+    "fmr2006-11": {
      "status": "done",
      "observations": [
       {
@@ -24819,7 +25090,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f12": {
+    "fmr2006-12": {
      "status": "done",
      "observations": [
       {
@@ -24920,7 +25191,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f14": {
+    "fmr2006-14": {
      "status": "done",
      "observations": [
       {
@@ -46996,8 +47267,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f01#1",
-   "star": "f01",
+   "id": "2024A&A...681A..17D#fmr2006-1#1",
+   "star": "fmr2006-1",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -47082,8 +47353,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f01#2",
-   "star": "f01",
+   "id": "2024A&A...681A..17D#fmr2006-1#2",
+   "star": "fmr2006-1",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -47117,8 +47388,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f02#1",
-   "star": "f02",
+   "id": "2024A&A...681A..17D#fmr2006-2#1",
+   "star": "fmr2006-2",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -47202,8 +47473,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f02#2",
-   "star": "f02",
+   "id": "2024A&A...681A..17D#fmr2006-2#2",
+   "star": "fmr2006-2",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -47237,8 +47508,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f03#1",
-   "star": "f03",
+   "id": "2024A&A...681A..17D#fmr2006-3#1",
+   "star": "fmr2006-3",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -47322,8 +47593,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f03#2",
-   "star": "f03",
+   "id": "2024A&A...681A..17D#fmr2006-3#2",
+   "star": "fmr2006-3",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -47357,8 +47628,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f04#1",
-   "star": "f04",
+   "id": "2024A&A...681A..17D#fmr2006-4#1",
+   "star": "fmr2006-4",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -47442,8 +47713,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f04#2",
-   "star": "f04",
+   "id": "2024A&A...681A..17D#fmr2006-4#2",
+   "star": "fmr2006-4",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -47477,8 +47748,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f13#1",
-   "star": "f13",
+   "id": "2024A&A...681A..17D#oh-025-284-00-156#1",
+   "star": "oh-025-284-00-156",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -47562,8 +47833,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f13#2",
-   "star": "f13",
+   "id": "2024A&A...681A..17D#oh-025-284-00-156#2",
+   "star": "oh-025-284-00-156",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -47597,8 +47868,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f05#1",
-   "star": "f05",
+   "id": "2024A&A...681A..17D#fmr2006-5#1",
+   "star": "fmr2006-5",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -47658,8 +47929,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f05#2",
-   "star": "f05",
+   "id": "2024A&A...681A..17D#fmr2006-5#2",
+   "star": "fmr2006-5",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -47693,8 +47964,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f06#1",
-   "star": "f06",
+   "id": "2024A&A...681A..17D#fmr2006-6#1",
+   "star": "fmr2006-6",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -47754,8 +48025,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f06#2",
-   "star": "f06",
+   "id": "2024A&A...681A..17D#fmr2006-6#2",
+   "star": "fmr2006-6",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -47789,8 +48060,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f07#1",
-   "star": "f07",
+   "id": "2024A&A...681A..17D#fmr2006-7#1",
+   "star": "fmr2006-7",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -47850,8 +48121,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f07#2",
-   "star": "f07",
+   "id": "2024A&A...681A..17D#fmr2006-7#2",
+   "star": "fmr2006-7",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -47885,8 +48156,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f08#1",
-   "star": "f08",
+   "id": "2024A&A...681A..17D#fmr2006-8#1",
+   "star": "fmr2006-8",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -47946,8 +48217,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f08#2",
-   "star": "f08",
+   "id": "2024A&A...681A..17D#fmr2006-8#2",
+   "star": "fmr2006-8",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -47981,8 +48252,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f09#1",
-   "star": "f09",
+   "id": "2024A&A...681A..17D#fmr2006-9#1",
+   "star": "fmr2006-9",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -48042,8 +48313,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f09#2",
-   "star": "f09",
+   "id": "2024A&A...681A..17D#fmr2006-9#2",
+   "star": "fmr2006-9",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -48077,8 +48348,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f10#1",
-   "star": "f10",
+   "id": "2024A&A...681A..17D#fmr2006-10#1",
+   "star": "fmr2006-10",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -48138,8 +48409,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f10#2",
-   "star": "f10",
+   "id": "2024A&A...681A..17D#fmr2006-10#2",
+   "star": "fmr2006-10",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -48173,8 +48444,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f11#1",
-   "star": "f11",
+   "id": "2024A&A...681A..17D#fmr2006-11#1",
+   "star": "fmr2006-11",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -48234,8 +48505,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f11#2",
-   "star": "f11",
+   "id": "2024A&A...681A..17D#fmr2006-11#2",
+   "star": "fmr2006-11",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -48269,8 +48540,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f12#1",
-   "star": "f12",
+   "id": "2024A&A...681A..17D#fmr2006-12#1",
+   "star": "fmr2006-12",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -48330,8 +48601,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f12#2",
-   "star": "f12",
+   "id": "2024A&A...681A..17D#fmr2006-12#2",
+   "star": "fmr2006-12",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
@@ -48365,8 +48636,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f14#1",
-   "star": "f14",
+   "id": "2024A&A...681A..17D#fmr2006-14#1",
+   "star": "fmr2006-14",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -48426,8 +48697,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f14#2",
-   "star": "f14",
+   "id": "2024A&A...681A..17D#fmr2006-14#2",
+   "star": "fmr2006-14",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
