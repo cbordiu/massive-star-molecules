@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-10-03T10:10:20+00:00",
+ "generated": "2026-10-03T11:30:19+00:00",
  "corpus_query": "Query version 4 (docs/protocol.md, version 7 (2026-10-02)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -5350,75 +5350,15 @@ window.ATLAS = {
    "sp_class": null
   },
   {
-   "id": "f15",
-   "status": "curated",
-   "names_seen": [
-    "F15"
-   ],
-   "found_in": [
-    "2024A&A...681A..17D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "F15",
-   "type": "Post-red supergiant",
-   "aliases": [],
-   "ascii": "F15",
-   "params": [
-    {
-     "target": "F15",
-     "param": "luminosity",
-     "value": "5.36",
-     "unit": "log L/L_sun",
-     "limit": "approx",
-     "numeric": 5.36,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "post-RSG",
-     "audit": {
-      "tokens": [
-       "5.36"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F15",
-     "param": "teff",
-     "value": "6850",
-     "unit": "K",
-     "limit": "approx",
-     "numeric": 6850,
-     "origin": "adopted",
-     "cited": "Davies et al. (2008)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "6850"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    }
-   ],
-   "type_source": {
-    "from": "paper",
-    "name": "F15",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
    "id": "fmr2006-15",
    "status": "curated",
    "names_seen": [
+    "F15",
     "[FMR2006] 15"
    ],
    "found_in": [
-    "2023Galax..11...76K"
+    "2023Galax..11...76K",
+    "2024A&A...681A..17D"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -5439,6 +5379,13 @@ window.ATLAS = {
     "[FMR2006] 15"
    ],
    "ascii": "[FMR2006] 15",
+   "overrides": {
+    "F15": {
+     "simbad_query": "[FMR2006] 15",
+     "type": "Yellow hypergiant",
+     "reason": "2024A&A...681A..17D lists F15 in RSGC1 at 18 37 57.78 -06 52 32.0, the SIMBAD position of [FMR2006] 15 (18 37 57.79 -06 52 32.0), with the same Teff 6850 K and log L 5.36 from Davies et al. (2008): one star. Class as in 2023Galax..11...76K ('four Galactic YHGs, [FMR2006] 15, ...'); 2024A&A...681A..17D calls it '1 post-RSG (F15)', and a YHG is a post-RSG phase (decided 2026-10-03)."
+    }
+   },
    "params": [
     {
      "target": "[FMR2006] 15",
@@ -5600,12 +5547,48 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2023Galax..11...76K"
+    },
+    {
+     "target": "F15",
+     "param": "luminosity",
+     "value": "5.36",
+     "unit": "log L/L_sun",
+     "limit": "approx",
+     "numeric": 5.36,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "post-RSG",
+     "audit": {
+      "tokens": [
+       "5.36"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F15",
+     "param": "teff",
+     "value": "6850",
+     "unit": "K",
+     "limit": "approx",
+     "numeric": 6850,
+     "origin": "adopted",
+     "cited": "Davies et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "6850"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
     }
    ],
    "type_source": {
     "from": "paper",
-    "name": "[FMR2006] 15",
-    "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+    "name": "F15",
+    "reason": "2024A&A...681A..17D lists F15 in RSGC1 at 18 37 57.78 -06 52 32.0, the SIMBAD position of [FMR2006] 15 (18 37 57.79 -06 52 32.0), with the same Teff 6850 K and log L 5.36 from Davies et al. (2008): one star. Class as in 2023Galax..11...76K ('four Galactic YHGs, [FMR2006] 15, ...'); 2024A&A...681A..17D calls it '1 post-RSG (F15)', and a YHG is a post-RSG phase (decided 2026-10-03)."
    },
    "simbad_type": "Evolved massive star",
    "sp_class": "G"
@@ -23593,7 +23576,7 @@ window.ATLAS = {
     "f11",
     "f12",
     "f14",
-    "f15",
+    "fmr2006-15",
     "alf-ori",
     "mu-cep",
     "vx-sgr"
@@ -23613,7 +23596,7 @@ window.ATLAS = {
     "F11": "f11",
     "F12": "f12",
     "F14": "f14",
-    "F15": "f15",
+    "F15": "fmr2006-15",
     "α Ori": "alf-ori",
     "µ Cep": "mu-cep",
     "VX Sgr": "vx-sgr"
@@ -25038,7 +25021,7 @@ window.ATLAS = {
       "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
      }
     },
-    "f15": {
+    "fmr2006-15": {
      "status": "done",
      "observations": [
       {
@@ -48478,8 +48461,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f15#1",
-   "star": "f15",
+   "id": "2024A&A...681A..17D#fmr2006-15#1",
+   "star": "fmr2006-15",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "CO",
@@ -48513,8 +48496,8 @@ window.ATLAS = {
    "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..17D#f15#2",
-   "star": "f15",
+   "id": "2024A&A...681A..17D#fmr2006-15#2",
+   "star": "fmr2006-15",
    "bibcode": "2024A&A...681A..17D",
    "year": 2024,
    "species": "SiO",
