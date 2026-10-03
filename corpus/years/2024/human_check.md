@@ -35,3 +35,24 @@ An overturned exclusion goes to full text. More than one overturn here means the
 | 17 | 2024ApJ...973..120B | The JWST Resolved Stellar Populations Early Release Science Program. VI. Identif | exclude EX-TARGET | NIRCam filters using the models and present additional filters that are also useful for evolved star studies | agree |  |
 | 18 | 2024ApJ...975L...8L | A Possible Formation Scenario of the Gaia BH1: Inner Binary Merger in Triple Sys | exclude EX-THEORY | we use the Multiple Stellar Evolution code and the MESA code to identify an initial hierarchical triple that can evolve into Gaia BH1 | agree |  |
 | 19 | 2024MNRAS.534.3506R | A trifecta of modelling tools: a Bayesian binary black hole model selection comb | exclude EX-TARGET | Bayesian binary black hole model selection combining population synthesis and galaxy formation models | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 20 | 2024A&A...688A.143M | SiO maser polarization and magnetic field in evolved cool stars | **maser** A exclude EX-MASER; B exclude EX-MASER | we observed the <SUP>28</SUP>SiO v = 1, J = 2 ‒ 1 maser line emission | agree |  |
+| 21 | 2024AJ....168...53Y | Investigating Asymmetry Development from SiO to H<SUB>2</SUB>O Maser Regions in  | **maser** A exclude EX-MASER; B exclude EX-MASER | Simultaneous very-long-baseline interferometry monitoring observations of H<SUB>2</SUB>O and SiO masers toward VX Sagittarii were conducted from 2014 February t | agree |  |
+
+### Excluded by both screeners: sample top-up, 1 more for 10 of 50 (seed 2024)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 22 | 2024MNRAS.528L..38D | Infrared spectroscopy of SWIFT J0850.8-4219: identification of the second red su | A exclude EX-PHOT; B exclude EX-PHOT | Based on i) the strength of the <SUP>12</SUP>CO(2,0) band, ii) strong CN bandheads and absent TiO bandheads at ≈1.1 µm | agree |  |
