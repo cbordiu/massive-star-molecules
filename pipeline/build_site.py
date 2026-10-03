@@ -461,6 +461,10 @@ def main() -> None:
         simbad_type = s.get("simbad_type", s.get("type"))
         s["type"], s["type_source"] = classify.star_class({**s, "type": simbad_type}, overrides, sptypes)
         s["simbad_type"] = simbad_type
+        for x in s["params"]:
+            if x.get("param") == "binarity":  # the state each paper claims, drawn as a glyph by the site
+                x["multiplicity"] = classify.multiplicity_status(x, s, overrides)
+                x["key_number"] = classify.multiplicity_key_number(x.get("value", ""))
         parsed = [classify.parse_sptype(x.get("value", "")) for x in sptypes]
         s["sp_class"] = next((x["temp"] for x in parsed if x["temp"]), None)  # temperature class, for the filter
     atlas = {

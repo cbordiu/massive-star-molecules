@@ -1081,35 +1081,70 @@
   const FACT_MAIN = ["spectral_type", "teff", "luminosity", "distance", "current_mass", "initial_mass", "mass_loss_rate", "expansion_velocity", "shell_mass", "binarity"];
   const FACT_MORE = ["radius", "age", "systemic_velocity", "shell_size"];
 
+  // Multiplicity: the state each paper claims, as a glyph; the paper's own words stay in the panel.
+  const MULT = {
+    multiple: { label: "Multiple system", circles: ["full", "full", "full"] },
+    binary: { label: "Binary", circles: ["full", "full"] },
+    suspected: { label: "Companion suspected", circles: ["full", "open"] },
+    none_found: { label: "No companion found", circles: ["full", "dashed"] },
+  };
+  const MULT_RANK = ["multiple", "binary", "suspected", "none_found"];  // strongest claim first
+  function multGlyph(state) {
+    const m = MULT[state];
+    if (!m) return "";
+    const r = 4.5, step = 12, w = step * (m.circles.length - 1) + 2 * r + 2;
+    return `<svg class="mult-glyph mult-${state}" viewBox="0 0 ${w} 11" width="${w}" height="11" aria-hidden="true">${m.circles.map((c, i) =>
+      `<circle class="${c}" cx="${r + 1 + i * step}" cy="5.5" r="${r}"/>`).join("")}</svg>`;
+  }
+  const multRank = (p) => { const i = MULT_RANK.indexOf(p.multiplicity); return i < 0 ? MULT_RANK.length : i; };
+  const MULT_LEGEND = `<p class="mult-legend small muted">${MULT_RANK.map((k) => `<span>${multGlyph(k)} ${MULT[k].label.toLowerCase()}</span>`).join("")}<span>Each line is what that paper states; the tile shows the strongest claim.</span></p>`;
+
   function factValue(key, e) {
     const def = PARAM[key];
-    if (def.kind === "text" || typeof e.numeric !== "number") return `${esc(e.value)}${def.kind === "text" && !["spectral_type", "binarity"].includes(key) ? ` <span class="u">${unit(e.unit)}</span>` : ""}`;
+    if (key === "binarity") return esc(e.value);
+    if (def.kind === "text" || typeof e.numeric !== "number") return `${esc(e.value)}${def.kind === "text" && key !== "spectral_type" ? ` <span class="u">${unit(e.unit)}</span>` : ""}`;
     const lim = { upper: "&lt; ", lower: "&gt; ", approx: "≈ " }[e.limit] || "";
     return `${lim}${def.fmt(e.numeric)} <span class="u">${def.unit}</span>`;
   }
 
+  function tileValue(key, first) {
+    if (key !== "binarity") return `<span class="f-value">${factValue(key, first)}</span>`;
+    const m = MULT[first.multiplicity];
+    if (!m) return `<span class="f-value f-text">${esc(first.value)}</span>`;
+    return `<span class="f-value f-mult">${multGlyph(first.multiplicity)}<span>${m.label}</span>${first.key_number ? `<span class="u">${esc(first.key_number)}</span>` : ""}</span>`;
+  }
+
+  // A fact is a tile; its sources open in one panel under the tile's row (one at a time).
   function factHTML(key, entries) {
     const def = PARAM[key];
-    const first = entries.find((p) => typeof p.numeric === "number") || entries[0];
+    const ordered = key === "binarity" ? [...entries].sort((a, b) => multRank(a) - multRank(b)) : entries;
+    const first = key === "binarity" ? ordered[0] : entries.find((p) => typeof p.numeric === "number") || entries[0];
     const others = entries.length - 1;
     const warn = entries.some((p) => !paramOk(p));
-    return `<details class="fact2${key === "binarity" ? " wide" : ""}">
-      <summary>
-        <span class="f-label">${def.label}</span>
-        <span class="f-value">${factValue(key, first)}</span>
-        <span class="f-src">${esc(paperOf[first.bibcode]?.label || first.bibcode)}${others ? ` · +${others}` : ""}${warn ? " · check" : ""}</span>
-      </summary>
-      <div class="f-body">${entries.map((p) => {
-        const paper = paperOf[p.bibcode];
-        const ads = `https://ui.adsabs.harvard.edu/abs/${encodeURIComponent(p.bibcode)}`;
-        const origin = p.origin === "adopted" ? `adopted${p.cited ? ` from ${esc(p.cited)}` : ""}` : p.origin === "this_paper" ? "derived in this paper" : "";
-        return `<div class="f-entry">
-          <div><b>${factValue(key, p)}</b> <span class="muted small">· <a href="${ads}" target="_blank" rel="noopener">${esc(paper?.label || p.bibcode)} ↗</a>${origin ? ` · ${origin}` : ""}${paramOk(p) ? "" : ` · <span class="badge warn">${ICON.warn}number not found in paper</span>`}</span></div>
+    const differ = key === "binarity" && new Set(entries.map((p) => p.multiplicity)).size > 1;
+    const body = ordered.map((p) => {
+      const paper = paperOf[p.bibcode];
+      const ads = `https://ui.adsabs.harvard.edu/abs/${encodeURIComponent(p.bibcode)}`;
+      const origin = p.origin === "adopted" ? `adopted${p.cited ? ` from ${esc(p.cited)}` : ""}` : p.origin === "this_paper" ? "derived in this paper" : "";
+      const value = key === "binarity" ? `<span class="f-entry-mult">${multGlyph(p.multiplicity)}${factValue(key, p)}</span>` : `<b>${factValue(key, p)}</b>`;
+      return `<div class="f-entry">
+          <div>${value} <span class="muted small">· <a href="${ads}" target="_blank" rel="noopener">${esc(paper?.label || p.bibcode)} ↗</a>${origin ? ` · ${origin}` : ""}${paramOk(p) ? "" : ` · <span class="badge warn">${ICON.warn}number not found in paper</span>`}</span></div>
           ${p.note ? `<div class="small muted">${esc(p.note)}</div>` : ""}
           ${p.evidence ? `<blockquote class="quote small-quote">${esc(p.evidence.quote)}</blockquote>` : ""}
         </div>`;
-      }).join("")}</div>
-    </details>`;
+    }).join("");
+    const n = entries.length;
+    return `<button type="button" class="fact2${key === "binarity" ? " wide" : ""}" data-fact="${key}" aria-expanded="false">
+        <span class="f-label">${def.label}<span class="f-chev" aria-hidden="true"></span></span>
+        ${tileValue(key, first)}
+        <span class="f-src">${esc(paperOf[first.bibcode]?.label || first.bibcode)}${others ? ` · +${others}` : ""}${differ ? " · papers differ" : ""}${warn ? " · check" : ""}</span>
+      </button>
+      <template data-fact-body="${key}">
+        <div class="f-panel-head"><span><b>${def.label}</b> <span class="muted">· ${n} source${n === 1 ? "" : "s"}</span></span>
+          <button type="button" class="f-close" aria-label="Close ${def.label} sources">Close <kbd>Esc</kbd></button></div>
+        ${key === "binarity" ? MULT_LEGEND : ""}
+        <div class="f-body">${body}</div>
+      </template>`;
   }
 
   function factSheetHTML(s) {
@@ -1120,6 +1155,39 @@
     return `<div class="facts card">${build(FACT_MAIN)}</div>
       ${more ? `<details class="facts-more"><summary>Show all parameters</summary><div class="facts card">${more}</div></details>` : ""}`;
   }
+
+  // Open a fact's sources under its row; the same tile, Close, Esc or a click elsewhere closes it.
+  function closeFacts() {
+    document.querySelectorAll(".f-panel").forEach((el) => el.remove());
+    document.querySelectorAll(".fact2[aria-expanded=true]").forEach((t) => t.setAttribute("aria-expanded", "false"));
+  }
+  function openFact(tile) {
+    const wasOpen = tile.getAttribute("aria-expanded") === "true";
+    closeFacts();
+    if (wasOpen) return;
+    const grid = tile.parentElement;
+    const tiles = [...grid.querySelectorAll(":scope > .fact2")];
+    const rowEnd = tiles.filter((t) => t.offsetTop === tile.offsetTop).pop();
+    const panel = document.createElement("div");
+    panel.className = "f-panel";
+    panel.setAttribute("role", "region");
+    panel.append(grid.querySelector(`template[data-fact-body="${tile.dataset.fact}"]`).content.cloneNode(true));
+    panel.querySelector(".f-close").addEventListener("click", () => { closeFacts(); tile.focus(); });
+    (rowEnd.nextElementSibling?.tagName === "TEMPLATE" ? rowEnd.nextElementSibling : rowEnd).after(panel);
+    tile.setAttribute("aria-expanded", "true");
+  }
+  function wireFacts(root) {
+    root.querySelectorAll(".fact2").forEach((t) => t.addEventListener("click", () => openFact(t)));
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || !document.querySelector(".f-panel")) return;
+    const tile = document.querySelector(".fact2[aria-expanded=true]");
+    closeFacts();
+    tile?.focus();
+  });
+  document.addEventListener("click", (e) => {
+    if (document.querySelector(".f-panel") && !e.target.closest(".f-panel, .fact2")) closeFacts();
+  });
 
   // Schematic HR diagram with the curated stars; the current one highlighted.
   function hrdSVG(current) {
@@ -1407,6 +1475,7 @@
     };
     const scrollToRecords = () => document.getElementById("records").scrollIntoView({ behavior: "smooth", block: "start" });
     const selectSpecies = (k) => { state.species = state.species === k ? null : k; renderRecords(); };
+    wireFacts(app);
     app.querySelectorAll(".chip-like").forEach((c) => c.addEventListener("click", () => { selectSpecies(c.dataset.species); scrollToRecords(); }));
     app.querySelectorAll("#timeline th[data-species]").forEach((g) => g.addEventListener("click", (ev) => {
       if (ev.target.closest(".iso-toggle")) return;

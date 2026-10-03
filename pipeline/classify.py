@@ -64,3 +64,41 @@ def star_class(star: dict, overrides: dict, sptypes: list[dict]) -> tuple[str, d
     if star.get("type") and star["type"] != GENERIC:
         return star["type"], {"from": "simbad", "otype": star.get("otype")}
     return GENERIC, {"from": "none"}
+
+
+# ---------- multiplicity ----------
+# The papers write multiplicity as free text (`binarity`). Each entry gets the state the paper claims,
+# by keyword, first that applies; the site draws a glyph for it and keeps the paper's text beside it.
+# A `multiplicity` entry in pipeline/star_overrides.json ({bibcode: state}, with a reason) wins.
+MULTIPLICITY = [
+    ("none_found", re.compile(r"\bno (?:confirmed |binary |known |embedded )*(?:companion|evidence)|never confirmed|inconclusive", re.I)),
+    ("suspected", re.compile(r"suspect|suggest|propos|possible\b|postulat|hypothe|tentative|candidate|not known whether|argue against|\?", re.I)),
+    ("multiple", re.compile(r"triple system|quadruple|multiple system|hierarchical", re.I)),
+    ("binary", re.compile(r"binary|companion|components?\b|secondary", re.I)),
+]
+MULTIPLICITY_RANK = ["multiple", "binary", "suspected", "none_found"]  # strongest claim first
+PERIOD = re.compile(r"period\s*(?:of\s*)?[~≈]?\s*(\d[\d.]*)\s*(d|days?|yr|years?)\b|(\d[\d.]*)[- ](day|year|yr|d)\s+period", re.I)
+SEPARATION = re.compile(r"(?:separation|separated by about|separated by|at)\s*(?:of\s*)?[~≈]?\s*(\d[\d.]*(?:\s*[-–]\s*\d[\d.]*)?)\s*(AU|au|arcsec|mas|\")", re.I)
+
+
+def multiplicity_status(entry: dict, star: dict, overrides: dict) -> str | None:
+    """'multiple' | 'binary' | 'suspected' | 'none_found' | None for one cited `binarity` entry."""
+    for name in star.get("names_seen", []):
+        status = overrides.get(name, {}).get("multiplicity", {}).get(entry.get("bibcode"))
+        if status:
+            return status
+    text = f"{entry.get('value', '')} ; {entry.get('note', '')}"
+    return next((state for state, pat in MULTIPLICITY if pat.search(text)), None)
+
+
+def multiplicity_key_number(value: str) -> str | None:
+    """The orbital period, else the separation, as the paper writes it: 'P ≈ 5.54 yr', 'a ≈ 51 AU'."""
+    m = PERIOD.search(value or "")
+    if m:
+        n, u = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+        return f"P ≈ {n} {'d' if u.lower().startswith('d') else 'yr'}"
+    m = SEPARATION.search(value or "")
+    if m:
+        unit = {"au": "AU", '"': "arcsec"}.get(m.group(2).lower(), m.group(2))
+        return f"sep. ≈ {m.group(1).replace('-', '–')} {unit}"
+    return None

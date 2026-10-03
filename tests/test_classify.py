@@ -51,3 +51,44 @@ class Precedence(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Multiplicity(unittest.TestCase):
+    """The state each paper claims for a star's multiplicity (site glyphs), from the cited free text."""
+
+    def test_entries_in_the_extractions(self):
+        cases = {
+            "no companion detected within 50 mas": "none_found",
+            "no confirmed binary companion": "none_found",
+            "earlier binarity claims never confirmed; no evidence of embedded companion": "none_found",
+            "binary nature inconclusive; no evidence of binarity found": "none_found",
+            "suggested binary (not confirmed)": "suspected",
+            "possible Wolf-Rayet companion postulated": "suspected",
+            "multiple-star interaction hypothesised": "suspected",
+            "proposed companion MWC349B (B0 III) 2.4\" west; radial velocities argue against a bound system": "suspected",
+            "B3V companion at projected separation ~225-250 au; triple system with a merged inner binary": "multiple",
+            "binary with a hot B3V companion (possibly a triple progenitor)": "binary",
+            "binary, e = 0.9, 5.54-year period, 1.54 AU at periastron": "binary",
+            "companion at 0.3 mas (~0.63 au), 3.7 mag fainter": "binary",
+            "binary": "binary",
+            "": None,
+        }
+        for value, state in cases.items():
+            self.assertEqual(classify.multiplicity_status({"value": value}, {}, {}), state, value)
+
+    def test_note_counts(self):
+        e = {"value": "A3 Ia + O9.5 II components, separated by about 1.5\"", "note": "not known whether the pair is bound"}
+        self.assertEqual(classify.multiplicity_status(e, {}, {}), "suspected")
+
+    def test_override_wins(self):
+        e = {"value": "binary", "bibcode": "2099Test....1....1D"}
+        ov = {"Star A": {"multiplicity": {"2099Test....1....1D": "suspected"}, "reason": "test"}}
+        self.assertEqual(classify.multiplicity_status(e, {"names_seen": ["Star A"]}, ov), "suspected")
+
+    def test_key_number(self):
+        k = classify.multiplicity_key_number
+        self.assertEqual(k("binary, e = 0.9, 5.54-year period, 1.54 AU at periastron"), "P ≈ 5.54 yr")
+        self.assertEqual(k("confirmed binary, separation ~1.7 AU, period ~107 d"), "P ≈ 107 d")
+        self.assertEqual(k("binary, separation 51 AU"), "sep. ≈ 51 AU")
+        self.assertEqual(k("A3 Ia + O9.5 II components, separated by about 1.5\""), "sep. ≈ 1.5 arcsec")
+        self.assertIsNone(k("binary"))
