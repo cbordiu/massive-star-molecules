@@ -124,6 +124,9 @@ class Parsing(unittest.TestCase):
         self.assertEqual(c("1.875 GHz line spw covering CO(2-1) at 230.538 GHz"), [[230.538, 230.538]])
         self.assertAlmostEqual(c("1.8 < λ < 2.4µm")[0][1], 166551.366, places=2)
         self.assertEqual(c("CO 4-3 461.0407 GHz"), [[461.041, 461.041]])
+        self.assertAlmostEqual(c("between 12 500 and 23 000 Å")[0][0], 130344.547, places=2)  # thousands with a space
+        self.assertEqual(c("230 345 GHz"), [[345.0, 345.0]])  # not merged into 230345 (space-separated numbers are unrelated)
+        self.assertEqual(c("0-5 GHz"), [])  # a zero end is dropped, not divided by
         self.assertEqual(c("±90 kms-1 centred on the CO J = 2 - 1 line at 230.538 GHz"), [[230.538, 230.538]])
 
     def test_species_canonical(self):

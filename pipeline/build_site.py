@@ -228,7 +228,7 @@ _UNIT = r"thz|ghz|mhz|µm|μm|um|microns?|mm|nm|å"
 def coverage_ghz(text: str) -> list[list[float]]:
     """Frequency ranges in GHz from a coverage string as written, e.g.
     '211.4–215.2 and 226.8–230.6 GHz', '217.00..218.87 GHz', '2.29–2.45 µm',
-    '345.8 GHz', '4500 - 9000 Å', '2.2 𝜇m - 2.4 𝜇m'. Numbers without their own
+    '345.8 GHz', '4500 - 9000 Å', '2.2 𝜇m - 2.4 𝜇m', 'between 12 500 and 23 000 Å'. Numbers without their own
     unit take the next unit only when nothing but list separators comes between
     ('211–215 and 227–231 GHz'), so the 12 of '12CO' and the 2-1 of 'J=2-1' are
     not frequencies; a width ('1.875 GHz spw', '2 GHz wide') is not a range
@@ -238,6 +238,8 @@ def coverage_ghz(text: str) -> list[list[float]]:
     # '2.2 µm - 2.4 µm': the unit written on both ends of a range
     text = re.sub(rf"({_NUM})\s*({_UNIT})\s*([-–—−]|to)\s*({_NUM})\s*\2", r"\1\3\4 \2", text, flags=re.I)
     text = re.sub(rf"({_NUM})\s*<\s*[λν]\s*<\s*({_NUM})", r"\1-\2", text)  # '1.8 < λ < 2.4µm'
+    text = re.sub(r"(?<![\d.])(\d{1,2}) (\d{3})(?![\d.])", r"\1\2", text)  # thousands written with a space: '12 500 Å'
+    text = re.sub(rf"\bbetween\s+({_NUM})\s+and\s+({_NUM})", r"\1-\2", text, flags=re.I)  # 'between 12500 and 23000 Å'
     end = rf"(?!\d)(?!(?!(?:{_UNIT})(?![a-z]))[A-Za-z])"  # a number may touch its unit ('240.0GHz'), no other letter
     num = rf"(?<![A-Za-z\d.=])({_NUM}){end}"  # not part of a name ('G750M', '12CO') or a quantum number ('J=2-1')
     unit = rf"(?<![A-Za-z])({_UNIT})(?![a-z])"
@@ -254,7 +256,7 @@ def coverage_ghz(text: str) -> list[list[float]]:
         if m.group(4):
             conv = _TO_GHZ[m.group(4).lower().rstrip("s")]
             if not width.match(text, pos):
-                for lo, hi in pending:
+                for lo, hi in (p for p in pending if p[0] > 0 and p[1] > 0):  # a zero is never a frequency or wavelength
                     a, b = sorted((conv(lo), conv(hi)))
                     out.append([round(a, 3), round(b, 3)])
             pending = []
