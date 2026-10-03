@@ -1,0 +1,3923 @@
+{
+ "bibcode": "2020MNRAS.499.5269G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "8e43e9f560731db2760ae2b027977350884b67e9774117ffe2b763c883f596bd",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 177321,
+    "sha256": "554f741e063ca68d70dbb345c25d29359b0607e8bcda184f2cb173c9e1f8d2c1"
+   }
+  },
+  "source_sha256": "554f741e063ca68d70dbb345c25d29359b0607e8bcda184f2cb173c9e1f8d2c1",
+  "started": "2026-10-02T19:12:36+00:00",
+  "finished": "2026-10-02T19:15:42+00:00",
+  "conversation_id": "39d760d3-afa1-49c9-a876-9ffa9431c634",
+  "usage": {
+   "input_tokens": 79234,
+   "output_tokens": 17404,
+   "thinking_tokens": 5307,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 74445,
+   "total_tokens": 96638,
+   "cost_usd": 0.9446053999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T19:14:52+00:00",
+    "seconds": 135.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "39d760d3-afa1-49c9-a876-9ffa9431c634",
+    "usage": {
+     "input_tokens": 79234,
+     "output_tokens": 17404,
+     "thinking_tokens": 5307,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 74445,
+     "total_tokens": 96638,
+     "cost_usd": 0.9446053999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "d6a829bbf6fcebe4f274a3585b297ca2ab768d30eec18ca45f317fe9751c8948",
+   "notes": "Added the H2 density of about 1e8 cm-3 derived from the CO and CN models to both records, plus stellar parameters for η Car: the companion's wind and mass, total and initial masses, dust mass and the assumed source size.",
+   "added": [
+    "quantity η Car CO other=1e8",
+    "quantity η Car CN other=1e8",
+    "parameter η Car mass_loss_rate=1e-5",
+    "parameter η Car expansion_velocity=3000",
+    "parameter η Car current_mass=100",
+    "parameter η Car current_mass=30-50",
+    "parameter η Car initial_mass=60",
+    "parameter η Car shell_mass=0.22",
+    "parameter η Car shell_size=5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T19:15:42+00:00",
+     "seconds": 50.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "0bf10dce-5b27-4dcf-899b-6ba9c79ea89b",
+     "usage": {
+      "input_tokens": 331337,
+      "output_tokens": 4387,
+      "thinking_tokens": 1091,
+      "cache_read_tokens": 167401,
+      "cache_write_tokens": 163932,
+      "total_tokens": 335724,
+      "cost_usd": 1.4326922000000002
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2020MNRAS.499.5269G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel PACS and SPIRE spectra of the LBV η Car and identifies many molecular lines from its ejecta, including CO, NH, NH2, HCN and others.",
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.2.2",
+    "quote": "This comparison clearly identifies 18 molecular species plus neutral atomic carbon (see Table 3)."
+   }
+  },
+  "targets": [
+   "η Car"
+  ],
+  "paper_notes": "This is a Herschel PACS and SPIRE far-IR/sub-mm spectral survey of η Car and the Homunculus, with a reanalysis of archival ISO/SWS data. Column densities come from non-LTE RADEX modelling of the SPIRE spectrum (Table 3), and NH, NH2, NH3, OH and tentative CH3OH lines come from PACS. Records cover each species identified in the paper's own spectra, plus SiO as a non-detection.",
+  "observations": [
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel PACS",
+    "spectral_coverage": "55 - 190 µm (1578 - 5454 GHz)",
+    "sensitivity": "",
+    "beam": "9\" FWHM at 85 µm; 9.4\" spaxels",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "The grating spectrometer in the Photodetector Array Camera and Spectrometer (PACS; Poglitsch et al. 2010) provided wavelength coverage of 55 - 190 µm (1578 - 5454 GHz), employing two Ge:Ga photoconductor arrays."
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel SPIRE FTS",
+    "spectral_coverage": "194 - 671 µm (447 - 1550 GHz)",
+    "sensitivity": "S/N well over 100 at all wavelengths",
+    "beam": "16.5\" to 43\" FWHM",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "The Fourier Transform Spectrometer (FTS) of the Spectral and Photometric Imaging REceiver (SPIRE; Griffin et al. 2010) covered 194 - 671 µm (447 - 1550 GHz) with two bolometer arrays."
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "ISO SWS",
+    "spectral_coverage": "2.4-45.2 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "These data, obtained through large apertures in January 1996 in the S01 grating mode at spectral resolutions R ≈ 1200-1500 over 2.4-45.2 µm (07100250)"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3",
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "v=1-0 and v=2-0 (searched with ISO/SWS, not detected)"
+    ],
+    "region": "inner layers of the dusty disrupted torus / Butterfly Nebula",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.1e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model, 5\" source",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.0e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. 4.2.1",
+       "quote": "The derived[CO/H2] and [12C/13C] abundance ratios of 2.0 × 10-5 and ∼3-4, respectively"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "",
+      "limit": "upper",
+      "unit": "12C/13C",
+      "method": "estimated from five molecules and their isotopologues",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "A very low ratio [12C/13C] ≤ 4 is estimated from five molecules and their isotopologues."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13"
+    ],
+    "region": "dusty disrupted torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.5e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "Butterfly Nebula / torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HCO+       | 1.0 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HCO+       | 1.0 (14)          | Y            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.0e13",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| H13CO+     | 6.0 (13)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| H13CO+     | 6.0 (13)          | N            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1-2)",
+     "(1-1)"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CH         | 3.0 (15)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CH         | 3.0 (15)          | N            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CH+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "7.5e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model with chemical pumping; single transition",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CH+        | 7.5 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CH+        | 7.5 (14)          | Y            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "13CH+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 29,
+     "location": "Fig. A5, line labels",
+     "quote": "CH+ (1−0)\n13−CH+ (1−0)\nN2H+ (10−9)"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e14",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| SiOc       | < 1.0 (14)        | Y            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.2.2",
+     "quote": "Similarly, SiO has been included in the model, but is not detected in our Herschel spectra or reported in ground-based observations."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1(10)-1(01)",
+     "2(11)-2(02)",
+     "2(02)-1(11)",
+     "3(12)-3(03)",
+     "1(11)-0(00)",
+     "3(12)-2(21)",
+     "3(21)-3(12)",
+     "2(20)-2(11)"
+    ],
+    "region": "compact central source",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e15",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model; lines weak and blended",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| H2Od       | < 1.0 (15)        | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.2.2",
+     "quote": "only one of these, the ortho-H2O 312 - 303 line at 36.604 cm-1 (1097.36 GHz), is free of blending with a strong line of a different but otherwise well-identified species."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.4e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HCl        | 5.4 (14)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HCl        | 5.4 (14)          | N            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 31,
+     "location": "Fig. A9/A10, line labels",
+     "quote": "HCO+ (14−13)\nH−37−Cl (2−1)\nHCl (2−1)"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "NH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=5-4 (J=6-5, 5-4, 4-3)",
+     "N=4-3 (J=4-2, 4-4, 5-4, 4-3, 3-2, 3-4)",
+     "N=2-1 J=3-2",
+     "N=2-1 J=2-1",
+     "N=1-0"
+    ],
+    "region": "central region and Homunculus: slow component within ±100 km/s and fast component (±400-500 km/s) possibly in the lobe walls/skirt",
+    "facility": "Herschel PACS; Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model (SPIRE)",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| NH         | 5.0 (15)          | N            |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.67e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "2-component non-LTE fit of PACS N=2-1, central spaxel",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.1.9",
+       "quote": "N2,2(NH) = 1.67 × 1015 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50 - 200",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "non-LTE fit of PACS N=2-1 profiles",
+      "components": "fast component 50-60 K, slow component 150-200 K",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.1.9",
+       "quote": "Best-fit temperatures of 50 to 60 K are derived for the fast moving material, and 150 to 200 K for the component with vLSR < 100 km s-1 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2.0",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to NH2",
+      "method": "qualitative",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. 4.2.1",
+       "quote": "the NH/NH2/NH3 abundance ratio should be qualitatively taken as (<2.0)/1.0/(>0.4)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.1.9",
+     "quote": "The NH N = 2-1 transition is absent in the background, but detected by the strongest J = 3-2 spin-rotational component at 153.56 µm in the central region (Table 2) and the surrounding Homunculus."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "NH+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(3/2-1/2)"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 30,
+     "location": "Fig. A8, line labels",
+     "quote": "NH2 4(22)−4(13)\nNH+ (3/2−1/2)\nNH2 2(20)−2(11)"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "NH2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3(22)-3(13)",
+     "3(13)-2(02)",
+     "3(30)-2(21)",
+     "1(10)-1(01)",
+     "2(11)-2(02)",
+     "2(02)-1(11)",
+     "3(21)-3(12)",
+     "3(21)-3(31)",
+     "1(11)-0(00)",
+     "3(12)-3(03)",
+     "2(20)-2(11)",
+     "4(20)-4(13)",
+     "4(22)-4(13)",
+     "3(12)-2(21)",
+     "2(21)-2(12)",
+     "4(14)-4(04)",
+     "4(13)-4(04)",
+     "2(12)-1(01)",
+     "6.7 µm vibration-rotation (searched with ISO/SWS, not detected)"
+    ],
+    "region": "central region; Butterfly Nebula",
+    "facility": "Herschel PACS; Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.5e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| NH2        | 2.5 (15)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1.5",
+     "quote": "The NH2 is a first detection in η Car."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4(1)-3(1)",
+     "(1-0)",
+     "(2-1)",
+     "10 µm vibration-rotation (searched with ISO/SWS, not detected)"
+    ],
+    "region": "compact central source",
+    "facility": "Herschel PACS; Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| NH3        | 1.0 (15)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.4",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to NH2",
+      "method": "qualitative",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. 4.2.1",
+       "quote": "the NH/NH2/NH3 abundance ratio should be qualitatively taken as (<2.0)/1.0/(>0.4)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1.5",
+     "quote": "two weak line complexes of NH2 (152.80 and 159.75 µm) and one weak line complex of NH3 (127.11µm) are detected (see Table 2)."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "15NH3",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "4(3)-3(3)"
+    ],
+    "region": "central region",
+    "facility": "Herschel PACS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Fig. 8 caption",
+     "quote": "a weak, low significance identification of 15NH3"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "N2H+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15"
+    ],
+    "region": "Butterfly Nebula / torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.2e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| N2H+       | 4.2 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| N2H+       | 4.2 (14)          | Y            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=4-3",
+     "N=5-4",
+     "N=6-5",
+     "N=7-6",
+     "N=8-7",
+     "N=9-8",
+     "N=10-9",
+     "N=11-10",
+     "N=12-11",
+     "N=13-12"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.2e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CN         | 1.2 (15)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CN         | 1.2 (15)          | N            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=5-4",
+     "N=6-5",
+     "N=7-6",
+     "N=8-7",
+     "N=9-8",
+     "N=10-9",
+     "N=11-10",
+     "N=12-11",
+     "N=13-12"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "7.5e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| 13CN       | 7.5 (14)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| 13CN       | 7.5 (14)          | N            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.0e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HCN        | 4.0 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HCN        | 4.0 (14)          | Y            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.5e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| H13CN      | 2.5 (14)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| H13CN      | 2.5 (14)          | N            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.7e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HNC        | 2.7 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HNC        | 2.7 (14)          | Y            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HN13C",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.7e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HN13C      | 1.7 (14)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HN13C      | 1.7 (14)          | N            |"
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=3-2, J=7/2-5/2 (84.42, 84.60 µm)",
+     "N=2-1, J=5/2-3/2 (119.25, 119.43 µm)"
+    ],
+    "region": "central region",
+    "facility": "Herschel PACS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1.4",
+     "quote": "Four weak features of rotational doublets of the hydroxyl radical OH at 84.415/84.615 µm and 119.245/119.416 µm have been detected in the central spectrum."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CH3OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "7+4-8+5 E1 vt=1-0"
+    ],
+    "region": "compact central source",
+    "facility": "Herschel PACS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "preliminary excitation model with IR pumping, n=1e8 cm-3",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.1.6",
+       "quote": "the model with N(CH3OH) = 1 × 1017 cm-2 over a line width of 188 km s-1 gives an integrated line flux that approximately agrees with the observed line flux"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.1.6",
+       "quote": "an excitation temperature of 200 K which is adopted in our modeling of the SPIRE spectrum below"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1.6",
+     "quote": "Emission from CH3OH 7+4 -8+5 E1 vt = 1 - 0 is tentatively identified at 69.00 µm."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Car",
+    "param": "distance",
+    "value": "2350",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.35,
+    "origin": "adopted",
+    "cited": "Smith (2006)",
+    "note": ""
+   },
+   {
+    "target": "η Car",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "primary η Car A; secondary is an O or WN star"
+   },
+   {
+    "target": "η Car",
+    "param": "luminosity",
+    "value": "5e6",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "Cox et al. (1995)",
+    "note": "early estimate"
+   },
+   {
+    "target": "η Car",
+    "param": "luminosity",
+    "value": "3.0e6",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 6.48,
+    "origin": "adopted",
+    "cited": "Morris et al. 2017",
+    "note": "current"
+   },
+   {
+    "target": "η Car",
+    "param": "current_mass",
+    "value": "90",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 90,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": "primary"
+   },
+   {
+    "target": "η Car",
+    "param": "mass_loss_rate",
+    "value": "8.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00085,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012; Madura et al. 2013",
+    "note": "primary wind"
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "420",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 420,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012; Madura et al. 2013",
+    "note": "primary wind"
+   },
+   {
+    "target": "η Car",
+    "param": "binarity",
+    "value": "binary, 5.54-year period; secondary O or WN star of 30-50 M_sun",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli (1996); Verner et al. 2005a; Mehner et al. 2010",
+    "note": ""
+   },
+   {
+    "target": "η Car",
+    "param": "shell_size",
+    "value": "10x20",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Homunculus, 2011 epoch"
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "600",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 600,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Homunculus lobes"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2020MNRAS.499.5269G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new Herschel PACS and SPIRE spectra of the LBV η Car and identifies many molecular lines from its ejecta, including CO, NH, NH2, HCN and others.\",\"evidence\":{\"page\":16,\"location\":\"Sect. 3.2.2\",\"quote\":\"This comparison clearly identifies 18 molecular species plus neutral atomic carbon (see Table 3).\"}},\"targets\":[\"η Car\"],\"paper_notes\":\"This is a Herschel PACS and SPIRE far-IR/sub-mm spectral survey of η Car and the Homunculus, with a reanalysis of archival ISO/SWS data. Column densities come from non-LTE RADEX modelling of the SPIRE spectrum (Table 3), and NH, NH2, NH3, OH and tentative CH3OH lines come from PACS. Records cover each species identified in the paper's own spectra, plus SiO as a non-detection.\",\"observations\":[{\"targets\":[\"η Car\"],\"facility\":\"Herschel PACS\",\"spectral_coverage\":\"55 - 190 µm (1578 - 5454 GHz)\",\"sensitivity\":\"\",\"beam\":\"9\\\" FWHM at 85 µm; 9.4\\\" spaxels\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"The grating spectrometer in the Photodetector Array Camera and Spectrometer (PACS; Poglitsch et al. 2010) provided wavelength coverage of 55 - 190 µm (1578 - 5454 GHz), employing two Ge:Ga photoconductor arrays.\"}},{\"targets\":[\"η Car\"],\"facility\":\"Herschel SPIRE FTS\",\"spectral_coverage\":\"194 - 671 µm (447 - 1550 GHz)\",\"sensitivity\":\"S/N well over 100 at all wavelengths\",\"beam\":\"16.5\\\" to 43\\\" FWHM\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"The Fourier Transform Spectrometer (FTS) of the Spectral and Photometric Imaging REceiver (SPIRE; Griffin et al. 2010) covered 194 - 671 µm (447 - 1550 GHz) with two bolometer arrays.\"}},{\"targets\":[\"η Car\"],\"facility\":\"ISO SWS\",\"spectral_coverage\":\"2.4-45.2 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"These data, obtained through large apertures in January 1996 in the S01 grating mode at spectral resolutions R ≈ 1200-1500 over 2.4-45.2 µm (07100250)\"}}],\"records\":[{\"target\":\"η Car\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\",\"J=5-4\",\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=10-9\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"v=1-0 and v=2-0 (searched with ISO/SWS, not detected)\"],\"region\":\"inner layers of the dusty disrupted torus / Butterfly Nebula\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.1e17\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model, 5\\\" source\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}},{\"kind\":\"abundance\",\"value\":\"2.0e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"\",\"evidence\":{\"page\":23,\"location\":\"Sect. 4.2.1\",\"quote\":\"The derived[CO/H2] and [12C/13C] abundance ratios of 2.0 × 10-5 and ∼3-4, respectively\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"4\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"12C/13C\",\"method\":\"estimated from five molecules and their isotopologues\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"A very low ratio [12C/13C] ≤ 4 is estimated from five molecules and their isotopologues.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |\"}},{\"target\":\"η Car\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=10-9\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"J=14-13\"],\"region\":\"dusty disrupted torus\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.5e17\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |\"}},{\"target\":\"η Car\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=10-9\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"J=14-13\",\"J=15-14\",\"J=16-15\",\"J=17-16\"],\"region\":\"Butterfly Nebula / torus\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.0e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HCO+       | 1.0 (14)          | Y            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HCO+       | 1.0 (14)          | Y            |\"}},{\"target\":\"η Car\",\"species\":\"H13CO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.0e13\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| H13CO+     | 6.0 (13)          | N            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| H13CO+     | 6.0 (13)          | N            |\"}},{\"target\":\"η Car\",\"species\":\"CH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(1-2)\",\"(1-1)\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.0e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CH         | 3.0 (15)          | N            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CH         | 3.0 (15)          | N            |\"}},{\"target\":\"η Car\",\"species\":\"CH+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"7.5e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model with chemical pumping; single transition\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CH+        | 7.5 (14)          | Y            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CH+        | 7.5 (14)          | Y            |\"}},{\"target\":\"η Car\",\"species\":\"13CH+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":29,\"location\":\"Fig. A5, line labels\",\"quote\":\"CH+ (1−0)\\n13−CH+ (1−0)\\nN2H+ (10−9)\"}},{\"target\":\"η Car\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.0e14\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| SiOc       | < 1.0 (14)        | Y            |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.2.2\",\"quote\":\"Similarly, SiO has been included in the model, but is not detected in our Herschel spectra or reported in ground-based observations.\"}},{\"target\":\"η Car\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"1(10)-1(01)\",\"2(11)-2(02)\",\"2(02)-1(11)\",\"3(12)-3(03)\",\"1(11)-0(00)\",\"3(12)-2(21)\",\"3(21)-3(12)\",\"2(20)-2(11)\"],\"region\":\"compact central source\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.0e15\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model; lines weak and blended\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| H2Od       | < 1.0 (15)        | Y            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.2.2\",\"quote\":\"only one of these, the ortho-H2O 312 - 303 line at 36.604 cm-1 (1097.36 GHz), is free of blending with a strong line of a different but otherwise well-identified species.\"}},{\"target\":\"η Car\",\"species\":\"HCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"5.4e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HCl        | 5.4 (14)          | N            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HCl        | 5.4 (14)          | N            |\"}},{\"target\":\"η Car\",\"species\":\"H37Cl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":31,\"location\":\"Fig. A9/A10, line labels\",\"quote\":\"HCO+ (14−13)\\nH−37−Cl (2−1)\\nHCl (2−1)\"}},{\"target\":\"η Car\",\"species\":\"NH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=5-4 (J=6-5, 5-4, 4-3)\",\"N=4-3 (J=4-2, 4-4, 5-4, 4-3, 3-2, 3-4)\",\"N=2-1 J=3-2\",\"N=2-1 J=2-1\",\"N=1-0\"],\"region\":\"central region and Homunculus: slow component within ±100 km/s and fast component (±400-500 km/s) possibly in the lobe walls/skirt\",\"facility\":\"Herschel PACS; Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"5.0e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model (SPIRE)\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| NH         | 5.0 (15)          | N            |\"}},{\"kind\":\"column_density\",\"value\":\"1.67e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"2-component non-LTE fit of PACS N=2-1, central spaxel\",\"evidence\":{\"page\":11,\"location\":\"Sect. 3.1.9\",\"quote\":\"N2,2(NH) = 1.67 × 1015 cm-2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"50 - 200\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"non-LTE fit of PACS N=2-1 profiles\",\"components\":\"fast component 50-60 K, slow component 150-200 K\",\"evidence\":{\"page\":11,\"location\":\"Sect. 3.1.9\",\"quote\":\"Best-fit temperatures of 50 to 60 K are derived for the fast moving material, and 150 to 200 K for the component with vLSR < 100 km s-1 .\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"2.0\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to NH2\",\"method\":\"qualitative\",\"evidence\":{\"page\":23,\"location\":\"Sect. 4.2.1\",\"quote\":\"the NH/NH2/NH3 abundance ratio should be qualitatively taken as (<2.0)/1.0/(>0.4).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.1.9\",\"quote\":\"The NH N = 2-1 transition is absent in the background, but detected by the strongest J = 3-2 spin-rotational component at 153.56 µm in the central region (Table 2) and the surrounding Homunculus.\"}},{\"target\":\"η Car\",\"species\":\"NH+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(3/2-1/2)\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":30,\"location\":\"Fig. A8, line labels\",\"quote\":\"NH2 4(22)−4(13)\\nNH+ (3/2−1/2)\\nNH2 2(20)−2(11)\"}},{\"target\":\"η Car\",\"species\":\"NH2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"3(22)-3(13)\",\"3(13)-2(02)\",\"3(30)-2(21)\",\"1(10)-1(01)\",\"2(11)-2(02)\",\"2(02)-1(11)\",\"3(21)-3(12)\",\"3(21)-3(31)\",\"1(11)-0(00)\",\"3(12)-3(03)\",\"2(20)-2(11)\",\"4(20)-4(13)\",\"4(22)-4(13)\",\"3(12)-2(21)\",\"2(21)-2(12)\",\"4(14)-4(04)\",\"4(13)-4(04)\",\"2(12)-1(01)\",\"6.7 µm vibration-rotation (searched with ISO/SWS, not detected)\"],\"region\":\"central region; Butterfly Nebula\",\"facility\":\"Herschel PACS; Herschel SPIRE FTS\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.5e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| NH2        | 2.5 (15)          | N            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.1.5\",\"quote\":\"The NH2 is a first detection in η Car.\"}},{\"target\":\"η Car\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4(1)-3(1)\",\"(1-0)\",\"(2-1)\",\"10 µm vibration-rotation (searched with ISO/SWS, not detected)\"],\"region\":\"compact central source\",\"facility\":\"Herschel PACS; Herschel SPIRE FTS\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.0e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| NH3        | 1.0 (15)          | Y            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"0.4\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"relative to NH2\",\"method\":\"qualitative\",\"evidence\":{\"page\":23,\"location\":\"Sect. 4.2.1\",\"quote\":\"the NH/NH2/NH3 abundance ratio should be qualitatively taken as (<2.0)/1.0/(>0.4).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.1.5\",\"quote\":\"two weak line complexes of NH2 (152.80 and 159.75 µm) and one weak line complex of NH3 (127.11µm) are detected (see Table 2).\"}},{\"target\":\"η Car\",\"species\":\"15NH3\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"4(3)-3(3)\"],\"region\":\"central region\",\"facility\":\"Herschel PACS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":13,\"location\":\"Fig. 8 caption\",\"quote\":\"a weak, low significance identification of 15NH3\"}},{\"target\":\"η Car\",\"species\":\"N2H+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=10-9\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"J=14-13\",\"J=15-14\",\"J=16-15\"],\"region\":\"Butterfly Nebula / torus\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"4.2e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| N2H+       | 4.2 (14)          | Y            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| N2H+       | 4.2 (14)          | Y            |\"}},{\"target\":\"η Car\",\"species\":\"CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=4-3\",\"N=5-4\",\"N=6-5\",\"N=7-6\",\"N=8-7\",\"N=9-8\",\"N=10-9\",\"N=11-10\",\"N=12-11\",\"N=13-12\"],\"region\":\"torus\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.2e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CN         | 1.2 (15)          | N            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| CN         | 1.2 (15)          | N            |\"}},{\"target\":\"η Car\",\"species\":\"13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=5-4\",\"N=6-5\",\"N=7-6\",\"N=8-7\",\"N=9-8\",\"N=10-9\",\"N=11-10\",\"N=12-11\",\"N=13-12\"],\"region\":\"torus\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"7.5e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| 13CN       | 7.5 (14)          | N            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| 13CN       | 7.5 (14)          | N            |\"}},{\"target\":\"η Car\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=10-9\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"J=14-13\",\"J=15-14\",\"J=16-15\",\"J=17-16\"],\"region\":\"torus\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"4.0e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HCN        | 4.0 (14)          | Y            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HCN        | 4.0 (14)          | Y            |\"}},{\"target\":\"η Car\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=10-9\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"J=14-13\",\"J=15-14\",\"J=16-15\",\"J=17-16\"],\"region\":\"torus\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.5e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| H13CN      | 2.5 (14)          | N            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| H13CN      | 2.5 (14)          | N            |\"}},{\"target\":\"η Car\",\"species\":\"HNC\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=10-9\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"J=14-13\",\"J=15-14\",\"J=16-15\",\"J=17-16\"],\"region\":\"torus\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.7e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HNC        | 2.7 (14)          | Y            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HNC        | 2.7 (14)          | Y            |\"}},{\"target\":\"η Car\",\"species\":\"HN13C\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=10-9\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"J=14-13\",\"J=15-14\",\"J=16-15\",\"J=17-16\"],\"region\":\"torus\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.7e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"non-LTE RADEX one-zone model\",\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HN13C      | 1.7 (14)          | N            |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted in nominal RADEX model\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.2.1\",\"quote\":\"The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Table 3\",\"quote\":\"| HN13C      | 1.7 (14)          | N            |\"}},{\"target\":\"η Car\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=3-2, J=7/2-5/2 (84.42, 84.60 µm)\",\"N=2-1, J=5/2-3/2 (119.25, 119.43 µm)\"],\"region\":\"central region\",\"facility\":\"Herschel PACS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.1.4\",\"quote\":\"Four weak features of rotational doublets of the hydroxyl radical OH at 84.415/84.615 µm and 119.245/119.416 µm have been detected in the central spectrum.\"}},{\"target\":\"η Car\",\"species\":\"CH3OH\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"7+4-8+5 E1 vt=1-0\"],\"region\":\"compact central source\",\"facility\":\"Herschel PACS\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e17\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"preliminary excitation model with IR pumping, n=1e8 cm-3\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.1.6\",\"quote\":\"the model with N(CH3OH) = 1 × 1017 cm-2 over a line width of 188 km s-1 gives an integrated line flux that approximately agrees with the observed line flux\"}},{\"kind\":\"excitation_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.1.6\",\"quote\":\"an excitation temperature of 200 K which is adopted in our modeling of the SPIRE spectrum below\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.1.6\",\"quote\":\"Emission from CH3OH 7+4 -8+5 E1 vt = 1 - 0 is tentatively identified at 69.00 µm.\"}}],\"stellar_parameters\":[{\"target\":\"η Car\",\"param\":\"distance\",\"value\":\"2350\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.35,\"origin\":\"adopted\",\"cited\":\"Smith (2006)\",\"note\":\"\"},{\"target\":\"η Car\",\"param\":\"spectral_type\",\"value\":\"LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"primary η Car A; secondary is an O or WN star\"},{\"target\":\"η Car\",\"param\":\"luminosity\",\"value\":\"5e6\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":6.7,\"origin\":\"adopted\",\"cited\":\"Cox et al. (1995)\",\"note\":\"early estimate\"},{\"target\":\"η Car\",\"param\":\"luminosity\",\"value\":\"3.0e6\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":6.48,\"origin\":\"adopted\",\"cited\":\"Morris et al. 2017\",\"note\":\"current\"},{\"target\":\"η Car\",\"param\":\"current_mass\",\"value\":\"90\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":90,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001\",\"note\":\"primary\"},{\"target\":\"η Car\",\"param\":\"mass_loss_rate\",\"value\":\"8.5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00085,\"origin\":\"adopted\",\"cited\":\"Groh et al. 2012; Madura et al. 2013\",\"note\":\"primary wind\"},{\"target\":\"η Car\",\"param\":\"expansion_velocity\",\"value\":\"420\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":420,\"origin\":\"adopted\",\"cited\":\"Groh et al. 2012; Madura et al. 2013\",\"note\":\"primary wind\"},{\"target\":\"η Car\",\"param\":\"binarity\",\"value\":\"binary, 5.54-year period; secondary O or WN star of 30-50 M_sun\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Damineli (1996); Verner et al. 2005a; Mehner et al. 2010\",\"note\":\"\"},{\"target\":\"η Car\",\"param\":\"shell_size\",\"value\":\"10x20\",\"unit\":\"arcsec\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Homunculus, 2011 epoch\"},{\"target\":\"η Car\",\"param\":\"expansion_velocity\",\"value\":\"600\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":600,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Homunculus lobes\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2020MNRAS.499.5269G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel PACS and SPIRE spectra of the LBV η Car and identifies many molecular lines from its ejecta, including CO, NH, NH2, HCN and others.",
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.2.2",
+    "quote": "This comparison clearly identifies 18 molecular species plus neutral atomic carbon (see Table 3)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 16
+   }
+  },
+  "targets": [
+   "η Car"
+  ],
+  "paper_notes": "This is a Herschel PACS and SPIRE far-IR/sub-mm spectral survey of η Car and the Homunculus, with a reanalysis of archival ISO/SWS data. Column densities come from non-LTE RADEX modelling of the SPIRE spectrum (Table 3), and NH, NH2, NH3, OH and tentative CH3OH lines come from PACS. Records cover each species identified in the paper's own spectra, plus SiO as a non-detection.",
+  "observations": [
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel PACS",
+    "spectral_coverage": "55 - 190 µm (1578 - 5454 GHz)",
+    "sensitivity": "",
+    "beam": "9\" FWHM at 85 µm; 9.4\" spaxels",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "The grating spectrometer in the Photodetector Array Camera and Spectrometer (PACS; Poglitsch et al. 2010) provided wavelength coverage of 55 - 190 µm (1578 - 5454 GHz), employing two Ge:Ga photoconductor arrays."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Herschel SPIRE FTS",
+    "spectral_coverage": "194 - 671 µm (447 - 1550 GHz)",
+    "sensitivity": "S/N well over 100 at all wavelengths",
+    "beam": "16.5\" to 43\" FWHM",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "The Fourier Transform Spectrometer (FTS) of the Spectral and Photometric Imaging REceiver (SPIRE; Griffin et al. 2010) covered 194 - 671 µm (447 - 1550 GHz) with two bolometer arrays."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "ISO SWS",
+    "spectral_coverage": "2.4-45.2 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "These data, obtained through large apertures in January 1996 in the S01 grating mode at spectral resolutions R ≈ 1200-1500 over 2.4-45.2 µm (07100250)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3",
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "v=1-0 and v=2-0 (searched with ISO/SWS, not detected)"
+    ],
+    "region": "inner layers of the dusty disrupted torus / Butterfly Nebula",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.1e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model, 5\" source",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.0e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. 4.2.1",
+       "quote": "The derived[CO/H2] and [12C/13C] abundance ratios of 2.0 × 10-5 and ∼3-4, respectively"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "",
+      "limit": "upper",
+      "unit": "12C/13C",
+      "method": "estimated from five molecules and their isotopologues",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "A very low ratio [12C/13C] ≤ 4 is estimated from five molecules and their isotopologues."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e8",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (total H2 density)",
+      "method": "constrained from non-LTE RADEX models of CO and CN, Tk ≈ 150-250 K",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "It was found that a total density N(H2) ≈ 108 cm-3 at Tk ≈ 150 - 250 K worked rather well."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "6.1e17",
+       "tokens": [
+        "6.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0e-5",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 23
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e8",
+       "tokens": [
+        "108"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13"
+    ],
+    "region": "dusty disrupted torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.5e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "1.5e17",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "Butterfly Nebula / torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HCO+       | 1.0 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HCO+       | 1.0 (14)          | Y            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "1.0e14",
+       "tokens": [
+        "1014"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": false
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.0e13",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| H13CO+     | 6.0 (13)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| H13CO+     | 6.0 (13)          | N            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "6.0e13",
+       "tokens": [
+        "6.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1-2)",
+     "(1-1)"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CH         | 3.0 (15)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CH         | 3.0 (15)          | N            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "3.0e15",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CH+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "7.5e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model with chemical pumping; single transition",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CH+        | 7.5 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CH+        | 7.5 (14)          | Y            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "7.5e14",
+       "tokens": [
+        "7.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "13CH+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 29,
+     "location": "Fig. A5, line labels",
+     "quote": "CH+ (1−0)\n13−CH+ (1−0)\nN2H+ (10−9)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 29
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e14",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| SiOc       | < 1.0 (14)        | Y            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.2.2",
+     "quote": "Similarly, SiO has been included in the model, but is not detected in our Herschel spectra or reported in ground-based observations."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "1.0e14",
+       "tokens": [
+        "1014"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1(10)-1(01)",
+     "2(11)-2(02)",
+     "2(02)-1(11)",
+     "3(12)-3(03)",
+     "1(11)-0(00)",
+     "3(12)-2(21)",
+     "3(21)-3(12)",
+     "2(20)-2(11)"
+    ],
+    "region": "compact central source",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e15",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model; lines weak and blended",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| H2Od       | < 1.0 (15)        | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.2.2",
+     "quote": "only one of these, the ortho-H2O 312 - 303 line at 36.604 cm-1 (1097.36 GHz), is free of blending with a strong line of a different but otherwise well-identified species."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "1.0e15",
+       "tokens": [
+        "1015"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": false
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.4e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HCl        | 5.4 (14)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HCl        | 5.4 (14)          | N            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "5.4e14",
+       "tokens": [
+        "5.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 31,
+     "location": "Fig. A9/A10, line labels",
+     "quote": "HCO+ (14−13)\nH−37−Cl (2−1)\nHCl (2−1)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 31
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "NH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=5-4 (J=6-5, 5-4, 4-3)",
+     "N=4-3 (J=4-2, 4-4, 5-4, 4-3, 3-2, 3-4)",
+     "N=2-1 J=3-2",
+     "N=2-1 J=2-1",
+     "N=1-0"
+    ],
+    "region": "central region and Homunculus: slow component within ±100 km/s and fast component (±400-500 km/s) possibly in the lobe walls/skirt",
+    "facility": "Herschel PACS; Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model (SPIRE)",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| NH         | 5.0 (15)          | N            |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.67e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "2-component non-LTE fit of PACS N=2-1, central spaxel",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.1.9",
+       "quote": "N2,2(NH) = 1.67 × 1015 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50 - 200",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "non-LTE fit of PACS N=2-1 profiles",
+      "components": "fast component 50-60 K, slow component 150-200 K",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.1.9",
+       "quote": "Best-fit temperatures of 50 to 60 K are derived for the fast moving material, and 150 to 200 K for the component with vLSR < 100 km s-1 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2.0",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to NH2",
+      "method": "qualitative",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. 4.2.1",
+       "quote": "the NH/NH2/NH3 abundance ratio should be qualitatively taken as (<2.0)/1.0/(>0.4)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.1.9",
+     "quote": "The NH N = 2-1 transition is absent in the background, but detected by the strongest J = 3-2 spin-rotational component at 153.56 µm in the central region (Table 2) and the surrounding Homunculus."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "5.0e15",
+       "tokens": [
+        "5.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.67e15",
+       "tokens": [
+        "1.67"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50 - 200",
+       "tokens": [
+        "50",
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 23
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "NH+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(3/2-1/2)"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 30,
+     "location": "Fig. A8, line labels",
+     "quote": "NH2 4(22)−4(13)\nNH+ (3/2−1/2)\nNH2 2(20)−2(11)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 30
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "NH2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3(22)-3(13)",
+     "3(13)-2(02)",
+     "3(30)-2(21)",
+     "1(10)-1(01)",
+     "2(11)-2(02)",
+     "2(02)-1(11)",
+     "3(21)-3(12)",
+     "3(21)-3(31)",
+     "1(11)-0(00)",
+     "3(12)-3(03)",
+     "2(20)-2(11)",
+     "4(20)-4(13)",
+     "4(22)-4(13)",
+     "3(12)-2(21)",
+     "2(21)-2(12)",
+     "4(14)-4(04)",
+     "4(13)-4(04)",
+     "2(12)-1(01)",
+     "6.7 µm vibration-rotation (searched with ISO/SWS, not detected)"
+    ],
+    "region": "central region; Butterfly Nebula",
+    "facility": "Herschel PACS; Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.5e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| NH2        | 2.5 (15)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1.5",
+     "quote": "The NH2 is a first detection in η Car."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "2.5e15",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4(1)-3(1)",
+     "(1-0)",
+     "(2-1)",
+     "10 µm vibration-rotation (searched with ISO/SWS, not detected)"
+    ],
+    "region": "compact central source",
+    "facility": "Herschel PACS; Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| NH3        | 1.0 (15)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.4",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to NH2",
+      "method": "qualitative",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. 4.2.1",
+       "quote": "the NH/NH2/NH3 abundance ratio should be qualitatively taken as (<2.0)/1.0/(>0.4)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1.5",
+     "quote": "two weak line complexes of NH2 (152.80 and 159.75 µm) and one weak line complex of NH3 (127.11µm) are detected (see Table 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1.0e15",
+       "tokens": [
+        "1015"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": false
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.4",
+       "tokens": [
+        "0.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 23
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "15NH3",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "4(3)-3(3)"
+    ],
+    "region": "central region",
+    "facility": "Herschel PACS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Fig. 8 caption",
+     "quote": "a weak, low significance identification of 15NH3"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "N2H+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15"
+    ],
+    "region": "Butterfly Nebula / torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.2e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| N2H+       | 4.2 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| N2H+       | 4.2 (14)          | Y            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "4.2e14",
+       "tokens": [
+        "4.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=4-3",
+     "N=5-4",
+     "N=6-5",
+     "N=7-6",
+     "N=8-7",
+     "N=9-8",
+     "N=10-9",
+     "N=11-10",
+     "N=12-11",
+     "N=13-12"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.2e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| CN         | 1.2 (15)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e8",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (total H2 density)",
+      "method": "constrained from non-LTE RADEX models of CO and CN, Tk ≈ 150-250 K",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "It was found that a total density N(H2) ≈ 108 cm-3 at Tk ≈ 150 - 250 K worked rather well."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| CN         | 1.2 (15)          | N            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "1.2e15",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e8",
+       "tokens": [
+        "108"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=5-4",
+     "N=6-5",
+     "N=7-6",
+     "N=8-7",
+     "N=9-8",
+     "N=10-9",
+     "N=11-10",
+     "N=12-11",
+     "N=13-12"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "7.5e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| 13CN       | 7.5 (14)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| 13CN       | 7.5 (14)          | N            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "7.5e14",
+       "tokens": [
+        "7.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.0e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HCN        | 4.0 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HCN        | 4.0 (14)          | Y            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "4.0e14",
+       "tokens": [
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.5e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| H13CN      | 2.5 (14)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| H13CN      | 2.5 (14)          | N            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "2.5e14",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.7e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HNC        | 2.7 (14)          | Y            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HNC        | 2.7 (14)          | Y            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "2.7e14",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HN13C",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16"
+    ],
+    "region": "torus",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.7e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "non-LTE RADEX one-zone model",
+      "evidence": {
+       "page": 16,
+       "location": "Table 3",
+       "quote": "| HN13C      | 1.7 (14)          | N            |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted in nominal RADEX model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 3.2.1",
+       "quote": "The final nominal model adopts a total density of 108 cm-3 at Tk = 200 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Table 3",
+     "quote": "| HN13C      | 1.7 (14)          | N            |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "1.7e14",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=3-2, J=7/2-5/2 (84.42, 84.60 µm)",
+     "N=2-1, J=5/2-3/2 (119.25, 119.43 µm)"
+    ],
+    "region": "central region",
+    "facility": "Herschel PACS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1.4",
+     "quote": "Four weak features of rotational doublets of the hydroxyl radical OH at 84.415/84.615 µm and 119.245/119.416 µm have been detected in the central spectrum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CH3OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "7+4-8+5 E1 vt=1-0"
+    ],
+    "region": "compact central source",
+    "facility": "Herschel PACS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "preliminary excitation model with IR pumping, n=1e8 cm-3",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.1.6",
+       "quote": "the model with N(CH3OH) = 1 × 1017 cm-2 over a line width of 188 km s-1 gives an integrated line flux that approximately agrees with the observed line flux"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.1.6",
+       "quote": "an excitation temperature of 200 K which is adopted in our modeling of the SPIRE spectrum below"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1.6",
+     "quote": "Emission from CH3OH 7+4 -8+5 E1 vt = 1 - 0 is tentatively identified at 69.00 µm."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1e17",
+       "tokens": [
+        "1017"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Car",
+    "param": "distance",
+    "value": "2350",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.35,
+    "origin": "adopted",
+    "cited": "Smith (2006)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2350"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "primary η Car A; secondary is an O or WN star",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "luminosity",
+    "value": "5e6",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "Cox et al. (1995)",
+    "note": "early estimate",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "luminosity",
+    "value": "3.0e6",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 6.48,
+    "origin": "adopted",
+    "cited": "Morris et al. 2017",
+    "note": "current",
+    "audit": {
+     "tokens": [
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "current_mass",
+    "value": "90",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 90,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": "primary",
+    "audit": {
+     "tokens": [
+      "90"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "mass_loss_rate",
+    "value": "8.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00085,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012; Madura et al. 2013",
+    "note": "primary wind",
+    "audit": {
+     "tokens": [
+      "8.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "420",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 420,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012; Madura et al. 2013",
+    "note": "primary wind",
+    "audit": {
+     "tokens": [
+      "420"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "binarity",
+    "value": "binary, 5.54-year period; secondary O or WN star of 30-50 M_sun",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli (1996); Verner et al. 2005a; Mehner et al. 2010",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_size",
+    "value": "10x20",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Homunculus, 2011 epoch",
+    "audit": {
+     "tokens": [
+      "10",
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "600",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 600,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Homunculus lobes",
+    "audit": {
+     "tokens": [
+      "600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "mass_loss_rate",
+    "value": "1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002",
+    "note": "secondary η Car B wind",
+    "audit": {
+     "tokens": [
+      "10-5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "3000",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3000,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002",
+    "note": "secondary η Car B wind",
+    "audit": {
+     "tokens": [
+      "3000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "current_mass",
+    "value": "100",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "Grant et al. 2020",
+    "note": "total binary mass",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "current_mass",
+    "value": "30-50",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Verner et al. 2005a; Mehner et al. 2010",
+    "note": "secondary η Car B",
+    "audit": {
+     "tokens": [
+      "30",
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "initial_mass",
+    "value": "60",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Ekström et al. 2012",
+    "note": "ejecting star",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_mass",
+    "value": "0.22",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.22,
+    "origin": "adopted",
+    "cited": "",
+    "note": "dust mass in torus-like structure",
+    "audit": {
+     "tokens": [
+      "0.22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_size",
+    "value": "5",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Morris et al. (2017)",
+    "note": "assumed diameter of molecular emitting region",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2020,
+ "audit_summary": {
+  "exact": 25
+ }
+}
