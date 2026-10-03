@@ -1,0 +1,857 @@
+{
+ "year": 2016,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-02T20:13:08+00:00",
+ "counts": {
+  "Q1": 41
+ },
+ "hits": [
+  {
+   "bibcode": "2016A&A...585A..14O",
+   "title": "GIANO-TNG spectroscopy of red supergiants in the young star cluster RSGC3",
+   "year": 2016,
+   "authors": [
+    "Origlia, L.",
+    "Oliva, E.",
+    "Sanna, N."
+   ],
+   "n_authors": 20,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "585",
+   "page": "A14",
+   "doi": "10.1051/0004-6361/201526649",
+   "doctype": "article",
+   "arxiv": "1510.06870",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...585A.120S",
+   "title": "Massive star evolution in close binaries. Conditions for homogeneous chemical evolution",
+   "year": 2016,
+   "authors": [
+    "Song, H. F.",
+    "Meynet, G.",
+    "Maeder, A."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "585",
+   "page": "A120",
+   "doi": "10.1051/0004-6361/201526074",
+   "doctype": "article",
+   "arxiv": "1508.06094",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...586A..46C",
+   "title": "Red supergiants and the past of Cygnus OB2",
+   "year": 2016,
+   "authors": [
+    "Comerón, F.",
+    "Djupvik, A. A.",
+    "Schneider, N."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "586",
+   "page": "A46",
+   "doi": "10.1051/0004-6361/201527517",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...586A..57S",
+   "title": "Hot bubbles of planetary nebulae with hydrogen-deficient winds. I. Heat conduction in a chemically stratified plasma",
+   "year": 2016,
+   "authors": [
+    "Sandin, C.",
+    "Steffen, M.",
+    "Schönberner, D."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "586",
+   "page": "A57",
+   "doi": "10.1051/0004-6361/201527357",
+   "doctype": "article",
+   "arxiv": "1512.04986",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...587A..12W",
+   "title": "Near-infrared spectro-interferometry of Mira variables and comparisons to 1D dynamic model atmospheres and 3D convection simulations",
+   "year": 2016,
+   "authors": [
+    "Wittkowski, M.",
+    "Chiavassa, A.",
+    "Freytag, B."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "587",
+   "page": "A12",
+   "doi": "10.1051/0004-6361/201527614",
+   "doctype": "article",
+   "arxiv": "1601.02368",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...588A..92V",
+   "title": "Herschel observations of the nebula M1-67 around the Wolf-Rayet star WR 124",
+   "year": 2016,
+   "authors": [
+    "Vamvatira-Nakou, C.",
+    "Hutsemékers, D.",
+    "Royer, P."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "588",
+   "page": "A92",
+   "doi": "10.1051/0004-6361/201527667",
+   "doctype": "article",
+   "arxiv": "1602.03422",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...589A..74D",
+   "title": "<SUP>28</SUP>SiO v = 0 J = 1-0 emission from evolved stars",
+   "year": 2016,
+   "authors": [
+    "de Vicente, P.",
+    "Bujarrabal, V.",
+    "Díaz-Pulido, A."
+   ],
+   "n_authors": 21,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "589",
+   "page": "A74",
+   "doi": "10.1051/0004-6361/201527174",
+   "doctype": "article",
+   "arxiv": "1603.01163",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...591A..22S",
+   "title": "Wolf-Rayet stars in the Small Magellanic Cloud. II. Analysis of the binaries",
+   "year": 2016,
+   "authors": [
+    "Shenar, T.",
+    "Hainich, R.",
+    "Todt, H."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "591",
+   "page": "A22",
+   "doi": "10.1051/0004-6361/201527916",
+   "doctype": "article",
+   "arxiv": "1604.01022",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...591A..26G",
+   "title": "Measuring the stellar wind parameters in IGR J17544-2619 and Vela X-1 constrains the accretion physics in supergiant fast X-ray transient and classical supergiant X-ray binaries",
+   "year": 2016,
+   "authors": [
+    "Giménez-García, A.",
+    "Shenar, T.",
+    "Torrejón, J. M."
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "591",
+   "page": "A26",
+   "doi": "10.1051/0004-6361/201527551",
+   "doctype": "article",
+   "arxiv": "1603.00925",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...592A..51Q",
+   "title": "A λ 3 mm and 1 mm line survey toward the yellow hypergiant IRC +10420. N-rich chemistry and IR flux variations",
+   "year": 2016,
+   "authors": [
+    "Quintana-Lacaci, G.",
+    "Agúndez, M.",
+    "Cernicharo, J."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "592",
+   "page": "A51",
+   "doi": "10.1051/0004-6361/201527688",
+   "doctype": "article",
+   "arxiv": "1605.09183",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...592A..76D",
+   "title": "ALMA-resolved salt emission traces the chemical footprint and inner wind morphology of VY Canis Majoris",
+   "year": 2016,
+   "authors": [
+    "Decin, L.",
+    "Richards, A. M. S.",
+    "Millar, T. J."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "592",
+   "page": "A76",
+   "doi": "10.1051/0004-6361/201527934",
+   "doctype": "article",
+   "arxiv": "1605.03077",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...593A.112K",
+   "title": "Inhomogeneous molecular ring around the B[e] supergiant LHA 120-S 73",
+   "year": 2016,
+   "authors": [
+    "Kraus, M.",
+    "Cidale, L. S.",
+    "Arias, M. L."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "593",
+   "page": "A112",
+   "doi": "10.1051/0004-6361/201628493",
+   "doctype": "article",
+   "arxiv": "1607.00152",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...595A..72M",
+   "title": "GRB 980425 host: [C II], [O I], and CO lines reveal recent enhancement of star formation due to atomic gas inflow",
+   "year": 2016,
+   "authors": [
+    "Michałowski, M. J.",
+    "Castro Cerón, J. M.",
+    "Wardlow, J. L."
+   ],
+   "n_authors": 21,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "595",
+   "page": "A72",
+   "doi": "10.1051/0004-6361/201629441",
+   "doctype": "article",
+   "arxiv": "1609.01742",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...595A.105D",
+   "title": "Characterisation of red supergiants in the Gaia spectral range",
+   "year": 2016,
+   "authors": [
+    "Dorda, Ricardo",
+    "González-Fernández, Carlos",
+    "Negueruela, Ignacio"
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "595",
+   "page": "A105",
+   "doi": "10.1051/0004-6361/201628422",
+   "doctype": "article",
+   "arxiv": "1609.04063",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016Ap&SS.361...61D",
+   "title": "Chemical abundances in high-redshift galaxies: a powerful new emission line diagnostic",
+   "year": 2016,
+   "authors": [
+    "Dopita, Michael A.",
+    "Kewley, Lisa J.",
+    "Sutherland, Ralph S."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "361",
+   "page": "61",
+   "doi": "10.1007/s10509-016-2657-8",
+   "doctype": "article",
+   "arxiv": "1601.01337",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016Ap&SS.361..220L",
+   "title": "KOSMA <SUP>12</SUP>CO(2─1) and (3─2) observations toward Infrared Dark Clouds",
+   "year": 2016,
+   "authors": [
+    "Li, Dalei",
+    "Esimbek, Jarken",
+    "Zhou, Jianjun"
+   ],
+   "n_authors": 10,
+   "pub": "Astrophysics and Space Science",
+   "volume": "361",
+   "page": "220",
+   "doi": "10.1007/s10509-016-2807-z",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016Ap.....59..126S",
+   "title": "Properties and Formation of Star Clusters",
+   "year": 2016,
+   "authors": [
+    "Sharina, M. E."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics",
+   "volume": "59",
+   "page": "126",
+   "doi": "10.1007/s10511-016-9422-0",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016Ap.....59..256G",
+   "title": "Two Interesting Southern Objects",
+   "year": 2016,
+   "authors": [
+    "Gyulbudaghian, A. L."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics",
+   "volume": "59",
+   "page": "256",
+   "doi": "10.1007/s10511-016-9431-z",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016ApJ...816...40J",
+   "title": "Resolving Ionization and Metallicity on Parsec Scales across Mrk 71 with HST-WFC3",
+   "year": 2016,
+   "authors": [
+    "James, Bethan L.",
+    "Auger, Matthew",
+    "Aloisi, Alessandra"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "816",
+   "page": "40",
+   "doi": "10.3847/0004-637X/816/1/40",
+   "doctype": "article",
+   "arxiv": "1510.02447",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016ApJ...816L..13F",
+   "title": "An Excess of Mid-infrared Emission from the Type Iax SN 2014dt",
+   "year": 2016,
+   "authors": [
+    "Fox, Ori D.",
+    "Johansson, Joel",
+    "Kasliwal, Mansi"
+   ],
+   "n_authors": 15,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "816",
+   "page": "L13",
+   "doi": "10.3847/2041-8205/816/1/L13",
+   "doctype": "article",
+   "arxiv": "1510.08070",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016ApJ...818..142D",
+   "title": "The Compact Star-forming Complex at the Heart of NGC 253",
+   "year": 2016,
+   "authors": [
+    "Davidge, T. J."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "818",
+   "page": "142",
+   "doi": "10.3847/0004-637X/818/2/142",
+   "doctype": "article",
+   "arxiv": "1602.01400",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016ApJ...822L...5M",
+   "title": "Discovery of an Extraordinary Number of Red Supergiants in the Inner Galaxy",
+   "year": 2016,
+   "authors": [
+    "Messineo, Maria",
+    "Zhu, Qingfeng",
+    "Menten, Karl M."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "822",
+   "page": "L5",
+   "doi": "10.3847/2041-8205/822/1/L5",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016ApJ...825...16N",
+   "title": "Wide Field CO Mapping in the Region of IRAS 19312+1950",
+   "year": 2016,
+   "authors": [
+    "Nakashima, Jun-ichi",
+    "Ladeyschikov, Dmitry A.",
+    "Sobolev, Andrej M."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "825",
+   "page": "16",
+   "doi": "10.3847/0004-637X/825/1/16",
+   "doctype": "article",
+   "arxiv": "1604.07170",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016ApJ...826...27D",
+   "title": "Star-formation Activity in the Neighborhood of W-R 1503-160L Star in the Mid-infrared Bubble N46",
+   "year": 2016,
+   "authors": [
+    "Dewangan, L. K.",
+    "Baug, T.",
+    "Ojha, D. K."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "826",
+   "page": "27",
+   "doi": "10.3847/0004-637X/826/1/27",
+   "doctype": "article",
+   "arxiv": "1605.02211",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016ApJ...826..129Y",
+   "title": "Bayes’ Theorem and Early Solar Short-lived Radionuclides: The Case for an Unexceptional Origin for the Solar System",
+   "year": 2016,
+   "authors": [
+    "Young, Edward D."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "826",
+   "page": "129",
+   "doi": "10.3847/0004-637X/826/2/129",
+   "doctype": "article",
+   "arxiv": "1605.07096",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016ApJ...833...48L",
+   "title": "Spatial Distribution and Kinematics of the Molecular Material Associated with eta Carinae",
+   "year": 2016,
+   "authors": [
+    "Loinard, Laurent",
+    "Kamiński, Tomasz",
+    "Serra, Paolo"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "833",
+   "page": "48",
+   "doi": "10.3847/1538-4357/833/1/48",
+   "doctype": "article",
+   "arxiv": "1606.04575",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016ApJ...833..133T",
+   "title": "A New Prescription for the Mass-loss Rates of WC and WO Stars",
+   "year": 2016,
+   "authors": [
+    "Tramper, F.",
+    "Sana, H.",
+    "de Koter, A."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "833",
+   "page": "133",
+   "doi": "10.3847/1538-4357/833/2/133",
+   "doctype": "article",
+   "arxiv": "1610.03800",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016AstL...42..393U",
+   "title": "Spectroscopic studies of the classical Cepheid ζ Gem: Analysis of the velocity field in the atmosphere and manifestation of the presence of a circumstellar envelope",
+   "year": 2016,
+   "authors": [
+    "Usenko, I. A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy Letters",
+   "volume": "42",
+   "page": "393",
+   "doi": "10.1134/S1063773716060074",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016BAAA...58...70K",
+   "title": "Probing the structure and dynamics of B[e] supergiant stars' disks",
+   "year": 2016,
+   "authors": [
+    "Kraus, M."
+   ],
+   "n_authors": 1,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "58",
+   "page": "70",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.455..112G",
+   "title": "Light-travel-time diagnostics in early supernova spectra: substantial mass-loss of the IIb progenitor of SN 2013cu through a superwind",
+   "year": 2016,
+   "authors": [
+    "Gräfener, G.",
+    "Vink, J. S."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "455",
+   "page": "112",
+   "doi": "10.1093/mnras/stv2283",
+   "doctype": "article",
+   "arxiv": "1510.00013",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.457..351Y",
+   "title": "Mass ejection by pulsational pair instability in very massive stars and implications for luminous supernovae",
+   "year": 2016,
+   "authors": [
+    "Yoshida, Takashi",
+    "Umeda, Hideyuki",
+    "Maeda, Keiichi"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "457",
+   "page": "351",
+   "doi": "10.1093/mnras/stv3002",
+   "doctype": "article",
+   "arxiv": "1511.01695",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.457.2445L",
+   "title": "Pulsation-driven mean zonal and meridional flows in rotating massive stars",
+   "year": 2016,
+   "authors": [
+    "Lee, Umin",
+    "Mathis, Stéphane",
+    "Neiner, Coralie"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "457",
+   "page": "2445",
+   "doi": "10.1093/mnras/stw141",
+   "doctype": "article",
+   "arxiv": "1507.02046",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.458..491M",
+   "title": "On the nature of high reddening of Cygnus OB2 #12 hypergiant",
+   "year": 2016,
+   "authors": [
+    "Maryeva, O. V.",
+    "Chentsov, E. L.",
+    "Goranskij, V. P."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "458",
+   "page": "491",
+   "doi": "10.1093/mnras/stw385",
+   "doctype": "article",
+   "arxiv": "1602.05042",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.458.3968P",
+   "title": "Chemistry and kinematics of red supergiant stars in the young massive cluster NGC 2100",
+   "year": 2016,
+   "authors": [
+    "Patrick, L. R.",
+    "Evans, C. J.",
+    "Davies, B."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "458",
+   "page": "3968",
+   "doi": "10.1093/mnras/stw561",
+   "doctype": "article",
+   "arxiv": "1602.02702",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.459.2992K",
+   "title": "Spatially resolved integral field spectroscopy of the ionized gas in IZw18",
+   "year": 2016,
+   "authors": [
+    "Kehrig, C.",
+    "Vílchez, J. M.",
+    "Pérez-Montero, E."
+   ],
+   "n_authors": 9,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "459",
+   "page": "2992",
+   "doi": "10.1093/mnras/stw806",
+   "doctype": "article",
+   "arxiv": "1604.08555",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.460.3232C",
+   "title": "Physical conditions and element abundances in supernova and γ-ray burst host galaxies at different redshifts",
+   "year": 2016,
+   "authors": [
+    "Contini, M."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "460",
+   "page": "3232",
+   "doi": "10.1093/mnras/stw1098",
+   "doctype": "article",
+   "arxiv": "1605.02438",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.460.4038E",
+   "title": "The chemical composition of Galactic ring nebulae around massive stars",
+   "year": 2016,
+   "authors": [
+    "Esteban, C.",
+    "Mesa-Delgado, A.",
+    "Morisset, C."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "460",
+   "page": "4038",
+   "doi": "10.1093/mnras/stw1243",
+   "doctype": "article",
+   "arxiv": "1605.07800",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.462.2995M",
+   "title": "The mass-loss rates of red supergiants at low metallicity: detection of rotational CO emission from two red supergiants in the Large Magellanic Cloud",
+   "year": 2016,
+   "authors": [
+    "Matsuura, Mikako",
+    "Sargent, B.",
+    "Swinyard, Bruce"
+   ],
+   "n_authors": 12,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "462",
+   "page": "2995",
+   "doi": "10.1093/mnras/stw1853",
+   "doctype": "article",
+   "arxiv": "1608.01729",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016NewA...45...84H",
+   "title": "Properties of massive stars in four clusters of the VVV survey",
+   "year": 2016,
+   "authors": [
+    "Hervé, A.",
+    "Martins, F.",
+    "Chené, A.-N."
+   ],
+   "n_authors": 5,
+   "pub": "New Astronomy",
+   "volume": "45",
+   "page": "84",
+   "doi": "10.1016/j.newast.2015.10.009",
+   "doctype": "article",
+   "arxiv": "1510.07450",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016NewA...48....1S",
+   "title": "Very low probability of detection of TiH<SUB>2</SUB> molecule in a cosmic object",
+   "year": 2016,
+   "authors": [
+    "Sharma, M. K.",
+    "Sharma, M.",
+    "Chandra, S."
+   ],
+   "n_authors": 3,
+   "pub": "New Astronomy",
+   "volume": "48",
+   "page": "1",
+   "doi": "10.1016/j.newast.2016.03.005",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2016PASJ...68...78N",
+   "title": "Parallax of a Mira variable R Ursae Majoris studied with astrometric VLBI",
+   "year": 2016,
+   "authors": [
+    "Nakagawa, Akiharu",
+    "Kurayama, Tomoharu",
+    "Matsui, Makoto"
+   ],
+   "n_authors": 8,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "68",
+   "page": "78",
+   "doi": "10.1093/pasj/psw069",
+   "doctype": "article",
+   "arxiv": "1607.01090",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
