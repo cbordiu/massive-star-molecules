@@ -1,0 +1,1498 @@
+{
+ "bibcode": "2018MNRAS.480.3706K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "87bcc66b2698f8a6ed077c9cf68da1c37d195be7f74cb90cb95a30425f1293ff",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 72043,
+    "sha256": "36eb9c80b4ca6f9508f111efb4b3b4c8d0691f6965b80c4a412000320e27dc5b"
+   }
+  },
+  "source_sha256": "36eb9c80b4ca6f9508f111efb4b3b4c8d0691f6965b80c4a412000320e27dc5b",
+  "started": "2026-10-02T19:44:30+00:00",
+  "finished": "2026-10-02T19:45:52+00:00",
+  "conversation_id": "6a7f3db9-55d7-4a50-b875-ecef25bad936",
+  "usage": {
+   "input_tokens": 37775,
+   "output_tokens": 7164,
+   "thinking_tokens": 1422,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 32986,
+   "total_tokens": 44939,
+   "cost_usd": 0.40813340000000004
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T19:45:32+00:00",
+    "seconds": 61.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6a7f3db9-55d7-4a50-b875-ecef25bad936",
+    "usage": {
+     "input_tokens": 37775,
+     "output_tokens": 7164,
+     "thinking_tokens": 1422,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 32986,
+     "total_tokens": 44939,
+     "cost_usd": 0.40813340000000004
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "747935f54fec50828f7c93d7bc2e3ab94413d07527455e9a43ce25baea64de33",
+   "notes": "I added stellar parameters only: the paper's own classifications of four targets (LBV in quiescence, hot B[e]SG candidate, warm supergiant, Oe star), the binary SED fit for J013406.63+304147.8, and an upper limit of 32 M_sun on the initial mass of its secondary; no molecular records were missing.",
+   "added": [
+    "parameter J013248.26+303950.4 spectral_type=LBV in quiescence",
+    "parameter J013333.22+303343.4 spectral_type=hot B[e]SG candidate",
+    "parameter J013442.14+303216.0 spectral_type=warm supergiant",
+    "parameter J013235.25+303017.6 spectral_type=Oe star",
+    "parameter J013406.63+304147.8 binarity=possible binary with a 10000 K secondary; log L1/L⊙ = 6.67, log L2/L⊙ = 5.61",
+    "parameter J013406.63+304147.8 initial_mass=32"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T19:45:52+00:00",
+     "seconds": 20.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "9ca77d0d-5633-45d5-96c6-10a95d34c17f",
+     "usage": {
+      "input_tokens": 71956,
+      "output_tokens": 2141,
+      "thinking_tokens": 537,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 68647,
+      "total_tokens": 74097,
+      "cost_usd": 0.5926654
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2018MNRAS.480.3706K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new GNIRS K-band spectra of five LBV candidates in M33, with CO band-head emission or absorption from circumstellar gas and CO non-detections.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3.2",
+    "quote": "Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4)."
+   }
+  },
+  "targets": [
+   "J013248.26+303950.4",
+   "J013333.22+303343.4",
+   "J013406.63+304147.8",
+   "J013442.14+303216.0",
+   "J013235.25+303017.6"
+  ],
+  "paper_notes": "GEMINI/GNIRS K-band spectroscopy of five hot LBV candidates in M33. Two stars show CO first-overtone emission, including 13CO, modelled with an LTE rotating-ring model. One shows CO absorption with 13C present, and two show no CO. Stellar Teff and luminosity come from SED fits.",
+  "observations": [
+   {
+    "targets": [
+     "J013248.26+303950.4",
+     "J013333.22+303343.4",
+     "J013406.63+304147.8",
+     "J013442.14+303216.0",
+     "J013235.25+303017.6"
+    ],
+    "facility": "GEMINI/GNIRS K-band (R=5900)",
+    "spectral_coverage": "2.22 - 2.40 µm",
+    "sensitivity": "SNR 5-45 (Table 2)",
+    "beam": "slit width 0.3''",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "The wavelength coverage spans 2.22 - 2.40 µm. A log of the observations is given in Table 2."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "J013406.63+304147.8",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (v=2-0, 3-1, ...)"
+    ],
+    "region": "circumbinary/circumstellar Keplerian ring",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2500",
+      "error": "± 250",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (Kraus et al. 2000)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.0e21",
+      "error": "± 0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating ring model",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "± 1",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE rotating ring model",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4)."
+    }
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band head"
+    ],
+    "region": "circumbinary/circumstellar Keplerian ring",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2500",
+      "error": "± 250",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (same fit as 12CO)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "This code has been advanced by Kraus (2009) to include the emission from the isotope 13CO, for which we see clear indication in the spectra of both stars."
+    }
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (v=2-0, 3-1, ...)"
+    ],
+    "region": "circumstellar Keplerian disk/ring",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "4000",
+      "error": "± 1000",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model; rough estimate (poor spectrum)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.0e21",
+      "error": "± 1.0e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating ring model; rough estimate",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "10",
+      "error": "± 2",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE rotating ring model; rough estimate",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4)."
+    }
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band head"
+    ],
+    "region": "circumstellar Keplerian disk/ring",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "4000",
+      "error": "± 1000",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (same fit as 12CO)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "This code has been advanced by Kraus (2009) to include the emission from the isotope 13CO, for which we see clear indication in the spectra of both stars."
+    }
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (absorption)"
+    ],
+    "region": "circumstellar gas between observer and star (possible jet or pulsating shell)",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "10",
+      "error": "",
+      "limit": "lower",
+      "unit": "12CO/13CO",
+      "method": "band-head strength; low S/N",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5",
+       "quote": "The carbon isotope 13C is present, however, due to the low S/N ratio we can not resolve a 12CO/13CO lower than 10."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 5",
+     "quote": "The infrared spectrum of J013333.22+303343.4 is one of the few of the candidate B[e]SGs showing the CO band heads in absorption."
+    }
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band head (absorption)"
+    ],
+    "region": "circumstellar gas between observer and star",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 5",
+     "quote": "The carbon isotope 13C is present, however, due to the low S/N ratio we can not resolve a 12CO/13CO lower than 10."
+    }
+   },
+   {
+    "target": "J013248.26+303950.4",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 6",
+     "quote": "We report two stars, J013248.26+303950.4 and J013442.14+303216.0, showing absence of the CO molecule."
+    }
+   },
+   {
+    "target": "J013442.14+303216.0",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 6",
+     "quote": "We report two stars, J013248.26+303950.4 and J013442.14+303216.0, showing absence of the CO molecule."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "J013248.26+303950.4",
+    "param": "teff",
+    "value": "23000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 23000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED fit, error 540 K"
+   },
+   {
+    "target": "J013248.26+303950.4",
+    "param": "luminosity",
+    "value": "6.07",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 0.05"
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "param": "teff",
+    "value": "29500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 29500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 1030 K"
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "param": "luminosity",
+    "value": "5.52",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.52,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 0.06"
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "teff",
+    "value": "30000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 30000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "fixed, consistent with late-O type"
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "luminosity",
+    "value": "7.1",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 7.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "single-star case; binary case gives log L1=6.67, log L2=5.61"
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "spectral_type",
+    "value": "late-O",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2017a",
+    "note": ""
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "binarity",
+    "value": "close interacting binary, mass ratio 0.4, period 16.13 d",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Sholukhova et al. 2004",
+    "note": "paper's fit allows a 10000 K secondary"
+   },
+   {
+    "target": "J013442.14+303216.0",
+    "param": "teff",
+    "value": "6000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 125 K"
+   },
+   {
+    "target": "J013442.14+303216.0",
+    "param": "luminosity",
+    "value": "5.25",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 0.04"
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "param": "teff",
+    "value": "33000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 33000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 500 K"
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "param": "luminosity",
+    "value": "6.15",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 0.04"
+   },
+   {
+    "target": "J013248.26+303950.4",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance"
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance"
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance"
+   },
+   {
+    "target": "J013442.14+303216.0",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance"
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2018MNRAS.480.3706K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new GNIRS K-band spectra of five LBV candidates in M33, with CO band-head emission or absorption from circumstellar gas and CO non-detections.\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4).\"}},\"targets\":[\"J013248.26+303950.4\",\"J013333.22+303343.4\",\"J013406.63+304147.8\",\"J013442.14+303216.0\",\"J013235.25+303017.6\"],\"paper_notes\":\"GEMINI/GNIRS K-band spectroscopy of five hot LBV candidates in M33. Two stars show CO first-overtone emission, including 13CO, modelled with an LTE rotating-ring model. One shows CO absorption with 13C present, and two show no CO. Stellar Teff and luminosity come from SED fits.\",\"observations\":[{\"targets\":[\"J013248.26+303950.4\",\"J013333.22+303343.4\",\"J013406.63+304147.8\",\"J013442.14+303216.0\",\"J013235.25+303017.6\"],\"facility\":\"GEMINI/GNIRS K-band (R=5900)\",\"spectral_coverage\":\"2.22 - 2.40 µm\",\"sensitivity\":\"SNR 5-45 (Table 2)\",\"beam\":\"slit width 0.3''\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"The wavelength coverage spans 2.22 - 2.40 µm. A log of the observations is given in Table 2.\"}}],\"records\":[{\"target\":\"J013406.63+304147.8\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (v=2-0, 3-1, ...)\"],\"region\":\"circumbinary/circumstellar Keplerian ring\",\"facility\":\"GEMINI/GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2500\",\"error\":\"± 250\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE rotating ring model (Kraus et al. 2000)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |\"}},{\"kind\":\"column_density\",\"value\":\"1.0e21\",\"error\":\"± 0.5e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE rotating ring model\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"5\",\"error\":\"± 1\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"LTE rotating ring model\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4).\"}},{\"target\":\"J013406.63+304147.8\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band head\"],\"region\":\"circumbinary/circumstellar Keplerian ring\",\"facility\":\"GEMINI/GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2500\",\"error\":\"± 250\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE rotating ring model (same fit as 12CO)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"This code has been advanced by Kraus (2009) to include the emission from the isotope 13CO, for which we see clear indication in the spectra of both stars.\"}},{\"target\":\"J013235.25+303017.6\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (v=2-0, 3-1, ...)\"],\"region\":\"circumstellar Keplerian disk/ring\",\"facility\":\"GEMINI/GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"4000\",\"error\":\"± 1000\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE rotating ring model; rough estimate (poor spectrum)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |\"}},{\"kind\":\"column_density\",\"value\":\"2.0e21\",\"error\":\"± 1.0e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE rotating ring model; rough estimate\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"10\",\"error\":\"± 2\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"LTE rotating ring model; rough estimate\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4).\"}},{\"target\":\"J013235.25+303017.6\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band head\"],\"region\":\"circumstellar Keplerian disk/ring\",\"facility\":\"GEMINI/GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"4000\",\"error\":\"± 1000\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE rotating ring model (same fit as 12CO)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"This code has been advanced by Kraus (2009) to include the emission from the isotope 13CO, for which we see clear indication in the spectra of both stars.\"}},{\"target\":\"J013333.22+303343.4\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (absorption)\"],\"region\":\"circumstellar gas between observer and star (possible jet or pulsating shell)\",\"facility\":\"GEMINI/GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"10\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"12CO/13CO\",\"method\":\"band-head strength; low S/N\",\"evidence\":{\"page\":8,\"location\":\"Sect. 5\",\"quote\":\"The carbon isotope 13C is present, however, due to the low S/N ratio we can not resolve a 12CO/13CO lower than 10.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 5\",\"quote\":\"The infrared spectrum of J013333.22+303343.4 is one of the few of the candidate B[e]SGs showing the CO band heads in absorption.\"}},{\"target\":\"J013333.22+303343.4\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band head (absorption)\"],\"region\":\"circumstellar gas between observer and star\",\"facility\":\"GEMINI/GNIRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 5\",\"quote\":\"The carbon isotope 13C is present, however, due to the low S/N ratio we can not resolve a 12CO/13CO lower than 10.\"}},{\"target\":\"J013248.26+303950.4\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads\"],\"region\":\"\",\"facility\":\"GEMINI/GNIRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":12,\"location\":\"Sect. 6\",\"quote\":\"We report two stars, J013248.26+303950.4 and J013442.14+303216.0, showing absence of the CO molecule.\"}},{\"target\":\"J013442.14+303216.0\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads\"],\"region\":\"\",\"facility\":\"GEMINI/GNIRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":12,\"location\":\"Sect. 6\",\"quote\":\"We report two stars, J013248.26+303950.4 and J013442.14+303216.0, showing absence of the CO molecule.\"}}],\"stellar_parameters\":[{\"target\":\"J013248.26+303950.4\",\"param\":\"teff\",\"value\":\"23000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":23000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SED fit, error 540 K\"},{\"target\":\"J013248.26+303950.4\",\"param\":\"luminosity\",\"value\":\"6.07\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":6.07,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"error 0.05\"},{\"target\":\"J013333.22+303343.4\",\"param\":\"teff\",\"value\":\"29500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":29500,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"error 1030 K\"},{\"target\":\"J013333.22+303343.4\",\"param\":\"luminosity\",\"value\":\"5.52\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.52,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"error 0.06\"},{\"target\":\"J013406.63+304147.8\",\"param\":\"teff\",\"value\":\"30000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":30000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"fixed, consistent with late-O type\"},{\"target\":\"J013406.63+304147.8\",\"param\":\"luminosity\",\"value\":\"7.1\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":7.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"single-star case; binary case gives log L1=6.67, log L2=5.61\"},{\"target\":\"J013406.63+304147.8\",\"param\":\"spectral_type\",\"value\":\"late-O\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2017a\",\"note\":\"\"},{\"target\":\"J013406.63+304147.8\",\"param\":\"binarity\",\"value\":\"close interacting binary, mass ratio 0.4, period 16.13 d\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Sholukhova et al. 2004\",\"note\":\"paper's fit allows a 10000 K secondary\"},{\"target\":\"J013442.14+303216.0\",\"param\":\"teff\",\"value\":\"6000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":6000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"error 125 K\"},{\"target\":\"J013442.14+303216.0\",\"param\":\"luminosity\",\"value\":\"5.25\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.25,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"error 0.04\"},{\"target\":\"J013235.25+303017.6\",\"param\":\"teff\",\"value\":\"33000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":33000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"error 500 K\"},{\"target\":\"J013235.25+303017.6\",\"param\":\"luminosity\",\"value\":\"6.15\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":6.15,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"error 0.04\"},{\"target\":\"J013248.26+303950.4\",\"param\":\"distance\",\"value\":\"964\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":964,\"origin\":\"adopted\",\"cited\":\"Bonanos et al. 2006\",\"note\":\"M33 distance\"},{\"target\":\"J013333.22+303343.4\",\"param\":\"distance\",\"value\":\"964\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":964,\"origin\":\"adopted\",\"cited\":\"Bonanos et al. 2006\",\"note\":\"M33 distance\"},{\"target\":\"J013406.63+304147.8\",\"param\":\"distance\",\"value\":\"964\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":964,\"origin\":\"adopted\",\"cited\":\"Bonanos et al. 2006\",\"note\":\"M33 distance\"},{\"target\":\"J013442.14+303216.0\",\"param\":\"distance\",\"value\":\"964\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":964,\"origin\":\"adopted\",\"cited\":\"Bonanos et al. 2006\",\"note\":\"M33 distance\"},{\"target\":\"J013235.25+303017.6\",\"param\":\"distance\",\"value\":\"964\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":964,\"origin\":\"adopted\",\"cited\":\"Bonanos et al. 2006\",\"note\":\"M33 distance\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2018MNRAS.480.3706K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new GNIRS K-band spectra of five LBV candidates in M33, with CO band-head emission or absorption from circumstellar gas and CO non-detections.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3.2",
+    "quote": "Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 4
+   }
+  },
+  "targets": [
+   "J013248.26+303950.4",
+   "J013333.22+303343.4",
+   "J013406.63+304147.8",
+   "J013442.14+303216.0",
+   "J013235.25+303017.6"
+  ],
+  "paper_notes": "GEMINI/GNIRS K-band spectroscopy of five hot LBV candidates in M33. Two stars show CO first-overtone emission, including 13CO, modelled with an LTE rotating-ring model. One shows CO absorption with 13C present, and two show no CO. Stellar Teff and luminosity come from SED fits.",
+  "observations": [
+   {
+    "targets": [
+     "J013248.26+303950.4",
+     "J013333.22+303343.4",
+     "J013406.63+304147.8",
+     "J013442.14+303216.0",
+     "J013235.25+303017.6"
+    ],
+    "facility": "GEMINI/GNIRS K-band (R=5900)",
+    "spectral_coverage": "2.22 - 2.40 µm",
+    "sensitivity": "SNR 5-45 (Table 2)",
+    "beam": "slit width 0.3''",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "The wavelength coverage spans 2.22 - 2.40 µm. A log of the observations is given in Table 2."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "J013406.63+304147.8",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (v=2-0, 3-1, ...)"
+    ],
+    "region": "circumbinary/circumstellar Keplerian ring",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2500",
+      "error": "± 250",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (Kraus et al. 2000)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.0e21",
+      "error": "± 0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating ring model",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "± 1",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE rotating ring model",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "2500",
+       "tokens": [
+        "2500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0e21",
+       "tokens": [
+        "1021"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": false
+      },
+      {
+       "value": "5",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band head"
+    ],
+    "region": "circumbinary/circumstellar Keplerian ring",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2500",
+      "error": "± 250",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (same fit as 12CO)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013406.63+304147.8 | 70 ± 5                                    |                  10000 |                   59 | 4.8 × 10 12                | 75 ± 5                               | 2500 ± 250           | 1.0 ± 0.5                      | 5 ± 1                |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "This code has been advanced by Kraus (2009) to include the emission from the isotope 13CO, for which we see clear indication in the spectra of both stars."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "2500",
+       "tokens": [
+        "2500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (v=2-0, 3-1, ...)"
+    ],
+    "region": "circumstellar Keplerian disk/ring",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "4000",
+      "error": "± 1000",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model; rough estimate (poor spectrum)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.0e21",
+      "error": "± 1.0e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating ring model; rough estimate",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "10",
+      "error": "± 2",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE rotating ring model; rough estimate",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "4000",
+       "tokens": [
+        "4000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0e21",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band head"
+    ],
+    "region": "circumstellar Keplerian disk/ring",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "4000",
+      "error": "± 1000",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating ring model (same fit as 12CO)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| J013235.25+303017 a | 70 ± 10                                   |                  10000 |                   54 | 8.1 × 10 12                | 50 ± 10                              | 4000 ± 1000          | 2.0 ± 1.0                      | 10 ± 2               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "This code has been advanced by Kraus (2009) to include the emission from the isotope 13CO, for which we see clear indication in the spectra of both stars."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "4000",
+       "tokens": [
+        "4000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (absorption)"
+    ],
+    "region": "circumstellar gas between observer and star (possible jet or pulsating shell)",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "10",
+      "error": "",
+      "limit": "lower",
+      "unit": "12CO/13CO",
+      "method": "band-head strength; low S/N",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5",
+       "quote": "The carbon isotope 13C is present, however, due to the low S/N ratio we can not resolve a 12CO/13CO lower than 10."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 5",
+     "quote": "The infrared spectrum of J013333.22+303343.4 is one of the few of the candidate B[e]SGs showing the CO band heads in absorption."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band head (absorption)"
+    ],
+    "region": "circumstellar gas between observer and star",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 5",
+     "quote": "The carbon isotope 13C is present, however, due to the low S/N ratio we can not resolve a 12CO/13CO lower than 10."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "J013248.26+303950.4",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 6",
+     "quote": "We report two stars, J013248.26+303950.4 and J013442.14+303216.0, showing absence of the CO molecule."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "J013442.14+303216.0",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "",
+    "facility": "GEMINI/GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 6",
+     "quote": "We report two stars, J013248.26+303950.4 and J013442.14+303216.0, showing absence of the CO molecule."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "J013248.26+303950.4",
+    "param": "teff",
+    "value": "23000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 23000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED fit, error 540 K",
+    "audit": {
+     "tokens": [
+      "23000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013248.26+303950.4",
+    "param": "luminosity",
+    "value": "6.07",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 0.05",
+    "audit": {
+     "tokens": [
+      "6.07"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "param": "teff",
+    "value": "29500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 29500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 1030 K",
+    "audit": {
+     "tokens": [
+      "29500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "param": "luminosity",
+    "value": "5.52",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.52,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 0.06",
+    "audit": {
+     "tokens": [
+      "5.52"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "teff",
+    "value": "30000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 30000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "fixed, consistent with late-O type",
+    "audit": {
+     "tokens": [
+      "30000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "luminosity",
+    "value": "7.1",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 7.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "single-star case; binary case gives log L1=6.67, log L2=5.61",
+    "audit": {
+     "tokens": [
+      "7.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "spectral_type",
+    "value": "late-O",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2017a",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "binarity",
+    "value": "close interacting binary, mass ratio 0.4, period 16.13 d",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Sholukhova et al. 2004",
+    "note": "paper's fit allows a 10000 K secondary",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013442.14+303216.0",
+    "param": "teff",
+    "value": "6000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 125 K",
+    "audit": {
+     "tokens": [
+      "6000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013442.14+303216.0",
+    "param": "luminosity",
+    "value": "5.25",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 0.04",
+    "audit": {
+     "tokens": [
+      "5.25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "param": "teff",
+    "value": "33000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 33000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 500 K",
+    "audit": {
+     "tokens": [
+      "33000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "param": "luminosity",
+    "value": "6.15",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "error 0.04",
+    "audit": {
+     "tokens": [
+      "6.15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013248.26+303950.4",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance",
+    "audit": {
+     "tokens": [
+      "964"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance",
+    "audit": {
+     "tokens": [
+      "964"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance",
+    "audit": {
+     "tokens": [
+      "964"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013442.14+303216.0",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance",
+    "audit": {
+     "tokens": [
+      "964"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "param": "distance",
+    "value": "964",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 964,
+    "origin": "adopted",
+    "cited": "Bonanos et al. 2006",
+    "note": "M33 distance",
+    "audit": {
+     "tokens": [
+      "964"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013248.26+303950.4",
+    "param": "spectral_type",
+    "value": "LBV in quiescence",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification favoured by this paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013333.22+303343.4",
+    "param": "spectral_type",
+    "value": "hot B[e]SG candidate",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification favoured by this paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013442.14+303216.0",
+    "param": "spectral_type",
+    "value": "warm supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "post-RSG or redward-evolving star",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013235.25+303017.6",
+    "param": "spectral_type",
+    "value": "Oe star",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "suggested by this paper; also called a potential LBV in quiescence",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "binarity",
+    "value": "possible binary with a 10000 K secondary; log L1/L⊙ = 6.67, log L2/L⊙ = 5.61",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "two-photosphere SED fit with AV = 0.9 mag",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J013406.63+304147.8",
+    "param": "initial_mass",
+    "value": "32",
+    "unit": "M_sun",
+    "limit": "upper",
+    "numeric": 32,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum Mini of the hidden secondary, from evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "32"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2018,
+ "audit_summary": {
+  "exact": 8
+ }
+}

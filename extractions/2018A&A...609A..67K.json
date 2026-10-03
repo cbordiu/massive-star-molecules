@@ -1,0 +1,695 @@
+{
+ "bibcode": "2018A&A...609A..67K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5563e1d0ee9e917b17344d1df04a46f401f837871e12e258f7f32c19921cdbcf",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 99327,
+    "sha256": "a79bcb8ffafb78d634d9e978c6cc4ef055f450164d2d8c2199337adf3efc12cd"
+   }
+  },
+  "source_sha256": "a79bcb8ffafb78d634d9e978c6cc4ef055f450164d2d8c2199337adf3efc12cd",
+  "started": "2026-10-02T19:27:03+00:00",
+  "finished": "2026-10-02T19:28:14+00:00",
+  "conversation_id": "d6ec4cfa-b8c1-4b47-9b29-de3ec7aa2a77",
+  "usage": {
+   "input_tokens": 48398,
+   "output_tokens": 3333,
+   "thinking_tokens": 1032,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 43609,
+   "total_tokens": 51731,
+   "cost_usd": 0.4164974
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T19:27:40+00:00",
+    "seconds": 37.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d6ec4cfa-b8c1-4b47-9b29-de3ec7aa2a77",
+    "usage": {
+     "input_tokens": 48398,
+     "output_tokens": 3333,
+     "thinking_tokens": 1032,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 43609,
+     "total_tokens": 51731,
+     "cost_usd": 0.4164974
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "6133311fe248e25d00fd05a434433e38510d42e0380fbe634a477c30137e7e34",
+   "notes": "I found no missing molecular species or quantities, because the paper derives no column densities, abundances or temperatures for its molecules; I added six stellar parameters: parallax distance, heliocentric systemic velocity, angular continuum radius, SiO shell radius, the 10–20 M_sun literature mass range and an approximate effective temperature.",
+   "added": [
+    "parameter Betelgeuse distance=4.51",
+    "parameter Betelgeuse systemic_velocity=20.4",
+    "parameter Betelgeuse radius=29.50",
+    "parameter Betelgeuse shell_size=37.8",
+    "parameter Betelgeuse current_mass=10 to 20",
+    "parameter Betelgeuse teff=3700"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T19:28:14+00:00",
+     "seconds": 34.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "c7bd0fd3-c9e7-4c03-8631-9e3df29270a1",
+     "usage": {
+      "input_tokens": 89414,
+      "output_tokens": 1356,
+      "thinking_tokens": 444,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 86105,
+      "total_tokens": 90770,
+      "cost_usd": 0.7166294
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2018A&A...609A..67K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA Band 7 observations of CO and SiO isotopologue lines in the close molecular envelope of the red supergiant Betelgeuse.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "We detected ten lines of the CO and SiO molecules including several isotopologues, either in absorption only or in both emission and absorption."
+   }
+  },
+  "targets": [
+   "Betelgeuse"
+  ],
+  "paper_notes": "The paper uses ALMA Band 7 long-baseline observations (18 mas resolution) of Betelgeuse to detect ten CO and SiO isotopologue lines and to model the molecular shell's rotation. The records list the detected species and transitions; the paper derives no column densities, abundances or temperatures for the molecules.",
+  "observations": [
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "ALMA Band 7 (extended configuration TE)",
+    "spectral_coverage": "spw centres 330.65, 332.55, 343.19, 345.15, 345.80 GHz (widths 0.94, 1.88, 1.88, 0.94, 0.47 GHz)",
+    "sensitivity": "1.3 mJy",
+    "beam": "18 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The typical synthesized beam sizes and standard deviation of the noise o�-source were 18mas and 1.3mJy, 190mas and 1.7mJy, 22mas and 1mJy, for the TE, TC, and TE+TC combined data, respectively."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Betelgeuse",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=7 J=8-7",
+     "v=6 J=8-7",
+     "v=2 J=8-7",
+     "v=1 J=8-7"
+    ],
+    "region": "thin molecular shell at ~1.3 Rstar (Rshell ~38-40 mas); absorption over the stellar disk and emission beyond the limb",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "The velocity structure of the circumstellar emission of Betelgeuse is visible in the 28 SiO(3=2, J=8-7) line channel map represented in Fig. 2."
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=8-7"
+    ],
+    "region": "molecular shell (Rshell ~39.5 mas)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| 29 SiO     | 3 = 0                       | 8 � 7                      | 342:98085          | 40.05                           |"
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=3 J=8-7"
+    ],
+    "region": "close molecular envelope",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| 30 SiO     | 3 = 3                       | 8 � 7                      | 331:95548          | 3648.27                         |"
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "28Si17O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 J=8-7"
+    ],
+    "region": "close molecular envelope",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| 28 Si 17 O | 3 = 1                       | 8 � 7                      | 332:02199          | 1245:27                         |"
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=3-2",
+     "v=1 J=3-2"
+    ],
+    "region": "molecular shell (Rshell = 39.5 mas) with emission extending to larger radii",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 4.6",
+     "quote": "The angular radius of the 12 CO(3=0, J=3-2) emission line layer is Rshell = 39:5 � 2:9mas (Table 3), that is, 1:3� the radius of the ALMA continuum."
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=3-2"
+    ],
+    "region": "close molecular envelope",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| 13 CO      | 3 = 0                       | 3 � 2                      | 330:58797          | 11.03                           |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "systemic_velocity",
+    "value": "+4.52",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 4.52,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, from 28SiO v=2 J=8-7 emission; heliocentric 20.4 km/s"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "1400",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from ALMA continuum radius 29.50 mas and parallax 4.51 mas (Harper et al. 2017a)"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed, 15 ± 5 M_sun"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "expansion_velocity",
+    "value": "+0.69",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 0.69,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "spherical expansion term fitted to the 28SiO v=2 velocity map"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2018A&A...609A..67K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ALMA Band 7 observations of CO and SiO isotopologue lines in the close molecular envelope of the red supergiant Betelgeuse.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"We detected ten lines of the CO and SiO molecules including several isotopologues, either in absorption only or in both emission and absorption.\"}},\"targets\":[\"Betelgeuse\"],\"paper_notes\":\"The paper uses ALMA Band 7 long-baseline observations (18 mas resolution) of Betelgeuse to detect ten CO and SiO isotopologue lines and to model the molecular shell's rotation. The records list the detected species and transitions; the paper derives no column densities, abundances or temperatures for the molecules.\",\"observations\":[{\"targets\":[\"Betelgeuse\"],\"facility\":\"ALMA Band 7 (extended configuration TE)\",\"spectral_coverage\":\"spw centres 330.65, 332.55, 343.19, 345.15, 345.80 GHz (widths 0.94, 1.88, 1.88, 0.94, 0.47 GHz)\",\"sensitivity\":\"1.3 mJy\",\"beam\":\"18 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The typical synthesized beam sizes and standard deviation of the noise o�-source were 18mas and 1.3mJy, 190mas and 1.7mJy, 22mas and 1mJy, for the TE, TC, and TE+TC combined data, respectively.\"}}],\"records\":[{\"target\":\"Betelgeuse\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=7 J=8-7\",\"v=6 J=8-7\",\"v=2 J=8-7\",\"v=1 J=8-7\"],\"region\":\"thin molecular shell at ~1.3 Rstar (Rshell ~38-40 mas); absorption over the stellar disk and emission beyond the limb\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"The velocity structure of the circumstellar emission of Betelgeuse is visible in the 28 SiO(3=2, J=8-7) line channel map represented in Fig. 2.\"}},{\"target\":\"Betelgeuse\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=8-7\"],\"region\":\"molecular shell (Rshell ~39.5 mas)\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"| 29 SiO     | 3 = 0                       | 8 � 7                      | 342:98085          | 40.05                           |\"}},{\"target\":\"Betelgeuse\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=8-7\"],\"region\":\"close molecular envelope\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"| 30 SiO     | 3 = 3                       | 8 � 7                      | 331:95548          | 3648.27                         |\"}},{\"target\":\"Betelgeuse\",\"species\":\"28Si17O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1 J=8-7\"],\"region\":\"close molecular envelope\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"| 28 Si 17 O | 3 = 1                       | 8 � 7                      | 332:02199          | 1245:27                         |\"}},{\"target\":\"Betelgeuse\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=3-2\",\"v=1 J=3-2\"],\"region\":\"molecular shell (Rshell = 39.5 mas) with emission extending to larger radii\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 4.6\",\"quote\":\"The angular radius of the 12 CO(3=0, J=3-2) emission line layer is Rshell = 39:5 � 2:9mas (Table 3), that is, 1:3� the radius of the ALMA continuum.\"}},{\"target\":\"Betelgeuse\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=3-2\"],\"region\":\"close molecular envelope\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"| 13 CO      | 3 = 0                       | 3 � 2                      | 330:58797          | 11.03                           |\"}}],\"stellar_parameters\":[{\"target\":\"Betelgeuse\",\"param\":\"systemic_velocity\",\"value\":\"+4.52\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":4.52,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR, from 28SiO v=2 J=8-7 emission; heliocentric 20.4 km/s\"},{\"target\":\"Betelgeuse\",\"param\":\"radius\",\"value\":\"1400\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1400,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from ALMA continuum radius 29.50 mas and parallax 4.51 mas (Harper et al. 2017a)\"},{\"target\":\"Betelgeuse\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed, 15 ± 5 M_sun\"},{\"target\":\"Betelgeuse\",\"param\":\"expansion_velocity\",\"value\":\"+0.69\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":0.69,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"spherical expansion term fitted to the 28SiO v=2 velocity map\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2018A&A...609A..67K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ALMA Band 7 observations of CO and SiO isotopologue lines in the close molecular envelope of the red supergiant Betelgeuse.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "We detected ten lines of the CO and SiO molecules including several isotopologues, either in absorption only or in both emission and absorption."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "Betelgeuse"
+  ],
+  "paper_notes": "The paper uses ALMA Band 7 long-baseline observations (18 mas resolution) of Betelgeuse to detect ten CO and SiO isotopologue lines and to model the molecular shell's rotation. The records list the detected species and transitions; the paper derives no column densities, abundances or temperatures for the molecules.",
+  "observations": [
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "ALMA Band 7 (extended configuration TE)",
+    "spectral_coverage": "spw centres 330.65, 332.55, 343.19, 345.15, 345.80 GHz (widths 0.94, 1.88, 1.88, 0.94, 0.47 GHz)",
+    "sensitivity": "1.3 mJy",
+    "beam": "18 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The typical synthesized beam sizes and standard deviation of the noise o�-source were 18mas and 1.3mJy, 190mas and 1.7mJy, 22mas and 1mJy, for the TE, TC, and TE+TC combined data, respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Betelgeuse",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=7 J=8-7",
+     "v=6 J=8-7",
+     "v=2 J=8-7",
+     "v=1 J=8-7"
+    ],
+    "region": "thin molecular shell at ~1.3 Rstar (Rshell ~38-40 mas); absorption over the stellar disk and emission beyond the limb",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "The velocity structure of the circumstellar emission of Betelgeuse is visible in the 28 SiO(3=2, J=8-7) line channel map represented in Fig. 2."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=8-7"
+    ],
+    "region": "molecular shell (Rshell ~39.5 mas)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| 29 SiO     | 3 = 0                       | 8 � 7                      | 342:98085          | 40.05                           |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=3 J=8-7"
+    ],
+    "region": "close molecular envelope",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| 30 SiO     | 3 = 3                       | 8 � 7                      | 331:95548          | 3648.27                         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "28Si17O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 J=8-7"
+    ],
+    "region": "close molecular envelope",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| 28 Si 17 O | 3 = 1                       | 8 � 7                      | 332:02199          | 1245:27                         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=3-2",
+     "v=1 J=3-2"
+    ],
+    "region": "molecular shell (Rshell = 39.5 mas) with emission extending to larger radii",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 4.6",
+     "quote": "The angular radius of the 12 CO(3=0, J=3-2) emission line layer is Rshell = 39:5 � 2:9mas (Table 3), that is, 1:3� the radius of the ALMA continuum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=3-2"
+    ],
+    "region": "close molecular envelope",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| 13 CO      | 3 = 0                       | 3 � 2                      | 330:58797          | 11.03                           |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "systemic_velocity",
+    "value": "+4.52",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 4.52,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, from 28SiO v=2 J=8-7 emission; heliocentric 20.4 km/s",
+    "audit": {
+     "tokens": [
+      "4.52"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "1400",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from ALMA continuum radius 29.50 mas and parallax 4.51 mas (Harper et al. 2017a)",
+    "audit": {
+     "tokens": [
+      "1400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed, 15 ± 5 M_sun",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "expansion_velocity",
+    "value": "+0.69",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 0.69,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "spherical expansion term fitted to the 28SiO v=2 velocity map",
+    "audit": {
+     "tokens": [
+      "0.69"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "distance",
+    "value": "4.51",
+    "unit": "mas (parallax)",
+    "limit": "none",
+    "numeric": 0.222,
+    "origin": "adopted",
+    "cited": "Harper et al. 2017a",
+    "note": "parallax 4.51 ± 0.80 mas; numeric is 1/parallax in kpc",
+    "audit": {
+     "tokens": [
+      "4.51"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "systemic_velocity",
+    "value": "20.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric, ± 0.1 km/s, from 28SiO v=2 J=8-7 emission",
+    "audit": {
+     "tokens": [
+      "20.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "29.50",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "equivalent uniform-disk angular radius in the ALMA continuum (spw2), ± 0.14 mas",
+    "audit": {
+     "tokens": [
+      "29.50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_size",
+    "value": "37.8",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the 28SiO v=2 J=8-7 thin molecular shell, ± 2.5 mas (1.28 Rstar)",
+    "audit": {
+     "tokens": [
+      "37.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "current_mass",
+    "value": "10 to 20",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Meynet et al. 2013, Neilson et al. 2011, Neilson et al. 2016, Dolan et al. 2016",
+    "note": "range of literature estimates",
+    "audit": {
+     "tokens": [
+      "10",
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3700,
+    "origin": "adopted",
+    "cited": "Perrin et al. 2004",
+    "note": "the paper says this equals the hot spot temperature (≈3700 K, O'Gorman et al. 2017)",
+    "audit": {
+     "tokens": [
+      "3700"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2018,
+ "audit_summary": {
+  "exact": 6
+ }
+}

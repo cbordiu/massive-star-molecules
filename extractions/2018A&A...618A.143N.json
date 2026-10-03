@@ -1,0 +1,813 @@
+{
+ "bibcode": "2018A&A...618A.143N",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "998571e3908fc658e429e8aa1142cbdda2b9df42f2241892f918326ddf964bb7",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 171194,
+    "sha256": "7f81b9d633ec848df716f0c11d0fd339f7092be3c2b3066a72e56b054cb2d7d6"
+   }
+  },
+  "source_sha256": "7f81b9d633ec848df716f0c11d0fd339f7092be3c2b3066a72e56b054cb2d7d6",
+  "started": "2026-10-02T19:33:00+00:00",
+  "finished": "2026-10-02T19:33:52+00:00",
+  "conversation_id": "b02d6470-e0c4-4f76-a205-556fee795ea3",
+  "usage": {
+   "input_tokens": 70943,
+   "output_tokens": 3395,
+   "thinking_tokens": 806,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 66154,
+   "total_tokens": 74338,
+   "cost_usd": 0.5980974
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-02T19:33:33+00:00",
+    "seconds": 33.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "b02d6470-e0c4-4f76-a205-556fee795ea3",
+    "usage": {
+     "input_tokens": 70943,
+     "output_tokens": 3395,
+     "thinking_tokens": 806,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 66154,
+     "total_tokens": 74338,
+     "cost_usd": 0.5980974
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "05e9b2a4fb14cbc5d96497b32519be6ecf96fe1340eba85067df003d9c73c517",
+   "notes": "Added the adopted M-type CO input abundance (3.0e-4 relative to H2, Table 5) to the CO records of α Ori, VY CMa and NML Cyg.",
+   "added": [
+    "quantity α Ori CO abundance=3.0e-4",
+    "quantity VY CMa CO abundance=3.0e-4",
+    "quantity NML Cyg CO abundance=3.0e-4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-02T19:33:52+00:00",
+     "seconds": 19.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "fb37b618-2485-4f03-9dbb-341c2c054e17",
+     "usage": {
+      "input_tokens": 134929,
+      "output_tokens": 1562,
+      "thinking_tokens": 414,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 131620,
+      "total_tokens": 136491,
+      "cost_usd": 1.0848693999999999
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2018A&A...618A.143N",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own reduced Herschel PACS/SPIRE spectra of three red supergiants, measures CO lines and derives CO rotational temperatures for them.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 4.3",
+    "quote": "The rotation diagrams technique was used to estimate the typical excitation temperatures of the circumstellar CO gas for all targets and of HCN for the carbon stars in the sample."
+   }
+  },
+  "targets": [
+   "α Ori",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "This is a catalogue of Herschel PACS and SPIRE range spectra for 37 AGB stars and 3 RSGs (α Ori, VY CMa, NML Cyg). Only the RSGs are in scope; for them the paper gives CO rotation-diagram temperatures (cool and hot components). Their full line identifications are only in the CDS table, which is not reproduced here, so no other species could be extracted.",
+  "observations": [
+   {
+    "targets": [
+     "α Ori",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "Herschel PACS spectrometer (SED mode)",
+    "spectral_coverage": "55 to 95 and 102 to 190 µm",
+    "sensitivity": "best line sensitivities 8.4e-18 to 2.9e-18 W/m2; typical a factor 4-6 worse",
+    "beam": "PSF ~9.0-14\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "flux calibrated data is available from 55 to 95 and from 102 to 190 µm."
+    }
+   },
+   {
+    "targets": [
+     "α Ori",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "Herschel SPIRE FTS",
+    "spectral_coverage": "190 to 670 µm (SSW 191-317 µm, SLW 294-670 µm)",
+    "sensitivity": "best line sensitivities 1.9e-18 (SSW) and 1.5e-18 (SLW) W/m2; typical a factor 3 worse",
+    "beam": "16.5-42.8\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "A complete SPIRE spectrum spans a wavelength range from 190 to 670 µm covered by two bands: the SSW band (191 - 317 µm) and the SLW band (294 - 670 µm)"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "α Ori",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "CSE; cool and hot components of rotation diagram",
+    "facility": "Herschel PACS and SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "96 - 681",
+      "error": "8; 41",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotation diagram, two-component fit",
+      "components": "cool and hot components, Table 6",
+      "evidence": {
+       "page": 20,
+       "location": "Table 6",
+       "quote": "| α Ori           | 96 (8)                      | 681 (41)                   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Table 6",
+     "quote": "| α Ori           | 96 (8)                      | 681 (41)                   |"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "CSE; cool and hot components of rotation diagram",
+    "facility": "Herschel PACS and SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "119 - 471",
+      "error": "7; 32",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotation diagram, two-component fit",
+      "components": "cool and hot components, Table 6",
+      "evidence": {
+       "page": 20,
+       "location": "Table 6",
+       "quote": "| VY CMa          | 119 (7)                     | 471 (32)                   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Table 6",
+     "quote": "| VY CMa          | 119 (7)                     | 471 (32)                   |"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "CSE; cool and hot components of rotation diagram",
+    "facility": "Herschel PACS and SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "100 - 528",
+      "error": "10; 36",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotation diagram, two-component fit",
+      "components": "cool and hot components, Table 6",
+      "evidence": {
+       "page": 20,
+       "location": "Table 6",
+       "quote": "| NML Cyg         | 100 (10)                    | 528 (36)                   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Table 6",
+     "quote": "| NML Cyg         | 100 (10)                    | 528 (36)                   |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "α Ori",
+    "param": "distance",
+    "value": "0.15",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 0.15,
+    "origin": "adopted",
+    "cited": "van Leeuwen (2007)",
+    "note": ""
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "3.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": "vLSR"
+   },
+   {
+    "target": "α Ori",
+    "param": "mass_loss_rate",
+    "value": "2.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-06,
+    "origin": "adopted",
+    "cited": "Smith et al. (2009)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.17",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.17,
+    "origin": "adopted",
+    "cited": "Reid et al. (2014)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "17.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "de Vicente et al. (2016)",
+    "note": "vLSR"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Smith et al. (2009)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.61",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.61,
+    "origin": "adopted",
+    "cited": "Reid et al. (2014)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-1.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -1,
+    "origin": "adopted",
+    "cited": "de Vicente et al. (2016)",
+    "note": "vLSR"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "8.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8.7e-05,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2018A&A...618A.143N\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own reduced Herschel PACS/SPIRE spectra of three red supergiants, measures CO lines and derives CO rotational temperatures for them.\",\"evidence\":{\"page\":7,\"location\":\"Sect. 4.3\",\"quote\":\"The rotation diagrams technique was used to estimate the typical excitation temperatures of the circumstellar CO gas for all targets and of HCN for the carbon stars in the sample.\"}},\"targets\":[\"α Ori\",\"VY CMa\",\"NML Cyg\"],\"paper_notes\":\"This is a catalogue of Herschel PACS and SPIRE range spectra for 37 AGB stars and 3 RSGs (α Ori, VY CMa, NML Cyg). Only the RSGs are in scope; for them the paper gives CO rotation-diagram temperatures (cool and hot components). Their full line identifications are only in the CDS table, which is not reproduced here, so no other species could be extracted.\",\"observations\":[{\"targets\":[\"α Ori\",\"VY CMa\",\"NML Cyg\"],\"facility\":\"Herschel PACS spectrometer (SED mode)\",\"spectral_coverage\":\"55 to 95 and 102 to 190 µm\",\"sensitivity\":\"best line sensitivities 8.4e-18 to 2.9e-18 W/m2; typical a factor 4-6 worse\",\"beam\":\"PSF ~9.0-14\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1\",\"quote\":\"flux calibrated data is available from 55 to 95 and from 102 to 190 µm.\"}},{\"targets\":[\"α Ori\",\"VY CMa\",\"NML Cyg\"],\"facility\":\"Herschel SPIRE FTS\",\"spectral_coverage\":\"190 to 670 µm (SSW 191-317 µm, SLW 294-670 µm)\",\"sensitivity\":\"best line sensitivities 1.9e-18 (SSW) and 1.5e-18 (SLW) W/m2; typical a factor 3 worse\",\"beam\":\"16.5-42.8\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1\",\"quote\":\"A complete SPIRE spectrum spans a wavelength range from 190 to 670 µm covered by two bands: the SSW band (191 - 317 µm) and the SLW band (294 - 670 µm)\"}}],\"records\":[{\"target\":\"α Ori\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"CSE; cool and hot components of rotation diagram\",\"facility\":\"Herschel PACS and SPIRE FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"96 - 681\",\"error\":\"8; 41\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"rotation diagram, two-component fit\",\"components\":\"cool and hot components, Table 6\",\"evidence\":{\"page\":20,\"location\":\"Table 6\",\"quote\":\"| α Ori           | 96 (8)                      | 681 (41)                   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":20,\"location\":\"Table 6\",\"quote\":\"| α Ori           | 96 (8)                      | 681 (41)                   |\"}},{\"target\":\"VY CMa\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"CSE; cool and hot components of rotation diagram\",\"facility\":\"Herschel PACS and SPIRE FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"119 - 471\",\"error\":\"7; 32\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"rotation diagram, two-component fit\",\"components\":\"cool and hot components, Table 6\",\"evidence\":{\"page\":20,\"location\":\"Table 6\",\"quote\":\"| VY CMa          | 119 (7)                     | 471 (32)                   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":20,\"location\":\"Table 6\",\"quote\":\"| VY CMa          | 119 (7)                     | 471 (32)                   |\"}},{\"target\":\"NML Cyg\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"CSE; cool and hot components of rotation diagram\",\"facility\":\"Herschel PACS and SPIRE FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"100 - 528\",\"error\":\"10; 36\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"rotation diagram, two-component fit\",\"components\":\"cool and hot components, Table 6\",\"evidence\":{\"page\":20,\"location\":\"Table 6\",\"quote\":\"| NML Cyg         | 100 (10)                    | 528 (36)                   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":20,\"location\":\"Table 6\",\"quote\":\"| NML Cyg         | 100 (10)                    | 528 (36)                   |\"}}],\"stellar_parameters\":[{\"target\":\"α Ori\",\"param\":\"distance\",\"value\":\"0.15\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":0.15,\"origin\":\"adopted\",\"cited\":\"van Leeuwen (2007)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"systemic_velocity\",\"value\":\"3.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3.5,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"vLSR\"},{\"target\":\"α Ori\",\"param\":\"mass_loss_rate\",\"value\":\"2.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000002,\"origin\":\"adopted\",\"cited\":\"Smith et al. (2009)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.17\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.17,\"origin\":\"adopted\",\"cited\":\"Reid et al. (2014)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"17.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17,\"origin\":\"adopted\",\"cited\":\"de Vicente et al. (2016)\",\"note\":\"vLSR\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"3.0e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0003,\"origin\":\"adopted\",\"cited\":\"Smith et al. (2009)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1.61\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.61,\"origin\":\"adopted\",\"cited\":\"Reid et al. (2014)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"-1.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-1,\"origin\":\"adopted\",\"cited\":\"de Vicente et al. (2016)\",\"note\":\"vLSR\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"8.7e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000087,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2018A&A...618A.143N",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own reduced Herschel PACS/SPIRE spectra of three red supergiants, measures CO lines and derives CO rotational temperatures for them.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 4.3",
+    "quote": "The rotation diagrams technique was used to estimate the typical excitation temperatures of the circumstellar CO gas for all targets and of HCN for the carbon stars in the sample."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 7
+   }
+  },
+  "targets": [
+   "α Ori",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "This is a catalogue of Herschel PACS and SPIRE range spectra for 37 AGB stars and 3 RSGs (α Ori, VY CMa, NML Cyg). Only the RSGs are in scope; for them the paper gives CO rotation-diagram temperatures (cool and hot components). Their full line identifications are only in the CDS table, which is not reproduced here, so no other species could be extracted.",
+  "observations": [
+   {
+    "targets": [
+     "α Ori",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "Herschel PACS spectrometer (SED mode)",
+    "spectral_coverage": "55 to 95 and 102 to 190 µm",
+    "sensitivity": "best line sensitivities 8.4e-18 to 2.9e-18 W/m2; typical a factor 4-6 worse",
+    "beam": "PSF ~9.0-14\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "flux calibrated data is available from 55 to 95 and from 102 to 190 µm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "α Ori",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "Herschel SPIRE FTS",
+    "spectral_coverage": "190 to 670 µm (SSW 191-317 µm, SLW 294-670 µm)",
+    "sensitivity": "best line sensitivities 1.9e-18 (SSW) and 1.5e-18 (SLW) W/m2; typical a factor 3 worse",
+    "beam": "16.5-42.8\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "A complete SPIRE spectrum spans a wavelength range from 190 to 670 µm covered by two bands: the SSW band (191 - 317 µm) and the SLW band (294 - 670 µm)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "α Ori",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "CSE; cool and hot components of rotation diagram",
+    "facility": "Herschel PACS and SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "96 - 681",
+      "error": "8; 41",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotation diagram, two-component fit",
+      "components": "cool and hot components, Table 6",
+      "evidence": {
+       "page": 20,
+       "location": "Table 6",
+       "quote": "| α Ori           | 96 (8)                      | 681 (41)                   |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.0e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted input abundance for M-type stars (LTE line identification)",
+      "evidence": {
+       "page": 19,
+       "location": "Table 5",
+       "quote": "| CO        | 3.0 (-4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Table 6",
+     "quote": "| α Ori           | 96 (8)                      | 681 (41)                   |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "96 - 681",
+       "tokens": [
+        "96",
+        "681"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 20
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.0e-4",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "CSE; cool and hot components of rotation diagram",
+    "facility": "Herschel PACS and SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "119 - 471",
+      "error": "7; 32",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotation diagram, two-component fit",
+      "components": "cool and hot components, Table 6",
+      "evidence": {
+       "page": 20,
+       "location": "Table 6",
+       "quote": "| VY CMa          | 119 (7)                     | 471 (32)                   |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.0e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted input abundance for M-type stars (LTE line identification)",
+      "evidence": {
+       "page": 19,
+       "location": "Table 5",
+       "quote": "| CO        | 3.0 (-4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Table 6",
+     "quote": "| VY CMa          | 119 (7)                     | 471 (32)                   |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "119 - 471",
+       "tokens": [
+        "119",
+        "471"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 20
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.0e-4",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "CSE; cool and hot components of rotation diagram",
+    "facility": "Herschel PACS and SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "100 - 528",
+      "error": "10; 36",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotation diagram, two-component fit",
+      "components": "cool and hot components, Table 6",
+      "evidence": {
+       "page": 20,
+       "location": "Table 6",
+       "quote": "| NML Cyg         | 100 (10)                    | 528 (36)                   |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.0e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted input abundance for M-type stars (LTE line identification)",
+      "evidence": {
+       "page": 19,
+       "location": "Table 5",
+       "quote": "| CO        | 3.0 (-4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Table 6",
+     "quote": "| NML Cyg         | 100 (10)                    | 528 (36)                   |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "100 - 528",
+       "tokens": [
+        "100",
+        "528"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 20
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.0e-4",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "α Ori",
+    "param": "distance",
+    "value": "0.15",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 0.15,
+    "origin": "adopted",
+    "cited": "van Leeuwen (2007)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "0.15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "3.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "mass_loss_rate",
+    "value": "2.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-06,
+    "origin": "adopted",
+    "cited": "Smith et al. (2009)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.17",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.17,
+    "origin": "adopted",
+    "cited": "Reid et al. (2014)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "17.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "de Vicente et al. (2016)",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "17.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Smith et al. (2009)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.61",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.61,
+    "origin": "adopted",
+    "cited": "Reid et al. (2014)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.61"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-1.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -1,
+    "origin": "adopted",
+    "cited": "de Vicente et al. (2016)",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "1.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "8.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8.7e-05,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8.7"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2018,
+ "audit_summary": {
+  "exact": 3
+ }
+}
