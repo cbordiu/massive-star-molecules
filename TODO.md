@@ -11,22 +11,11 @@ Open work, as of 2026-10-03. The long-term plan is in README "Roadmap".
 - [ ] **Phase 2:** recover the prototype papers whose abstracts name no stellar class
   (`corpus/recall_causes.json`).
 
-## Data quality
+## Data quality and site
 
-- [ ] **2021ApJ...920L..38S** (NML Cyg): isotopologues the paper lists are missing; decide
-  whether such lists give records (contract change) or re-run.
-- [ ] **2021MNRAS.500.5500B** (AG Car): R12/13 = 25 is a line ratio, not 12C/13C, and both ratios
-  sit on 13CO. Fix the prompt (contract change) and the completeness merge, then re-run.
-- [ ] **2023A&A...678A..55R** (IRAS 18576+0341): two N2H+ records, detected and not; two regions
-  or an extraction error?
-- [ ] **Disagreements between papers:** flag star–species pairs whose papers disagree (deterministic,
-  in `build_site.py`) and show each paper's search. E.g. NML Cyg Si18O, C18O.
-- [ ] **Contested detections** (contract change): capture "we do not confirm X reported by Y".
-- [ ] **Known-answer set** (`extractions/bench/known_answers.json`): check the draft by hand.
-
-## Site
-
-- [ ] **Visualizations:** papers per year, individual and cumulative.
+Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios),
+#8 (IRAS 18576+0341 N2H+), #9 (disagreements between papers), #10 (contested detections),
+#11 (known-answer set), #12 (papers per year on Visualizations).
 
 ## Later
 
