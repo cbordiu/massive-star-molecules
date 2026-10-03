@@ -126,7 +126,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2023Galax..11...76K"
+     "bibcode": "2023Galax..11...76K",
+     "multiplicity": "suspected",
+     "key_number": "sep. ≈ 1.5 arcsec"
     }
    ],
    "type_source": {
@@ -440,7 +442,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2021MNRAS.500.5500B"
+     "bibcode": "2021MNRAS.500.5500B",
+     "multiplicity": "none_found",
+     "key_number": null
     },
     {
      "target": "AG Car",
@@ -776,7 +780,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2022A&A...660A..94G"
+     "bibcode": "2022A&A...660A..94G",
+     "multiplicity": "suspected",
+     "key_number": "sep. ≈ 0.45–1.00 arcsec"
     },
     {
      "target": "AH Sco",
@@ -2837,7 +2843,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2020ApJ...892L..23M"
+     "bibcode": "2020ApJ...892L..23M",
+     "multiplicity": "binary",
+     "key_number": "P ≈ 5.54 yr"
     },
     {
      "target": "η Car",
@@ -2906,7 +2914,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2022ApJ...939L..30B"
+     "bibcode": "2022ApJ...939L..30B",
+     "multiplicity": "binary",
+     "key_number": "P ≈ 5.54 yr"
     },
     {
      "target": "η Car",
@@ -5045,7 +5055,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2025MNRAS.540L..28K"
+     "bibcode": "2025MNRAS.540L..28K",
+     "multiplicity": "suspected",
+     "key_number": null
     },
     {
      "target": "HD 144812",
@@ -5566,7 +5578,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2023Galax..11...76K"
+     "bibcode": "2023Galax..11...76K",
+     "multiplicity": "suspected",
+     "key_number": null
     }
    ],
    "type_source": {
@@ -7709,7 +7723,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2019MNRAS.485.2417M"
+     "bibcode": "2019MNRAS.485.2417M",
+     "multiplicity": "none_found",
+     "key_number": null
     },
     {
      "target": "µ Cep",
@@ -8280,7 +8296,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2020MNRAS.493.4308K"
+     "bibcode": "2020MNRAS.493.4308K",
+     "multiplicity": "suspected",
+     "key_number": null
     },
     {
      "target": "MWC349A",
@@ -9139,7 +9157,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2025A&A...698A.179D"
+     "bibcode": "2025A&A...698A.179D",
+     "multiplicity": "suspected",
+     "key_number": null
     },
     {
      "target": "NML Cyg",
@@ -9476,7 +9496,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2024ApJ...974..113A"
+     "bibcode": "2024ApJ...974..113A",
+     "multiplicity": "none_found",
+     "key_number": null
     },
     {
      "target": "ρ Cas",
@@ -9960,7 +9982,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2025A&A...700L..11S"
+     "bibcode": "2025A&A...700L..11S",
+     "multiplicity": "suspected",
+     "key_number": null
     },
     {
      "target": "DFK 52",
@@ -10326,7 +10350,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2023Galax..11...76K"
+     "bibcode": "2023Galax..11...76K",
+     "multiplicity": "binary",
+     "key_number": null
     },
     {
      "target": "V509 Cas",
@@ -10856,7 +10882,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2021A&A...655A..32K"
+     "bibcode": "2021A&A...655A..32K",
+     "multiplicity": "multiple",
+     "key_number": "sep. ≈ 225–250 AU"
     },
     {
      "target": "V838 Mon",
@@ -11102,7 +11130,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2023A&A...670A..13L"
+     "bibcode": "2023A&A...670A..13L",
+     "multiplicity": "binary",
+     "key_number": null
     },
     {
      "target": "V838 Mon",
@@ -11616,7 +11646,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2022A&A...660A..94G"
+     "bibcode": "2022A&A...660A..94G",
+     "multiplicity": "suspected",
+     "key_number": "sep. ≈ 0.45–1.00 arcsec"
     },
     {
      "target": "VX Sgr",
@@ -12519,7 +12551,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2019A&A...627A.114K"
+     "bibcode": "2019A&A...627A.114K",
+     "multiplicity": "none_found",
+     "key_number": null
     },
     {
      "target": "VY CMa",
@@ -14234,7 +14268,9 @@ window.ATLAS = {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2025MNRAS.543.3214A"
+     "bibcode": "2025MNRAS.543.3214A",
+     "multiplicity": "binary",
+     "key_number": "sep. ≈ 0.3 mas"
     },
     {
      "target": "WRAY 16-232",
