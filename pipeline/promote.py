@@ -46,9 +46,26 @@ OTYPES = {  # SIMBAD object type -> the class wording the site uses
 CAT_PREFIX = re.compile(r"^(?:V\*|\*|NAME|EM\*|Cl\*|\*\*)\s+")
 
 
+RETRY_WAITS = (5, 20, 60)  # seconds between attempts at a CDS request
+
+
+def fetch(url: str, timeout: int) -> bytes:
+    """A CDS request, retried on network errors (timeouts, DNS). If every attempt fails the run stops: a name
+    left unresolved by an outage would get an id made from the name, not the one SIMBAD would give it."""
+    for wait in (*RETRY_WAITS, None):
+        try:
+            return urllib.request.urlopen(url, timeout=timeout).read()
+        except OSError as e:
+            if wait is None:
+                raise SystemExit(f"promote: CDS unreachable after {len(RETRY_WAITS) + 1} attempts ({e}); "
+                                 "nothing written, re-run later") from e
+            log("promote", f"CDS request failed ({e}); retrying in {wait} s")
+            time.sleep(wait)
+
+
 def sesame(name: str) -> dict | None:
     url = "https://cds.unistra.fr/cgi-bin/nph-sesame/-oxp/S?" + urllib.parse.quote(name)
-    root = ET.fromstring(urllib.request.urlopen(url, timeout=30).read())
+    root = ET.fromstring(fetch(url, timeout=30))
     r = root.find(".//Resolver")
     if r is None or r.find("oname") is None:
         return None
