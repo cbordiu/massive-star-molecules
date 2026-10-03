@@ -90,21 +90,24 @@ under `$HOME` and move them. Render experiments with injected data in a copy of
 Commit per pipeline step, so history mirrors provenance: a contract change, an
 extraction batch, a round of amendments and a site change are separate commits.
 
-Authorship follows the kind of change:
-- **Code** (pipeline, site, prompt/schema, docs, conventions): the user is the
-  author and the agent is co-author, via a `Co-Authored-By:` trailer naming the
-  model.
-- **Data** (extractions, amendments, audits, regenerated `site/data/atlas.js`,
-  star parameters): the agent is the author, e.g.
+Authorship follows the kind of change (from 2026-10-03):
+- **Code** (pipeline, site, prompt/schema, docs, conventions, TODO): the user
+  is the only author, with no `Co-Authored-By:` trailer, even when the agent
+  wrote it.
+- **Data** (extractions, amendments, audits, promote output, summaries,
+  regenerated `site/data/atlas.js`, star parameters and overrides): the agent
+  is the author, e.g.
   `git commit --author "Claude Opus 5.5 <noreply@anthropic.com>"`, with the
-  model and run in the message.
-
+  model and run in the message, and the user as co-author:
+  `Co-Authored-By: cbordiu <bordiufdezc@gmail.com>`. The author email links
+  the commit to the `claude` GitHub account, which lists the agent as a
+  contributor; keep it.
 - **Verdicts** (`human_check.md`): the user is the author, no trailer. The
   rows the pipeline draws go in with the verdicts; never commit a blanked copy.
 
 A year takes three data commits: search and screening (`screening.jsonl`,
-both screeners; one model as author, the other as a `Co-Authored-By:`
-trailer), the human check (user), and extraction with its promote and summary
-(the extraction model). A commit mixing code and data is split into a code
-commit and a data commit.
+both screeners; one model as author, the other and the user as
+`Co-Authored-By:` trailers), the human check (user), and extraction with its
+promote and summary (the extraction model, user as co-author). A commit mixing
+code and data is split into a code commit and a data commit.
 Keep dated status lines (README "Status", review docs) in step with the data.
