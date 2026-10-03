@@ -1,5 +1,163 @@
 [
  {
+  "bibcode": "2018A&A...609A..67K",
+  "title": "The close circumstellar environment of Betelgeuse. V. Rotation velocity and molecular envelope properties from ALMA",
+  "year": 2018,
+  "first_author": "Kervella, Pierre",
+  "second_author": "Decin, Leen",
+  "n_authors": 9,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "609",
+  "page": "A67",
+  "doi": "10.1051/0004-6361/201731761",
+  "arxiv": "1711.07983",
+  "citations": 83,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "Betelgeuse": "alf-ori"
+  },
+  "search_year": 2018,
+  "control": false
+ },
+ {
+  "bibcode": "2018A&A...612A.113T",
+  "title": "Resolving the clumpy circumstellar environment of the B[e] supergiant LHA 120-S 35",
+  "year": 2018,
+  "first_author": "Torres, A. F.",
+  "second_author": "Cidale, L. S.",
+  "n_authors": 7,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "612",
+  "page": "A113",
+  "doi": "10.1051/0004-6361/201731723",
+  "arxiv": "1712.09759",
+  "citations": 26,
+  "stars": [
+   "lha-120-s-35"
+  ],
+  "target_ids": {
+   "LHA 120-S 35": "lha-120-s-35"
+  },
+  "search_year": 2018,
+  "control": false
+ },
+ {
+  "bibcode": "2018A&A...618A.143N",
+  "title": "PACS and SPIRE range spectroscopy of cool, evolved stars",
+  "year": 2018,
+  "first_author": "Nicolaes, D.",
+  "second_author": "Groenewegen, M. A. T.",
+  "n_authors": 6,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "618",
+  "page": "A143",
+  "doi": "10.1051/0004-6361/201833168",
+  "arxiv": "1808.03467",
+  "citations": 9,
+  "stars": [
+   "alf-ori",
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "α Ori": "alf-ori",
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 2018,
+  "control": false
+ },
+ {
+  "bibcode": "2018ApJ...859...14X",
+  "title": "The Parallax of the Red Hypergiant VX Sgr with Accurate Tropospheric Delay Calibration",
+  "year": 2018,
+  "first_author": "Xu, Shuangjing",
+  "second_author": "Zhang, Bo",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "859",
+  "page": "14",
+  "doi": "10.3847/1538-4357/aabba6",
+  "arxiv": "1804.00894",
+  "citations": 17,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2018,
+  "control": false
+ },
+ {
+  "bibcode": "2018MNRAS.480..320M",
+  "title": "Resolving the kinematics of the discs around Galactic B[e] supergiants",
+  "year": 2018,
+  "first_author": "Maravelias, G.",
+  "second_author": "Kraus, M.",
+  "n_authors": 7,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "480",
+  "page": "320",
+  "doi": "10.1093/mnras/sty1747",
+  "arxiv": "1807.00796",
+  "citations": 46,
+  "stars": [
+   "cpd-52-9243",
+   "cd-57-3107",
+   "hd-327083",
+   "l-pup",
+   "hd-94878",
+   "mwc-137",
+   "hd-87643",
+   "wray-15-406"
+  ],
+  "target_ids": {
+   "CPD-52 9243": "cpd-52-9243",
+   "CPD-57 2874": "cd-57-3107",
+   "HD 327083": "hd-327083",
+   "HD 62623": "l-pup",
+   "GG Car": "hd-94878",
+   "MWC 137": "mwc-137",
+   "HD 87643": "hd-87643",
+   "Hen 3-298": "wray-15-406"
+  },
+  "search_year": 2018,
+  "control": false
+ },
+ {
+  "bibcode": "2018MNRAS.480.3706K",
+  "title": "On the evolutionary state of massive stars in transition phases in M33",
+  "year": 2018,
+  "first_author": "Kourniotis, M.",
+  "second_author": "Kraus, M.",
+  "n_authors": 5,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "480",
+  "page": "3706",
+  "doi": "10.1093/mnras/sty2087",
+  "arxiv": "1808.00008",
+  "citations": 19,
+  "stars": [
+   "lggs-j013248-26+303950-4",
+   "d33-j013333-2+303344-5",
+   "hs80-b416",
+   "lggs-j013442-14+303216-0",
+   "lggs-j013235-25+303017-7"
+  ],
+  "target_ids": {
+   "J013248.26+303950.4": "lggs-j013248-26+303950-4",
+   "J013333.22+303343.4": "d33-j013333-2+303344-5",
+   "J013406.63+304147.8": "hs80-b416",
+   "J013442.14+303216.0": "lggs-j013442-14+303216-0",
+   "J013235.25+303017.6": "lggs-j013235-25+303017-7"
+  },
+  "search_year": 2018,
+  "control": false
+ },
+ {
   "bibcode": "2019A&A...627A.114K",
   "title": "Massive dust clumps in the envelope of the red supergiant VY Canis Majoris",
   "year": 2019,
@@ -261,6 +419,28 @@
   ],
   "target_ids": {
    "WR16": "hd-86161"
+  },
+  "search_year": 2020,
+  "control": false
+ },
+ {
+  "bibcode": "2020MNRAS.499.5269G",
+  "title": "Eta carinae and the homunculus: far infrared/submillimetre spectral lines detected with the Herschel Space Observatory",
+  "year": 2020,
+  "first_author": "Gull, T. R.",
+  "second_author": "Morris, P. W.",
+  "n_authors": 7,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "499",
+  "page": "5269",
+  "doi": "10.1093/mnras/staa3113",
+  "arxiv": "2010.02351",
+  "citations": 13,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "η Car": "eta-car"
   },
   "search_year": 2020,
   "control": false
