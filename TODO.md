@@ -20,13 +20,11 @@ Open work, as of 2026-10-03. The long-term plan is in README "Roadmap".
 
 ## Data quality
 
-- [ ] **F01–F15** (RSGC1, 2024A&A...681A..17D) have their class from the paper
+- [ ] **F01–F14** (RSGC1, 2024A&A...681A..17D) have their class from the paper
   (issue #4) but are still not resolved in SIMBAD, so they have no coordinates;
-  add `simbad_query` overrides "[FMR2006] N" (Figer et al. 2006 numbering), then
-  re-run `promote.py`. **F15 is probably the same star as [FMR2006] 15**, now a
-  separate entry (from 2023Galax..11...76K): the overrides would merge them.
-  The two papers class it differently (post-RSG vs YHG); decide which class the
-  merged star shows.
+  add `simbad_query` overrides "[FMR2006] N" (Figer et al. 2006 numbering, after
+  checking each position against the paper's table), then re-run `promote.py`.
+  F15 is done: it is [FMR2006] 15, shown as a YHG (b95ddaa).
 - [ ] **2021ApJ...920L..38S** (NML Cyg, 1 mm survey): review the
   isotopologues. The paper reports 13C, 29Si and 30Si isotopologues of CO,
   HCN, SiO and SiS, but the extraction (re-run 2026-10-02) has no isotopologue
