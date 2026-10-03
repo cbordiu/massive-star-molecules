@@ -37,7 +37,7 @@
 2023ApJ...954L...1S  vy-cma                                   # ALMA Reveals Hidden Morphologies in the Molecular Envelope of VY Canis
 2023ApJS..265...10Y  vx-sgr                                   # Simultaneous Time-monitoring Observations of H<SUB>2</SUB>O and SiO Ma
 2023Galax..11...76K  lha-120-s-12,hd-38489,fmr2006-15,hd-179821,6-cas,v509-cas # Dense Molecular Environments of B[e] Supergiants and Yellow Hypergiant
-2024A&A...681A..17D  f01,f02,f03,f04,f13,f05,f06,f07,f08,f09,f10,f11,f12,f14,fmr2006-15,alf-ori,mu-cep,vx-sgr # ALMA detection of CO rotational line emission in red supergiant stars 
+2024A&A...681A..17D  fmr2006-1,fmr2006-2,fmr2006-3,fmr2006-4,oh-025-284-00-156,fmr2006-5,fmr2006-6,fmr2006-7,fmr2006-8,fmr2006-9,fmr2006-10,fmr2006-11,fmr2006-12,fmr2006-14,fmr2006-15,alf-ori,mu-cep,vx-sgr # ALMA detection of CO rotational line emission in red supergiant stars 
 2024A&A...681A..50W  kw-sgr,ah-sco,vx-sgr                     # ATOMIUM: Molecular inventory of 17 oxygen-rich evolved stars observed 
 2024A&A...683A..19G  ah-sco,kw-sgr,v602-car,ck-car,v460-car   # The effect of winds on atmospheric layers of red supergiants II. Model
 2024AJ....167...94H  vy-cma                                   # The Hidden Clumps in VY CMa Uncovered by the Atacama Large Millimeter/

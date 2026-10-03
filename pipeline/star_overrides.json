@@ -13,60 +13,74 @@
     "reason": "SIMBAD needs the cluster prefix; 2025A&A...700L..11S calls it Stephenson 2 DFK 52."
   },
   "F01": {
+    "simbad_query": "[FMR2006] 1",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F01 at 18 37 56.29 -06 52 32.2, within 0.31\" of [FMR2006] 1 (18 37 56.30 -06 52 32.1); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F02": {
+    "simbad_query": "[FMR2006] 2",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F02 at 18 37 55.28 -06 52 48.4, within 0.31\" of [FMR2006] 2 (18 37 55.29 -06 52 48.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F03": {
+    "simbad_query": "[FMR2006] 3",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F03 at 18 37 59.72 -06 53 49.4, within 0.31\" of [FMR2006] 3 (18 37 59.74 -06 53 49.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F04": {
+    "simbad_query": "[FMR2006] 4",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F04 at 18 37 50.90 -06 53 38.2, within 0.31\" of [FMR2006] 4 (18 37 50.89 -06 53 38.3); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F05": {
+    "simbad_query": "[FMR2006] 5",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F05 at 18 37 55.50 -06 52 12.2, within 0.31\" of [FMR2006] 5 (18 37 55.52 -06 52 12.2); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F06": {
+    "simbad_query": "[FMR2006] 6",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F06 at 18 37 57.45 -06 53 25.3, within 0.31\" of [FMR2006] 6 (18 37 57.46 -06 53 25.3); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F07": {
+    "simbad_query": "[FMR2006] 7",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F07 at 18 37 54.31 -06 52 34.7, within 0.31\" of [FMR2006] 7 (18 37 54.32 -06 52 34.7); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F08": {
+    "simbad_query": "[FMR2006] 8",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F08 at 18 37 55.19 -06 52 10.7, within 0.31\" of [FMR2006] 8 (18 37 55.19 -06 52 10.8); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F09": {
+    "simbad_query": "[FMR2006] 9",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F09 at 18 37 57.77 -06 52 22.2, within 0.31\" of [FMR2006] 9 (18 37 57.77 -06 52 22.2); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F10": {
+    "simbad_query": "[FMR2006] 10",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F10 at 18 37 59.53 -06 53 31.9, within 0.31\" of [FMR2006] 10 (18 37 59.54 -06 53 31.9); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F11": {
+    "simbad_query": "[FMR2006] 11",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F11 at 18 37 51.72 -06 51 49.9, within 0.31\" of [FMR2006] 11 (18 37 51.73 -06 51 49.8); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F12": {
+    "simbad_query": "[FMR2006] 12",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F12 at 18 38 03.30 -06 52 45.1, within 0.31\" of [FMR2006] 12 (18 38 03.31 -06 52 45.1); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F13": {
+    "simbad_query": "[FMR2006] 13",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F13 at 18 37 58.90 -06 52 32.1, within 0.31\" of [FMR2006] 13 (18 37 58.90 -06 52 32.0); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F14": {
+    "simbad_query": "[FMR2006] 14",
     "type": "Red supergiant",
-    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class, and SIMBAD does not resolve the names."
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F14 at 18 37 47.63 -06 53 02.3, within 0.31\" of [FMR2006] 14 (18 37 47.65 -06 53 02.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
   },
   "F15": {
     "simbad_query": "[FMR2006] 15",

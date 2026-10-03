@@ -538,7 +538,7 @@
   "ascii": "eta Car"
  },
  {
-  "id": "f01",
+  "id": "fmr2006-1",
   "status": "queued",
   "names_seen": [
    "F01"
@@ -548,150 +548,33 @@
   ],
   "summary": "",
   "distance_kpc": null,
-  "resolved": false,
-  "name": "F01",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F01"
+  "resolved": true,
+  "simbad_id": "[FMR2006]  1",
+  "resolved_by": "[FMR2006] 1",
+  "name": "[FMR2006] 1",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 56.30",
+  "dec": "-06 52 32.1",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%201",
+  "aliases": [
+   "2MASS J18375629-0652322",
+   "Gaia DR2 4252922697215235456",
+   "Gaia DR3 4252922697215235456",
+   "TIC 6841341",
+   "[FMR2006] 1"
+  ],
+  "overrides": {
+   "F01": {
+    "simbad_query": "[FMR2006] 1",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F01 at 18 37 56.29 -06 52 32.2, within 0.31\" of [FMR2006] 1 (18 37 56.30 -06 52 32.1); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 1"
  },
  {
-  "id": "f02",
-  "status": "queued",
-  "names_seen": [
-   "F02"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F02",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F02"
- },
- {
-  "id": "f03",
-  "status": "queued",
-  "names_seen": [
-   "F03"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F03",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F03"
- },
- {
-  "id": "f04",
-  "status": "queued",
-  "names_seen": [
-   "F04"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F04",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F04"
- },
- {
-  "id": "f05",
-  "status": "queued",
-  "names_seen": [
-   "F05"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F05",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F05"
- },
- {
-  "id": "f06",
-  "status": "queued",
-  "names_seen": [
-   "F06"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F06",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F06"
- },
- {
-  "id": "f07",
-  "status": "queued",
-  "names_seen": [
-   "F07"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F07",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F07"
- },
- {
-  "id": "f08",
-  "status": "queued",
-  "names_seen": [
-   "F08"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F08",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F08"
- },
- {
-  "id": "f09",
-  "status": "queued",
-  "names_seen": [
-   "F09"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F09",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F09"
- },
- {
-  "id": "f10",
+  "id": "fmr2006-10",
   "status": "queued",
   "names_seen": [
    "F10"
@@ -701,14 +584,33 @@
   ],
   "summary": "",
   "distance_kpc": null,
-  "resolved": false,
-  "name": "F10",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F10"
+  "resolved": true,
+  "simbad_id": "[FMR2006] 10",
+  "resolved_by": "[FMR2006] 10",
+  "name": "[FMR2006] 10",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 59.54",
+  "dec": "-06 53 31.9",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2010",
+  "aliases": [
+   "2MASS J18375952-0653319",
+   "Gaia DR2 4252875761812621056",
+   "Gaia DR3 4252875761812621056",
+   "TIC 6841551",
+   "[FMR2006] 10"
+  ],
+  "overrides": {
+   "F10": {
+    "simbad_query": "[FMR2006] 10",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F10 at 18 37 59.53 -06 53 31.9, within 0.31\" of [FMR2006] 10 (18 37 59.54 -06 53 31.9); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 10"
  },
  {
-  "id": "f11",
+  "id": "fmr2006-11",
   "status": "queued",
   "names_seen": [
    "F11"
@@ -718,14 +620,33 @@
   ],
   "summary": "",
   "distance_kpc": null,
-  "resolved": false,
-  "name": "F11",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F11"
+  "resolved": true,
+  "simbad_id": "[FMR2006] 11",
+  "resolved_by": "[FMR2006] 11",
+  "name": "[FMR2006] 11",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 51.73",
+  "dec": "-06 51 49.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2011",
+  "aliases": [
+   "2MASS J18375172-0651499",
+   "Gaia DR2 4252922972093145728",
+   "Gaia DR3 4252922972093145728",
+   "TIC 6841206",
+   "[FMR2006] 11"
+  ],
+  "overrides": {
+   "F11": {
+    "simbad_query": "[FMR2006] 11",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F11 at 18 37 51.72 -06 51 49.9, within 0.31\" of [FMR2006] 11 (18 37 51.73 -06 51 49.8); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 11"
  },
  {
-  "id": "f12",
+  "id": "fmr2006-12",
   "status": "queued",
   "names_seen": [
    "F12"
@@ -735,31 +656,34 @@
   ],
   "summary": "",
   "distance_kpc": null,
-  "resolved": false,
-  "name": "F12",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F12"
+  "resolved": true,
+  "simbad_id": "[FMR2006] 12",
+  "resolved_by": "[FMR2006] 12",
+  "name": "[FMR2006] 12",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 38 03.31",
+  "dec": "-06 52 45.1",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2012",
+  "aliases": [
+   "2MASS J18380330-0652451",
+   "Gaia DR2 4252969628319080320",
+   "Gaia DR3 4252969628319080320",
+   "SSTGLMC G025.2878-00.1746",
+   "TIC 6841374",
+   "[FMR2006] 12"
+  ],
+  "overrides": {
+   "F12": {
+    "simbad_query": "[FMR2006] 12",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F12 at 18 38 03.30 -06 52 45.1, within 0.31\" of [FMR2006] 12 (18 38 03.31 -06 52 45.1); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 12"
  },
  {
-  "id": "f13",
-  "status": "queued",
-  "names_seen": [
-   "F13"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F13",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F13"
- },
- {
-  "id": "f14",
+  "id": "fmr2006-14",
   "status": "queued",
   "names_seen": [
    "F14"
@@ -769,11 +693,31 @@
   ],
   "summary": "",
   "distance_kpc": null,
-  "resolved": false,
-  "name": "F14",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F14"
+  "resolved": true,
+  "simbad_id": "[FMR2006] 14",
+  "resolved_by": "[FMR2006] 14",
+  "name": "[FMR2006] 14",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 47.65",
+  "dec": "-06 53 02.4",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%2014",
+  "aliases": [
+   "2MASS J18374764-0653023",
+   "Gaia DR2 4252922628495761536",
+   "Gaia DR3 4252922628495761536",
+   "SSTGLMC G025.2538-00.1193",
+   "TIC 6841438",
+   "[FMR2006] 14"
+  ],
+  "overrides": {
+   "F14": {
+    "simbad_query": "[FMR2006] 14",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F14 at 18 37 47.63 -06 53 02.3, within 0.31\" of [FMR2006] 14 (18 37 47.65 -06 53 02.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 14"
  },
  {
   "id": "fmr2006-15",
@@ -812,6 +756,295 @@
     "reason": "2024A&A...681A..17D lists F15 in RSGC1 at 18 37 57.78 -06 52 32.0, the SIMBAD position of [FMR2006] 15 (18 37 57.79 -06 52 32.0), with the same Teff 6850 K and log L 5.36 from Davies et al. (2008): one star. Class as in 2023Galax..11...76K ('four Galactic YHGs, [FMR2006] 15, ...'); 2024A&A...681A..17D calls it '1 post-RSG (F15)', and a YHG is a post-RSG phase (decided 2026-10-03)."
    }
   }
+ },
+ {
+  "id": "fmr2006-2",
+  "status": "queued",
+  "names_seen": [
+   "F02"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "[FMR2006]  2",
+  "resolved_by": "[FMR2006] 2",
+  "name": "[FMR2006] 2",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 55.29",
+  "dec": "-06 52 48.4",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%202",
+  "aliases": [
+   "2MASS J18375528-0652484",
+   "Gaia DR2 4252922697215235200",
+   "Gaia DR3 4252922697215235200",
+   "TIC 6841387",
+   "[FMR2006] 2"
+  ],
+  "overrides": {
+   "F02": {
+    "simbad_query": "[FMR2006] 2",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F02 at 18 37 55.28 -06 52 48.4, within 0.31\" of [FMR2006] 2 (18 37 55.29 -06 52 48.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 2"
+ },
+ {
+  "id": "fmr2006-3",
+  "status": "queued",
+  "names_seen": [
+   "F03"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "[FMR2006]  3",
+  "resolved_by": "[FMR2006] 3",
+  "name": "[FMR2006] 3",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 59.74",
+  "dec": "-06 53 49.4",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%203",
+  "aliases": [
+   "2MASS J18375973-0653494",
+   "Gaia DR2 4252875693093143296",
+   "Gaia DR3 4252875693093143296",
+   "TIC 6841610",
+   "[FMR2006] 3"
+  ],
+  "overrides": {
+   "F03": {
+    "simbad_query": "[FMR2006] 3",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F03 at 18 37 59.72 -06 53 49.4, within 0.31\" of [FMR2006] 3 (18 37 59.74 -06 53 49.4); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 3"
+ },
+ {
+  "id": "fmr2006-4",
+  "status": "queued",
+  "names_seen": [
+   "F04"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "[FMR2006]  4",
+  "resolved_by": "[FMR2006] 4",
+  "name": "[FMR2006] 4",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 50.89",
+  "dec": "-06 53 38.3",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%204",
+  "aliases": [
+   "2MASS J18375090-0653382",
+   "Gaia DR2 4252922559776282112",
+   "Gaia DR3 4252922559776282112",
+   "MSX6C G025.2512-00.1357",
+   "TIC 6841578",
+   "[FMR2006] 4"
+  ],
+  "overrides": {
+   "F04": {
+    "simbad_query": "[FMR2006] 4",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F04 at 18 37 50.90 -06 53 38.2, within 0.31\" of [FMR2006] 4 (18 37 50.89 -06 53 38.3); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 4"
+ },
+ {
+  "id": "fmr2006-5",
+  "status": "queued",
+  "names_seen": [
+   "F05"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "[FMR2006]  5",
+  "resolved_by": "[FMR2006] 5",
+  "name": "[FMR2006] 5",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 55.52",
+  "dec": "-06 52 12.2",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%205",
+  "aliases": [
+   "2MASS J18375550-0652122",
+   "Gaia DR2 4253016602399274240",
+   "Gaia DR3 4253016602399274240",
+   "TIC 6841273",
+   "[FMR2006] 5"
+  ],
+  "overrides": {
+   "F05": {
+    "simbad_query": "[FMR2006] 5",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F05 at 18 37 55.50 -06 52 12.2, within 0.31\" of [FMR2006] 5 (18 37 55.52 -06 52 12.2); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 5"
+ },
+ {
+  "id": "fmr2006-6",
+  "status": "queued",
+  "names_seen": [
+   "F06"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "[FMR2006]  6",
+  "resolved_by": "[FMR2006] 6",
+  "name": "[FMR2006] 6",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 57.46",
+  "dec": "-06 53 25.3",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%206",
+  "aliases": [
+   "2MASS J18375745-0653253",
+   "Gaia DR2 4252875761812621824",
+   "Gaia DR3 4252875761812621824",
+   "TIC 6841528",
+   "[FMR2006] 6"
+  ],
+  "overrides": {
+   "F06": {
+    "simbad_query": "[FMR2006] 6",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F06 at 18 37 57.45 -06 53 25.3, within 0.31\" of [FMR2006] 6 (18 37 57.46 -06 53 25.3); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 6"
+ },
+ {
+  "id": "fmr2006-7",
+  "status": "queued",
+  "names_seen": [
+   "F07"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "[FMR2006]  7",
+  "resolved_by": "[FMR2006] 7",
+  "name": "[FMR2006] 7",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 54.32",
+  "dec": "-06 52 34.7",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%207",
+  "aliases": [
+   "2MASS J18375430-0652347",
+   "Gaia DR2 4252922697215236864",
+   "Gaia DR3 4252922697215236864",
+   "TIC 6841347",
+   "[FMR2006] 7"
+  ],
+  "overrides": {
+   "F07": {
+    "simbad_query": "[FMR2006] 7",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F07 at 18 37 54.31 -06 52 34.7, within 0.31\" of [FMR2006] 7 (18 37 54.32 -06 52 34.7); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 7"
+ },
+ {
+  "id": "fmr2006-8",
+  "status": "queued",
+  "names_seen": [
+   "F08"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "[FMR2006]  8",
+  "resolved_by": "[FMR2006] 8",
+  "name": "[FMR2006] 8",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 55.19",
+  "dec": "-06 52 10.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%208",
+  "aliases": [
+   "2MASS J18375519-0652107",
+   "Gaia DR2 4252922765922798464",
+   "Gaia DR3 4252922765922798464",
+   "TIC 6841267",
+   "[FMR2006] 8"
+  ],
+  "overrides": {
+   "F08": {
+    "simbad_query": "[FMR2006] 8",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F08 at 18 37 55.19 -06 52 10.7, within 0.31\" of [FMR2006] 8 (18 37 55.19 -06 52 10.8); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 8"
+ },
+ {
+  "id": "fmr2006-9",
+  "status": "queued",
+  "names_seen": [
+   "F09"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "[FMR2006]  9",
+  "resolved_by": "[FMR2006] 9",
+  "name": "[FMR2006] 9",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 57.77",
+  "dec": "-06 52 22.2",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BFMR2006%5D%20%209",
+  "aliases": [
+   "2MASS J18375777-0652222",
+   "Gaia DR2 4253016533679795200",
+   "Gaia DR3 4253016533679795200",
+   "TIC 6841310",
+   "[FMR2006] 9"
+  ],
+  "overrides": {
+   "F09": {
+    "simbad_query": "[FMR2006] 9",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F09 at 18 37 57.77 -06 52 22.2, within 0.31\" of [FMR2006] 9 (18 37 57.77 -06 52 22.2); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "[FMR2006] 9"
  },
  {
   "id": "gcirs-7",
@@ -1749,6 +1982,44 @@
    "[PCC93] 428"
   ],
   "ascii": "NML Cyg"
+ },
+ {
+  "id": "oh-025-284-00-156",
+  "status": "queued",
+  "names_seen": [
+   "F13"
+  ],
+  "found_in": [
+   "2024A&A...681A..17D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "OH 025.284-00.156",
+  "resolved_by": "[FMR2006] 13",
+  "name": "OH 025.284-00.156",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "18 37 58.90",
+  "dec": "-06 52 32.0",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=OH%20025.284-00.156",
+  "aliases": [
+   "2MASS J18375890-0652321",
+   "Gaia DR2 4253016533679794048",
+   "Gaia DR3 4253016533679794048",
+   "MSX6C G025.2830-00.1562",
+   "OH 025.284-00.156",
+   "TIC 6841339",
+   "[FMR2006] 13"
+  ],
+  "overrides": {
+   "F13": {
+    "simbad_query": "[FMR2006] 13",
+    "type": "Red supergiant",
+    "reason": "2024A&A...681A..17D: 'The 14 RSGs (F01-F14) and 1 post-RSG (F15) in RSGC1 (see Table 2 in Davies et al. 2008)'; the cited spectral types (M1-M5) have no luminosity class. SIMBAD: 2024A&A...681A..17D lists F13 at 18 37 58.90 -06 52 32.1, within 0.31\" of [FMR2006] 13 (18 37 58.90 -06 52 32.0); the F numbers are Figer et al. (2006)'s (checked 2026-10-03)."
+   }
+  },
+  "ascii": "OH 025.284-00.156"
  },
  {
   "id": "rho-cas",
