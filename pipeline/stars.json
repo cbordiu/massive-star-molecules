@@ -776,30 +776,15 @@
   "ascii": "F14"
  },
  {
-  "id": "f15",
-  "status": "queued",
-  "names_seen": [
-   "F15"
-  ],
-  "found_in": [
-   "2024A&A...681A..17D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "F15",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "F15"
- },
- {
   "id": "fmr2006-15",
   "status": "queued",
   "names_seen": [
+   "F15",
    "[FMR2006] 15"
   ],
   "found_in": [
-   "2023Galax..11...76K"
+   "2023Galax..11...76K",
+   "2024A&A...681A..17D"
   ],
   "summary": "",
   "distance_kpc": null,
@@ -819,7 +804,14 @@
    "TIC 6841338",
    "[FMR2006] 15"
   ],
-  "ascii": "[FMR2006] 15"
+  "ascii": "[FMR2006] 15",
+  "overrides": {
+   "F15": {
+    "simbad_query": "[FMR2006] 15",
+    "type": "Yellow hypergiant",
+    "reason": "2024A&A...681A..17D lists F15 in RSGC1 at 18 37 57.78 -06 52 32.0, the SIMBAD position of [FMR2006] 15 (18 37 57.79 -06 52 32.0), with the same Teff 6850 K and log L 5.36 from Davies et al. (2008): one star. Class as in 2023Galax..11...76K ('four Galactic YHGs, [FMR2006] 15, ...'); 2024A&A...681A..17D calls it '1 post-RSG (F15)', and a YHG is a post-RSG phase (decided 2026-10-03)."
+   }
+  }
  },
  {
   "id": "gcirs-7",
