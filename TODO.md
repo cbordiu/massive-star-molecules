@@ -15,7 +15,7 @@ Open work, as of 2026-10-03. The long-term plan is in README "Roadmap".
 
 Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios),
 #8 (IRAS 18576+0341 N2H+), #9 (disagreements between papers), #10 (contested detections),
-#11 (known-answer set), #12 (papers per year on Visualizations).
+#11 (known-answer set).
 
 ## Later
 

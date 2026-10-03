@@ -1770,6 +1770,12 @@
         <h2>Inventory and attention</h2>
         <p class="small muted" style="margin:-4px 0 12px">One dot per star: species detected against the papers in the atlas that report on it. Stars sharing a point are drawn as one grey dot with their number. The richest inventories belong to the most-observed stars, so a short inventory often means few searches rather than poor chemistry. Only the years extracted so far are counted.</p>
         <div class="card pad"><div class="chart at" id="vz-att">${attentionSVG(curated)}</div></div>
+      </section>
+
+      <section>
+        <h2>Papers per year</h2>
+        <p class="small muted" style="margin:-4px 0 12px">Included papers by publication year, one year at a time and as a running total. The atlas grows one search year at a time (Method), so a hatched bar or hollow point is a year whose screening, human check or extraction is still open, not a year with few papers.</p>
+        <div class="card pad" id="vz-ppy">${papersPerYearHTML()}</div>
       </section>`;
 
     const renderMap = () => {
@@ -1795,6 +1801,77 @@
     renderMap(); renderMols();
     wireTooltips(document.getElementById("vz-elements"));
     wireTooltips(document.getElementById("vz-att"));
+    wireTooltips(document.getElementById("vz-ppy"));
+  }
+
+  // Included papers per publication year, and their running total. Years whose discovery is not finished
+  // (screening, human check or extraction still open) are drawn hatched / hollow, so a low count is not read as few papers.
+  function papersPerYearData() {
+    const status = new Map((A.method?.years || []).map((y) => [y.year, y]));
+    const count = new Map();
+    for (const p of A.papers.filter((p) => !p.control)) count.set(+p.year, (count.get(+p.year) || 0) + 1);
+    const years = [...new Set([...status.keys(), ...count.keys()])].sort((a, b) => a - b);
+    let total = 0;
+    return years.map((year) => {
+      const y = status.get(year), n = count.get(year) || 0;
+      total += n;
+      const open = !y ? "not searched yet" : !y.check_passed ? (y.check.startsWith("pending") ? `human check pending (${y.check.replace(/^pending:\s*/, "")})` : y.check)
+        : y.pending || y.awaiting_extraction ? `${plural(y.pending || y.awaiting_extraction, "paper")} awaiting extraction` : y.done ? "" : "in progress";
+      return { year, n, total, open };
+    });
+  }
+
+  function papersPerYearSVG(rows, cumulative) {
+    const W = 460, H = 230, L = 34, R = 10, T = 12, B = 28;
+    const max = Math.max(1, ...rows.map((r) => (cumulative ? r.total : r.n)));
+    const step = max <= 10 ? 2 : max <= 25 ? 5 : max <= 60 ? 10 : 20;
+    const top = Math.ceil(max / step) * step;
+    const band = (W - L - R) / rows.length;
+    const x = (i) => L + band * (i + 0.5);
+    const y = (v) => T + (1 - v / top) * (H - T - B);
+    let g = `<defs><pattern id="ppy-hatch-${cumulative ? "c" : "n"}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="ppy-hatch" x1="0" y1="0" x2="0" y2="6"/></pattern></defs>`;
+    for (let v = 0; v <= top; v += step) g += `<line class="gridline" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text class="axis-label" x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+    const labelEvery = rows.length > 12 ? 2 : 1;
+    rows.forEach((r, i) => {
+      if ((rows.length - 1 - i) % labelEvery === 0) g += `<text class="axis-label" x="${x(i)}" y="${H - B + 16}" text-anchor="middle">${r.year}</text>`;
+    });
+    if (cumulative) {
+      const pts = rows.map((r, i) => `${x(i).toFixed(1)},${y(r.total).toFixed(1)}`);
+      g += `<polygon class="ppy-area" points="${x(0).toFixed(1)},${y(0)} ${pts.join(" ")} ${x(rows.length - 1).toFixed(1)},${y(0)}"/>`;
+      g += `<polyline class="ppy-line" points="${pts.join(" ")}"/>`;
+    }
+    rows.forEach((r, i) => {
+      const tip = cumulative
+        ? `<b>${rows[0].year}–${r.year}</b><br>${plural(r.total, "included paper")}${r.open ? `<br><span class="muted">${r.year} in progress: ${esc(r.open)}</span>` : ""}`
+        : `<b>${r.year}</b><br>${plural(r.n, "included paper")}${r.open ? `<br><span class="muted">In progress: ${esc(r.open)}</span>` : ""}`;
+      let mark;
+      if (cumulative) {
+        mark = `<circle class="ppy-dot${r.open ? " open" : ""}" cx="${x(i)}" cy="${y(r.total)}" r="4"/>`;
+      } else {
+        const w = Math.min(28, band - 4), h = y(0) - y(r.n), x0 = x(i) - w / 2;
+        mark = r.n
+          ? `<path class="ppy-bar${r.open ? " open" : ""}" ${r.open ? `style="fill:url(#ppy-hatch-n)"` : ""} d="M${x0},${y(0)} v${-(h - 4)} q0,-4 4,-4 h${w - 8} q4,0 4,4 v${h - 4} z"/>`
+          : r.open ? `<line class="ppy-zero" x1="${x0}" x2="${x0 + w}" y1="${y(0) - 1}" y2="${y(0) - 1}"/>` : "";
+      }
+      g += `<g data-tip="${esc(tip)}">${mark}<rect class="hit" x="${x(i) - band / 2}" y="${T}" width="${band}" height="${H - T - B}"/></g>`;
+    });
+    g += `<line class="ppy-base" x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}"/>`;
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${cumulative ? "Cumulative included papers by publication year" : "Included papers per publication year"}">${g}</svg>`;
+  }
+
+  function papersPerYearHTML() {
+    const rows = papersPerYearData();
+    if (!rows.length) return `<div class="empty">No papers yet.</div>`;
+    const open = rows.filter((r) => r.open);
+    return `<div class="ppy">
+        <figure><figcaption class="small">Per year</figcaption><div class="chart ppy-chart">${papersPerYearSVG(rows, false)}</div></figure>
+        <figure><figcaption class="small">Cumulative</figcaption><div class="chart ppy-chart">${papersPerYearSVG(rows, true)}</div></figure>
+      </div>
+      <div class="legend small ppy-legend"><span><span class="ppy-key"></span>Year done</span><span><span class="ppy-key open"></span>Year in progress (${open.map((r) => r.year).join(", ")})</span></div>
+      <details class="small ppy-table"><summary>Show as table</summary>
+        <table><thead><tr><th>Year</th><th class="num">Papers</th><th class="num">Cumulative</th><th>Status</th></tr></thead><tbody>
+        ${rows.map((r) => `<tr><td>${r.year}</td><td class="num">${r.n}</td><td class="num">${r.total}</td><td>${r.open ? `In progress: ${esc(r.open)}` : "Done"}</td></tr>`).join("")}
+        </tbody></table></details>`;
   }
 
   function viewPapers() {
