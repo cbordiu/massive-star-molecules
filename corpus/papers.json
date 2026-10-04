@@ -1,5 +1,443 @@
 [
  {
+  "bibcode": "2011A&A...525A..56R",
+  "title": "Observational evidence for the shrinking of bright maser spots",
+  "year": 2011,
+  "first_author": "Richards, A. M. S.",
+  "second_author": "Elitzur, M.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "525",
+  "page": "A56",
+  "doi": "10.1051/0004-6361/201015397",
+  "arxiv": "1010.4419",
+  "citations": 36,
+  "stars": [
+   "s-per"
+  ],
+  "target_ids": {
+   "S Per": "s-per"
+  },
+  "search_year": 2011,
+  "control": false
+ },
+ {
+  "bibcode": "2011A&A...529A.163O",
+  "title": "Imaging the dynamical atmosphere of the red supergiant Betelgeuse in the CO first overtone lines with VLTI/AMBER",
+  "year": 2011,
+  "first_author": "Ohnaka, K.",
+  "second_author": "Weigelt, G.",
+  "n_authors": 10,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "529",
+  "page": "A163",
+  "doi": "10.1051/0004-6361/201016279",
+  "arxiv": "1104.0958",
+  "citations": 114,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "Betelgeuse": "alf-ori"
+  },
+  "search_year": 2011,
+  "control": false
+ },
+ {
+  "bibcode": "2016A&A...589A..74D",
+  "title": "<SUP>28</SUP>SiO v = 0 J = 1-0 emission from evolved stars",
+  "year": 2016,
+  "first_author": "de Vicente, P.",
+  "second_author": "Bujarrabal, V.",
+  "n_authors": 21,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "589",
+  "page": "A74",
+  "doi": "10.1051/0004-6361/201527174",
+  "arxiv": "1603.01163",
+  "citations": 27,
+  "stars": [
+   "vy-cma",
+   "nml-cyg",
+   "s-per",
+   "vx-sgr",
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg",
+   "S Per": "s-per",
+   "VX Sgr": "vx-sgr",
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 2016,
+  "control": false
+ },
+ {
+  "bibcode": "2016A&A...592A..51Q",
+  "title": "A λ 3 mm and 1 mm line survey toward the yellow hypergiant IRC +10420. N-rich chemistry and IR flux variations",
+  "year": 2016,
+  "first_author": "Quintana-Lacaci, G.",
+  "second_author": "Agúndez, M.",
+  "n_authors": 7,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "592",
+  "page": "A51",
+  "doi": "10.1051/0004-6361/201527688",
+  "arxiv": "1605.09183",
+  "citations": 24,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC+10420": "irc-+10420"
+  },
+  "search_year": 2016,
+  "control": false
+ },
+ {
+  "bibcode": "2016A&A...592A..76D",
+  "title": "ALMA-resolved salt emission traces the chemical footprint and inner wind morphology of VY Canis Majoris",
+  "year": 2016,
+  "first_author": "Decin, L.",
+  "second_author": "Richards, A. M. S.",
+  "n_authors": 9,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "592",
+  "page": "A76",
+  "doi": "10.1051/0004-6361/201527934",
+  "arxiv": "1605.03077",
+  "citations": 34,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2016,
+  "control": false
+ },
+ {
+  "bibcode": "2016A&A...593A.112K",
+  "title": "Inhomogeneous molecular ring around the B[e] supergiant LHA 120-S 73",
+  "year": 2016,
+  "first_author": "Kraus, M.",
+  "second_author": "Cidale, L. S.",
+  "n_authors": 11,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "593",
+  "page": "A112",
+  "doi": "10.1051/0004-6361/201628493",
+  "arxiv": "1607.00152",
+  "citations": 41,
+  "stars": [
+   "hd-268835"
+  ],
+  "target_ids": {
+   "LHA 120-S 73": "hd-268835"
+  },
+  "search_year": 2016,
+  "control": false
+ },
+ {
+  "bibcode": "2016ApJ...825...16N",
+  "title": "Wide Field CO Mapping in the Region of IRAS 19312+1950",
+  "year": 2016,
+  "first_author": "Nakashima, Jun-ichi",
+  "second_author": "Ladeyschikov, Dmitry A.",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "825",
+  "page": "16",
+  "doi": "10.3847/0004-637X/825/1/16",
+  "arxiv": "1604.07170",
+  "citations": 9,
+  "stars": [
+   "iras-19312+1950"
+  ],
+  "target_ids": {
+   "IRAS 19312+1950": "iras-19312+1950"
+  },
+  "search_year": 2016,
+  "control": false
+ },
+ {
+  "bibcode": "2016ApJ...826...27D",
+  "title": "Star-formation Activity in the Neighborhood of W-R 1503-160L Star in the Mid-infrared Bubble N46",
+  "year": 2016,
+  "first_author": "Dewangan, L. K.",
+  "second_author": "Baug, T.",
+  "n_authors": 7,
+  "journal": "The Astrophysical Journal",
+  "volume": "826",
+  "page": "27",
+  "doi": "10.3847/0004-637X/826/1/27",
+  "arxiv": "1605.02211",
+  "citations": 11,
+  "stars": [
+   "w-r-1503-160l"
+  ],
+  "target_ids": {
+   "W-R 1503-160L": "w-r-1503-160l"
+  },
+  "search_year": 2016,
+  "control": false
+ },
+ {
+  "bibcode": "2016ApJ...833...48L",
+  "title": "Spatial Distribution and Kinematics of the Molecular Material Associated with eta Carinae",
+  "year": 2016,
+  "first_author": "Loinard, Laurent",
+  "second_author": "Kamiński, Tomasz",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "833",
+  "page": "48",
+  "doi": "10.3847/1538-4357/833/1/48",
+  "arxiv": "1606.04575",
+  "citations": 10,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "η Carinae": "eta-car"
+  },
+  "search_year": 2016,
+  "control": false
+ },
+ {
+  "bibcode": "2016MNRAS.462.2995M",
+  "title": "The mass-loss rates of red supergiants at low metallicity: detection of rotational CO emission from two red supergiants in the Large Magellanic Cloud",
+  "year": 2016,
+  "first_author": "Matsuura, Mikako",
+  "second_author": "Sargent, B.",
+  "n_authors": 12,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "462",
+  "page": "2995",
+  "doi": "10.1093/mnras/stw1853",
+  "arxiv": "1608.01729",
+  "citations": 16,
+  "stars": [
+   "iras-05280-6910",
+   "woh-g-64"
+  ],
+  "target_ids": {
+   "IRAS 05280−6910": "iras-05280-6910",
+   "WOH G64": "woh-g-64"
+  },
+  "search_year": 2016,
+  "control": false
+ },
+ {
+  "bibcode": "2017A&A...597A...9W",
+  "title": "VLTI/AMBER spectro-interferometry of the late-type supergiants V766 Cen (=HR 5171 A), σ Oph, BM Sco, and HD 206859",
+  "year": 2017,
+  "first_author": "Wittkowski, M.",
+  "second_author": "Arroyo-Torres, B.",
+  "n_authors": 6,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "597",
+  "page": "A9",
+  "doi": "10.1051/0004-6361/201629349",
+  "arxiv": "1610.01927",
+  "citations": 23,
+  "stars": [
+   "hd-119796"
+  ],
+  "target_ids": {
+   "V766 Cen": "hd-119796"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
+  "bibcode": "2017A&A...597A..99W",
+  "title": "ALMA Compact Array observations of the Fried Egg nebula. Evidence for large-scale asymmetric mass-loss from the yellow hypergiant IRAS 17163-3907",
+  "year": 2017,
+  "first_author": "Wallström, S. H. J.",
+  "second_author": "Lagadec, E.",
+  "n_authors": 15,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "597",
+  "page": "A99",
+  "doi": "10.1051/0004-6361/201628416",
+  "arxiv": "1612.02510",
+  "citations": 12,
+  "stars": [
+   "wray-15-1676"
+  ],
+  "target_ids": {
+   "IRAS 17163-3907": "wray-15-1676"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
+  "bibcode": "2017A&A...603A..77H",
+  "title": "Simultaneous 183 GHz H<SUB>2</SUB>O maser and SiO observations towards evolved stars using APEX SEPIA Band 5",
+  "year": 2017,
+  "first_author": "Humphreys, E. M. L.",
+  "second_author": "Immer, K.",
+  "n_authors": 13,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "603",
+  "page": "A77",
+  "doi": "10.1051/0004-6361/201730718",
+  "arxiv": "1704.02133",
+  "citations": 12,
+  "stars": [
+   "vy-cma",
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
+  "bibcode": "2017A&A...603A..92V",
+  "title": "Magnetically aligned dust and SiO maser polarisation in the envelope of the red supergiant VY Canis Majoris",
+  "year": 2017,
+  "first_author": "Vlemmings, W. H. T.",
+  "second_author": "Khouri, T.",
+  "n_authors": 12,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "603",
+  "page": "A92",
+  "doi": "10.1051/0004-6361/201730735",
+  "arxiv": "1703.02084",
+  "citations": 43,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
+  "bibcode": "2017AJ....154..186K",
+  "title": "Resolving the Circumstellar Environment of the Galactic B[e] Supergiant Star MWC 137 from Large to Small Scales",
+  "year": 2017,
+  "first_author": "Kraus, Michaela",
+  "second_author": "Liimets, Tiina",
+  "n_authors": 13,
+  "journal": "The Astronomical Journal",
+  "volume": "154",
+  "page": "186",
+  "doi": "10.3847/1538-3881/aa8df6",
+  "arxiv": "1709.06439",
+  "citations": 20,
+  "stars": [
+   "mwc-137"
+  ],
+  "target_ids": {
+   "MWC137": "mwc-137"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
+  "bibcode": "2017ApJ...842...79M",
+  "title": "η Carinae's Dusty Homunculus Nebula from Near-infrared to Submillimeter Wavelengths: Mass, Composition, and Evidence for Fading Opacity",
+  "year": 2017,
+  "first_author": "Morris, Patrick W.",
+  "second_author": "Gull, Theodore R.",
+  "n_authors": 8,
+  "journal": "The Astrophysical Journal",
+  "volume": "842",
+  "page": "79",
+  "doi": "10.3847/1538-4357/aa71b3",
+  "arxiv": "1706.05112",
+  "citations": 42,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "η Carinae": "eta-car"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
+  "bibcode": "2017ApJ...851...65D",
+  "title": "Dense Molecular Clumps in the Envelope of the Yellow Hypergiant IRC+10420",
+  "year": 2017,
+  "first_author": "Dinh-V-Trung",
+  "second_author": "Wong, Ka Tat",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "851",
+  "page": "65",
+  "doi": "10.3847/1538-4357/aa932b",
+  "arxiv": "1710.05543",
+  "citations": 3,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC+10420": "irc-+10420"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
+  "bibcode": "2017MNRAS.468.2416M",
+  "title": "Search for polycyclic aromatic hydrocarbons in the outflows from dust-producing Wolf-Rayet stars",
+  "year": 2017,
+  "first_author": "Marchenko, Sergey V.",
+  "second_author": "Moffat, A. F. J.",
+  "n_authors": 2,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "468",
+  "page": "2416",
+  "doi": "10.1093/mnras/stx563",
+  "arxiv": "1703.01236",
+  "citations": 19,
+  "stars": [
+   "wr-48a",
+   "wr-98a",
+   "mr-80",
+   "wr-112",
+   "rafgl-2179"
+  ],
+  "target_ids": {
+   "WR48a": "wr-48a",
+   "WR98a": "wr-98a",
+   "WR104": "mr-80",
+   "WR112": "wr-112",
+   "WR118": "rafgl-2179"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
+  "bibcode": "2017Natur.548..310O",
+  "title": "Vigorous atmospheric motion in the red supergiant star Antares",
+  "year": 2017,
+  "first_author": "Ohnaka, K.",
+  "second_author": "Weigelt, G.",
+  "n_authors": 3,
+  "journal": "Nature",
+  "volume": "548",
+  "page": "310",
+  "doi": "10.1038/nature23445",
+  "arxiv": "1708.06372",
+  "citations": 54,
+  "stars": [
+   "alf-sco"
+  ],
+  "target_ids": {
+   "Antares": "alf-sco"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
   "bibcode": "2018A&A...609A..67K",
   "title": "The close circumstellar environment of Betelgeuse. V. Rotation velocity and molecular envelope properties from ALMA",
   "year": 2018,
