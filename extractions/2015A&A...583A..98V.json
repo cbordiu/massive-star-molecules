@@ -1,0 +1,82 @@
+{
+ "bibcode": "2015A&A...583A..98V",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "843077eed6c0c7a18d595dbd2d4bc6ce575253ff9c2a97d631a67c8c27d2c40c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 46719,
+    "sha256": "42d8a13772460252d9116839f50f4c24b5dd24f7e4e93c24c17609f2a26900f0"
+   }
+  },
+  "source_sha256": "42d8a13772460252d9116839f50f4c24b5dd24f7e4e93c24c17609f2a26900f0",
+  "started": "2026-10-04T13:11:16+00:00",
+  "finished": "2026-10-04T13:11:27+00:00",
+  "conversation_id": "6ab6f3f1-c0f2-4852-93ab-b11cc8b251cf",
+  "usage": {
+   "input_tokens": 28618,
+   "output_tokens": 905,
+   "thinking_tokens": 378,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 23829,
+   "total_tokens": 29523,
+   "cost_usd": 0.2096974
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-04T13:11:27+00:00",
+    "seconds": 11.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6ab6f3f1-c0f2-4852-93ab-b11cc8b251cf",
+    "usage": {
+     "input_tokens": 28618,
+     "output_tokens": 905,
+     "thinking_tokens": 378,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 23829,
+     "total_tokens": 29523,
+     "cost_usd": 0.2096974
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2015A&A...583A..98V\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-NOMOL\",\"reason\":\"The paper analyses only broadband photometry of HR 5171A; its L-band excess is suggested to be PAH blue luminescence, but no molecular line or band is measured, and the source may be the background nebula Gum48d.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We re-examined photometry (VBLUW, UBV, uvby) of the yellow hypergiant HR 5171A made a few decades ago.\"}},\"targets\":[],\"paper_notes\":\"The paper re-analyses archival broadband photometry (Walraven VBLUW, Johnson UBV, Strömgren uvby) of the yellow hypergiant HR 5171A. It suggests that an excess in the L band in the 1970s might come from blue luminescence by neutral PAHs, located either in Gum48d or in the star's envelope. It has no molecular spectroscopy and makes no identified molecular detection or limit, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2015A&A...583A..98V",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-NOMOL",
+   "reason": "The paper analyses only broadband photometry of HR 5171A; its L-band excess is suggested to be PAH blue luminescence, but no molecular line or band is measured, and the source may be the background nebula Gum48d.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We re-examined photometry (VBLUW, UBV, uvby) of the yellow hypergiant HR 5171A made a few decades ago."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper re-analyses archival broadband photometry (Walraven VBLUW, Johnson UBV, Strömgren uvby) of the yellow hypergiant HR 5171A. It suggests that an excess in the L band in the 1970s might come from blue luminescence by neutral PAHs, located either in Gum48d or in the star's envelope. It has no molecular spectroscopy and makes no identified molecular detection or limit, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2015,
+ "audit_summary": {}
+}

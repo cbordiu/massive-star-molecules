@@ -1,0 +1,1248 @@
+{
+ "bibcode": "2015ApJ...800L..20K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6dadc3b1b33fd1e131de43ae6b988fb26e05eb20a27249b98e28413206933b77",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 26044,
+    "sha256": "1446d1146419c13e2a6b8b1b72fabbb4696ca151026e7482bc80d461c814748c"
+   }
+  },
+  "source_sha256": "1446d1146419c13e2a6b8b1b72fabbb4696ca151026e7482bc80d461c814748c",
+  "started": "2026-10-04T13:11:59+00:00",
+  "finished": "2026-10-04T13:13:12+00:00",
+  "conversation_id": "8290d89c-2f13-492a-b9df-2989a7d59b0b",
+  "usage": {
+   "input_tokens": 19901,
+   "output_tokens": 6534,
+   "thinking_tokens": 2522,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 15112,
+   "total_tokens": 26435,
+   "cost_usd": 0.2525414
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-04T13:12:57+00:00",
+    "seconds": 57.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "8290d89c-2f13-492a-b9df-2989a7d59b0b",
+    "usage": {
+     "input_tokens": 19901,
+     "output_tokens": 6534,
+     "thinking_tokens": 2522,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 15112,
+     "total_tokens": 26435,
+     "cost_usd": 0.2525414
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "e8705da501f82e82a3788289d42822f574ecf615b23299cc8d4d35faf54679e0",
+   "notes": "I added the B[e] supergiant (B[e]SG) classification as a spectral type for all four targets; no molecular records or quantities were missing.",
+   "added": [
+    "parameter CPD-52 9243 spectral_type=B[e]SG",
+    "parameter CPD-57 2874 spectral_type=B[e]SG",
+    "parameter HD 327083 spectral_type=B[e]SG",
+    "parameter HD 62623 spectral_type=B[e]SG"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-04T13:13:12+00:00",
+     "seconds": 15.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "ecd6c9ad-b8ee-4eec-83be-238095cba7d6",
+     "usage": {
+      "input_tokens": 34728,
+      "output_tokens": 875,
+      "thinking_tokens": 210,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 31419,
+      "total_tokens": 35603,
+      "cost_usd": 0.2695214
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2015ApJ...800L..20K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLT/CRIRES L-band spectra showing SiO first-overtone band emission from the circumstellar disks of four Galactic B[e] supergiants.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We clearly detect emission from the first three band heads of the SiO first-overtone bands in CPD-529243 (Fig. 1), and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
+   }
+  },
+  "targets": [
+   "CPD-52 9243",
+   "CPD-57 2874",
+   "HD 327083",
+   "HD 62623"
+  ],
+  "paper_notes": "High-resolution VLT/CRIRES L-band (3.988–4.176 µm) spectra of four Galactic B[e] supergiants show SiO first-overtone band-head emission from their Keplerian disks. Disk models give the SiO rotation velocities, and for CPD-52 9243 also the temperature and column density. The CO results are only cited from other work, so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "CPD-52 9243",
+     "CPD-57 2874",
+     "HD 327083",
+     "HD 62623"
+    ],
+    "facility": "ESO VLT UT1 CRIRES L-band",
+    "spectral_coverage": "3.988-4.176µm",
+    "sensitivity": "",
+    "beam": "0.4\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Data were obtained at four different standard settings with reference wavelengths of 4048.6, 4060.1, 4135.5, and 4147.0 nm, so that the total spectra cover a continuous wavelength range from 3.988-4.176µm."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "CPD-52 9243",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (Δv=2) band heads 1-3"
+    ],
+    "region": "Keplerian circumstellar disk/ring, outside the CO band-forming region (r ~12.2-13.1 AU)",
+    "facility": "VLT CRIRES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "±200",
+      "limit": "none",
+      "unit": "K",
+      "method": "synthetic band-head disk model fit",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "we find TSiO = 2000±200K and NSiO = (5 ± 2) × 1021 cm -2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5e21",
+      "error": "±2e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "synthetic band-head disk model fit",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "we find TSiO = 2000±200K and NSiO = (5 ± 2) × 1021 cm -2"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "35.5",
+      "error": "±1",
+      "limit": "none",
+      "unit": "km s-1 (SiO rotation velocity, inclination-corrected)",
+      "method": "band-head model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| CPD-52 9243 |       46 |                  36 | 1            |                  35.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We clearly detect emission from the first three band heads of the SiO first-overtone bands in CPD-529243 (Fig. 1)"
+    }
+   },
+   {
+    "target": "CPD-57 2874",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (Δv=2) first band head"
+    ],
+    "region": "Keplerian circumstellar disk/ring (r ~1.1-1.5 AU)",
+    "facility": "VLT CRIRES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "110",
+      "error": "±1",
+      "limit": "none",
+      "unit": "km s-1 (SiO rotation velocity, inclination-corrected)",
+      "method": "band-head model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| CPD-57 2874 |       60 |                 130 | 2, 3         |                   110 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
+    }
+   },
+   {
+    "target": "HD 327083",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (Δv=2) first band head"
+    ],
+    "region": "Keplerian circumstellar disk/ring (r ~3.6 or 8.7 AU)",
+    "facility": "VLT CRIRES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "78",
+      "error": "±1",
+      "limit": "none",
+      "unit": "km s-1 (SiO rotation velocity, inclination-corrected)",
+      "method": "band-head model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| HD 327083   |       50 |                  86 | 4            |                    78 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
+    }
+   },
+   {
+    "target": "HD 62623",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (Δv=2) first band head"
+    ],
+    "region": "Keplerian circumstellar disk/ring (r ~11.9-15.0 AU)",
+    "facility": "VLT CRIRES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "48",
+      "error": "±1",
+      "limit": "none",
+      "unit": "km s-1 (SiO rotation velocity, inclination-corrected)",
+      "method": "band-head model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| HD 62623    |       38 |                  53 | 3, 5         |                    48 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 62623",
+    "param": "teff",
+    "value": "8500-9500",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 9000,
+    "origin": "adopted",
+    "cited": "Plets et al. (1995)",
+    "note": ""
+   },
+   {
+    "target": "HD 62623",
+    "param": "current_mass",
+    "value": "31-39",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "Plets et al. (1995)",
+    "note": ""
+   },
+   {
+    "target": "HD 62623",
+    "param": "luminosity",
+    "value": "4.8-5.2",
+    "unit": "log L/L_sun",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Plets et al. (1995)",
+    "note": ""
+   },
+   {
+    "target": "HD 62623",
+    "param": "distance",
+    "value": "1.7±0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "van Leeuwen (2007)",
+    "note": ""
+   },
+   {
+    "target": "CPD-57 2874",
+    "param": "teff",
+    "value": "9000-10000",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 9500,
+    "origin": "adopted",
+    "cited": "Domiciano de Souza et al. (2011)",
+    "note": "Table 1 is printed misaligned; values were assigned by row order"
+   },
+   {
+    "target": "CPD-57 2874",
+    "param": "current_mass",
+    "value": "15-20",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 17.5,
+    "origin": "adopted",
+    "cited": "Domiciano de Souza et al. (2011)",
+    "note": ""
+   },
+   {
+    "target": "CPD-57 2874",
+    "param": "luminosity",
+    "value": "6.00",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Domiciano de Souza et al. (2011)",
+    "note": ""
+   },
+   {
+    "target": "CPD-57 2874",
+    "param": "distance",
+    "value": "1.7±0.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Domiciano de Souza et al. (2011)",
+    "note": ""
+   },
+   {
+    "target": "CPD-52 9243",
+    "param": "teff",
+    "value": "15 800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15800,
+    "origin": "adopted",
+    "cited": "Cidale et al. (2012)",
+    "note": ""
+   },
+   {
+    "target": "CPD-52 9243",
+    "param": "current_mass",
+    "value": "17.4-18.6",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "Cidale et al. (2012)",
+    "note": ""
+   },
+   {
+    "target": "CPD-52 9243",
+    "param": "luminosity",
+    "value": "4.97",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.97,
+    "origin": "adopted",
+    "cited": "Cidale et al. (2012)",
+    "note": ""
+   },
+   {
+    "target": "CPD-52 9243",
+    "param": "distance",
+    "value": "3.44±0.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.44,
+    "origin": "adopted",
+    "cited": "Cidale et al. (2012); Swings (1981)",
+    "note": ""
+   },
+   {
+    "target": "HD 327083",
+    "param": "teff",
+    "value": "11 500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 11500,
+    "origin": "adopted",
+    "cited": "Machado & de Arajo (2003)",
+    "note": "Parameter set 1"
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "60",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Machado & de Arajo (2003)",
+    "note": "Parameter set 1"
+   },
+   {
+    "target": "HD 327083",
+    "param": "luminosity",
+    "value": "6.00",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Machado & de Arajo (2003)",
+    "note": "Parameter set 1"
+   },
+   {
+    "target": "HD 327083",
+    "param": "distance",
+    "value": "4.80",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.8,
+    "origin": "adopted",
+    "cited": "Machado & de Arajo (2003)",
+    "note": "Parameter set 1"
+   },
+   {
+    "target": "HD 327083",
+    "param": "teff",
+    "value": "20 000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2003)",
+    "note": "Parameter set 2"
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2003)",
+    "note": "Parameter set 2"
+   },
+   {
+    "target": "HD 327083",
+    "param": "luminosity",
+    "value": "5.00",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2003)",
+    "note": "Parameter set 2"
+   },
+   {
+    "target": "HD 327083",
+    "param": "distance",
+    "value": "1.50±0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2003)",
+    "note": "Parameter set 2"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2015ApJ...800L..20K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLT/CRIRES L-band spectra showing SiO first-overtone band emission from the circumstellar disks of four Galactic B[e] supergiants.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We clearly detect emission from the first three band heads of the SiO first-overtone bands in CPD-529243 (Fig. 1), and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2).\"}},\"targets\":[\"CPD-52 9243\",\"CPD-57 2874\",\"HD 327083\",\"HD 62623\"],\"paper_notes\":\"High-resolution VLT/CRIRES L-band (3.988–4.176 µm) spectra of four Galactic B[e] supergiants show SiO first-overtone band-head emission from their Keplerian disks. Disk models give the SiO rotation velocities, and for CPD-52 9243 also the temperature and column density. The CO results are only cited from other work, so they were not extracted.\",\"observations\":[{\"targets\":[\"CPD-52 9243\",\"CPD-57 2874\",\"HD 327083\",\"HD 62623\"],\"facility\":\"ESO VLT UT1 CRIRES L-band\",\"spectral_coverage\":\"3.988-4.176µm\",\"sensitivity\":\"\",\"beam\":\"0.4\\\" slit\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Data were obtained at four different standard settings with reference wavelengths of 4048.6, 4060.1, 4135.5, and 4147.0 nm, so that the total spectra cover a continuous wavelength range from 3.988-4.176µm.\"}}],\"records\":[{\"target\":\"CPD-52 9243\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone (Δv=2) band heads 1-3\"],\"region\":\"Keplerian circumstellar disk/ring, outside the CO band-forming region (r ~12.2-13.1 AU)\",\"facility\":\"VLT CRIRES\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2000\",\"error\":\"±200\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"synthetic band-head disk model fit\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"we find TSiO = 2000±200K and NSiO = (5 ± 2) × 1021 cm -2\"}},{\"kind\":\"column_density\",\"value\":\"5e21\",\"error\":\"±2e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"synthetic band-head disk model fit\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"we find TSiO = 2000±200K and NSiO = (5 ± 2) × 1021 cm -2\"}},{\"kind\":\"other\",\"value\":\"35.5\",\"error\":\"±1\",\"limit\":\"none\",\"unit\":\"km s-1 (SiO rotation velocity, inclination-corrected)\",\"method\":\"band-head model fit\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| CPD-52 9243 |       46 |                  36 | 1            |                  35.5 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We clearly detect emission from the first three band heads of the SiO first-overtone bands in CPD-529243 (Fig. 1)\"}},{\"target\":\"CPD-57 2874\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone (Δv=2) first band head\"],\"region\":\"Keplerian circumstellar disk/ring (r ~1.1-1.5 AU)\",\"facility\":\"VLT CRIRES\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"110\",\"error\":\"±1\",\"limit\":\"none\",\"unit\":\"km s-1 (SiO rotation velocity, inclination-corrected)\",\"method\":\"band-head model fit\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| CPD-57 2874 |       60 |                 130 | 2, 3         |                   110 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2).\"}},{\"target\":\"HD 327083\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone (Δv=2) first band head\"],\"region\":\"Keplerian circumstellar disk/ring (r ~3.6 or 8.7 AU)\",\"facility\":\"VLT CRIRES\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"78\",\"error\":\"±1\",\"limit\":\"none\",\"unit\":\"km s-1 (SiO rotation velocity, inclination-corrected)\",\"method\":\"band-head model fit\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| HD 327083   |       50 |                  86 | 4            |                    78 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2).\"}},{\"target\":\"HD 62623\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone (Δv=2) first band head\"],\"region\":\"Keplerian circumstellar disk/ring (r ~11.9-15.0 AU)\",\"facility\":\"VLT CRIRES\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"48\",\"error\":\"±1\",\"limit\":\"none\",\"unit\":\"km s-1 (SiO rotation velocity, inclination-corrected)\",\"method\":\"band-head model fit\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| HD 62623    |       38 |                  53 | 3, 5         |                    48 |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2).\"}}],\"stellar_parameters\":[{\"target\":\"HD 62623\",\"param\":\"teff\",\"value\":\"8500-9500\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":9000,\"origin\":\"adopted\",\"cited\":\"Plets et al. (1995)\",\"note\":\"\"},{\"target\":\"HD 62623\",\"param\":\"current_mass\",\"value\":\"31-39\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":35,\"origin\":\"adopted\",\"cited\":\"Plets et al. (1995)\",\"note\":\"\"},{\"target\":\"HD 62623\",\"param\":\"luminosity\",\"value\":\"4.8-5.2\",\"unit\":\"log L/L_sun\",\"limit\":\"range\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Plets et al. (1995)\",\"note\":\"\"},{\"target\":\"HD 62623\",\"param\":\"distance\",\"value\":\"1.7±0.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"van Leeuwen (2007)\",\"note\":\"\"},{\"target\":\"CPD-57 2874\",\"param\":\"teff\",\"value\":\"9000-10000\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":9500,\"origin\":\"adopted\",\"cited\":\"Domiciano de Souza et al. (2011)\",\"note\":\"Table 1 is printed misaligned; values were assigned by row order\"},{\"target\":\"CPD-57 2874\",\"param\":\"current_mass\",\"value\":\"15-20\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":17.5,\"origin\":\"adopted\",\"cited\":\"Domiciano de Souza et al. (2011)\",\"note\":\"\"},{\"target\":\"CPD-57 2874\",\"param\":\"luminosity\",\"value\":\"6.00\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":6,\"origin\":\"adopted\",\"cited\":\"Domiciano de Souza et al. (2011)\",\"note\":\"\"},{\"target\":\"CPD-57 2874\",\"param\":\"distance\",\"value\":\"1.7±0.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Domiciano de Souza et al. (2011)\",\"note\":\"\"},{\"target\":\"CPD-52 9243\",\"param\":\"teff\",\"value\":\"15 800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":15800,\"origin\":\"adopted\",\"cited\":\"Cidale et al. (2012)\",\"note\":\"\"},{\"target\":\"CPD-52 9243\",\"param\":\"current_mass\",\"value\":\"17.4-18.6\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":18,\"origin\":\"adopted\",\"cited\":\"Cidale et al. (2012)\",\"note\":\"\"},{\"target\":\"CPD-52 9243\",\"param\":\"luminosity\",\"value\":\"4.97\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.97,\"origin\":\"adopted\",\"cited\":\"Cidale et al. (2012)\",\"note\":\"\"},{\"target\":\"CPD-52 9243\",\"param\":\"distance\",\"value\":\"3.44±0.8\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.44,\"origin\":\"adopted\",\"cited\":\"Cidale et al. (2012); Swings (1981)\",\"note\":\"\"},{\"target\":\"HD 327083\",\"param\":\"teff\",\"value\":\"11 500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":11500,\"origin\":\"adopted\",\"cited\":\"Machado & de Arajo (2003)\",\"note\":\"Parameter set 1\"},{\"target\":\"HD 327083\",\"param\":\"current_mass\",\"value\":\"60\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":60,\"origin\":\"adopted\",\"cited\":\"Machado & de Arajo (2003)\",\"note\":\"Parameter set 1\"},{\"target\":\"HD 327083\",\"param\":\"luminosity\",\"value\":\"6.00\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":6,\"origin\":\"adopted\",\"cited\":\"Machado & de Arajo (2003)\",\"note\":\"Parameter set 1\"},{\"target\":\"HD 327083\",\"param\":\"distance\",\"value\":\"4.80\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":4.8,\"origin\":\"adopted\",\"cited\":\"Machado & de Arajo (2003)\",\"note\":\"Parameter set 1\"},{\"target\":\"HD 327083\",\"param\":\"teff\",\"value\":\"20 000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":20000,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2003)\",\"note\":\"Parameter set 2\"},{\"target\":\"HD 327083\",\"param\":\"current_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2003)\",\"note\":\"Parameter set 2\"},{\"target\":\"HD 327083\",\"param\":\"luminosity\",\"value\":\"5.00\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2003)\",\"note\":\"Parameter set 2\"},{\"target\":\"HD 327083\",\"param\":\"distance\",\"value\":\"1.50±0.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2003)\",\"note\":\"Parameter set 2\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2015ApJ...800L..20K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLT/CRIRES L-band spectra showing SiO first-overtone band emission from the circumstellar disks of four Galactic B[e] supergiants.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We clearly detect emission from the first three band heads of the SiO first-overtone bands in CPD-529243 (Fig. 1), and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "CPD-52 9243",
+   "CPD-57 2874",
+   "HD 327083",
+   "HD 62623"
+  ],
+  "paper_notes": "High-resolution VLT/CRIRES L-band (3.988–4.176 µm) spectra of four Galactic B[e] supergiants show SiO first-overtone band-head emission from their Keplerian disks. Disk models give the SiO rotation velocities, and for CPD-52 9243 also the temperature and column density. The CO results are only cited from other work, so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "CPD-52 9243",
+     "CPD-57 2874",
+     "HD 327083",
+     "HD 62623"
+    ],
+    "facility": "ESO VLT UT1 CRIRES L-band",
+    "spectral_coverage": "3.988-4.176µm",
+    "sensitivity": "",
+    "beam": "0.4\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Data were obtained at four different standard settings with reference wavelengths of 4048.6, 4060.1, 4135.5, and 4147.0 nm, so that the total spectra cover a continuous wavelength range from 3.988-4.176µm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "CPD-52 9243",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (Δv=2) band heads 1-3"
+    ],
+    "region": "Keplerian circumstellar disk/ring, outside the CO band-forming region (r ~12.2-13.1 AU)",
+    "facility": "VLT CRIRES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "±200",
+      "limit": "none",
+      "unit": "K",
+      "method": "synthetic band-head disk model fit",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "we find TSiO = 2000±200K and NSiO = (5 ± 2) × 1021 cm -2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5e21",
+      "error": "±2e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "synthetic band-head disk model fit",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "we find TSiO = 2000±200K and NSiO = (5 ± 2) × 1021 cm -2"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "35.5",
+      "error": "±1",
+      "limit": "none",
+      "unit": "km s-1 (SiO rotation velocity, inclination-corrected)",
+      "method": "band-head model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| CPD-52 9243 |       46 |                  36 | 1            |                  35.5 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We clearly detect emission from the first three band heads of the SiO first-overtone bands in CPD-529243 (Fig. 1)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2000",
+       "tokens": [
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e21",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "35.5",
+       "tokens": [
+        "35.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "CPD-57 2874",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (Δv=2) first band head"
+    ],
+    "region": "Keplerian circumstellar disk/ring (r ~1.1-1.5 AU)",
+    "facility": "VLT CRIRES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "110",
+      "error": "±1",
+      "limit": "none",
+      "unit": "km s-1 (SiO rotation velocity, inclination-corrected)",
+      "method": "band-head model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| CPD-57 2874 |       60 |                 130 | 2, 3         |                   110 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "110",
+       "tokens": [
+        "110"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 327083",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (Δv=2) first band head"
+    ],
+    "region": "Keplerian circumstellar disk/ring (r ~3.6 or 8.7 AU)",
+    "facility": "VLT CRIRES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "78",
+      "error": "±1",
+      "limit": "none",
+      "unit": "km s-1 (SiO rotation velocity, inclination-corrected)",
+      "method": "band-head model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| HD 327083   |       50 |                  86 | 4            |                    78 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "78",
+       "tokens": [
+        "78"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 62623",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (Δv=2) first band head"
+    ],
+    "region": "Keplerian circumstellar disk/ring (r ~11.9-15.0 AU)",
+    "facility": "VLT CRIRES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "48",
+      "error": "±1",
+      "limit": "none",
+      "unit": "km s-1 (SiO rotation velocity, inclination-corrected)",
+      "method": "band-head model fit",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| HD 62623    |       38 |                  53 | 3, 5         |                    48 |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "48",
+       "tokens": [
+        "48"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 62623",
+    "param": "teff",
+    "value": "8500-9500",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 9000,
+    "origin": "adopted",
+    "cited": "Plets et al. (1995)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8500",
+      "9500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 62623",
+    "param": "current_mass",
+    "value": "31-39",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "Plets et al. (1995)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "31",
+      "39"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 62623",
+    "param": "luminosity",
+    "value": "4.8-5.2",
+    "unit": "log L/L_sun",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Plets et al. (1995)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.8",
+      "5.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 62623",
+    "param": "distance",
+    "value": "1.7±0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "van Leeuwen (2007)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.7",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-57 2874",
+    "param": "teff",
+    "value": "9000-10000",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 9500,
+    "origin": "adopted",
+    "cited": "Domiciano de Souza et al. (2011)",
+    "note": "Table 1 is printed misaligned; values were assigned by row order",
+    "audit": {
+     "tokens": [
+      "9000",
+      "10000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-57 2874",
+    "param": "current_mass",
+    "value": "15-20",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 17.5,
+    "origin": "adopted",
+    "cited": "Domiciano de Souza et al. (2011)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "15",
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-57 2874",
+    "param": "luminosity",
+    "value": "6.00",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Domiciano de Souza et al. (2011)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.00"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-57 2874",
+    "param": "distance",
+    "value": "1.7±0.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Domiciano de Souza et al. (2011)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.7",
+      "0.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-52 9243",
+    "param": "teff",
+    "value": "15 800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15800,
+    "origin": "adopted",
+    "cited": "Cidale et al. (2012)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "15800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-52 9243",
+    "param": "current_mass",
+    "value": "17.4-18.6",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "Cidale et al. (2012)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "17.4",
+      "18.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-52 9243",
+    "param": "luminosity",
+    "value": "4.97",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.97,
+    "origin": "adopted",
+    "cited": "Cidale et al. (2012)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.97"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-52 9243",
+    "param": "distance",
+    "value": "3.44±0.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.44,
+    "origin": "adopted",
+    "cited": "Cidale et al. (2012); Swings (1981)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.44",
+      "0.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "teff",
+    "value": "11 500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 11500,
+    "origin": "adopted",
+    "cited": "Machado & de Arajo (2003)",
+    "note": "Parameter set 1",
+    "audit": {
+     "tokens": [
+      "11500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "60",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Machado & de Arajo (2003)",
+    "note": "Parameter set 1",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "luminosity",
+    "value": "6.00",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Machado & de Arajo (2003)",
+    "note": "Parameter set 1",
+    "audit": {
+     "tokens": [
+      "6.00"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "distance",
+    "value": "4.80",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.8,
+    "origin": "adopted",
+    "cited": "Machado & de Arajo (2003)",
+    "note": "Parameter set 1",
+    "audit": {
+     "tokens": [
+      "4.80"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "teff",
+    "value": "20 000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2003)",
+    "note": "Parameter set 2",
+    "audit": {
+     "tokens": [
+      "20000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2003)",
+    "note": "Parameter set 2",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "luminosity",
+    "value": "5.00",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2003)",
+    "note": "Parameter set 2",
+    "audit": {
+     "tokens": [
+      "5.00"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "distance",
+    "value": "1.50±0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2003)",
+    "note": "Parameter set 2",
+    "audit": {
+     "tokens": [
+      "1.50",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-52 9243",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Galactic B[e] supergiant, as classified in the paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD-57 2874",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Galactic B[e] supergiant, as classified in the paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Galactic B[e] supergiant, as classified in the paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 62623",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Galactic B[e] supergiant, as classified in the paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2015,
+ "audit_summary": {
+  "exact": 4
+ }
+}
