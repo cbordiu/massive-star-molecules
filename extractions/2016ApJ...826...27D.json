@@ -1,0 +1,517 @@
+{
+ "bibcode": "2016ApJ...826...27D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b8cd4b4981015ef84ed0c89141df011eac2bcdd224ec80b6a7308e39d638125b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 85531,
+    "sha256": "d22e34b477fc4f0115b65b15186610de0843b824a7038453dae8ff414fa4ebcf"
+   }
+  },
+  "source_sha256": "d22e34b477fc4f0115b65b15186610de0843b824a7038453dae8ff414fa4ebcf",
+  "started": "2026-10-03T10:23:18+00:00",
+  "finished": "2026-10-03T10:23:56+00:00",
+  "conversation_id": "4d00f289-6be3-44a1-885b-ef4c6ec3173c",
+  "usage": {
+   "input_tokens": 45142,
+   "output_tokens": 2909,
+   "thinking_tokens": 853,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 40353,
+   "total_tokens": 48051,
+   "cost_usd": 0.3819694
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-03T10:23:42+00:00",
+    "seconds": 24.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "4d00f289-6be3-44a1-885b-ef4c6ec3173c",
+    "usage": {
+     "input_tokens": 45142,
+     "output_tokens": 2909,
+     "thinking_tokens": 853,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 40353,
+     "total_tokens": 48051,
+     "cost_usd": 0.3819694
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "844a16eb6e79f86c5d2bc57762cc76e5d9e0785b719ed32f0db286df4a7b245d",
+   "notes": "Added the paper's own strong-lined WN7 distance (3.1±0.7 kpc) and the adopted systemic velocity of bubble N46's molecular gas (~92.6 km/s); no molecular records or quantities were missing.",
+   "added": [
+    "parameter W-R 1503-160L systemic_velocity=92.6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-03T10:23:56+00:00",
+     "seconds": 13.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "c00c6bbe-ab2b-4bfc-8428-a1afd1e0453b",
+     "usage": {
+      "input_tokens": 82551,
+      "output_tokens": 1186,
+      "thinking_tokens": 443,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 79242,
+      "total_tokens": 83737,
+      "cost_usd": 0.6583254000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2016ApJ...826...27D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses archival GRS 13CO J=1-0 data and finds a molecular shell expanding around the WN7 star W-R 1503-160L, which it attributes to the star's wind (a wind-driven bubble).",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We have used 13CO line data to trace an expanding shell surrounding the W-R star containing about five condensations within the molecular cloud associated with the bubble."
+   }
+  },
+  "targets": [
+   "W-R 1503-160L"
+  ],
+  "paper_notes": "The paper reanalyses archival GRS 13CO J=1-0 data of the bubble N46. It finds a molecular shell expanding at about 3 km/s around the WN7 star W-R 1503-160L, which it attributes to the stellar wind, so a 13CO record was extracted. The NH3, HCO+ and 6.7 GHz methanol maser results are only cited from other works and relate to star formation, so they were not extracted; column densities and masses come from Herschel dust maps, not from the molecular data.",
+  "observations": [
+   {
+    "targets": [
+     "W-R 1503-160L"
+    ],
+    "facility": "FCRAO 14 m (GRS archival) 13CO J=1-0",
+    "spectral_coverage": "13CO (J=1-0); velocity coverage -5 to 135 km s-1",
+    "sensitivity": "rms (1σ) ≈ 0.13 K at 0.21 km s-1",
+    "beam": "45\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.5",
+     "quote": "The GRS data have a velocity resolution of 0.21 kms-1 , an angular resolution of 45′′ with 22′′ sampling, a main beam efficiency (ηmb) of ∼0.48, a velocity coverage of -5 to 135 km s-1 , and a typical rms sensitivity (1σ) of ≈ 0.13 K (Jackson et al. 2006)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "W-R 1503-160L",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "expanding wind-blown shell around the W-R star in the N46 molecular cloud, with five condensations (clm1, clm2, clm3, MME, N46clm)",
+    "facility": "FCRAO 14 m (GRS) 13CO J=1-0",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "Our position-velocity analysis indicates the presence of an expanding shell with an expansion velocity of the gas to be ∼3 km s-1 ."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "W-R 1503-160L",
+    "param": "spectral_type",
+    "value": "WN7 (weak-lined)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Also classified WN7 by Shara et al. 2012"
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "distance",
+    "value": "5.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±0.7 kpc; weak-lined WN7 assumption"
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 3.1,
+    "origin": "adopted",
+    "cited": "Shara et al. 2012",
+    "note": "assuming a strong-lined WN7 star"
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "distance",
+    "value": "4.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.8,
+    "origin": "adopted",
+    "cited": "Beaumont & Williams 2010",
+    "note": "kinematic distance of bubble N46, ±1.4 kpc"
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "expansion_velocity",
+    "value": "1600",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 1600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "wind terminal velocity, ±400 km s-1"
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "expansion_velocity",
+    "value": "3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity of the 13CO molecular shell"
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "mass_loss_rate",
+    "value": "5.0e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 5e-05,
+    "origin": "adopted",
+    "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
+    "note": "typical value for WN7"
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "luminosity",
+    "value": "1e6",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
+    "note": "typical WN7 bolometric luminosity"
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "age",
+    "value": "4",
+    "unit": "Myr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lamers & Cassinelli 1999",
+    "note": "typical WN7 age"
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "shell_size",
+    "value": "1.93",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Churchwell et al. 2006",
+    "note": "average radius of bubble N46 (1.38 arcmin)"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2016ApJ...826...27D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses archival GRS 13CO J=1-0 data and finds a molecular shell expanding around the WN7 star W-R 1503-160L, which it attributes to the star's wind (a wind-driven bubble).\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We have used 13CO line data to trace an expanding shell surrounding the W-R star containing about five condensations within the molecular cloud associated with the bubble.\"}},\"targets\":[\"W-R 1503-160L\"],\"paper_notes\":\"The paper reanalyses archival GRS 13CO J=1-0 data of the bubble N46. It finds a molecular shell expanding at about 3 km/s around the WN7 star W-R 1503-160L, which it attributes to the stellar wind, so a 13CO record was extracted. The NH3, HCO+ and 6.7 GHz methanol maser results are only cited from other works and relate to star formation, so they were not extracted; column densities and masses come from Herschel dust maps, not from the molecular data.\",\"observations\":[{\"targets\":[\"W-R 1503-160L\"],\"facility\":\"FCRAO 14 m (GRS archival) 13CO J=1-0\",\"spectral_coverage\":\"13CO (J=1-0); velocity coverage -5 to 135 km s-1\",\"sensitivity\":\"rms (1σ) ≈ 0.13 K at 0.21 km s-1\",\"beam\":\"45\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.5\",\"quote\":\"The GRS data have a velocity resolution of 0.21 kms-1 , an angular resolution of 45′′ with 22′′ sampling, a main beam efficiency (ηmb) of ∼0.48, a velocity coverage of -5 to 135 km s-1 , and a typical rms sensitivity (1σ) of ≈ 0.13 K (Jackson et al. 2006).\"}}],\"records\":[{\"target\":\"W-R 1503-160L\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"expanding wind-blown shell around the W-R star in the N46 molecular cloud, with five condensations (clm1, clm2, clm3, MME, N46clm)\",\"facility\":\"FCRAO 14 m (GRS) 13CO J=1-0\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.3\",\"quote\":\"Our position-velocity analysis indicates the presence of an expanding shell with an expansion velocity of the gas to be ∼3 km s-1 .\"}}],\"stellar_parameters\":[{\"target\":\"W-R 1503-160L\",\"param\":\"spectral_type\",\"value\":\"WN7 (weak-lined)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Also classified WN7 by Shara et al. 2012\"},{\"target\":\"W-R 1503-160L\",\"param\":\"distance\",\"value\":\"5.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±0.7 kpc; weak-lined WN7 assumption\"},{\"target\":\"W-R 1503-160L\",\"param\":\"distance\",\"value\":\"3.1\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":3.1,\"origin\":\"adopted\",\"cited\":\"Shara et al. 2012\",\"note\":\"assuming a strong-lined WN7 star\"},{\"target\":\"W-R 1503-160L\",\"param\":\"distance\",\"value\":\"4.8\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":4.8,\"origin\":\"adopted\",\"cited\":\"Beaumont & Williams 2010\",\"note\":\"kinematic distance of bubble N46, ±1.4 kpc\"},{\"target\":\"W-R 1503-160L\",\"param\":\"expansion_velocity\",\"value\":\"1600\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":1600,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"wind terminal velocity, ±400 km s-1\"},{\"target\":\"W-R 1503-160L\",\"param\":\"expansion_velocity\",\"value\":\"3\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"expansion velocity of the 13CO molecular shell\"},{\"target\":\"W-R 1503-160L\",\"param\":\"mass_loss_rate\",\"value\":\"5.0e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00005,\"origin\":\"adopted\",\"cited\":\"Lamers & Cassinelli 1999; Prinja et al. 1990\",\"note\":\"typical value for WN7\"},{\"target\":\"W-R 1503-160L\",\"param\":\"luminosity\",\"value\":\"1e6\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":6,\"origin\":\"adopted\",\"cited\":\"Lamers & Cassinelli 1999; Prinja et al. 1990\",\"note\":\"typical WN7 bolometric luminosity\"},{\"target\":\"W-R 1503-160L\",\"param\":\"age\",\"value\":\"4\",\"unit\":\"Myr\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Lamers & Cassinelli 1999\",\"note\":\"typical WN7 age\"},{\"target\":\"W-R 1503-160L\",\"param\":\"shell_size\",\"value\":\"1.93\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Churchwell et al. 2006\",\"note\":\"average radius of bubble N46 (1.38 arcmin)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2016ApJ...826...27D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses archival GRS 13CO J=1-0 data and finds a molecular shell expanding around the WN7 star W-R 1503-160L, which it attributes to the star's wind (a wind-driven bubble).",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We have used 13CO line data to trace an expanding shell surrounding the W-R star containing about five condensations within the molecular cloud associated with the bubble."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "W-R 1503-160L"
+  ],
+  "paper_notes": "The paper reanalyses archival GRS 13CO J=1-0 data of the bubble N46. It finds a molecular shell expanding at about 3 km/s around the WN7 star W-R 1503-160L, which it attributes to the stellar wind, so a 13CO record was extracted. The NH3, HCO+ and 6.7 GHz methanol maser results are only cited from other works and relate to star formation, so they were not extracted; column densities and masses come from Herschel dust maps, not from the molecular data.",
+  "observations": [
+   {
+    "targets": [
+     "W-R 1503-160L"
+    ],
+    "facility": "FCRAO 14 m (GRS archival) 13CO J=1-0",
+    "spectral_coverage": "13CO (J=1-0); velocity coverage -5 to 135 km s-1",
+    "sensitivity": "rms (1σ) ≈ 0.13 K at 0.21 km s-1",
+    "beam": "45\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.5",
+     "quote": "The GRS data have a velocity resolution of 0.21 kms-1 , an angular resolution of 45′′ with 22′′ sampling, a main beam efficiency (ηmb) of ∼0.48, a velocity coverage of -5 to 135 km s-1 , and a typical rms sensitivity (1σ) of ≈ 0.13 K (Jackson et al. 2006)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "W-R 1503-160L",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "expanding wind-blown shell around the W-R star in the N46 molecular cloud, with five condensations (clm1, clm2, clm3, MME, N46clm)",
+    "facility": "FCRAO 14 m (GRS) 13CO J=1-0",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "Our position-velocity analysis indicates the presence of an expanding shell with an expansion velocity of the gas to be ∼3 km s-1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "W-R 1503-160L",
+    "param": "spectral_type",
+    "value": "WN7 (weak-lined)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Also classified WN7 by Shara et al. 2012",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "distance",
+    "value": "5.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±0.7 kpc; weak-lined WN7 assumption",
+    "audit": {
+     "tokens": [
+      "5.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 3.1,
+    "origin": "adopted",
+    "cited": "Shara et al. 2012",
+    "note": "assuming a strong-lined WN7 star",
+    "audit": {
+     "tokens": [
+      "3.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "distance",
+    "value": "4.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.8,
+    "origin": "adopted",
+    "cited": "Beaumont & Williams 2010",
+    "note": "kinematic distance of bubble N46, ±1.4 kpc",
+    "audit": {
+     "tokens": [
+      "4.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "expansion_velocity",
+    "value": "1600",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 1600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "wind terminal velocity, ±400 km s-1",
+    "audit": {
+     "tokens": [
+      "1600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "expansion_velocity",
+    "value": "3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity of the 13CO molecular shell",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "mass_loss_rate",
+    "value": "5.0e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 5e-05,
+    "origin": "adopted",
+    "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
+    "note": "typical value for WN7",
+    "audit": {
+     "tokens": [
+      "5.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "luminosity",
+    "value": "1e6",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
+    "note": "typical WN7 bolometric luminosity",
+    "audit": {
+     "tokens": [
+      "106"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "age",
+    "value": "4",
+    "unit": "Myr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lamers & Cassinelli 1999",
+    "note": "typical WN7 age",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "shell_size",
+    "value": "1.93",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Churchwell et al. 2006",
+    "note": "average radius of bubble N46 (1.38 arcmin)",
+    "audit": {
+     "tokens": [
+      "1.93"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W-R 1503-160L",
+    "param": "systemic_velocity",
+    "value": "92.6",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 92.6,
+    "origin": "adopted",
+    "cited": "Beaumont & Williams 2010",
+    "note": "line-of-sight velocity of the molecular gas toward bubble N46",
+    "audit": {
+     "tokens": [
+      "92.6"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2016,
+ "audit_summary": {
+  "exact": 1
+ }
+}

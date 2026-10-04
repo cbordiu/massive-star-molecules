@@ -1,0 +1,820 @@
+{
+ "bibcode": "2016A&A...592A..76D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "3268c3880e84b08fd3c22be11ecc7eff2f93633c7458b0a1339ddfb71afed0a9",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 99476,
+    "sha256": "e3d996a506915f99942abcdb5598b681015f12527862b38be2a311e916e7a531"
+   }
+  },
+  "source_sha256": "e3d996a506915f99942abcdb5598b681015f12527862b38be2a311e916e7a531",
+  "started": "2026-10-03T10:20:18+00:00",
+  "finished": "2026-10-03T10:21:25+00:00",
+  "conversation_id": "0da68319-8bc5-4886-b2b9-90350223b0da",
+  "usage": {
+   "input_tokens": 48959,
+   "output_tokens": 3027,
+   "thinking_tokens": 728,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 44170,
+   "total_tokens": 51986,
+   "cost_usd": 0.4148654
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-03T10:20:43+00:00",
+    "seconds": 25.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "0da68319-8bc5-4886-b2b9-90350223b0da",
+    "usage": {
+     "input_tokens": 48959,
+     "output_tokens": 3027,
+     "thinking_tokens": 728,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 44170,
+     "total_tokens": 51986,
+     "cost_usd": 0.4148654
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "a1571cf9b4873273c75bf2a53cfec655ee11bc3e7db363789e7417e8e03f1545",
+   "notes": "Added records for H2O (masers at 321/325/658 GHz), SiS v=1, TiO2, SO2 and SiO, all seen as blends or lines present in the paper's own ALMA data, plus two mass-loss rates and two expansion velocities from Smith et al. 2009 and the CO terminal velocity.",
+   "added": [
+    "record VY CMa H2O (detected, 0 quantities)",
+    "record VY CMa SiS (detected, 0 quantities)",
+    "record VY CMa TiO2 (detected, 0 quantities)",
+    "record VY CMa SO2 (detected, 0 quantities)",
+    "record VY CMa SiO (detected, 0 quantities)",
+    "parameter VY CMa mass_loss_rate=3e-4",
+    "parameter VY CMa mass_loss_rate=2e-3",
+    "parameter VY CMa expansion_velocity=25",
+    "parameter VY CMa expansion_velocity=35"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-03T10:21:25+00:00",
+     "seconds": 42.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "93975ff4-ff06-43cc-8f78-a24d0fc762e9",
+     "usage": {
+      "input_tokens": 184266,
+      "output_tokens": 4745,
+      "thinking_tokens": 890,
+      "cache_read_tokens": 93853,
+      "cache_write_tokens": 90407,
+      "total_tokens": 189011,
+      "cost_usd": 0.8369506
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2016A&A...592A..76D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper analyses ALMA Science Verification data of the red supergiant VY CMa, in which it detects and spatially resolves circumstellar NaCl emission lines.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "Four NaCl lines in the ground or first vibrational state are covered in the ALMA band 7 data 1 . All of them are detected, albeit only two are unblended (see Table 1)."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper analyses ALMA band 7 (and band 9) Science Verification data of VY CMa, which resolve thermal NaCl emission into the NB, SB and SW clumps. Only NaCl gets a record. The H2O maser, TiO2 and SiS lines appear only as blends, and their analysis is taken from other papers. The paper gives no observationally derived NaCl column densities or abundances; its chemical-network abundances are theoretical.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 7",
+    "spectral_coverage": "NaCl lines at 309.787, 312.110, 322.650 and 325.069 GHz",
+    "sensitivity": "19-195 mJy beam-1 km s-1 (1 km s-1 channels)",
+    "beam": "~0.24\" x 0.13\"",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "| v=1 J=24-23  |      309.787 |         480.09 |     0.017 |                              19 | 0.232×0.131, 28.27◦   | unblended                                                  |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 9",
+    "spectral_coverage": "NaCl v=3 J=51-50 at 657.134 GHz (around the 658 GHz H2O maser)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The NaCl v=3 J=51-50 line at 657.134GHz was also detected, but is severely blended with the much stronger H2O maser line at 658GHz, making a quantitative analysis impossible and hence it is not further discussed."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 J=24-23",
+     "v=0 J=24-23",
+     "v=1 J=25-24",
+     "v=0 J=25-24",
+     "v=3 J=51-50"
+    ],
+    "region": "inner wind within ~250 R*: northern clump NB (~100 mas from star), southern clump SB (~190 mas), and south-western clump SW1/SW2 at ~1.22\" (seen only in v=0 lines)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Four NaCl lines in the ground or first vibrational state are covered in the ALMA band 7 data 1 . All of them are detected, albeit only two are unblended (see Table 1)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Smith et al. 2001; Choi et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "17",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1420±120",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1420,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "5.53 mas"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2±0.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008; Zhang et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1-4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00025,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994; Monnier et al. 1999; Decin et al. 2006",
+    "note": "average recent mass-loss rate"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006",
+    "note": "value used in the chemical-network model"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22 ± 1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Richards et al. 1998",
+    "note": "LSR, from OH 1612 MHz and SiO masers"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35-45",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Muller et al. 2007; Ziurys et al. 2007",
+    "note": "terminal velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3480",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3480,
+    "origin": "adopted",
+    "cited": "",
+    "note": "used for FUV flux calculation"
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "10",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2007; Muller et al. 2007",
+    "note": "circumstellar nebula ~10\" (0.06 pc) across"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2016A&A...592A..76D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper analyses ALMA Science Verification data of the red supergiant VY CMa, in which it detects and spatially resolves circumstellar NaCl emission lines.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Four NaCl lines in the ground or first vibrational state are covered in the ALMA band 7 data 1 . All of them are detected, albeit only two are unblended (see Table 1).\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper analyses ALMA band 7 (and band 9) Science Verification data of VY CMa, which resolve thermal NaCl emission into the NB, SB and SW clumps. Only NaCl gets a record. The H2O maser, TiO2 and SiS lines appear only as blends, and their analysis is taken from other papers. The paper gives no observationally derived NaCl column densities or abundances; its chemical-network abundances are theoretical.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ALMA Band 7\",\"spectral_coverage\":\"NaCl lines at 309.787, 312.110, 322.650 and 325.069 GHz\",\"sensitivity\":\"19-195 mJy beam-1 km s-1 (1 km s-1 channels)\",\"beam\":\"~0.24\\\" x 0.13\\\"\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| v=1 J=24-23  |      309.787 |         480.09 |     0.017 |                              19 | 0.232×0.131, 28.27◦   | unblended                                                  |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ALMA Band 9\",\"spectral_coverage\":\"NaCl v=3 J=51-50 at 657.134 GHz (around the 658 GHz H2O maser)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"The NaCl v=3 J=51-50 line at 657.134GHz was also detected, but is severely blended with the much stronger H2O maser line at 658GHz, making a quantitative analysis impossible and hence it is not further discussed.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"NaCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1 J=24-23\",\"v=0 J=24-23\",\"v=1 J=25-24\",\"v=0 J=25-24\",\"v=3 J=51-50\"],\"region\":\"inner wind within ~250 R*: northern clump NB (~100 mas from star), southern clump SB (~190 mas), and south-western clump SW1/SW2 at ~1.22\\\" (seen only in v=0 lines)\",\"facility\":\"ALMA Band 7\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Four NaCl lines in the ground or first vibrational state are covered in the ALMA band 7 data 1 . All of them are detected, albeit only two are unblended (see Table 1).\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.48,\"origin\":\"adopted\",\"cited\":\"Smith et al. 2001; Choi et al. 2008\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"17\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":17,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1420±120\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1420,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"5.53 mas\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.2±0.1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"adopted\",\"cited\":\"Choi et al. 2008; Zhang et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"1-4e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00025,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994; Monnier et al. 1999; Decin et al. 2006\",\"note\":\"average recent mass-loss rate\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"1e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0001,\"origin\":\"adopted\",\"cited\":\"Decin et al. 2006\",\"note\":\"value used in the chemical-network model\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22 ± 1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"Richards et al. 1998\",\"note\":\"LSR, from OH 1612 MHz and SiO masers\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"35-45\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":40,\"origin\":\"adopted\",\"cited\":\"Decin et al. 2006; Muller et al. 2007; Ziurys et al. 2007\",\"note\":\"terminal velocity\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3480\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3480,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"used for FUV flux calculation\"},{\"target\":\"VY CMa\",\"param\":\"shell_size\",\"value\":\"10\",\"unit\":\"arcsec\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2007; Muller et al. 2007\",\"note\":\"circumstellar nebula ~10\\\" (0.06 pc) across\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2016A&A...592A..76D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper analyses ALMA Science Verification data of the red supergiant VY CMa, in which it detects and spatially resolves circumstellar NaCl emission lines.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "Four NaCl lines in the ground or first vibrational state are covered in the ALMA band 7 data 1 . All of them are detected, albeit only two are unblended (see Table 1)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper analyses ALMA band 7 (and band 9) Science Verification data of VY CMa, which resolve thermal NaCl emission into the NB, SB and SW clumps. Only NaCl gets a record. The H2O maser, TiO2 and SiS lines appear only as blends, and their analysis is taken from other papers. The paper gives no observationally derived NaCl column densities or abundances; its chemical-network abundances are theoretical.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 7",
+    "spectral_coverage": "NaCl lines at 309.787, 312.110, 322.650 and 325.069 GHz",
+    "sensitivity": "19-195 mJy beam-1 km s-1 (1 km s-1 channels)",
+    "beam": "~0.24\" x 0.13\"",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "| v=1 J=24-23  |      309.787 |         480.09 |     0.017 |                              19 | 0.232×0.131, 28.27◦   | unblended                                                  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ALMA Band 9",
+    "spectral_coverage": "NaCl v=3 J=51-50 at 657.134 GHz (around the 658 GHz H2O maser)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The NaCl v=3 J=51-50 line at 657.134GHz was also detected, but is severely blended with the much stronger H2O maser line at 658GHz, making a quantitative analysis impossible and hence it is not further discussed."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 J=24-23",
+     "v=0 J=24-23",
+     "v=1 J=25-24",
+     "v=0 J=25-24",
+     "v=3 J=51-50"
+    ],
+    "region": "inner wind within ~250 R*: northern clump NB (~100 mas from star), southern clump SB (~190 mas), and south-western clump SW1/SW2 at ~1.22\" (seen only in v=0 lines)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Four NaCl lines in the ground or first vibrational state are covered in the ALMA band 7 data 1 . All of them are detected, albeit only two are unblended (see Table 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "321 GHz",
+     "325.153 GHz",
+     "658 GHz"
+    ],
+    "region": "clustered around the stellar position 'VY' and in the 'valley' between 'C' and 'VY'",
+    "facility": "ALMA Band 7; ALMA Band 9",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "The 325.153GHz water maser (with a ∼500 Jy peak) has a very broad profile, with a red-shifted wing >70km s-1 and contributes roughly 0.2 Jy to the low-velocity wing of the 325.069 GHz NaCl line."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 J=18-17"
+    ],
+    "region": "unresolved; blended with NaCl v=0 J=25-24",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "while the NaCl v=0 J=25-24 lines is blended with the 325.153 GHz H2O maser line (Richards et al. 2014) and the SiS v=1 J=18-17 line at 325.059GHz (see Sect. 3.1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "TiO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "338,26 - 337,27"
+    ],
+    "region": "",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The NaCl v=1 J=2524 is slightly blended with the TiO2(338,26 - 337,27) line at 322.613 GHz (De Beck et al. 2015)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "several thermal lines identified with various rotational transitions of NaCl, TiO2, SO2, and SiO were also present in the spectral setting in addition to the continuum data"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "several thermal lines identified with various rotational transitions of NaCl, TiO2, SO2, and SiO were also present in the spectral setting in addition to the continuum data"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Smith et al. 2001; Choi et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "17",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1420±120",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1420,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "5.53 mas",
+    "audit": {
+     "tokens": [
+      "1420",
+      "120"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2±0.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008; Zhang et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.2",
+      "0.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1-4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00025,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994; Monnier et al. 1999; Decin et al. 2006",
+    "note": "average recent mass-loss rate",
+    "audit": {
+     "tokens": [
+      "1",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006",
+    "note": "value used in the chemical-network model",
+    "audit": {
+     "tokens": [
+      "10-4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22 ± 1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Richards et al. 1998",
+    "note": "LSR, from OH 1612 MHz and SiO masers",
+    "audit": {
+     "tokens": [
+      "22",
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35-45",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Muller et al. 2007; Ziurys et al. 2007",
+    "note": "terminal velocity",
+    "audit": {
+     "tokens": [
+      "35",
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3480",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3480,
+    "origin": "adopted",
+    "cited": "",
+    "note": "used for FUV flux calculation",
+    "audit": {
+     "tokens": [
+      "3480"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "10",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2007; Muller et al. 2007",
+    "note": "circumstellar nebula ~10\" (0.06 pc) across",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "current average mass-loss rate (diffuse halo)",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2e-3",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.002,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "episodic mass ejections between a few hundred and 1000 yr ago",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "diffuse halo / steady wind",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal velocity estimated from low-J rotational CO lines",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2016,
+ "audit_summary": {
+  "exact": 6
+ }
+}
