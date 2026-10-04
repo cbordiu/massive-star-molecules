@@ -1,0 +1,1148 @@
+{
+ "bibcode": "2017A&A...597A..99W",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "4545b066d80fa8ac8c42d683565f54e90759ca4fe897df141b3838b40d3c08a8",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 49618,
+    "sha256": "c1ae0655737b8d6b907dfb63d3d67a82416a1e5cc0c7e94e61840c300356b835"
+   }
+  },
+  "source_sha256": "c1ae0655737b8d6b907dfb63d3d67a82416a1e5cc0c7e94e61840c300356b835",
+  "started": "2026-10-03T13:00:22+00:00",
+  "finished": "2026-10-03T13:01:58+00:00",
+  "conversation_id": "15ffc1a5-8fd9-4a4c-8f68-d1604f50f01a",
+  "usage": {
+   "input_tokens": 65500,
+   "output_tokens": 10749,
+   "thinking_tokens": 2551,
+   "cache_read_tokens": 29314,
+   "cache_write_tokens": 36182,
+   "total_tokens": 76249,
+   "cost_usd": 0.5103148
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-03T13:01:40+00:00",
+    "seconds": 78.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "15ffc1a5-8fd9-4a4c-8f68-d1604f50f01a",
+    "usage": {
+     "input_tokens": 65500,
+     "output_tokens": 10749,
+     "thinking_tokens": 2551,
+     "cache_read_tokens": 29314,
+     "cache_write_tokens": 36182,
+     "total_tokens": 76249,
+     "cost_usd": 0.5103148
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f24d82b7f48b377b2975fbda968159dce6a50c22e9401aa97d6b4f9e2632cd44",
+   "notes": "Added four stellar parameters (CO half-abundance radius, adopted total gas+dust mass of ~7 M_sun, torus ejection velocity of 20-50 km/s, possible binary companion); no species are missing, and the assumed CO abundance for the ring, spur and arc records was not added because the four CO records cannot be told apart for merging.",
+   "added": [
+    "parameter IRAS 17163-3907 shell_size=1.55e17",
+    "parameter IRAS 17163-3907 shell_mass=7",
+    "parameter IRAS 17163-3907 expansion_velocity=20-50",
+    "parameter IRAS 17163-3907 binarity=possible binary companion suggested by torus formation"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-03T13:01:58+00:00",
+     "seconds": 17.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "badb2315-373c-4958-b503-68e7fe4c1bfb",
+     "usage": {
+      "input_tokens": 53379,
+      "output_tokens": 1467,
+      "thinking_tokens": 663,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 50070,
+      "total_tokens": 54846,
+      "cost_usd": 0.43056940000000005
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2017A&A...597A..99W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA ACA CO 2-1 and APEX 13CO 2-1 observations of the circumstellar environment of the yellow hypergiant IRAS 17163-3907.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In contrast, the CO 2-1 emission is complex and decomposes into several components beyond the contamination from interstellar gas in the line of sight."
+   }
+  },
+  "targets": [
+   "IRAS 17163-3907"
+  ],
+  "paper_notes": "The paper presents ALMA ACA CO 2-1 maps of the yellow hypergiant IRAS 17163-3907 (with a search for SiO 5-4) and an APEX 13CO 2-1 spectrum. It reports four circumstellar CO components: a fast stellar wind, a clumpy ring (torus), a spur and a western arc. Because the paper gives these components different origins or ejection episodes, CO is split into four records; the CO emission between -50 and 0 km/s is interstellar and was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 17163-3907"
+    ],
+    "facility": "ALMA ACA Band 6",
+    "spectral_coverage": "two 1.875 GHz windows centered at 230.481 GHz (CO 2-1) and 217.047 GHz (SiO 5-4)",
+    "sensitivity": "",
+    "beam": "8.4\" x 4.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Two spectral windows 1.875 GHz wide were set up with 0.977 MHz channel spacing, centered at 230.481 GHz (upper side band, covering the CO 2-1 transition) and 217.047 GHz (lower side band, covering the SiO 5-4 transition, which was not detected)."
+    }
+   },
+   {
+    "targets": [
+     "IRAS 17163-3907"
+    ],
+    "facility": "APEX APEX-1",
+    "spectral_coverage": "13CO 2-1 at 220.4 GHz",
+    "sensitivity": "",
+    "beam": "28\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "The 13 CO 2-1 transition at 220.4 GHz was observed in a single pointing centered on IRAS 17163 (main beam 28\")"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS 17163-3907",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "stellar wind, unresolved broad plateau toward the star",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "8e-5",
+      "error": "1.5e-5",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun yr-1",
+      "method": "Monte Carlo radiative transfer envelope model, chi2 fit",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "8±1.5 ×10−5 M yr−1 (Fig. 1b)."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.04",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun",
+      "method": "from expansion velocity, CO half-abundance radius and mass-loss rate",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "mass for this stellar wind of 0.04 M . We note that this estimate assumes an entirely molecular wind"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "[CO]/[H2]",
+      "method": "assumed in model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "assume a [CO]/[H2 ] ratio of 10−4 , a turbulent velocity of 1 km s−1 ,"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "Finally, clearly detected with the ACA, is a faint (∼0.1 K in the ACA beam) plateau"
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "clumpy CO ring (torus) at ~25\" radius, at least 8 clumps",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16 - 1e17",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "density was found to be 1016−17 cm−2 , which corresponds to a"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.2-2",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun",
+      "method": "RADEX, CO abundance 1e-4, 8 clumps",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "total mass in the ring of ∼0.2-2 M ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.4",
+     "quote": "In addition to the central unresolved emission from the stellar wind, the CO channel maps show a series of clumps whose overall distribution reproduces the cool"
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "spur: elongated feature from the star to the ring, south-east, +50 to +80 km/s",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.5",
+       "quote": "described in Sect. 3.4 to find NCO =1018 cm−2 , corresponding to"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "RADEX, ellipse 15\" x 5\" (approximate)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.5",
+       "quote": "a gas mass of ∼3 M for an ellipse with major and minor axes of"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "13",
+      "error": "+10 -5",
+      "limit": "none",
+      "unit": "12CO/13CO intensity ratio (12C/13C, relative to 13CO)",
+      "method": "simultaneous Gaussian fit of APEX 12CO and 13CO spectra, assuming optically thin 12CO",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.5",
+       "quote": "We find a 12 CO/ 13 CO intensity ratio of 13 +10"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.5",
+     "quote": "there is a bright elongated CO feature we call the spur, extending radially from IRAS17163 towards the south-east"
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "western arc, +90 to +110 km/s, three clumps",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.6",
+       "quote": "NCO =1016 cm−2 , and, assuming spherical clumps of size 800 , estimate a total mass of ∼0.09 M in three clumps."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.09",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "RADEX, spherical clumps of 8\"",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.6",
+       "quote": "NCO =1016 cm−2 , and, assuming spherical clumps of size 800 , estimate a total mass of ∼0.09 M in three clumps."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.6",
+     "quote": "Between +90 and +110 km s−1 there is a western arc feature,"
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "single pointing on the star, peaks coincident with the 12CO spur components",
+    "facility": "APEX APEX-1",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.5",
+     "quote": "The 13 CO spectrum shows peaks coincident with the 12 CO peaks, but it is very faint with a peak brightness of 0.02 K, corresponding to a signal-to-noise ratio of 4."
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "217.047 GHz (lower side band, covering the SiO 5-4 transition, which was not detected)"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 17163-3907",
+    "param": "spectral_type",
+    "value": "yellow hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lagadec et al. 2011",
+    "note": ""
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "distance",
+    "value": "4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "Lagadec et al. 2011",
+    "note": "±0.5 kpc"
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR"
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "expansion_velocity",
+    "value": "100",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±10 km s-1, CO wind model"
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "mass_loss_rate",
+    "value": "8e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±1.5e-5; assumes constant isotropic mass loss"
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "shell_mass",
+    "value": "0.2-2",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 1.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "minimum gas mass of the clumpy CO ring"
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "shell_size",
+    "value": "25",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hutsemékers et al. 2013",
+    "note": "radius of Herschel dust ring; CO ring about 40\" (~0.8 pc) across"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2017A&A...597A..99W\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new ALMA ACA CO 2-1 and APEX 13CO 2-1 observations of the circumstellar environment of the yellow hypergiant IRAS 17163-3907.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In contrast, the CO 2-1 emission is complex and decomposes into several components beyond the contamination from interstellar gas in the line of sight.\"}},\"targets\":[\"IRAS 17163-3907\"],\"paper_notes\":\"The paper presents ALMA ACA CO 2-1 maps of the yellow hypergiant IRAS 17163-3907 (with a search for SiO 5-4) and an APEX 13CO 2-1 spectrum. It reports four circumstellar CO components: a fast stellar wind, a clumpy ring (torus), a spur and a western arc. Because the paper gives these components different origins or ejection episodes, CO is split into four records; the CO emission between -50 and 0 km/s is interstellar and was not extracted.\",\"observations\":[{\"targets\":[\"IRAS 17163-3907\"],\"facility\":\"ALMA ACA Band 6\",\"spectral_coverage\":\"two 1.875 GHz windows centered at 230.481 GHz (CO 2-1) and 217.047 GHz (SiO 5-4)\",\"sensitivity\":\"\",\"beam\":\"8.4\\\" x 4.3\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"Two spectral windows 1.875 GHz wide were set up with 0.977 MHz channel spacing, centered at 230.481 GHz (upper side band, covering the CO 2-1 transition) and 217.047 GHz (lower side band, covering the SiO 5-4 transition, which was not detected).\"}},{\"targets\":[\"IRAS 17163-3907\"],\"facility\":\"APEX APEX-1\",\"spectral_coverage\":\"13CO 2-1 at 220.4 GHz\",\"sensitivity\":\"\",\"beam\":\"28\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.2\",\"quote\":\"The 13 CO 2-1 transition at 220.4 GHz was observed in a single pointing centered on IRAS 17163 (main beam 28\\\")\"}}],\"records\":[{\"target\":\"IRAS 17163-3907\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"stellar wind, unresolved broad plateau toward the star\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"8e-5\",\"error\":\"1.5e-5\",\"limit\":\"none\",\"unit\":\"mass-loss rate, M_sun yr-1\",\"method\":\"Monte Carlo radiative transfer envelope model, chi2 fit\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"8±1.5 ×10−5 M yr−1 (Fig. 1b).\"}},{\"kind\":\"mass\",\"value\":\"0.04\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"M_sun\",\"method\":\"from expansion velocity, CO half-abundance radius and mass-loss rate\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"mass for this stellar wind of 0.04 M . We note that this estimate assumes an entirely molecular wind\"}},{\"kind\":\"abundance\",\"value\":\"1e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"[CO]/[H2]\",\"method\":\"assumed in model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"assume a [CO]/[H2 ] ratio of 10−4 , a turbulent velocity of 1 km s−1 ,\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"Finally, clearly detected with the ACA, is a faint (∼0.1 K in the ACA beam) plateau\"}},{\"target\":\"IRAS 17163-3907\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"clumpy CO ring (torus) at ~25\\\" radius, at least 8 clumps\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e16 - 1e17\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"RADEX\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.4\",\"quote\":\"density was found to be 1016−17 cm−2 , which corresponds to a\"}},{\"kind\":\"mass\",\"value\":\"0.2-2\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"M_sun\",\"method\":\"RADEX, CO abundance 1e-4, 8 clumps\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.4\",\"quote\":\"total mass in the ring of ∼0.2-2 M .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.4\",\"quote\":\"In addition to the central unresolved emission from the stellar wind, the CO channel maps show a series of clumps whose overall distribution reproduces the cool\"}},{\"target\":\"IRAS 17163-3907\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"spur: elongated feature from the star to the ring, south-east, +50 to +80 km/s\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"RADEX\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.5\",\"quote\":\"described in Sect. 3.4 to find NCO =1018 cm−2 , corresponding to\"}},{\"kind\":\"mass\",\"value\":\"3\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"RADEX, ellipse 15\\\" x 5\\\" (approximate)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.5\",\"quote\":\"a gas mass of ∼3 M for an ellipse with major and minor axes of\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"13\",\"error\":\"+10 -5\",\"limit\":\"none\",\"unit\":\"12CO/13CO intensity ratio (12C/13C, relative to 13CO)\",\"method\":\"simultaneous Gaussian fit of APEX 12CO and 13CO spectra, assuming optically thin 12CO\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.5\",\"quote\":\"We find a 12 CO/ 13 CO intensity ratio of 13 +10\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.5\",\"quote\":\"there is a bright elongated CO feature we call the spur, extending radially from IRAS17163 towards the south-east\"}},{\"target\":\"IRAS 17163-3907\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"western arc, +90 to +110 km/s, three clumps\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e16\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"RADEX\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.6\",\"quote\":\"NCO =1016 cm−2 , and, assuming spherical clumps of size 800 , estimate a total mass of ∼0.09 M in three clumps.\"}},{\"kind\":\"mass\",\"value\":\"0.09\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"RADEX, spherical clumps of 8\\\"\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.6\",\"quote\":\"NCO =1016 cm−2 , and, assuming spherical clumps of size 800 , estimate a total mass of ∼0.09 M in three clumps.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.6\",\"quote\":\"Between +90 and +110 km s−1 there is a western arc feature,\"}},{\"target\":\"IRAS 17163-3907\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"single pointing on the star, peaks coincident with the 12CO spur components\",\"facility\":\"APEX APEX-1\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.5\",\"quote\":\"The 13 CO spectrum shows peaks coincident with the 12 CO peaks, but it is very faint with a peak brightness of 0.02 K, corresponding to a signal-to-noise ratio of 4.\"}},{\"target\":\"IRAS 17163-3907\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\"],\"region\":\"\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"217.047 GHz (lower side band, covering the SiO 5-4 transition, which was not detected)\"}}],\"stellar_parameters\":[{\"target\":\"IRAS 17163-3907\",\"param\":\"spectral_type\",\"value\":\"yellow hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Lagadec et al. 2011\",\"note\":\"\"},{\"target\":\"IRAS 17163-3907\",\"param\":\"distance\",\"value\":\"4\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":4,\"origin\":\"adopted\",\"cited\":\"Lagadec et al. 2011\",\"note\":\"±0.5 kpc\"},{\"target\":\"IRAS 17163-3907\",\"param\":\"systemic_velocity\",\"value\":\"+18\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR\"},{\"target\":\"IRAS 17163-3907\",\"param\":\"expansion_velocity\",\"value\":\"100\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":100,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±10 km s-1, CO wind model\"},{\"target\":\"IRAS 17163-3907\",\"param\":\"mass_loss_rate\",\"value\":\"8e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00008,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±1.5e-5; assumes constant isotropic mass loss\"},{\"target\":\"IRAS 17163-3907\",\"param\":\"shell_mass\",\"value\":\"0.2-2\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":1.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"minimum gas mass of the clumpy CO ring\"},{\"target\":\"IRAS 17163-3907\",\"param\":\"shell_size\",\"value\":\"25\",\"unit\":\"arcsec\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hutsemékers et al. 2013\",\"note\":\"radius of Herschel dust ring; CO ring about 40\\\" (~0.8 pc) across\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2017A&A...597A..99W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA ACA CO 2-1 and APEX 13CO 2-1 observations of the circumstellar environment of the yellow hypergiant IRAS 17163-3907.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In contrast, the CO 2-1 emission is complex and decomposes into several components beyond the contamination from interstellar gas in the line of sight."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRAS 17163-3907"
+  ],
+  "paper_notes": "The paper presents ALMA ACA CO 2-1 maps of the yellow hypergiant IRAS 17163-3907 (with a search for SiO 5-4) and an APEX 13CO 2-1 spectrum. It reports four circumstellar CO components: a fast stellar wind, a clumpy ring (torus), a spur and a western arc. Because the paper gives these components different origins or ejection episodes, CO is split into four records; the CO emission between -50 and 0 km/s is interstellar and was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 17163-3907"
+    ],
+    "facility": "ALMA ACA Band 6",
+    "spectral_coverage": "two 1.875 GHz windows centered at 230.481 GHz (CO 2-1) and 217.047 GHz (SiO 5-4)",
+    "sensitivity": "",
+    "beam": "8.4\" x 4.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Two spectral windows 1.875 GHz wide were set up with 0.977 MHz channel spacing, centered at 230.481 GHz (upper side band, covering the CO 2-1 transition) and 217.047 GHz (lower side band, covering the SiO 5-4 transition, which was not detected)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "IRAS 17163-3907"
+    ],
+    "facility": "APEX APEX-1",
+    "spectral_coverage": "13CO 2-1 at 220.4 GHz",
+    "sensitivity": "",
+    "beam": "28\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "The 13 CO 2-1 transition at 220.4 GHz was observed in a single pointing centered on IRAS 17163 (main beam 28\")"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS 17163-3907",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "stellar wind, unresolved broad plateau toward the star",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "8e-5",
+      "error": "1.5e-5",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun yr-1",
+      "method": "Monte Carlo radiative transfer envelope model, chi2 fit",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "8±1.5 ×10−5 M yr−1 (Fig. 1b)."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.04",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun",
+      "method": "from expansion velocity, CO half-abundance radius and mass-loss rate",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "mass for this stellar wind of 0.04 M . We note that this estimate assumes an entirely molecular wind"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "[CO]/[H2]",
+      "method": "assumed in model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "assume a [CO]/[H2 ] ratio of 10−4 , a turbulent velocity of 1 km s−1 ,"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "Finally, clearly detected with the ACA, is a faint (∼0.1 K in the ACA beam) plateau"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "8e-5",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.04",
+       "tokens": [
+        "0.04"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "clumpy CO ring (torus) at ~25\" radius, at least 8 clumps",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16 - 1e17",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "density was found to be 1016−17 cm−2 , which corresponds to a"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.2-2",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun",
+      "method": "RADEX, CO abundance 1e-4, 8 clumps",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "total mass in the ring of ∼0.2-2 M ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.4",
+     "quote": "In addition to the central unresolved emission from the stellar wind, the CO channel maps show a series of clumps whose overall distribution reproduces the cool"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1e16 - 1e17",
+       "tokens": [
+        "1016",
+        "1017"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": false
+      },
+      {
+       "value": "0.2-2",
+       "tokens": [
+        "0.2",
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "spur: elongated feature from the star to the ring, south-east, +50 to +80 km/s",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.5",
+       "quote": "described in Sect. 3.4 to find NCO =1018 cm−2 , corresponding to"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "RADEX, ellipse 15\" x 5\" (approximate)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.5",
+       "quote": "a gas mass of ∼3 M for an ellipse with major and minor axes of"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "13",
+      "error": "+10 -5",
+      "limit": "none",
+      "unit": "12CO/13CO intensity ratio (12C/13C, relative to 13CO)",
+      "method": "simultaneous Gaussian fit of APEX 12CO and 13CO spectra, assuming optically thin 12CO",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.5",
+       "quote": "We find a 12 CO/ 13 CO intensity ratio of 13 +10"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.5",
+     "quote": "there is a bright elongated CO feature we call the spur, extending radially from IRAS17163 towards the south-east"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1e18",
+       "tokens": [
+        "1018"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "13",
+       "tokens": [
+        "13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "western arc, +90 to +110 km/s, three clumps",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "RADEX",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.6",
+       "quote": "NCO =1016 cm−2 , and, assuming spherical clumps of size 800 , estimate a total mass of ∼0.09 M in three clumps."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.09",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "RADEX, spherical clumps of 8\"",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.6",
+       "quote": "NCO =1016 cm−2 , and, assuming spherical clumps of size 800 , estimate a total mass of ∼0.09 M in three clumps."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.6",
+     "quote": "Between +90 and +110 km s−1 there is a western arc feature,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1e16",
+       "tokens": [
+        "1016"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.09",
+       "tokens": [
+        "0.09"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "single pointing on the star, peaks coincident with the 12CO spur components",
+    "facility": "APEX APEX-1",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.5",
+     "quote": "The 13 CO spectrum shows peaks coincident with the 12 CO peaks, but it is very faint with a peak brightness of 0.02 K, corresponding to a signal-to-noise ratio of 4."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "217.047 GHz (lower side band, covering the SiO 5-4 transition, which was not detected)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 17163-3907",
+    "param": "spectral_type",
+    "value": "yellow hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lagadec et al. 2011",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "distance",
+    "value": "4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "Lagadec et al. 2011",
+    "note": "±0.5 kpc",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "expansion_velocity",
+    "value": "100",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±10 km s-1, CO wind model",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "mass_loss_rate",
+    "value": "8e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±1.5e-5; assumes constant isotropic mass loss",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "shell_mass",
+    "value": "0.2-2",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 1.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "minimum gas mass of the clumpy CO ring",
+    "audit": {
+     "tokens": [
+      "0.2",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "shell_size",
+    "value": "25",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hutsemékers et al. 2013",
+    "note": "radius of Herschel dust ring; CO ring about 40\" (~0.8 pc) across",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "shell_size",
+    "value": "1.55e17",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO half-abundance radius from wind model (2.6\" at 4 kpc)",
+    "audit": {
+     "tokens": [
+      "1.55"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "shell_mass",
+    "value": "7",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 7,
+    "origin": "adopted",
+    "cited": "Hutsemékers et al. 2013",
+    "note": "total gas and dust mass including the Herschel shell, gas-to-dust ratio 40",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "expansion_velocity",
+    "value": "20-50",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ejection velocity of the clumpy CO torus, ejected ~7000-20000 yr ago",
+    "audit": {
+     "tokens": [
+      "20",
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163-3907",
+    "param": "binarity",
+    "value": "possible binary companion suggested by torus formation",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2017,
+ "audit_summary": {
+  "exact": 6
+ }
+}

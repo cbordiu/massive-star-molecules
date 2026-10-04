@@ -1,0 +1,529 @@
+{
+ "bibcode": "2017A&A...597A...9W",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "63eaf45b1877c3b686ffd0ac66c9a1d3714ac24d991572d59df0cc393dd8cda2",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 80845,
+    "sha256": "93ab77b43c4415a75aa7c1f4e20c4d5e27b877983123bc3f31cf92d5362865a9"
+   }
+  },
+  "source_sha256": "93ab77b43c4415a75aa7c1f4e20c4d5e27b877983123bc3f31cf92d5362865a9",
+  "started": "2026-10-03T13:00:50+00:00",
+  "finished": "2026-10-03T13:01:32+00:00",
+  "conversation_id": "0364fa08-7572-40e1-8402-0ade13cf030d",
+  "usage": {
+   "input_tokens": 43107,
+   "output_tokens": 2576,
+   "thinking_tokens": 717,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 38318,
+   "total_tokens": 45683,
+   "cost_usd": 0.3590294
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-03T13:01:15+00:00",
+    "seconds": 24.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "0364fa08-7572-40e1-8402-0ade13cf030d",
+    "usage": {
+     "input_tokens": 43107,
+     "output_tokens": 2576,
+     "thinking_tokens": 717,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 38318,
+     "total_tokens": 45683,
+     "cost_usd": 0.3590294
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "62e5e91abf6403060a9c1a0f5a497e5b292e33645a5bbe2cc3c20567fb2f2f21",
+   "notes": "Added a 13CO record for V766 Cen from the 13C16O bandhead label in Fig. 1, and the most likely initial mass of 40 M_sun.",
+   "added": [
+    "record V766 Cen 13CO (detected, 0 quantities)",
+    "parameter V766 Cen initial_mass=40"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-03T13:01:32+00:00",
+     "seconds": 16.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "5ea6fef8-3e27-4e05-9f8f-4e0db1aceb8d",
+     "usage": {
+      "input_tokens": 78268,
+      "output_tokens": 1319,
+      "thinking_tokens": 544,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 74959,
+      "total_tokens": 79587,
+      "cost_usd": 0.6267214
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2017A&A...597A...9W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "VLTI/AMBER spectro-interferometry shows extended circumstellar molecular (CO) layers around the luminous red supergiant/hypergiant V766 Cen.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "However, in the visibility spectra, the CO features are very strong for V766 Cen, indicating that CO is formed at significantly higher layers in an extended atmosphere"
+   }
+  },
+  "targets": [
+   "V766 Cen"
+  ],
+  "paper_notes": "The paper presents VLTI/AMBER medium-resolution K-band spectro-interferometry of four late-type supergiants. Only V766 Cen shows an extended molecular atmosphere (a CO MOLsphere), so it gets one CO record. σ Oph, BM Sco and HD 206859 were not extracted: the paper finds they are high-mass giants rather than supergiants, with CO formed at or near the photosphere (BM Sco shows only an uncertain weak extension).",
+  "observations": [
+   {
+    "targets": [
+     "V766 Cen"
+    ],
+    "facility": "VLTI/AMBER MR-K 2.1 µm (R~1500)",
+    "spectral_coverage": "K-2.1µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We employed the mediumresolution mode (R ∼ 1500) in the K-2.1µm and K-2.3µm bands."
+    }
+   },
+   {
+    "targets": [
+     "V766 Cen"
+    ],
+    "facility": "VLTI/AMBER MR-K 2.3 µm (R~1500)",
+    "spectral_coverage": "K-2.3µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We employed the mediumresolution mode (R ∼ 1500) in the K-2.1µm and K-2.3µm bands."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V766 Cen",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "CO (2-0) bandhead 2.29 µm",
+     "CO bandheads 2.3-2.5 µm"
+    ],
+    "region": "extended molecular atmospheric layers (MOLsphere), estimated ~1.5-2 stellar radii, similar radius to the Na I shell; closure phases show asymmetry at the CO bandheads",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "However, the visibility spectra of V766 Cen (middle panels of Fig. 1) show large visibility drops in the CO bandheads (2.3-2.5µm) and in the Na i doublet (2.205µm), which are not reproduced by the PHOENIX model."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V766 Cen",
+    "param": "spectral_type",
+    "value": "G8 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Simbad",
+    "note": "paper argues it is a red supergiant rather than a yellow hypergiant"
+   },
+   {
+    "target": "V766 Cen",
+    "param": "teff",
+    "value": "4290 ± 760",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 4290,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3 gives 4287±760"
+   },
+   {
+    "target": "V766 Cen",
+    "param": "luminosity",
+    "value": "5.8±0.4",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3 gives 5.83±0.40"
+   },
+   {
+    "target": "V766 Cen",
+    "param": "radius",
+    "value": "1490 ± 540",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1490,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3 gives 1492±540"
+   },
+   {
+    "target": "V766 Cen",
+    "param": "distance",
+    "value": "3597±540",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 3.597,
+    "origin": "adopted",
+    "cited": "Humphreys (1978)",
+    "note": "OB association R80"
+   },
+   {
+    "target": "V766 Cen",
+    "param": "initial_mass",
+    "value": "25-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 32.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from evolutionary tracks; most likely 40 M_sun track without rotation"
+   },
+   {
+    "target": "V766 Cen",
+    "param": "current_mass",
+    "value": "27-36",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 31.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "for the 40 M_sun non-rotating track; Table 3 gives 13-36"
+   },
+   {
+    "target": "V766 Cen",
+    "param": "binarity",
+    "value": "suggested close low-mass companion, possibly common envelope; also HR 5171B (B0 Ib) at 9.7\"",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chesneau et al. (2014)",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2017A&A...597A...9W\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"VLTI/AMBER spectro-interferometry shows extended circumstellar molecular (CO) layers around the luminous red supergiant/hypergiant V766 Cen.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"However, in the visibility spectra, the CO features are very strong for V766 Cen, indicating that CO is formed at significantly higher layers in an extended atmosphere\"}},\"targets\":[\"V766 Cen\"],\"paper_notes\":\"The paper presents VLTI/AMBER medium-resolution K-band spectro-interferometry of four late-type supergiants. Only V766 Cen shows an extended molecular atmosphere (a CO MOLsphere), so it gets one CO record. σ Oph, BM Sco and HD 206859 were not extracted: the paper finds they are high-mass giants rather than supergiants, with CO formed at or near the photosphere (BM Sco shows only an uncertain weak extension).\",\"observations\":[{\"targets\":[\"V766 Cen\"],\"facility\":\"VLTI/AMBER MR-K 2.1 µm (R~1500)\",\"spectral_coverage\":\"K-2.1µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We employed the mediumresolution mode (R ∼ 1500) in the K-2.1µm and K-2.3µm bands.\"}},{\"targets\":[\"V766 Cen\"],\"facility\":\"VLTI/AMBER MR-K 2.3 µm (R~1500)\",\"spectral_coverage\":\"K-2.3µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We employed the mediumresolution mode (R ∼ 1500) in the K-2.1µm and K-2.3µm bands.\"}}],\"records\":[{\"target\":\"V766 Cen\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"CO (2-0) bandhead 2.29 µm\",\"CO bandheads 2.3-2.5 µm\"],\"region\":\"extended molecular atmospheric layers (MOLsphere), estimated ~1.5-2 stellar radii, similar radius to the Na I shell; closure phases show asymmetry at the CO bandheads\",\"facility\":\"VLTI/AMBER\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.2\",\"quote\":\"However, the visibility spectra of V766 Cen (middle panels of Fig. 1) show large visibility drops in the CO bandheads (2.3-2.5µm) and in the Na i doublet (2.205µm), which are not reproduced by the PHOENIX model.\"}}],\"stellar_parameters\":[{\"target\":\"V766 Cen\",\"param\":\"spectral_type\",\"value\":\"G8 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Simbad\",\"note\":\"paper argues it is a red supergiant rather than a yellow hypergiant\"},{\"target\":\"V766 Cen\",\"param\":\"teff\",\"value\":\"4290 ± 760\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":4290,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 3 gives 4287±760\"},{\"target\":\"V766 Cen\",\"param\":\"luminosity\",\"value\":\"5.8±0.4\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 3 gives 5.83±0.40\"},{\"target\":\"V766 Cen\",\"param\":\"radius\",\"value\":\"1490 ± 540\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1490,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 3 gives 1492±540\"},{\"target\":\"V766 Cen\",\"param\":\"distance\",\"value\":\"3597±540\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":3.597,\"origin\":\"adopted\",\"cited\":\"Humphreys (1978)\",\"note\":\"OB association R80\"},{\"target\":\"V766 Cen\",\"param\":\"initial_mass\",\"value\":\"25-40\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":32.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from evolutionary tracks; most likely 40 M_sun track without rotation\"},{\"target\":\"V766 Cen\",\"param\":\"current_mass\",\"value\":\"27-36\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":31.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"for the 40 M_sun non-rotating track; Table 3 gives 13-36\"},{\"target\":\"V766 Cen\",\"param\":\"binarity\",\"value\":\"suggested close low-mass companion, possibly common envelope; also HR 5171B (B0 Ib) at 9.7\\\"\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Chesneau et al. (2014)\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2017A&A...597A...9W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "VLTI/AMBER spectro-interferometry shows extended circumstellar molecular (CO) layers around the luminous red supergiant/hypergiant V766 Cen.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "However, in the visibility spectra, the CO features are very strong for V766 Cen, indicating that CO is formed at significantly higher layers in an extended atmosphere"
+   },
+   "audit": {
+    "verdict": "exact_moved",
+    "page": 2,
+    "claimed_page": 3
+   }
+  },
+  "targets": [
+   "V766 Cen"
+  ],
+  "paper_notes": "The paper presents VLTI/AMBER medium-resolution K-band spectro-interferometry of four late-type supergiants. Only V766 Cen shows an extended molecular atmosphere (a CO MOLsphere), so it gets one CO record. σ Oph, BM Sco and HD 206859 were not extracted: the paper finds they are high-mass giants rather than supergiants, with CO formed at or near the photosphere (BM Sco shows only an uncertain weak extension).",
+  "observations": [
+   {
+    "targets": [
+     "V766 Cen"
+    ],
+    "facility": "VLTI/AMBER MR-K 2.1 µm (R~1500)",
+    "spectral_coverage": "K-2.1µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We employed the mediumresolution mode (R ∼ 1500) in the K-2.1µm and K-2.3µm bands."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "V766 Cen"
+    ],
+    "facility": "VLTI/AMBER MR-K 2.3 µm (R~1500)",
+    "spectral_coverage": "K-2.3µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We employed the mediumresolution mode (R ∼ 1500) in the K-2.1µm and K-2.3µm bands."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V766 Cen",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "CO (2-0) bandhead 2.29 µm",
+     "CO bandheads 2.3-2.5 µm"
+    ],
+    "region": "extended molecular atmospheric layers (MOLsphere), estimated ~1.5-2 stellar radii, similar radius to the Na I shell; closure phases show asymmetry at the CO bandheads",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "However, the visibility spectra of V766 Cen (middle panels of Fig. 1) show large visibility drops in the CO bandheads (2.3-2.5µm) and in the Na i doublet (2.205µm), which are not reproduced by the PHOENIX model."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V766 Cen",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13C16O bandhead (K band)"
+    ],
+    "region": "identified in the K-2.3 µm flux/visibility spectra (Fig. 1 line labels); not discussed separately in the text",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 1, line labels",
+     "quote": "C16O 12C16O\nC16O 12C16O\nC16O13C16O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V766 Cen",
+    "param": "spectral_type",
+    "value": "G8 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Simbad",
+    "note": "paper argues it is a red supergiant rather than a yellow hypergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V766 Cen",
+    "param": "teff",
+    "value": "4290 ± 760",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 4290,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3 gives 4287±760",
+    "audit": {
+     "tokens": [
+      "4290",
+      "760"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V766 Cen",
+    "param": "luminosity",
+    "value": "5.8±0.4",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3 gives 5.83±0.40",
+    "audit": {
+     "tokens": [
+      "5.8",
+      "0.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V766 Cen",
+    "param": "radius",
+    "value": "1490 ± 540",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1490,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3 gives 1492±540",
+    "audit": {
+     "tokens": [
+      "1490",
+      "540"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V766 Cen",
+    "param": "distance",
+    "value": "3597±540",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 3.597,
+    "origin": "adopted",
+    "cited": "Humphreys (1978)",
+    "note": "OB association R80",
+    "audit": {
+     "tokens": [
+      "3597",
+      "540"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V766 Cen",
+    "param": "initial_mass",
+    "value": "25-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 32.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from evolutionary tracks; most likely 40 M_sun track without rotation",
+    "audit": {
+     "tokens": [
+      "25",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V766 Cen",
+    "param": "current_mass",
+    "value": "27-36",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 31.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "for the 40 M_sun non-rotating track; Table 3 gives 13-36",
+    "audit": {
+     "tokens": [
+      "27",
+      "36"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V766 Cen",
+    "param": "binarity",
+    "value": "suggested close low-mass companion, possibly common envelope; also HR 5171B (B0 Ib) at 9.7\"",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chesneau et al. (2014)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V766 Cen",
+    "param": "initial_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "most likely 40 M_sun track without rotation (Ekström et al. 2012 tracks)",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2017,
+ "audit_summary": {
+  "exact": 2
+ }
+}

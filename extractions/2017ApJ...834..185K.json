@@ -1,0 +1,82 @@
+{
+ "bibcode": "2017ApJ...834..185K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "ac7b38223b811743ca2db1d7a2e3e7aff041065fefcfdf391226e8865421ce5f",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 86436,
+    "sha256": "a32e2f7e7b0bf0cae4859a3d8e4f023b924a1926d8fcb61df5520e7d9caabd2b"
+   }
+  },
+  "source_sha256": "a32e2f7e7b0bf0cae4859a3d8e4f023b924a1926d8fcb61df5520e7d9caabd2b",
+  "started": "2026-10-03T13:04:32+00:00",
+  "finished": "2026-10-03T13:04:50+00:00",
+  "conversation_id": "83d0d238-b546-4fba-87d1-0dacb82e0cb4",
+  "usage": {
+   "input_tokens": 45156,
+   "output_tokens": 1664,
+   "thinking_tokens": 677,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 40367,
+   "total_tokens": 46820,
+   "cost_usd": 0.3571814
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-03T13:04:50+00:00",
+    "seconds": 18.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "83d0d238-b546-4fba-87d1-0dacb82e0cb4",
+    "usage": {
+     "input_tokens": 45156,
+     "output_tokens": 1664,
+     "thinking_tokens": 677,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 40367,
+     "total_tokens": 46820,
+     "cost_usd": 0.3571814
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2017ApJ...834..185K\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-PHOT\",\"reason\":\"For the red supergiants in the sample the paper reports only dust features, the 11.3 µm PAH band and photospheric TiO absorption in optical spectra, with no circumstellar molecular gas line detections or limits.\",\"evidence\":{\"page\":12,\"location\":\"Sect. 3.2\",\"quote\":\"The optical spectrum in the bottomright panel of Figure 2 shows strong TiO absorption bands, similar to the recognized O-AGB stars in our sample (e.g., MSX SMC 018 and 024), as opposed to the spectra of the RSGs (e.g., MSX SMC 096 or 168).\"}},\"targets\":[],\"paper_notes\":\"Spitzer IRS and optical spectra of infrared-bright SMC sources, including several RSGs, analysed for silicate dust properties and 11.3 µm PAH emission. No circumstellar molecular gas lines are reported for the massive stars: TiO is photospheric, and C2H2/HCN appear only in carbon-rich AGB or post-AGB objects (partly cited from van Loon et al. 2008). No records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2017ApJ...834..185K",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-PHOT",
+   "reason": "For the red supergiants in the sample the paper reports only dust features, the 11.3 µm PAH band and photospheric TiO absorption in optical spectra, with no circumstellar molecular gas line detections or limits.",
+   "evidence": {
+    "page": 12,
+    "location": "Sect. 3.2",
+    "quote": "The optical spectrum in the bottomright panel of Figure 2 shows strong TiO absorption bands, similar to the recognized O-AGB stars in our sample (e.g., MSX SMC 018 and 024), as opposed to the spectra of the RSGs (e.g., MSX SMC 096 or 168)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 12
+   }
+  },
+  "targets": [],
+  "paper_notes": "Spitzer IRS and optical spectra of infrared-bright SMC sources, including several RSGs, analysed for silicate dust properties and 11.3 µm PAH emission. No circumstellar molecular gas lines are reported for the massive stars: TiO is photospheric, and C2H2/HCN appear only in carbon-rich AGB or post-AGB objects (partly cited from van Loon et al. 2008). No records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2017,
+ "audit_summary": {}
+}
