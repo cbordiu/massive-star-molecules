@@ -1,0 +1,884 @@
+{
+ "year": 2015,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-02T20:17:26+00:00",
+ "counts": {
+  "Q1": 42
+ },
+ "hits": [
+  {
+   "bibcode": "2015A&A...573A..71K",
+   "title": "The evolution of rotating very massive stars with LMC composition",
+   "year": 2015,
+   "authors": [
+    "Köhler, K.",
+    "Langer, N.",
+    "de Koter, A."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "573",
+   "page": "A71",
+   "doi": "10.1051/0004-6361/201424356",
+   "doctype": "article",
+   "arxiv": "1501.03794",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...573L...1O",
+   "title": "ALMA observations of anisotropic dust mass loss in the inner circumstellar environment of the red supergiant VY Canis Majoris",
+   "year": 2015,
+   "authors": [
+    "O'Gorman, E.",
+    "Vlemmings, W.",
+    "Richards, A. M. S."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "573",
+   "page": "L1",
+   "doi": "10.1051/0004-6361/201425101",
+   "doctype": "article",
+   "arxiv": "1410.1622",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...574A.139W",
+   "title": "Investigating the nature of the Fried Egg nebula. CO mm-line and optical spectroscopy of IRAS 17163-3907",
+   "year": 2015,
+   "authors": [
+    "Wallström, S. H. J.",
+    "Muller, S.",
+    "Lagadec, E."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "574",
+   "page": "A139",
+   "doi": "10.1051/0004-6361/201321516",
+   "doctype": "article",
+   "arxiv": "1501.03362",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...575A..34M",
+   "title": "The MiMeS survey of magnetism in massive stars: CNO surface abundances of Galactic O stars",
+   "year": 2015,
+   "authors": [
+    "Martins, F.",
+    "Hervé, A.",
+    "Bouret, J.-C."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "575",
+   "page": "A34",
+   "doi": "10.1051/0004-6361/201425173",
+   "doctype": "article",
+   "arxiv": "1411.4420",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...575A..50A",
+   "title": "What causes the large extensions of red supergiant atmospheres?. Comparisons of interferometric observations with 1D hydrostatic, 3D convection, and 1D pulsating model atmospheres",
+   "year": 2015,
+   "authors": [
+    "Arroyo-Torres, B.",
+    "Wittkowski, M.",
+    "Chiavassa, A."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "575",
+   "page": "A50",
+   "doi": "10.1051/0004-6361/201425212",
+   "doctype": "article",
+   "arxiv": "1501.01560",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...575A..87F",
+   "title": "Deuteration and evolution in the massive star formation process. The role of surface chemistry",
+   "year": 2015,
+   "authors": [
+    "Fontani, F.",
+    "Busquet, G.",
+    "Palau, Aina"
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "575",
+   "page": "A87",
+   "doi": "10.1051/0004-6361/201424753",
+   "doctype": "article",
+   "arxiv": "1410.7232",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...577A..48W",
+   "title": "Three-dimensional simulations of core-collapse supernovae: from shock revival to shock breakout",
+   "year": 2015,
+   "authors": [
+    "Wongwathanarat, A.",
+    "Müller, E.",
+    "Janka, H.-Th."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "577",
+   "page": "A48",
+   "doi": "10.1051/0004-6361/201425025",
+   "doctype": "article",
+   "arxiv": "1409.5431",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...580A..50L",
+   "title": "A new nonlocal thermodynamical equilibrium radiative transfer method for cool stars. Method and numerical implementation",
+   "year": 2015,
+   "authors": [
+    "Lambert, J.",
+    "Josselin, E.",
+    "Ryde, N."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "580",
+   "page": "A50",
+   "doi": "10.1051/0004-6361/201322852",
+   "doctype": "article",
+   "arxiv": "1506.01585",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...580L...5W",
+   "title": "Precision age indicators that exploit chemically peculiar stars",
+   "year": 2015,
+   "authors": [
+    "Worthey, Guy"
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "580",
+   "page": "L5",
+   "doi": "10.1051/0004-6361/201526588",
+   "doctype": "article",
+   "arxiv": "1507.05076",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...581A..15S",
+   "title": "Low-metallicity massive single stars with rotation. Evolutionary models applicable to I Zwicky 18",
+   "year": 2015,
+   "authors": [
+    "Szécsi, Dorottya",
+    "Langer, Norbert",
+    "Yoon, Sung-Chul"
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "581",
+   "page": "A15",
+   "doi": "10.1051/0004-6361/201526617",
+   "doctype": "article",
+   "arxiv": "1506.09132",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...582A...2D",
+   "title": "870 μm continuum observations of the bubble-shaped nebula Gum 31",
+   "year": 2015,
+   "authors": [
+    "Duronea, N. U.",
+    "Vasquez, J.",
+    "Gómez, L."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "582",
+   "page": "A2",
+   "doi": "10.1051/0004-6361/201424724",
+   "doctype": "article",
+   "arxiv": "1506.08160",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...583A..98V",
+   "title": "An early detection of blue luminescence by neutral PAHs in the direction of the yellow hypergiant HR 5171A?",
+   "year": 2015,
+   "authors": [
+    "van Genderen, A. M.",
+    "Nieuwenhuijzen, H.",
+    "Lobel, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "583",
+   "page": "A98",
+   "doi": "10.1051/0004-6361/201526392",
+   "doctype": "article",
+   "arxiv": "1509.07421",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...584A..27H",
+   "title": "The complex environment of the bright carbon star TX Piscium as probed by spectro-astrometry",
+   "year": 2015,
+   "authors": [
+    "Hron, J.",
+    "Uttenthaler, S.",
+    "Aringer, B."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "584",
+   "page": "A27",
+   "doi": "10.1051/0004-6361/201526862",
+   "doctype": "article",
+   "arxiv": "1510.02680",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015AJ....149...13M",
+   "title": "Evidence of the Evolved Nature of the B[e] Star MWC 137",
+   "year": 2015,
+   "authors": [
+    "Muratore, M. F.",
+    "Kraus, M.",
+    "Oksala, M. E."
+   ],
+   "n_authors": 7,
+   "pub": "The Astronomical Journal",
+   "volume": "149",
+   "page": "13",
+   "doi": "10.1088/0004-6256/149/1/13",
+   "doctype": "article",
+   "arxiv": "1409.7550",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015AJ....149...57M",
+   "title": "The Identification of Extreme Asymptotic Giant Branch Stars and Red Supergiants in M33 With 24 μm Variability",
+   "year": 2015,
+   "authors": [
+    "Montiel, Edward J.",
+    "Srinivasan, Sundar",
+    "Clayton, Geoffrey C."
+   ],
+   "n_authors": 5,
+   "pub": "The Astronomical Journal",
+   "volume": "149",
+   "page": "57",
+   "doi": "10.1088/0004-6256/149/2/57",
+   "doctype": "article",
+   "arxiv": "1411.6008",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...798L..37F",
+   "title": "On the Progenitor System of the Type Iax Supernova 2014dt in M61",
+   "year": 2015,
+   "authors": [
+    "Foley, Ryan J.",
+    "Van Dyk, Schuyler D.",
+    "Jha, Saurabh W."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "798",
+   "page": "L37",
+   "doi": "10.1088/2041-8205/798/2/L37",
+   "doctype": "article",
+   "arxiv": "1412.1088",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...799..190C",
+   "title": "The Black Hole Formation Probability",
+   "year": 2015,
+   "authors": [
+    "Clausen, Drew",
+    "Piro, Anthony L.",
+    "Ott, Christian D."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "799",
+   "page": "190",
+   "doi": "10.1088/0004-637X/799/2/190",
+   "doctype": "article",
+   "arxiv": "1406.4869",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...800....4M",
+   "title": "Constraints on the Surface Magnetic Fields and Age of a Cool Hypergiant: XMM-Newton X-Ray Observations of VY CMa",
+   "year": 2015,
+   "authors": [
+    "Montez, Rodolfo, Jr.",
+    "Kastner, Joel H.",
+    "Humphreys, Roberta M."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "800",
+   "page": "4",
+   "doi": "10.1088/0004-637X/800/1/4",
+   "doctype": "article",
+   "arxiv": "1412.5120",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...800L..20K",
+   "title": "Discovery of SiO Band Emission from Galactic B[e] Supergiants",
+   "year": 2015,
+   "authors": [
+    "Kraus, M.",
+    "Oksala, M. E.",
+    "Cidale, L. S."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "800",
+   "page": "L20",
+   "doi": "10.1088/2041-8205/800/2/L20",
+   "doctype": "article",
+   "arxiv": "1501.07063",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...803...14P",
+   "title": "Red Supergiant Stars as Cosmic Abundance Probes: KMOS Observations in NGC 6822",
+   "year": 2015,
+   "authors": [
+    "Patrick, L. R.",
+    "Evans, C. J.",
+    "Davies, B."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "803",
+   "page": "14",
+   "doi": "10.1088/0004-637X/803/1/14",
+   "doctype": "article",
+   "arxiv": "1501.07601",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...804..113B",
+   "title": "Red Supergiant Stars as Cosmic Abundance Probes. III. NLTE effects in J-band Magnesium Lines",
+   "year": 2015,
+   "authors": [
+    "Bergemann, Maria",
+    "Kudritzki, Rolf-Peter",
+    "Gazak, Zach"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "804",
+   "page": "113",
+   "doi": "10.1088/0004-637X/804/2/113",
+   "doctype": "article",
+   "arxiv": "1412.6527",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...805..110M",
+   "title": "Massive Stars in the W33 Giant Molecular Complex",
+   "year": 2015,
+   "authors": [
+    "Messineo, Maria",
+    "Clark, J. Simon",
+    "Figer, Donald F."
+   ],
+   "n_authors": 12,
+   "pub": "The Astrophysical Journal",
+   "volume": "805",
+   "page": "110",
+   "doi": "10.1088/0004-637X/805/2/110",
+   "doctype": "article",
+   "arxiv": "1505.02606",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...806...21D",
+   "title": "Red Supergiants as Cosmic Abundance Probes: The Magellanic Clouds",
+   "year": 2015,
+   "authors": [
+    "Davies, Ben",
+    "Kudritzki, Rolf-Peter",
+    "Gazak, Zach"
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "806",
+   "page": "21",
+   "doi": "10.1088/0004-637X/806/1/21",
+   "doctype": "article",
+   "arxiv": "1504.03694",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...811..110W",
+   "title": "Interstellar Environments and Dust Properties toward Cygnus OB2 No. 12: A Reassessment",
+   "year": 2015,
+   "authors": [
+    "Whittet, D. C. B."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "811",
+   "page": "110",
+   "doi": "10.1088/0004-637X/811/2/110",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015AstL...41..351U",
+   "title": "Spectroscopic studies of three Cepheids with high positive pulsation period increments: SZ Cas, BY Cas, and RU Sct",
+   "year": 2015,
+   "authors": [
+    "Usenko, I. A.",
+    "Klochkova, V. G."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy Letters",
+   "volume": "41",
+   "page": "351",
+   "doi": "10.1134/S106377371507004X",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015AstL...41..501U",
+   "title": "Spectroscopic studies of yellow supergiants in the open cluster NGC 129",
+   "year": 2015,
+   "authors": [
+    "Usenko, I. A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy Letters",
+   "volume": "41",
+   "page": "501",
+   "doi": "10.1134/S1063773715090054",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015AstL...41..660U",
+   "title": "Spectroscopic studies of four southern-hemisphere G-K supergiants: HD 192876 (α<SUP>1</SUP> Cap), HD 194215 (HR 7801), HD 206834 (c Cap), and HD 222574 (104 Aqr)",
+   "year": 2015,
+   "authors": [
+    "Usenko, I. A.",
+    "Kniazev, A. Yu.",
+    "Berdnikov, L. N."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy Letters",
+   "volume": "41",
+   "page": "660",
+   "doi": "10.1134/S1063773715110067",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015BAAA...57..145C",
+   "title": "Abundancias químicas de la compañera visible del agujero negro binario V4641 Sgr (XTE J1819-254)",
+   "year": 2015,
+   "authors": [
+    "Cúneo, V. A.",
+    "Jofré, E.",
+    "Pintado, O. I."
+   ],
+   "n_authors": 4,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "57",
+   "page": "145",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015MNRAS.446..842D",
+   "title": "Origins of massive field stars in the Galactic Centre: a spectroscopic study",
+   "year": 2015,
+   "authors": [
+    "Dong, Hui",
+    "Mauerhan, Jon",
+    "Morris, Mark R."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "446",
+   "page": "842",
+   "doi": "10.1093/mnras/stu2116",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015MNRAS.446.1083T",
+   "title": "On the diffuse X-ray emission from the Wolf-Rayet bubble NGC 2359",
+   "year": 2015,
+   "authors": [
+    "Toalá, J. A.",
+    "Guerrero, M. A.",
+    "Chu, Y.-H."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "446",
+   "page": "1083",
+   "doi": "10.1093/mnras/stu2163",
+   "doctype": "article",
+   "arxiv": "1410.2037",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015MNRAS.447.3115J",
+   "title": "Code dependencies of pre-supernova evolution and nucleosynthesis in massive stars: evolution to the end of core helium burning",
+   "year": 2015,
+   "authors": [
+    "Jones, S.",
+    "Hirschi, R.",
+    "Pignatari, M."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "447",
+   "page": "3115",
+   "doi": "10.1093/mnras/stu2657",
+   "doctype": "article",
+   "arxiv": "1412.6518",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015MNRAS.447.3909R",
+   "title": "A Spitzer/IRAC characterization of Galactic AGB and RSG stars",
+   "year": 2015,
+   "authors": [
+    "Reiter, Megan",
+    "Marengo, Massimo",
+    "Hora, Joseph L."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "447",
+   "page": "3909",
+   "doi": "10.1093/mnras/stu2725",
+   "doctype": "article",
+   "arxiv": "1501.02749",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015MNRAS.449L..56D",
+   "title": "Spatially resolved kinematic observations of the planetary nebulae Hen 3-1333 and Hen 2-113.",
+   "year": 2015,
+   "authors": [
+    "Danehkar, A.",
+    "Parker, Q. A."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "449",
+   "page": "L56",
+   "doi": "10.1093/mnrasl/slv022",
+   "doctype": "article",
+   "arxiv": "1503.01551",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015MNRAS.450.3458C",
+   "title": "The infrared and molecular environment surrounding the Wolf-Rayet star WR 130",
+   "year": 2015,
+   "authors": [
+    "Cichowolski, S.",
+    "Suad, L. A.",
+    "Pineault, S."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "450",
+   "page": "3458",
+   "doi": "10.1093/mnras/stv826",
+   "doctype": "article",
+   "arxiv": "1504.04526",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015MNRAS.452.1764R",
+   "title": "A consistent spectral model of WR 136 and its associated bubble NGC 6888",
+   "year": 2015,
+   "authors": [
+    "Reyes-Pérez, J.",
+    "Morisset, C.",
+    "Peña, M."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "452",
+   "page": "1764",
+   "doi": "10.1093/mnras/stv1423",
+   "doctype": "article",
+   "arxiv": "1507.00051",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015MNRAS.452.2911A",
+   "title": "Evidence for a [WR] or WEL-type binary nucleus in the bipolar planetary nebula Vy 1-2",
+   "year": 2015,
+   "authors": [
+    "Akras, S.",
+    "Boumis, P.",
+    "Meaburn, J."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "452",
+   "page": "2911",
+   "doi": "10.1093/mnras/stv1468",
+   "doctype": "article",
+   "arxiv": "1507.00055",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015PASJ...67...19J",
+   "title": "Convection and convective overshooting in stars more massive than 10 M<SUB>☉</SUB>",
+   "year": 2015,
+   "authors": [
+    "Jin, Jie",
+    "Zhu, Chunhua",
+    "Lü, Guoliang"
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "67",
+   "page": "19",
+   "doi": "10.1093/pasj/psu153",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015PASJ...67...90T",
+   "title": "The Central Molecular Zone in H<SUP>13</SUP>CO<SUP>+</SUP> and thermal SiO emission lines",
+   "year": 2015,
+   "authors": [
+    "Tsuboi, Masato",
+    "Miyazaki, Atsushi",
+    "Uehara, Kenta"
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "67",
+   "page": "90",
+   "doi": "10.1093/pasj/psv058",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015PASJ...67..116P",
+   "title": "Constraints on the minor merging and star formation history of the Wolf-Rayet galaxy NGC 5430 through observations",
+   "year": 2015,
+   "authors": [
+    "Pan, Hsi-An",
+    "Kuno, Nario",
+    "Sorai, Kazuo"
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "67",
+   "page": "116",
+   "doi": "10.1093/pasj/psv086",
+   "doctype": "article",
+   "arxiv": "1508.05471",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015PASP..127.1010W",
+   "title": "V-Band, Near-IR, and TiO Photometry of the Semi-Regular Red Supergiant TV Geminorum: Long-Term Quasi-Periodic Changes in Temperature, Radius, and Luminosity",
+   "year": 2015,
+   "authors": [
+    "Wasatonic, Richard P.",
+    "Guinan, Edward F.",
+    "Durbin, Allyn J."
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "127",
+   "page": "1010",
+   "doi": "10.1086/683261",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015PKAS...30..145K",
+   "title": "Near-Infrared Spectroscopy of Young Galactic Supernova Remnants",
+   "year": 2015,
+   "authors": [
+    "KOO, BON-CHUL",
+    "LEE, YONG-HYUN"
+   ],
+   "n_authors": 2,
+   "pub": "Publication of Korean Astronomical Society",
+   "volume": "30",
+   "page": "145",
+   "doi": "10.5303/PKAS.2015.30.2.145",
+   "doctype": "article",
+   "arxiv": "1502.00048",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2015PKAS...30..159D",
+   "title": "Physical and Chemical Properties of Planetary Nebulae with WR-type Nuclei",
+   "year": 2015,
+   "authors": [
+    "Danehkar, Ashkbiz",
+    "Wesson, Roger",
+    "Karakas, Amanda I."
+   ],
+   "n_authors": 4,
+   "pub": "Publication of Korean Astronomical Society",
+   "volume": "30",
+   "page": "159",
+   "doi": "10.5303/PKAS.2015.30.2.159",
+   "doctype": "article",
+   "arxiv": "1411.2191",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

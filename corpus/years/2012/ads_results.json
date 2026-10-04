@@ -1,0 +1,1176 @@
+{
+ "year": 2012,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-02T20:32:09+00:00",
+ "counts": {
+  "Q1": 56
+ },
+ "hits": [
+  {
+   "bibcode": "2012A&A...537A..10M",
+   "title": "Near- and mid-infrared colors of evolved stars in the Galactic plane. The Q1 and Q2 parameters",
+   "year": 2012,
+   "authors": [
+    "Messineo, M.",
+    "Menten, K. M.",
+    "Churchwell, E."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "537",
+   "page": "A10",
+   "doi": "10.1051/0004-6361/201117772",
+   "doctype": "article",
+   "arxiv": "1110.6843",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...538A..14P",
+   "title": "The molecular gas around the luminous blue variable star G24.73+0.69",
+   "year": 2012,
+   "authors": [
+    "Petriella, A.",
+    "Paron, S. A.",
+    "Giacani, E. B."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "538",
+   "page": "A14",
+   "doi": "10.1051/0004-6361/201118394",
+   "doctype": "article",
+   "arxiv": "1111.6043",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...538A..54G",
+   "title": "Analysis of chemical abundances in planetary nebulae with [WC] central stars. I. Line intensities and physical conditions",
+   "year": 2012,
+   "authors": [
+    "García-Rojas, J.",
+    "Peña, M.",
+    "Morisset, C."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "538",
+   "page": "A54",
+   "doi": "10.1051/0004-6361/201118217",
+   "doctype": "article",
+   "arxiv": "1111.4992",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...538A.117R",
+   "title": "Fluorine abundances in dwarf stars of the solar neighbourhood",
+   "year": 2012,
+   "authors": [
+    "Recio-Blanco, A.",
+    "de Laverny, P.",
+    "Worley, C."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "538",
+   "page": "A117",
+   "doi": "10.1051/0004-6361/201118261",
+   "doctype": "article",
+   "arxiv": "1201.3193",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...539A.110M",
+   "title": "On the Eddington limit and Wolf-Rayet stars",
+   "year": 2012,
+   "authors": [
+    "Maeder, A.",
+    "Georgy, C.",
+    "Meynet, G."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "539",
+   "page": "A110",
+   "doi": "10.1051/0004-6361/201118328",
+   "doctype": "article",
+   "arxiv": "1201.5013",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...540A.121D",
+   "title": "NANTEN <SUP>12</SUP>CO (J = 1 → 0) observations around the star WR 55",
+   "year": 2012,
+   "authors": [
+    "Duronea, N. U.",
+    "Arnal, E. M.",
+    "Testori, J. C."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "540",
+   "page": "A121",
+   "doi": "10.1051/0004-6361/201118764",
+   "doctype": "article",
+   "arxiv": "1202.1548",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...540A.144S",
+   "title": "The Galactic WC stars. Stellar parameters from spectral analyses indicate a new evolutionary sequence",
+   "year": 2012,
+   "authors": [
+    "Sander, A.",
+    "Hamann, W.-R.",
+    "Todt, H."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "540",
+   "page": "A144",
+   "doi": "10.1051/0004-6361/201117830",
+   "doctype": "article",
+   "arxiv": "1201.6354",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...540L..12W",
+   "title": "Fundamental properties and atmospheric structure of the red supergiant VY Canis Majoris based on VLTI/AMBER spectro-interferometry",
+   "year": 2012,
+   "authors": [
+    "Wittkowski, M.",
+    "Hauschildt, P. H.",
+    "Arroyo-Torres, B."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "540",
+   "page": "L12",
+   "doi": "10.1051/0004-6361/201219126",
+   "doctype": "article",
+   "arxiv": "1203.5194",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...541A..36V",
+   "title": "SiO maser emission from red supergiants across the Galaxy . I. Targets in massive star clusters",
+   "year": 2012,
+   "authors": [
+    "Verheyen, L.",
+    "Messineo, M.",
+    "Menten, K. M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "541",
+   "page": "A36",
+   "doi": "10.1051/0004-6361/201118265",
+   "doctype": "article",
+   "arxiv": "1203.4727",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...541A.119F",
+   "title": "Ionization structure and chemical abundances of the Wolf-Rayet nebula NGC 6888 with integral field spectroscopy",
+   "year": 2012,
+   "authors": [
+    "Fernández-Martín, A.",
+    "Martín-Gordón, D.",
+    "Vílchez, J. M."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "541",
+   "page": "A119",
+   "doi": "10.1051/0004-6361/201118421",
+   "doctype": "article",
+   "arxiv": "1204.5742",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...541A.145C",
+   "title": "On the nature of the galactic early-B hypergiants",
+   "year": 2012,
+   "authors": [
+    "Clark, J. S.",
+    "Najarro, F.",
+    "Negueruela, I."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "541",
+   "page": "A145",
+   "doi": "10.1051/0004-6361/201117472",
+   "doctype": "article",
+   "arxiv": "1202.3991",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...542A..79C",
+   "title": "The ARAUCARIA project: Grid-based quantitative spectroscopic study of massive blue stars in NGC 55",
+   "year": 2012,
+   "authors": [
+    "Castro, N.",
+    "Urbaneja, M. A.",
+    "Herrero, A."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "542",
+   "page": "A79",
+   "doi": "10.1051/0004-6361/201118253",
+   "doctype": "article",
+   "arxiv": "1203.5115",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...542A.113Y",
+   "title": "Evolution of massive Population III stars with rotation and magnetic fields",
+   "year": 2012,
+   "authors": [
+    "Yoon, S.-C.",
+    "Dierks, A.",
+    "Langer, N."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "542",
+   "page": "A113",
+   "doi": "10.1051/0004-6361/201117769",
+   "doctype": "article",
+   "arxiv": "1201.2364",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...542L..15W",
+   "title": "Terahertz ammonia absorption as a probe of infall in high-mass star forming clumps",
+   "year": 2012,
+   "authors": [
+    "Wyrowski, F.",
+    "Güsten, R.",
+    "Menten, K. M."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "542",
+   "page": "L15",
+   "doi": "10.1051/0004-6361/201218927",
+   "doctype": "article",
+   "arxiv": "1203.3406",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...542L..20S",
+   "title": "Probing the mass and structure of the Ring Nebula in Lyra with SOFIA/GREAT observations of the [CII] 158 micron line",
+   "year": 2012,
+   "authors": [
+    "Sahai, R.",
+    "Morris, M. R.",
+    "Werner, M. W."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "542",
+   "page": "L20",
+   "doi": "10.1051/0004-6361/201219021",
+   "doctype": "article",
+   "arxiv": "1203.6373",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...543A..23P",
+   "title": "Study of the luminous blue variable star candidate G26.47+0.02 and its environment",
+   "year": 2012,
+   "authors": [
+    "Paron, S.",
+    "Combi, J. A.",
+    "Petriella, A."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "543",
+   "page": "A23",
+   "doi": "10.1051/0004-6361/201218919",
+   "doctype": "article",
+   "arxiv": "1205.1469",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...544A..42Z",
+   "title": "The distance and size of the red hypergiant NML Cygni from VLBA and VLA astrometry",
+   "year": 2012,
+   "authors": [
+    "Zhang, B.",
+    "Reid, M. J.",
+    "Menten, K. M."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "544",
+   "page": "A42",
+   "doi": "10.1051/0004-6361/201219587",
+   "doctype": "article",
+   "arxiv": "1207.1850",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...544A..60M",
+   "title": "The ionized gas in the central region of NGC 5253. 2D mapping of the physical and chemical properties",
+   "year": 2012,
+   "authors": [
+    "Monreal-Ibero, A.",
+    "Walsh, J. R.",
+    "Vílchez, J. M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "544",
+   "page": "A60",
+   "doi": "10.1051/0004-6361/201219543",
+   "doctype": "article",
+   "arxiv": "1206.2275",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...545A...4G",
+   "title": "Solar system genealogy revealed by extinct short-lived radionuclides in meteorites",
+   "year": 2012,
+   "authors": [
+    "Gounelle, M.",
+    "Meynet, G."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "545",
+   "page": "A4",
+   "doi": "10.1051/0004-6361/201219031",
+   "doctype": "article",
+   "arxiv": "1208.5879",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...545A..89V",
+   "title": "Molecular gas toward G18.8+1.8",
+   "year": 2012,
+   "authors": [
+    "Vasquez, J.",
+    "Rubio, M.",
+    "Cappa, C. E."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "545",
+   "page": "A89",
+   "doi": "10.1051/0004-6361/201219147",
+   "doctype": "article",
+   "arxiv": "1204.3907",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...545A..99T",
+   "title": "Herschel/HIFI observations of red supergiants and yellow hypergiants. I. Molecular inventory",
+   "year": 2012,
+   "authors": [
+    "Teyssier, D.",
+    "Quintana-Lacaci, G.",
+    "Marston, A. P."
+   ],
+   "n_authors": 20,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "545",
+   "page": "A99",
+   "doi": "10.1051/0004-6361/201219545",
+   "doctype": "article",
+   "arxiv": "1208.3143",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...546A..16R",
+   "title": "Evolved star water maser cloud size determined by star size",
+   "year": 2012,
+   "authors": [
+    "Richards, A. M. S.",
+    "Etoka, S.",
+    "Gray, M. D."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "546",
+   "page": "A16",
+   "doi": "10.1051/0004-6361/201219514",
+   "doctype": "article",
+   "arxiv": "1207.2583",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...546A..94L",
+   "title": "Oxygen-rich dust production in IC 10",
+   "year": 2012,
+   "authors": [
+    "Lebouteiller, V.",
+    "Sloan, G. C.",
+    "Groenewegen, M. A. T."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "546",
+   "page": "A94",
+   "doi": "10.1051/0004-6361/201220087",
+   "doctype": "article",
+   "arxiv": "1209.1023",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...547A..17M",
+   "title": "Near-infrared spectroscopy of the super star cluster in NGC 1705",
+   "year": 2012,
+   "authors": [
+    "Martins, F.",
+    "Förster Schreiber, N. M.",
+    "Eisenhauer, F."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "547",
+   "page": "A17",
+   "doi": "10.1051/0004-6361/201220144",
+   "doctype": "article",
+   "arxiv": "1209.3910",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...547A..83G",
+   "title": "Rotating Wolf-Rayet stars in a post RSG/LBV phase. An evolutionary channel towards long-duration GRBs?",
+   "year": 2012,
+   "authors": [
+    "Gräfener, G.",
+    "Vink, J. S.",
+    "Harries, T. J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "547",
+   "page": "A83",
+   "doi": "10.1051/0004-6361/201118664",
+   "doctype": "article",
+   "arxiv": "1210.1153",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012AJ....144...58K",
+   "title": "The Chandra X-Ray Survey of Planetary Nebulae (ChanPlaNS): Probing Binarity, Magnetic Fields, and Wind Collisions",
+   "year": 2012,
+   "authors": [
+    "Kastner, J. H.",
+    "Montez, R., Jr.",
+    "Balick, B."
+   ],
+   "n_authors": 26,
+   "pub": "The Astronomical Journal",
+   "volume": "144",
+   "page": "58",
+   "doi": "10.1088/0004-6256/144/2/58",
+   "doctype": "article",
+   "arxiv": "1204.6055",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012AcA....62...23Z",
+   "title": "The Very Massive and Hot LMC Star VFTS 682: Progenitor of a Future Dark Gamma-Ray Burst?",
+   "year": 2012,
+   "authors": [
+    "Zhang, D.",
+    "Stanek, K. Z."
+   ],
+   "n_authors": 2,
+   "pub": "Acta Astronomica",
+   "volume": "62",
+   "page": "23",
+   "doi": "10.48550/arXiv.1112.0016",
+   "doctype": "article",
+   "arxiv": "1112.0016",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012Ap.....55..363G",
+   "title": "Radial system of dark globules in Ser OB2",
+   "year": 2012,
+   "authors": [
+    "Gyulbudaghian, A. L."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics",
+   "volume": "55",
+   "page": "363",
+   "doi": "10.1007/s10511-012-9242-9",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...744...23Z",
+   "title": "Distance and Kinematics of the Red Hypergiant VY CMa: Very Long Baseline Array and Very Large Array Astrometry",
+   "year": 2012,
+   "authors": [
+    "Zhang, B.",
+    "Reid, M. J.",
+    "Menten, K. M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "744",
+   "page": "23",
+   "doi": "10.1088/0004-637X/744/1/23",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...744..130K",
+   "title": "Wide-field Infrared Survey Explorer Observations of the Evolution of Massive Star-forming Regions",
+   "year": 2012,
+   "authors": [
+    "Koenig, X. P.",
+    "Leisawitz, D. T.",
+    "Benford, D. J."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "744",
+   "page": "130",
+   "doi": "10.1088/0004-637X/744/2/130",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...745...22G",
+   "title": "The Supernova Triggered Formation and Enrichment of Our Solar System",
+   "year": 2012,
+   "authors": [
+    "Gritschneder, M.",
+    "Lin, D. N. C.",
+    "Murray, S. D."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "745",
+   "page": "22",
+   "doi": "10.1088/0004-637X/745/1/22",
+   "doctype": "article",
+   "arxiv": "1111.0012",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...746....7L",
+   "title": "The First Infrared Study of the Close Environment of a Long Gamma-Ray Burst",
+   "year": 2012,
+   "authors": [
+    "Le Floc'h, Emeric",
+    "Charmandaris, Vassilis",
+    "Gordon, Karl"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "746",
+   "page": "7",
+   "doi": "10.1088/0004-637X/746/1/7",
+   "doctype": "article",
+   "arxiv": "1111.1234",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...746...42F",
+   "title": "Arcsecond Resolution Mapping of Sulfur Dioxide Emission in the Circumstellar Envelope of VY Canis Majoris",
+   "year": 2012,
+   "authors": [
+    "Fu, Roger R.",
+    "Moullet, Arielle",
+    "Patel, Nimesh A."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "746",
+   "page": "42",
+   "doi": "10.1088/0004-637X/746/1/42",
+   "doctype": "article",
+   "arxiv": "1111.7004",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...751...68L",
+   "title": "Triggered Star Formation Surrounding Wolf-Rayet Star HD 211853",
+   "year": 2012,
+   "authors": [
+    "Liu, Tie",
+    "Wu, Yuefang",
+    "Zhang, Huawei"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "751",
+   "page": "68",
+   "doi": "10.1088/0004-637X/751/1/68",
+   "doctype": "article",
+   "arxiv": "1203.4659",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...753...71R",
+   "title": "The Mass-loss Return from Evolved Stars to the Large Magellanic Cloud. VI. Luminosities and Mass-loss Rates on Population Scales",
+   "year": 2012,
+   "authors": [
+    "Riebel, D.",
+    "Srinivasan, S.",
+    "Sargent, B."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "753",
+   "page": "71",
+   "doi": "10.1088/0004-637X/753/1/71",
+   "doctype": "article",
+   "arxiv": "1205.0280",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...753..123C",
+   "title": "Constraints on the Magellanic Clouds' Interaction from the Distribution of OB Stars and the Kinematics of Giants",
+   "year": 2012,
+   "authors": [
+    "Casetti-Dinescu, Dana I.",
+    "Vieira, Katherine",
+    "Girard, Terrence M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "753",
+   "page": "123",
+   "doi": "10.1088/0004-637X/753/2/123",
+   "doctype": "article",
+   "arxiv": "1205.0989",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...754...47S",
+   "title": "High-resolution VLBA Observations of Three 7 mm SiO Masers toward VX Sgr at Five Epochs",
+   "year": 2012,
+   "authors": [
+    "Su, J. B.",
+    "Shen, Z.-Q.",
+    "Chen, X."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "754",
+   "page": "47",
+   "doi": "10.1088/0004-637X/754/1/47",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...757...24G",
+   "title": "Measurement of the Mass and Stellar Population Distribution in M82 with the LBT",
+   "year": 2012,
+   "authors": [
+    "Greco, Johnny P.",
+    "Martini, Paul",
+    "Thompson, Todd A."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "757",
+   "page": "24",
+   "doi": "10.1088/0004-637X/757/1/24",
+   "doctype": "article",
+   "arxiv": "1202.0824",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...758...59S",
+   "title": "Neutron-poor Nickel Isotope Anomalies in Meteorites",
+   "year": 2012,
+   "authors": [
+    "Steele, Robert C. J.",
+    "Coath, Christopher D.",
+    "Regelous, Marcel"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "758",
+   "page": "59",
+   "doi": "10.1088/0004-637X/758/1/59",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012ApJ...760...65F",
+   "title": "Maser Observations of Westerlund 1 and Comprehensive Considerations on Maser Properties of Red Supergiants Associated with Massive Clusters",
+   "year": 2012,
+   "authors": [
+    "Fok, Thomas K. T.",
+    "Nakashima, Jun-ichi",
+    "Yung, Bosco H. K."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "760",
+   "page": "65",
+   "doi": "10.1088/0004-637X/760/1/65",
+   "doctype": "article",
+   "arxiv": "1209.6427",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012KPCB...28..128C",
+   "title": "Abundances and absolute stellar magnitudes for F and G supergiants of Magellanic Clouds",
+   "year": 2012,
+   "authors": [
+    "Chekhonadskikh, F. A."
+   ],
+   "n_authors": 1,
+   "pub": "Kinematics and Physics of Celestial Bodies",
+   "volume": "28",
+   "page": "128",
+   "doi": "10.3103/S0884591312030026",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.419...39M",
+   "title": "A barium central star binary in the Type I diamond ring planetary nebula Abell 70",
+   "year": 2012,
+   "authors": [
+    "Miszalski, B.",
+    "Boffin, H. M. J.",
+    "Frew, D. J."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "419",
+   "page": "39",
+   "doi": "10.1111/j.1365-2966.2011.19667.x",
+   "doctype": "article",
+   "arxiv": "1108.3957",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.419.1455M",
+   "title": "Modelling the optical spectrum of Romano's star",
+   "year": 2012,
+   "authors": [
+    "Maryeva, O.",
+    "Abolmasov, P."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "419",
+   "page": "1455",
+   "doi": "10.1111/j.1365-2966.2011.19802.x",
+   "doctype": "article",
+   "arxiv": "1109.0443",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.419.1871D",
+   "title": "The G305 star-forming complex: the central star clusters Danks 1 and Danks 2",
+   "year": 2012,
+   "authors": [
+    "Davies, Ben",
+    "Clark, J. S.",
+    "Trombley, Christine"
+   ],
+   "n_authors": 10,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "419",
+   "page": "1871",
+   "doi": "10.1111/j.1365-2966.2011.19736.x",
+   "doctype": "article",
+   "arxiv": "1109.0314",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.423..925A",
+   "title": "'Distance mapping' and the 3D structure of BD +30° 3639",
+   "year": 2012,
+   "authors": [
+    "Akras, S.",
+    "Steffen, W."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "423",
+   "page": "925",
+   "doi": "10.1111/j.1365-2966.2012.20928.x",
+   "doctype": "article",
+   "arxiv": "1203.3579",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.423..934M",
+   "title": "IC 4663: the first unambiguous [WN] Wolf-Rayet central star of a planetary nebula",
+   "year": 2012,
+   "authors": [
+    "Miszalski, B.",
+    "Crowther, P. A.",
+    "De Marco, O."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "423",
+   "page": "934",
+   "doi": "10.1111/j.1365-2966.2012.20929.x",
+   "doctype": "article",
+   "arxiv": "1203.3303",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.423.3049G",
+   "title": "Metallicity effects on cosmic Type Ib/c supernovae and gamma-ray burst rates",
+   "year": 2012,
+   "authors": [
+    "Grieco, V.",
+    "Matteucci, F.",
+    "Meynet, G."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "423",
+   "page": "3049",
+   "doi": "10.1111/j.1365-2966.2012.21052.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.424.2139D",
+   "title": "On the nature of supernovae Ib and Ic",
+   "year": 2012,
+   "authors": [
+    "Dessart, Luc",
+    "Hillier, D. John",
+    "Li, Chengdong"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "424",
+   "page": "2139",
+   "doi": "10.1111/j.1365-2966.2012.21374.x",
+   "doctype": "article",
+   "arxiv": "1205.5349",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.424.2358P",
+   "title": "Stellar evolution of massive stars with a radiative α-Ω dynamo",
+   "year": 2012,
+   "authors": [
+    "Potter, Adrian T.",
+    "Chitre, Shashikumar M.",
+    "Tout, Christopher A."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "424",
+   "page": "2358",
+   "doi": "10.1111/j.1365-2966.2012.21409.x",
+   "doctype": "article",
+   "arxiv": "1205.6477",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.425..261B",
+   "title": "Properties of the giant H II regions and bar in the nearby spiral galaxy NGC 5430",
+   "year": 2012,
+   "authors": [
+    "Brière, É.",
+    "Cantin, S.",
+    "Spekkens, K."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "425",
+   "page": "261",
+   "doi": "10.1111/j.1365-2966.2012.21450.x",
+   "doctype": "article",
+   "arxiv": "1206.1656",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.425.1696M",
+   "title": "Modelling the composition of a young star cluster ejecta",
+   "year": 2012,
+   "authors": [
+    "Mollá, Mercedes",
+    "Terlevich, Roberto"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "425",
+   "page": "1696",
+   "doi": "10.1111/j.1365-2966.2012.21607.x",
+   "doctype": "article",
+   "arxiv": "1204.4879",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.426L..56O",
+   "title": "The sudden appearance of CO emission in LHA 115-S 65",
+   "year": 2012,
+   "authors": [
+    "Oksala, M. E.",
+    "Kraus, M.",
+    "Arias, M. L."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "426",
+   "page": "L56",
+   "doi": "10.1111/j.1745-3933.2012.01323.x",
+   "doctype": "article",
+   "arxiv": "1207.6294",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012MNRAS.427..740L",
+   "title": "GMOS-IFU spectroscopy of the compact H II galaxies Tol 0104-388 and Tol 2146-391: the dependence on the properties of the interstellar medium",
+   "year": 2012,
+   "authors": [
+    "Lagos, P.",
+    "Telles, E.",
+    "Nigoche Netro, A."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "427",
+   "page": "740",
+   "doi": "10.1111/j.1365-2966.2012.21944.x",
+   "doctype": "article",
+   "arxiv": "1208.4260",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012PASP..124..128K",
+   "title": "Galactic Structure Toward the Carina Tangent",
+   "year": 2012,
+   "authors": [
+    "Kaltcheva, N. T.",
+    "Golev, V. K."
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "124",
+   "page": "128",
+   "doi": "10.1086/664697",
+   "doctype": "article",
+   "arxiv": "1201.4273",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012PhRvD..86h3007B",
+   "title": "Probing the structure of jet-driven core-collapse supernova and long gamma-ray burst progenitors with high-energy neutrinos",
+   "year": 2012,
+   "authors": [
+    "Bartos, Imre",
+    "Dasgupta, Basudeb",
+    "Márka, Szabolcs"
+   ],
+   "n_authors": 3,
+   "pub": "Physical Review D",
+   "volume": "86",
+   "page": "083007",
+   "doi": "10.1103/PhysRevD.86.083007",
+   "doctype": "article",
+   "arxiv": "1206.0764",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2012RvMP...84...25M",
+   "title": "Rotating massive stars: From first stars to gamma ray bursts",
+   "year": 2012,
+   "authors": [
+    "Maeder, André",
+    "Meynet, Georges"
+   ],
+   "n_authors": 2,
+   "pub": "Reviews of Modern Physics",
+   "volume": "84",
+   "page": "25",
+   "doi": "10.1103/RevModPhys.84.25",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

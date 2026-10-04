@@ -1,0 +1,615 @@
+{
+ "year": 2011,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-04T10:57:32+00:00",
+ "counts": {
+  "Q1": 29
+ },
+ "hits": [
+  {
+   "bibcode": "2011A&A...525A..56R",
+   "title": "Observational evidence for the shrinking of bright maser spots",
+   "year": 2011,
+   "authors": [
+    "Richards, A. M. S.",
+    "Elitzur, M.",
+    "Yates, J. A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "525",
+   "page": "A56",
+   "doi": "10.1051/0004-6361/201015397",
+   "doctype": "article",
+   "arxiv": "1010.4419",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...529A.163O",
+   "title": "Imaging the dynamical atmosphere of the red supergiant Betelgeuse in the CO first overtone lines with VLTI/AMBER",
+   "year": 2011,
+   "authors": [
+    "Ohnaka, K.",
+    "Weigelt, G.",
+    "Millour, F."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "529",
+   "page": "A163",
+   "doi": "10.1051/0004-6361/201016279",
+   "doctype": "article",
+   "arxiv": "1104.0958",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...530A.151C",
+   "title": "A 10-h period revealed in optical spectra of the highly variable WN8 Wolf-Rayet star WR 123",
+   "year": 2011,
+   "authors": [
+    "Chené, A.-N.",
+    "Foellmi, C.",
+    "Marchenko, S. V."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "530",
+   "page": "A151",
+   "doi": "10.1051/0004-6361/201116567",
+   "doctype": "article",
+   "arxiv": "1104.5182",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...530L..14B",
+   "title": "The VLT-FLAMES Tarantula Survey. III. A very massive star in apparent isolation from the massive cluster R136",
+   "year": 2011,
+   "authors": [
+    "Bestenlehner, J. M.",
+    "Vink, J. S.",
+    "Gräfener, G."
+   ],
+   "n_authors": 20,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "530",
+   "page": "L14",
+   "doi": "10.1051/0004-6361/201117043",
+   "doctype": "article",
+   "arxiv": "1105.1775",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...531A..28C",
+   "title": "A VLT/FLAMES survey for massive binaries in Westerlund 1. III. The WC9d binary W239 and implications for massive stellar evolution",
+   "year": 2011,
+   "authors": [
+    "Clark, J. S.",
+    "Ritchie, B. W.",
+    "Negueruela, I."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "531",
+   "page": "A28",
+   "doi": "10.1051/0004-6361/201116990",
+   "doctype": "article",
+   "arxiv": "1105.0776",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...531A.117K",
+   "title": "The close circumstellar environment of Betelgeuse. II. Diffraction-limited spectro-imaging from 7.76 to 19.50 μm with VLT/VISIR",
+   "year": 2011,
+   "authors": [
+    "Kervella, P.",
+    "Perrin, G.",
+    "Chiavassa, A."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "531",
+   "page": "A117",
+   "doi": "10.1051/0004-6361/201116962",
+   "doctype": "article",
+   "arxiv": "1106.5041",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...532A..54S",
+   "title": "The mass-loss return from evolved stars to the Large Magellanic Cloud. V. The GRAMS carbon-star model grid",
+   "year": 2011,
+   "authors": [
+    "Srinivasan, S.",
+    "Sargent, B. A.",
+    "Meixner, M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "532",
+   "page": "A54",
+   "doi": "10.1051/0004-6361/201117033",
+   "doctype": "article",
+   "arxiv": "1106.3256",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...532A.141P",
+   "title": "Integral field spectroscopy of nitrogen overabundant blue compact dwarf galaxies",
+   "year": 2011,
+   "authors": [
+    "Pérez-Montero, E.",
+    "Vílchez, J. M.",
+    "Cedrés, B."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "532",
+   "page": "A141",
+   "doi": "10.1051/0004-6361/201116582",
+   "doctype": "article",
+   "arxiv": "1105.4516",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...533A...9M",
+   "title": "The two components of the evolved massive binary LZ Cephei. Testing the effects of binarity on stellar evolution",
+   "year": 2011,
+   "authors": [
+    "Mahy, L.",
+    "Martins, F.",
+    "Machado, C."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "533",
+   "page": "A9",
+   "doi": "10.1051/0004-6361/201116993",
+   "doctype": "article",
+   "arxiv": "1106.6162",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...533A..25I",
+   "title": "VLT/X-shooter observations of the low-metallicity blue compact dwarf galaxy PHL 293B including a luminous blue variable star",
+   "year": 2011,
+   "authors": [
+    "Izotov, Y. I.",
+    "Guseva, N. G.",
+    "Fricke, K. J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "533",
+   "page": "A25",
+   "doi": "10.1051/0004-6361/201016296",
+   "doctype": "article",
+   "arxiv": "1108.4309",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...535A..22C",
+   "title": "Radiative hydrodynamics simulations of red supergiant stars. IV. Gray versus non-gray opacities",
+   "year": 2011,
+   "authors": [
+    "Chiavassa, A.",
+    "Freytag, B.",
+    "Masseron, T."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "535",
+   "page": "A22",
+   "doi": "10.1051/0004-6361/201117463",
+   "doctype": "article",
+   "arxiv": "1109.3619",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...535A.125K",
+   "title": "Millimeter interferometric observations of FU Orionis-type objects in Cygnus",
+   "year": 2011,
+   "authors": [
+    "Kóspál, Á."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "535",
+   "page": "A125",
+   "doi": "10.1051/0004-6361/201117966",
+   "doctype": "article",
+   "arxiv": "1109.3622",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011AJ....142...43S",
+   "title": "Extended Narrow-line Emission in the Bright Seyfert 1.5 Galaxy HE 2211-3903",
+   "year": 2011,
+   "authors": [
+    "Scharwächter, J.",
+    "Dopita, M. A.",
+    "Zuther, J."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "142",
+   "page": "43",
+   "doi": "10.1088/0004-6256/142/2/43",
+   "doctype": "article",
+   "arxiv": "1106.0300",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011AJ....142...54C",
+   "title": "The Dust Properties of Two Hot R Coronae Borealis Stars and a Wolf-Rayet Central Star of a Planetary Nebula: In Search of a Possible Link",
+   "year": 2011,
+   "authors": [
+    "Clayton, Geoffrey C.",
+    "De Marco, O.",
+    "Whitney, B. A."
+   ],
+   "n_authors": 17,
+   "pub": "The Astronomical Journal",
+   "volume": "142",
+   "page": "54",
+   "doi": "10.1088/0004-6256/142/2/54",
+   "doctype": "article",
+   "arxiv": "1106.0563",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011AJ....142..191G",
+   "title": "Wind Structure and Luminosity Variations in the Wolf-Rayet/Luminous Blue Variable HD 5980",
+   "year": 2011,
+   "authors": [
+    "Georgiev, Leonid",
+    "Koenigsberger, Gloria",
+    "Hillier, D. John"
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "142",
+   "page": "191",
+   "doi": "10.1088/0004-6256/142/6/191",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011ApJ...728...93S",
+   "title": "The Mass-loss Return from Evolved Stars to the Large Magellanic Cloud. IV. Construction and Validation of a Grid of Models for Oxygen-rich AGB Stars, Red Supergiants, and Extreme AGB Stars",
+   "year": 2011,
+   "authors": [
+    "Sargent, Benjamin A.",
+    "Srinivasan, S.",
+    "Meixner, M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "728",
+   "page": "93",
+   "doi": "10.1088/0004-637X/728/2/93",
+   "doctype": "article",
+   "arxiv": "1407.8452",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011ApJ...732....6K",
+   "title": "IRAS 15099-5856: Remarkable Mid-infrared Source with Prominent Crystalline Silicate Emission Embedded in the Supernova Remnant MSH15-52",
+   "year": 2011,
+   "authors": [
+    "Koo, Bon-Chul",
+    "McKee, Christopher F.",
+    "Suh, Kyung-Won"
+   ],
+   "n_authors": 21,
+   "pub": "The Astrophysical Journal",
+   "volume": "732",
+   "page": "6",
+   "doi": "10.1088/0004-637X/732/1/6",
+   "doctype": "article",
+   "arxiv": "1101.4453",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011ApJ...733L..31M",
+   "title": "Heterogeneous Distribution of <SUP>26</SUP>Al at the Birth of the Solar System",
+   "year": 2011,
+   "authors": [
+    "Makide, Kentaro",
+    "Nagashima, Kazuhide",
+    "Krot, Alexander N."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "733",
+   "page": "L31",
+   "doi": "10.1088/2041-8205/733/2/L31",
+   "doctype": "article",
+   "arxiv": "1105.2620",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011ApJ...735...39U",
+   "title": "Blue Luminous Stars in Nearby Galaxies—UIT 005: A Possible Link to the Luminous Blue Variable Stage",
+   "year": 2011,
+   "authors": [
+    "Urbaneja, M. A.",
+    "Herrero, A.",
+    "Lennon, D. J."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "735",
+   "page": "39",
+   "doi": "10.1088/0004-637X/735/1/39",
+   "doctype": "article",
+   "arxiv": "1104.2928",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011ApJ...739L..11U",
+   "title": "Expanded Very Large Array Observations of the Nebula Around G79.29+0.46",
+   "year": 2011,
+   "authors": [
+    "Umana, G.",
+    "Buemi, C. S.",
+    "Trigilio, C."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "739",
+   "page": "L11",
+   "doi": "10.1088/2041-8205/739/1/L11",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011BSRSL..80..440W",
+   "title": "Gone with the wind: Nebulae around LBVs",
+   "year": 2011,
+   "authors": [
+    "Weis, Kerstin"
+   ],
+   "n_authors": 1,
+   "pub": "Bulletin de la Societe Royale des Sciences de Liege",
+   "volume": "80",
+   "page": "440",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011BSRSL..80..714P",
+   "title": "Observational approach to the chemical evolution of high-mass binaries",
+   "year": 2011,
+   "authors": [
+    "Pavlovski, K.",
+    "Southworth, J.",
+    "Tamajo, E."
+   ],
+   "n_authors": 4,
+   "pub": "Bulletin de la Societe Royale des Sciences de Liege",
+   "volume": "80",
+   "page": "714",
+   "doi": "10.48550/arXiv.1010.3206",
+   "doctype": "article",
+   "arxiv": "1010.3206",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011MNRAS.411.1245R",
+   "title": "The halo and rings of the planetary nebula NGC 40 in the mid-infrared",
+   "year": 2011,
+   "authors": [
+    "Ramos-Larios, G.",
+    "Phillips, J. P.",
+    "Cuesta, L. C."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "411",
+   "page": "1245",
+   "doi": "10.1111/j.1365-2966.2010.17756.x",
+   "doctype": "article",
+   "arxiv": "1010.4833",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011MNRAS.411.2076L",
+   "title": "The ionized gas at the centre of IC 10: a possible localized chemical pollution by Wolf-Rayet stars",
+   "year": 2011,
+   "authors": [
+    "López-Sánchez, Á. R.",
+    "Mesa-Delgado, A.",
+    "López-Martín, L."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "411",
+   "page": "2076",
+   "doi": "10.1111/j.1365-2966.2010.17847.x",
+   "doctype": "article",
+   "arxiv": "1010.1806",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011MNRAS.412L..78Y",
+   "title": "A progenitor for the extremely luminous Type Ic supernova 2007bi",
+   "year": 2011,
+   "authors": [
+    "Yoshida, T.",
+    "Umeda, H."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "412",
+   "page": "L78",
+   "doi": "10.1111/j.1745-3933.2011.01008.x",
+   "doctype": "article",
+   "arxiv": "1101.0635",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011MNRAS.414.1667G",
+   "title": "Carbon chemistry in Galactic bulge planetary nebulae",
+   "year": 2011,
+   "authors": [
+    "Guzman-Ramirez, L.",
+    "Zijlstra, A. A.",
+    "Níchuimín, R."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "414",
+   "page": "1667",
+   "doi": "10.1111/j.1365-2966.2011.18502.x",
+   "doctype": "article",
+   "arxiv": "1102.4581",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011MNRAS.415.2844C",
+   "title": "A multifrequency study of the active star-forming complex NGC 6357 - I. Interstellar structures linked to the open cluster Pis 24",
+   "year": 2011,
+   "authors": [
+    "Cappa, C. E.",
+    "Barbá, R.",
+    "Duronea, N. U."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "415",
+   "page": "2844",
+   "doi": "10.1111/j.1365-2966.2011.18902.x",
+   "doctype": "article",
+   "arxiv": "1104.2493",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011MNRAS.416.1456O",
+   "title": "Early magnetic B-type stars: X-ray emission and wind properties",
+   "year": 2011,
+   "authors": [
+    "Oskinova, L. M.",
+    "Todt, H.",
+    "Ignace, R."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "416",
+   "page": "1456",
+   "doi": "10.1111/j.1365-2966.2011.19143.x",
+   "doctype": "article",
+   "arxiv": "1106.0508",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2011MNRAS.418.2532S",
+   "title": "The spectroscopic properties of the nebulae around seven Galactic and LMC Wolf-Rayet stars",
+   "year": 2011,
+   "authors": [
+    "Stock, D. J.",
+    "Barlow, M. J.",
+    "Wesson, R."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "418",
+   "page": "2532",
+   "doi": "10.1111/j.1365-2966.2011.19643.x",
+   "doctype": "article",
+   "arxiv": "1108.3800",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
