@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-10-03T12:40:28+00:00",
+ "generated": "2026-10-04T11:36:28+00:00",
  "corpus_query": "Query version 4 (docs/protocol.md, version 7 (2026-10-02)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -1196,6 +1196,7 @@ window.ATLAS = {
     "α Ori"
    ],
    "found_in": [
+    "2011A&A...529A.163O",
     "2018A&A...609A..67K",
     "2018A&A...618A.143N",
     "2024A&A...681A..17D",
@@ -1231,6 +1232,76 @@ window.ATLAS = {
    ],
    "ascii": "alf Ori",
    "params": [
+    {
+     "target": "Betelgeuse",
+     "param": "spectral_type",
+     "value": "M1-2Ia-Ibe",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...529A.163O"
+    },
+    {
+     "target": "Betelgeuse",
+     "param": "teff",
+     "value": "3690",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3690,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "±54 K; for the continuum-forming layer, from the limb-darkened disk diameter of 42.49 mas",
+     "audit": {
+      "tokens": [
+       "3690"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...529A.163O"
+    },
+    {
+     "target": "Betelgeuse",
+     "param": "luminosity",
+     "value": "1.3e5",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 5.114,
+     "origin": "adopted",
+     "cited": "Harper et al. 2008",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...529A.163O"
+    },
+    {
+     "target": "Betelgeuse",
+     "param": "systemic_velocity",
+     "value": "20",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 20,
+     "origin": "adopted",
+     "cited": "Huggins 1987; Huggins et al. 1994",
+     "note": "heliocentric velocity",
+     "audit": {
+      "tokens": [
+       "20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...529A.163O"
+    },
     {
      "target": "Betelgeuse",
      "param": "systemic_velocity",
@@ -1781,9 +1852,11 @@ window.ATLAS = {
    "id": "alf-sco",
    "status": "curated",
    "names_seen": [
+    "Antares",
     "α Sco"
    ],
    "found_in": [
+    "2017Natur.548..310O",
     "2019MNRAS.489.2595H"
    ],
    "summary": "",
@@ -1816,6 +1889,79 @@ window.ATLAS = {
    ],
    "ascii": "alf Sco",
    "params": [
+    {
+     "target": "Antares",
+     "param": "spectral_type",
+     "value": "red supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017Natur.548..310O"
+    },
+    {
+     "target": "Antares",
+     "param": "distance",
+     "value": "170+35-25",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 0.17,
+     "origin": "adopted",
+     "cited": "van Leeuwen",
+     "note": "from Hipparcos parallax 5.89±1.00 mas",
+     "audit": {
+      "tokens": [
+       "170",
+       "35",
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017Natur.548..310O"
+    },
+    {
+     "target": "Antares",
+     "param": "shell_size",
+     "value": "1.7",
+     "unit": "stellar radii",
+     "limit": "approx",
+     "numeric": 1.7,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "extent of the CO atmosphere, ≈32 mas",
+     "audit": {
+      "tokens": [
+       "1.7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017Natur.548..310O"
+    },
+    {
+     "target": "Antares",
+     "param": "radius",
+     "value": "37.61±0.12",
+     "unit": "mas (angular diameter)",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Mean power-law limb-darkened disc angular diameter over continuum channels (limb-darkening parameter 0.16±0.02); not a linear radius",
+     "audit": {
+      "tokens": [
+       "37.61",
+       "0.12"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017Natur.548..310O"
+    },
     {
      "target": "α Sco",
      "param": "spectral_type",
@@ -1945,8 +2091,9 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "simbad",
-    "otype": "s*r"
+    "from": "spectral_type",
+    "value": "red supergiant",
+    "bibcode": "2017Natur.548..310O"
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
@@ -3230,9 +3377,12 @@ window.ATLAS = {
    "id": "eta-car",
    "status": "curated",
    "names_seen": [
-    "η Car"
+    "η Car",
+    "η Carinae"
    ],
    "found_in": [
+    "2016ApJ...833...48L",
+    "2017ApJ...842...79M",
     "2020ApJ...892L..23M",
     "2020MNRAS.499.5269G",
     "2022ApJ...939L..30B"
@@ -3267,6 +3417,312 @@ window.ATLAS = {
    ],
    "ascii": "eta Car",
    "params": [
+    {
+     "target": "η Carinae",
+     "param": "spectral_type",
+     "value": "luminous blue variable",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...833...48L"
+    },
+    {
+     "target": "η Carinae",
+     "param": "systemic_velocity",
+     "value": "-20",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": -20,
+     "origin": "adopted",
+     "cited": "Smith 2004",
+     "note": "LSR",
+     "audit": {
+      "tokens": [
+       "20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...833...48L"
+    },
+    {
+     "target": "η Carinae",
+     "param": "binarity",
+     "value": "massive interacting binary system",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "periastron 2014.59 (Damineli et al. 2008; Teodoro et al. 2016)",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...833...48L",
+     "multiplicity": "binary",
+     "key_number": null
+    },
+    {
+     "target": "η Carinae",
+     "param": "shell_mass",
+     "value": "at least ten solar masses (perhaps as much as 40)",
+     "unit": "M_sun",
+     "limit": "lower",
+     "numeric": 10,
+     "origin": "adopted",
+     "cited": "Smith et al. 2003, Gomez et al. 2010",
+     "note": "Homunculus, ejected in the Great Eruption",
+     "audit": {
+      "tokens": [
+       "40"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...833...48L"
+    },
+    {
+     "target": "η Carinae",
+     "param": "shell_size",
+     "value": "19",
+     "unit": "arcsec",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Homunculus tip-to-tip length",
+     "audit": {
+      "tokens": [
+       "19"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...833...48L"
+    },
+    {
+     "target": "η Carinae",
+     "param": "expansion_velocity",
+     "value": "700",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 700,
+     "origin": "adopted",
+     "cited": "Currie & Dowling 1999; Davidson 1999",
+     "note": "expansion of each Homunculus lobe",
+     "audit": {
+      "tokens": [
+       "700"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...833...48L"
+    },
+    {
+     "target": "η Carinae",
+     "param": "expansion_velocity",
+     "value": "300",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 300,
+     "origin": "adopted",
+     "cited": "Ishibashi et al. (2003)",
+     "note": "expansion velocity of the little Homunculus (1890s ejection)",
+     "audit": {
+      "tokens": [
+       "300"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...833...48L"
+    },
+    {
+     "target": "η Carinae",
+     "param": "distance",
+     "value": "2.3",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 2.3,
+     "origin": "adopted",
+     "cited": "Allen & Hillier 1993",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "2.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M"
+    },
+    {
+     "target": "η Carinae",
+     "param": "luminosity",
+     "value": "2.96e6",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 6.47,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "IR luminosity L_IR from the 2.4-670 µm SED",
+     "audit": {
+      "tokens": [
+       "2.96"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M"
+    },
+    {
+     "target": "η Carinae",
+     "param": "luminosity",
+     "value": "4.1e6",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 6.61,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "estimate from the average of 1970s photometry",
+     "audit": {
+      "tokens": [
+       "4.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M"
+    },
+    {
+     "target": "η Carinae",
+     "param": "binarity",
+     "value": "binary, e = 0.9, period 5.54 yr",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Damineli et al. 2008a",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M",
+     "multiplicity": "binary",
+     "key_number": "P ≈ 5.54 yr"
+    },
+    {
+     "target": "η Carinae",
+     "param": "shell_mass",
+     "value": "45",
+     "unit": "M_sun",
+     "limit": "lower",
+     "numeric": 45,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "total Homunculus mass from dust models; dust mass 0.25-0.44 M_sun",
+     "audit": {
+      "tokens": [
+       "45"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M"
+    },
+    {
+     "target": "η Carinae",
+     "param": "shell_size",
+     "value": "5 x 7",
+     "unit": "arcsec",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "region containing the bulk of the dust emission",
+     "audit": {
+      "tokens": [
+       "5",
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M"
+    },
+    {
+     "target": "η Carinae",
+     "param": "luminosity",
+     "value": "3.0e6",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 6.48,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "integration of the SED from 1 to 1e6 µm",
+     "audit": {
+      "tokens": [
+       "3.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M"
+    },
+    {
+     "target": "η Carinae",
+     "param": "shell_mass",
+     "value": "0.25",
+     "unit": "M_sun",
+     "limit": "lower",
+     "numeric": 0.25,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dust mass, Model A",
+     "audit": {
+      "tokens": [
+       "0.25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M"
+    },
+    {
+     "target": "η Carinae",
+     "param": "shell_mass",
+     "value": "0.44",
+     "unit": "M_sun",
+     "limit": "lower",
+     "numeric": 0.44,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dust mass, Model B",
+     "audit": {
+      "tokens": [
+       "0.44"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M"
+    },
+    {
+     "target": "η Carinae",
+     "param": "age",
+     "value": "1838-1843",
+     "unit": "yr (epoch of Great Eruption)",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Smith & Gehrz 1998",
+     "note": "Homunculus formed in the Great Eruption",
+     "audit": {
+      "tokens": [
+       "1838",
+       "1843"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...842...79M"
+    },
     {
      "target": "η Car",
      "param": "spectral_type",
@@ -3918,8 +4374,8 @@ window.ATLAS = {
    ],
    "type_source": {
     "from": "spectral_type",
-    "value": "LBV",
-    "bibcode": "2020MNRAS.499.5269G"
+    "value": "luminous blue variable",
+    "bibcode": "2016ApJ...833...48L"
    },
    "simbad_type": "Blue supergiant",
    "sp_class": "B"
@@ -5794,6 +6250,220 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
+   "id": "hd-119796",
+   "status": "curated",
+   "names_seen": [
+    "V766 Cen"
+   ],
+   "found_in": [
+    "2017A&A...597A...9W"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "HD 119796",
+   "resolved_by": "V766 Cen",
+   "name": "HD 119796",
+   "otype": "s*y",
+   "type": "Yellow supergiant",
+   "ra": "13 47 10.86",
+   "dec": "-62 35 22.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20119796",
+   "aliases": [
+    "COO 157A",
+    "HDS 1938",
+    "2MASS J13471085-6235227",
+    "AAVSO 1340-62",
+    "CCDM J13472-6235AC",
+    "CD-61 3988",
+    "CD-61 3988A",
+    "CPC 20.1 4044",
+    "CPD-61 4003",
+    "CSI-61 4003 41",
+    "CSV 7083",
+    "GC 18610",
+    "GEN# +1.00119796",
+    "GSC 09008-03647",
+    "Gaia DR2 5865517646532509568"
+   ],
+   "ascii": "HD 119796",
+   "params": [
+    {
+     "target": "V766 Cen",
+     "param": "spectral_type",
+     "value": "G8 Ia",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Simbad",
+     "note": "paper argues it is a red supergiant rather than a yellow hypergiant",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A...9W"
+    },
+    {
+     "target": "V766 Cen",
+     "param": "teff",
+     "value": "4290 ± 760",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 4290,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Table 3 gives 4287±760",
+     "audit": {
+      "tokens": [
+       "4290",
+       "760"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A...9W"
+    },
+    {
+     "target": "V766 Cen",
+     "param": "luminosity",
+     "value": "5.8±0.4",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.8,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Table 3 gives 5.83±0.40",
+     "audit": {
+      "tokens": [
+       "5.8",
+       "0.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A...9W"
+    },
+    {
+     "target": "V766 Cen",
+     "param": "radius",
+     "value": "1490 ± 540",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 1490,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Table 3 gives 1492±540",
+     "audit": {
+      "tokens": [
+       "1490",
+       "540"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A...9W"
+    },
+    {
+     "target": "V766 Cen",
+     "param": "distance",
+     "value": "3597±540",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 3.597,
+     "origin": "adopted",
+     "cited": "Humphreys (1978)",
+     "note": "OB association R80",
+     "audit": {
+      "tokens": [
+       "3597",
+       "540"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A...9W"
+    },
+    {
+     "target": "V766 Cen",
+     "param": "initial_mass",
+     "value": "25-40",
+     "unit": "M_sun",
+     "limit": "range",
+     "numeric": 32.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from evolutionary tracks; most likely 40 M_sun track without rotation",
+     "audit": {
+      "tokens": [
+       "25",
+       "40"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A...9W"
+    },
+    {
+     "target": "V766 Cen",
+     "param": "current_mass",
+     "value": "27-36",
+     "unit": "M_sun",
+     "limit": "range",
+     "numeric": 31.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "for the 40 M_sun non-rotating track; Table 3 gives 13-36",
+     "audit": {
+      "tokens": [
+       "27",
+       "36"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A...9W"
+    },
+    {
+     "target": "V766 Cen",
+     "param": "binarity",
+     "value": "suggested close low-mass companion, possibly common envelope; also HR 5171B (B0 Ib) at 9.7\"",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Chesneau et al. (2014)",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A...9W",
+     "multiplicity": "suspected",
+     "key_number": "sep. ≈ 9.7 arcsec"
+    },
+    {
+     "target": "V766 Cen",
+     "param": "initial_mass",
+     "value": "40",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 40,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "most likely 40 M_sun track without rotation (Ekström et al. 2012 tracks)",
+     "audit": {
+      "tokens": [
+       "40"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A...9W"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "G8 Ia",
+    "bibcode": "2017A&A...597A...9W"
+   },
+   "simbad_type": "Yellow hypergiant",
+   "sp_class": "G"
+  },
+  {
    "id": "hd-144812",
    "status": "curated",
    "names_seen": [
@@ -6175,6 +6845,323 @@ window.ATLAS = {
    },
    "simbad_type": "Evolved massive star",
    "sp_class": "F"
+  },
+  {
+   "id": "hd-268835",
+   "status": "curated",
+   "names_seen": [
+    "LHA 120-S 73"
+   ],
+   "found_in": [
+    "2016A&A...593A.112K"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "HD 268835",
+   "resolved_by": "LHA 120-S 73",
+   "name": "HD 268835",
+   "otype": "s*b",
+   "type": "B[e] supergiant",
+   "ra": "04 56 47.07",
+   "dec": "-69 50 24.7",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20268835",
+   "aliases": [
+    "2MASS J04564705-6950247",
+    "2MASSI J0456470-695024",
+    "AAVSO 0457-69",
+    "AP J04564705-6950247",
+    "ARDB 75",
+    "ASAS J045647-6950.4",
+    "CD-70 273",
+    "CPD-70 336",
+    "GCRV 23734",
+    "GEN# +1.00268835",
+    "GSC 09165-00859",
+    "GV 115",
+    "Gaia DR1 4655158131209278464",
+    "Gaia DR2 4655158131209278464",
+    "Gaia DR3 4655158131209278464"
+   ],
+   "ascii": "HD 268835",
+   "params": [
+    {
+     "target": "LHA 120-S 73",
+     "param": "spectral_type",
+     "value": "B[e]SG (late B-type supergiant)",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Zickgraf et al. 1986",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "teff",
+     "value": "12000",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 12000,
+     "origin": "adopted",
+     "cited": "Stahl et al. 1983",
+     "note": "also van Genderen et al. 1983",
+     "audit": {
+      "tokens": [
+       "12000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "luminosity",
+     "value": "3e5",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 5.48,
+     "origin": "adopted",
+     "cited": "Stahl et al. 1983",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "luminosity",
+     "value": "4.4e5",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 5.64,
+     "origin": "adopted",
+     "cited": "van Genderen et al. 1983",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "4.4"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "radius",
+     "value": "125",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 125,
+     "origin": "adopted",
+     "cited": "Stahl et al. 1983",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "125"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "radius",
+     "value": "143",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 143,
+     "origin": "adopted",
+     "cited": "van Genderen et al. 1983",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "143"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "initial_mass",
+     "value": "30",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 30,
+     "origin": "adopted",
+     "cited": "Stahl et al. 1983",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "30"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "current_mass",
+     "value": "37",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 37,
+     "origin": "adopted",
+     "cited": "van Genderen et al. 1983",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "37"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "current_mass",
+     "value": "27",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 27,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "pre-RSG state, from LMC rotating tracks (Meynet & Maeder 2005)",
+     "audit": {
+      "tokens": [
+       "27"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "mass_loss_rate",
+     "value": "6e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 6e-06,
+     "origin": "adopted",
+     "cited": "Muratorio & Friedjung 1988",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "mass_loss_rate",
+     "value": "3e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 3e-05,
+     "origin": "adopted",
+     "cited": "Stahl et al. 1983",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "systemic_velocity",
+     "value": "261",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 261,
+     "origin": "adopted",
+     "cited": "Aret et al. (2012)",
+     "note": "stellar radial velocity",
+     "audit": {
+      "tokens": [
+       "261"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "shell_size",
+     "value": "23",
+     "unit": "AU",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO ring radius for 30 M_sun; 20.7 AU for 27 M_sun (Table 5)",
+     "audit": {
+      "tokens": [
+       "23"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "expansion_velocity",
+     "value": "300",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 300,
+     "origin": "adopted",
+     "cited": "",
+     "note": "wind terminal velocity from low-resolution UV absorption spectrum",
+     "audit": {
+      "tokens": [
+       "300"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    },
+    {
+     "target": "LHA 120-S 73",
+     "param": "shell_size",
+     "value": "15.7-93.6",
+     "unit": "AU",
+     "limit": "range",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "radii of the four Keplerian gas rings for M = 27 M_sun (Table 5)",
+     "audit": {
+      "tokens": [
+       "15.7",
+       "93.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...593A.112K"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "B[e]SG (late B-type supergiant)",
+    "bibcode": "2016A&A...593A.112K"
+   },
+   "simbad_type": "Blue supergiant",
+   "sp_class": null
   },
   {
    "id": "hd-269953",
@@ -7246,6 +8233,228 @@ window.ATLAS = {
    "sp_class": null
   },
   {
+   "id": "iras-05280-6910",
+   "status": "curated",
+   "names_seen": [
+    "IRAS 05280−6910"
+   ],
+   "found_in": [
+    "2016MNRAS.462.2995M"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": false,
+   "name": "IRAS 05280−6910",
+   "type": "Red supergiant",
+   "aliases": [],
+   "ascii": "IRAS 05280−6910",
+   "params": [
+    {
+     "target": "IRAS 05280−6910",
+     "param": "teff",
+     "value": "3000",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3000,
+     "origin": "adopted",
+     "cited": "Boyer et al. 2010",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "luminosity",
+     "value": "2.2e5",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 5.342,
+     "origin": "adopted",
+     "cited": "Boyer et al. 2010",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "2.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "radius",
+     "value": "1.21e14",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": 1738,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "=1738 R_sun, computed from luminosity and Teff; numeric in R_sun",
+     "audit": {
+      "tokens": [
+       "1.21"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "mass_loss_rate",
+     "value": "3e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0003,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "gas mass-loss rate from SED+CO modelling, gas-to-dust 500",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "mass_loss_rate",
+     "value": "1e-3",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 0.001,
+     "origin": "adopted",
+     "cited": "Boyer et al. (2010)",
+     "note": "IR-based, Table 4",
+     "audit": {
+      "tokens": [
+       "10-3"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "expansion_velocity",
+     "value": "17",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 17,
+     "origin": "adopted",
+     "cited": "Marshall et al. 2004",
+     "note": "from OH maser",
+     "audit": {
+      "tokens": [
+       "17"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "systemic_velocity",
+     "value": "270",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 270,
+     "origin": "adopted",
+     "cited": "Marshall et al. 2004",
+     "note": "LMC systemic velocity",
+     "audit": {
+      "tokens": [
+       "270"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "distance",
+     "value": "50",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 50,
+     "origin": "adopted",
+     "cited": "Pietrzynski et al. 2013",
+     "note": "LMC distance",
+     "audit": {
+      "tokens": [
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "spectral_type",
+     "value": "RSG",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "mass_loss_rate",
+     "value": "5e-7",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 5e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dust mass-loss rate, Sect. 5.3",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "mass_loss_rate",
+     "value": "2e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0002,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "gas mass-loss rate quoted in Sect. 5.3 for the gas-input budget",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "RSG",
+    "bibcode": "2016MNRAS.462.2995M"
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
+  },
+  {
    "id": "iras-18576+0341",
    "status": "curated",
    "names_seen": [
@@ -7598,12 +8807,389 @@ window.ATLAS = {
    "sp_class": null
   },
   {
+   "id": "iras-19312+1950",
+   "status": "curated",
+   "names_seen": [
+    "IRAS 19312+1950"
+   ],
+   "found_in": [
+    "2016ApJ...825...16N"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "IRAS 19312+1950",
+   "resolved_by": "IRAS 19312+1950",
+   "name": "IRAS 19312+1950",
+   "otype": "Y*O",
+   "type": "Evolved massive star",
+   "ra": "19 33 24.24",
+   "dec": "+19 56 55.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2019312%2B1950",
+   "aliases": [
+    "2MASS J19332424+1956556",
+    "AGAL G055.371+00.184",
+    "AKARI-FIS-V1 J1933238+195655",
+    "AKARI-IRC-V1 J1933242+195655",
+    "BGPS G055.372+00.185",
+    "BGPSv2 G055.369+00.186",
+    "HIGALBM G055.3710+00.1860",
+    "HIGALP B055.3711+00.1859",
+    "HIGALP L055.3716+00.1863",
+    "HIGALP M055.3713+00.1864",
+    "HIGALP R055.3711+00.1862",
+    "HIGALP S055.3710+00.1863",
+    "IRAS 19312+1950",
+    "MSX6C G055.3704+00.1858",
+    "OH 055.371+00.185"
+   ],
+   "ascii": "IRAS 19312+1950",
+   "params": [
+    {
+     "target": "IRAS 19312+1950",
+     "param": "distance",
+     "value": "3.8",
+     "unit": "kpc",
+     "limit": "approx",
+     "numeric": 3.8,
+     "origin": "adopted",
+     "cited": "Imai et al. 2011",
+     "note": "trigonometric parallax",
+     "audit": {
+      "tokens": [
+       "3.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "luminosity",
+     "value": "2.63e4",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 4.42,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SED fit with A(V)=16.3, D=3.8 kpc",
+     "audit": {
+      "tokens": [
+       "2.63"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "teff",
+     "value": "2100 ± 700",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 2100,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "blackbody fit to the photospheric component for A(V)=16.3",
+     "audit": {
+      "tokens": [
+       "2100",
+       "700"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "mass_loss_rate",
+     "value": "1e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0001,
+     "origin": "adopted",
+     "cited": "Nakashima et al. 2004; Nakashima & Deguchi 2005",
+     "note": "assumed for the bow-shock model",
+     "audit": {
+      "tokens": [
+       "10-4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "expansion_velocity",
+     "value": "25",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 25,
+     "origin": "adopted",
+     "cited": "Nakashima et al. 2004; Nakashima & Deguchi 2005",
+     "note": "wind velocity",
+     "audit": {
+      "tokens": [
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "systemic_velocity",
+     "value": "35",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 35,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "13CO peak velocity",
+     "audit": {
+      "tokens": [
+       "35"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "shell_mass",
+     "value": "225-478",
+     "unit": "M_sun",
+     "limit": "range",
+     "numeric": 351.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "LTE gas mass of the surrounding molecular component (Tex 10-40 K)",
+     "audit": {
+      "tokens": [
+       "225",
+       "478"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "shell_size",
+     "value": "5.1e18 x 6.8e18",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "90'' x 120'' CO emission region at 3.8 kpc",
+     "audit": {
+      "tokens": [
+       "5.1",
+       "6.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "spectral_type",
+     "value": "M-type supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Cooper et al. 2013",
+     "note": "the paper favours an RSG classification",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "luminosity",
+     "value": "2.06e4",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 4.31,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SED fit with A(V)=0, D=3.8 kpc",
+     "audit": {
+      "tokens": [
+       "2.06"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "luminosity",
+     "value": "1.54e6",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 6.19,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SED fit with A(V)=30.98, considered unreliable",
+     "audit": {
+      "tokens": [
+       "1.54"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "luminosity",
+     "value": "9.6e3",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 3.98,
+     "origin": "adopted",
+     "cited": "Cooper et al. 2013",
+     "note": "at 3.1 kpc",
+     "audit": {
+      "tokens": [
+       "9.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "luminosity",
+     "value": "1.37e4",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 4.14,
+     "origin": "adopted",
+     "cited": "Lumsden et al. 2013",
+     "note": "at 3.7 kpc",
+     "audit": {
+      "tokens": [
+       "1.37"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "teff",
+     "value": "1100 ± 400",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 1100,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "blackbody fit for A(V)=0",
+     "audit": {
+      "tokens": [
+       "1100",
+       "400"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "teff",
+     "value": "13000 ± 4800",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 13000,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "blackbody fit for A(V)=30.98, considered too high/unreliable",
+     "audit": {
+      "tokens": [
+       "13000",
+       "4800"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "distance",
+     "value": "3.1",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 3.1,
+     "origin": "adopted",
+     "cited": "Cooper et al. 2013",
+     "note": "distance used by Cooper et al. for luminosity",
+     "audit": {
+      "tokens": [
+       "3.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "distance",
+     "value": "3.7",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 3.7,
+     "origin": "adopted",
+     "cited": "Lumsden et al. 2013",
+     "note": "distance used by Lumsden et al. for luminosity",
+     "audit": {
+      "tokens": [
+       "3.7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    },
+    {
+     "target": "IRAS 19312+1950",
+     "param": "shell_size",
+     "value": "7.1e18",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "apex distance R0 of possible bow shock (125'' at 3.8 kpc, ~2.3 pc)",
+     "audit": {
+      "tokens": [
+       "7.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...825...16N"
+    }
+   ],
+   "type_source": {
+    "from": "none"
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "M"
+  },
+  {
    "id": "irc-+10420",
    "status": "curated",
    "names_seen": [
-    "IRC +10420"
+    "IRC +10420",
+    "IRC+10420"
    ],
    "found_in": [
+    "2016A&A...589A..74D",
+    "2016A&A...592A..51Q",
+    "2017ApJ...851...65D",
     "2022MNRAS.510..383A"
    ],
    "summary": "",
@@ -7613,7 +9199,7 @@ window.ATLAS = {
    "resolved_by": "IRC +10420",
    "name": "IRC +10420",
    "otype": "pA*",
-   "type": "Yellow hypergiant",
+   "type": "Yellow supergiant",
    "ra": "19 26 48.09",
    "dec": "+11 21 16.7",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRC%20%2B10420",
@@ -7636,6 +9222,377 @@ window.ATLAS = {
    ],
    "ascii": "IRC +10420",
    "params": [
+    {
+     "target": "IRC +10420",
+     "param": "spectral_type",
+     "value": "F8Ia+e",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 1",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...589A..74D"
+    },
+    {
+     "target": "IRC +10420",
+     "param": "systemic_velocity",
+     "value": "+76.5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 76.5,
+     "origin": "adopted",
+     "cited": "",
+     "note": "VLSR adopted in Table 1",
+     "audit": {
+      "tokens": [
+       "76.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...589A..74D"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "spectral_type",
+     "value": "F8Ia to A5Ia",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Klochkova et al. 1997",
+     "note": "changed in 20 yr",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "luminosity",
+     "value": "5e5",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 5.7,
+     "origin": "adopted",
+     "cited": "Tiffany et al. 2010",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "initial_mass",
+     "value": "50",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 50,
+     "origin": "adopted",
+     "cited": "Tiffany et al. 2010; Nieuwenhuijzen & de Jager 2000",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "teff",
+     "value": "8500",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 8500,
+     "origin": "adopted",
+     "cited": "Nieuwenhuijzen & de Jager 2000",
+     "note": "value in 1997",
+     "audit": {
+      "tokens": [
+       "8500"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "systemic_velocity",
+     "value": "76",
+     "unit": "km/s",
+     "limit": "none",
+     "numeric": 76,
+     "origin": "adopted",
+     "cited": "",
+     "note": "vLSR",
+     "audit": {
+      "tokens": [
+       "76"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "expansion_velocity",
+     "value": "37",
+     "unit": "km/s",
+     "limit": "approx",
+     "numeric": 37,
+     "origin": "adopted",
+     "cited": "Castro-Carrizo et al. 2007",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "37"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "shell_size",
+     "value": "5e17",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Castro-Carrizo et al. 2007",
+     "note": "extent of detached CSE",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "mass_loss_rate",
+     "value": "3e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0003,
+     "origin": "adopted",
+     "cited": "Castro-Carrizo et al. 2007",
+     "note": "peak of two ejection episodes",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "shell_mass",
+     "value": "1",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 1,
+     "origin": "adopted",
+     "cited": "Castro-Carrizo et al. 2007",
+     "note": "total CSE mass",
+     "audit": {
+      "tokens": [
+       "1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "shell_size",
+     "value": "1e17",
+     "unit": "cm",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Castro-Carrizo et al. 2001",
+     "note": "radius of SiO emitting shell",
+     "audit": {
+      "tokens": [
+       "1017"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..51Q"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "distance",
+     "value": "5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5,
+     "origin": "adopted",
+     "cited": "Humphreys et al. (2002)",
+     "note": "Humphreys et al. give a range of 4-6 kpc",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...851...65D"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "spectral_type",
+     "value": "F8 I+a",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Humphreys et al. 1973",
+     "note": "classification from 1973; the star had evolved to spectral type A by the 1990s",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...851...65D"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "systemic_velocity",
+     "value": "74",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 74,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "LSR; the Fig. 3 caption gives 73.9",
+     "audit": {
+      "tokens": [
+       "74"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...851...65D"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "expansion_velocity",
+     "value": "41",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 41,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from the 28SiO J=1-0 line width",
+     "audit": {
+      "tokens": [
+       "41"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...851...65D"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "mass_loss_rate",
+     "value": "2e-3",
+     "unit": "M_sun/yr",
+     "limit": "none",
+     "numeric": 0.002,
+     "origin": "adopted",
+     "cited": "Shenoy et al. (2016)",
+     "note": "average rate until about 2000 yr ago",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...851...65D"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "distance",
+     "value": "4-6",
+     "unit": "kpc",
+     "limit": "range",
+     "numeric": 5,
+     "origin": "adopted",
+     "cited": "Humphreys et al. (2002)",
+     "note": "range argued by Humphreys et al.; 5 kpc adopted",
+     "audit": {
+      "tokens": [
+       "4",
+       "6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...851...65D"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "spectral_type",
+     "value": "A",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Oudmaijer et al. 1996, Klochkova et al. 1997",
+     "note": "spectral type by the 1990s",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...851...65D"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "expansion_velocity",
+     "value": "38",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 38,
+     "origin": "adopted",
+     "cited": "",
+     "note": "expansion velocity used in the radiative transfer model",
+     "audit": {
+      "tokens": [
+       "38"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...851...65D"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "shell_size",
+     "value": "8",
+     "unit": "arcsec",
+     "limit": "approx",
+     "numeric": 8,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "diameter of the 28SiO J=1-0 emission",
+     "audit": {
+      "tokens": [
+       "8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017ApJ...851...65D"
+    },
     {
      "target": "IRC +10420",
      "param": "spectral_type",
@@ -7728,11 +9685,11 @@ window.ATLAS = {
    ],
    "type_source": {
     "from": "spectral_type",
-    "value": "YHG",
-    "bibcode": "2022MNRAS.510..383A"
+    "value": "F8 I+a",
+    "bibcode": "2017ApJ...851...65D"
    },
    "simbad_type": "Evolved massive star",
-   "sp_class": null
+   "sp_class": "F"
   },
   {
    "id": "kw-sgr",
@@ -9490,6 +11447,123 @@ window.ATLAS = {
    "sp_class": null
   },
   {
+   "id": "mr-80",
+   "status": "curated",
+   "names_seen": [
+    "WR104"
+   ],
+   "found_in": [
+    "2017MNRAS.468.2416M"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "MR  80",
+   "resolved_by": "WR104",
+   "name": "MR 80",
+   "otype": "WR*",
+   "type": "Wolf-Rayet star",
+   "ra": "18 02 04.12",
+   "dec": "-23 37 42.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MR%20%2080",
+   "aliases": [
+    "2MASS J18020412-2337419",
+    "ASAS J180205-2337.7",
+    "BAaDE ad3a-06452",
+    "CSI-23-17590",
+    "Gaia DR2 4069167258796371712",
+    "Gaia DR3 4069167258796371712",
+    "Had V82",
+    "IRAS 17590-2337",
+    "IRC -20417",
+    "JP11 5559",
+    "MR 80",
+    "MSX6C G006.4432-00.4858",
+    "RAFGL 2048",
+    "TIC 110170548",
+    "UCAC2 22296214"
+   ],
+   "ascii": "MR 80",
+   "params": [
+    {
+     "target": "WR104",
+     "param": "binarity",
+     "value": "colliding-wind (or candidate) WC+O binary",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M",
+     "multiplicity": "suspected",
+     "key_number": null
+    },
+    {
+     "target": "WR104",
+     "param": "luminosity",
+     "value": "5.2",
+     "unit": "log L/L_sun",
+     "limit": "lower",
+     "numeric": 5.2,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "average for WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "5.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR104",
+     "param": "teff",
+     "value": "40000",
+     "unit": "K",
+     "limit": "lower",
+     "numeric": 40000,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "40000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR104",
+     "param": "spectral_type",
+     "value": "WC",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "one of five dust-producing WC stars",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "WR*"
+   },
+   "simbad_type": "Wolf-Rayet star",
+   "sp_class": null
+  },
+  {
    "id": "mu-cep",
    "status": "curated",
    "names_seen": [
@@ -10155,9 +12229,11 @@ window.ATLAS = {
    "id": "mwc-137",
    "status": "curated",
    "names_seen": [
-    "MWC 137"
+    "MWC 137",
+    "MWC137"
    ],
    "found_in": [
+    "2017AJ....154..186K",
     "2018MNRAS.480..320M"
    ],
    "summary": "",
@@ -10167,7 +12243,7 @@ window.ATLAS = {
    "resolved_by": "MWC 137",
    "name": "MWC 137",
    "otype": "Ae*",
-   "type": "Evolved massive star",
+   "type": "B[e] supergiant",
    "ra": "06 18 45.52",
    "dec": "+15 16 52.2",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=EM%2A%20MWC%20%20137",
@@ -10190,6 +12266,95 @@ window.ATLAS = {
    ],
    "ascii": "MWC 137",
    "params": [
+    {
+     "target": "MWC137",
+     "param": "spectral_type",
+     "value": "B[e] supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017AJ....154..186K"
+    },
+    {
+     "target": "MWC137",
+     "param": "systemic_velocity",
+     "value": "42.0±0.6",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 42,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "heliocentric, from symmetric forbidden emission lines",
+     "audit": {
+      "tokens": [
+       "42.0",
+       "0.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017AJ....154..186K"
+    },
+    {
+     "target": "MWC137",
+     "param": "distance",
+     "value": "5.2",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.2,
+     "origin": "adopted",
+     "cited": "Mehner et al. (2016)",
+     "note": "spectroscopic distance 5.2±1.4 kpc",
+     "audit": {
+      "tokens": [
+       "5.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017AJ....154..186K"
+    },
+    {
+     "target": "MWC137",
+     "param": "current_mass",
+     "value": "10-15",
+     "unit": "M_sun",
+     "limit": "range",
+     "numeric": 12.5,
+     "origin": "adopted",
+     "cited": "Mehner et al. (2016)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "10-15"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017AJ....154..186K"
+    },
+    {
+     "target": "MWC137",
+     "param": "age",
+     "value": "> 3",
+     "unit": "Myr",
+     "limit": "lower",
+     "numeric": 3,
+     "origin": "adopted",
+     "cited": "Mehner et al. (2016)",
+     "note": "cluster age",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017AJ....154..186K"
+    },
     {
      "target": "MWC 137",
      "param": "current_mass",
@@ -10228,7 +12393,9 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "spectral_type",
+    "value": "B[e] supergiant",
+    "bibcode": "2017AJ....154..186K"
    },
    "simbad_type": "Evolved massive star",
    "sp_class": null
@@ -10438,6 +12605,7 @@ window.ATLAS = {
     "NML Cyg"
    ],
    "found_in": [
+    "2016A&A...589A..74D",
     "2018A&A...618A.143N",
     "2021ApJ...920L..38S",
     "2022AJ....164..230S",
@@ -10474,6 +12642,42 @@ window.ATLAS = {
    ],
    "ascii": "NML Cyg",
    "params": [
+    {
+     "target": "NML Cyg",
+     "param": "systemic_velocity",
+     "value": "-0.8",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -0.8,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO line centroid, Table A.1, 21 Jan 2014",
+     "audit": {
+      "tokens": [
+       "0.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...589A..74D"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "systemic_velocity",
+     "value": "-1",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -1,
+     "origin": "adopted",
+     "cited": "",
+     "note": "VLSR in Table 1 (garbled in source text; assignment by alphabetical order of red supergiants, consistent with Table A.1 centroids)",
+     "audit": {
+      "tokens": [
+       "1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...589A..74D"
+    },
     {
      "target": "NML Cyg",
      "param": "distance",
@@ -11647,6 +13851,118 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
+   "id": "rafgl-2179",
+   "status": "curated",
+   "names_seen": [
+    "WR118"
+   ],
+   "found_in": [
+    "2017MNRAS.468.2416M"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "RAFGL 2179",
+   "resolved_by": "WR118",
+   "name": "RAFGL 2179",
+   "otype": "WR*",
+   "type": "Wolf-Rayet star",
+   "ra": "18 31 42.21",
+   "dec": "-09 59 16.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=RAFGL%202179",
+   "aliases": [
+    "2MASS J18314220-0959166",
+    "AKARI-IRC-V1 J1831422-095916",
+    "Gaia DR2 4155846540722266496",
+    "Gaia DR3 4155846540722266496",
+    "IRAS 18289-1001",
+    "RAFGL 2179",
+    "TIC 215789842",
+    "WISE J183142.34-095920.2",
+    "WISEA J183142.22-095916.9",
+    "WR 118"
+   ],
+   "ascii": "RAFGL 2179",
+   "params": [
+    {
+     "target": "WR118",
+     "param": "binarity",
+     "value": "potential 'pinwheel' binary",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Millour et al. 2009",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M",
+     "multiplicity": "binary",
+     "key_number": null
+    },
+    {
+     "target": "WR118",
+     "param": "luminosity",
+     "value": "5.2",
+     "unit": "log L/L_sun",
+     "limit": "lower",
+     "numeric": 5.2,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "average for WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "5.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR118",
+     "param": "teff",
+     "value": "40000",
+     "unit": "K",
+     "limit": "lower",
+     "numeric": 40000,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "40000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR118",
+     "param": "spectral_type",
+     "value": "WC",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "one of five dust-producing WC stars",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "WR*"
+   },
+   "simbad_type": "Wolf-Rayet star",
+   "sp_class": null
+  },
+  {
    "id": "rho-cas",
    "status": "curated",
    "names_seen": [
@@ -12069,6 +14385,273 @@ window.ATLAS = {
    },
    "simbad_type": "Evolved massive star",
    "sp_class": "F"
+  },
+  {
+   "id": "s-per",
+   "status": "curated",
+   "names_seen": [
+    "S Per"
+   ],
+   "found_in": [
+    "2011A&A...525A..56R",
+    "2016A&A...589A..74D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* S Per",
+   "resolved_by": "S Per",
+   "name": "S Per",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "02 22 51.71",
+   "dec": "+58 35 11.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20S%20Per",
+   "aliases": [
+    "2MASS J02225173+5835112",
+    "AAVSO 0215+58",
+    "AG+58 255",
+    "BD+57 552",
+    "CCDM J02229+5836A",
+    "CSI+57 552 2",
+    "DO 25619",
+    "GC 2843",
+    "GCRV 27308",
+    "GEN# +1.00014528",
+    "GSC 03698-03073",
+    "Gaia DR2 459101393719884800",
+    "Gaia DR3 459101393719884800",
+    "HD 14528",
+    "HIC 11093"
+   ],
+   "ascii": "S Per",
+   "params": [
+    {
+     "target": "S Per",
+     "param": "systemic_velocity",
+     "value": "-38.5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -38.5,
+     "origin": "adopted",
+     "cited": "Diamond et al. (1987)",
+     "note": "LSR",
+     "audit": {
+      "tokens": [
+       "38.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "distance",
+     "value": "2312",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 2.312,
+     "origin": "adopted",
+     "cited": "Mayne & Naylor (2008)",
+     "note": "2.3 kpc used in the calculations",
+     "audit": {
+      "tokens": [
+       "2312"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "teff",
+     "value": "3550",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3550,
+     "origin": "adopted",
+     "cited": "Levesque et al. (2005)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3550"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "radius",
+     "value": "8.0",
+     "unit": "AU",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "H94, L05",
+     "note": "3.5 ± 1.5 mas; average of values from spectral fits",
+     "audit": {
+      "tokens": [
+       "8.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "expansion_velocity",
+     "value": "22",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 22,
+     "origin": "this_paper",
+     "note": "outer H2O maser shell velocity vo, 1999 epoch (16 km/s in 1994, an underestimate)",
+     "cited": "",
+     "audit": {
+      "tokens": [
+       "22"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "shell_size",
+     "value": "39-175",
+     "unit": "AU",
+     "limit": "range",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "inner and outer radii of the H2O maser shell, 1999 epoch",
+     "audit": {
+      "tokens": [
+       "39",
+       "175"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "radius",
+     "value": "3.5 ± 1.5",
+     "unit": "mas",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "H94, L05",
+     "note": "angular radius; average of values deduced from spectral fits (Table 1)",
+     "audit": {
+      "tokens": [
+       "3.5",
+       "1.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "distance",
+     "value": "2.3",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 2.3,
+     "origin": "adopted",
+     "cited": "RYC99",
+     "note": "distance used in the calculations, for consistency with RYC99 (Table 1 caption)",
+     "audit": {
+      "tokens": [
+       "2.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "expansion_velocity",
+     "value": "16",
+     "unit": "km s-1",
+     "limit": "lower",
+     "numeric": 16,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "outer H2O maser shell velocity vo, 1994 epoch; probably an underestimate (Table 2)",
+     "audit": {
+      "tokens": [
+       "16"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "shell_size",
+     "value": "55-175",
+     "unit": "AU",
+     "limit": "range",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "inner and outer radii of the H2O maser shell, 1994 epoch (Table 2)",
+     "audit": {
+      "tokens": [
+       "55",
+       "175"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "expansion_velocity",
+     "value": "8.0",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 8,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "inner H2O maser shell velocity vi, 1999 epoch (9.0 km/s in 1994) (Table 2)",
+     "audit": {
+      "tokens": [
+       "8.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2011A&A...525A..56R"
+    },
+    {
+     "target": "S Per",
+     "param": "systemic_velocity",
+     "value": "-41.5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -41.5,
+     "origin": "adopted",
+     "cited": "",
+     "note": "VLSR in Table 1, which is garbled in the source text",
+     "audit": {
+      "tokens": [
+       "41.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...589A..74D"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
   },
   {
    "id": "stephenson-2-dfk-52",
@@ -13679,6 +16262,8 @@ window.ATLAS = {
     "VX Sgr"
    ],
    "found_in": [
+    "2016A&A...589A..74D",
+    "2017A&A...603A..77H",
     "2018ApJ...859...14X",
     "2020A&A...638A..19B",
     "2022A&A...660A..94G",
@@ -13717,6 +16302,112 @@ window.ATLAS = {
    ],
    "ascii": "VX Sgr",
    "params": [
+    {
+     "target": "VX Sgr",
+     "param": "systemic_velocity",
+     "value": "5.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 5.3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO line centroid, Table A.1, Jul-Aug 2014",
+     "audit": {
+      "tokens": [
+       "5.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...589A..74D"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "systemic_velocity",
+     "value": "+5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 5,
+     "origin": "adopted",
+     "cited": "",
+     "note": "VLSR in Table 1 (garbled in source text; assignment consistent with Table A.1 centroids)",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...589A..74D"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "distance",
+     "value": "1.6",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.6,
+     "origin": "adopted",
+     "cited": "Chen et al. 2007",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..77H"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "spectral_type",
+     "value": "M4-M10",
+     "unit": "",
+     "limit": "range",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "AAVSO",
+     "note": "RSG",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..77H"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "mass_loss_rate",
+     "value": "6.3e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 6.3e-05,
+     "origin": "adopted",
+     "cited": "De Beck et al. (2010)",
+     "note": "scaled to adopted distance",
+     "audit": {
+      "tokens": [
+       "6.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..77H"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "expansion_velocity",
+     "value": "30",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 30,
+     "origin": "adopted",
+     "cited": "GA98",
+     "note": "terminal velocity",
+     "audit": {
+      "tokens": [
+       "30"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..77H"
+    },
     {
      "target": "VX Sgr",
      "param": "distance",
@@ -14826,6 +17517,10 @@ window.ATLAS = {
     "VYCMa"
    ],
    "found_in": [
+    "2016A&A...589A..74D",
+    "2016A&A...592A..76D",
+    "2017A&A...603A..77H",
+    "2017A&A...603A..92V",
     "2018A&A...618A.143N",
     "2019A&A...627A.114K",
     "2019ApJ...874L..26H",
@@ -14876,6 +17571,491 @@ window.ATLAS = {
     }
    },
    "params": [
+    {
+     "target": "VY CMa",
+     "param": "systemic_velocity",
+     "value": "17.2",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 17.2,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO line centroid, Table A.1, 12 Jan 2014",
+     "audit": {
+      "tokens": [
+       "17.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...589A..74D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "systemic_velocity",
+     "value": "+17",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 17,
+     "origin": "adopted",
+     "cited": "",
+     "note": "VLSR in Table 1 (garbled in source text; assignment consistent with Table A.1 centroids)",
+     "audit": {
+      "tokens": [
+       "17"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...589A..74D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "spectral_type",
+     "value": "red supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "luminosity",
+     "value": "3e5",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 5.48,
+     "origin": "adopted",
+     "cited": "Smith et al. 2001; Choi et al. 2008",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "current_mass",
+     "value": "17",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 17,
+     "origin": "adopted",
+     "cited": "Wittkowski et al. 2012",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "17"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "initial_mass",
+     "value": "25",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 25,
+     "origin": "adopted",
+     "cited": "Wittkowski et al. 2012",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "radius",
+     "value": "1420±120",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 1420,
+     "origin": "adopted",
+     "cited": "Wittkowski et al. 2012",
+     "note": "5.53 mas",
+     "audit": {
+      "tokens": [
+       "1420",
+       "120"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "distance",
+     "value": "1.2±0.1",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.2,
+     "origin": "adopted",
+     "cited": "Choi et al. 2008; Zhang et al. 2012",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.2",
+       "0.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "1-4e-4",
+     "unit": "M_sun yr-1",
+     "limit": "range",
+     "numeric": 0.00025,
+     "origin": "adopted",
+     "cited": "Danchi et al. 1994; Monnier et al. 1999; Decin et al. 2006",
+     "note": "average recent mass-loss rate",
+     "audit": {
+      "tokens": [
+       "1",
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "1e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0001,
+     "origin": "adopted",
+     "cited": "Decin et al. 2006",
+     "note": "value used in the chemical-network model",
+     "audit": {
+      "tokens": [
+       "10-4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "systemic_velocity",
+     "value": "22 ± 1",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 22,
+     "origin": "adopted",
+     "cited": "Richards et al. 1998",
+     "note": "LSR, from OH 1612 MHz and SiO masers",
+     "audit": {
+      "tokens": [
+       "22",
+       "1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "expansion_velocity",
+     "value": "35-45",
+     "unit": "km s-1",
+     "limit": "range",
+     "numeric": 40,
+     "origin": "adopted",
+     "cited": "Decin et al. 2006; Muller et al. 2007; Ziurys et al. 2007",
+     "note": "terminal velocity",
+     "audit": {
+      "tokens": [
+       "35",
+       "45"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "teff",
+     "value": "3480",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3480,
+     "origin": "adopted",
+     "cited": "",
+     "note": "used for FUV flux calculation",
+     "audit": {
+      "tokens": [
+       "3480"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "shell_size",
+     "value": "10",
+     "unit": "arcsec",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Humphreys et al. 2007; Muller et al. 2007",
+     "note": "circumstellar nebula ~10\" (0.06 pc) across",
+     "audit": {
+      "tokens": [
+       "10"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "3e-4",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 0.0003,
+     "origin": "adopted",
+     "cited": "Smith et al. 2009",
+     "note": "current average mass-loss rate (diffuse halo)",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "2e-3",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 0.002,
+     "origin": "adopted",
+     "cited": "Smith et al. 2009",
+     "note": "episodic mass ejections between a few hundred and 1000 yr ago",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "expansion_velocity",
+     "value": "25",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 25,
+     "origin": "adopted",
+     "cited": "Smith et al. 2009",
+     "note": "diffuse halo / steady wind",
+     "audit": {
+      "tokens": [
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "expansion_velocity",
+     "value": "35",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 35,
+     "origin": "adopted",
+     "cited": "",
+     "note": "terminal velocity estimated from low-J rotational CO lines",
+     "audit": {
+      "tokens": [
+       "35"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016A&A...592A..76D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "distance",
+     "value": "1.2",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.2,
+     "origin": "adopted",
+     "cited": "Choi et al. 2008; Zhang et al. 2012",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..77H"
+    },
+    {
+     "target": "VY CMa",
+     "param": "spectral_type",
+     "value": "M5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "AAVSO",
+     "note": "RSG",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..77H"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "1.8e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.00018,
+     "origin": "adopted",
+     "cited": "De Beck et al. (2010)",
+     "note": "scaled to adopted distance",
+     "audit": {
+      "tokens": [
+       "1.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..77H"
+    },
+    {
+     "target": "VY CMa",
+     "param": "expansion_velocity",
+     "value": "35",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 35,
+     "origin": "adopted",
+     "cited": "Decin et al. 2016",
+     "note": "terminal velocity",
+     "audit": {
+      "tokens": [
+       "35"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..77H"
+    },
+    {
+     "target": "VY CMa",
+     "param": "distance",
+     "value": "1.2",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.2,
+     "origin": "adopted",
+     "cited": "Zhang et al. 2012",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..92V"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "1e-4",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 0.0001,
+     "origin": "adopted",
+     "cited": "Danchi et al. 1994; Decin et al. 2006; Humphreys et al. 2007",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "10-4"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2017A&A...603A..92V"
+    },
+    {
+     "target": "VY CMa",
+     "param": "systemic_velocity",
+     "value": "22",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 22,
+     "origin": "adopted",
+     "cited": "",
+     "note": "stellar LSR velocity",
+     "audit": {
+      "tokens": [
+       "22"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..92V"
+    },
+    {
+     "target": "VY CMa",
+     "param": "shell_mass",
+     "value": "1.2e-3",
+     "unit": "M_sun",
+     "limit": "lower",
+     "numeric": 0.0012,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dust mass of clump C",
+     "audit": {
+      "tokens": [
+       "1.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..92V"
+    },
+    {
+     "target": "VY CMa",
+     "param": "spectral_type",
+     "value": "red supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "classification stated in title and introduction",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...603A..92V"
+    },
     {
      "target": "VY CMa",
      "param": "distance",
@@ -16551,11 +19731,233 @@ window.ATLAS = {
    ],
    "type_source": {
     "from": "spectral_type",
-    "value": "RSG",
-    "bibcode": "2020ApJ...901...22S"
+    "value": "red supergiant",
+    "bibcode": "2016A&A...592A..76D"
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
+  },
+  {
+   "id": "w-r-1503-160l",
+   "status": "curated",
+   "names_seen": [
+    "W-R 1503-160L"
+   ],
+   "found_in": [
+    "2016ApJ...826...27D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": false,
+   "name": "W-R 1503-160L",
+   "type": "Wolf-Rayet star",
+   "aliases": [],
+   "ascii": "W-R 1503-160L",
+   "params": [
+    {
+     "target": "W-R 1503-160L",
+     "param": "spectral_type",
+     "value": "WN7 (weak-lined)",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Also classified WN7 by Shara et al. 2012",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "distance",
+     "value": "5.2",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.2,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "±0.7 kpc; weak-lined WN7 assumption",
+     "audit": {
+      "tokens": [
+       "5.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "distance",
+     "value": "3.1",
+     "unit": "kpc",
+     "limit": "approx",
+     "numeric": 3.1,
+     "origin": "adopted",
+     "cited": "Shara et al. 2012",
+     "note": "assuming a strong-lined WN7 star",
+     "audit": {
+      "tokens": [
+       "3.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "distance",
+     "value": "4.8",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 4.8,
+     "origin": "adopted",
+     "cited": "Beaumont & Williams 2010",
+     "note": "kinematic distance of bubble N46, ±1.4 kpc",
+     "audit": {
+      "tokens": [
+       "4.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "expansion_velocity",
+     "value": "1600",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 1600,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "wind terminal velocity, ±400 km s-1",
+     "audit": {
+      "tokens": [
+       "1600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "expansion_velocity",
+     "value": "3",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "expansion velocity of the 13CO molecular shell",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "mass_loss_rate",
+     "value": "5.0e-5",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 5e-05,
+     "origin": "adopted",
+     "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
+     "note": "typical value for WN7",
+     "audit": {
+      "tokens": [
+       "5.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "luminosity",
+     "value": "1e6",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 6,
+     "origin": "adopted",
+     "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
+     "note": "typical WN7 bolometric luminosity",
+     "audit": {
+      "tokens": [
+       "106"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "age",
+     "value": "4",
+     "unit": "Myr",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Lamers & Cassinelli 1999",
+     "note": "typical WN7 age",
+     "audit": {
+      "tokens": [
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "shell_size",
+     "value": "1.93",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Churchwell et al. 2006",
+     "note": "average radius of bubble N46 (1.38 arcmin)",
+     "audit": {
+      "tokens": [
+       "1.93"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "systemic_velocity",
+     "value": "92.6",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 92.6,
+     "origin": "adopted",
+     "cited": "Beaumont & Williams 2010",
+     "note": "line-of-sight velocity of the molecular gas toward bubble N46",
+     "audit": {
+      "tokens": [
+       "92.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "WN7 (weak-lined)",
+    "bibcode": "2016ApJ...826...27D"
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "wb92a-895",
@@ -16709,6 +20111,790 @@ window.ATLAS = {
    },
    "simbad_type": "B[e] supergiant",
    "sp_class": "A"
+  },
+  {
+   "id": "woh-g-64",
+   "status": "curated",
+   "names_seen": [
+    "WOH G64"
+   ],
+   "found_in": [
+    "2016MNRAS.462.2995M"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "WOH G  64",
+   "resolved_by": "WOH G64",
+   "name": "WOH G 64",
+   "otype": "Mi*",
+   "type": "Evolved massive star",
+   "ra": "04 55 10.52",
+   "dec": "-68 20 30.0",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WOH%20G%20%2064",
+   "aliases": [
+    "2MASS J04551048-6820298",
+    "2MASSI J0455105-682029",
+    "DCMC J045510.49-682030.2",
+    "Gaia DR2 4661527262798576768",
+    "Gaia DR3 4661527262798576768",
+    "IRAS 04553-6825",
+    "LI-LMC 181",
+    "MACHO 47.2368.9",
+    "MSX LMC 1182",
+    "OGLE LMC-LPV-6819",
+    "TIC 30186593",
+    "WISE J045510.51-682030.2",
+    "WOH G 64",
+    "[VOG2010] 6",
+    "[YBJ2018] 77"
+   ],
+   "ascii": "WOH G 64",
+   "params": [
+    {
+     "target": "WOH G64",
+     "param": "luminosity",
+     "value": "2.8e5",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 5.447,
+     "origin": "adopted",
+     "cited": "Ohnaka et al. (2008)",
+     "note": "±0.4e5",
+     "audit": {
+      "tokens": [
+       "2.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "WOH G64",
+     "param": "mass_loss_rate",
+     "value": "2.3e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 2.3e-05,
+     "origin": "adopted",
+     "cited": "van Loon et al. (1999)",
+     "note": "IR-based",
+     "audit": {
+      "tokens": [
+       "2.3"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "WOH G64",
+     "param": "expansion_velocity",
+     "value": "24",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 24,
+     "origin": "adopted",
+     "cited": "Marshall et al. (2004)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "24"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "WOH G64",
+     "param": "spectral_type",
+     "value": "M7.5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Elias et al. (1986)",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "WOH G64",
+     "param": "teff",
+     "value": "3200-3400",
+     "unit": "K",
+     "limit": "range",
+     "numeric": 3300,
+     "origin": "adopted",
+     "cited": "Ohnaka et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3200",
+       "3400"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "WOH G64",
+     "param": "distance",
+     "value": "50",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 50,
+     "origin": "adopted",
+     "cited": "Pietrzynski et al. 2013",
+     "note": "LMC distance",
+     "audit": {
+      "tokens": [
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "WOH G64",
+     "param": "teff",
+     "value": "3450",
+     "unit": "K",
+     "limit": "upper",
+     "numeric": 3450,
+     "origin": "adopted",
+     "cited": "Levesque et al. 2005",
+     "note": "from spectral type M7.5 (Elias et al. 1986); lower than 3450 K",
+     "audit": {
+      "tokens": [
+       "3450"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "WOH G64",
+     "param": "luminosity",
+     "value": "-9",
+     "unit": "mag (bolometric)",
+     "limit": "approx",
+     "numeric": 5.5,
+     "origin": "adopted",
+     "cited": "van Loon et al. 1999; Levesque et al. 2009",
+     "note": "bolometric magnitude ~ -9 mag; numeric converted to log L/L_sun",
+     "audit": {
+      "tokens": [
+       "9"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "WOH G64",
+     "param": "systemic_velocity",
+     "value": "270",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 270,
+     "origin": "adopted",
+     "cited": "Marshall et al. 2004",
+     "note": "LMC systemic velocity adopted for line fitting",
+     "audit": {
+      "tokens": [
+       "270"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    }
+   ],
+   "type_source": {
+    "from": "none"
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": "M"
+  },
+  {
+   "id": "wr-112",
+   "status": "curated",
+   "names_seen": [
+    "WR112"
+   ],
+   "found_in": [
+    "2017MNRAS.468.2416M"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "WR 112",
+   "resolved_by": "WR112",
+   "name": "WR 112",
+   "otype": "WR*",
+   "type": "Wolf-Rayet star",
+   "ra": "18 16 33.49",
+   "dec": "-18 58 42.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WR%20112",
+   "aliases": [
+    "2MASS J18163349-1858423",
+    "Gaia DR3 4094789697991379712",
+    "IRAS 18136-1859",
+    "RAFGL 2104",
+    "TIC 244154481",
+    "WR 112"
+   ],
+   "ascii": "WR 112",
+   "params": [
+    {
+     "target": "WR112",
+     "param": "binarity",
+     "value": "colliding-wind (or candidate) WC+O binary",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M",
+     "multiplicity": "suspected",
+     "key_number": null
+    },
+    {
+     "target": "WR112",
+     "param": "luminosity",
+     "value": "5.2",
+     "unit": "log L/L_sun",
+     "limit": "lower",
+     "numeric": 5.2,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "average for WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "5.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR112",
+     "param": "teff",
+     "value": "40000",
+     "unit": "K",
+     "limit": "lower",
+     "numeric": 40000,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "40000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR112",
+     "param": "spectral_type",
+     "value": "WC",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "one of five dust-producing WC stars",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "WR*"
+   },
+   "simbad_type": "Wolf-Rayet star",
+   "sp_class": null
+  },
+  {
+   "id": "wr-48a",
+   "status": "curated",
+   "names_seen": [
+    "WR48a"
+   ],
+   "found_in": [
+    "2017MNRAS.468.2416M"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "WR  48a",
+   "resolved_by": "WR48a",
+   "name": "WR 48a",
+   "otype": "WR*",
+   "type": "Wolf-Rayet star",
+   "ra": "13 12 39.60",
+   "dec": "-62 42 55.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WR%20%2048a",
+   "aliases": [
+    "2MASS J13123960-6242559",
+    "AKARI-IRC-V1 J1312398-624255",
+    "Gaia DR2 5862502029749697280",
+    "Gaia DR3 5862502029749697280",
+    "MSX6C G305.3614+00.0561",
+    "SMSNPL 8",
+    "SRGA J131239.5-624256",
+    "UCAC4 137-092319",
+    "WR 48a"
+   ],
+   "ascii": "WR 48a",
+   "params": [
+    {
+     "target": "WR48a",
+     "param": "binarity",
+     "value": "colliding-wind (or candidate) WC+O binary",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M",
+     "multiplicity": "suspected",
+     "key_number": null
+    },
+    {
+     "target": "WR48a",
+     "param": "luminosity",
+     "value": "5.2",
+     "unit": "log L/L_sun",
+     "limit": "lower",
+     "numeric": 5.2,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "average for WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "5.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR48a",
+     "param": "teff",
+     "value": "40000",
+     "unit": "K",
+     "limit": "lower",
+     "numeric": 40000,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "40000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR48a",
+     "param": "spectral_type",
+     "value": "WC",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "one of five dust-producing WC stars",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "WR*"
+   },
+   "simbad_type": "Wolf-Rayet star",
+   "sp_class": null
+  },
+  {
+   "id": "wr-98a",
+   "status": "curated",
+   "names_seen": [
+    "WR98a"
+   ],
+   "found_in": [
+    "2017MNRAS.468.2416M"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "WR  98a",
+   "resolved_by": "WR98a",
+   "name": "WR 98a",
+   "otype": "WR*",
+   "type": "Wolf-Rayet star",
+   "ra": "17 41 13.04",
+   "dec": "-30 32 30.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WR%20%2098a",
+   "aliases": [
+    "2MASS J17411303-3032305",
+    "CXOU J174113.0-303230",
+    "DENIS J174113.0-303230",
+    "Gaia DR2 4056719657597352832",
+    "Gaia DR3 4056719657597352832",
+    "IRAS 17380-3031",
+    "TIC 108505175",
+    "WISE J174113.07-303231.8",
+    "WISEA J174113.07-303231.5",
+    "WR 98a"
+   ],
+   "ascii": "WR 98a",
+   "params": [
+    {
+     "target": "WR98a",
+     "param": "binarity",
+     "value": "colliding-wind (or candidate) WC+O binary",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M",
+     "multiplicity": "suspected",
+     "key_number": null
+    },
+    {
+     "target": "WR98a",
+     "param": "luminosity",
+     "value": "5.2",
+     "unit": "log L/L_sun",
+     "limit": "lower",
+     "numeric": 5.2,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "average for WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "5.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR98a",
+     "param": "teff",
+     "value": "40000",
+     "unit": "K",
+     "limit": "lower",
+     "numeric": 40000,
+     "origin": "adopted",
+     "cited": "Sander et al. 2012",
+     "note": "WC sources contributing to WR-PAH composite",
+     "audit": {
+      "tokens": [
+       "40000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    },
+    {
+     "target": "WR98a",
+     "param": "spectral_type",
+     "value": "WC",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "one of five dust-producing WC stars",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.468.2416M"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "WR*"
+   },
+   "simbad_type": "Wolf-Rayet star",
+   "sp_class": null
+  },
+  {
+   "id": "wray-15-1676",
+   "status": "curated",
+   "names_seen": [
+    "IRAS 17163-3907"
+   ],
+   "found_in": [
+    "2017A&A...597A..99W"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "WRAY 15-1676",
+   "resolved_by": "IRAS 17163-3907",
+   "name": "WRAY 15-1676",
+   "otype": "pA*",
+   "type": "Yellow hypergiant",
+   "ra": "17 19 49.32",
+   "dec": "-39 10 37.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WRAY%2015-1676",
+   "aliases": [
+    "2MASS J17194933-3910374",
+    "DENIS J171949.3-391037",
+    "GSC 07870-01348",
+    "GSC2 S2300121509",
+    "Gaia DR2 5972460442434579968",
+    "Gaia DR3 5972460442434579968",
+    "Hen 3-1379",
+    "IRAS 17163-3907",
+    "IRSV 1716-3907",
+    "MSX6C G348.5107-01.1199",
+    "Fried Egg Nebula",
+    "NSV 21444",
+    "TIC 193964516",
+    "UCAC2 15112979",
+    "WRAY 15-1676"
+   ],
+   "ascii": "WRAY 15-1676",
+   "params": [
+    {
+     "target": "IRAS 17163-3907",
+     "param": "spectral_type",
+     "value": "yellow hypergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Lagadec et al. 2011",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "distance",
+     "value": "4",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 4,
+     "origin": "adopted",
+     "cited": "Lagadec et al. 2011",
+     "note": "±0.5 kpc",
+     "audit": {
+      "tokens": [
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "systemic_velocity",
+     "value": "+18",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 18,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "LSR",
+     "audit": {
+      "tokens": [
+       "18"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "expansion_velocity",
+     "value": "100",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 100,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "±10 km s-1, CO wind model",
+     "audit": {
+      "tokens": [
+       "100"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "mass_loss_rate",
+     "value": "8e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 8e-05,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "±1.5e-5; assumes constant isotropic mass loss",
+     "audit": {
+      "tokens": [
+       "8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "shell_mass",
+     "value": "0.2-2",
+     "unit": "M_sun",
+     "limit": "range",
+     "numeric": 1.1,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "minimum gas mass of the clumpy CO ring",
+     "audit": {
+      "tokens": [
+       "0.2",
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "shell_size",
+     "value": "25",
+     "unit": "arcsec",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Hutsemékers et al. 2013",
+     "note": "radius of Herschel dust ring; CO ring about 40\" (~0.8 pc) across",
+     "audit": {
+      "tokens": [
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "shell_size",
+     "value": "1.55e17",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO half-abundance radius from wind model (2.6\" at 4 kpc)",
+     "audit": {
+      "tokens": [
+       "1.55"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "shell_mass",
+     "value": "7",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 7,
+     "origin": "adopted",
+     "cited": "Hutsemékers et al. 2013",
+     "note": "total gas and dust mass including the Herschel shell, gas-to-dust ratio 40",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "expansion_velocity",
+     "value": "20-50",
+     "unit": "km s-1",
+     "limit": "range",
+     "numeric": 35,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "ejection velocity of the clumpy CO torus, ejected ~7000-20000 yr ago",
+     "audit": {
+      "tokens": [
+       "20",
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W"
+    },
+    {
+     "target": "IRAS 17163-3907",
+     "param": "binarity",
+     "value": "possible binary companion suggested by torus formation",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017A&A...597A..99W",
+     "multiplicity": "suspected",
+     "key_number": null
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "yellow hypergiant",
+    "bibcode": "2017A&A...597A..99W"
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
   },
   {
    "id": "wray-15-406",
@@ -18128,6 +22314,26 @@ window.ATLAS = {
    "charge": 0,
    "cyclic": false
   },
+  "P15N": {
+   "key": "P15N",
+   "parent": "PN",
+   "html": "P<sup>15</sup>N",
+   "name": "phosphorus nitride",
+   "family": "P-bearing",
+   "isotopologue": true,
+   "mass": 45.9739,
+   "n_atoms": 2,
+   "shape": "diatomic",
+   "elements": [
+    "P",
+    "N"
+   ],
+   "isotopes": [
+    "15N"
+   ],
+   "charge": 0,
+   "cyclic": false
+  },
   "PAH": {
    "key": "PAH",
    "parent": "PAH",
@@ -18503,6 +22709,2436 @@ window.ATLAS = {
   }
  },
  "papers": [
+  {
+   "bibcode": "2011A&A...525A..56R",
+   "title": "Observational evidence for the shrinking of bright maser spots",
+   "year": 2011,
+   "first_author": "Richards, A. M. S.",
+   "second_author": "Elitzur, M.",
+   "n_authors": 3,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "525",
+   "page": "A56",
+   "doi": "10.1051/0004-6361/201015397",
+   "arxiv": "1010.4419",
+   "citations": 36,
+   "stars": [
+    "s-per"
+   ],
+   "target_ids": {
+    "S Per": "s-per"
+   },
+   "search_year": 2011,
+   "control": false,
+   "label": "Richards et al. 2011",
+   "pdf_url": "https://arxiv.org/pdf/1010.4419",
+   "fulltext": false,
+   "by_star": {
+    "s-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per"
+       ],
+       "facility": "MERLIN 22 GHz (epoch 1994-03-24)",
+       "spectral_coverage": "22GHz H2O masers; 0.105 km s-1 channels in a total span of 25 km s-1",
+       "sensitivity": "17 mJy/beam",
+       "beam": "10 mas",
+       "evidence": {
+        "page": 4,
+        "location": "Table 2",
+        "quote": "| S Per 1  |          940324 |       14.5 |         10 |                17 |"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         22.0,
+         22.0
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "S Per"
+       ],
+       "facility": "MERLIN 22 GHz (epoch 1999-01-10)",
+       "spectral_coverage": "22GHz H2O masers; double span (~50 km s-1) with 0.21 km s-1 channels",
+       "sensitivity": "8 mJy/beam",
+       "beam": "10 mas",
+       "evidence": {
+        "page": 4,
+        "location": "Table 2",
+        "quote": "| S Per    |          990110 |       13.0 |         10 |                 8 |"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         22.0,
+         22.0
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper uses MERLIN to image 22 GHz H2O masers around the red supergiant S Per and four AGB stars at multiple epochs, in order to test maser beaming theory. Only S Per is an evolved massive star, so it is the only target recorded. It has a single maser-only H2O record with no quantities; the AGB stars are not included.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "02ef5f8be3da59d950e753462804ca4886eeee895b7f943e4eabb56785b2b93c",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "24facea94116b0e6ea94b5af0ee380287eabfe2214c8bcb26144e769fb733c2e",
+      "finished": "2026-10-04T11:32:47+00:00",
+      "conversation_id": "3989ab91-9963-4792-b02e-cac45efc9b0f"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 1
+  },
+  {
+   "bibcode": "2011A&A...529A.163O",
+   "title": "Imaging the dynamical atmosphere of the red supergiant Betelgeuse in the CO first overtone lines with VLTI/AMBER",
+   "year": 2011,
+   "first_author": "Ohnaka, K.",
+   "second_author": "Weigelt, G.",
+   "n_authors": 10,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "529",
+   "page": "A163",
+   "doi": "10.1051/0004-6361/201016279",
+   "arxiv": "1104.0958",
+   "citations": 114,
+   "stars": [
+    "alf-ori"
+   ],
+   "target_ids": {
+    "Betelgeuse": "alf-ori"
+   },
+   "search_year": 2011,
+   "control": false,
+   "label": "Ohnaka et al. 2011",
+   "pdf_url": "https://arxiv.org/pdf/1104.0958",
+   "fulltext": true,
+   "by_star": {
+    "alf-ori": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "Betelgeuse"
+       ],
+       "facility": "VLTI/AMBER K-band high-resolution mode (HR K)",
+       "spectral_coverage": "2.28 to 2.31 µm",
+       "sensitivity": "",
+       "beam": "9.8 mas",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2.1",
+        "quote": "we used the K-band high-resolution mode (HR K) with a spectral resolution of 12000 covering wavelengths from 2.28 to 2.31 µm to observe the strong CO first overtone lines near the (2,0) band head."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         129780.285,
+         131487.92
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper uses VLTI/AMBER K-band high-resolution observations (2.28–2.31 µm, taken in 2009) to make 1D images of Betelgeuse in the CO first overtone lines, which trace the photosphere and MOLsphere out to about 1.3 R⋆. One CO record was extracted, with the two-layer model's temperatures and column densities (adopted from Paper I) as ranges.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "8cf1d722dbc169e85ca3768b6dbc10bb5869988f2a433bb58534a8b4d960b798",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "9e60a475c12333f50fc3f23f26b40cd0f7a00394d0672c885a78d69968d5e0a7",
+      "finished": "2026-10-04T11:33:12+00:00",
+      "conversation_id": "577121c6-954e-45a1-8600-9df557bc6188"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 1
+  },
+  {
+   "bibcode": "2016A&A...589A..74D",
+   "title": "<SUP>28</SUP>SiO v = 0 J = 1-0 emission from evolved stars",
+   "year": 2016,
+   "first_author": "de Vicente, P.",
+   "second_author": "Bujarrabal, V.",
+   "n_authors": 21,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "589",
+   "page": "A74",
+   "doi": "10.1051/0004-6361/201527174",
+   "arxiv": "1603.01163",
+   "citations": 27,
+   "stars": [
+    "vy-cma",
+    "nml-cyg",
+    "s-per",
+    "vx-sgr",
+    "irc-+10420"
+   ],
+   "target_ids": {
+    "VY CMa": "vy-cma",
+    "NML Cyg": "nml-cyg",
+    "S Per": "s-per",
+    "VX Sgr": "vx-sgr",
+    "IRC +10420": "irc-+10420"
+   },
+   "search_year": 2016,
+   "control": false,
+   "label": "de Vicente et al. 2016",
+   "pdf_url": "https://arxiv.org/pdf/1603.01163",
+   "fulltext": false,
+   "by_star": {
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "NML Cyg",
+        "S Per",
+        "VX Sgr",
+        "IRC +10420"
+       ],
+       "facility": "Yebes 40 m, 45 GHz receiver (Q band)",
+       "spectral_coverage": "28SiO v=0 J=1-0 at 43.423853 GHz",
+       "sensitivity": "",
+       "beam": "HPBW 44 arcsecs at 43 GHz",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 3",
+        "quote": "We have observed a total of 28 stars in 28 SiO v=0 J=1-0 emission (with rest frequency 43.423853 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         43.424,
+         43.424
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a Yebes 40 m survey of 28SiO v=0 J=1-0 in 28 evolved stars, most of them AGB stars. Records were extracted only for the evolved massive stars: four red supergiants and the yellow hypergiant IRC+10420. Only integrated intensities and peak fluxes are given, so no physical quantities were recorded.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "4540e5191e6337d08e5699489eda767e8181fe56be03cd74d7cd67b5a38b3629",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "71325400ee9b2727bbf32ac899269b2b422c1addcf708c10eb01124f8ef68b6e",
+      "finished": "2026-10-03T10:20:56+00:00",
+      "conversation_id": "a99bbbd8-6238-46d3-8eec-787de4421cec"
+     }
+    },
+    "nml-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "NML Cyg",
+        "S Per",
+        "VX Sgr",
+        "IRC +10420"
+       ],
+       "facility": "Yebes 40 m, 45 GHz receiver (Q band)",
+       "spectral_coverage": "28SiO v=0 J=1-0 at 43.423853 GHz",
+       "sensitivity": "",
+       "beam": "HPBW 44 arcsecs at 43 GHz",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 3",
+        "quote": "We have observed a total of 28 stars in 28 SiO v=0 J=1-0 emission (with rest frequency 43.423853 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         43.424,
+         43.424
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a Yebes 40 m survey of 28SiO v=0 J=1-0 in 28 evolved stars, most of them AGB stars. Records were extracted only for the evolved massive stars: four red supergiants and the yellow hypergiant IRC+10420. Only integrated intensities and peak fluxes are given, so no physical quantities were recorded.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "4540e5191e6337d08e5699489eda767e8181fe56be03cd74d7cd67b5a38b3629",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "71325400ee9b2727bbf32ac899269b2b422c1addcf708c10eb01124f8ef68b6e",
+      "finished": "2026-10-03T10:20:56+00:00",
+      "conversation_id": "a99bbbd8-6238-46d3-8eec-787de4421cec"
+     }
+    },
+    "s-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "NML Cyg",
+        "S Per",
+        "VX Sgr",
+        "IRC +10420"
+       ],
+       "facility": "Yebes 40 m, 45 GHz receiver (Q band)",
+       "spectral_coverage": "28SiO v=0 J=1-0 at 43.423853 GHz",
+       "sensitivity": "",
+       "beam": "HPBW 44 arcsecs at 43 GHz",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 3",
+        "quote": "We have observed a total of 28 stars in 28 SiO v=0 J=1-0 emission (with rest frequency 43.423853 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         43.424,
+         43.424
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a Yebes 40 m survey of 28SiO v=0 J=1-0 in 28 evolved stars, most of them AGB stars. Records were extracted only for the evolved massive stars: four red supergiants and the yellow hypergiant IRC+10420. Only integrated intensities and peak fluxes are given, so no physical quantities were recorded.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "4540e5191e6337d08e5699489eda767e8181fe56be03cd74d7cd67b5a38b3629",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "71325400ee9b2727bbf32ac899269b2b422c1addcf708c10eb01124f8ef68b6e",
+      "finished": "2026-10-03T10:20:56+00:00",
+      "conversation_id": "a99bbbd8-6238-46d3-8eec-787de4421cec"
+     }
+    },
+    "vx-sgr": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "NML Cyg",
+        "S Per",
+        "VX Sgr",
+        "IRC +10420"
+       ],
+       "facility": "Yebes 40 m, 45 GHz receiver (Q band)",
+       "spectral_coverage": "28SiO v=0 J=1-0 at 43.423853 GHz",
+       "sensitivity": "",
+       "beam": "HPBW 44 arcsecs at 43 GHz",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 3",
+        "quote": "We have observed a total of 28 stars in 28 SiO v=0 J=1-0 emission (with rest frequency 43.423853 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         43.424,
+         43.424
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a Yebes 40 m survey of 28SiO v=0 J=1-0 in 28 evolved stars, most of them AGB stars. Records were extracted only for the evolved massive stars: four red supergiants and the yellow hypergiant IRC+10420. Only integrated intensities and peak fluxes are given, so no physical quantities were recorded.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "4540e5191e6337d08e5699489eda767e8181fe56be03cd74d7cd67b5a38b3629",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "71325400ee9b2727bbf32ac899269b2b422c1addcf708c10eb01124f8ef68b6e",
+      "finished": "2026-10-03T10:20:56+00:00",
+      "conversation_id": "a99bbbd8-6238-46d3-8eec-787de4421cec"
+     }
+    },
+    "irc-+10420": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "NML Cyg",
+        "S Per",
+        "VX Sgr",
+        "IRC +10420"
+       ],
+       "facility": "Yebes 40 m, 45 GHz receiver (Q band)",
+       "spectral_coverage": "28SiO v=0 J=1-0 at 43.423853 GHz",
+       "sensitivity": "",
+       "beam": "HPBW 44 arcsecs at 43 GHz",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 3",
+        "quote": "We have observed a total of 28 stars in 28 SiO v=0 J=1-0 emission (with rest frequency 43.423853 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         43.424,
+         43.424
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a Yebes 40 m survey of 28SiO v=0 J=1-0 in 28 evolved stars, most of them AGB stars. Records were extracted only for the evolved massive stars: four red supergiants and the yellow hypergiant IRC+10420. Only integrated intensities and peak fluxes are given, so no physical quantities were recorded.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "4540e5191e6337d08e5699489eda767e8181fe56be03cd74d7cd67b5a38b3629",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "71325400ee9b2727bbf32ac899269b2b422c1addcf708c10eb01124f8ef68b6e",
+      "finished": "2026-10-03T10:20:56+00:00",
+      "conversation_id": "a99bbbd8-6238-46d3-8eec-787de4421cec"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 5
+  },
+  {
+   "bibcode": "2016A&A...592A..51Q",
+   "title": "A λ 3 mm and 1 mm line survey toward the yellow hypergiant IRC +10420. N-rich chemistry and IR flux variations",
+   "year": 2016,
+   "first_author": "Quintana-Lacaci, G.",
+   "second_author": "Agúndez, M.",
+   "n_authors": 7,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "592",
+   "page": "A51",
+   "doi": "10.1051/0004-6361/201527688",
+   "arxiv": "1605.09183",
+   "citations": 24,
+   "stars": [
+    "irc-+10420"
+   ],
+   "target_ids": {
+    "IRC+10420": "irc-+10420"
+   },
+   "search_year": 2016,
+   "control": false,
+   "label": "Quintana-Lacaci et al. 2016",
+   "pdf_url": "https://arxiv.org/pdf/1605.09183",
+   "fulltext": true,
+   "by_star": {
+    "irc-+10420": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC+10420"
+       ],
+       "facility": "IRAM 30 m EMIR E090 (3 mm)",
+       "spectral_coverage": "atmospheric window at 3mm",
+       "sensitivity": "",
+       "beam": "21-29′′",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "We used 16 different setups to cover the atmospheric windows at 3mm and 1mm."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         99.931,
+         99.931
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "IRC+10420"
+       ],
+       "facility": "IRAM 30 m EMIR E230 (1 mm)",
+       "spectral_coverage": "atmospheric window at 1mm",
+       "sensitivity": "",
+       "beam": "9-13′′",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "We used 16 different setups to cover the atmospheric windows at 3mm and 1mm."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         299.792,
+         299.792
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 23,
+     "notes": "The paper presents a full IRAM 30 m EMIR line survey of IRC+10420 at 3 mm and 1 mm, with 106 lines from 22 species. LTE rotational-diagram or MADEX column densities, rotational temperatures and abundances (Table 2) were extracted for each species, along with the isotopic and abundance ratios given in the text, an LVG SiO abundance and an upper limit for P15N.",
+     "audit_summary": {
+      "exact": 23
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d7d5362e07b6e6832f0acb9056b094f0af0af1660d077ea7a689f41c0751e252",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "b565d356f236d548a2319e8e14001cc4abfbe2d76c169c8d6ecfaaa6717adee1",
+      "finished": "2026-10-03T10:24:19+00:00",
+      "conversation_id": "d4480e4c-095d-49d4-ad24-e8657241ccc4"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 23
+  },
+  {
+   "bibcode": "2016A&A...592A..76D",
+   "title": "ALMA-resolved salt emission traces the chemical footprint and inner wind morphology of VY Canis Majoris",
+   "year": 2016,
+   "first_author": "Decin, L.",
+   "second_author": "Richards, A. M. S.",
+   "n_authors": 9,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "592",
+   "page": "A76",
+   "doi": "10.1051/0004-6361/201527934",
+   "arxiv": "1605.03077",
+   "citations": 34,
+   "stars": [
+    "vy-cma"
+   ],
+   "target_ids": {
+    "VY CMa": "vy-cma"
+   },
+   "search_year": 2016,
+   "control": false,
+   "label": "Decin et al. 2016",
+   "pdf_url": "https://arxiv.org/pdf/1605.03077",
+   "fulltext": true,
+   "by_star": {
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 7",
+       "spectral_coverage": "NaCl lines at 309.787, 312.110, 322.650 and 325.069 GHz",
+       "sensitivity": "19-195 mJy beam-1 km s-1 (1 km s-1 channels)",
+       "beam": "~0.24\" x 0.13\"",
+       "evidence": {
+        "page": 4,
+        "location": "Table 1",
+        "quote": "| v=1 J=24-23  |      309.787 |         480.09 |     0.017 |                              19 | 0.232×0.131, 28.27◦   | unblended                                                  |"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         309.787,
+         309.787
+        ],
+        [
+         312.11,
+         312.11
+        ],
+        [
+         322.65,
+         322.65
+        ],
+        [
+         325.069,
+         325.069
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 9",
+       "spectral_coverage": "NaCl v=3 J=51-50 at 657.134 GHz (around the 658 GHz H2O maser)",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2",
+        "quote": "The NaCl v=3 J=51-50 line at 657.134GHz was also detected, but is severely blended with the much stronger H2O maser line at 658GHz, making a quantitative analysis impossible and hence it is not further discussed."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         657.134,
+         657.134
+        ],
+        [
+         658.0,
+         658.0
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 6,
+     "notes": "The paper analyses ALMA band 7 (and band 9) Science Verification data of VY CMa, which resolve thermal NaCl emission into the NB, SB and SW clumps. Only NaCl gets a record. The H2O maser, TiO2 and SiS lines appear only as blends, and their analysis is taken from other papers. The paper gives no observationally derived NaCl column densities or abundances; its chemical-network abundances are theoretical.",
+     "audit_summary": {
+      "exact": 6
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "3268c3880e84b08fd3c22be11ecc7eff2f93633c7458b0a1339ddfb71afed0a9",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "e3d996a506915f99942abcdb5598b681015f12527862b38be2a311e916e7a531",
+      "finished": "2026-10-03T10:21:25+00:00",
+      "conversation_id": "0da68319-8bc5-4886-b2b9-90350223b0da"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 6
+  },
+  {
+   "bibcode": "2016A&A...593A.112K",
+   "title": "Inhomogeneous molecular ring around the B[e] supergiant LHA 120-S 73",
+   "year": 2016,
+   "first_author": "Kraus, M.",
+   "second_author": "Cidale, L. S.",
+   "n_authors": 11,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "593",
+   "page": "A112",
+   "doi": "10.1051/0004-6361/201628493",
+   "arxiv": "1607.00152",
+   "citations": 41,
+   "stars": [
+    "hd-268835"
+   ],
+   "target_ids": {
+    "LHA 120-S 73": "hd-268835"
+   },
+   "search_year": 2016,
+   "control": false,
+   "label": "Kraus et al. 2016",
+   "pdf_url": "https://arxiv.org/pdf/1607.00152",
+   "fulltext": false,
+   "by_star": {
+    "hd-268835": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "LHA 120-S 73"
+       ],
+       "facility": "Gemini-South Phoenix K band (filter K4396)",
+       "spectral_coverage": "2.290-2.299 µm",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 3.2",
+        "quote": "covering a spectral range of 2:290�2:299 �m and 2:319 � 2:330 �m, respectively."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         130401.243,
+         130913.737
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "LHA 120-S 73"
+       ],
+       "facility": "Gemini-South Phoenix K band (filter K4308)",
+       "spectral_coverage": "2.319-2.330 µm",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 3.2",
+        "quote": "covering a spectral range of 2:290�2:299 �m and 2:319 � 2:330 �m, respectively."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         128666.291,
+         129276.61
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "LHA 120-S 73"
+       ],
+       "facility": "ESO FEROS (1.52 m / 2.2 m)",
+       "spectral_coverage": "3600-9200 Å",
+       "sensitivity": "",
+       "beam": "2\" fiber",
+       "evidence": {
+        "page": 4,
+        "location": "Sect. 3.3",
+        "quote": "with a wavelength coverage from 3600 Å to 9200 Å and a spectral resolution of R = 55 000"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         325861.367,
+         832756.828
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "LHA 120-S 73"
+       ],
+       "facility": "du Pont echelle spectrograph (LCO)",
+       "spectral_coverage": "3480-10150 Å",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 4,
+        "location": "Sect. 3.3",
+        "quote": "The wavelength coverage ranges from 3480Å to 10150Å with a resolution of � 45000."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         295362.028,
+         861472.58
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "LHA 120-S 73"
+       ],
+       "facility": "CASLEO REOSC echelle",
+       "spectral_coverage": "4560-7100 Å (2006); 5780-9100 Å (2012)",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 4,
+        "location": "Sect. 3.3",
+        "quote": "The data from 2006 cover the spectral range 4560-7100 Å"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         422242.899,
+         657439.601
+        ],
+        [
+         329442.262,
+         518672.073
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 2,
+     "notes": "Multi-epoch Gemini/Phoenix K-band spectra of CO first-overtone band heads, modelled with an LTE rotating-ring code, and optical echelle spectra in which TiO band emission is discovered, for the LMC B[e] supergiant LHA 120-S 73. 13CO is mentioned only from earlier works and lies outside the Phoenix coverage, so it is not recorded; the mid-IR T-ReCS spectrum shows dust and PAH features only.",
+     "audit_summary": {
+      "exact": 2
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "241687b112b39e0ed2e77e04e5a7b347a2c4273335ef426b585d6fe949ea5cf0",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "dff37e1b19db1be22ddd9f3937ca1445b839a0c7284c90ed0d329704c3ef0a4f",
+      "finished": "2026-10-03T10:22:11+00:00",
+      "conversation_id": "b9c1a735-4435-4375-8bf6-7c2b9f46d9fb"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 2
+  },
+  {
+   "bibcode": "2016ApJ...825...16N",
+   "title": "Wide Field CO Mapping in the Region of IRAS 19312+1950",
+   "year": 2016,
+   "first_author": "Nakashima, Jun-ichi",
+   "second_author": "Ladeyschikov, Dmitry A.",
+   "n_authors": 6,
+   "journal": "The Astrophysical Journal",
+   "volume": "825",
+   "page": "16",
+   "doi": "10.3847/0004-637X/825/1/16",
+   "arxiv": "1604.07170",
+   "citations": 9,
+   "stars": [
+    "iras-19312+1950"
+   ],
+   "target_ids": {
+    "IRAS 19312+1950": "iras-19312+1950"
+   },
+   "search_year": 2016,
+   "control": false,
+   "label": "Nakashima et al. 2016",
+   "pdf_url": "https://arxiv.org/pdf/1604.07170",
+   "fulltext": false,
+   "by_star": {
+    "iras-19312+1950": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 19312+1950"
+       ],
+       "facility": "NRO 45m BEARS (12CO J=1-0)",
+       "spectral_coverage": "12CO J = 1-0 (115.271202 GHz)",
+       "sensitivity": "2.13 × 10-1 K at 1.30 km s-1",
+       "beam": "14.7′′-16.0′′",
+       "evidence": {
+        "page": 25,
+        "location": "Table 1",
+        "quote": "| r.m.s. noise (K)              | 2.13 × 10-1    | 6.05 × 10-2    | 9.85 × 10-2    |"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "ghz": [
+        [
+         115.271,
+         115.271
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "IRAS 19312+1950"
+       ],
+       "facility": "NRO 45m BEARS (13CO J=1-0)",
+       "spectral_coverage": "13CO J = 1-0 (110.201354 GHz)",
+       "sensitivity": "6.05 × 10-2 K at 1.36 km s-1",
+       "beam": "14.7′′-16.0′′",
+       "evidence": {
+        "page": 25,
+        "location": "Table 1",
+        "quote": "| r.m.s. noise (K)              | 2.13 × 10-1    | 6.05 × 10-2    | 9.85 × 10-2    |"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "ghz": [
+        [
+         110.201,
+         110.201
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "IRAS 19312+1950"
+       ],
+       "facility": "NRO 45m BEARS (C18O J=1-0)",
+       "spectral_coverage": "C18O J = 1-0 (109.782176 GHz)",
+       "sensitivity": "9.85 × 10-2 K at 1.37 km s-1",
+       "beam": "14.7′′-16.0′′",
+       "evidence": {
+        "page": 25,
+        "location": "Table 1",
+        "quote": "| r.m.s. noise (K)              | 2.13 × 10-1    | 6.05 × 10-2    | 9.85 × 10-2    |"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "ghz": [
+        [
+         109.782,
+         109.782
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "IRAS 19312+1950"
+       ],
+       "facility": "FCRAO 14m SEQUOIA (GRS archive, 13CO J=1-0)",
+       "spectral_coverage": "13CO J = 1-0",
+       "sensitivity": "< 0.4 K, 0.2 km s-1 resolution",
+       "beam": "46′′",
+       "evidence": {
+        "page": 6,
+        "location": "Sect. 2",
+        "quote": "The sensitivity, spectral resolution, angular resolution and sampling spacing of GRS are < 0.4 K, 0.2 km s-1 , 46′′ and 22′′ , respectively."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "ghz": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 3,
+     "notes": "The paper maps CO isotopologues (12CO, 13CO, C18O J=1-0) with NRO 45m/BEARS and uses archival FCRAO GRS 13CO data around IRAS 19312+1950, a candidate RSG. It derives an LTE gas mass of 225-478 Msun from 13CO, but attributes the gas to a pre-existing (natal) cloud rather than stellar ejecta, so inclusion is borderline. Molecules cited from earlier work (masers, CH3OH, NH3, HCO+, N2H+) were not extracted.",
+     "audit_summary": {
+      "exact": 3
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "54bd51874811974b5126fed3a60465e737eecafa2a4d82b2cd4141063ec74bef",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "b1ce6a52c19c5bc2d0955a1c8528af70ef25f4bf6e929d8f8423beca4aaa9444",
+      "finished": "2026-10-03T10:24:00+00:00",
+      "conversation_id": "e8dbe559-3302-4f79-95fe-5fc17e5e779f"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 3
+  },
+  {
+   "bibcode": "2016ApJ...826...27D",
+   "title": "Star-formation Activity in the Neighborhood of W-R 1503-160L Star in the Mid-infrared Bubble N46",
+   "year": 2016,
+   "first_author": "Dewangan, L. K.",
+   "second_author": "Baug, T.",
+   "n_authors": 7,
+   "journal": "The Astrophysical Journal",
+   "volume": "826",
+   "page": "27",
+   "doi": "10.3847/0004-637X/826/1/27",
+   "arxiv": "1605.02211",
+   "citations": 11,
+   "stars": [
+    "w-r-1503-160l"
+   ],
+   "target_ids": {
+    "W-R 1503-160L": "w-r-1503-160l"
+   },
+   "search_year": 2016,
+   "control": false,
+   "label": "Dewangan et al. 2016",
+   "pdf_url": "https://arxiv.org/pdf/1605.02211",
+   "fulltext": false,
+   "by_star": {
+    "w-r-1503-160l": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "W-R 1503-160L"
+       ],
+       "facility": "FCRAO 14 m (GRS archival) 13CO J=1-0",
+       "spectral_coverage": "13CO (J=1-0); velocity coverage -5 to 135 km s-1",
+       "sensitivity": "rms (1σ) ≈ 0.13 K at 0.21 km s-1",
+       "beam": "45\"",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.5",
+        "quote": "The GRS data have a velocity resolution of 0.21 kms-1 , an angular resolution of 45′′ with 22′′ sampling, a main beam efficiency (ηmb) of ∼0.48, a velocity coverage of -5 to 135 km s-1 , and a typical rms sensitivity (1σ) of ≈ 0.13 K (Jackson et al. 2006)."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reanalyses archival GRS 13CO J=1-0 data of the bubble N46. It finds a molecular shell expanding at about 3 km/s around the WN7 star W-R 1503-160L, which it attributes to the stellar wind, so a 13CO record was extracted. The NH3, HCO+ and 6.7 GHz methanol maser results are only cited from other works and relate to star formation, so they were not extracted; column densities and masses come from Herschel dust maps, not from the molecular data.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "b8cd4b4981015ef84ed0c89141df011eac2bcdd224ec80b6a7308e39d638125b",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "d22e34b477fc4f0115b65b15186610de0843b824a7038453dae8ff414fa4ebcf",
+      "finished": "2026-10-03T10:23:56+00:00",
+      "conversation_id": "4d00f289-6be3-44a1-885b-ef4c6ec3173c"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 1
+  },
+  {
+   "bibcode": "2016ApJ...833...48L",
+   "title": "Spatial Distribution and Kinematics of the Molecular Material Associated with eta Carinae",
+   "year": 2016,
+   "first_author": "Loinard, Laurent",
+   "second_author": "Kamiński, Tomasz",
+   "n_authors": 6,
+   "journal": "The Astrophysical Journal",
+   "volume": "833",
+   "page": "48",
+   "doi": "10.3847/1538-4357/833/1/48",
+   "arxiv": "1606.04575",
+   "citations": 10,
+   "stars": [
+    "eta-car"
+   ],
+   "target_ids": {
+    "η Carinae": "eta-car"
+   },
+   "search_year": 2016,
+   "control": false,
+   "label": "Loinard et al. 2016",
+   "pdf_url": "https://arxiv.org/pdf/1606.04575",
+   "fulltext": true,
+   "by_star": {
+    "eta-car": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "η Carinae"
+       ],
+       "facility": "ATCA H75 configuration, CABB 3 mm",
+       "spectral_coverage": "HCN(1-0) at 88.6316 GHz (2 GHz total bandwidth)",
+       "sensitivity": "about 3.7 mJy beam-1 per channel (1 MHz = 3.4 km s-1)",
+       "beam": "5.9\" x 4.4\" at P.A. = -87°",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 2",
+        "quote": "Here, we report on interferometric observations of the HCN(1-0) rotational line at 88.6316 GHz obtained with the Australia Telescope Compact Array (ATCA) in its H75 configuration on 2014, 07-08 July."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         88.632,
+         88.632
+        ],
+        [
+         2.0,
+         2.0
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper presents ATCA HCN(1-0) maps of η Carinae. The emission is concentrated in the central few arcseconds and associated with the dusty Butterfly Nebula. Only HCN is measured here, and no column densities or temperatures are derived. The other molecules (APEX data, UV and H2 lines) are only cited, and the NH3 reassignment refers to unpublished data, so neither was extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "cb4a018d30391d9bfddf98d61565682800619209b79f4c60b54bad605a0b76f8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "a8820087fb10039d3a2fff764a13acd99727a986f49e3df432b63e6d083accf4",
+      "finished": "2026-10-03T10:25:04+00:00",
+      "conversation_id": "0389a2ff-fdc9-495d-95aa-99164baa7326"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 1
+  },
+  {
+   "bibcode": "2016MNRAS.462.2995M",
+   "title": "The mass-loss rates of red supergiants at low metallicity: detection of rotational CO emission from two red supergiants in the Large Magellanic Cloud",
+   "year": 2016,
+   "first_author": "Matsuura, Mikako",
+   "second_author": "Sargent, B.",
+   "n_authors": 12,
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "462",
+   "page": "2995",
+   "doi": "10.1093/mnras/stw1853",
+   "arxiv": "1608.01729",
+   "citations": 16,
+   "stars": [
+    "iras-05280-6910",
+    "woh-g-64"
+   ],
+   "target_ids": {
+    "IRAS 05280−6910": "iras-05280-6910",
+    "WOH G64": "woh-g-64"
+   },
+   "search_year": 2016,
+   "control": false,
+   "label": "Matsuura et al. 2016",
+   "pdf_url": "https://arxiv.org/pdf/1608.01729",
+   "fulltext": false,
+   "by_star": {
+    "iras-05280-6910": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 05280−6910"
+       ],
+       "facility": "Herschel SPIRE FTS (SLW+SSW)",
+       "spectral_coverage": "444 to 1540 GHz",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "yielding a frequency coverage from 444 to 1540 GHz, with a spectral resolution of 1.2 GHz"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         444.0,
+         1540.0
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "IRAS 05280−6910",
+        "WOH G64"
+       ],
+       "facility": "Herschel PACS range spectroscopy",
+       "spectral_coverage": "CO J=15-14 (173 µm), CO J=14-13 (186 µm), H2O 643-634 (92 µm, second order)",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "The program targeted the 173 �m CO J=15-14 and 186 �m CO J=14-13 lines."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         1732.904,
+         1732.904
+        ],
+        [
+         1611.787,
+         1611.787
+        ],
+        [
+         3258.614,
+         3258.614
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 2,
+     "notes": "Herschel SPIRE FTS (IRAS 05280−6910) and PACS (both stars) spectra of two LMC red supergiants. CO and H2O lines are detected in IRAS 05280−6910; in WOH G64 only CO J=15-14 is detected, and CO J=14-13 and the 92 µm H2O line are not. Non-LTE SMMOL modelling of CO gives the mass-loss rate of IRAS 05280−6910 with an adopted CO/H2 abundance.",
+     "audit_summary": {
+      "exact": 2
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "24044c5c680be925ccc0d179dc200a7ce4af9e8692d9b52253ef75d0e3d8aa2c",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "1e28b3dd5d7a4108152ca8c81c5dad8d4644d35ad45602dbe26f2bfe4729597b",
+      "finished": "2026-10-03T10:25:40+00:00",
+      "conversation_id": "38384b98-1ffd-42a0-8810-4d05713edb69"
+     }
+    },
+    "woh-g-64": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 05280−6910",
+        "WOH G64"
+       ],
+       "facility": "Herschel PACS range spectroscopy",
+       "spectral_coverage": "CO J=15-14 (173 µm), CO J=14-13 (186 µm), H2O 643-634 (92 µm, second order)",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "The program targeted the 173 �m CO J=15-14 and 186 �m CO J=14-13 lines."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         1732.904,
+         1732.904
+        ],
+        [
+         1611.787,
+         1611.787
+        ],
+        [
+         3258.614,
+         3258.614
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 2,
+     "notes": "Herschel SPIRE FTS (IRAS 05280−6910) and PACS (both stars) spectra of two LMC red supergiants. CO and H2O lines are detected in IRAS 05280−6910; in WOH G64 only CO J=15-14 is detected, and CO J=14-13 and the 92 µm H2O line are not. Non-LTE SMMOL modelling of CO gives the mass-loss rate of IRAS 05280−6910 with an adopted CO/H2 abundance.",
+     "audit_summary": {
+      "exact": 2
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "24044c5c680be925ccc0d179dc200a7ce4af9e8692d9b52253ef75d0e3d8aa2c",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "1e28b3dd5d7a4108152ca8c81c5dad8d4644d35ad45602dbe26f2bfe4729597b",
+      "finished": "2026-10-03T10:25:40+00:00",
+      "conversation_id": "38384b98-1ffd-42a0-8810-4d05713edb69"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 4
+  },
+  {
+   "bibcode": "2017A&A...597A...9W",
+   "title": "VLTI/AMBER spectro-interferometry of the late-type supergiants V766 Cen (=HR 5171 A), σ Oph, BM Sco, and HD 206859",
+   "year": 2017,
+   "first_author": "Wittkowski, M.",
+   "second_author": "Arroyo-Torres, B.",
+   "n_authors": 6,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "597",
+   "page": "A9",
+   "doi": "10.1051/0004-6361/201629349",
+   "arxiv": "1610.01927",
+   "citations": 23,
+   "stars": [
+    "hd-119796"
+   ],
+   "target_ids": {
+    "V766 Cen": "hd-119796"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Wittkowski et al. 2017",
+   "pdf_url": "https://arxiv.org/pdf/1610.01927",
+   "fulltext": false,
+   "by_star": {
+    "hd-119796": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "V766 Cen"
+       ],
+       "facility": "VLTI/AMBER MR-K 2.1 µm (R~1500)",
+       "spectral_coverage": "K-2.1µm",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "We employed the mediumresolution mode (R ∼ 1500) in the K-2.1µm and K-2.3µm bands."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         142758.313,
+         142758.313
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "V766 Cen"
+       ],
+       "facility": "VLTI/AMBER MR-K 2.3 µm (R~1500)",
+       "spectral_coverage": "K-2.3µm",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "We employed the mediumresolution mode (R ∼ 1500) in the K-2.1µm and K-2.3µm bands."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         130344.547,
+         130344.547
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 2,
+     "notes": "The paper presents VLTI/AMBER medium-resolution K-band spectro-interferometry of four late-type supergiants. Only V766 Cen shows an extended molecular atmosphere (a CO MOLsphere), so it gets one CO record. σ Oph, BM Sco and HD 206859 were not extracted: the paper finds they are high-mass giants rather than supergiants, with CO formed at or near the photosphere (BM Sco shows only an uncertain weak extension).",
+     "audit_summary": {
+      "exact": 2
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "63eaf45b1877c3b686ffd0ac66c9a1d3714ac24d991572d59df0cc393dd8cda2",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "93ab77b43c4415a75aa7c1f4e20c4d5e27b877983123bc3f31cf92d5362865a9",
+      "finished": "2026-10-03T13:01:32+00:00",
+      "conversation_id": "0364fa08-7572-40e1-8402-0ade13cf030d"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 2
+  },
+  {
+   "bibcode": "2017A&A...597A..99W",
+   "title": "ALMA Compact Array observations of the Fried Egg nebula. Evidence for large-scale asymmetric mass-loss from the yellow hypergiant IRAS 17163-3907",
+   "year": 2017,
+   "first_author": "Wallström, S. H. J.",
+   "second_author": "Lagadec, E.",
+   "n_authors": 15,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "597",
+   "page": "A99",
+   "doi": "10.1051/0004-6361/201628416",
+   "arxiv": "1612.02510",
+   "citations": 12,
+   "stars": [
+    "wray-15-1676"
+   ],
+   "target_ids": {
+    "IRAS 17163-3907": "wray-15-1676"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Wallström et al. 2017",
+   "pdf_url": "https://arxiv.org/pdf/1612.02510",
+   "fulltext": false,
+   "by_star": {
+    "wray-15-1676": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 17163-3907"
+       ],
+       "facility": "ALMA ACA Band 6",
+       "spectral_coverage": "two 1.875 GHz windows centered at 230.481 GHz (CO 2-1) and 217.047 GHz (SiO 5-4)",
+       "sensitivity": "",
+       "beam": "8.4\" x 4.3\"",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2.1",
+        "quote": "Two spectral windows 1.875 GHz wide were set up with 0.977 MHz channel spacing, centered at 230.481 GHz (upper side band, covering the CO 2-1 transition) and 217.047 GHz (lower side band, covering the SiO 5-4 transition, which was not detected)."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         1.875,
+         1.875
+        ],
+        [
+         230.481,
+         230.481
+        ],
+        [
+         217.047,
+         217.047
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "IRAS 17163-3907"
+       ],
+       "facility": "APEX APEX-1",
+       "spectral_coverage": "13CO 2-1 at 220.4 GHz",
+       "sensitivity": "",
+       "beam": "28\"",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2.2",
+        "quote": "The 13 CO 2-1 transition at 220.4 GHz was observed in a single pointing centered on IRAS 17163 (main beam 28\")"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         220.4,
+         220.4
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 6,
+     "notes": "The paper presents ALMA ACA CO 2-1 maps of the yellow hypergiant IRAS 17163-3907 (with a search for SiO 5-4) and an APEX 13CO 2-1 spectrum. It reports four circumstellar CO components: a fast stellar wind, a clumpy ring (torus), a spur and a western arc. Because the paper gives these components different origins or ejection episodes, CO is split into four records; the CO emission between -50 and 0 km/s is interstellar and was not extracted.",
+     "audit_summary": {
+      "exact": 6
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "4545b066d80fa8ac8c42d683565f54e90759ca4fe897df141b3838b40d3c08a8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1ae0655737b8d6b907dfb63d3d67a82416a1e5cc0c7e94e61840c300356b835",
+      "finished": "2026-10-03T13:01:58+00:00",
+      "conversation_id": "15ffc1a5-8fd9-4a4c-8f68-d1604f50f01a"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 6
+  },
+  {
+   "bibcode": "2017A&A...603A..77H",
+   "title": "Simultaneous 183 GHz H<SUB>2</SUB>O maser and SiO observations towards evolved stars using APEX SEPIA Band 5",
+   "year": 2017,
+   "first_author": "Humphreys, E. M. L.",
+   "second_author": "Immer, K.",
+   "n_authors": 13,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "603",
+   "page": "A77",
+   "doi": "10.1051/0004-6361/201730718",
+   "arxiv": "1704.02133",
+   "citations": 12,
+   "stars": [
+    "vy-cma",
+    "vx-sgr"
+   ],
+   "target_ids": {
+    "VY CMa": "vy-cma",
+    "VX Sgr": "vx-sgr"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Humphreys et al. 2017",
+   "pdf_url": "https://arxiv.org/pdf/1704.02133",
+   "fulltext": false,
+   "by_star": {
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr"
+       ],
+       "facility": "APEX SEPIA Band 5",
+       "spectral_coverage": "181.9 to 185.9 GHz (USB) and 169.9 to 173.9 GHz (LSB)",
+       "sensitivity": "rms 0.3–3.4 Jy at 0.5 km s-1 resolution (Table 3)",
+       "beam": "HPBW 31.8\" at 183.3 GHz",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2",
+        "quote": "such that the frequency coverage of the observations was 181.9 to 185.9 GHz (USB) and 169.9 to 173.9 GHz in the lower sideband (LSB; Figure 1)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         181.9,
+         185.9
+        ],
+        [
+         169.9,
+         173.9
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 3,
+     "notes": "The paper uses APEX SEPIA Band 5 to observe the 183 GHz H2O maser and the 28SiO v=0–3 and 29SiO v=0,1 J=4-3 lines towards two RSGs (VY CMa, VX Sgr) and three AGB stars. Records were extracted only for the RSGs. The paper reports only peak fluxes and velocity ranges, so no physical quantities were extracted.",
+     "audit_summary": {
+      "exact": 3
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "1cd0288d692222b9f474fcb86cbc7f30a251adf92bbb6c634916e45f2d6eb879",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "830a9c6c53325be791b61542492c9ec437ed27875cfd492ff4d6d30f52ac3cab",
+      "finished": "2026-10-03T13:01:01+00:00",
+      "conversation_id": "088102fd-9528-4383-849e-accc599f0088"
+     }
+    },
+    "vx-sgr": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr"
+       ],
+       "facility": "APEX SEPIA Band 5",
+       "spectral_coverage": "181.9 to 185.9 GHz (USB) and 169.9 to 173.9 GHz (LSB)",
+       "sensitivity": "rms 0.3–3.4 Jy at 0.5 km s-1 resolution (Table 3)",
+       "beam": "HPBW 31.8\" at 183.3 GHz",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2",
+        "quote": "such that the frequency coverage of the observations was 181.9 to 185.9 GHz (USB) and 169.9 to 173.9 GHz in the lower sideband (LSB; Figure 1)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         181.9,
+         185.9
+        ],
+        [
+         169.9,
+         173.9
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 3,
+     "notes": "The paper uses APEX SEPIA Band 5 to observe the 183 GHz H2O maser and the 28SiO v=0–3 and 29SiO v=0,1 J=4-3 lines towards two RSGs (VY CMa, VX Sgr) and three AGB stars. Records were extracted only for the RSGs. The paper reports only peak fluxes and velocity ranges, so no physical quantities were extracted.",
+     "audit_summary": {
+      "exact": 3
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "1cd0288d692222b9f474fcb86cbc7f30a251adf92bbb6c634916e45f2d6eb879",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "830a9c6c53325be791b61542492c9ec437ed27875cfd492ff4d6d30f52ac3cab",
+      "finished": "2026-10-03T13:01:01+00:00",
+      "conversation_id": "088102fd-9528-4383-849e-accc599f0088"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 6
+  },
+  {
+   "bibcode": "2017A&A...603A..92V",
+   "title": "Magnetically aligned dust and SiO maser polarisation in the envelope of the red supergiant VY Canis Majoris",
+   "year": 2017,
+   "first_author": "Vlemmings, W. H. T.",
+   "second_author": "Khouri, T.",
+   "n_authors": 12,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "603",
+   "page": "A92",
+   "doi": "10.1051/0004-6361/201730735",
+   "arxiv": "1703.02084",
+   "citations": 43,
+   "stars": [
+    "vy-cma"
+   ],
+   "target_ids": {
+    "VY CMa": "vy-cma"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Vlemmings et al. 2017",
+   "pdf_url": "https://arxiv.org/pdf/1703.02084",
+   "fulltext": false,
+   "by_star": {
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 5 (spw 3 and 4, 0.244 MHz channels)",
+       "spectral_coverage": "spw centres 172.481 and 173.668 GHz (480 channels of 0.244 MHz each); 28SiO J=4-3 v=1 and v=0",
+       "sensitivity": "~3.8 mJy beam-1 in line-free channels",
+       "beam": "~0.8 x 0.3\"",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "The typical rms noise in line free channels around the SiO lines was � 3:8 mJy beam �1 for spw 3, and 4, and � 1:4 mJy beam �1 for the coarser spectral resolution of spw 2."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         172.481,
+         172.481
+        ],
+        [
+         173.668,
+         173.668
+        ],
+        [
+         0.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 5 (spw 2, 1.953 MHz channels)",
+       "spectral_coverage": "spw centre 170.999 GHz (960 channels of 1.953 MHz each); 28SiO J=4-3 v=2, 29SiO J=4-3 v=0 and v=1",
+       "sensitivity": "~1.4 mJy beam-1 in line-free channels",
+       "beam": "~0.8 x 0.3\"",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "The typical rms noise in line free channels around the SiO lines was � 3:8 mJy beam �1 for spw 3, and 4, and � 1:4 mJy beam �1 for the coarser spectral resolution of spw 2."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         170.999,
+         170.999
+        ],
+        [
+         0.002,
+         0.002
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 2,
+     "notes": "The paper reports ALMA Band 5 science-verification full-polarization observations of VY CMa, covering the 28SiO J=4-3 v=0,1,2 and 29SiO J=4-3 v=0,1 lines (thermal v=0, masers in the excited states) and the dust continuum. Polarization analysis is the main result, so no column densities or abundances are derived. The para-H2O 3(13)-2(20) line was in the spectral setup, but the paper reports no result for it, so it is not recorded.",
+     "audit_summary": {
+      "exact": 2
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "4ad72f35f2dc1c15bd9f8bc1b1f8b30a16c4eacf868a804f98b8502493dac301",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "1e02c0474b3b85dc511e0de4dc78be28a68dc10cb511b8543880d92f2cce6709",
+      "finished": "2026-10-03T13:02:11+00:00",
+      "conversation_id": "c2a54a94-2e55-4f0e-a65e-30432a5a29c5"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 2
+  },
+  {
+   "bibcode": "2017AJ....154..186K",
+   "title": "Resolving the Circumstellar Environment of the Galactic B[e] Supergiant Star MWC 137 from Large to Small Scales",
+   "year": 2017,
+   "first_author": "Kraus, Michaela",
+   "second_author": "Liimets, Tiina",
+   "n_authors": 13,
+   "journal": "The Astronomical Journal",
+   "volume": "154",
+   "page": "186",
+   "doi": "10.3847/1538-3881/aa8df6",
+   "arxiv": "1709.06439",
+   "citations": 20,
+   "stars": [
+    "mwc-137"
+   ],
+   "target_ids": {
+    "MWC137": "mwc-137"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Kraus et al. 2017",
+   "pdf_url": "https://arxiv.org/pdf/1709.06439",
+   "fulltext": false,
+   "by_star": {
+    "mwc-137": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "MWC137"
+       ],
+       "facility": "VLT SINFONI K-band",
+       "spectral_coverage": "1.95 - 2.45 µm",
+       "sensitivity": "",
+       "beam": "0.8\" x 0.8\" FOV, 25 mas plate scale",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.2",
+        "quote": "The observations were carried out using the 0. ′′8 × 0. ′′8 FOV (25 mas plate scale) with the K-band grating, which provides a spectral resolution of R = 4500 and a wavelength coverage of 1.95 - 2.45 µm."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         122364.269,
+         153739.722
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "MWC137"
+       ],
+       "facility": "Gemini North GNIRS L-band",
+       "spectral_coverage": "∼ 0.1µm centered on Brα",
+       "sensitivity": "",
+       "beam": "0.10\" slit",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.2",
+        "quote": "The achieved spectral resolution is R ≃ 19 000 with a wavelength coverage of ∼ 0.1µm."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         2997924.58,
+         2997924.58
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 4,
+     "notes": "This is a multi-wavelength study of MWC 137. The paper's own K-band IFU data show hot CO band emission from a small-scale Keplerian disk, which dust clumps reflect; L-band searches for SiO and CS bands and the K-band search for H2 lines found nothing. The APEX CO, 13CO, SiO and CS mapping of cold gas is excluded because the paper concludes that this gas is interstellar in origin.",
+     "audit_summary": {
+      "exact": 4
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "666b14711807cf124d2b2a3e887c4a623df587e51d9bc99b9e1773b46554b01f",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "4dde461549b4ad715bc398b7865fc2defec11090b4b567afd4f5edffed0a621f",
+      "finished": "2026-10-03T13:03:07+00:00",
+      "conversation_id": "950418a3-cf4d-4357-a114-5c7981d84c06"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 4
+  },
+  {
+   "bibcode": "2017ApJ...842...79M",
+   "title": "η Carinae's Dusty Homunculus Nebula from Near-infrared to Submillimeter Wavelengths: Mass, Composition, and Evidence for Fading Opacity",
+   "year": 2017,
+   "first_author": "Morris, Patrick W.",
+   "second_author": "Gull, Theodore R.",
+   "n_authors": 8,
+   "journal": "The Astrophysical Journal",
+   "volume": "842",
+   "page": "79",
+   "doi": "10.3847/1538-4357/aa71b3",
+   "arxiv": "1706.05112",
+   "citations": 42,
+   "stars": [
+    "eta-car"
+   ],
+   "target_ids": {
+    "η Carinae": "eta-car"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Morris et al. 2017",
+   "pdf_url": "https://arxiv.org/pdf/1706.05112",
+   "fulltext": true,
+   "by_star": {
+    "eta-car": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "η Carinae"
+       ],
+       "facility": "Herschel HIFI (WBS, Spectral Scan and Point DBS modes)",
+       "spectral_coverage": "12CO J=5-4, 6-5, 7-6, 8-7, 9-8 and 13CO J=5-4, 6-5, 8-7, 9-8 (550.93-1036.91 GHz)",
+       "sensitivity": "",
+       "beam": "20.7\"-38.6\" (θmb, Table 4)",
+       "evidence": {
+        "page": 6,
+        "location": "Sect. 2.2.2",
+        "quote": "The observations of the 12 CO and 13 CO rotational transitions were taken with the Spectral Scan AOT for all but the 13 CO J = 5-4 line, which was obtained in a Point AOT observation."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "ghz": [
+        [
+         550.93,
+         1036.91
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 2,
+     "notes": "The paper models the dust SED of η Carinae's Homunculus from ISO and Herschel (SPIRE, HIFI) data. It also analyses the HIFI 12CO and 13CO J=5-4 to 9-8 lines with CASSIS (LTE, cross-checked with RADEX) to derive column densities, Tex, CO/H2 and 12C/13C. The [C II] and neutral C results are atomic and the molecules from Loinard et al. are only cited, so neither was extracted.",
+     "audit_summary": {
+      "exact": 2
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "7f6176f4f0632dbfff1007668710de66fe5e0d4f19e606aa299cc862918a8e39",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "1befd6e403718f34609458a3078e633889c460a35897400cab43503f44321884",
+      "finished": "2026-10-03T13:05:05+00:00",
+      "conversation_id": "48c09b1f-22ec-4081-95d8-28154e0e82d9"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 2
+  },
+  {
+   "bibcode": "2017ApJ...851...65D",
+   "title": "Dense Molecular Clumps in the Envelope of the Yellow Hypergiant IRC+10420",
+   "year": 2017,
+   "first_author": "Dinh-V-Trung",
+   "second_author": "Wong, Ka Tat",
+   "n_authors": 3,
+   "journal": "The Astrophysical Journal",
+   "volume": "851",
+   "page": "65",
+   "doi": "10.3847/1538-4357/aa932b",
+   "arxiv": "1710.05543",
+   "citations": 3,
+   "stars": [
+    "irc-+10420"
+   ],
+   "target_ids": {
+    "IRC+10420": "irc-+10420"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Dinh-V-Trung et al. 2017",
+   "pdf_url": "https://arxiv.org/pdf/1710.05543",
+   "fulltext": true,
+   "by_star": {
+    "irc-+10420": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC+10420"
+       ],
+       "facility": "VLA Q-band (D configuration)",
+       "spectral_coverage": "28SiO (J = 1-0) line (rest frequency of 43.423853 GHz) over a bandwidth of 32 MHz",
+       "sensitivity": "∼5.9mJy, corresponding to ∼1.1K (4.86 km/s channels)",
+       "beam": "1′′ .78 × 1′′ .36",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 2.1",
+        "quote": "The correlator was configured to span the 28SiO (J = 1-0) line (rest frequency of 43.423853 GHz) over a bandwidth of 32 MHz (∼220 kms-1 )"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         43.424,
+         43.424
+        ],
+        [
+         0.032,
+         0.032
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "IRC+10420"
+       ],
+       "facility": "PdBI (reanalysed archival 28SiO J=2-1 maps)",
+       "spectral_coverage": "28SiO (J = 2-1)",
+       "sensitivity": "0.26 K/beam = 5.5 mJy/beam",
+       "beam": "2′′ .53 × 1′′ .38",
+       "evidence": {
+        "page": 27,
+        "location": "Fig. 4 caption",
+        "quote": "those of 28SiO (J = 2-1) are 46.47 K/Jy, 0.26 K/beam = 5.5 mJy/beam respectively"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "ghz": []
+      },
+      {
+       "targets": [
+        "IRC+10420"
+       ],
+       "facility": "IRAM 30-m (single-dish spectra from Quintana-Lacaci et al., compared with model)",
+       "spectral_coverage": "28SiO (J = 2-1), 28SiO (J = 3-2), and 28SiO (J = 5-4)",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 14,
+        "location": "Sect. 4.4.2",
+        "quote": "Figure 11 compares our model predictions for the integrated spectra in 28SiO (J = 2-1), 28SiO (J = 3-2), and 28SiO (J = 5-4) (solid line) compared with measurements (histogram) made with the IRAM 30-m telescope"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "ghz": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper maps thermal 28SiO J=1-0 in IRC+10420 with new VLA data. It also reanalyses archival PdBI 28SiO J=2-1 maps and compares a radiative-transfer model with IRAM 30-m SiO spectra. A single 28SiO record was extracted. The paper only cites CO, HCN, H2O, NH3 and OH from other works, so no records were made for them. The abundance profile formulae were not decoded in the text, so only the H2 density stated for the middle zone is given as a quantity.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "442fa39e69953ec1c360128be57bb0c41ab50daa124220c1f4ef5a274bd89130",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "519d9b0045b5a21d1e7aa460300d53b3d7ca2e72f72972e046416afb0c3f5892",
+      "finished": "2026-10-03T13:05:46+00:00",
+      "conversation_id": "a25b0de4-017c-4f1c-8633-000284bbf3cf"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 1
+  },
+  {
+   "bibcode": "2017MNRAS.468.2416M",
+   "title": "Search for polycyclic aromatic hydrocarbons in the outflows from dust-producing Wolf-Rayet stars",
+   "year": 2017,
+   "first_author": "Marchenko, Sergey V.",
+   "second_author": "Moffat, A. F. J.",
+   "n_authors": 2,
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "468",
+   "page": "2416",
+   "doi": "10.1093/mnras/stx563",
+   "arxiv": "1703.01236",
+   "citations": 19,
+   "stars": [
+    "wr-48a",
+    "wr-98a",
+    "mr-80",
+    "wr-112",
+    "rafgl-2179"
+   ],
+   "target_ids": {
+    "WR48a": "wr-48a",
+    "WR98a": "wr-98a",
+    "WR104": "mr-80",
+    "WR112": "wr-112",
+    "WR118": "rafgl-2179"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Marchenko & Moffat 2017",
+   "pdf_url": "https://arxiv.org/pdf/1703.01236",
+   "fulltext": false,
+   "by_star": {
+    "wr-48a": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "WR48a",
+        "WR98a",
+        "WR104",
+        "WR112",
+        "WR118"
+       ],
+       "facility": "ISO-SWS (archival)",
+       "spectral_coverage": "3-12 µm",
+       "sensitivity": "",
+       "beam": "14'' x 20'' aperture",
+       "evidence": {
+        "page": 12,
+        "location": "Sect. 4",
+        "quote": "The combined 3-12 µm spectrum of colliding-wind, dustgenerating Wolf-Rayet binaries WR48a,98a,104,112 and 118 shows a wealth of emission and absorption features."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "ghz": [
+        [
+         24982.705,
+         99930.819
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "WR48a",
+        "WR112"
+       ],
+       "facility": "Gemini-South T-ReCS",
+       "spectral_coverage": "7.5-13.5 µm",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2",
+        "quote": "low-resolution (R ∼100) 7.5-13.5 µm T-ReCS spectra were processed with IRAF 1 routines"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         22206.849,
+         39972.328
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "Composite ISO-SWS 3-12 µm spectrum of five dusty WC 'pinwheel' binaries plus Gemini T-ReCS 7.5-13.5 µm spectra of WR48a and WR112 show PAH emission bands tentatively attributed to circumstellar (colliding-wind) PAHs; one tentative PAH record per contributing star. The ice/CO/CO2/H2O absorptions are interstellar, and the PAHs toward WR19 and the Galactic Center WN stars are attributed to the ISM, so none of these were extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "e2bcc5baa089b2e578de3f676f0d17c53140b7154456d7c25d89aad3240254d2",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "0d15d7d1cb6da59a149ebe48c6a915ffbd0c627f4d7f13810a612177c6cf8d78",
+      "finished": "2026-10-03T13:06:39+00:00",
+      "conversation_id": "c4ab198c-a56f-416f-8cf3-c4f886f5d229"
+     }
+    },
+    "wr-98a": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "WR48a",
+        "WR98a",
+        "WR104",
+        "WR112",
+        "WR118"
+       ],
+       "facility": "ISO-SWS (archival)",
+       "spectral_coverage": "3-12 µm",
+       "sensitivity": "",
+       "beam": "14'' x 20'' aperture",
+       "evidence": {
+        "page": 12,
+        "location": "Sect. 4",
+        "quote": "The combined 3-12 µm spectrum of colliding-wind, dustgenerating Wolf-Rayet binaries WR48a,98a,104,112 and 118 shows a wealth of emission and absorption features."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "ghz": [
+        [
+         24982.705,
+         99930.819
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "Composite ISO-SWS 3-12 µm spectrum of five dusty WC 'pinwheel' binaries plus Gemini T-ReCS 7.5-13.5 µm spectra of WR48a and WR112 show PAH emission bands tentatively attributed to circumstellar (colliding-wind) PAHs; one tentative PAH record per contributing star. The ice/CO/CO2/H2O absorptions are interstellar, and the PAHs toward WR19 and the Galactic Center WN stars are attributed to the ISM, so none of these were extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "e2bcc5baa089b2e578de3f676f0d17c53140b7154456d7c25d89aad3240254d2",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "0d15d7d1cb6da59a149ebe48c6a915ffbd0c627f4d7f13810a612177c6cf8d78",
+      "finished": "2026-10-03T13:06:39+00:00",
+      "conversation_id": "c4ab198c-a56f-416f-8cf3-c4f886f5d229"
+     }
+    },
+    "mr-80": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "WR48a",
+        "WR98a",
+        "WR104",
+        "WR112",
+        "WR118"
+       ],
+       "facility": "ISO-SWS (archival)",
+       "spectral_coverage": "3-12 µm",
+       "sensitivity": "",
+       "beam": "14'' x 20'' aperture",
+       "evidence": {
+        "page": 12,
+        "location": "Sect. 4",
+        "quote": "The combined 3-12 µm spectrum of colliding-wind, dustgenerating Wolf-Rayet binaries WR48a,98a,104,112 and 118 shows a wealth of emission and absorption features."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "ghz": [
+        [
+         24982.705,
+         99930.819
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "Composite ISO-SWS 3-12 µm spectrum of five dusty WC 'pinwheel' binaries plus Gemini T-ReCS 7.5-13.5 µm spectra of WR48a and WR112 show PAH emission bands tentatively attributed to circumstellar (colliding-wind) PAHs; one tentative PAH record per contributing star. The ice/CO/CO2/H2O absorptions are interstellar, and the PAHs toward WR19 and the Galactic Center WN stars are attributed to the ISM, so none of these were extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "e2bcc5baa089b2e578de3f676f0d17c53140b7154456d7c25d89aad3240254d2",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "0d15d7d1cb6da59a149ebe48c6a915ffbd0c627f4d7f13810a612177c6cf8d78",
+      "finished": "2026-10-03T13:06:39+00:00",
+      "conversation_id": "c4ab198c-a56f-416f-8cf3-c4f886f5d229"
+     }
+    },
+    "wr-112": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "WR48a",
+        "WR98a",
+        "WR104",
+        "WR112",
+        "WR118"
+       ],
+       "facility": "ISO-SWS (archival)",
+       "spectral_coverage": "3-12 µm",
+       "sensitivity": "",
+       "beam": "14'' x 20'' aperture",
+       "evidence": {
+        "page": 12,
+        "location": "Sect. 4",
+        "quote": "The combined 3-12 µm spectrum of colliding-wind, dustgenerating Wolf-Rayet binaries WR48a,98a,104,112 and 118 shows a wealth of emission and absorption features."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "ghz": [
+        [
+         24982.705,
+         99930.819
+        ]
+       ]
+      },
+      {
+       "targets": [
+        "WR48a",
+        "WR112"
+       ],
+       "facility": "Gemini-South T-ReCS",
+       "spectral_coverage": "7.5-13.5 µm",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2",
+        "quote": "low-resolution (R ∼100) 7.5-13.5 µm T-ReCS spectra were processed with IRAF 1 routines"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         22206.849,
+         39972.328
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "Composite ISO-SWS 3-12 µm spectrum of five dusty WC 'pinwheel' binaries plus Gemini T-ReCS 7.5-13.5 µm spectra of WR48a and WR112 show PAH emission bands tentatively attributed to circumstellar (colliding-wind) PAHs; one tentative PAH record per contributing star. The ice/CO/CO2/H2O absorptions are interstellar, and the PAHs toward WR19 and the Galactic Center WN stars are attributed to the ISM, so none of these were extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "e2bcc5baa089b2e578de3f676f0d17c53140b7154456d7c25d89aad3240254d2",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "0d15d7d1cb6da59a149ebe48c6a915ffbd0c627f4d7f13810a612177c6cf8d78",
+      "finished": "2026-10-03T13:06:39+00:00",
+      "conversation_id": "c4ab198c-a56f-416f-8cf3-c4f886f5d229"
+     }
+    },
+    "rafgl-2179": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "WR48a",
+        "WR98a",
+        "WR104",
+        "WR112",
+        "WR118"
+       ],
+       "facility": "ISO-SWS (archival)",
+       "spectral_coverage": "3-12 µm",
+       "sensitivity": "",
+       "beam": "14'' x 20'' aperture",
+       "evidence": {
+        "page": 12,
+        "location": "Sect. 4",
+        "quote": "The combined 3-12 µm spectrum of colliding-wind, dustgenerating Wolf-Rayet binaries WR48a,98a,104,112 and 118 shows a wealth of emission and absorption features."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "ghz": [
+        [
+         24982.705,
+         99930.819
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "Composite ISO-SWS 3-12 µm spectrum of five dusty WC 'pinwheel' binaries plus Gemini T-ReCS 7.5-13.5 µm spectra of WR48a and WR112 show PAH emission bands tentatively attributed to circumstellar (colliding-wind) PAHs; one tentative PAH record per contributing star. The ice/CO/CO2/H2O absorptions are interstellar, and the PAHs toward WR19 and the Galactic Center WN stars are attributed to the ISM, so none of these were extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "e2bcc5baa089b2e578de3f676f0d17c53140b7154456d7c25d89aad3240254d2",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "0d15d7d1cb6da59a149ebe48c6a915ffbd0c627f4d7f13810a612177c6cf8d78",
+      "finished": "2026-10-03T13:06:39+00:00",
+      "conversation_id": "c4ab198c-a56f-416f-8cf3-c4f886f5d229"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 5
+  },
+  {
+   "bibcode": "2017Natur.548..310O",
+   "title": "Vigorous atmospheric motion in the red supergiant star Antares",
+   "year": 2017,
+   "first_author": "Ohnaka, K.",
+   "second_author": "Weigelt, G.",
+   "n_authors": 3,
+   "journal": "Nature",
+   "volume": "548",
+   "page": "310",
+   "doi": "10.1038/nature23445",
+   "arxiv": "1708.06372",
+   "citations": 54,
+   "stars": [
+    "alf-sco"
+   ],
+   "target_ids": {
+    "Antares": "alf-sco"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Ohnaka et al. 2017",
+   "pdf_url": "https://arxiv.org/pdf/1708.06372",
+   "fulltext": false,
+   "by_star": {
+    "alf-sco": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "Antares"
+       ],
+       "facility": "VLTI/AMBER HR K",
+       "spectral_coverage": "2.28 to 2.31 µm",
+       "sensitivity": "",
+       "beam": "5.1 × 5.4 mas",
+       "evidence": {
+        "page": 15,
+        "location": "Methods, Observations",
+        "quote": "We used the high spectral resolution mode in the K band (HR K) with a spectral resolution of 12,000 (but binned down to 8,000 as described below) from 2.28 to 2.31 µm to observe the CO first overtones lines near the v = 2 - 0 band head at 2.294 µm."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "ghz": [
+        [
+         129780.285,
+         131487.92
+        ]
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper uses VLTI/AMBER high-resolution K-band spectro-interferometry (2.28–2.31 µm) to image Antares in the CO first-overtone lines. It maps the line-of-sight velocity field of CO gas clumps in the extended atmosphere (MOLsphere), out to about 1.7 stellar radii. There is one CO record; only per-position velocities are reported, so it has no headline column density, temperature or abundance.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "provenance": {
+      "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "9d72f9d36088f9787cd1f996edc53b9d3e83ccddbb69c5ece9afda0a1567c3ea",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "dc52ebf4d2ebd31ba5436de2cc3dedfb65f9b77e7cc672d3fc1b6a301837f125",
+      "finished": "2026-10-03T13:07:10+00:00",
+      "conversation_id": "ebb0d673-2326-4770-b340-defa5aa8a51c"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 1
+  },
   {
    "bibcode": "2018A&A...609A..67K",
    "title": "The close circumstellar environment of Betelgeuse. V. Rotation velocity and molecular envelope properties from ALMA",
@@ -27335,6 +33971,5643 @@ window.ATLAS = {
   }
  ],
  "records": [
+  {
+   "id": "2011A&A...525A..56R#s-per#1",
+   "star": "s-per",
+   "bibcode": "2011A&A...525A..56R",
+   "year": 2011,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "6(16)-5(23) (22.235 GHz)"
+   ],
+   "region": "H2O maser shell, discrete clouds at about 39-175 AU from the star",
+   "facility": "MERLIN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Fig. 8 caption",
+    "quote": "Each symbol represents an H2O maser component in a single channel observed towards S Per in 1994 (◦) or 1999 (△)."
+   },
+   "emission": "maser",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2011A&A...529A.163O#alf-ori#1",
+   "star": "alf-ori",
+   "bibcode": "2011A&A...529A.163O",
+   "year": 2011,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "(2,0) R(26)",
+    "(2,0) R(75)",
+    "(2,0) band head"
+   ],
+   "region": "photosphere (inner layer at 1.05 R⋆) and MOLsphere (outer layer at 1.45 R⋆); extended component up to ~1.3 R⋆",
+   "facility": "VLTI/AMBER HR K",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "1e20 - 5e22",
+     "error": "",
+     "limit": "range",
+     "unit": "cm-2",
+     "method": "two-layer stellar patch model; values adopted from Paper I",
+     "components": "inner CO layer (1.05 R⋆) and outer CO layer (1.45 R⋆)",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 4",
+      "quote": "the inner CO layer is assumed to be located at 1.05 R⋆ with a temperature of 2250 K and a CO column density of 5 × 10 22 cm -2 , while the outer CO layer is assumed to be located at 1.45 R⋆ with a temperature of 1800 K and a CO column density of 1 × 10 20 cm -2 ."
+     }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "1800 - 2250",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "two-layer stellar patch model; values adopted from Paper I",
+     "components": "inner CO layer (1.05 R⋆) and outer CO layer (1.45 R⋆)",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 4",
+      "quote": "the inner CO layer is assumed to be located at 1.05 R⋆ with a temperature of 2250 K and a CO column density of 5 × 10 22 cm -2 , while the outer CO layer is assumed to be located at 1.45 R⋆ with a temperature of 1800 K and a CO column density of 1 × 10 20 cm -2 ."
+     }
+    },
+    {
+     "kind": "other",
+     "value": "20 - 30",
+     "error": "",
+     "limit": "range",
+     "unit": "km s-1 (infall/downdraft velocity of CO gas outside the outward-moving patch; patch moves outward at 0-5 km s-1)",
+     "method": "stellar patch model fit to 2009 1D projection images",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 4",
+      "quote": "We found out that the models with a patch of CO gas moving slowly outward at 0-5 km s -1 with the gas in the remaining region downdrafting much faster at 20-30 km s -1 can reproduce the observed one-dimensional projection images reasonably."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.5",
+    "quote": "These one-dimensional projection images represent the imaging of the photosphere and MOLsphere of an RSG, for the first time, in the individual CO first overtone lines."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": [
+     {
+      "value": "1e20 - 5e22",
+      "tokens": [
+       "1020",
+       "5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": false
+     },
+     {
+      "value": "1800 - 2250",
+      "tokens": [
+       "1800",
+       "2250"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "20 - 30",
+      "tokens": [
+       "20",
+       "30"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...589A..74D#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2016A&A...589A..74D",
+   "year": 2016,
+   "species": "SiO",
+   "species_raw": "28SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 J=1-0"
+   ],
+   "region": "inner circumstellar shells; unresolved",
+   "facility": "Yebes 40 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.1",
+    "quote": "In the O-rich red supergiant VY CMa (Fig. A.18), we find a very intense and complex line profile, with many spikes occupying a very wide spectral region similar to the v>0 masers."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...589A..74D#nml-cyg#1",
+   "star": "nml-cyg",
+   "bibcode": "2016A&A...589A..74D",
+   "year": 2016,
+   "species": "SiO",
+   "species_raw": "28SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 J=1-0"
+   ],
+   "region": "inner circumstellar shells; unresolved",
+   "facility": "Yebes 40 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.1",
+    "quote": "The observed SiO v=0 J=1-0 profiles of the O-rich red supergiants NML Cyg and VX Sgr (Figs. 7 and A.20 respectively) show properties that are very similar to those of most O-rich Mira-type variables"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...589A..74D#s-per#1",
+   "star": "s-per",
+   "bibcode": "2016A&A...589A..74D",
+   "year": 2016,
+   "species": "SiO",
+   "species_raw": "28SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 J=1-0"
+   ],
+   "region": "unresolved",
+   "facility": "Yebes 40 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.1",
+    "quote": "Finally, the red supergiant S Per (Fig. A.19) shows a complex and spiky profile, which is similar to that of VY CMa, but the line is less intense and narrower."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...589A..74D#vx-sgr#1",
+   "star": "vx-sgr",
+   "bibcode": "2016A&A...589A..74D",
+   "year": 2016,
+   "species": "SiO",
+   "species_raw": "28SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 J=1-0"
+   ],
+   "region": "inner circumstellar shells; unresolved",
+   "facility": "Yebes 40 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.1",
+    "quote": "The observed SiO v=0 J=1-0 profiles of the O-rich red supergiants NML Cyg and VX Sgr (Figs. 7 and A.20 respectively) show properties that are very similar to those of most O-rich Mira-type variables"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...589A..74D#irc-+10420#1",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...589A..74D",
+   "year": 2016,
+   "species": "SiO",
+   "species_raw": "28SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 J=1-0"
+   ],
+   "region": "unresolved",
+   "facility": "Yebes 40 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.1",
+    "quote": "The profiles observed in the yellow hypergiant IRC+10420 (Fig. 8) are wide and featureless, and very similar to those observed in other molecules (Quintana-Lacaci et al. 2007)."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#1",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1-0",
+    "2-1"
+   ],
+   "region": "inner and outer shells (emitting region 11\" diameter)",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "2.6e17",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram (LTE, opacity-corrected)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CO         | 2.6 × 10 17       | 24.9 ± 4.3  | 5.3 × 10 -4       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "24.9",
+     "error": "4.3",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CO         | 2.6 × 10 17       | 24.9 ± 4.3  | 5.3 × 10 -4       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "5.3e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2) with density profile of Castro-Carrizo et al. (2007)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CO         | 2.6 × 10 17       | 24.9 ± 4.3  | 5.3 × 10 -4       |"
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "7",
+     "error": "",
+     "limit": "none",
+     "unit": "12C/13C (from CO/13CO)",
+     "method": "ratio of LTE abundances (approximate, ~7)",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 5.1",
+      "quote": "It is found to be ∼7, which is slightly below the range found by Milam et al. (2009) for O-rich evolved stars"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "230.538000 CO 2-1 2.511 10 3 ± 3.2 159"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "2.6e17",
+      "tokens": [
+       "2.6"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "24.9",
+      "tokens": [
+       "24.9"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "5.3e-4",
+      "tokens": [
+       "5.3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "7",
+      "tokens": [
+       "7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#2",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "13CO",
+   "species_raw": "13CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1-0",
+    "2-1"
+   ],
+   "region": "inner and outer shells (emitting region 11\" diameter)",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "3.7e16",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram (LTE)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 13 CO      | 3.7 × 10 16       | 56.4 ± 8.9  | 7.5 × 10 -5       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "56.4",
+     "error": "8.9",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 13 CO      | 3.7 × 10 16       | 56.4 ± 8.9  | 7.5 × 10 -5       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "7.5e-5",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2) with density profile of Castro-Carrizo et al. (2007)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 13 CO      | 3.7 × 10 16       | 56.4 ± 8.9  | 7.5 × 10 -5       |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "220.398684 13 CO 2-1 315 ±3 19.4"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "3.7e16",
+      "tokens": [
+       "3.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "56.4",
+      "tokens": [
+       "56.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "7.5e-5",
+      "tokens": [
+       "7.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#3",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "2-1",
+    "5-4",
+    "6-5"
+   ],
+   "region": "inner shell (shell at ~1e17 cm)",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "4.8e15",
+     "error": "",
+     "limit": "lower",
+     "unit": "cm-2",
+     "method": "rotational diagram assuming optically thin emission",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SiO        | > 4.8 × 10 15     | 10.0± 2.2   | > 1.3 × 10 -6     |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "10.0",
+     "error": "2.2",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram, tau fixed to 1e-3",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SiO        | > 4.8 × 10 15     | 10.0± 2.2   | > 1.3 × 10 -6     |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1.3e-6",
+     "error": "",
+     "limit": "lower",
+     "unit": "relative to H2",
+     "method": "LTE, optically thin",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SiO        | > 4.8 × 10 15     | 10.0± 2.2   | > 1.3 × 10 -6     |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1e-5",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2 (inner region)",
+     "method": "LVG model following Wong (2013) gas distribution",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 6",
+      "quote": "we needed to decrease the SiO fractional abundance in the inner region to 10 -5 ."
+     }
+    },
+    {
+     "kind": "abundance_ratio",
+     "value": "10",
+     "error": "",
+     "limit": "lower",
+     "unit": "relative to SiS (XSiO/XSiS)",
+     "method": "",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 5.3",
+      "quote": "gives a similar result of XSiO/XSiS > ∼10"
+     }
+    },
+    {
+     "kind": "other",
+     "value": "200",
+     "error": "",
+     "limit": "none",
+     "unit": "K (dust shell temperature for IR pumping, 2012 epoch)",
+     "method": "LVG model of SiO lines with Wong (2013) gas distribution",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 6",
+      "quote": "The temperature of the dust shell obtained for the new set of data is 200K, which corresponds to a 8 µm flux of ∼8 Jy."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "260.518020 SiO 6-5 959 ±2.2 47.9"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "4.8e15",
+      "tokens": [
+       "4.8"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "10.0",
+      "tokens": [
+       "10.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1.3e-6",
+      "tokens": [
+       "1.3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1e-5",
+      "tokens": [
+       "10-5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": false
+     },
+     {
+      "value": "10",
+      "tokens": [
+       "10"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "200",
+      "tokens": [
+       "200"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#4",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "29SiO",
+   "species_raw": "29SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "2-1",
+    "5-4",
+    "6-5"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "8.3e14",
+     "error": "",
+     "limit": "lower",
+     "unit": "cm-2",
+     "method": "rotational diagram assuming optically thin emission",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 29 SiO     | > 8.3 × 10 14     | 9.7 ± 2.9   | > 2.8 × 10 -7     |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "9.7",
+     "error": "2.9",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram, tau fixed to 1e-3",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 29 SiO     | > 8.3 × 10 14     | 9.7 ± 2.9   | > 2.8 × 10 -7     |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "2.8e-7",
+     "error": "",
+     "limit": "lower",
+     "unit": "relative to H2",
+     "method": "LTE, optically thin",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 29 SiO     | > 8.3 × 10 14     | 9.7 ± 2.9   | > 2.8 × 10 -7     |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "257.255216 29 SiO 6-5 179.4 ±2.6 8.59"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "8.3e14",
+      "tokens": [
+       "8.3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "9.7",
+      "tokens": [
+       "9.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "2.8e-7",
+      "tokens": [
+       "2.8"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#5",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "30SiO",
+   "species_raw": "30SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "2-1",
+    "5-4",
+    "6-5"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "8.1e15",
+     "error": "",
+     "limit": "lower",
+     "unit": "cm-2",
+     "method": "rotational diagram assuming optically thin emission",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 30 SiO     | > 8.1 × 10 15     | 9.1 ± 0.3   | > 2.7 × 10 -7     |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "9.1",
+     "error": "0.3",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram, tau fixed to 1e-3",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 30 SiO     | > 8.1 × 10 15     | 9.1 ± 0.3   | > 2.7 × 10 -7     |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "2.7e-7",
+     "error": "",
+     "limit": "lower",
+     "unit": "relative to H2",
+     "method": "LTE, optically thin",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 30 SiO     | > 8.1 × 10 15     | 9.1 ± 0.3   | > 2.7 × 10 -7     |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "211.853474 30 SiO 5-4 169.7 ±4.1 8.71"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "8.1e15",
+      "tokens": [
+       "8.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "9.1",
+      "tokens": [
+       "9.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "2.7e-7",
+      "tokens": [
+       "2.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#6",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "Si18O",
+   "species_raw": "Si18O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "5-4"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "1.7e14",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "LTE (MADEX), Trot assumed from isotopologue",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| Si 18 O    | 1.7 × 10 14       | 9.1 ± 0.3   | 5.7 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "9.1",
+     "error": "0.3",
+     "limit": "none",
+     "unit": "K",
+     "method": "assumed (same as isotopologue)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| Si 18 O    | 1.7 × 10 14       | 9.1 ± 0.3   | 5.7 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "5.7e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| Si 18 O    | 1.7 × 10 14       | 9.1 ± 0.3   | 5.7 × 10 -8       |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 13,
+    "location": "Table A.2",
+    "quote": "201.751489 | Si 18 O    | 5-4"
+   },
+   "emission": "thermal",
+   "observations": [
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 13
+    },
+    "values": [
+     {
+      "value": "1.7e14",
+      "tokens": [
+       "1.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "9.1",
+      "tokens": [
+       "9.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "5.7e-8",
+      "tokens": [
+       "5.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#7",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "HCN",
+   "species_raw": "HCN",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1-0",
+    "3-2"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "3.4e15",
+     "error": "",
+     "limit": "lower",
+     "unit": "cm-2",
+     "method": "rotational diagram assuming optically thin emission",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HCN        | > 3.4 × 10 15     | > 2.4 ± 0.1 | > 1.1 × 10 -6     |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "2.4",
+     "error": "0.1",
+     "limit": "lower",
+     "unit": "K",
+     "method": "rotational diagram, tau fixed to 1e-3",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HCN        | > 3.4 × 10 15     | > 2.4 ± 0.1 | > 1.1 × 10 -6     |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1.1e-6",
+     "error": "",
+     "limit": "lower",
+     "unit": "relative to H2",
+     "method": "LTE, optically thin",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HCN        | > 3.4 × 10 15     | > 2.4 ± 0.1 | > 1.1 × 10 -6     |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "265.886180 HCN 3-2 529.3 ±4.1 24.1"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "3.4e15",
+      "tokens": [
+       "3.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "2.4",
+      "tokens": [
+       "2.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1.1e-6",
+      "tokens": [
+       "1.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#8",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "H13CN",
+   "species_raw": "H13CN",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1-0",
+    "3-2"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "4.2e14",
+     "error": "",
+     "limit": "lower",
+     "unit": "cm-2",
+     "method": "rotational diagram assuming optically thin emission",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| H 13 CN    | > 4.2 × 10 14     | > 6.0 ± 0.3 | > 1.4 × 10 -7     |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "6.0",
+     "error": "0.3",
+     "limit": "lower",
+     "unit": "K",
+     "method": "rotational diagram, tau fixed to 1e-3",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| H 13 CN    | > 4.2 × 10 14     | > 6.0 ± 0.3 | > 1.4 × 10 -7     |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1.4e-7",
+     "error": "",
+     "limit": "lower",
+     "unit": "relative to H2",
+     "method": "LTE, optically thin",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| H 13 CN    | > 4.2 × 10 14     | > 6.0 ± 0.3 | > 1.4 × 10 -7     |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "259.011821 H 13 CN 3-2 80.0 ±3.3 4.11"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "4.2e14",
+      "tokens": [
+       "4.2"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "6.0",
+      "tokens": [
+       "6.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1.4e-7",
+      "tokens": [
+       "1.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#9",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "HNC",
+   "species_raw": "HNC",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1-0",
+    "3-2"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "2.9e14",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram (LTE, opacity-corrected)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HNC        | 2.9 × 10 14       | 11.3 ± 0.9  | 9.7 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "11.3",
+     "error": "0.9",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HNC        | 2.9 × 10 14       | 11.3 ± 0.9  | 9.7 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "9.7e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 5.2",
+      "quote": "In contrast, the fractional abundance obtained for HNC is 9.7 × 10 -8 ."
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "3.6",
+     "error": "",
+     "limit": "none",
+     "unit": "12C/13C (HNC/HN13C)",
+     "method": "ratio of LTE abundances (approximate, ~3.6)",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 5.2",
+      "quote": "The 12 C/ 13 C ratio derived from the abundances obtained for HNC and its 13 C isotopologue is ∼ 3.6."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "271.981142 HNC 3-2 167.6 ±4.6 8.24"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "2.9e14",
+      "tokens": [
+       "2.9"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "11.3",
+      "tokens": [
+       "11.3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "9.7e-8",
+      "tokens": [
+       "9.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "3.6",
+      "tokens": [
+       "3.6"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#10",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "HN13C",
+   "species_raw": "HN13C",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "3-2"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "8.0e13",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "LTE (MADEX), Trot assumed from HNC",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HN 13 C    | 8.0 × 10 13       | 11.3 ± 0.9  | 2.7 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "11.3",
+     "error": "0.9",
+     "limit": "none",
+     "unit": "K",
+     "method": "assumed (same as HNC)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HN 13 C    | 8.0 × 10 13       | 11.3 ± 0.9  | 2.7 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "2.7e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HN 13 C    | 8.0 × 10 13       | 11.3 ± 0.9  | 2.7 × 10 -8       |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "261.259318 HN 13 C 3-2 15.7 ±4.8 0.78"
+   },
+   "emission": "thermal",
+   "observations": [
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "8.0e13",
+      "tokens": [
+       "8.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "11.3",
+      "tokens": [
+       "11.3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "2.7e-8",
+      "tokens": [
+       "2.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#11",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "CN",
+   "species_raw": "CN",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "11/2,1/2-01/2,1/2",
+    "11/2,1/2-01/2,3/2",
+    "11/2,3/2-01/2,1/2",
+    "11/2,3/2-01/2,3/2",
+    "13/2,3/2-01/2,1/2",
+    "13/2,5/2-01/2,3/2",
+    "13/2,1/2-01/2,1/2",
+    "13/2,3/2-01/2,3/2",
+    "13/2,1/2-01/2,3/2",
+    "23/2,1/2-11/2,3/2",
+    "23/2,3/2-11/2,3/2",
+    "23/2,5/2-11/2,3/2",
+    "23/2,1/2-11/2,1/2",
+    "23/2,3/2-11/2,1/2",
+    "25/2,5/2-13/2,3/2",
+    "25/2,7/2-13/2,5/2",
+    "25/2,3/2-13/2,3/2",
+    "25/2,5/2-13/2,5/2",
+    "25/2,3/2-13/2,5/2"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "4.0e15",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "LTE synthetic spectra (MADEX) fitting hyperfine lines",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CN         | 4.0 × 10 15       | 5.0 ± 0.5   | 1.3 × 10 -6       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "5.0",
+     "error": "0.5",
+     "limit": "none",
+     "unit": "K",
+     "method": "LTE (MADEX)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CN         | 4.0 × 10 15       | 5.0 ± 0.5   | 1.3 × 10 -6       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1.3e-6",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 5.2",
+      "quote": "The fractional abundance obtained for CN in this object is 1.3 × 10 -6 ."
+     }
+    },
+    {
+     "kind": "abundance_ratio",
+     "value": "0.12",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to HCN (XCN/XHCN)",
+     "method": "approximate (~0.12)",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 5.2",
+      "quote": "the ratio XCN/XHCN, which traces the UV field, is remarkably low (∼ 0.12)"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "226.616571 CN 23/2,1/2-11/2,3/2 37.2 ±2.8 3.29 H"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "4.0e15",
+      "tokens": [
+       "4.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "5.0",
+      "tokens": [
+       "5.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1.3e-6",
+      "tokens": [
+       "1.3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "0.12",
+      "tokens": [
+       "0.12"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#12",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "CS",
+   "species_raw": "CS",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "2-1",
+    "5-4"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "3.7e14",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram (LTE)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CS         | 3.7 × 10 14       | 7.9 ± 0.4   | 1.2 × 10 -7       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "7.9",
+     "error": "0.4",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CS         | 3.7 × 10 14       | 7.9 ± 0.4   | 1.2 × 10 -7       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1.2e-7",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CS         | 3.7 × 10 14       | 7.9 ± 0.4   | 1.2 × 10 -7       |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "244.935557 CS 5-4 13.5 ±3.5 0.72"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "3.7e14",
+      "tokens": [
+       "3.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "7.9",
+      "tokens": [
+       "7.9"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1.2e-7",
+      "tokens": [
+       "1.2"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#13",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "PN",
+   "species_raw": "PN",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "2-1",
+    "6-5"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "1.1e14",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram (LTE)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| PN         | 1.1 × 10 14       | 7.9 ± 0.4   | 3.7 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "7.9",
+     "error": "0.4",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| PN         | 1.1 × 10 14       | 7.9 ± 0.4   | 3.7 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "3.7e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| PN         | 1.1 × 10 14       | 7.9 ± 0.4   | 3.7 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "3",
+     "error": "",
+     "limit": "lower",
+     "unit": "14N/15N (PN/P15N)",
+     "method": "from P15N upper limit",
+     "evidence": {
+      "page": 7,
+      "location": "Sect. 5.6",
+      "quote": "The upper limit of the isotopic ratio so derived is 14 N/ 15 N > 3."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "234.935695 PN 6-5 13.6 ±2.9 0.45"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "1.1e14",
+      "tokens": [
+       "1.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "7.9",
+      "tokens": [
+       "7.9"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "3.7e-8",
+      "tokens": [
+       "3.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "3",
+      "tokens": [
+       "3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#14",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "P15N",
+   "species_raw": "P15N",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "4e13",
+     "error": "",
+     "limit": "upper",
+     "unit": "cm-2",
+     "method": "from integrated intensity limit following Quintana-Lacaci et al. (2007)",
+     "evidence": {
+      "page": 7,
+      "location": "Sect. 5.6",
+      "quote": "which results in a column density of N < 4 × 10 13 cm -2 ."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 5.6",
+    "quote": "We found an upper limit for the integrated intensity W < 4 × 10 -3 Kkm s -1 , which results in a column density of N < 4 × 10 13 cm -2 ."
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": [
+     {
+      "value": "4e13",
+      "tokens": [
+       "4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#15",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "NO",
+   "species_raw": "NO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "Π + 5/27/2-3/25/2",
+    "Π + 5/25/2-3/23/2",
+    "Π + 5/23/2-3/21/2",
+    "Π + 5/23/2-3/23/2",
+    "Π + 5/25/2-3/25/2",
+    "Π - 5/27/2-3/25/2",
+    "Π - 5/25/2-3/23/2",
+    "Π - 5/23/2-3/21/2"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "3.0e16",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "LTE (MADEX) fit of hyperfine profiles",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| NO         | 3.0 × 10 16       | 9.0 ± 0.1   | 6.7 × 10 -6       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "9.0",
+     "error": "0.1",
+     "limit": "none",
+     "unit": "K",
+     "method": "LTE (MADEX)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| NO         | 3.0 × 10 16       | 9.0 ± 0.1   | 6.7 × 10 -6       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "6.7e-6",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| NO         | 3.0 × 10 16       | 9.0 ± 0.1   | 6.7 × 10 -6       |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "250.436848 NO Π + 5/27/2-3/25/2 22.8 ±2.4 1.49 H"
+   },
+   "emission": "thermal",
+   "observations": [
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "3.0e16",
+      "tokens": [
+       "3.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "9.0",
+      "tokens": [
+       "9.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "6.7e-6",
+      "tokens": [
+       "6.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#16",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "NS",
+   "species_raw": "NS",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "Π + 5/27/2-3/25/2",
+    "Π + 5/25/2-3/23/2",
+    "Π + 5/23/2-3/21/2",
+    "Π + 5/23/2-3/23/2",
+    "Π + 5/25/2-3/25/2",
+    "Π - 5/27/2-3/25/2",
+    "Π - 5/25/2-3/23/2",
+    "Π - 5/23/2-3/21/2",
+    "Π + 9/211/2-7/29/2",
+    "Π + 9/27/2-9/27/2",
+    "Π + 9/27/2-7/25/2",
+    "Π - 9/29/2-7/29/2",
+    "Π - 9/27/2-7/27/2",
+    "Π - 9/211/2-7/29/2",
+    "Π - 9/29/2-7/27/2",
+    "Π - 11/213/2-9/211/2",
+    "Π - 11/211/2-9/29/2"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "5.0e15",
+     "error": "0.5e15",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "LTE (MADEX) fit of hyperfine profiles",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| NS         | 5.0 ± 0.5 × 10 15 | 8.0 ± 0.5   | 1.7 ± 0.2 × 10 -6 |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "8.0",
+     "error": "0.5",
+     "limit": "none",
+     "unit": "K",
+     "method": "LTE (MADEX)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| NS         | 5.0 ± 0.5 × 10 15 | 8.0 ± 0.5   | 1.7 ± 0.2 × 10 -6 |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1.7e-6",
+     "error": "0.2e-6",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| NS         | 5.0 ± 0.5 × 10 15 | 8.0 ± 0.5   | 1.7 ± 0.2 × 10 -6 |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "253.968393 NS Π - 11/213/2-9/211/2 38.3 ±2.7 1.39 H"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "5.0e15",
+      "tokens": [
+       "5.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "8.0",
+      "tokens": [
+       "8.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1.7e-6",
+      "tokens": [
+       "1.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#17",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "SiS",
+   "species_raw": "SiS",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "5-4",
+    "6-5",
+    "11-10",
+    "12-11",
+    "13-12"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "2.1e14",
+     "error": "0.1e14",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram (LTE, opacity-corrected)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SiS        | 2.1 ± 0.1 × 10 14 | 20.5± 2.0   | 7.0 ± 0.5 × 10 -8 |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "20.5",
+     "error": "2.0",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SiS        | 2.1 ± 0.1 × 10 14 | 20.5± 2.0   | 7.0 ± 0.5 × 10 -8 |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "7.0e-8",
+     "error": "0.5e-8",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SiS        | 2.1 ± 0.1 × 10 14 | 20.5± 2.0   | 7.0 ± 0.5 × 10 -8 |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "235.961363 SiS 13-12 13.5 ±3.5 0.43"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "2.1e14",
+      "tokens": [
+       "2.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "20.5",
+      "tokens": [
+       "20.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "7.0e-8",
+      "tokens": [
+       "7.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#18",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "SO",
+   "species_raw": "SO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "22-11",
+    "23-12",
+    "32-21",
+    "54-43",
+    "55-44",
+    "56-45",
+    "65-54",
+    "66-55",
+    "67-56"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "3.3e16",
+     "error": "1.2e16",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram (LTE, opacity-corrected)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SO         | 3.3 ± 1.2 × 10 16 | 11.4± 1.2   | 1.1 ± 0.4 × 10 -6 |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "11.4",
+     "error": "1.2",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SO         | 3.3 ± 1.2 × 10 16 | 11.4± 1.2   | 1.1 ± 0.4 × 10 -6 |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1.1e-6",
+     "error": "0.4e-6",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SO         | 3.3 ± 1.2 × 10 16 | 11.4± 1.2   | 1.1 ± 0.4 × 10 -6 |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "219.949442 SO 56-45 138.6 ±3.1 5.70"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "3.3e16",
+      "tokens": [
+       "3.3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "11.4",
+      "tokens": [
+       "11.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1.1e-6",
+      "tokens": [
+       "1.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#19",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "34SO",
+   "species_raw": "34SO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "23-12"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "9.0e14",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "LTE (MADEX), Trot assumed from SO",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 34 SO      | 9.0 × 10 14       | 11.4 ± 1.2  | 2.4 × 10 -7       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "11.4",
+     "error": "1.2",
+     "limit": "none",
+     "unit": "K",
+     "method": "assumed (same as SO)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 34 SO      | 9.0 × 10 14       | 11.4 ± 1.2  | 2.4 × 10 -7       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "2.4e-7",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 34 SO      | 9.0 × 10 14       | 11.4 ± 1.2  | 2.4 × 10 -7       |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 13,
+    "location": "Table A.1",
+    "quote": "97.715317 | 34 SO      | 23-12"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 13
+    },
+    "values": [
+     {
+      "value": "9.0e14",
+      "tokens": [
+       "9.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "11.4",
+      "tokens": [
+       "11.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "2.4e-7",
+      "tokens": [
+       "2.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#20",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "SO2",
+   "species_raw": "SO2",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "81,7-80,8",
+    "31,3-20,2",
+    "101,9-100,10",
+    "120,12-111,11",
+    "32,2-22,1",
+    "111,11-100,10",
+    "42,2-31,3",
+    "52,4-41,3",
+    "131,13-120,12",
+    "63,3-62,4",
+    "43,1-42,2",
+    "33,1-32,2",
+    "53,3-52,4",
+    "73,5-72,6",
+    "72,6-61,5"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "1.0e15",
+     "error": "0.4e15",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram (LTE, opacity-corrected)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SO2        | 1.0 ± 0.4 × 10 15 | 22.1± 5.2   | 3.4 ± 1.0 × 10 -7 |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "22.1",
+     "error": "5.2",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SO2        | 1.0 ± 0.4 × 10 15 | 22.1± 5.2   | 3.4 ± 1.0 × 10 -7 |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "3.4e-7",
+     "error": "1.0e-7",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| SO2        | 1.0 ± 0.4 × 10 15 | 22.1± 5.2   | 3.4 ± 1.0 × 10 -7 |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 14,
+    "location": "Table A.2",
+    "quote": "235.151720 SO2 42,2-31,3 59.1 ±2.1 2.58"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 14
+    },
+    "values": [
+     {
+      "value": "1.0e15",
+      "tokens": [
+       "1015"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": false
+     },
+     {
+      "value": "22.1",
+      "tokens": [
+       "22.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "3.4e-7",
+      "tokens": [
+       "3.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#21",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "HCO+",
+   "species_raw": "HCO+",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1-0",
+    "3-2"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "2e13",
+     "error": "",
+     "limit": "lower",
+     "unit": "cm-2",
+     "method": "LTE with J=3-2 upper limit",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HCO +      | > 2 × 10 13       | < 9.2 ± 0.5 | > 6.7 × 10 -9     |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "9.2",
+     "error": "0.5",
+     "limit": "upper",
+     "unit": "K",
+     "method": "LTE with J=3-2 upper limit",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| HCO +      | > 2 × 10 13       | < 9.2 ± 0.5 | > 6.7 × 10 -9     |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "6.7e-9",
+     "error": "",
+     "limit": "lower",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 5.4",
+      "quote": "In the case of IRC +10420 we find a lower limit for the abundance of HCO + of 6.7 × 10 -9 ."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 4.1",
+    "quote": "In the particular case of HCO + , although only one line was detected, we could estimate a lower limit to the column density and an upper limit to the rotational temperature thanks to an upper limit to the intensity of the J = 3-2 transition"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": [
+     {
+      "value": "2e13",
+      "tokens": [
+       "2"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "9.2",
+      "tokens": [
+       "9.2"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "6.7e-9",
+      "tokens": [
+       "6.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#22",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "N2H+",
+   "species_raw": "N2H+",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1-0"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "4.4e13",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "LTE (MADEX), Trot assumed as mean inner-shell value",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| N2H +      | 4.4 × 10 13       | 11.7 ± 5.7  | 1.5 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "11.7",
+     "error": "5.7",
+     "limit": "none",
+     "unit": "K",
+     "method": "assumed mean Trot of inner shell",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| N2H +      | 4.4 × 10 13       | 11.7 ± 5.7  | 1.5 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1.5e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| N2H +      | 4.4 × 10 13       | 11.7 ± 5.7  | 1.5 × 10 -8       |"
+     }
+    },
+    {
+     "kind": "abundance_ratio",
+     "value": "2.2",
+     "error": "",
+     "limit": "upper",
+     "unit": "relative to HCO+ (XN2H+/XHCO+)",
+     "method": "",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 5.4",
+      "quote": "The abundance ratio XN2H +/XHCO + is < ∼ 2.2."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 13,
+    "location": "Table A.1",
+    "quote": "93.173392 | N2H +      | 1-0"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 13
+    },
+    "values": [
+     {
+      "value": "4.4e13",
+      "tokens": [
+       "4.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "11.7",
+      "tokens": [
+       "11.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1.5e-8",
+      "tokens": [
+       "1.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "2.2",
+      "tokens": [
+       "2.2"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..51Q#irc-+10420#23",
+   "star": "irc-+10420",
+   "bibcode": "2016A&A...592A..51Q",
+   "year": 2016,
+   "species": "CH3OH",
+   "species_raw": "CH3OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "2-1",
+    "4-3"
+   ],
+   "region": "inner shell",
+   "facility": "IRAM 30 m EMIR",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "2.1e14",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram (LTE)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CH3OH      | 2.1 10 14         | 8.6 0.5     | 7.0 10 -8         |"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "8.6",
+     "error": "0.5",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CH3OH      | 2.1 10 14         | 8.6 0.5     | 7.0 10 -8         |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "7.0e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "N/N(H2)",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| CH3OH      | 2.1 10 14         | 8.6 0.5     | 7.0 10 -8         |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 5.5",
+    "quote": "We have identified two lines of CH3OH."
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": [
+     {
+      "value": "2.1e14",
+      "tokens": [
+       "2.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "8.6",
+      "tokens": [
+       "8.6"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "7.0e-8",
+      "tokens": [
+       "7.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..76D#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2016A&A...592A..76D",
+   "year": 2016,
+   "species": "NaCl",
+   "species_raw": "NaCl",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=1 J=24-23",
+    "v=0 J=24-23",
+    "v=1 J=25-24",
+    "v=0 J=25-24",
+    "v=3 J=51-50"
+   ],
+   "region": "inner wind within ~250 R*: northern clump NB (~100 mas from star), southern clump SB (~190 mas), and south-western clump SW1/SW2 at ~1.22\" (seen only in v=0 lines)",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "Four NaCl lines in the ground or first vibrational state are covered in the ALMA band 7 data 1 . All of them are detected, albeit only two are unblended (see Table 1)."
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..76D#vy-cma#2",
+   "star": "vy-cma",
+   "bibcode": "2016A&A...592A..76D",
+   "year": 2016,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "321 GHz",
+    "325.153 GHz",
+    "658 GHz"
+   ],
+   "region": "clustered around the stellar position 'VY' and in the 'valley' between 'C' and 'VY'",
+   "facility": "ALMA Band 7; ALMA Band 9",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3.1",
+    "quote": "The 325.153GHz water maser (with a ∼500 Jy peak) has a very broad profile, with a red-shifted wing >70km s-1 and contributes roughly 0.2 Jy to the low-velocity wing of the 325.069 GHz NaCl line."
+   },
+   "emission": "maser",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..76D#vy-cma#3",
+   "star": "vy-cma",
+   "bibcode": "2016A&A...592A..76D",
+   "year": 2016,
+   "species": "SiS",
+   "species_raw": "SiS",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=1 J=18-17"
+   ],
+   "region": "unresolved; blended with NaCl v=0 J=25-24",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "while the NaCl v=0 J=25-24 lines is blended with the 325.153 GHz H2O maser line (Richards et al. 2014) and the SiS v=1 J=18-17 line at 325.059GHz (see Sect. 3.1)."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..76D#vy-cma#4",
+   "star": "vy-cma",
+   "bibcode": "2016A&A...592A..76D",
+   "year": 2016,
+   "species": "TiO2",
+   "species_raw": "TiO2",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "338,26 - 337,27"
+   ],
+   "region": "",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "The NaCl v=1 J=2524 is slightly blended with the TiO2(338,26 - 337,27) line at 322.613 GHz (De Beck et al. 2015)"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..76D#vy-cma#5",
+   "star": "vy-cma",
+   "bibcode": "2016A&A...592A..76D",
+   "year": 2016,
+   "species": "SO2",
+   "species_raw": "SO2",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "several thermal lines identified with various rotational transitions of NaCl, TiO2, SO2, and SiO were also present in the spectral setting in addition to the continuum data"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...592A..76D#vy-cma#6",
+   "star": "vy-cma",
+   "bibcode": "2016A&A...592A..76D",
+   "year": 2016,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "several thermal lines identified with various rotational transitions of NaCl, TiO2, SO2, and SiO were also present in the spectral setting in addition to the continuum data"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...593A.112K#hd-268835#1",
+   "star": "hd-268835",
+   "bibcode": "2016A&A...593A.112K",
+   "year": 2016,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "first band head (first overtone)",
+    "second band head (first overtone)"
+   ],
+   "region": "hot inner edge of a clumpy, Keplerian-rotating molecular ring (v_rot 34 km/s, r ~ 20.7 AU)",
+   "facility": "Gemini-South Phoenix",
+   "quantities": [
+    {
+     "kind": "excitation_temperature",
+     "value": "2850",
+     "error": "100",
+     "limit": "none",
+     "unit": "K",
+     "method": "LTE rotating-ring model (Kraus et al. 2000), fit to 2010/2011 data",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 2850 � 100 | (6 � 1) � 10 20 | 34 � 1 28                |"
+     }
+    },
+    {
+     "kind": "column_density",
+     "value": "6e20",
+     "error": "1e20",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "LTE rotating-ring model (Kraus et al. 2000), fit to 2010/2011 data",
+     "evidence": {
+      "page": 5,
+      "location": "Table 2",
+      "quote": "| 2850 � 100 | (6 � 1) � 10 20 | 34 � 1 28                |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 4.1",
+    "quote": "The high resolution of the near-infrared spectra unveils that the CO band head structures display kinematical broadening."
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": [
+     {
+      "value": "2850",
+      "tokens": [
+       "2850"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     },
+     {
+      "value": "6e20",
+      "tokens": [
+       "6"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016A&A...593A.112K#hd-268835#2",
+   "star": "hd-268835",
+   "bibcode": "2016A&A...593A.112K",
+   "year": 2016,
+   "species": "TiO",
+   "species_raw": "TiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "band emission at ~6158-6180 Å"
+   ],
+   "region": "",
+   "facility": "FEROS / du Pont echelle",
+   "quantities": [],
+   "first_detection_claim": true,
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4.3.2",
+    "quote": "LHA 120-S 73 is hence the fourth object with clear signatures of TiO band emission."
+   },
+   "emission": "thermal",
+   "observations": [
+    2,
+    3
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016ApJ...825...16N#iras-19312+1950#1",
+   "star": "iras-19312+1950",
+   "bibcode": "2016ApJ...825...16N",
+   "year": 2016,
+   "species": "CO",
+   "species_raw": "12CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0"
+   ],
+   "region": "isolated molecular component around the star (~90''x120''), heavily self-absorbed at systemic velocity; interpreted as a pre-existing natal cloud",
+   "facility": "NRO 45m BEARS",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "8e-5",
+     "error": "",
+     "limit": "none",
+     "unit": "CO/H2",
+     "method": "adopted from Simon et al. (2001) for the H2 column and mass calculation",
+     "evidence": {
+      "page": 11,
+      "location": "Sect. 4.1",
+      "quote": "According to the value given in Simon et al. (2001), we adopted the value of CO/H2 = 8× 10-5 ."
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "50",
+     "error": "",
+     "limit": "none",
+     "unit": "12CO/13CO",
+     "method": "adopted from Langer & Penzias (1990) for galactocentric distance 6.9 kpc",
+     "evidence": {
+      "page": 11,
+      "location": "Sect. 4.1",
+      "quote": "the isotope ratio, 12CO/13CO is ≃ 50"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3",
+    "quote": "The 12CO J = 1-0 line does not show the intensity peak at ∼ 35 km s-1 , which is the systemic velocity of the central maser source of I19312."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": [
+     {
+      "value": "8e-5",
+      "tokens": [
+       "8"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 11
+      },
+      "in_quote": true
+     },
+     {
+      "value": "50",
+      "tokens": [
+       "50"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 11
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016ApJ...825...16N#iras-19312+1950#2",
+   "star": "iras-19312+1950",
+   "bibcode": "2016ApJ...825...16N",
+   "year": 2016,
+   "species": "13CO",
+   "species_raw": "13CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0"
+   ],
+   "region": "isolated molecular component around the star (~90''x120'', 5.1-6.8e18 cm), with an arc-like (possible bow-shock) structure; interpreted as a pre-existing natal cloud",
+   "facility": "NRO 45m BEARS; FCRAO GRS",
+   "quantities": [
+    {
+     "kind": "mass",
+     "value": "225 - 478",
+     "error": "",
+     "limit": "range",
+     "unit": "M_sun (gas mass)",
+     "method": "LTE, optically thin 13CO, assumed Tex 10-40 K, 13CO/H2 = 1.6e-6, D = 3.8 kpc, 40'' radius",
+     "evidence": {
+      "page": 12,
+      "location": "Sect. 4.1",
+      "quote": "the mass of the source (the central isolated component of the I19312) is estimated to be in the range from 225 to 478 M⊙"
+     }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "10 - 40",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "assumed",
+     "evidence": {
+      "page": 12,
+      "location": "Sect. 4.1",
+      "quote": "the range of the excitation temperature from 10 to 40 K"
+     }
+    },
+    {
+     "kind": "column_density",
+     "value": "1.02e16 - 2.16e16",
+     "error": "",
+     "limit": "range",
+     "unit": "cm-2 (N(CO) derived from 13CO)",
+     "method": "LTE, assumed Tex",
+     "components": "assumed Tex 10-40 K, Table 3",
+     "evidence": {
+      "page": 27,
+      "location": "Table 3",
+      "quote": "|        10 |      0.32 |              1.02 |"
+     },
+     "evidence_max": {
+      "page": 27,
+      "location": "Table 3",
+      "quote": "|        40 |      0.05 |              2.16 |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1.6e-6",
+     "error": "",
+     "limit": "none",
+     "unit": "13CO/H2",
+     "method": "adopted (CO/H2 = 8e-5 and 12CO/13CO = 50) for the mass calculation",
+     "evidence": {
+      "page": 11,
+      "location": "Sect. 4.1",
+      "quote": "Thus, for the calculation of the H2 column density, we used the value 13CO/H2 = 1.6×10-6."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3",
+    "quote": "The intensity peak velocity of the 13CO J = 1-0 of I19312 (at ∼ 35 km s-1 ) is consistent with the intensity peak velocity of other molecular lines"
+   },
+   "emission": "thermal",
+   "observations": [
+    1,
+    3
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": [
+     {
+      "value": "225 - 478",
+      "tokens": [
+       "225",
+       "478"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 12
+      },
+      "in_quote": true
+     },
+     {
+      "value": "10 - 40",
+      "tokens": [
+       "10",
+       "40"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 12
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1.02e16 - 2.16e16",
+      "tokens": [
+       "1.02",
+       "2.16"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 27
+      },
+      "in_quote": true,
+      "quote_max": {
+       "verdict": "exact",
+       "page": 27
+      }
+     },
+     {
+      "value": "1.6e-6",
+      "tokens": [
+       "1.6"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 11
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016ApJ...825...16N#iras-19312+1950#3",
+   "star": "iras-19312+1950",
+   "bibcode": "2016ApJ...825...16N",
+   "year": 2016,
+   "species": "C18O",
+   "species_raw": "C18O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0"
+   ],
+   "region": "central molecular component (low S/N)",
+   "facility": "NRO 45m BEARS",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3",
+    "quote": "The intensity peak of the C18O J = 1-0 line also seems to be consistent with the velocity of other molecular lines, though it is slightly shifted (∼ 1 km s-1 ) due presumably to the low signalto-noise ratio."
+   },
+   "emission": "thermal",
+   "observations": [
+    2
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016ApJ...826...27D#w-r-1503-160l#1",
+   "star": "w-r-1503-160l",
+   "bibcode": "2016ApJ...826...27D",
+   "year": 2016,
+   "species": "13CO",
+   "species_raw": "13CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=1-0"
+   ],
+   "region": "expanding wind-blown shell around the W-R star in the N46 molecular cloud, with five condensations (clm1, clm2, clm3, MME, N46clm)",
+   "facility": "FCRAO 14 m (GRS) 13CO J=1-0",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.3",
+    "quote": "Our position-velocity analysis indicates the presence of an expanding shell with an expansion velocity of the gas to be ∼3 km s-1 ."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016ApJ...833...48L#eta-car#1",
+   "star": "eta-car",
+   "bibcode": "2016ApJ...833...48L",
+   "year": 2016,
+   "species": "HCN",
+   "species_raw": "HCN",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1-0"
+   ],
+   "region": "central few arcseconds around η Carinae, associated with the dusty arcs and knots (Butterfly Nebula) near the centre of the Homunculus; 150 km/s velocity gradient from WNW to ESE",
+   "facility": "ATCA",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 2,
+    "location": "Abstract",
+    "quote": "The emission is concentrated in the central few arcseconds around η Carinae and shows a clear 150 km s-1 velocity gradient running from west-north-west (blue) to eastsouth-east (red)."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016MNRAS.462.2995M#iras-05280-6910#1",
+   "star": "iras-05280-6910",
+   "bibcode": "2016MNRAS.462.2995M",
+   "year": 2016,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=6-5",
+    "J=7-6",
+    "J=8-7",
+    "J=9-8",
+    "J=10-9",
+    "J=11-10",
+    "J=12-11",
+    "J=13-12",
+    "J=14-13",
+    "J=15-14"
+   ],
+   "region": "circumstellar envelope (unresolved)",
+   "facility": "Herschel SPIRE FTS, Herschel PACS",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "2.7e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "CO/H2",
+     "method": "adopted; solar C abundance scaled to LMC metallicity, used in SMMOL non-LTE model",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 4.2",
+      "quote": "the estimated CO-H2 abundance is 2:7 � 10 �4"
+     }
+    },
+    {
+     "kind": "other",
+     "value": "3e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "M_sun yr-1 (gas mass-loss rate)",
+     "method": "SMMOL non-LTE CO line modelling combined with Dusty SED model",
+     "evidence": {
+      "page": 7,
+      "location": "Table 3",
+      "quote": "3 � 10 �4 (consistent to the Dusty output)"
+     }
+    }
+   ],
+   "first_detection_claim": true,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "This is the first time CO rotational lines have been detected from evolved stars in the LMC."
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "2.7e-4",
+      "tokens": [
+       "2.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": false
+     },
+     {
+      "value": "3e-4",
+      "tokens": [
+       "3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016MNRAS.462.2995M#iras-05280-6910#2",
+   "star": "iras-05280-6910",
+   "bibcode": "2016MNRAS.462.2995M",
+   "year": 2016,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "6(4,3)-6(3,4)",
+    "v2=1 3(1,2)-2(2,1)",
+    "9(2,8)-8(3,5)",
+    "2(0,2)-1(1,1)",
+    "3(1,2)-3(0,3)",
+    "1(1,1)-0(0,0)",
+    "3(1,2)-2(2,1)",
+    "6(3,4)-5(4,1)",
+    "3(2,1)-3(1,2)",
+    "4(2,2)-4(1,3)",
+    "v2=1 3(1,2)-3(0,3)",
+    "2(2,0)-2(1,1)",
+    "7(4,3)-6(5,2)",
+    "8(2,7)-7(3,4)",
+    "6(2,5)-5(3,2)",
+    "5(2,3)-5(1,4)"
+   ],
+   "region": "circumstellar envelope (unresolved)",
+   "facility": "Herschel SPIRE FTS, Herschel PACS",
+   "quantities": [],
+   "first_detection_claim": true,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Multiple rotational CO emission lines (J=6-5 to 15-14) and 15 H2O lines were detected from IRAS05280�6910"
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016MNRAS.462.2995M#woh-g-64#1",
+   "star": "woh-g-64",
+   "bibcode": "2016MNRAS.462.2995M",
+   "year": 2016,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=15-14",
+    "J=14-13"
+   ],
+   "region": "unresolved",
+   "facility": "Herschel PACS",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "showing all three lines from IRAS05280�6910 while only CO J=15-14 was detected from WOHG64"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2016MNRAS.462.2995M#woh-g-64#2",
+   "star": "woh-g-64",
+   "bibcode": "2016MNRAS.462.2995M",
+   "year": 2016,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "6(4,3)-6(3,4)"
+   ],
+   "region": "",
+   "facility": "Herschel PACS",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "showing all three lines from IRAS05280�6910 while only CO J=15-14 was detected from WOHG64"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...597A...9W#hd-119796#1",
+   "star": "hd-119796",
+   "bibcode": "2017A&A...597A...9W",
+   "year": 2017,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "CO (2-0) bandhead 2.29 µm",
+    "CO bandheads 2.3-2.5 µm"
+   ],
+   "region": "extended molecular atmospheric layers (MOLsphere), estimated ~1.5-2 stellar radii, similar radius to the Na I shell; closure phases show asymmetry at the CO bandheads",
+   "facility": "VLTI/AMBER",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.2",
+    "quote": "However, the visibility spectra of V766 Cen (middle panels of Fig. 1) show large visibility drops in the CO bandheads (2.3-2.5µm) and in the Na i doublet (2.205µm), which are not reproduced by the PHOENIX model."
+   },
+   "emission": "thermal",
+   "observations": [
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...597A...9W#hd-119796#2",
+   "star": "hd-119796",
+   "bibcode": "2017A&A...597A...9W",
+   "year": 2017,
+   "species": "13CO",
+   "species_raw": "13CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "13C16O bandhead (K band)"
+   ],
+   "region": "identified in the K-2.3 µm flux/visibility spectra (Fig. 1 line labels); not discussed separately in the text",
+   "facility": "VLTI/AMBER",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Fig. 1, line labels",
+    "quote": "C16O 12C16O\nC16O 12C16O\nC16O13C16O"
+   },
+   "emission": "thermal",
+   "observations": [
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...597A..99W#wray-15-1676#1",
+   "star": "wray-15-1676",
+   "bibcode": "2017A&A...597A..99W",
+   "year": 2017,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=2-1"
+   ],
+   "region": "stellar wind, unresolved broad plateau toward the star",
+   "facility": "ALMA ACA Band 6",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "8e-5",
+     "error": "1.5e-5",
+     "limit": "none",
+     "unit": "mass-loss rate, M_sun yr-1",
+     "method": "Monte Carlo radiative transfer envelope model, chi2 fit",
+     "evidence": {
+      "page": 3,
+      "location": "Sect. 3.3",
+      "quote": "8±1.5 ×10−5 M yr−1 (Fig. 1b)."
+     }
+    },
+    {
+     "kind": "mass",
+     "value": "0.04",
+     "error": "",
+     "limit": "lower",
+     "unit": "M_sun",
+     "method": "from expansion velocity, CO half-abundance radius and mass-loss rate",
+     "evidence": {
+      "page": 4,
+      "location": "Sect. 3.3",
+      "quote": "mass for this stellar wind of 0.04 M . We note that this estimate assumes an entirely molecular wind"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "[CO]/[H2]",
+     "method": "assumed in model",
+     "evidence": {
+      "page": 3,
+      "location": "Sect. 3.3",
+      "quote": "assume a [CO]/[H2 ] ratio of 10−4 , a turbulent velocity of 1 km s−1 ,"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3.3",
+    "quote": "Finally, clearly detected with the ACA, is a faint (∼0.1 K in the ACA beam) plateau"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": [
+     {
+      "value": "8e-5",
+      "tokens": [
+       "8"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 3
+      },
+      "in_quote": true
+     },
+     {
+      "value": "0.04",
+      "tokens": [
+       "0.04"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 4
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1e-4",
+      "tokens": [
+       "10-4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 3
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...597A..99W#wray-15-1676#2",
+   "star": "wray-15-1676",
+   "bibcode": "2017A&A...597A..99W",
+   "year": 2017,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=2-1"
+   ],
+   "region": "clumpy CO ring (torus) at ~25\" radius, at least 8 clumps",
+   "facility": "ALMA ACA Band 6",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "1e16 - 1e17",
+     "error": "",
+     "limit": "range",
+     "unit": "cm-2",
+     "method": "RADEX",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 3.4",
+      "quote": "density was found to be 1016−17 cm−2 , which corresponds to a"
+     }
+    },
+    {
+     "kind": "mass",
+     "value": "0.2-2",
+     "error": "",
+     "limit": "lower",
+     "unit": "M_sun",
+     "method": "RADEX, CO abundance 1e-4, 8 clumps",
+     "evidence": {
+      "page": 5,
+      "location": "Sect. 3.4",
+      "quote": "total mass in the ring of ∼0.2-2 M ."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.4",
+    "quote": "In addition to the central unresolved emission from the stellar wind, the CO channel maps show a series of clumps whose overall distribution reproduces the cool"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": [
+     {
+      "value": "1e16 - 1e17",
+      "tokens": [
+       "1016",
+       "1017"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": false
+     },
+     {
+      "value": "0.2-2",
+      "tokens": [
+       "0.2",
+       "2"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 5
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...597A..99W#wray-15-1676#3",
+   "star": "wray-15-1676",
+   "bibcode": "2017A&A...597A..99W",
+   "year": 2017,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=2-1"
+   ],
+   "region": "spur: elongated feature from the star to the ring, south-east, +50 to +80 km/s",
+   "facility": "ALMA ACA Band 6",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "1e18",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "RADEX",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3.5",
+      "quote": "described in Sect. 3.4 to find NCO =1018 cm−2 , corresponding to"
+     }
+    },
+    {
+     "kind": "mass",
+     "value": "3",
+     "error": "",
+     "limit": "none",
+     "unit": "M_sun",
+     "method": "RADEX, ellipse 15\" x 5\" (approximate)",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3.5",
+      "quote": "a gas mass of ∼3 M for an ellipse with major and minor axes of"
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "13",
+     "error": "+10 -5",
+     "limit": "none",
+     "unit": "12CO/13CO intensity ratio (12C/13C, relative to 13CO)",
+     "method": "simultaneous Gaussian fit of APEX 12CO and 13CO spectra, assuming optically thin 12CO",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3.5",
+      "quote": "We find a 12 CO/ 13 CO intensity ratio of 13 +10"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.5",
+    "quote": "there is a bright elongated CO feature we call the spur, extending radially from IRAS17163 towards the south-east"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": [
+     {
+      "value": "1e18",
+      "tokens": [
+       "1018"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "3",
+      "tokens": [
+       "3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "13",
+      "tokens": [
+       "13"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...597A..99W#wray-15-1676#4",
+   "star": "wray-15-1676",
+   "bibcode": "2017A&A...597A..99W",
+   "year": 2017,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=2-1"
+   ],
+   "region": "western arc, +90 to +110 km/s, three clumps",
+   "facility": "ALMA ACA Band 6",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "1e16",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "RADEX",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3.6",
+      "quote": "NCO =1016 cm−2 , and, assuming spherical clumps of size 800 , estimate a total mass of ∼0.09 M in three clumps."
+     }
+    },
+    {
+     "kind": "mass",
+     "value": "0.09",
+     "error": "",
+     "limit": "none",
+     "unit": "M_sun",
+     "method": "RADEX, spherical clumps of 8\"",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3.6",
+      "quote": "NCO =1016 cm−2 , and, assuming spherical clumps of size 800 , estimate a total mass of ∼0.09 M in three clumps."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.6",
+    "quote": "Between +90 and +110 km s−1 there is a western arc feature,"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": [
+     {
+      "value": "1e16",
+      "tokens": [
+       "1016"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "0.09",
+      "tokens": [
+       "0.09"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...597A..99W#wray-15-1676#5",
+   "star": "wray-15-1676",
+   "bibcode": "2017A&A...597A..99W",
+   "year": 2017,
+   "species": "13CO",
+   "species_raw": "13CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=2-1"
+   ],
+   "region": "single pointing on the star, peaks coincident with the 12CO spur components",
+   "facility": "APEX APEX-1",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.5",
+    "quote": "The 13 CO spectrum shows peaks coincident with the 12 CO peaks, but it is very faint with a peak brightness of 0.02 K, corresponding to a signal-to-noise ratio of 4."
+   },
+   "emission": "thermal",
+   "observations": [
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...597A..99W#wray-15-1676#6",
+   "star": "wray-15-1676",
+   "bibcode": "2017A&A...597A..99W",
+   "year": 2017,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "J=5-4"
+   ],
+   "region": "",
+   "facility": "ALMA ACA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 2.1",
+    "quote": "217.047 GHz (lower side band, covering the SiO 5-4 transition, which was not detected)"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...603A..77H#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2017A&A...603A..77H",
+   "year": 2017,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "313-220 (183.310 GHz)"
+   ],
+   "region": "circumstellar envelope",
+   "facility": "APEX SEPIA Band 5",
+   "quantities": [],
+   "first_detection_claim": true,
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3",
+    "quote": "The 183 GHz line in VY CMa is a new detection, whereas GA98 detected the 183 GHz line towards the other four targets in our sample at more than one epoch."
+   },
+   "emission": "maser",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...603A..77H#vy-cma#2",
+   "star": "vy-cma",
+   "bibcode": "2017A&A...603A..77H",
+   "year": 2017,
+   "species": "SiO",
+   "species_raw": "28SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 J=4-3",
+    "v=1 J=4-3",
+    "v=2 J=4-3",
+    "v=3 J=4-3"
+   ],
+   "region": "inner circumstellar envelope",
+   "facility": "APEX SEPIA Band 5",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4",
+    "quote": "For emission from the v=1,2,3 28 SiO and the v=1 29 SiO then lineshapes are characteristic of maser emission, and the total velocity extent of the lines is narrower than those from the v = 0 states."
+   },
+   "emission": "thermal_and_maser",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...603A..77H#vy-cma#3",
+   "star": "vy-cma",
+   "bibcode": "2017A&A...603A..77H",
+   "year": 2017,
+   "species": "29SiO",
+   "species_raw": "29SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 J=4-3",
+    "v=1 J=4-3"
+   ],
+   "region": "inner circumstellar envelope; narrow maser feature on broad plateau",
+   "facility": "APEX SEPIA Band 5",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4",
+    "quote": "Towards VY CMa, the highest mass-loss rate object, this results in a narrow maser feature superposed on a broad emission plateau."
+   },
+   "emission": "thermal_and_maser",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...603A..77H#vx-sgr#1",
+   "star": "vx-sgr",
+   "bibcode": "2017A&A...603A..77H",
+   "year": 2017,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "313-220 (183.310 GHz)"
+   ],
+   "region": "circumstellar envelope",
+   "facility": "APEX SEPIA Band 5",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3",
+    "quote": "Towards all stars the 183 GHz H2O maser is detected and displays narrow peaks indicating maser action."
+   },
+   "emission": "maser",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...603A..77H#vx-sgr#2",
+   "star": "vx-sgr",
+   "bibcode": "2017A&A...603A..77H",
+   "year": 2017,
+   "species": "SiO",
+   "species_raw": "28SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 J=4-3",
+    "v=1 J=4-3",
+    "v=2 J=4-3",
+    "v=3 J=4-3"
+   ],
+   "region": "inner circumstellar envelope",
+   "facility": "APEX SEPIA Band 5",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4",
+    "quote": "The 28 SiO v=0 line appears to be dominated by thermal emission for each target, whereas the 29 SiO v=0 looks to be a mixture of both thermal and maser action."
+   },
+   "emission": "thermal_and_maser",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...603A..77H#vx-sgr#3",
+   "star": "vx-sgr",
+   "bibcode": "2017A&A...603A..77H",
+   "year": 2017,
+   "species": "29SiO",
+   "species_raw": "29SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 J=4-3",
+    "v=1 J=4-3"
+   ],
+   "region": "inner circumstellar envelope",
+   "facility": "APEX SEPIA Band 5",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4",
+    "quote": "The 28 SiO v=0 line appears to be dominated by thermal emission for each target, whereas the 29 SiO v=0 looks to be a mixture of both thermal and maser action."
+   },
+   "emission": "thermal_and_maser",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...603A..92V#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2017A&A...603A..92V",
+   "year": 2017,
+   "species": "SiO",
+   "species_raw": "28SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=4-3, v=0",
+    "J=4-3, v=1",
+    "J=4-3, v=2"
+   ],
+   "region": "Masers unresolved, within ~20 mas (~2 R*) of the star; thermal v=0 spatially extended around the star (not toward clump C)",
+   "facility": "ALMA Band 5",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3.2",
+    "quote": "The observational setup included several lines of SiO and its 29 SiO isotope. They display maser emission in the vibrationally excited states and predominantly thermal emission in the v = 0 state."
+   },
+   "emission": "thermal_and_maser",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017A&A...603A..92V#vy-cma#2",
+   "star": "vy-cma",
+   "bibcode": "2017A&A...603A..92V",
+   "year": 2017,
+   "species": "29SiO",
+   "species_raw": "29SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=4-3, v=0",
+    "J=4-3, v=1"
+   ],
+   "region": "Toward the star (VY component), not clump C",
+   "facility": "ALMA Band 5",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3.2",
+    "quote": "The strongest linear polarization, with a fraction up to � 30%, is detected for the 29 SiO v = 1 transition"
+   },
+   "emission": "thermal_and_maser",
+   "observations": [
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017AJ....154..186K#mwc-137#1",
+   "star": "mwc-137",
+   "bibcode": "2017AJ....154..186K",
+   "year": 2017,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "first-overtone band heads",
+    "CO 2.2935 μm"
+   ],
+   "region": "hot gas in a small-scale Keplerian disk around the star (unresolved); the extended emission appears to be disk light reflected by dust in arcs and clumps",
+   "facility": "VLT SINFONI K-band",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 3.4",
+    "quote": "It displays numerous emission features and prominent CO band emission."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017AJ....154..186K#mwc-137#2",
+   "star": "mwc-137",
+   "bibcode": "2017AJ....154..186K",
+   "year": 2017,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "band heads (4 µm region)"
+   ],
+   "region": "",
+   "facility": "Gemini North GNIRS L-band",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 10,
+    "location": "Fig. 8 caption",
+    "quote": "Wavelengths of CS and SiO bandhead positions are marked but not clearly detected."
+   },
+   "emission": "thermal",
+   "observations": [
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 10
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017AJ....154..186K#mwc-137#3",
+   "star": "mwc-137",
+   "bibcode": "2017AJ....154..186K",
+   "year": 2017,
+   "species": "CS",
+   "species_raw": "CS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "band heads (4 µm region)"
+   ],
+   "region": "",
+   "facility": "Gemini North GNIRS L-band",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 10,
+    "location": "Fig. 8 caption",
+    "quote": "Wavelengths of CS and SiO bandhead positions are marked but not clearly detected."
+   },
+   "emission": "thermal",
+   "observations": [
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 10
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017AJ....154..186K#mwc-137#4",
+   "star": "mwc-137",
+   "bibcode": "2017AJ....154..186K",
+   "year": 2017,
+   "species": "H2",
+   "species_raw": "H2",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "K-band emission lines"
+   ],
+   "region": "nebula",
+   "facility": "VLT SINFONI K-band",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 11,
+    "location": "Sect. 3.6",
+    "quote": "The absence of shocked molecular gas is supplemented by the non-detection of H2 emission lines in the K-band spectrum"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 11
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017ApJ...842...79M#eta-car#1",
+   "star": "eta-car",
+   "bibcode": "2017ApJ...842...79M",
+   "year": 2017,
+   "species": "CO",
+   "species_raw": "12CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=5-4",
+    "J=6-5",
+    "J=7-6",
+    "J=8-7",
+    "J=9-8"
+   ],
+   "region": "Homunculus Nebula, emitting source size θs ≥ 3\"; multiple velocity components",
+   "facility": "Herschel HIFI",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "1.3e17 - 3.2e17",
+     "error": "",
+     "limit": "range",
+     "unit": "cm-2",
+     "method": "CASSIS LTE fit, θs = 3\"",
+     "evidence": {
+      "page": 18,
+      "location": "Sect. 4",
+      "quote": "Column densities are in the range N( 12 CO) = (1.3-3.2) × 10 17 cm -2"
+     }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "145 - 165",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "CASSIS LTE fit",
+     "evidence": {
+      "page": 19,
+      "location": "Table 5",
+      "quote": "| Tex (K)                  | 40 - 90          | 145 - 165    |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "0.43e-5 - 1.1e-5",
+     "error": "",
+     "limit": "range",
+     "unit": "relative to H2",
+     "method": "N(H2) = 3.0e22 cm-2 adopted (Smith et al. 2006)",
+     "evidence": {
+      "page": 19,
+      "location": "Table 5",
+      "quote": "| [ 12 CO/H2] b (10 -5 )   | 21.7             | 0.43-1.1     |"
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "3.0",
+     "error": "",
+     "limit": "none",
+     "unit": "12C/13C (12CO/13CO)",
+     "method": "CASSIS fit column densities",
+     "evidence": {
+      "page": 18,
+      "location": "Sect. 4",
+      "quote": "our results for N( 13 CO) = (5.0-13.0) × 10 16 cm -2 yield 12 C/ 13 C = 3.0"
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "2.4 - 2.6",
+     "error": "",
+     "limit": "range",
+     "unit": "12C/13C",
+     "method": "CASSIS fit (Table 5)",
+     "evidence": {
+      "page": 19,
+      "location": "Table 5",
+      "quote": "| [ 12 C/ 13 C]            | 4.6              | 2.4 - 2.6    |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We also present an analysis of 12 CO and 13 CO J = 5-4 through 9-8 lines, showing that the abundances are consistent with expectations for CNO-processed material."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "1.3e17 - 3.2e17",
+      "tokens": [
+       "1.3",
+       "3.2"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 18
+      },
+      "in_quote": true
+     },
+     {
+      "value": "145 - 165",
+      "tokens": [
+       "145",
+       "165"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 19
+      },
+      "in_quote": true
+     },
+     {
+      "value": "0.43e-5 - 1.1e-5",
+      "tokens": [
+       "0.43",
+       "1.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 19
+      },
+      "in_quote": true
+     },
+     {
+      "value": "3.0",
+      "tokens": [
+       "3.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 18
+      },
+      "in_quote": true
+     },
+     {
+      "value": "2.4 - 2.6",
+      "tokens": [
+       "2.4",
+       "2.6"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 19
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017ApJ...842...79M#eta-car#2",
+   "star": "eta-car",
+   "bibcode": "2017ApJ...842...79M",
+   "year": 2017,
+   "species": "13CO",
+   "species_raw": "13CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=5-4",
+    "J=6-5",
+    "J=8-7",
+    "J=9-8"
+   ],
+   "region": "Homunculus Nebula, emitting source size θs ≥ 3\"",
+   "facility": "Herschel HIFI",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "5.0e16 - 13.0e16",
+     "error": "",
+     "limit": "range",
+     "unit": "cm-2",
+     "method": "CASSIS LTE fit, θs = 3\"",
+     "evidence": {
+      "page": 18,
+      "location": "Sect. 4",
+      "quote": "our results for N( 13 CO) = (5.0-13.0) × 10 16 cm -2 yield 12 C/ 13 C = 3.0"
+     }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "145 - 165",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "CASSIS LTE fit",
+     "evidence": {
+      "page": 19,
+      "location": "Table 5",
+      "quote": "| Tex (K)                  | 40 - 90          | 145 - 165    |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 17,
+    "location": "Table 4",
+    "quote": "| 13 CO 5 - 4             |     79.3 |     550.93 |             38.6 |    0.75 | 4.1 ± 1.1           |"
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 17
+    },
+    "values": [
+     {
+      "value": "5.0e16 - 13.0e16",
+      "tokens": [
+       "5.0",
+       "13.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 18
+      },
+      "in_quote": true
+     },
+     {
+      "value": "145 - 165",
+      "tokens": [
+       "145",
+       "165"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 19
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017ApJ...851...65D#irc-+10420#1",
+   "star": "irc-+10420",
+   "bibcode": "2017ApJ...851...65D",
+   "year": 2017,
+   "species": "SiO",
+   "species_raw": "28SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0",
+    "J = 2-1",
+    "J = 3-2",
+    "J = 5-4"
+   ],
+   "region": "clumpy ring-like shell out to ~4\" radius; J=1-0 peaks at ~2\", J=2-1 at ~1\"; modelled in inner, middle and outer zones as dense clumps",
+   "facility": "VLA Q-band",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "1e4",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-3 (approximate H2 density of the SiO-emitting gas in the middle zone)",
+     "method": "non-LTE radiative transfer model (accelerated Lambda iteration) of the 28SiO J=1-0 and J=2-1 radial profiles",
+     "evidence": {
+      "page": 16,
+      "location": "Sect. 5.1",
+      "quote": "In this zone, the inferred density of the SiOemitting gas is ∼104 cm-3 (Fig. 8)"
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "100",
+     "error": "",
+     "limit": "none",
+     "unit": "K",
+     "method": "assumed gas temperature for RADEX (LVG) line-ratio grid",
+     "evidence": {
+      "page": 9,
+      "location": "Sect. 4.1",
+      "quote": "at a gas temperature of 100K, which is within the range of temperatures previously estimated for the inner envelope of IRC+10420"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3",
+    "quote": "The 28SiO (J = 1-0) emission spans a velocity range between 38 kms-1 and 120 kms-1 , corresponding to an expansion velocity of about 41 kms-1 ."
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1,
+    2
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": [
+     {
+      "value": "1e4",
+      "tokens": [
+       "104"
+      ],
+      "quote": {
+       "verdict": "fuzzy",
+       "page": 16,
+       "similarity": 1.0
+      },
+      "in_quote": true
+     },
+     {
+      "value": "100",
+      "tokens": [
+       "100"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017MNRAS.468.2416M#wr-48a#1",
+   "star": "wr-48a",
+   "bibcode": "2017MNRAS.468.2416M",
+   "year": 2017,
+   "species": "PAH",
+   "species_raw": "PAH",
+   "variant": "",
+   "status": "tentative",
+   "transitions": [
+    "6.5 µm",
+    "8.0 µm",
+    "8.8 µm",
+    "10.0 µm",
+    "5.4 µm",
+    "5.7 µm"
+   ],
+   "region": "circumstellar colliding-wind outflow (composite spectrum of five stars); 10 µm feature from ionized PAHs",
+   "facility": "ISO-SWS; Gemini-South T-ReCS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.5",
+     "error": "0.2",
+     "limit": "none",
+     "unit": "% PAH flux contribution relative to dust emission (average over five stars)",
+     "method": "6.5 and 8.0 µm emission strengths relative to dust emissivity",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 3.1.2",
+      "quote": "We find an average ∼ 0.5 ± 0.2% PAH flux contribution"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We also detect a strong ∼10.0 µm emission in the spectra of WR48a and WR112, that we tentatively link to ionized PAHs."
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017MNRAS.468.2416M#wr-98a#1",
+   "star": "wr-98a",
+   "bibcode": "2017MNRAS.468.2416M",
+   "year": 2017,
+   "species": "PAH",
+   "species_raw": "PAH",
+   "variant": "",
+   "status": "tentative",
+   "transitions": [
+    "6.5 µm",
+    "8.0 µm",
+    "8.8 µm"
+   ],
+   "region": "circumstellar colliding-wind outflow (composite spectrum of five stars)",
+   "facility": "ISO-SWS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.5",
+     "error": "0.2",
+     "limit": "none",
+     "unit": "% PAH flux contribution relative to dust emission (average over five stars)",
+     "method": "6.5 and 8.0 µm emission strengths relative to dust emissivity",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 3.1.2",
+      "quote": "We find an average ∼ 0.5 ± 0.2% PAH flux contribution"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The broad emission complexes around ∼6.5, 8.0 and 8.8 µm could arise from ionized, small polycyclic aromatic hydrocarbon (PAH) clusters and/or amorphous carbonaceous grains."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017MNRAS.468.2416M#mr-80#1",
+   "star": "mr-80",
+   "bibcode": "2017MNRAS.468.2416M",
+   "year": 2017,
+   "species": "PAH",
+   "species_raw": "PAH",
+   "variant": "",
+   "status": "tentative",
+   "transitions": [
+    "6.5 µm",
+    "8.0 µm",
+    "8.8 µm"
+   ],
+   "region": "circumstellar colliding-wind outflow (composite spectrum of five stars)",
+   "facility": "ISO-SWS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.5",
+     "error": "0.2",
+     "limit": "none",
+     "unit": "% PAH flux contribution relative to dust emission (average over five stars)",
+     "method": "6.5 and 8.0 µm emission strengths relative to dust emissivity",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 3.1.2",
+      "quote": "We find an average ∼ 0.5 ± 0.2% PAH flux contribution"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The broad emission complexes around ∼6.5, 8.0 and 8.8 µm could arise from ionized, small polycyclic aromatic hydrocarbon (PAH) clusters and/or amorphous carbonaceous grains."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017MNRAS.468.2416M#wr-112#1",
+   "star": "wr-112",
+   "bibcode": "2017MNRAS.468.2416M",
+   "year": 2017,
+   "species": "PAH",
+   "species_raw": "PAH",
+   "variant": "",
+   "status": "tentative",
+   "transitions": [
+    "6.5 µm",
+    "8.0 µm",
+    "8.8 µm",
+    "10.0 µm",
+    "5.4 µm",
+    "5.7 µm"
+   ],
+   "region": "circumstellar colliding-wind outflow (composite spectrum of five stars); 10 µm feature from ionized PAHs",
+   "facility": "ISO-SWS; Gemini-South T-ReCS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.5",
+     "error": "0.2",
+     "limit": "none",
+     "unit": "% PAH flux contribution relative to dust emission (average over five stars)",
+     "method": "6.5 and 8.0 µm emission strengths relative to dust emissivity",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 3.1.2",
+      "quote": "We find an average ∼ 0.5 ± 0.2% PAH flux contribution"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We also detect a strong ∼10.0 µm emission in the spectra of WR48a and WR112, that we tentatively link to ionized PAHs."
+   },
+   "emission": "thermal",
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017MNRAS.468.2416M#rafgl-2179#1",
+   "star": "rafgl-2179",
+   "bibcode": "2017MNRAS.468.2416M",
+   "year": 2017,
+   "species": "PAH",
+   "species_raw": "PAH",
+   "variant": "",
+   "status": "tentative",
+   "transitions": [
+    "6.5 µm",
+    "8.0 µm",
+    "8.8 µm"
+   ],
+   "region": "circumstellar colliding-wind outflow (composite spectrum of five stars); λ>10 µm PAHs possibly interstellar",
+   "facility": "ISO-SWS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.5",
+     "error": "0.2",
+     "limit": "none",
+     "unit": "% PAH flux contribution relative to dust emission (average over five stars)",
+     "method": "6.5 and 8.0 µm emission strengths relative to dust emissivity",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 3.1.2",
+      "quote": "We find an average ∼ 0.5 ± 0.2% PAH flux contribution"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The broad emission complexes around ∼6.5, 8.0 and 8.8 µm could arise from ionized, small polycyclic aromatic hydrocarbon (PAH) clusters and/or amorphous carbonaceous grains."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017Natur.548..310O#alf-sco#1",
+   "star": "alf-sco",
+   "bibcode": "2017Natur.548..310O",
+   "year": 2017,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v = 2 - 0 first overtone lines (band head at 2.294 µm)"
+   ],
+   "region": "extended molecular atmosphere out to ~1.7 stellar radii (clumps), plus absorption over the stellar disc",
+   "facility": "VLTI/AMBER HR K",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Main text",
+    "quote": "the spatially resolved spectra in the atmosphere (positions B and C) show the CO lines in prominent emission (Figs. 2d and 2f)-exactly as expected from the Kirchhoff's law."
+   },
+   "emission": "thermal",
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+  },
   {
    "id": "2018A&A...609A..67K#alf-ori#1",
    "star": "alf-ori",
@@ -55321,29 +67594,31 @@ window.ATLAS = {
       "EX-NOMOL": 4
      }
     },
-    "check": "pending: the check lacks rows (run pipeline/year_summary.py to add them)",
-    "check_passed": false,
-    "overturned_inclusions": 0,
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 3,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 0,
-    "no_fulltext": 0,
-    "excluded_fulltext": 0,
-    "fulltext_codes": {},
-    "included": 0,
+    "to_fulltext": 12,
+    "no_fulltext": 2,
+    "excluded_fulltext": 1,
+    "fulltext_codes": {
+     "EX-PHOT": 1
+    },
+    "included": 9,
     "pending": 0,
-    "done": false,
+    "done": true,
     "either": 15,
     "joint": 19,
     "outcomes": {
-     "included": 0,
-     "excluded": 0,
-     "no_fulltext": 0
+     "included": 9,
+     "excluded": 1,
+     "no_fulltext": 2
     },
-    "awaiting_verdict": 15,
-    "dropped": 0,
+    "awaiting_verdict": 0,
+    "dropped": 3,
     "kept_out": 0,
-    "confirmed": 0,
+    "confirmed": 12,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
     "kappa": 0.88,
@@ -55382,7 +67657,65 @@ window.ATLAS = {
       "EX-CITED": 1
      }
     },
-    "check": "not drawn yet",
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 3,
+    "overturned_exclusions": 0,
+    "sampled": 10,
+    "to_fulltext": 9,
+    "no_fulltext": 0,
+    "excluded_fulltext": 1,
+    "fulltext_codes": {
+     "EX-NOMOL": 1
+    },
+    "included": 8,
+    "pending": 0,
+    "done": true,
+    "either": 12,
+    "joint": 29,
+    "outcomes": {
+     "included": 8,
+     "excluded": 1,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 3,
+    "kept_out": 0,
+    "confirmed": 9,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": 0.81,
+    "agree": {
+     "both": 9,
+     "a_only": 2,
+     "b_only": 1,
+     "neither": 29
+    }
+   },
+   {
+    "year": 2015,
+    "query_version": 4,
+    "run": "2026-10-02T20:17:26+00:00",
+    "hits": 42,
+    "screened": {
+     "A": 42,
+     "B": 0
+    },
+    "passed": {
+     "A": 9,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 8,
+      "EX-TARGET": 14,
+      "EX-NOMOL": 7,
+      "EX-PHOT": 3,
+      "EX-ISM": 1
+     },
+     "B": {}
+    },
+    "check": "screening incomplete (screener B: 0/42 hits)",
     "check_passed": false,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
@@ -55394,25 +67727,205 @@ window.ATLAS = {
     "included": 0,
     "pending": 0,
     "done": false,
-    "either": 12,
-    "joint": 29,
+    "either": null,
+    "joint": null,
     "outcomes": {
      "included": 0,
      "excluded": 0,
      "no_fulltext": 0
+    }
+   },
+   {
+    "year": 2014,
+    "query_version": 4,
+    "run": "2026-10-02T20:27:22+00:00",
+    "hits": 37,
+    "screened": {
+     "A": 37,
+     "B": 0
     },
-    "awaiting_verdict": 12,
-    "dropped": 0,
+    "passed": {
+     "A": 12,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 12,
+      "EX-THEORY": 7,
+      "EX-NOMOL": 5,
+      "EX-MASER": 1
+     },
+     "B": {}
+    },
+    "check": "screening incomplete (screener B: 0/37 hits)",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": null,
+    "joint": null,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    }
+   },
+   {
+    "year": 2013,
+    "query_version": 4,
+    "run": "2026-10-02T20:30:07+00:00",
+    "hits": 43,
+    "screened": {
+     "A": 43,
+     "B": 0
+    },
+    "passed": {
+     "A": 13,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 11,
+      "EX-PHOT": 3,
+      "EX-NOMOL": 5,
+      "EX-THEORY": 9,
+      "EX-TYPE": 1,
+      "EX-MASER": 1
+     },
+     "B": {}
+    },
+    "check": "screening incomplete (screener B: 0/43 hits)",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": null,
+    "joint": null,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    }
+   },
+   {
+    "year": 2012,
+    "query_version": 4,
+    "run": "2026-10-02T20:32:09+00:00",
+    "hits": 56,
+    "screened": {
+     "A": 56,
+     "B": 0
+    },
+    "passed": {
+     "A": 11,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 17,
+      "EX-THEORY": 10,
+      "EX-NOMOL": 11,
+      "EX-MASER": 5,
+      "EX-PHOT": 2
+     },
+     "B": {}
+    },
+    "check": "screening incomplete (screener B: 0/56 hits)",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": null,
+    "joint": null,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    }
+   },
+   {
+    "year": 2011,
+    "query_version": 4,
+    "run": "2026-10-04T10:57:32+00:00",
+    "hits": 29,
+    "screened": {
+     "A": 29,
+     "B": 29
+    },
+    "passed": {
+     "A": 3,
+     "B": 7
+    },
+    "codes": {
+     "A": {
+      "EX-MASER": 1,
+      "EX-NOMOL": 10,
+      "EX-TARGET": 10,
+      "EX-ISM": 2,
+      "EX-THEORY": 3
+     },
+     "B": {
+      "EX-MASER": 1,
+      "EX-NOMOL": 6,
+      "EX-TARGET": 12,
+      "EX-THEORY": 2,
+      "EX-CITED": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 5,
+    "overturned_exclusions": 0,
+    "sampled": 21,
+    "to_fulltext": 3,
+    "no_fulltext": 0,
+    "excluded_fulltext": 1,
+    "fulltext_codes": {
+     "EX-ISM": 1
+    },
+    "included": 2,
+    "pending": 0,
+    "done": true,
+    "either": 8,
+    "joint": 21,
+    "outcomes": {
+     "included": 2,
+     "excluded": 1,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 5,
     "kept_out": 0,
-    "confirmed": 0,
+    "confirmed": 3,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.81,
+    "kappa": 0.59,
     "agree": {
-     "both": 9,
-     "a_only": 2,
-     "b_only": 1,
-     "neither": 29
+     "both": 4,
+     "a_only": 0,
+     "b_only": 4,
+     "neither": 21
     }
    }
   ]
