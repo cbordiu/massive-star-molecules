@@ -44,6 +44,124 @@
   "control": false
  },
  {
+  "bibcode": "2015A&A...574A.139W",
+  "title": "Investigating the nature of the Fried Egg nebula. CO mm-line and optical spectroscopy of IRAS 17163-3907",
+  "year": 2015,
+  "first_author": "Wallström, S. H. J.",
+  "second_author": "Muller, S.",
+  "n_authors": 8,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "574",
+  "page": "A139",
+  "doi": "10.1051/0004-6361/201321516",
+  "arxiv": "1501.03362",
+  "citations": 10,
+  "stars": [
+   "wray-15-1676"
+  ],
+  "target_ids": {
+   "IRAS 17163": "wray-15-1676"
+  },
+  "search_year": 2015,
+  "control": false
+ },
+ {
+  "bibcode": "2015A&A...575A..50A",
+  "title": "What causes the large extensions of red supergiant atmospheres?. Comparisons of interferometric observations with 1D hydrostatic, 3D convection, and 1D pulsating model atmospheres",
+  "year": 2015,
+  "first_author": "Arroyo-Torres, B.",
+  "second_author": "Wittkowski, M.",
+  "n_authors": 9,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "575",
+  "page": "A50",
+  "doi": "10.1051/0004-6361/201425212",
+  "arxiv": "1501.01560",
+  "citations": 86,
+  "stars": [
+   "v602-car",
+   "hd-95687"
+  ],
+  "target_ids": {
+   "V602 Car": "v602-car",
+   "HD 95687": "hd-95687"
+  },
+  "search_year": 2015,
+  "control": false
+ },
+ {
+  "bibcode": "2015AJ....149...13M",
+  "title": "Evidence of the Evolved Nature of the B[e] Star MWC 137",
+  "year": 2015,
+  "first_author": "Muratore, M. F.",
+  "second_author": "Kraus, M.",
+  "n_authors": 7,
+  "journal": "The Astronomical Journal",
+  "volume": "149",
+  "page": "13",
+  "doi": "10.1088/0004-6256/149/1/13",
+  "arxiv": "1409.7550",
+  "citations": 33,
+  "stars": [
+   "mwc-137"
+  ],
+  "target_ids": {
+   "MWC137": "mwc-137"
+  },
+  "search_year": 2015,
+  "control": false
+ },
+ {
+  "bibcode": "2015ApJ...800L..20K",
+  "title": "Discovery of SiO Band Emission from Galactic B[e] Supergiants",
+  "year": 2015,
+  "first_author": "Kraus, M.",
+  "second_author": "Oksala, M. E.",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "800",
+  "page": "L20",
+  "doi": "10.1088/2041-8205/800/2/L20",
+  "arxiv": "1501.07063",
+  "citations": 35,
+  "stars": [
+   "cpd-52-9243",
+   "cd-57-3107",
+   "hd-327083",
+   "l-pup"
+  ],
+  "target_ids": {
+   "CPD-52 9243": "cpd-52-9243",
+   "CPD-57 2874": "cd-57-3107",
+   "HD 327083": "hd-327083",
+   "HD 62623": "l-pup"
+  },
+  "search_year": 2015,
+  "control": false
+ },
+ {
+  "bibcode": "2015MNRAS.450.3458C",
+  "title": "The infrared and molecular environment surrounding the Wolf-Rayet star WR 130",
+  "year": 2015,
+  "first_author": "Cichowolski, S.",
+  "second_author": "Suad, L. A.",
+  "n_authors": 6,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "450",
+  "page": "3458",
+  "doi": "10.1093/mnras/stv826",
+  "arxiv": "1504.04526",
+  "citations": 7,
+  "stars": [
+   "as-374"
+  ],
+  "target_ids": {
+   "WR 130": "as-374"
+  },
+  "search_year": 2015,
+  "control": false
+ },
+ {
   "bibcode": "2016A&A...589A..74D",
   "title": "<SUP>28</SUP>SiO v = 0 J = 1-0 emission from evolved stars",
   "year": 2016,

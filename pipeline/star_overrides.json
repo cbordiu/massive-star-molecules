@@ -118,5 +118,9 @@
   "WRAY 16-232": {
     "type": "LBV candidate",
     "reason": "2025MNRAS.543.3214A: 'candidate luminous blue variable WRAY 16-232' (title); SIMBAD lists a Be star."
+  },
+  "IRAS 17163": {
+    "simbad_query": "IRAS 17163-3907",
+    "reason": "2015A&A...574A.139W writes the target as 'the Fried Egg nebula IRAS 17163-3907'; the extraction cut the name to 'IRAS 17163', which SIMBAD does not resolve. Same star as 2017A&A...597A..99W (WRAY 15-1676)."
   }
 }

@@ -205,6 +205,45 @@
   "ascii": "alf Sco"
  },
  {
+  "id": "as-374",
+  "status": "queued",
+  "names_seen": [
+   "WR 130"
+  ],
+  "found_in": [
+   "2015MNRAS.450.3458C"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "EM* AS  374",
+  "resolved_by": "WR 130",
+  "name": "AS 374",
+  "otype": "WR*",
+  "type": "Wolf-Rayet star",
+  "ra": "19 59 12.59",
+  "dec": "+31 27 09.0",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=EM%2A%20AS%20%20374",
+  "aliases": [
+   "2MASS J19591258+3127090",
+   "CSI+31-19571",
+   "AS 374",
+   "VES 96",
+   "GEN# +6.20055096",
+   "GEN# +6.20059050",
+   "GSC 02670-01448",
+   "Gaia DR2 2030934212864924032",
+   "Gaia DR3 2030934212864924032",
+   "HBHA 3203-12",
+   "Hen 3-1810",
+   "JP11 5255",
+   "LSWR 16",
+   "MHA 376-29",
+   "TIC 328366341"
+  ],
+  "ascii": "AS 374"
+ },
+ {
   "id": "ba-1-558",
   "status": "queued",
   "names_seen": [
@@ -363,6 +402,7 @@
    "CPD-57 2874"
   ],
   "found_in": [
+   "2015ApJ...800L..20K",
    "2018MNRAS.480..320M"
   ],
   "summary": "",
@@ -441,6 +481,7 @@
    "CPD-52 9243"
   ],
   "found_in": [
+   "2015ApJ...800L..20K",
    "2018MNRAS.480..320M"
   ],
   "summary": "",
@@ -1294,6 +1335,7 @@
    "HD 327083"
   ],
   "found_in": [
+   "2015ApJ...800L..20K",
    "2018MNRAS.480..320M"
   ],
   "summary": "",
@@ -1489,6 +1531,7 @@
    "HD 95687"
   ],
   "found_in": [
+   "2015A&A...575A..50A",
    "2023A&A...669A..76G"
   ],
   "summary": "",
@@ -1738,6 +1781,7 @@
    "HD 62623"
   ],
   "found_in": [
+   "2015ApJ...800L..20K",
    "2018MNRAS.480..320M"
   ],
   "summary": "",
@@ -2062,6 +2106,7 @@
    "MWC137"
   ],
   "found_in": [
+   "2015AJ....149...13M",
    "2017AJ....154..186K",
    "2018MNRAS.480..320M"
   ],
@@ -2438,6 +2483,7 @@
    "V602 Car"
   ],
   "found_in": [
+   "2015A&A...575A..50A",
    "2023A&A...669A..76G",
    "2024A&A...683A..19G"
   ],
@@ -2815,9 +2861,11 @@
   "id": "wray-15-1676",
   "status": "queued",
   "names_seen": [
+   "IRAS 17163",
    "IRAS 17163-3907"
   ],
   "found_in": [
+   "2015A&A...574A.139W",
    "2017A&A...597A..99W"
   ],
   "summary": "",
@@ -2848,7 +2896,13 @@
    "UCAC2 15112979",
    "WRAY 15-1676"
   ],
-  "ascii": "WRAY 15-1676"
+  "ascii": "WRAY 15-1676",
+  "overrides": {
+   "IRAS 17163": {
+    "simbad_query": "IRAS 17163-3907",
+    "reason": "2015A&A...574A.139W writes the target as 'the Fried Egg nebula IRAS 17163-3907'; the extraction cut the name to 'IRAS 17163', which SIMBAD does not resolve. Same star as 2017A&A...597A..99W (WRAY 15-1676)."
+   }
+  }
  },
  {
   "id": "wray-15-406",
