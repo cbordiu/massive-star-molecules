@@ -34,6 +34,19 @@ class Families(unittest.TestCase):
         self.assertEqual(build_site.metadata("C60")["n_atoms"], 60)
 
 
+class StarNames(unittest.TestCase):
+    """SIMBAD's Bayer abbreviations are shown as Greek letters; other names are left alone."""
+
+    def test_bayer_letters_become_greek(self):
+        for ascii_, shown in (("alf Ori", "α Ori"), ("mu. Cep", "μ Cep"), ("rho Cas", "ρ Cas"),
+                              ("eta Car", "η Car"), ("zet01 Sco", "ζ¹ Sco"), ("ksi Cyg", "ξ Cyg")):
+            self.assertEqual(build_site.display_name(ascii_), shown)
+
+    def test_other_names_unchanged(self):
+        for name in ("l Pup", "VY CMa", "eta", "HD 179821", "[FMR2006] 15", "alfa Ori", "pi1 Gru x"):
+            self.assertEqual(build_site.display_name(name), name)
+
+
 class MethodBlock(unittest.TestCase):
     """The Method page's data comes from the pipeline's own sources (protocol, queries, gate, year facts)."""
 

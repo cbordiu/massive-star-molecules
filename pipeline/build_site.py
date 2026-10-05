@@ -20,6 +20,22 @@ OUT = ROOT / "site" / "data" / "atlas.js"
 STARS = json.loads((ROOT / "pipeline" / "stars.json").read_text())
 OVERRIDES = ROOT / "pipeline" / "star_overrides.json"
 
+# SIMBAD writes Bayer letters as abbreviations ("* alf Ori", "* mu. Cep",
+# "* zet01 Sco"); the site shows the Greek letter and searches both forms.
+GREEK = dict(zip(
+    "alf bet gam del eps zet eta tet iot kap lam mu nu ksi omi pi rho sig tau ups phi chi psi ome".split(),
+    "αβγδεζηθικλμνξοπρστυφχψω"))
+GREEK |= {"xi": "ξ"}
+BAYER = re.compile(r"^(%s)\.?(\d{0,2})(?= [A-Z][a-z]{2}$)" % "|".join(GREEK))
+
+
+def display_name(name: str) -> str:
+    """'alf Ori' -> 'α Ori', 'mu. Cep' -> 'μ Cep', 'zet01 Sco' -> 'ζ¹ Sco'; other names unchanged."""
+    def sub(m):
+        n = m.group(2).lstrip("0")
+        return GREEK[m.group(1)] + n.translate(str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹"))
+    return BAYER.sub(sub, name)
+
 # Common names for the species most likely to appear; anything else falls back
 # to its formula.
 NAMES = {
@@ -453,6 +469,8 @@ def main() -> None:
         p["n_records"] = sum(v.get("n_records", 0) for v in p["by_star"].values())
     with_records = {r["star"] for r in records}
     for s in STARS:
+        s["ascii"] = s.get("ascii") or s["name"]
+        s["name"] = display_name(s["name"])
         # a discovered star is shown as curated once any of its papers has records
         s["status"] = "curated" if s["id"] in with_records else "queued"
         f = ROOT / "star_params" / f"{s['id']}.json"

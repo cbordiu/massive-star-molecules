@@ -647,7 +647,7 @@
       return s.status === "curated" ? `<a class="card pad star-card" href="#/star/${s.id}">${body}</a>` : `<div class="card pad" style="opacity:.65">${body}</div>`;
     };
     const COLS = [
-      { k: "name", label: "Star", val: (r) => r.s.name.replace(/^[^\p{L}\p{N}]+/u, "") },  // "[FMR2006] 15" sorts under F
+      { k: "name", label: "Star", val: (r) => (r.s.ascii || r.s.name).replace(/^[^\p{L}\p{N}]+/u, "") },  // "[FMR2006] 15" sorts under F
       { k: "type", label: "Class", val: (r) => r.s.type },
       { k: "n", label: "Detected", num: true, desc: true, val: (r) => r.n },
       { k: "papers", label: "Papers", num: true, desc: true, val: (r) => r.papers },
