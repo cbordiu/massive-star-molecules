@@ -75,6 +75,9 @@ def canonical(raw: str) -> tuple[str, str, str]:
     key     - isotopologue-level identifier, e.g. '13CO', 'C18O', 'H2O'
     parent  - main species, e.g. 'CO', 'H2O'
     variant - spin/vibrational qualifier kept for display, e.g. 'ortho', 'v=1'
+
+    Raises ValueError for a name written in words ('TiO rare isotopologues'): it names a
+    group, not one species, and read as a formula it would make one up ('TiOr').
     """
     s = raw.translate(_SUB).strip()
     variant = ""
@@ -92,6 +95,8 @@ def canonical(raw: str) -> tuple[str, str, str]:
     s = re.sub(r"[\^{}\s$_]", "", s)
     s = re.sub(r"\(.*?\)", "", s)
     s = re.sub(r"[^A-Za-z0-9+\-]", "", s)  # keys are used in URLs and HTML
+    if re.search(r"[a-z]{2}", re.sub(r"^[a-z]{1,2}-", "", s)):  # an element symbol has at most one lower-case letter
+        raise ValueError(f"not a formula: {raw!r}")
     s = CLASS_ALIASES.get(s, s)
     if s in CLASSES:
         return s, s, variant
@@ -434,6 +439,16 @@ def main() -> None:
                         for r in recs if r.get("target") in mine]
                 params = [{**sp, "bibcode": p["bibcode"]} for sp in ext.get("stellar_parameters", []) if sp["target"] in mine]
                 stellar_params.setdefault(star, []).extend(params)
+            # a record whose species is written in words is left out of the site and reported (it stays in the extraction)
+            skipped = []
+            for r in recs:
+                try:
+                    canonical(r["species"])
+                except ValueError:
+                    skipped.append(r["species"])
+            recs = [r for r in recs if r["species"] not in skipped]
+            if skipped:
+                print(f"  {p['bibcode']} ({star}): not a species, left out: {', '.join(skipped)}")
             # the searches behind the records; absent from extractions made before 2026-09-30
             observations = [{**o, "ghz": coverage_ghz(o.get("spectral_coverage", ""))} for o in obs_all]
             summary = {}
@@ -446,7 +461,8 @@ def main() -> None:
                 "has_coverage": "observations" in ext,
                 "n_records": len(recs),
                 "notes": ext.get("paper_notes", ""),
-                "audit_summary": summary if split else data.get("audit_summary", {}),
+                "audit_summary": summary if split or skipped else data.get("audit_summary", {}),
+                "skipped_species": skipped,
                 "provenance": {k: prov.get(k) for k in ("extractor", "model", "prompt_sha256", "prompt_template_sha256", "schema_sha256", "source_sha256", "finished", "conversation_id")},
             }
             for i, rec in enumerate(recs):

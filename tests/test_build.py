@@ -69,6 +69,8 @@ class Build(unittest.TestCase):
         ext = F.extraction()
         del ext["records"][1]["emission"]  # Star B CO: a record made before protocol v5
         ext["records"][2]["emission"] = "maser"  # Star B 13CO
+        # a group written as words, as in 2013A&A...551A.113K: not a species, so not on the site
+        ext["records"].append({**ext["records"][3], "species": "TiO rare isotopologues"})
         path.write_text(json.dumps({"bibcode": F.BIB, "year": 2099, "ok": True, "extraction": ext,
                                     "provenance": {"model": "test", "attempts": []}}))
         with mock.patch.object(verify, "TEXT_DIR", root / "corpus" / "text"):
@@ -93,6 +95,14 @@ class Build(unittest.TestCase):
         for r in self.atlas["records"]:
             by.setdefault(r["star"], []).append(r["species"])
         self.assertEqual({k: sorted(v) for k, v in by.items()}, {"star-a": ["CO", "SiO"], "star-b": ["13CO", "CO"]})
+
+    def test_species_written_as_words_left_out_and_reported(self):
+        self.assertNotIn("TiOr", self.atlas["species"])
+        self.assertNotIn("TiO", self.atlas["species"])
+        a = self.atlas["papers"][0]["by_star"]["star-a"]
+        self.assertEqual(a["n_records"], 2)
+        self.assertEqual(a["skipped_species"], ["TiO rare isotopologues"])
+        self.assertEqual(sum(a["audit_summary"].values()), 2)
 
     def test_emission_kept_and_pre_v5_records_read_as_thermal(self):
         em = {(r["star"], r["species"]): r["emission"] for r in self.atlas["records"]}
@@ -145,6 +155,11 @@ class Parsing(unittest.TestCase):
     def test_species_canonical(self):
         self.assertEqual(build_site.canonical("12CO")[0], "CO")
         self.assertEqual(build_site.canonical("13CO")[0], "13CO")
+        self.assertEqual(build_site.canonical("c-C3H2")[0], "c-C3H2")
+        self.assertEqual(build_site.canonical("o-H2O")[:3:2], ("H2O", "ortho"))
+        for raw in ("TiO rare isotopologues", "TiO2 rare isotopologues", "SiO isotopologues"):
+            with self.assertRaises(ValueError, msg=raw):
+                build_site.canonical(raw)
 
     def test_star_slug(self):
         self.assertEqual(promote.slug("Cl* Stephenson    2    DFK      52"), "stephenson-2-dfk-52")
