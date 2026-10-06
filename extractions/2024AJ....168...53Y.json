@@ -1,0 +1,680 @@
+{
+ "bibcode": "2024AJ....168...53Y",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "a7b7533b3fc448b8971ae5044246a9dc7fe116c56c3adee09e430c6a683cab95",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 146480,
+    "sha256": "4aac27fd120fec9920999d20ab1d295723b5f0d7060389035a3bb4c3a73a8845"
+   }
+  },
+  "source_sha256": "4aac27fd120fec9920999d20ab1d295723b5f0d7060389035a3bb4c3a73a8845",
+  "started": "2026-10-05T15:05:31+00:00",
+  "finished": "2026-10-05T15:06:22+00:00",
+  "conversation_id": "3f4a41a5-3eec-4ab0-936d-70afb2acd6b4",
+  "usage": {
+   "input_tokens": 59976,
+   "output_tokens": 3957,
+   "thinking_tokens": 861,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 55187,
+   "total_tokens": 63933,
+   "cost_usd": 0.5216014
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T15:06:07+00:00",
+    "seconds": 36.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "3f4a41a5-3eec-4ab0-936d-70afb2acd6b4",
+    "usage": {
+     "input_tokens": 59976,
+     "output_tokens": 3957,
+     "thinking_tokens": 861,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 55187,
+     "total_tokens": 63933,
+     "cost_usd": 0.5216014
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "841083b8a36d1e5f9b6f38949f1a4078206752c65a82e9e89e3026967a00e099",
+   "notes": "Added the adopted typical outward-flow velocity of 10-30 km/s (Nyman et al. 1992); nothing else was missing.",
+   "added": [
+    "parameter VX Sgr expansion_velocity=10-30"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-05T15:06:22+00:00",
+     "seconds": 14.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b3443d05-8549-4795-ac27-c2e7be56cd59",
+     "usage": {
+      "input_tokens": 113447,
+      "output_tokens": 723,
+      "thinking_tokens": 283,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 110138,
+      "total_tokens": 114170,
+      "cost_usd": 0.8962334
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2024AJ....168...53Y",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new KVN VLBI monitoring of H2O and SiO masers in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Simultaneous very-long-baseline interferometry monitoring observations of H2O and SiO masers toward VX Sagittarii were conducted from 2014 February to 2019 January."
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper reports 30 epochs of KVN VLBI monitoring (plus one KaVA epoch) of the 22.2 GHz H2O maser and the 43.1, 42.8, 86.2 and 129.3 GHz SiO masers toward VX Sgr. There is one maser-only record for each of SiO and H2O, with no quantities. The OH maser is only cited from earlier work, so it has no record.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KVN VLBI K band",
+    "spectral_coverage": "H2O 616-523 (22.235080GHz)",
+    "sensitivity": "",
+    "beam": "~6 × 5 mas (e.g. 5.98 × 4.65 mas, Table 2)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN."
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KVN VLBI Q band",
+    "spectral_coverage": "SiO v=1, 2, J=1-0 (43.122080, 42.820587 GHz)",
+    "sensitivity": "",
+    "beam": "~3.0 × 2.5 mas (e.g. 3.19 × 2.41 mas, Table 2)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN."
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KVN VLBI W band",
+    "spectral_coverage": "SiO v=1, J=2-1 (86.243442 GHz)",
+    "sensitivity": "",
+    "beam": "~1.4 × 1.3 mas (e.g. 1.54 × 1.21 mas, Table 2)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN."
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KVN VLBI D band",
+    "spectral_coverage": "SiO v=1, J=3-2 (129.363359 GHz)",
+    "sensitivity": "",
+    "beam": "~1.0 × 0.8 mas (e.g. 0.97 × 0.86 mas, Table 2)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN."
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KaVA (KVN and VERA Array) Q band",
+    "spectral_coverage": "Q band (43.1 and 42.8 GHz SiO masers)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 4.2",
+     "quote": "was conducted in the Q band with a bandwidth of 16MHz using 16 IFs with 128 channels per IF."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=1-0",
+     "v=2, J=1-0",
+     "v=1, J=2-1",
+     "v=1, J=3-2"
+    ],
+    "region": "ring-like maser shell within ~30 mas of the star (ring radii ~10-16 mas), which became elongated NE-SW from 2017 September to 2018 March",
+    "facility": "KVN VLBI (Q, W, D bands); KaVA Q band",
+    "observations": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 29,
+     "location": "Sect. 5",
+     "quote": "This study performed simultaneous VLBI monitoring observations of the 22.2GHz (616-523) H2O and 43.1, 42.8, 86.2, and 129.3GHz (v=1, J=1-0, v=2, J=1-0, v=1, J=2-1, J=3-2) SiO masers toward the red supergiant VX Sgr using KVN."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3)"
+    ],
+    "region": "asymmetric distribution up to ~350 mas outside the dust layer; near-stellar-velocity spots form a double-sided NE-SW structure ~100 mas from the star",
+    "facility": "KVN VLBI K band",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3",
+     "quote": "The SiO masers had ring-like structures within the ∼30 mas range, while the H2O masers had asymmetric structures up to ∼350mas."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4eIa∼M10eIa",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kiss et al. 2006; Samus et al. 2017",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "2.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00025,
+    "origin": "adopted",
+    "cited": "Pijpers 1990",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "12",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "adopted",
+    "cited": "Pijpers 1990",
+    "note": "described as the associated mass"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Chen et al. 2007",
+    "note": "parallax 0.64±0.04 mas (Xu et al. 2018)"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "from OH maser observations"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "2400-3300",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 2850,
+    "origin": "adopted",
+    "cited": "Lockwood & Wing 1982",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "7e13",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lockwood & Wing 1982",
+    "note": "photospheric diameter 8.82 mas (13.85 au) at 2.0 μm (Chiavassa et al. 2010)"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Ohnaka 2014",
+    "note": "from SiO fundamental lines (VISIR)"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "22-26",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 24,
+    "origin": "adopted",
+    "cited": "Kemper et al. 2003",
+    "note": "terminal wind velocity"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2024AJ....168...53Y\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new KVN VLBI monitoring of H2O and SiO masers in the circumstellar envelope of the red supergiant VX Sgr.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Simultaneous very-long-baseline interferometry monitoring observations of H2O and SiO masers toward VX Sagittarii were conducted from 2014 February to 2019 January.\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"The paper reports 30 epochs of KVN VLBI monitoring (plus one KaVA epoch) of the 22.2 GHz H2O maser and the 43.1, 42.8, 86.2 and 129.3 GHz SiO masers toward VX Sgr. There is one maser-only record for each of SiO and H2O, with no quantities. The OH maser is only cited from earlier work, so it has no record.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"KVN VLBI K band\",\"spectral_coverage\":\"H2O 616-523 (22.235080GHz)\",\"sensitivity\":\"\",\"beam\":\"~6 × 5 mas (e.g. 5.98 × 4.65 mas, Table 2)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN.\"}},{\"targets\":[\"VX Sgr\"],\"facility\":\"KVN VLBI Q band\",\"spectral_coverage\":\"SiO v=1, 2, J=1-0 (43.122080, 42.820587 GHz)\",\"sensitivity\":\"\",\"beam\":\"~3.0 × 2.5 mas (e.g. 3.19 × 2.41 mas, Table 2)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN.\"}},{\"targets\":[\"VX Sgr\"],\"facility\":\"KVN VLBI W band\",\"spectral_coverage\":\"SiO v=1, J=2-1 (86.243442 GHz)\",\"sensitivity\":\"\",\"beam\":\"~1.4 × 1.3 mas (e.g. 1.54 × 1.21 mas, Table 2)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN.\"}},{\"targets\":[\"VX Sgr\"],\"facility\":\"KVN VLBI D band\",\"spectral_coverage\":\"SiO v=1, J=3-2 (129.363359 GHz)\",\"sensitivity\":\"\",\"beam\":\"~1.0 × 0.8 mas (e.g. 0.97 × 0.86 mas, Table 2)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN.\"}},{\"targets\":[\"VX Sgr\"],\"facility\":\"KaVA (KVN and VERA Array) Q band\",\"spectral_coverage\":\"Q band (43.1 and 42.8 GHz SiO masers)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":13,\"location\":\"Sect. 4.2\",\"quote\":\"was conducted in the Q band with a bandwidth of 16MHz using 16 IFs with 128 channels per IF.\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1, J=1-0\",\"v=2, J=1-0\",\"v=1, J=2-1\",\"v=1, J=3-2\"],\"region\":\"ring-like maser shell within ~30 mas of the star (ring radii ~10-16 mas), which became elongated NE-SW from 2017 September to 2018 March\",\"facility\":\"KVN VLBI (Q, W, D bands); KaVA Q band\",\"observations\":[1,2,3,4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":29,\"location\":\"Sect. 5\",\"quote\":\"This study performed simultaneous VLBI monitoring observations of the 22.2GHz (616-523) H2O and 43.1, 42.8, 86.2, and 129.3GHz (v=1, J=1-0, v=2, J=1-0, v=1, J=2-1, J=3-2) SiO masers toward the red supergiant VX Sgr using KVN.\"}},{\"target\":\"VX Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(1,6)-5(2,3)\"],\"region\":\"asymmetric distribution up to ~350 mas outside the dust layer; near-stellar-velocity spots form a double-sided NE-SW structure ~100 mas from the star\",\"facility\":\"KVN VLBI K band\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3\",\"quote\":\"The SiO masers had ring-like structures within the ∼30 mas range, while the H2O masers had asymmetric structures up to ∼350mas.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4eIa∼M10eIa\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kiss et al. 2006; Samus et al. 2017\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"2.5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00025,\"origin\":\"adopted\",\"cited\":\"Pijpers 1990\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"current_mass\",\"value\":\"12\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":12,\"origin\":\"adopted\",\"cited\":\"Pijpers 1990\",\"note\":\"described as the associated mass\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Chen et al. 2007\",\"note\":\"parallax 0.64±0.04 mas (Xu et al. 2018)\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen 1986\",\"note\":\"from OH maser observations\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"2400-3300\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":2850,\"origin\":\"adopted\",\"cited\":\"Lockwood & Wing 1982\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"7e13\",\"unit\":\"cm\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Lockwood & Wing 1982\",\"note\":\"photospheric diameter 8.82 mas (13.85 au) at 2.0 μm (Chiavassa et al. 2010)\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"17\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17,\"origin\":\"adopted\",\"cited\":\"Ohnaka 2014\",\"note\":\"from SiO fundamental lines (VISIR)\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"22-26\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":24,\"origin\":\"adopted\",\"cited\":\"Kemper et al. 2003\",\"note\":\"terminal wind velocity\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2024AJ....168...53Y",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new KVN VLBI monitoring of H2O and SiO masers in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Simultaneous very-long-baseline interferometry monitoring observations of H2O and SiO masers toward VX Sagittarii were conducted from 2014 February to 2019 January."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper reports 30 epochs of KVN VLBI monitoring (plus one KaVA epoch) of the 22.2 GHz H2O maser and the 43.1, 42.8, 86.2 and 129.3 GHz SiO masers toward VX Sgr. There is one maser-only record for each of SiO and H2O, with no quantities. The OH maser is only cited from earlier work, so it has no record.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KVN VLBI K band",
+    "spectral_coverage": "H2O 616-523 (22.235080GHz)",
+    "sensitivity": "",
+    "beam": "~6 × 5 mas (e.g. 5.98 × 4.65 mas, Table 2)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KVN VLBI Q band",
+    "spectral_coverage": "SiO v=1, 2, J=1-0 (43.122080, 42.820587 GHz)",
+    "sensitivity": "",
+    "beam": "~3.0 × 2.5 mas (e.g. 3.19 × 2.41 mas, Table 2)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KVN VLBI W band",
+    "spectral_coverage": "SiO v=1, J=2-1 (86.243442 GHz)",
+    "sensitivity": "",
+    "beam": "~1.4 × 1.3 mas (e.g. 1.54 × 1.21 mas, Table 2)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KVN VLBI D band",
+    "spectral_coverage": "SiO v=1, J=3-2 (129.363359 GHz)",
+    "sensitivity": "",
+    "beam": "~1.0 × 0.8 mas (e.g. 0.97 × 0.86 mas, Table 2)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "Simultaneous VLBI monitoring observations of H2O 616-523 (22.235080GHz), SiO v=1, 2, J=1-0, SiO v=1, J=2-1, 3-2 (43.122080, 42.820587, 86.243442, and 129.363359GHz) maser lines toward VX Sgr were conducted using the KVN."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "KaVA (KVN and VERA Array) Q band",
+    "spectral_coverage": "Q band (43.1 and 42.8 GHz SiO masers)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 4.2",
+     "quote": "was conducted in the Q band with a bandwidth of 16MHz using 16 IFs with 128 channels per IF."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 13
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=1-0",
+     "v=2, J=1-0",
+     "v=1, J=2-1",
+     "v=1, J=3-2"
+    ],
+    "region": "ring-like maser shell within ~30 mas of the star (ring radii ~10-16 mas), which became elongated NE-SW from 2017 September to 2018 March",
+    "facility": "KVN VLBI (Q, W, D bands); KaVA Q band",
+    "observations": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 29,
+     "location": "Sect. 5",
+     "quote": "This study performed simultaneous VLBI monitoring observations of the 22.2GHz (616-523) H2O and 43.1, 42.8, 86.2, and 129.3GHz (v=1, J=1-0, v=2, J=1-0, v=1, J=2-1, J=3-2) SiO masers toward the red supergiant VX Sgr using KVN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 29
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3)"
+    ],
+    "region": "asymmetric distribution up to ~350 mas outside the dust layer; near-stellar-velocity spots form a double-sided NE-SW structure ~100 mas from the star",
+    "facility": "KVN VLBI K band",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3",
+     "quote": "The SiO masers had ring-like structures within the ∼30 mas range, while the H2O masers had asymmetric structures up to ∼350mas."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4eIa∼M10eIa",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kiss et al. 2006; Samus et al. 2017",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "2.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00025,
+    "origin": "adopted",
+    "cited": "Pijpers 1990",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "12",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "adopted",
+    "cited": "Pijpers 1990",
+    "note": "described as the associated mass",
+    "audit": {
+     "tokens": [
+      "12"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Chen et al. 2007",
+    "note": "parallax 0.64±0.04 mas (Xu et al. 2018)",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "from OH maser observations",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "2400-3300",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 2850,
+    "origin": "adopted",
+    "cited": "Lockwood & Wing 1982",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2400",
+      "3300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "7e13",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lockwood & Wing 1982",
+    "note": "photospheric diameter 8.82 mas (13.85 au) at 2.0 μm (Chiavassa et al. 2010)",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Ohnaka 2014",
+    "note": "from SiO fundamental lines (VISIR)",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "22-26",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 24,
+    "origin": "adopted",
+    "cited": "Kemper et al. 2003",
+    "note": "terminal wind velocity",
+    "audit": {
+     "tokens": [
+      "22",
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "10-30",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Nyman et al. (1992)",
+    "note": "typical outward flow, approximate",
+    "audit": {
+     "tokens": [
+      "10-30"
+     ],
+     "in_paper": false
+    }
+   }
+  ]
+ },
+ "year": 2024,
+ "audit_summary": {
+  "exact": 2
+ }
+}
