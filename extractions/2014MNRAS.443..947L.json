@@ -1,0 +1,1413 @@
+{
+ "bibcode": "2014MNRAS.443..947L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "a11bc6df04da0396c824a548af51fb1432f1db2cdc3f50617407683200f90d3b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 55007,
+    "sha256": "dcd351b4be9cbf686e5409c164680645efec5b285181ba632ee16fea658c9300"
+   }
+  },
+  "source_sha256": "dcd351b4be9cbf686e5409c164680645efec5b285181ba632ee16fea658c9300",
+  "started": "2026-10-05T14:36:31+00:00",
+  "finished": "2026-10-05T14:37:38+00:00",
+  "conversation_id": "6b7dce19-7bf3-4927-ab9d-ce9b6684b564",
+  "usage": {
+   "input_tokens": 32094,
+   "output_tokens": 5302,
+   "thinking_tokens": 1477,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 27305,
+   "total_tokens": 37396,
+   "cost_usd": 0.3254454
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T14:37:19+00:00",
+    "seconds": 47.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6b7dce19-7bf3-4927-ab9d-ce9b6684b564",
+    "usage": {
+     "input_tokens": 32094,
+     "output_tokens": 5302,
+     "thinking_tokens": 1477,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 27305,
+     "total_tokens": 37396,
+     "cost_usd": 0.3254454
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "a3282fccf42bba3fce7ba381011572eee09a58f269ccc310efdfb6ab3d14e031",
+   "notes": "Added alternative literature stellar parameters for MWC 314, MWC 137 and MWC 84 (spectral types, temperatures, distances, luminosities, binarity); no molecular records or quantities were missing.",
+   "added": [
+    "parameter MWC 314 spectral_type=B0 supergiant",
+    "parameter MWC 314 teff=25000",
+    "parameter MWC 314 teff=32000",
+    "parameter MWC 314 teff=16200",
+    "parameter MWC 314 distance=3.0±0.2",
+    "parameter MWC 314 luminosity=6.1 ± 0.3",
+    "parameter MWC 314 binarity=possible binary, P = 30.7 d from RV variations",
+    "parameter MWC 137 luminosity=4.4",
+    "parameter MWC 137 distance=1.3",
+    "parameter MWC 137 binarity=possible astrometric binary, possibly white dwarf or subdwarf companion",
+    "parameter MWC 84 distance=1.1 - 1.9",
+    "parameter MWC 84 distance=5",
+    "parameter MWC 84 binarity=atypical high-mass X-ray binary (compact companion debated)"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-05T14:37:38+00:00",
+     "seconds": 18.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "e1c5eaff-3aa9-4789-a154-98c75e21a2e7",
+     "usage": {
+      "input_tokens": 58985,
+      "output_tokens": 2223,
+      "thinking_tokens": 447,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 55676,
+      "total_tokens": 61208,
+      "cost_usd": 0.4905374
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2014MNRAS.443..947L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new K-band spectra showing circumstellar 12CO and 13CO band-head emission in the B[e]SG candidate MWC 137, and no CO in MWC 314, MWC 84 or MWC 300.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4.2",
+    "quote": "a closer look at our spectrum shows prominent CO bandheads in emission, both of 12CO and 13CO."
+   }
+  },
+  "targets": [
+   "MWC 137",
+   "MWC 314",
+   "MWC 84",
+   "MWC 300"
+  ],
+  "paper_notes": "The paper presents LBT-Luci I K-band spectra of Galactic B[e] stars, plus Gemini/GNIRS spectra of MWC 84. Records cover circumstellar CO: 12CO and 13CO emission in MWC 137, and no CO detected in MWC 314, MWC 84 or MWC 300. The CO absorption in MWC 623 and AS 381 comes from the photospheres of their cool companions, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "MWC 137",
+     "MWC 314",
+     "MWC 84",
+     "MWC 300"
+    ],
+    "facility": "LBT Luci I K-band long-slit (R~6100)",
+    "spectral_coverage": "1.93-2.48 µm",
+    "sensitivity": "S/N≈700",
+    "beam": "0.5\" slit, seeing-limited",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "and the K-band filter (1.93-2.48 µm) with the 210 zJHK grating tilted to center on λ = 2.24 µm to have best wavelength coverage for the CO bands redwards of 2.29µm"
+    }
+   },
+   {
+    "targets": [
+     "MWC 84"
+    ],
+    "facility": "Gemini North GNIRS K-band (R=18,000)",
+    "spectral_coverage": "2.28-2.34 µm",
+    "sensitivity": "",
+    "beam": "0.10\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We obtained spectra in the K-band (2.28-2.34 µm) centered on λ = 2.31 µm to cover the first two CO bandheads."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "MWC 137",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "CO (2-0)",
+     "CO (3-1)",
+     "CO (4-2)",
+     "CO (5-3)"
+    ],
+    "region": "circumstellar disk/rings (CO emitting region)",
+    "facility": "LBT Luci I",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "a closer look at our spectrum shows prominent CO bandheads in emission, both of 12CO and 13CO."
+    }
+   },
+   {
+    "target": "MWC 137",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar material (CO emitting region)",
+    "facility": "LBT Luci I",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "MWC137 displays 13CO in emission which shows that the star is evolved, i.e. possibly a B[e]SG."
+    }
+   },
+   {
+    "target": "MWC 314",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "LBT Luci I",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Also, no molecular CO bands, neither in emission nor in absorption, are present in the spectrum."
+    }
+   },
+   {
+    "target": "MWC 84",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "CO (2-0)",
+     "CO (3-1)"
+    ],
+    "region": "circumstellar disk (previously detected CO emission has disappeared)",
+    "facility": "LBT Luci I; Gemini GNIRS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.3",
+     "quote": "Our spectra (see Fig. 4) do not show any indication of Pfund lines or CO emission or absorption, neither in 2010 (LBT-Luci I) nor in 2011 or 2013 (both Gemini-GNIRS)."
+    }
+   },
+   {
+    "target": "MWC 300",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar/circumbinary material",
+    "facility": "LBT Luci I",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.3",
+     "quote": "Our spectrum shows a clear infrared excess that we attribute to the circumstellar/circumbinary dust, but we do not detect CO emission."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "MWC 314",
+    "param": "spectral_type",
+    "value": "B2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Lobel et al. 2013 temperature via Searle et al. 2008 relation"
+   },
+   {
+    "target": "MWC 314",
+    "param": "teff",
+    "value": "18000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 18000,
+    "origin": "adopted",
+    "cited": "Lobel et al. (2013)",
+    "note": ""
+   },
+   {
+    "target": "MWC 314",
+    "param": "luminosity",
+    "value": "5.84",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.84,
+    "origin": "adopted",
+    "cited": "Lobel et al. (2013)",
+    "note": ""
+   },
+   {
+    "target": "MWC 314",
+    "param": "distance",
+    "value": "1.5±0.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Carmona et al. (2010)",
+    "note": ""
+   },
+   {
+    "target": "MWC 314",
+    "param": "initial_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Ekström et al. 2012 tracks"
+   },
+   {
+    "target": "MWC 314",
+    "param": "age",
+    "value": "6",
+    "unit": "Myr",
+    "limit": "approx",
+    "numeric": 6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "MWC 314",
+    "param": "binarity",
+    "value": "possible binary, P = 60.7 d, e = 0.26",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lobel et al. (2013)",
+    "note": "still debated"
+   },
+   {
+    "target": "MWC 137",
+    "param": "spectral_type",
+    "value": "B0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Esteban & Fernandez (1998)",
+    "note": ""
+   },
+   {
+    "target": "MWC 137",
+    "param": "teff",
+    "value": "30000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 30000,
+    "origin": "adopted",
+    "cited": "Esteban & Fernandez (1998)",
+    "note": ""
+   },
+   {
+    "target": "MWC 137",
+    "param": "luminosity",
+    "value": "5.37",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.37,
+    "origin": "adopted",
+    "cited": "Esteban & Fernandez (1998)",
+    "note": ""
+   },
+   {
+    "target": "MWC 137",
+    "param": "distance",
+    "value": "6",
+    "unit": "kpc",
+    "limit": "lower",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Esteban & Fernandez (1998)",
+    "note": ""
+   },
+   {
+    "target": "MWC 137",
+    "param": "initial_mass",
+    "value": "30, 25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 27.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from evolution tracks"
+   },
+   {
+    "target": "MWC 137",
+    "param": "age",
+    "value": "8.0-8.4",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 8.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "MWC 300",
+    "param": "spectral_type",
+    "value": "B1 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Appenzeller (1977)",
+    "note": ""
+   },
+   {
+    "target": "MWC 300",
+    "param": "teff",
+    "value": "20000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2004)",
+    "note": ""
+   },
+   {
+    "target": "MWC 300",
+    "param": "luminosity",
+    "value": "5.1±0.1",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2004)",
+    "note": ""
+   },
+   {
+    "target": "MWC 300",
+    "param": "distance",
+    "value": "1.8±0.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2004)",
+    "note": ""
+   },
+   {
+    "target": "MWC 300",
+    "param": "initial_mass",
+    "value": "20, 20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "MWC 300",
+    "param": "age",
+    "value": "9.5-10.3",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 9.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "MWC 300",
+    "param": "binarity",
+    "value": "binary, companion at projected separation ~7.9 AU",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wang et al. (2012)",
+    "note": ""
+   },
+   {
+    "target": "MWC 84",
+    "param": "spectral_type",
+    "value": "B0-2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hynes et al. (2002)",
+    "note": ""
+   },
+   {
+    "target": "MWC 84",
+    "param": "teff",
+    "value": "20000±2000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2002b)",
+    "note": ""
+   },
+   {
+    "target": "MWC 84",
+    "param": "luminosity",
+    "value": "4.0",
+    "unit": "log L/L_sun",
+    "limit": "upper",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2002b)",
+    "note": ""
+   },
+   {
+    "target": "MWC 84",
+    "param": "distance",
+    "value": "2.2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.2,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2002b)",
+    "note": ""
+   },
+   {
+    "target": "MWC 84",
+    "param": "initial_mass",
+    "value": "9",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "MWC 84",
+    "param": "age",
+    "value": "29.6-31.3",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 30.45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2014MNRAS.443..947L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new K-band spectra showing circumstellar 12CO and 13CO band-head emission in the B[e]SG candidate MWC 137, and no CO in MWC 314, MWC 84 or MWC 300.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"a closer look at our spectrum shows prominent CO bandheads in emission, both of 12CO and 13CO.\"}},\"targets\":[\"MWC 137\",\"MWC 314\",\"MWC 84\",\"MWC 300\"],\"paper_notes\":\"The paper presents LBT-Luci I K-band spectra of Galactic B[e] stars, plus Gemini/GNIRS spectra of MWC 84. Records cover circumstellar CO: 12CO and 13CO emission in MWC 137, and no CO detected in MWC 314, MWC 84 or MWC 300. The CO absorption in MWC 623 and AS 381 comes from the photospheres of their cool companions, so it was not extracted.\",\"observations\":[{\"targets\":[\"MWC 137\",\"MWC 314\",\"MWC 84\",\"MWC 300\"],\"facility\":\"LBT Luci I K-band long-slit (R~6100)\",\"spectral_coverage\":\"1.93-2.48 µm\",\"sensitivity\":\"S/N≈700\",\"beam\":\"0.5\\\" slit, seeing-limited\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"and the K-band filter (1.93-2.48 µm) with the 210 zJHK grating tilted to center on λ = 2.24 µm to have best wavelength coverage for the CO bands redwards of 2.29µm\"}},{\"targets\":[\"MWC 84\"],\"facility\":\"Gemini North GNIRS K-band (R=18,000)\",\"spectral_coverage\":\"2.28-2.34 µm\",\"sensitivity\":\"\",\"beam\":\"0.10\\\" slit\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We obtained spectra in the K-band (2.28-2.34 µm) centered on λ = 2.31 µm to cover the first two CO bandheads.\"}}],\"records\":[{\"target\":\"MWC 137\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"CO (2-0)\",\"CO (3-1)\",\"CO (4-2)\",\"CO (5-3)\"],\"region\":\"circumstellar disk/rings (CO emitting region)\",\"facility\":\"LBT Luci I\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"a closer look at our spectrum shows prominent CO bandheads in emission, both of 12CO and 13CO.\"}},{\"target\":\"MWC 137\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar material (CO emitting region)\",\"facility\":\"LBT Luci I\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"MWC137 displays 13CO in emission which shows that the star is evolved, i.e. possibly a B[e]SG.\"}},{\"target\":\"MWC 314\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"LBT Luci I\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Also, no molecular CO bands, neither in emission nor in absorption, are present in the spectrum.\"}},{\"target\":\"MWC 84\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"CO (2-0)\",\"CO (3-1)\"],\"region\":\"circumstellar disk (previously detected CO emission has disappeared)\",\"facility\":\"LBT Luci I; Gemini GNIRS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4.3\",\"quote\":\"Our spectra (see Fig. 4) do not show any indication of Pfund lines or CO emission or absorption, neither in 2010 (LBT-Luci I) nor in 2011 or 2013 (both Gemini-GNIRS).\"}},{\"target\":\"MWC 300\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar/circumbinary material\",\"facility\":\"LBT Luci I\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.3\",\"quote\":\"Our spectrum shows a clear infrared excess that we attribute to the circumstellar/circumbinary dust, but we do not detect CO emission.\"}}],\"stellar_parameters\":[{\"target\":\"MWC 314\",\"param\":\"spectral_type\",\"value\":\"B2\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from Lobel et al. 2013 temperature via Searle et al. 2008 relation\"},{\"target\":\"MWC 314\",\"param\":\"teff\",\"value\":\"18000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":18000,\"origin\":\"adopted\",\"cited\":\"Lobel et al. (2013)\",\"note\":\"\"},{\"target\":\"MWC 314\",\"param\":\"luminosity\",\"value\":\"5.84\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.84,\"origin\":\"adopted\",\"cited\":\"Lobel et al. (2013)\",\"note\":\"\"},{\"target\":\"MWC 314\",\"param\":\"distance\",\"value\":\"1.5±0.4\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Carmona et al. (2010)\",\"note\":\"\"},{\"target\":\"MWC 314\",\"param\":\"initial_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":40,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from Ekström et al. 2012 tracks\"},{\"target\":\"MWC 314\",\"param\":\"age\",\"value\":\"6\",\"unit\":\"Myr\",\"limit\":\"approx\",\"numeric\":6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"MWC 314\",\"param\":\"binarity\",\"value\":\"possible binary, P = 60.7 d, e = 0.26\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Lobel et al. (2013)\",\"note\":\"still debated\"},{\"target\":\"MWC 137\",\"param\":\"spectral_type\",\"value\":\"B0\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Esteban & Fernandez (1998)\",\"note\":\"\"},{\"target\":\"MWC 137\",\"param\":\"teff\",\"value\":\"30000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":30000,\"origin\":\"adopted\",\"cited\":\"Esteban & Fernandez (1998)\",\"note\":\"\"},{\"target\":\"MWC 137\",\"param\":\"luminosity\",\"value\":\"5.37\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.37,\"origin\":\"adopted\",\"cited\":\"Esteban & Fernandez (1998)\",\"note\":\"\"},{\"target\":\"MWC 137\",\"param\":\"distance\",\"value\":\"6\",\"unit\":\"kpc\",\"limit\":\"lower\",\"numeric\":6,\"origin\":\"adopted\",\"cited\":\"Esteban & Fernandez (1998)\",\"note\":\"\"},{\"target\":\"MWC 137\",\"param\":\"initial_mass\",\"value\":\"30, 25\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":27.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from evolution tracks\"},{\"target\":\"MWC 137\",\"param\":\"age\",\"value\":\"8.0-8.4\",\"unit\":\"Myr\",\"limit\":\"range\",\"numeric\":8.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"MWC 300\",\"param\":\"spectral_type\",\"value\":\"B1 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Appenzeller (1977)\",\"note\":\"\"},{\"target\":\"MWC 300\",\"param\":\"teff\",\"value\":\"20000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":20000,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2004)\",\"note\":\"\"},{\"target\":\"MWC 300\",\"param\":\"luminosity\",\"value\":\"5.1±0.1\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.1,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2004)\",\"note\":\"\"},{\"target\":\"MWC 300\",\"param\":\"distance\",\"value\":\"1.8±0.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.8,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2004)\",\"note\":\"\"},{\"target\":\"MWC 300\",\"param\":\"initial_mass\",\"value\":\"20, 20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"MWC 300\",\"param\":\"age\",\"value\":\"9.5-10.3\",\"unit\":\"Myr\",\"limit\":\"range\",\"numeric\":9.9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"MWC 300\",\"param\":\"binarity\",\"value\":\"binary, companion at projected separation ~7.9 AU\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Wang et al. (2012)\",\"note\":\"\"},{\"target\":\"MWC 84\",\"param\":\"spectral_type\",\"value\":\"B0-2\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hynes et al. (2002)\",\"note\":\"\"},{\"target\":\"MWC 84\",\"param\":\"teff\",\"value\":\"20000±2000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":20000,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2002b)\",\"note\":\"\"},{\"target\":\"MWC 84\",\"param\":\"luminosity\",\"value\":\"4.0\",\"unit\":\"log L/L_sun\",\"limit\":\"upper\",\"numeric\":4,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2002b)\",\"note\":\"\"},{\"target\":\"MWC 84\",\"param\":\"distance\",\"value\":\"2.2\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":2.2,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2002b)\",\"note\":\"\"},{\"target\":\"MWC 84\",\"param\":\"initial_mass\",\"value\":\"9\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"MWC 84\",\"param\":\"age\",\"value\":\"29.6-31.3\",\"unit\":\"Myr\",\"limit\":\"range\",\"numeric\":30.45,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014MNRAS.443..947L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new K-band spectra showing circumstellar 12CO and 13CO band-head emission in the B[e]SG candidate MWC 137, and no CO in MWC 314, MWC 84 or MWC 300.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4.2",
+    "quote": "a closer look at our spectrum shows prominent CO bandheads in emission, both of 12CO and 13CO."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "MWC 137",
+   "MWC 314",
+   "MWC 84",
+   "MWC 300"
+  ],
+  "paper_notes": "The paper presents LBT-Luci I K-band spectra of Galactic B[e] stars, plus Gemini/GNIRS spectra of MWC 84. Records cover circumstellar CO: 12CO and 13CO emission in MWC 137, and no CO detected in MWC 314, MWC 84 or MWC 300. The CO absorption in MWC 623 and AS 381 comes from the photospheres of their cool companions, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "MWC 137",
+     "MWC 314",
+     "MWC 84",
+     "MWC 300"
+    ],
+    "facility": "LBT Luci I K-band long-slit (R~6100)",
+    "spectral_coverage": "1.93-2.48 µm",
+    "sensitivity": "S/N≈700",
+    "beam": "0.5\" slit, seeing-limited",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "and the K-band filter (1.93-2.48 µm) with the 210 zJHK grating tilted to center on λ = 2.24 µm to have best wavelength coverage for the CO bands redwards of 2.29µm"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "MWC 84"
+    ],
+    "facility": "Gemini North GNIRS K-band (R=18,000)",
+    "spectral_coverage": "2.28-2.34 µm",
+    "sensitivity": "",
+    "beam": "0.10\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We obtained spectra in the K-band (2.28-2.34 µm) centered on λ = 2.31 µm to cover the first two CO bandheads."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "MWC 137",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "CO (2-0)",
+     "CO (3-1)",
+     "CO (4-2)",
+     "CO (5-3)"
+    ],
+    "region": "circumstellar disk/rings (CO emitting region)",
+    "facility": "LBT Luci I",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "a closer look at our spectrum shows prominent CO bandheads in emission, both of 12CO and 13CO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "MWC 137",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar material (CO emitting region)",
+    "facility": "LBT Luci I",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "MWC137 displays 13CO in emission which shows that the star is evolved, i.e. possibly a B[e]SG."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "MWC 314",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "LBT Luci I",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Also, no molecular CO bands, neither in emission nor in absorption, are present in the spectrum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "MWC 84",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "CO (2-0)",
+     "CO (3-1)"
+    ],
+    "region": "circumstellar disk (previously detected CO emission has disappeared)",
+    "facility": "LBT Luci I; Gemini GNIRS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.3",
+     "quote": "Our spectra (see Fig. 4) do not show any indication of Pfund lines or CO emission or absorption, neither in 2010 (LBT-Luci I) nor in 2011 or 2013 (both Gemini-GNIRS)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "MWC 300",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar/circumbinary material",
+    "facility": "LBT Luci I",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.3",
+     "quote": "Our spectrum shows a clear infrared excess that we attribute to the circumstellar/circumbinary dust, but we do not detect CO emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "MWC 314",
+    "param": "spectral_type",
+    "value": "B2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Lobel et al. 2013 temperature via Searle et al. 2008 relation",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "teff",
+    "value": "18000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 18000,
+    "origin": "adopted",
+    "cited": "Lobel et al. (2013)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "18000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "luminosity",
+    "value": "5.84",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.84,
+    "origin": "adopted",
+    "cited": "Lobel et al. (2013)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.84"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "distance",
+    "value": "1.5±0.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Carmona et al. (2010)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.5",
+      "0.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "initial_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Ekström et al. 2012 tracks",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "age",
+    "value": "6",
+    "unit": "Myr",
+    "limit": "approx",
+    "numeric": 6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "binarity",
+    "value": "possible binary, P = 60.7 d, e = 0.26",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lobel et al. (2013)",
+    "note": "still debated",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 137",
+    "param": "spectral_type",
+    "value": "B0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Esteban & Fernandez (1998)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 137",
+    "param": "teff",
+    "value": "30000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 30000,
+    "origin": "adopted",
+    "cited": "Esteban & Fernandez (1998)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "30000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 137",
+    "param": "luminosity",
+    "value": "5.37",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.37,
+    "origin": "adopted",
+    "cited": "Esteban & Fernandez (1998)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 137",
+    "param": "distance",
+    "value": "6",
+    "unit": "kpc",
+    "limit": "lower",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Esteban & Fernandez (1998)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 137",
+    "param": "initial_mass",
+    "value": "30, 25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 27.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from evolution tracks",
+    "audit": {
+     "tokens": [
+      "30",
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 137",
+    "param": "age",
+    "value": "8.0-8.4",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 8.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8.0",
+      "8.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 300",
+    "param": "spectral_type",
+    "value": "B1 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Appenzeller (1977)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 300",
+    "param": "teff",
+    "value": "20000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2004)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 300",
+    "param": "luminosity",
+    "value": "5.1±0.1",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2004)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.1",
+      "0.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 300",
+    "param": "distance",
+    "value": "1.8±0.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2004)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.8",
+      "0.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 300",
+    "param": "initial_mass",
+    "value": "20, 20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20",
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 300",
+    "param": "age",
+    "value": "9.5-10.3",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 9.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "9.5",
+      "10.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 300",
+    "param": "binarity",
+    "value": "binary, companion at projected separation ~7.9 AU",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wang et al. (2012)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 84",
+    "param": "spectral_type",
+    "value": "B0-2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hynes et al. (2002)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 84",
+    "param": "teff",
+    "value": "20000±2000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2002b)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20000",
+      "2000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 84",
+    "param": "luminosity",
+    "value": "4.0",
+    "unit": "log L/L_sun",
+    "limit": "upper",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2002b)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 84",
+    "param": "distance",
+    "value": "2.2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.2,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2002b)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 84",
+    "param": "initial_mass",
+    "value": "9",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 84",
+    "param": "age",
+    "value": "29.6-31.3",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 30.45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "29.6",
+      "31.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "spectral_type",
+    "value": "B0 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (1998)",
+    "note": "earlier classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "teff",
+    "value": "25000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 25000,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (1998)",
+    "note": "epoch 1986/91",
+    "audit": {
+     "tokens": [
+      "25000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "teff",
+    "value": "32000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 32000,
+    "origin": "adopted",
+    "cited": "Cidale et al. (2001)",
+    "note": "epoch 1997/98; text gives 26,700K to 32,000K",
+    "audit": {
+     "tokens": [
+      "32000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "teff",
+    "value": "16200",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 16200,
+    "origin": "adopted",
+    "cited": "Carmona et al. (2010)",
+    "note": "epoch 2007",
+    "audit": {
+     "tokens": [
+      "16200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "distance",
+    "value": "3.0±0.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (1998)",
+    "note": "from RV measurements",
+    "audit": {
+     "tokens": [
+      "3.0",
+      "0.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "luminosity",
+    "value": "6.1 ± 0.3",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.1,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (1998)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.1",
+      "0.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 314",
+    "param": "binarity",
+    "value": "possible binary, P = 30.7 d from RV variations",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Muratorio et al. (2008)",
+    "note": "not confirmed by Rossi et al. (2011); K and M-type companions excluded by this paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 137",
+    "param": "luminosity",
+    "value": "4.4",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 4.4,
+    "origin": "adopted",
+    "cited": "Hillenbrand et al. 1992",
+    "note": "assuming d = 1.3 kpc",
+    "audit": {
+     "tokens": [
+      "4.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 137",
+    "param": "distance",
+    "value": "1.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.3,
+    "origin": "adopted",
+    "cited": "Hillenbrand et al. 1992",
+    "note": "earlier distance estimate",
+    "audit": {
+     "tokens": [
+      "1.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 137",
+    "param": "binarity",
+    "value": "possible astrometric binary, possibly white dwarf or subdwarf companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Makarov & Kaplan 2005",
+    "note": "not confirmed by spectro-astrometry",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 84",
+    "param": "distance",
+    "value": "1.1 - 1.9",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Barsukova et al. 2006",
+    "note": "alternative estimate",
+    "audit": {
+     "tokens": [
+      "1.1",
+      "1.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 84",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Robinson et al. 2002",
+    "note": "alternative estimate",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MWC 84",
+    "param": "binarity",
+    "value": "atypical high-mass X-ray binary (compact companion debated)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hynes et al. (2002)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2014,
+ "audit_summary": {
+  "exact": 5
+ }
+}

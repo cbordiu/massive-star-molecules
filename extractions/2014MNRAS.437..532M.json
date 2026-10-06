@@ -1,0 +1,3056 @@
+{
+ "bibcode": "2014MNRAS.437..532M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b00544cd6f3f7d29bb8f91c91e25ee74141c9cda212283ae267ba2d1d8c16a37",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 176820,
+    "sha256": "df65749d58ff77ea9492238c3a004f9d07ef9b89c5f48b4a24801b56b627b9a1"
+   }
+  },
+  "source_sha256": "df65749d58ff77ea9492238c3a004f9d07ef9b89c5f48b4a24801b56b627b9a1",
+  "started": "2026-10-05T14:44:17+00:00",
+  "finished": "2026-10-05T14:47:05+00:00",
+  "conversation_id": "f6fd765c-2aa5-4ddd-aed7-e17931d5538a",
+  "usage": {
+   "input_tokens": 72296,
+   "output_tokens": 15563,
+   "thinking_tokens": 5943,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 67507,
+   "total_tokens": 87859,
+   "cost_usd": 0.8522814
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T14:46:11+00:00",
+    "seconds": 114.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f6fd765c-2aa5-4ddd-aed7-e17931d5538a",
+    "usage": {
+     "input_tokens": 72296,
+     "output_tokens": 15563,
+     "thinking_tokens": 5943,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 67507,
+     "total_tokens": 87859,
+     "cost_usd": 0.8522814
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "5cfffdd99a8450e1b55e74fdb8cc53717c421b0ac4aaaef9b8c8dde17edcd289",
+   "notes": "Added the LTE 12C/13C ratio (6.2±2.0) to 12CO, tentative transitions from Tables A2/A3 for 12CO, SiO, 29SiO, 30SiO, HCN, NH3, CS, SO, SO2, H2S, H2 18O, H2 17O and CN, and three stellar parameters: the 9.5e-5 text mass-loss rate, the dust outer radius of at least 830 R*, and the Decin et al. 2006 earlier mass-loss phase.",
+   "added": [
+    "quantity VY CMa 12CO isotopic_ratio=6.2",
+    "transition VY CMa 12CO v=1 13-12",
+    "transition VY CMa 12CO v=2 12-11",
+    "transition VY CMa SiO v=1 14-13",
+    "transition VY CMa SiO v=1 17-16",
+    "transition VY CMa SiO v=1 18-17",
+    "transition VY CMa SiO v=1 22-21",
+    "transition VY CMa SiO v=1 24-23",
+    "transition VY CMa SiO v=1 26-25",
+    "transition VY CMa SiO v=1 28-27",
+    "transition VY CMa SiO v=1 30-29",
+    "transition VY CMa SiO v=1 31-30",
+    "transition VY CMa SiO v=1 33-32",
+    "transition VY CMa SiO v=1 34-33",
+    "transition VY CMa SiO v=2 30-29",
+    "transition VY CMa SiO v=2 34-33",
+    "transition VY CMa 29SiO 17-16",
+    "transition VY CMa 29SiO 19-18",
+    "transition VY CMa 29SiO 20-19",
+    "transition VY CMa 29SiO 23-22",
+    "transition VY CMa 29SiO 24-23",
+    "transition VY CMa 29SiO 30-29",
+    "transition VY CMa 29SiO 31-30",
+    "transition VY CMa 29SiO 34-33",
+    "transition VY CMa 30SiO 18-17",
+    "transition VY CMa 30SiO 20-19",
+    "transition VY CMa 30SiO 21-20",
+    "transition VY CMa 30SiO 23-22",
+    "transition VY CMa 30SiO 25-24",
+    "transition VY CMa 30SiO 31-30",
+    "transition VY CMa HCN ν2=1 1f 10-9",
+    "transition VY CMa NH3 182-184 ?",
+    "transition VY CMa CS v=2 10-9",
+    "transition VY CMa CS 10-9",
+    "transition VY CMa CS 19-18",
+    "transition VY CMa CS 20-19",
+    "transition VY CMa CS 25-24",
+    "transition VY CMa CS 27-26",
+    "transition VY CMa CS 29-28",
+    "transition VY CMa CS 31-30",
+    "transition VY CMa CS 32-31",
+    "transition VY CMa CS v=1 13-12",
+    "transition VY CMa CS v=1 26-25",
+    "transition VY CMa CS v=1 27-26",
+    "transition VY CMa CS v=1 32-31",
+    "transition VY CMa SO 2727-2627",
+    "transition VY CMa SO 3130-3029",
+    "transition VY CMa SO 3131-3030",
+    "transition VY CMa SO 2626-2526",
+    "transition VY CMa SO 3029-2928",
+    "transition VY CMa SO 3030-2929",
+    "transition VY CMa SO 2929-2829",
+    "transition VY CMa SO 3332-3231",
+    "transition VY CMa SO 3334-3233",
+    "transition VY CMa SO 3333-3232",
+    "transition VY CMa SO2 1711 7-1610",
+    "transition VY CMa SO2 2011 9-1910 10",
+    "transition VY CMa SO2 2910 20 -289 19",
+    "transition VY CMa SO2 282 26 -292 19",
+    "transition VY CMa H2S o-H2S 550-541",
+    "transition VY CMa H2S o-H2S 432-423",
+    "transition VY CMa H2S o-H2S 312-221",
+    "transition VY CMa H2S o-H2S 414-303",
+    "transition VY CMa H2S o-H2S 734-725",
+    "transition VY CMa H2S o-H2S 514-505",
+    "transition VY CMa H2S p-H2S 624-615",
+    "transition VY CMa H2S p-H2S 322-211",
+    "transition VY CMa H2S p-H2S 413-322",
+    "transition VY CMa H2 18O ν2=1 321-312",
+    "transition VY CMa H2 17O ν2=1 321-312",
+    "transition VY CMa CN 4-0??",
+    "parameter VY CMa mass_loss_rate=9.5e-5",
+    "parameter VY CMa shell_size=830",
+    "parameter VY CMa mass_loss_rate=3.2e-4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-05T14:47:05+00:00",
+     "seconds": 53.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "370cbae3-895a-4220-be6c-ec5e7980af83",
+     "usage": {
+      "input_tokens": 146981,
+      "output_tokens": 6465,
+      "thinking_tokens": 3128,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 143672,
+      "total_tokens": 153446,
+      "cost_usd": 1.2793454
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2014MNRAS.437..532M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel SPIRE FTS and PACS spectra of molecular emission lines from the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Over 260 emission lines were detected in the 190-650-µm SPIRE FTS spectra, with one-third of the observed lines being attributable to H2O. Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports Herschel SPIRE FTS spectra (190–650 µm) and PACS spectra (55–210 µm) of VY CMa. It gives line identifications, LTE fits for CO, 13CO, SiO and HCN, and smmol non-LTE models for CO, 13CO, SiO and H2O. Firm identifications are recorded as detected; identifications marked with '?' in the line tables are recorded as tentative.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel SPIRE FTS SLW",
+    "spectral_coverage": "303-650 µm (461-989 GHz)",
+    "sensitivity": "",
+    "beam": "∼37 arcsec",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The SPIRE FTS beam has a FWHM of ∼37 arcsec in the 303-650-µm (15-33 cm -1 ; 461989GHz) SLW region and ∼18 arcsec in the 190-313-µm (3152 cm -1 ; 957-1577GHz) SSW region (Swinyard et al. 2010)"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel SPIRE FTS SSW",
+    "spectral_coverage": "190-313 µm (957-1577 GHz)",
+    "sensitivity": "",
+    "beam": "∼18 arcsec",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The SPIRE FTS beam has a FWHM of ∼37 arcsec in the 303-650-µm (15-33 cm -1 ; 461989GHz) SLW region and ∼18 arcsec in the 190-313-µm (3152 cm -1 ; 957-1577GHz) SSW region (Swinyard et al. 2010)"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel PACS spectrometer (SED mode)",
+    "spectral_coverage": "55-210 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the PACS spectrometer covers the 55-210 µm spectral range"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3",
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16",
+     "J=18-17",
+     "J=19-18",
+     "J=21-20",
+     "J=22-21",
+     "v=1 6-5",
+     "v=1 10-9"
+    ],
+    "region": "circumstellar envelope/outflow",
+    "facility": "Herschel SPIRE FTS and PACS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350",
+      "error": "±90",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE spectral line energy distribution fit",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.1",
+       "quote": "The measured SPIRE, PACS and ISO/LWS 12 CO line fluxes approximately follow an LTE distribution that can be fitted with an excitation temperature of 350±90 K, see Fig. 3."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "2.9e-4",
+      "error": "±0.7e-4",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| CO         | 350±90    | (1.2 ± 0.4) × 10 52 | (2.9 ± 0.7) × 10 -4 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5.6",
+      "error": "±1.8",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "smmol non-LTE model of 12CO and 13CO",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.2",
+       "quote": "Finally, our best-fitting non-LTE model for 12 CO and 13 CO (Table 2) implies a 12 C/ 13 C ratio of 5.6±1.8 for VY CMa."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.85e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate between 9 R* and 350 R*)",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "with a mass-loss rate of 1.85×10 -4 M⊙ yr -1 between 9 R∗ and 350 R∗"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The measured SPIRE, PACS and ISO/LWS 12 CO line fluxes approximately follow an LTE distribution that can be fitted with an excitation temperature of 350±90 K, see Fig. 3."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "v=1 14-13"
+    ],
+    "region": "circumstellar envelope/outflow",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350",
+      "error": "±90",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE spectral line energy distribution fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| 13 CO      | 350±90    | (1.8 ± 0.9) × 10 51 | (4.8 ± 2.5) × 10 -5 |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4.8e-5",
+      "error": "±2.5e-5",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| 13 CO      | 350±90    | (1.8 ± 0.9) × 10 51 | (4.8 ± 2.5) × 10 -5 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.5e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Our LTE fits to the 12 CO and 13 CO spectral line energy distributions (Fig. 3 and Fig. 4) yielded an excitation temperature of 350±90 K and a 12 C/ 13 C ratio of 6.2±2.0."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "642-551",
+     "533-440",
+     "211-202",
+     "928-835",
+     "422-331",
+     "524-431",
+     "202-111",
+     "111-000",
+     "744-651",
+     "853-762",
+     "422-413",
+     "220-211",
+     "946-1019",
+     "726-633",
+     "633-542",
+     "423-330",
+     "110-101",
+     "532-441",
+     "312-303",
+     "312-221",
+     "634-541",
+     "321-312",
+     "854-761",
+     "743-652",
+     "827-734",
+     "845-918",
+     "625-532",
+     "523-514",
+     "643-716",
+     "ν2=1 110-101",
+     "ν2=1 211-202",
+     "ν2=1 202-111",
+     "ν2=1 321-312",
+     "ν2=1 312-303",
+     "ν2=1 220-211"
+    ],
+    "region": "stellar atmosphere out to ~6.9e16 cm (water condensation radius)",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho/para H2O",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Our H2O emission line fits are consistent with an ortho:para ratio of 3 in the outflow."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3",
+     "quote": "nearly one-third are attributed to H2O, with the strongest lines in the spectrum being pure rotational (ν1, ν2, ν3=0) transitions of water."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2 18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "110-101",
+     "211-202",
+     "321-312",
+     "422-413",
+     "312-221",
+     "523-514",
+     "743-652"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2 17O",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "422-413"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Table A3",
+     "quote": "1197.61         | 250.33        | p-H 17 O    | 422-413"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16",
+     "J=18-17",
+     "J=19-18",
+     "J=20-19",
+     "J=21-20",
+     "J=22-21",
+     "J=23-22",
+     "J=24-23",
+     "J=25-24",
+     "J=26-25",
+     "J=27-26",
+     "J=29-28",
+     "J=31-30",
+     "J=32-31",
+     "J=33-32",
+     "J=34-33",
+     "J=36-35",
+     "v=1 11-10",
+     "v=1 12-11",
+     "v=1 13-12",
+     "v=1 29-28",
+     "v=1 32-31"
+    ],
+    "region": "hot component (~1000 K) in stellar atmosphere and inner wind; cool component (~200 K) in outer circumstellar envelope",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "200 - 1000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE spectral line energy distribution fit",
+      "components": "2 components (cold and hot)",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.4",
+       "quote": "The fits to these lines suggest a cool component with Tex=200K and a hotter component with Tex ∼ 1000K."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "7e-8 - 2e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "LTE fit",
+      "components": "2 components (cold and hot), Table 1",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| SiO (cold) | 200       | 2 × 10 48           | 7 × 10 -8           |"
+      },
+      "evidence_max": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| SiO (hot)  | ∼1000     | 4 × 10 48           | 2 × 10 -7           |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "8e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "smmol non-LTE model; reduced by a factor of 20 beyond the dust condensation radius",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "More than twenty SiO lines were detected in the SPIRE spectra."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12",
+     "J=22-21"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 2.3",
+     "quote": "Ground-based APEX observations have detected 29 SiO and 30 SiO pure rotational lines in the submm spectra of VY CMa (Menten et al. 2006). Transitions from these species are also detected in the SPIRE FTS spectra."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "15-14",
+     "17-16",
+     "22-21",
+     "32-31",
+     "33-32",
+     "35-34"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 2.3",
+     "quote": "Ground-based APEX observations have detected 29 SiO and 30 SiO pure rotational lines in the submm spectra of VY CMa (Menten et al. 2006). Transitions from these species are also detected in the SPIRE FTS spectra."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "6-5",
+     "7-6",
+     "8-7",
+     "9-8",
+     "10-9",
+     "11-10",
+     "12-11",
+     "14-13",
+     "15-14",
+     "16-15",
+     "17-16"
+    ],
+    "region": "cooler outer parts of the circumstellar envelope",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "250",
+      "error": "±50",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE spectral line energy distribution fit",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.3",
+       "quote": "It has been fitted with an LTE model having Tex = 250±50 K, lower than that derived for CO"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "6.6e-8",
+      "error": "±0.5e-8",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| HCN        | 250±50    | (2.7 ± 2.1) × 10 48 | (6.6 ± 0.5) × 10 -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.3",
+     "quote": "Over ten HCN lines have been detected in our Herschel FTS spectra of VY CMa, where this molecule is responsible for lines of intermediate strength."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "10-00 (ortho, 572.4981 GHz)"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 2.3",
+     "quote": "Menten et al. (2010) reported the detection of the 10-00 transition of ortho-NH3 at 572.4981 GHz (19.096 cm -1 ) from VY CMa. This transition was detected as a relatively strong line in the SPIRE spectra."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1112-1011",
+     "1314-1213",
+     "1415-1314",
+     "1516-1415"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3",
+     "quote": "SO and SO2 contribute weaker lines; these molecules have numerous transitions in this wavelength range"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "367 29-366 30",
+     "1157-1046",
+     "380 38-371 37",
+     "1110 2-119 3",
+     "1914 6-1913 7",
+     "2314 10-2313 11"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3",
+     "quote": "SO and SO2 contribute weaker lines; these molecules have numerous transitions in this wavelength range"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "26-25",
+     "28-27",
+     "30-29"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "p-H2S 844-835",
+     "p-H2S 322-313"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 5",
+     "quote": "Other identified molecules include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "27-26",
+     "34-33",
+     "47-46",
+     "52-51",
+     "v=1 30-29",
+     "v=3 26-25"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "489.71        | 612.18        | SiS?        | 27-26"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "28-27",
+     "45-44",
+     "46-45"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "498.49        | 601.40        | 29 SiS?     | 28-27"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "30-29",
+     "31-30",
+     "46-45"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "524.73        | 571.34        | 30 SiS?     | 30-29"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Si33S",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "27-26",
+     "28-27",
+     "48-47"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "482.82        | 620.94        | Si 33 S?    | 27-26"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Si34S",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "81-80",
+     "83-82",
+     "88-87"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Table A3",
+     "quote": "1418.26         | 211.38        | Si 34 S?        | 81-80"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C34S",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "20-19",
+     "25-24",
+     "26-25",
+     "28-27",
+     "v=1 17-16"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Table A3",
+     "quote": "1250.64         | 239.71        | C 34 S?     | 26-25"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C33S",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "15-14",
+     "27-26",
+     "28-27",
+     "30-29"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Table A3",
+     "quote": "1299.27         | 230.74        | C 33 S?       | 27-26"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 21-20",
+     "27-26"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "963.05        | 311.30        | 13 CS?      | v=1, 21-20"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CN",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "N=7-6"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Table A3",
+     "quote": "1133.28         | 264.54        | CN?"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCl",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "1-0"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "625.91        | 478.96        | HCl?        | 1-0"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CH+",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "1-0"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table A2",
+     "quote": "835.07               | 359.00               | CH + ?            | 1-0"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "X 1/2 0- X 3/2 0",
+     "J=13/2-15/2, Ω=1/2-3/2"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Table A3",
+     "quote": "1461.34         | 205.15        | OH              | X 1/2 0- X 3/2 0"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H3O+",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Table A3",
+     "quote": "1551.46 | 193.23    | H3O + ?"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C18O",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "8-7",
+     "12-11"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "877.91        | 341.48        | C 18 O?     | 8-7"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M-supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2-3e5",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.4,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "for parallax distance 1.14 kpc"
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2.37e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.37,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "corresponding to the adopted R*=2069 R_sun and Teff=2800 K"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "±0.09, parallax"
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Sidaner & Le Bertre 1996",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2069",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "1.44e14 cm"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994; De Beck et al. 2010",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1.85e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.000185,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "between 9 R* and 350 R*; smmol model"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "9.3e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 9.3e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "beyond 5.0e16 cm (Table 2); the text gives 9.5e-5"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "44",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 44,
+    "origin": "adopted",
+    "cited": "Kemper et al. 2003",
+    "note": "terminal velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "2.93e17",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of model"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2014MNRAS.437..532M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new Herschel SPIRE FTS and PACS spectra of molecular emission lines from the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Over 260 emission lines were detected in the 190-650-µm SPIRE FTS spectra, with one-third of the observed lines being attributable to H2O. Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports Herschel SPIRE FTS spectra (190–650 µm) and PACS spectra (55–210 µm) of VY CMa. It gives line identifications, LTE fits for CO, 13CO, SiO and HCN, and smmol non-LTE models for CO, 13CO, SiO and H2O. Firm identifications are recorded as detected; identifications marked with '?' in the line tables are recorded as tentative.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"Herschel SPIRE FTS SLW\",\"spectral_coverage\":\"303-650 µm (461-989 GHz)\",\"sensitivity\":\"\",\"beam\":\"∼37 arcsec\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"The SPIRE FTS beam has a FWHM of ∼37 arcsec in the 303-650-µm (15-33 cm -1 ; 461989GHz) SLW region and ∼18 arcsec in the 190-313-µm (3152 cm -1 ; 957-1577GHz) SSW region (Swinyard et al. 2010)\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"Herschel SPIRE FTS SSW\",\"spectral_coverage\":\"190-313 µm (957-1577 GHz)\",\"sensitivity\":\"\",\"beam\":\"∼18 arcsec\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"The SPIRE FTS beam has a FWHM of ∼37 arcsec in the 303-650-µm (15-33 cm -1 ; 461989GHz) SLW region and ∼18 arcsec in the 190-313-µm (3152 cm -1 ; 957-1577GHz) SSW region (Swinyard et al. 2010)\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"Herschel PACS spectrometer (SED mode)\",\"spectral_coverage\":\"55-210 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"the PACS spectrometer covers the 55-210 µm spectral range\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\",\"J=5-4\",\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=10-9\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"J=14-13\",\"J=15-14\",\"J=16-15\",\"J=17-16\",\"J=18-17\",\"J=19-18\",\"J=21-20\",\"J=22-21\",\"v=1 6-5\",\"v=1 10-9\"],\"region\":\"circumstellar envelope/outflow\",\"facility\":\"Herschel SPIRE FTS and PACS\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"350\",\"error\":\"±90\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE spectral line energy distribution fit\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"The measured SPIRE, PACS and ISO/LWS 12 CO line fluxes approximately follow an LTE distribution that can be fitted with an excitation temperature of 350±90 K, see Fig. 3.\"}},{\"kind\":\"mass\",\"value\":\"2.9e-4\",\"error\":\"±0.7e-4\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"LTE fit\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| CO         | 350±90    | (1.2 ± 0.4) × 10 52 | (2.9 ± 0.7) × 10 -4 |\"}},{\"kind\":\"abundance\",\"value\":\"2.5e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"smmol non-LTE model\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"5.6\",\"error\":\"±1.8\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"smmol non-LTE model of 12CO and 13CO\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"Finally, our best-fitting non-LTE model for 12 CO and 13 CO (Table 2) implies a 12 C/ 13 C ratio of 5.6±1.8 for VY CMa.\"}},{\"kind\":\"other\",\"value\":\"1.85e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate between 9 R* and 350 R*)\",\"method\":\"smmol non-LTE model\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"with a mass-loss rate of 1.85×10 -4 M⊙ yr -1 between 9 R∗ and 350 R∗\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"The measured SPIRE, PACS and ISO/LWS 12 CO line fluxes approximately follow an LTE distribution that can be fitted with an excitation temperature of 350±90 K, see Fig. 3.\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\",\"J=6-5\",\"J=7-6\",\"J=8-7\",\"J=9-8\",\"J=11-10\",\"J=12-11\",\"J=13-12\",\"v=1 14-13\"],\"region\":\"circumstellar envelope/outflow\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"350\",\"error\":\"±90\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE spectral line energy distribution fit\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| 13 CO      | 350±90    | (1.8 ± 0.9) × 10 51 | (4.8 ± 2.5) × 10 -5 |\"}},{\"kind\":\"mass\",\"value\":\"4.8e-5\",\"error\":\"±2.5e-5\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"LTE fit\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| 13 CO      | 350±90    | (1.8 ± 0.9) × 10 51 | (4.8 ± 2.5) × 10 -5 |\"}},{\"kind\":\"abundance\",\"value\":\"4.5e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"smmol non-LTE model\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"Our LTE fits to the 12 CO and 13 CO spectral line energy distributions (Fig. 3 and Fig. 4) yielded an excitation temperature of 350±90 K and a 12 C/ 13 C ratio of 6.2±2.0.\"}},{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"642-551\",\"533-440\",\"211-202\",\"928-835\",\"422-331\",\"524-431\",\"202-111\",\"111-000\",\"744-651\",\"853-762\",\"422-413\",\"220-211\",\"946-1019\",\"726-633\",\"633-542\",\"423-330\",\"110-101\",\"532-441\",\"312-303\",\"312-221\",\"634-541\",\"321-312\",\"854-761\",\"743-652\",\"827-734\",\"845-918\",\"625-532\",\"523-514\",\"643-716\",\"ν2=1 110-101\",\"ν2=1 211-202\",\"ν2=1 202-111\",\"ν2=1 321-312\",\"ν2=1 312-303\",\"ν2=1 220-211\"],\"region\":\"stellar atmosphere out to ~6.9e16 cm (water condensation radius)\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"smmol non-LTE model\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |\"}},{\"kind\":\"abundance_ratio\",\"value\":\"3\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"ortho/para H2O\",\"method\":\"smmol non-LTE model\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Our H2O emission line fits are consistent with an ortho:para ratio of 3 in the outflow.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3\",\"quote\":\"nearly one-third are attributed to H2O, with the strongest lines in the spectrum being pure rotational (ν1, ν2, ν3=0) transitions of water.\"}},{\"target\":\"VY CMa\",\"species\":\"H2 18O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"110-101\",\"211-202\",\"321-312\",\"422-413\",\"312-221\",\"523-514\",\"743-652\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3.\"}},{\"target\":\"VY CMa\",\"species\":\"H2 17O\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"422-413\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":21,\"location\":\"Table A3\",\"quote\":\"1197.61         | 250.33        | p-H 17 O    | 422-413\"}},{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=11-10\",\"J=12-11\",\"J=13-12\",\"J=14-13\",\"J=15-14\",\"J=16-15\",\"J=17-16\",\"J=18-17\",\"J=19-18\",\"J=20-19\",\"J=21-20\",\"J=22-21\",\"J=23-22\",\"J=24-23\",\"J=25-24\",\"J=26-25\",\"J=27-26\",\"J=29-28\",\"J=31-30\",\"J=32-31\",\"J=33-32\",\"J=34-33\",\"J=36-35\",\"v=1 11-10\",\"v=1 12-11\",\"v=1 13-12\",\"v=1 29-28\",\"v=1 32-31\"],\"region\":\"hot component (~1000 K) in stellar atmosphere and inner wind; cool component (~200 K) in outer circumstellar envelope\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"200 - 1000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"LTE spectral line energy distribution fit\",\"components\":\"2 components (cold and hot)\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.4\",\"quote\":\"The fits to these lines suggest a cool component with Tex=200K and a hotter component with Tex ∼ 1000K.\"}},{\"kind\":\"mass\",\"value\":\"7e-8 - 2e-7\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"LTE fit\",\"components\":\"2 components (cold and hot), Table 1\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| SiO (cold) | 200       | 2 × 10 48           | 7 × 10 -8           |\"},\"evidence_max\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| SiO (hot)  | ∼1000     | 4 × 10 48           | 2 × 10 -7           |\"}},{\"kind\":\"abundance\",\"value\":\"8e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"smmol non-LTE model; reduced by a factor of 20 beyond the dust condensation radius\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.4\",\"quote\":\"More than twenty SiO lines were detected in the SPIRE spectra.\"}},{\"target\":\"VY CMa\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=13-12\",\"J=22-21\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 2.3\",\"quote\":\"Ground-based APEX observations have detected 29 SiO and 30 SiO pure rotational lines in the submm spectra of VY CMa (Menten et al. 2006). Transitions from these species are also detected in the SPIRE FTS spectra.\"}},{\"target\":\"VY CMa\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"15-14\",\"17-16\",\"22-21\",\"32-31\",\"33-32\",\"35-34\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 2.3\",\"quote\":\"Ground-based APEX observations have detected 29 SiO and 30 SiO pure rotational lines in the submm spectra of VY CMa (Menten et al. 2006). Transitions from these species are also detected in the SPIRE FTS spectra.\"}},{\"target\":\"VY CMa\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"6-5\",\"7-6\",\"8-7\",\"9-8\",\"10-9\",\"11-10\",\"12-11\",\"14-13\",\"15-14\",\"16-15\",\"17-16\"],\"region\":\"cooler outer parts of the circumstellar envelope\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"250\",\"error\":\"±50\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE spectral line energy distribution fit\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.3\",\"quote\":\"It has been fitted with an LTE model having Tex = 250±50 K, lower than that derived for CO\"}},{\"kind\":\"mass\",\"value\":\"6.6e-8\",\"error\":\"±0.5e-8\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"LTE fit\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| HCN        | 250±50    | (2.7 ± 2.1) × 10 48 | (6.6 ± 0.5) × 10 -8 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.3\",\"quote\":\"Over ten HCN lines have been detected in our Herschel FTS spectra of VY CMa, where this molecule is responsible for lines of intermediate strength.\"}},{\"target\":\"VY CMa\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"10-00 (ortho, 572.4981 GHz)\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 2.3\",\"quote\":\"Menten et al. (2010) reported the detection of the 10-00 transition of ortho-NH3 at 572.4981 GHz (19.096 cm -1 ) from VY CMa. This transition was detected as a relatively strong line in the SPIRE spectra.\"}},{\"target\":\"VY CMa\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"1112-1011\",\"1314-1213\",\"1415-1314\",\"1516-1415\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3\",\"quote\":\"SO and SO2 contribute weaker lines; these molecules have numerous transitions in this wavelength range\"}},{\"target\":\"VY CMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"367 29-366 30\",\"1157-1046\",\"380 38-371 37\",\"1110 2-119 3\",\"1914 6-1913 7\",\"2314 10-2313 11\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3\",\"quote\":\"SO and SO2 contribute weaker lines; these molecules have numerous transitions in this wavelength range\"}},{\"target\":\"VY CMa\",\"species\":\"CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"26-25\",\"28-27\",\"30-29\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3.\"}},{\"target\":\"VY CMa\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"p-H2S 844-835\",\"p-H2S 322-313\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 5\",\"quote\":\"Other identified molecules include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3.\"}},{\"target\":\"VY CMa\",\"species\":\"SiS\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"27-26\",\"34-33\",\"47-46\",\"52-51\",\"v=1 30-29\",\"v=3 26-25\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Table A2\",\"quote\":\"489.71        | 612.18        | SiS?        | 27-26\"}},{\"target\":\"VY CMa\",\"species\":\"29SiS\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"28-27\",\"45-44\",\"46-45\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Table A2\",\"quote\":\"498.49        | 601.40        | 29 SiS?     | 28-27\"}},{\"target\":\"VY CMa\",\"species\":\"30SiS\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"30-29\",\"31-30\",\"46-45\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Table A2\",\"quote\":\"524.73        | 571.34        | 30 SiS?     | 30-29\"}},{\"target\":\"VY CMa\",\"species\":\"Si33S\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"27-26\",\"28-27\",\"48-47\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Table A2\",\"quote\":\"482.82        | 620.94        | Si 33 S?    | 27-26\"}},{\"target\":\"VY CMa\",\"species\":\"Si34S\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"81-80\",\"83-82\",\"88-87\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":23,\"location\":\"Table A3\",\"quote\":\"1418.26         | 211.38        | Si 34 S?        | 81-80\"}},{\"target\":\"VY CMa\",\"species\":\"C34S\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"20-19\",\"25-24\",\"26-25\",\"28-27\",\"v=1 17-16\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":21,\"location\":\"Table A3\",\"quote\":\"1250.64         | 239.71        | C 34 S?     | 26-25\"}},{\"target\":\"VY CMa\",\"species\":\"C33S\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"15-14\",\"27-26\",\"28-27\",\"30-29\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":22,\"location\":\"Table A3\",\"quote\":\"1299.27         | 230.74        | C 33 S?       | 27-26\"}},{\"target\":\"VY CMa\",\"species\":\"13CS\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"v=1 21-20\",\"27-26\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"963.05        | 311.30        | 13 CS?      | v=1, 21-20\"}},{\"target\":\"VY CMa\",\"species\":\"CN\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"N=7-6\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":21,\"location\":\"Table A3\",\"quote\":\"1133.28         | 264.54        | CN?\"}},{\"target\":\"VY CMa\",\"species\":\"HCl\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"1-0\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Table A2\",\"quote\":\"625.91        | 478.96        | HCl?        | 1-0\"}},{\"target\":\"VY CMa\",\"species\":\"CH+\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"1-0\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Table A2\",\"quote\":\"835.07               | 359.00               | CH + ?            | 1-0\"}},{\"target\":\"VY CMa\",\"species\":\"OH\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"X 1/2 0- X 3/2 0\",\"J=13/2-15/2, Ω=1/2-3/2\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":23,\"location\":\"Table A3\",\"quote\":\"1461.34         | 205.15        | OH              | X 1/2 0- X 3/2 0\"}},{\"target\":\"VY CMa\",\"species\":\"H3O+\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":24,\"location\":\"Table A3\",\"quote\":\"1551.46 | 193.23    | H3O + ?\"}},{\"target\":\"VY CMa\",\"species\":\"C18O\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"8-7\",\"12-11\"],\"region\":\"\",\"facility\":\"Herschel SPIRE FTS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A2\",\"quote\":\"877.91        | 341.48        | C 18 O?     | 8-7\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M-supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"2-3e5\",\"unit\":\"L_sun\",\"limit\":\"range\",\"numeric\":5.4,\"origin\":\"adopted\",\"cited\":\"Choi et al. 2008\",\"note\":\"for parallax distance 1.14 kpc\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"2.37e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.37,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"corresponding to the adopted R*=2069 R_sun and Teff=2800 K\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.14\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.14,\"origin\":\"adopted\",\"cited\":\"Choi et al. 2008\",\"note\":\"±0.09, parallax\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"adopted\",\"cited\":\"Sidaner & Le Bertre 1996\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"2069\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"1.44e14 cm\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994; De Beck et al. 2010\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"1.85e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000185,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"between 9 R* and 350 R*; smmol model\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"9.3e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000093,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"beyond 5.0e16 cm (Table 2); the text gives 9.5e-5\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"44\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":44,\"origin\":\"adopted\",\"cited\":\"Kemper et al. 2003\",\"note\":\"terminal velocity\"},{\"target\":\"VY CMa\",\"param\":\"shell_size\",\"value\":\"2.93e17\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer radius of model\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014MNRAS.437..532M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel SPIRE FTS and PACS spectra of molecular emission lines from the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Over 260 emission lines were detected in the 190-650-µm SPIRE FTS spectra, with one-third of the observed lines being attributable to H2O. Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports Herschel SPIRE FTS spectra (190–650 µm) and PACS spectra (55–210 µm) of VY CMa. It gives line identifications, LTE fits for CO, 13CO, SiO and HCN, and smmol non-LTE models for CO, 13CO, SiO and H2O. Firm identifications are recorded as detected; identifications marked with '?' in the line tables are recorded as tentative.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel SPIRE FTS SLW",
+    "spectral_coverage": "303-650 µm (461-989 GHz)",
+    "sensitivity": "",
+    "beam": "∼37 arcsec",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The SPIRE FTS beam has a FWHM of ∼37 arcsec in the 303-650-µm (15-33 cm -1 ; 461989GHz) SLW region and ∼18 arcsec in the 190-313-µm (3152 cm -1 ; 957-1577GHz) SSW region (Swinyard et al. 2010)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel SPIRE FTS SSW",
+    "spectral_coverage": "190-313 µm (957-1577 GHz)",
+    "sensitivity": "",
+    "beam": "∼18 arcsec",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The SPIRE FTS beam has a FWHM of ∼37 arcsec in the 303-650-µm (15-33 cm -1 ; 461989GHz) SLW region and ∼18 arcsec in the 190-313-µm (3152 cm -1 ; 957-1577GHz) SSW region (Swinyard et al. 2010)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel PACS spectrometer (SED mode)",
+    "spectral_coverage": "55-210 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the PACS spectrometer covers the 55-210 µm spectral range"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3",
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=10-9",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16",
+     "J=18-17",
+     "J=19-18",
+     "J=21-20",
+     "J=22-21",
+     "v=1 6-5",
+     "v=1 10-9",
+     "v=1 13-12",
+     "v=2 12-11"
+    ],
+    "region": "circumstellar envelope/outflow",
+    "facility": "Herschel SPIRE FTS and PACS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350",
+      "error": "±90",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE spectral line energy distribution fit",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.1",
+       "quote": "The measured SPIRE, PACS and ISO/LWS 12 CO line fluxes approximately follow an LTE distribution that can be fitted with an excitation temperature of 350±90 K, see Fig. 3."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "2.9e-4",
+      "error": "±0.7e-4",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| CO         | 350±90    | (1.2 ± 0.4) × 10 52 | (2.9 ± 0.7) × 10 -4 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5.6",
+      "error": "±1.8",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "smmol non-LTE model of 12CO and 13CO",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.2",
+       "quote": "Finally, our best-fitting non-LTE model for 12 CO and 13 CO (Table 2) implies a 12 C/ 13 C ratio of 5.6±1.8 for VY CMa."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.85e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate between 9 R* and 350 R*)",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "with a mass-loss rate of 1.85×10 -4 M⊙ yr -1 between 9 R∗ and 350 R∗"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "6.2",
+      "error": "±2.0",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE fits to 12CO and 13CO spectral line energy distributions",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.2",
+       "quote": "Our LTE fits to the 12 CO and 13 CO spectral line energy distributions (Fig. 3 and Fig. 4) yielded an excitation temperature of 350±90 K and a 12 C/ 13 C ratio of 6.2±2.0."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The measured SPIRE, PACS and ISO/LWS 12 CO line fluxes approximately follow an LTE distribution that can be fitted with an excitation temperature of 350±90 K, see Fig. 3."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "350",
+       "tokens": [
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.9e-4",
+       "tokens": [
+        "2.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.5e-4",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.6",
+       "tokens": [
+        "5.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.85e-4",
+       "tokens": [
+        "1.85"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.2",
+       "tokens": [
+        "6.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4",
+     "J=6-5",
+     "J=7-6",
+     "J=8-7",
+     "J=9-8",
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "v=1 14-13"
+    ],
+    "region": "circumstellar envelope/outflow",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350",
+      "error": "±90",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE spectral line energy distribution fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| 13 CO      | 350±90    | (1.8 ± 0.9) × 10 51 | (4.8 ± 2.5) × 10 -5 |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4.8e-5",
+      "error": "±2.5e-5",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| 13 CO      | 350±90    | (1.8 ± 0.9) × 10 51 | (4.8 ± 2.5) × 10 -5 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.5e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Our LTE fits to the 12 CO and 13 CO spectral line energy distributions (Fig. 3 and Fig. 4) yielded an excitation temperature of 350±90 K and a 12 C/ 13 C ratio of 6.2±2.0."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "350",
+       "tokens": [
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.8e-5",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.5e-5",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "642-551",
+     "533-440",
+     "211-202",
+     "928-835",
+     "422-331",
+     "524-431",
+     "202-111",
+     "111-000",
+     "744-651",
+     "853-762",
+     "422-413",
+     "220-211",
+     "946-1019",
+     "726-633",
+     "633-542",
+     "423-330",
+     "110-101",
+     "532-441",
+     "312-303",
+     "312-221",
+     "634-541",
+     "321-312",
+     "854-761",
+     "743-652",
+     "827-734",
+     "845-918",
+     "625-532",
+     "523-514",
+     "643-716",
+     "ν2=1 110-101",
+     "ν2=1 211-202",
+     "ν2=1 202-111",
+     "ν2=1 321-312",
+     "ν2=1 312-303",
+     "ν2=1 220-211"
+    ],
+    "region": "stellar atmosphere out to ~6.9e16 cm (water condensation radius)",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho/para H2O",
+      "method": "smmol non-LTE model",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Our H2O emission line fits are consistent with an ortho:para ratio of 3 in the outflow."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3",
+     "quote": "nearly one-third are attributed to H2O, with the strongest lines in the spectrum being pure rotational (ν1, ν2, ν3=0) transitions of water."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "2e-4",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2 18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "110-101",
+     "211-202",
+     "321-312",
+     "422-413",
+     "312-221",
+     "523-514",
+     "743-652",
+     "ν2=1 321-312"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2 17O",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "422-413",
+     "ν2=1 321-312"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Table A3",
+     "quote": "1197.61         | 250.33        | p-H 17 O    | 422-413"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=11-10",
+     "J=12-11",
+     "J=13-12",
+     "J=14-13",
+     "J=15-14",
+     "J=16-15",
+     "J=17-16",
+     "J=18-17",
+     "J=19-18",
+     "J=20-19",
+     "J=21-20",
+     "J=22-21",
+     "J=23-22",
+     "J=24-23",
+     "J=25-24",
+     "J=26-25",
+     "J=27-26",
+     "J=29-28",
+     "J=31-30",
+     "J=32-31",
+     "J=33-32",
+     "J=34-33",
+     "J=36-35",
+     "v=1 11-10",
+     "v=1 12-11",
+     "v=1 13-12",
+     "v=1 29-28",
+     "v=1 32-31",
+     "v=1 14-13",
+     "v=1 17-16",
+     "v=1 18-17",
+     "v=1 22-21",
+     "v=1 24-23",
+     "v=1 26-25",
+     "v=1 28-27",
+     "v=1 30-29",
+     "v=1 31-30",
+     "v=1 33-32",
+     "v=1 34-33",
+     "v=2 30-29",
+     "v=2 34-33"
+    ],
+    "region": "hot component (~1000 K) in stellar atmosphere and inner wind; cool component (~200 K) in outer circumstellar envelope",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "200 - 1000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE spectral line energy distribution fit",
+      "components": "2 components (cold and hot)",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.4",
+       "quote": "The fits to these lines suggest a cool component with Tex=200K and a hotter component with Tex ∼ 1000K."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "7e-8 - 2e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "LTE fit",
+      "components": "2 components (cold and hot), Table 1",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| SiO (cold) | 200       | 2 × 10 48           | 7 × 10 -8           |"
+      },
+      "evidence_max": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| SiO (hot)  | ∼1000     | 4 × 10 48           | 2 × 10 -7           |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "8e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "smmol non-LTE model; reduced by a factor of 20 beyond the dust condensation radius",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| X: fraction of molecule/H2                        |                    | 2.5×10 -4 | 4.5×10 -5 | 2×10 -4 | 8×10 -5    |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "More than twenty SiO lines were detected in the SPIRE spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "200 - 1000",
+       "tokens": [
+        "200",
+        "1000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7e-8 - 2e-7",
+       "tokens": [
+        "7",
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 6
+       }
+      },
+      {
+       "value": "8e-5",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12",
+     "J=22-21",
+     "17-16",
+     "19-18",
+     "20-19",
+     "23-22",
+     "24-23",
+     "30-29",
+     "31-30",
+     "34-33"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 2.3",
+     "quote": "Ground-based APEX observations have detected 29 SiO and 30 SiO pure rotational lines in the submm spectra of VY CMa (Menten et al. 2006). Transitions from these species are also detected in the SPIRE FTS spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "15-14",
+     "17-16",
+     "22-21",
+     "32-31",
+     "33-32",
+     "35-34",
+     "18-17",
+     "20-19",
+     "21-20",
+     "23-22",
+     "25-24",
+     "31-30"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 2.3",
+     "quote": "Ground-based APEX observations have detected 29 SiO and 30 SiO pure rotational lines in the submm spectra of VY CMa (Menten et al. 2006). Transitions from these species are also detected in the SPIRE FTS spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "6-5",
+     "7-6",
+     "8-7",
+     "9-8",
+     "10-9",
+     "11-10",
+     "12-11",
+     "14-13",
+     "15-14",
+     "16-15",
+     "17-16",
+     "ν2=1 1f 10-9"
+    ],
+    "region": "cooler outer parts of the circumstellar envelope",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "250",
+      "error": "±50",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE spectral line energy distribution fit",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.3",
+       "quote": "It has been fitted with an LTE model having Tex = 250±50 K, lower than that derived for CO"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "6.6e-8",
+      "error": "±0.5e-8",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "LTE fit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| HCN        | 250±50    | (2.7 ± 2.1) × 10 48 | (6.6 ± 0.5) × 10 -8 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.3",
+     "quote": "Over ten HCN lines have been detected in our Herschel FTS spectra of VY CMa, where this molecule is responsible for lines of intermediate strength."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "250",
+       "tokens": [
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.6e-8",
+       "tokens": [
+        "6.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "10-00 (ortho, 572.4981 GHz)",
+     "182-184 ?"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 2.3",
+     "quote": "Menten et al. (2010) reported the detection of the 10-00 transition of ortho-NH3 at 572.4981 GHz (19.096 cm -1 ) from VY CMa. This transition was detected as a relatively strong line in the SPIRE spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1112-1011",
+     "1314-1213",
+     "1415-1314",
+     "1516-1415",
+     "2727-2627",
+     "3130-3029",
+     "3131-3030",
+     "2626-2526",
+     "3029-2928",
+     "3030-2929",
+     "2929-2829",
+     "3332-3231",
+     "3334-3233",
+     "3333-3232"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3",
+     "quote": "SO and SO2 contribute weaker lines; these molecules have numerous transitions in this wavelength range"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "367 29-366 30",
+     "1157-1046",
+     "380 38-371 37",
+     "1110 2-119 3",
+     "1914 6-1913 7",
+     "2314 10-2313 11",
+     "1711 7-1610",
+     "2011 9-1910 10",
+     "2910 20 -289 19",
+     "282 26 -292 19"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3",
+     "quote": "SO and SO2 contribute weaker lines; these molecules have numerous transitions in this wavelength range"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "26-25",
+     "28-27",
+     "30-29",
+     "v=2 10-9",
+     "10-9",
+     "19-18",
+     "20-19",
+     "25-24",
+     "27-26",
+     "29-28",
+     "31-30",
+     "32-31",
+     "v=1 13-12",
+     "v=1 26-25",
+     "v=1 27-26",
+     "v=1 32-31"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "p-H2S 844-835",
+     "p-H2S 322-313",
+     "o-H2S 550-541",
+     "o-H2S 432-423",
+     "o-H2S 312-221",
+     "o-H2S 414-303",
+     "o-H2S 734-725",
+     "o-H2S 514-505",
+     "p-H2S 624-615",
+     "p-H2S 322-211",
+     "p-H2S 413-322"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 5",
+     "quote": "Other identified molecules include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "27-26",
+     "34-33",
+     "47-46",
+     "52-51",
+     "v=1 30-29",
+     "v=3 26-25"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "489.71        | 612.18        | SiS?        | 27-26"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "28-27",
+     "45-44",
+     "46-45"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "498.49        | 601.40        | 29 SiS?     | 28-27"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "30-29",
+     "31-30",
+     "46-45"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "524.73        | 571.34        | 30 SiS?     | 30-29"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Si33S",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "27-26",
+     "28-27",
+     "48-47"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "482.82        | 620.94        | Si 33 S?    | 27-26"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Si34S",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "81-80",
+     "83-82",
+     "88-87"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Table A3",
+     "quote": "1418.26         | 211.38        | Si 34 S?        | 81-80"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C34S",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "20-19",
+     "25-24",
+     "26-25",
+     "28-27",
+     "v=1 17-16"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Table A3",
+     "quote": "1250.64         | 239.71        | C 34 S?     | 26-25"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C33S",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "15-14",
+     "27-26",
+     "28-27",
+     "30-29"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Table A3",
+     "quote": "1299.27         | 230.74        | C 33 S?       | 27-26"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 22
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 21-20",
+     "27-26"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "963.05        | 311.30        | 13 CS?      | v=1, 21-20"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CN",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "N=7-6",
+     "4-0??"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Table A3",
+     "quote": "1133.28         | 264.54        | CN?"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCl",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "1-0"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Table A2",
+     "quote": "625.91        | 478.96        | HCl?        | 1-0"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CH+",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "1-0"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table A2",
+     "quote": "835.07               | 359.00               | CH + ?            | 1-0"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "X 1/2 0- X 3/2 0",
+     "J=13/2-15/2, Ω=1/2-3/2"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Table A3",
+     "quote": "1461.34         | 205.15        | OH              | X 1/2 0- X 3/2 0"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H3O+",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Table A3",
+     "quote": "1551.46 | 193.23    | H3O + ?"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 24
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C18O",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "8-7",
+     "12-11"
+    ],
+    "region": "",
+    "facility": "Herschel SPIRE FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A2",
+     "quote": "877.91        | 341.48        | C 18 O?     | 8-7"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M-supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2-3e5",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.4,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "for parallax distance 1.14 kpc",
+    "audit": {
+     "tokens": [
+      "2",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2.37e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.37,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "corresponding to the adopted R*=2069 R_sun and Teff=2800 K",
+    "audit": {
+     "tokens": [
+      "2.37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "±0.09, parallax",
+    "audit": {
+     "tokens": [
+      "1.14"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Sidaner & Le Bertre 1996",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2069",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "1.44e14 cm",
+    "audit": {
+     "tokens": [
+      "2069"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994; De Beck et al. 2010",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1.85e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.000185,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "between 9 R* and 350 R*; smmol model",
+    "audit": {
+     "tokens": [
+      "1.85"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "9.3e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 9.3e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "beyond 5.0e16 cm (Table 2); the text gives 9.5e-5",
+    "audit": {
+     "tokens": [
+      "9.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "44",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 44,
+    "origin": "adopted",
+    "cited": "Kemper et al. 2003",
+    "note": "terminal velocity",
+    "audit": {
+     "tokens": [
+      "44"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "2.93e17",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of model",
+    "audit": {
+     "tokens": [
+      "2.93"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "9.5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 9.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "text value beyond Routflow,break ~350 R*; Table 2 gives 9.3e-5",
+    "audit": {
+     "tokens": [
+      "9.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "830",
+    "unit": "R*",
+    "limit": "lower",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust outer radius from SED fit (at least 830 R*); dust inner radius 9 R*",
+    "audit": {
+     "tokens": [
+      "830"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3.2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00032,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006",
+    "note": "past high mass-loss phase some 1000 yr ago lasting ~100 yr",
+    "audit": {
+     "tokens": [
+      "3.2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2014,
+ "audit_summary": {
+  "exact": 28
+ }
+}

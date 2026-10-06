@@ -1,0 +1,834 @@
+{
+ "bibcode": "2014A&A...572A..17M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b81fc041376dd5a0d89039aa2432fcd1b7741ec1b23c7bedda2f9e115d4eb3ce",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 79165,
+    "sha256": "9ddd204190c50dd07dd4353975e068b8486ad69d8fcbab7e4755104abc9c210a"
+   }
+  },
+  "source_sha256": "9ddd204190c50dd07dd4353975e068b8486ad69d8fcbab7e4755104abc9c210a",
+  "started": "2026-10-05T14:40:03+00:00",
+  "finished": "2026-10-05T14:40:44+00:00",
+  "conversation_id": "83a57d00-2b23-4206-ad26-0ff32078528c",
+  "usage": {
+   "input_tokens": 35186,
+   "output_tokens": 3839,
+   "thinking_tokens": 1088,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 30397,
+   "total_tokens": 39025,
+   "cost_usd": 0.3209214
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T14:40:32+00:00",
+    "seconds": 29.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "83a57d00-2b23-4206-ad26-0ff32078528c",
+    "usage": {
+     "input_tokens": 35186,
+     "output_tokens": 3839,
+     "thinking_tokens": 1088,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 30397,
+     "total_tokens": 39025,
+     "cost_usd": 0.3209214
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "d59038fc235ddf9f2f28083cf0ddfde6141d40b402e6e7b5db672f0e64396e01",
+   "notes": "Added the MOLsphere radius of 1.2 stellar radii as a separate shell_size parameter; no species or quantities were missing.",
+   "added": [
+    "parameter Betelgeuse shell_size=1.2"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-05T14:40:44+00:00",
+     "seconds": 11.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "13e8f814-030b-498e-b540-fff7a2efaa4d",
+     "usage": {
+      "input_tokens": 63645,
+      "output_tokens": 783,
+      "thinking_tokens": 248,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 60336,
+      "total_tokens": 64428,
+      "cost_usd": 0.4990174
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2014A&A...572A..17M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLTI/AMBER K-band observations of the red supergiant Betelgeuse and derives CO and H2O column densities for its MOLsphere.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Our observations in the absorption lines are well reproduced by a molecular layer at 1.2 stellar radii containing both CO and H2O."
+   }
+  },
+  "targets": [
+   "Betelgeuse"
+  ],
+  "paper_notes": "The paper reports VLTI/AMBER medium-resolution H- and K-band interferometry of Betelgeuse. A single thin-layer LTE model of the MOLsphere fitted to the K-band CO band heads and H2O bands gives column densities, a layer temperature and molecular masses for CO and H2O. The H-band data could not be modelled, so no records come from them.",
+  "observations": [
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "VLTI/AMBER MR_K 2.3 (K band, R~1500)",
+    "spectral_coverage": "K band (MR_K 2.3 setup); molecular fit over 2.245 < λ < 2.348 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "We used the medium spectral resolution mode (R = λ/∆λ ∼ 1500) in the H and K bands"
+    }
+   },
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "VLTI/AMBER MR_H 1.65 (H band, R~1500)",
+    "spectral_coverage": "H band (MR_H 1.65 setup)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "mode (R = λ/∆λ ∼ 1500) in the H and K bands (MR_H"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Betelgeuse",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band heads (Δv=2)"
+    ],
+    "region": "MOLsphere, single thin layer at ~1.2 stellar radii (θMOL = 51.38 mas)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.01e21",
+      "error": "+2.0 -0.5",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "single thin-layer LTE MOLsphere model",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "3.01 +2.0 -0.5 ×10 21 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "± 120",
+      "limit": "none",
+      "unit": "K",
+      "method": "MOLsphere layer temperature TMOL, single thin-layer LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "2300 ± 120 K"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "5.1e-6",
+      "error": "+3.4 -0.9",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "single thin-layer model, d = 197 pc",
+      "evidence": {
+       "page": 9,
+       "location": "Table 7",
+       "quote": "5.1 +3.4 -0.9 × 10-6 M⊙"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2.1",
+     "quote": "The strong peaks are caused by CO as they clearly match the absorption lines in the spectrum."
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "water-vapor bands (K band)"
+    ],
+    "region": "MOLsphere, single thin layer at ~1.2 stellar radii (θMOL = 51.38 mas)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.28e20",
+      "error": "+1.7 -0.5",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "single thin-layer LTE MOLsphere model",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "3.28 +1.7 -0.5 ×10 20 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "± 120",
+      "limit": "none",
+      "unit": "K",
+      "method": "MOLsphere layer temperature TMOL, single thin-layer LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "2300 ± 120 K"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3.6e-7",
+      "error": "+1.9 -0.5",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "single thin-layer model, d = 197 pc",
+      "evidence": {
+       "page": 9,
+       "location": "Table 7",
+       "quote": "3.6 +1.9 -0.5 × 10-7 M⊙"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 6",
+     "quote": "We spatially resolved Betelgeuse in water vapor and carbon monoxide in the K band, using the medium spectral resolution of VLTI/AMBER."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "spectral_type",
+    "value": "M2Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "distance",
+    "value": "197 ± 45",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.197,
+    "origin": "adopted",
+    "cited": "Harper et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "897±211",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 897,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the LDD diameter and d = 197 pc"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "luminosity",
+    "value": "1.27±0.60×10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumes Teff = 3690 K"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "teff",
+    "value": "3690",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3690,
+    "origin": "adopted",
+    "cited": "Ohnaka et al. 2011",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "teff",
+    "value": "3640",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3640,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2005",
+    "note": "Table 6"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "current_mass",
+    "value": "11.6",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 11.6,
+    "origin": "adopted",
+    "cited": "Neilson et al. 2011",
+    "note": "Table 6"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "mass_loss_rate",
+    "value": "2 - 4e-6",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 3e-06,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1990 and van Loon 2013",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_size",
+    "value": "51.38 ± 1.71",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "MOLsphere diameter θMOL (~1.2 stellar radii)"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_mass",
+    "value": "5.46 +3.4 -1.0e-6",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 5.46e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO + H2O mass observed with AMBER"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2014A&A...572A..17M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLTI/AMBER K-band observations of the red supergiant Betelgeuse and derives CO and H2O column densities for its MOLsphere.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Our observations in the absorption lines are well reproduced by a molecular layer at 1.2 stellar radii containing both CO and H2O.\"}},\"targets\":[\"Betelgeuse\"],\"paper_notes\":\"The paper reports VLTI/AMBER medium-resolution H- and K-band interferometry of Betelgeuse. A single thin-layer LTE model of the MOLsphere fitted to the K-band CO band heads and H2O bands gives column densities, a layer temperature and molecular masses for CO and H2O. The H-band data could not be modelled, so no records come from them.\",\"observations\":[{\"targets\":[\"Betelgeuse\"],\"facility\":\"VLTI/AMBER MR_K 2.3 (K band, R~1500)\",\"spectral_coverage\":\"K band (MR_K 2.3 setup); molecular fit over 2.245 < λ < 2.348 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"We used the medium spectral resolution mode (R = λ/∆λ ∼ 1500) in the H and K bands\"}},{\"targets\":[\"Betelgeuse\"],\"facility\":\"VLTI/AMBER MR_H 1.65 (H band, R~1500)\",\"spectral_coverage\":\"H band (MR_H 1.65 setup)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"mode (R = λ/∆λ ∼ 1500) in the H and K bands (MR_H\"}}],\"records\":[{\"target\":\"Betelgeuse\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band heads (Δv=2)\"],\"region\":\"MOLsphere, single thin layer at ~1.2 stellar radii (θMOL = 51.38 mas)\",\"facility\":\"VLTI/AMBER\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.01e21\",\"error\":\"+2.0 -0.5\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"single thin-layer LTE MOLsphere model\",\"evidence\":{\"page\":6,\"location\":\"Table 5\",\"quote\":\"3.01 +2.0 -0.5 ×10 21 cm-2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"2300\",\"error\":\"± 120\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"MOLsphere layer temperature TMOL, single thin-layer LTE model\",\"evidence\":{\"page\":6,\"location\":\"Table 5\",\"quote\":\"2300 ± 120 K\"}},{\"kind\":\"mass\",\"value\":\"5.1e-6\",\"error\":\"+3.4 -0.9\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"single thin-layer model, d = 197 pc\",\"evidence\":{\"page\":9,\"location\":\"Table 7\",\"quote\":\"5.1 +3.4 -0.9 × 10-6 M⊙\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2.1\",\"quote\":\"The strong peaks are caused by CO as they clearly match the absorption lines in the spectrum.\"}},{\"target\":\"Betelgeuse\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"water-vapor bands (K band)\"],\"region\":\"MOLsphere, single thin layer at ~1.2 stellar radii (θMOL = 51.38 mas)\",\"facility\":\"VLTI/AMBER\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.28e20\",\"error\":\"+1.7 -0.5\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"single thin-layer LTE MOLsphere model\",\"evidence\":{\"page\":6,\"location\":\"Table 5\",\"quote\":\"3.28 +1.7 -0.5 ×10 20 cm-2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"2300\",\"error\":\"± 120\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"MOLsphere layer temperature TMOL, single thin-layer LTE model\",\"evidence\":{\"page\":6,\"location\":\"Table 5\",\"quote\":\"2300 ± 120 K\"}},{\"kind\":\"mass\",\"value\":\"3.6e-7\",\"error\":\"+1.9 -0.5\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"single thin-layer model, d = 197 pc\",\"evidence\":{\"page\":9,\"location\":\"Table 7\",\"quote\":\"3.6 +1.9 -0.5 × 10-7 M⊙\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 6\",\"quote\":\"We spatially resolved Betelgeuse in water vapor and carbon monoxide in the K band, using the medium spectral resolution of VLTI/AMBER.\"}}],\"stellar_parameters\":[{\"target\":\"Betelgeuse\",\"param\":\"spectral_type\",\"value\":\"M2Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"distance\",\"value\":\"197 ± 45\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.197,\"origin\":\"adopted\",\"cited\":\"Harper et al. 2008\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"radius\",\"value\":\"897±211\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":897,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from the LDD diameter and d = 197 pc\"},{\"target\":\"Betelgeuse\",\"param\":\"luminosity\",\"value\":\"1.27±0.60×10^5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"assumes Teff = 3690 K\"},{\"target\":\"Betelgeuse\",\"param\":\"teff\",\"value\":\"3690\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3690,\"origin\":\"adopted\",\"cited\":\"Ohnaka et al. 2011\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"teff\",\"value\":\"3640\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3640,\"origin\":\"adopted\",\"cited\":\"Levesque et al. 2005\",\"note\":\"Table 6\"},{\"target\":\"Betelgeuse\",\"param\":\"current_mass\",\"value\":\"11.6\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":11.6,\"origin\":\"adopted\",\"cited\":\"Neilson et al. 2011\",\"note\":\"Table 6\"},{\"target\":\"Betelgeuse\",\"param\":\"mass_loss_rate\",\"value\":\"2 - 4e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.000003,\"origin\":\"adopted\",\"cited\":\"Jura & Kleinmann 1990 and van Loon 2013\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"shell_size\",\"value\":\"51.38 ± 1.71\",\"unit\":\"mas\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"MOLsphere diameter θMOL (~1.2 stellar radii)\"},{\"target\":\"Betelgeuse\",\"param\":\"shell_mass\",\"value\":\"5.46 +3.4 -1.0e-6\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.00000546,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO + H2O mass observed with AMBER\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014A&A...572A..17M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLTI/AMBER K-band observations of the red supergiant Betelgeuse and derives CO and H2O column densities for its MOLsphere.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Our observations in the absorption lines are well reproduced by a molecular layer at 1.2 stellar radii containing both CO and H2O."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "Betelgeuse"
+  ],
+  "paper_notes": "The paper reports VLTI/AMBER medium-resolution H- and K-band interferometry of Betelgeuse. A single thin-layer LTE model of the MOLsphere fitted to the K-band CO band heads and H2O bands gives column densities, a layer temperature and molecular masses for CO and H2O. The H-band data could not be modelled, so no records come from them.",
+  "observations": [
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "VLTI/AMBER MR_K 2.3 (K band, R~1500)",
+    "spectral_coverage": "K band (MR_K 2.3 setup); molecular fit over 2.245 < λ < 2.348 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "We used the medium spectral resolution mode (R = λ/∆λ ∼ 1500) in the H and K bands"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "VLTI/AMBER MR_H 1.65 (H band, R~1500)",
+    "spectral_coverage": "H band (MR_H 1.65 setup)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "mode (R = λ/∆λ ∼ 1500) in the H and K bands (MR_H"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Betelgeuse",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band heads (Δv=2)"
+    ],
+    "region": "MOLsphere, single thin layer at ~1.2 stellar radii (θMOL = 51.38 mas)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.01e21",
+      "error": "+2.0 -0.5",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "single thin-layer LTE MOLsphere model",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "3.01 +2.0 -0.5 ×10 21 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "± 120",
+      "limit": "none",
+      "unit": "K",
+      "method": "MOLsphere layer temperature TMOL, single thin-layer LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "2300 ± 120 K"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "5.1e-6",
+      "error": "+3.4 -0.9",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "single thin-layer model, d = 197 pc",
+      "evidence": {
+       "page": 9,
+       "location": "Table 7",
+       "quote": "5.1 +3.4 -0.9 × 10-6 M⊙"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2.1",
+     "quote": "The strong peaks are caused by CO as they clearly match the absorption lines in the spectrum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3.01e21",
+       "tokens": [
+        "3.01"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2300",
+       "tokens": [
+        "2300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.1e-6",
+       "tokens": [
+        "5.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "water-vapor bands (K band)"
+    ],
+    "region": "MOLsphere, single thin layer at ~1.2 stellar radii (θMOL = 51.38 mas)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.28e20",
+      "error": "+1.7 -0.5",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "single thin-layer LTE MOLsphere model",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "3.28 +1.7 -0.5 ×10 20 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "± 120",
+      "limit": "none",
+      "unit": "K",
+      "method": "MOLsphere layer temperature TMOL, single thin-layer LTE model",
+      "evidence": {
+       "page": 6,
+       "location": "Table 5",
+       "quote": "2300 ± 120 K"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3.6e-7",
+      "error": "+1.9 -0.5",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "single thin-layer model, d = 197 pc",
+      "evidence": {
+       "page": 9,
+       "location": "Table 7",
+       "quote": "3.6 +1.9 -0.5 × 10-7 M⊙"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 6",
+     "quote": "We spatially resolved Betelgeuse in water vapor and carbon monoxide in the K band, using the medium spectral resolution of VLTI/AMBER."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "3.28e20",
+       "tokens": [
+        "3.28"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2300",
+       "tokens": [
+        "2300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.6e-7",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "spectral_type",
+    "value": "M2Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "distance",
+    "value": "197 ± 45",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.197,
+    "origin": "adopted",
+    "cited": "Harper et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "197",
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "897±211",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 897,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the LDD diameter and d = 197 pc",
+    "audit": {
+     "tokens": [
+      "897",
+      "211"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "luminosity",
+    "value": "1.27±0.60×10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumes Teff = 3690 K",
+    "audit": {
+     "tokens": [
+      "1.27",
+      "0.60",
+      "105"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "teff",
+    "value": "3690",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3690,
+    "origin": "adopted",
+    "cited": "Ohnaka et al. 2011",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3690"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "teff",
+    "value": "3640",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3640,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2005",
+    "note": "Table 6",
+    "audit": {
+     "tokens": [
+      "3640"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "current_mass",
+    "value": "11.6",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 11.6,
+    "origin": "adopted",
+    "cited": "Neilson et al. 2011",
+    "note": "Table 6",
+    "audit": {
+     "tokens": [
+      "11.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "mass_loss_rate",
+    "value": "2 - 4e-6",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 3e-06,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1990 and van Loon 2013",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_size",
+    "value": "51.38 ± 1.71",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "MOLsphere diameter θMOL (~1.2 stellar radii)",
+    "audit": {
+     "tokens": [
+      "51.38",
+      "1.71"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_mass",
+    "value": "5.46 +3.4 -1.0e-6",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 5.46e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO + H2O mass observed with AMBER",
+    "audit": {
+     "tokens": [
+      "5.46",
+      "3.4",
+      "10-6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_size",
+    "value": "1.2",
+    "unit": "stellar radii",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the single-layer CO+H2O MOLsphere (abstract)",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2014,
+ "audit_summary": {
+  "exact": 2
+ }
+}

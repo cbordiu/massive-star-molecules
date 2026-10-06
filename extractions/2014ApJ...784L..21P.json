@@ -1,0 +1,295 @@
+{
+ "bibcode": "2014ApJ...784L..21P",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "1a7568d3bb504d649402c06681c59995e0e4b3d574fafa99cc8f7444e7c883d9",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 33266,
+    "sha256": "e47428ce9d9a39c06497e11e1b8c9c5ab8f25156444e5e94849f3d32042e8625"
+   }
+  },
+  "source_sha256": "e47428ce9d9a39c06497e11e1b8c9c5ab8f25156444e5e94849f3d32042e8625",
+  "started": "2026-10-05T14:31:57+00:00",
+  "finished": "2026-10-05T14:32:28+00:00",
+  "conversation_id": "f949f4e1-469d-4d39-bcc2-65221a8dabb2",
+  "usage": {
+   "input_tokens": 23579,
+   "output_tokens": 2669,
+   "thinking_tokens": 645,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 18790,
+   "total_tokens": 26248,
+   "cost_usd": 0.2046654
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T14:32:21+00:00",
+    "seconds": 23.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f949f4e1-469d-4d39-bcc2-65221a8dabb2",
+    "usage": {
+     "input_tokens": 23579,
+     "output_tokens": 2669,
+     "thinking_tokens": 645,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 18790,
+     "total_tokens": 26248,
+     "cost_usd": 0.2046654
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "2120ca4625b7b772bcdda5f38733850c6d93ae42ab113cfd569d259c0381b589",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-10-05T14:32:28+00:00",
+     "seconds": 7.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "73a9c0bb-d650-4e8a-8708-3f3dd1cba10a",
+     "usage": {
+      "input_tokens": 39329,
+      "output_tokens": 526,
+      "thinking_tokens": 384,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 36020,
+      "total_tokens": 39855,
+      "cost_usd": 0.29934940000000004
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2014ApJ...784L..21P\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New JVLA (+Effelsberg) NH3 and c-C3H2 observations of dense gas interacting with, and shocked and heated by, the shells of the LBV candidate G79.29+0.46.\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"Thus, NH3 emission at the same velocity as the IRDC is clearly found associated with the LBV shell.\"}},\"targets\":[\"G79.29+0.46\"],\"paper_notes\":\"The paper reports JVLA observations of NH3(1,1), NH3(2,2) and c-C3H2, with the NH3 combined with Effelsberg data, toward the G79A clump of the IRDC, which interacts with the inner shell of the LBV candidate G79.29+0.46. It derives NH3 rotational temperatures and abundances and finds a shock-heated 'hot slab' at the interface. I extracted one record for NH3 and one for c-C3H2.\",\"observations\":[{\"targets\":[\"G79.29+0.46\"],\"facility\":\"JVLA D configuration + Effelsberg (NH3 K band)\",\"spectral_coverage\":\"NH3(1,1) and (2,2); rest frequencies 23694.495 and 23722.633 MHz, 1.0 MHz windows\",\"sensitivity\":\"9 mJy beam-1 (NH3(1,1)); 7 mJy beam-1 (NH3(2,2))\",\"beam\":\"14.63\\\" x 10.57\\\" (1,1); 15.45\\\" x 10.47\\\" (2,2)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The final rms of the combined NH3(1,1) image is 9 mJy beam -1 , and the synthesized beam is 14. ′′ 63 × 10. ′′ 57, with P.A.=51. ◦ 16. For the NH3(2,2) image the rms is 7 mJy beam -1 , and the beam is 15. ′′ 45 × 10. ′′ 47, P.A.=51. ◦ 56.\"}},{\"targets\":[\"G79.29+0.46\"],\"facility\":\"JVLA D configuration (c-C3H2 18.3 GHz)\",\"spectral_coverage\":\"c-C3H2 1(1,0)-1(0,1); rest frequency 18343.143 MHz, 2.0 MHz window\",\"sensitivity\":\"3 mJy beam-1 per channel (0.13 km s-1)\",\"beam\":\"9.04\\\" x 8.05\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"For c-C3H2 the final JVLAonly cleaned images have a synthesized beam of 9. ′′ 04 × 8. ′′ 05, P.A.=19. ◦ 76, and an rms per channel of 3 mJy beam -1 .\"}}],\"records\":[{\"target\":\"G79.29+0.46\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(1,1)\",\"(2,2)\"],\"region\":\"G79A clump of the IRDC at the southwestern border of the inner LBV shell; NE and N cores on the inner shell; 'hot slab' G79An at the shell/G79A interface\",\"facility\":\"JVLA + Effelsberg\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1e-8 - 9e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"NH3 column density / H2 column density from 1.2 mm continuum, Tdust=10 K\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"As for the NH3 abundances, we find values ranging from 1×10 -8 to 9×10 -8\"}},{\"kind\":\"rotational_temperature\",\"value\":\"8 - 13\",\"error\":\"1-2 K\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"NH3(1,1)/(2,2) hyperfine fit, 1 km/s component\",\"components\":\"positions across G79A; the hot slab G79An has Trot > 40 K\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"with Trot up to 13 K, which is almost devoid of mid/farinfrared sources, while Trot decreases down to 8 K towards the northwest and southeast of G79A\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"Thus, NH3 emission at the same velocity as the IRDC is clearly found associated with the LBV shell.\"}},{\"target\":\"G79.29+0.46\",\"species\":\"c-C3H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JK,Ka=11,0-10,1\"],\"region\":\"western and southern edges of G79A (outer, PDR-like layers)\",\"facility\":\"JVLA\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"the c-C3H2 emission is present towards the western side of G79A where no NH3 is found\"}}],\"stellar_parameters\":[{\"target\":\"G79.29+0.46\",\"param\":\"distance\",\"value\":\"1.4\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":1.4,\"origin\":\"adopted\",\"cited\":\"Rizzo et al. 2014\",\"note\":\"\"},{\"target\":\"G79.29+0.46\",\"param\":\"spectral_type\",\"value\":\"LBV candidate\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014ApJ...784L..21P",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New JVLA (+Effelsberg) NH3 and c-C3H2 observations of dense gas interacting with, and shocked and heated by, the shells of the LBV candidate G79.29+0.46.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 4",
+    "quote": "Thus, NH3 emission at the same velocity as the IRDC is clearly found associated with the LBV shell."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 4
+   }
+  },
+  "targets": [
+   "G79.29+0.46"
+  ],
+  "paper_notes": "The paper reports JVLA observations of NH3(1,1), NH3(2,2) and c-C3H2, with the NH3 combined with Effelsberg data, toward the G79A clump of the IRDC, which interacts with the inner shell of the LBV candidate G79.29+0.46. It derives NH3 rotational temperatures and abundances and finds a shock-heated 'hot slab' at the interface. I extracted one record for NH3 and one for c-C3H2.",
+  "observations": [
+   {
+    "targets": [
+     "G79.29+0.46"
+    ],
+    "facility": "JVLA D configuration + Effelsberg (NH3 K band)",
+    "spectral_coverage": "NH3(1,1) and (2,2); rest frequencies 23694.495 and 23722.633 MHz, 1.0 MHz windows",
+    "sensitivity": "9 mJy beam-1 (NH3(1,1)); 7 mJy beam-1 (NH3(2,2))",
+    "beam": "14.63\" x 10.57\" (1,1); 15.45\" x 10.47\" (2,2)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The final rms of the combined NH3(1,1) image is 9 mJy beam -1 , and the synthesized beam is 14. ′′ 63 × 10. ′′ 57, with P.A.=51. ◦ 16. For the NH3(2,2) image the rms is 7 mJy beam -1 , and the beam is 15. ′′ 45 × 10. ′′ 47, P.A.=51. ◦ 56."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "G79.29+0.46"
+    ],
+    "facility": "JVLA D configuration (c-C3H2 18.3 GHz)",
+    "spectral_coverage": "c-C3H2 1(1,0)-1(0,1); rest frequency 18343.143 MHz, 2.0 MHz window",
+    "sensitivity": "3 mJy beam-1 per channel (0.13 km s-1)",
+    "beam": "9.04\" x 8.05\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "For c-C3H2 the final JVLAonly cleaned images have a synthesized beam of 9. ′′ 04 × 8. ′′ 05, P.A.=19. ◦ 76, and an rms per channel of 3 mJy beam -1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "G79.29+0.46",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "G79A clump of the IRDC at the southwestern border of the inner LBV shell; NE and N cores on the inner shell; 'hot slab' G79An at the shell/G79A interface",
+    "facility": "JVLA + Effelsberg",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-8 - 9e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "NH3 column density / H2 column density from 1.2 mm continuum, Tdust=10 K",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "As for the NH3 abundances, we find values ranging from 1×10 -8 to 9×10 -8"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "8 - 13",
+      "error": "1-2 K",
+      "limit": "range",
+      "unit": "K",
+      "method": "NH3(1,1)/(2,2) hyperfine fit, 1 km/s component",
+      "components": "positions across G79A; the hot slab G79An has Trot > 40 K",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "with Trot up to 13 K, which is almost devoid of mid/farinfrared sources, while Trot decreases down to 8 K towards the northwest and southeast of G79A"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "Thus, NH3 emission at the same velocity as the IRDC is clearly found associated with the LBV shell."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "1e-8 - 9e-8",
+       "tokens": [
+        "10-8",
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": false
+      },
+      {
+       "value": "8 - 13",
+       "tokens": [
+        "8",
+        "13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "species": "c-C3H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK,Ka=11,0-10,1"
+    ],
+    "region": "western and southern edges of G79A (outer, PDR-like layers)",
+    "facility": "JVLA",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "the c-C3H2 emission is present towards the western side of G79A where no NH3 is found"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "G79.29+0.46",
+    "param": "distance",
+    "value": "1.4",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.4,
+    "origin": "adopted",
+    "cited": "Rizzo et al. 2014",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "spectral_type",
+    "value": "LBV candidate",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2014,
+ "audit_summary": {
+  "exact": 2
+ }
+}

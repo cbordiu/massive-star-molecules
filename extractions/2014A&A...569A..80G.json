@@ -1,0 +1,82 @@
+{
+ "bibcode": "2014A&A...569A..80G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "9b890b46034e55314401feda3ca21649d7be54250dced3554bc8d2ca1460b214",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 53011,
+    "sha256": "b24f8fa1710c04f216f6d65b79fbec0aa5fae77efcda2bad0fd1cfe7fc6c2721"
+   }
+  },
+  "source_sha256": "b24f8fa1710c04f216f6d65b79fbec0aa5fae77efcda2bad0fd1cfe7fc6c2721",
+  "started": "2026-10-05T14:29:58+00:00",
+  "finished": "2026-10-05T14:30:06+00:00",
+  "conversation_id": "6f931251-4ead-4596-9f91-707bba77b6dc",
+  "usage": {
+   "input_tokens": 31986,
+   "output_tokens": 767,
+   "thinking_tokens": 255,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 27197,
+   "total_tokens": 32753,
+   "cost_usd": 0.2338814
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T14:30:06+00:00",
+    "seconds": 8.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6f931251-4ead-4596-9f91-707bba77b6dc",
+    "usage": {
+     "input_tokens": 31986,
+     "output_tokens": 767,
+     "thinking_tokens": 255,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 27197,
+     "total_tokens": 32753,
+     "cost_usd": 0.2338814
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2014A&A...569A..80G\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-NOMOL\",\"reason\":\"The paper analyses infrared dust features and models the SED of the dust shell of the LBV R71; the PAH bands are treated as a dust component, and no gas-phase molecular lines are reported.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Our model calculation shows that dust is dominated by amorphous silicates, with some crystalline silicates, metallic iron, and a very tiny amount of polycyclic aromatic hydrocarbon (PAH) molecules.\"}},\"targets\":[],\"paper_notes\":\"The paper models the dust shell of the LMC LBV R71 using Spitzer and ISO infrared spectra and photometry, and derives the dust composition, dust mass and mass-loss rate. No records were extracted: the only \\\"molecular\\\" content is the PAH emission bands, which the paper treats as a dust component, and no gas-phase molecular lines are observed.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014A&A...569A..80G",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-NOMOL",
+   "reason": "The paper analyses infrared dust features and models the SED of the dust shell of the LBV R71; the PAH bands are treated as a dust component, and no gas-phase molecular lines are reported.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Our model calculation shows that dust is dominated by amorphous silicates, with some crystalline silicates, metallic iron, and a very tiny amount of polycyclic aromatic hydrocarbon (PAH) molecules."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper models the dust shell of the LMC LBV R71 using Spitzer and ISO infrared spectra and photometry, and derives the dust composition, dust mass and mass-loss rate. No records were extracted: the only \"molecular\" content is the PAH emission bands, which the paper treats as a dust component, and no gas-phase molecular lines are observed.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2014,
+ "audit_summary": {}
+}

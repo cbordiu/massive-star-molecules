@@ -1,0 +1,964 @@
+{
+ "bibcode": "2014ApJ...780L..10K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "30d79527df97b63f3c98644b1523ca6b8a78a4a8fbe695e221e66dfec0fb3909",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 30043,
+    "sha256": "b13d2fb76022c6d6f17d2e000e4fbecf19ce6d07c4f213a7ec20118de7b6c0d1"
+   }
+  },
+  "source_sha256": "b13d2fb76022c6d6f17d2e000e4fbecf19ce6d07c4f213a7ec20118de7b6c0d1",
+  "started": "2026-10-05T14:32:04+00:00",
+  "finished": "2026-10-05T14:33:00+00:00",
+  "conversation_id": "c2ac1e45-083b-4220-974b-2979aa6c2d3e",
+  "usage": {
+   "input_tokens": 21374,
+   "output_tokens": 4754,
+   "thinking_tokens": 1191,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 16585,
+   "total_tokens": 26128,
+   "cost_usd": 0.2287254
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T14:32:44+00:00",
+    "seconds": 40.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c2ac1e45-083b-4220-974b-2979aa6c2d3e",
+    "usage": {
+     "input_tokens": 21374,
+     "output_tokens": 4754,
+     "thinking_tokens": 1191,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 16585,
+     "total_tokens": 26128,
+     "cost_usd": 0.2287254
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "de218a063005d1c73416b8074970e5dcb2990f32c6cdcbd6085426583c6d8fe2",
+   "notes": "Added three earlier spectral-type classifications (LBV candidate from Massey et al. 2007 or King et al. 1998); no molecular records or quantities were missing.",
+   "added": [
+    "parameter J00404307+4108459 spectral_type=hot LBV candidate",
+    "parameter J00441709+4119273 spectral_type=LBV candidate",
+    "parameter J00452257+4150346 spectral_type=hot LBV candidate"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-05T14:33:00+00:00",
+     "seconds": 15.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "9101323d-5ca6-47a1-9479-1b1ade4668a2",
+     "usage": {
+      "input_tokens": 36366,
+      "output_tokens": 1169,
+      "thinking_tokens": 436,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 33057,
+      "total_tokens": 37535,
+      "cost_usd": 0.2885054
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2014ApJ...780L..10K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new GNIRS K-band spectra of M31 B[e]SGs/LBVs with detected and modelled CO first-overtone band emission from circumstellar rings.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3",
+    "quote": "The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series."
+   }
+  },
+  "targets": [
+   "J00441709+4119273",
+   "J00452257+4150346",
+   "J00404307+4108459",
+   "J00433308+4112103"
+  ],
+  "paper_notes": "Gemini/GNIRS K-band spectra of four hot LBV (candidate) stars in M31; CO (12CO and 13CO) band emission is detected and modelled in two stars classified as B[e]SGs, and CO is not detected in the two LBVs.",
+  "observations": [
+   {
+    "targets": [
+     "J00441709+4119273",
+     "J00452257+4150346",
+     "J00404307+4108459",
+     "J00433308+4112103"
+    ],
+    "facility": "Gemini North GNIRS K-band longslit",
+    "spectral_coverage": "2.23 to 2.40 µm",
+    "sensitivity": "",
+    "beam": "0.30\" slit",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "we achieved a resolving power of ∼ 5900 and a wavelength coverage from 2.23 to 2.40 µm"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "J00441709+4119273",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands (v=2-0 band heads)"
+    ],
+    "region": "detached rotating ring/disk",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1850",
+      "error": "± 150",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO band model fit (Kraus et al. 2000 code)",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.5 ± 0.5"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.5e21",
+      "error": "± 0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.5 ± 0.5"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "7",
+      "error": "± 2",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.2",
+       "quote": "we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series."
+    }
+   },
+   {
+    "target": "J00441709+4119273",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "detached rotating ring/disk",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1850",
+      "error": "± 150",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.5 ± 0.5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "The spectra also contain emission from the molecular isotope 13CO, and we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars."
+    }
+   },
+   {
+    "target": "J00452257+4150346",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands (v=2-0 band heads)"
+    ],
+    "region": "detached rotating ring/disk",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1850",
+      "error": "± 150",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO band model fit (rotational broadening adopted)",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.3 ± 0.7"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.3e21",
+      "error": "± 0.7e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.3 ± 0.7"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "7",
+      "error": "± 2",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.2",
+       "quote": "we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series."
+    }
+   },
+   {
+    "target": "J00452257+4150346",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "detached rotating ring/disk",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1850",
+      "error": "± 150",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.3 ± 0.7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "The spectra also contain emission from the molecular isotope 13CO, and we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars."
+    }
+   },
+   {
+    "target": "J00404307+4108459",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4",
+     "quote": "Its near-infrared spectrum clearly displays emission from the hydrogen Pfund series, but no indication for CO band emission."
+    }
+   },
+   {
+    "target": "J00433308+4112103",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "The spectrum of J00433308+4112103 is rather noisy, but there is no evidence for either CO band or Pfund line features."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "J00441709+4119273",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification"
+   },
+   {
+    "target": "J00452257+4150346",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification"
+   },
+   {
+    "target": "J00452257+4150346",
+    "param": "spectral_type",
+    "value": "A1 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. (2013)",
+    "note": "previous warm hypergiant classification"
+   },
+   {
+    "target": "J00404307+4108459",
+    "param": "spectral_type",
+    "value": "hot LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification"
+   },
+   {
+    "target": "J00433308+4112103",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hubble & Sandage 1953",
+    "note": "AF And, bonafide LBV, currently in outburst"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2014ApJ...780L..10K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new GNIRS K-band spectra of M31 B[e]SGs/LBVs with detected and modelled CO first-overtone band emission from circumstellar rings.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series.\"}},\"targets\":[\"J00441709+4119273\",\"J00452257+4150346\",\"J00404307+4108459\",\"J00433308+4112103\"],\"paper_notes\":\"Gemini/GNIRS K-band spectra of four hot LBV (candidate) stars in M31; CO (12CO and 13CO) band emission is detected and modelled in two stars classified as B[e]SGs, and CO is not detected in the two LBVs.\",\"observations\":[{\"targets\":[\"J00441709+4119273\",\"J00452257+4150346\",\"J00404307+4108459\",\"J00433308+4112103\"],\"facility\":\"Gemini North GNIRS K-band longslit\",\"spectral_coverage\":\"2.23 to 2.40 µm\",\"sensitivity\":\"\",\"beam\":\"0.30\\\" slit\",\"evidence\":{\"page\":5,\"location\":\"Sect. 2\",\"quote\":\"we achieved a resolving power of ∼ 5900 and a wavelength coverage from 2.23 to 2.40 µm\"}}],\"records\":[{\"target\":\"J00441709+4119273\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone bands (v=2-0 band heads)\"],\"region\":\"detached rotating ring/disk\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1850\",\"error\":\"± 150\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"CO band model fit (Kraus et al. 2000 code)\",\"evidence\":{\"page\":15,\"location\":\"Table 2\",\"quote\":\"1850 ± 150           | 1.5 ± 0.5\"}},{\"kind\":\"column_density\",\"value\":\"1.5e21\",\"error\":\"± 0.5e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"CO band model fit\",\"evidence\":{\"page\":15,\"location\":\"Table 2\",\"quote\":\"1850 ± 150           | 1.5 ± 0.5\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"7\",\"error\":\"± 2\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"CO band model fit\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series.\"}},{\"target\":\"J00441709+4119273\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads\"],\"region\":\"detached rotating ring/disk\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1850\",\"error\":\"± 150\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"CO band model fit\",\"evidence\":{\"page\":15,\"location\":\"Table 2\",\"quote\":\"1850 ± 150           | 1.5 ± 0.5\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"The spectra also contain emission from the molecular isotope 13CO, and we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars.\"}},{\"target\":\"J00452257+4150346\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone bands (v=2-0 band heads)\"],\"region\":\"detached rotating ring/disk\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1850\",\"error\":\"± 150\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"CO band model fit (rotational broadening adopted)\",\"evidence\":{\"page\":15,\"location\":\"Table 2\",\"quote\":\"1850 ± 150           | 1.3 ± 0.7\"}},{\"kind\":\"column_density\",\"value\":\"1.3e21\",\"error\":\"± 0.7e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"CO band model fit\",\"evidence\":{\"page\":15,\"location\":\"Table 2\",\"quote\":\"1850 ± 150           | 1.3 ± 0.7\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"7\",\"error\":\"± 2\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"CO band model fit\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series.\"}},{\"target\":\"J00452257+4150346\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads\"],\"region\":\"detached rotating ring/disk\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1850\",\"error\":\"± 150\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"CO band model fit\",\"evidence\":{\"page\":15,\"location\":\"Table 2\",\"quote\":\"1850 ± 150           | 1.3 ± 0.7\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"The spectra also contain emission from the molecular isotope 13CO, and we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars.\"}},{\"target\":\"J00404307+4108459\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone bands\"],\"region\":\"\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"Its near-infrared spectrum clearly displays emission from the hydrogen Pfund series, but no indication for CO band emission.\"}},{\"target\":\"J00433308+4112103\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone bands\"],\"region\":\"\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"The spectrum of J00433308+4112103 is rather noisy, but there is no evidence for either CO band or Pfund line features.\"}}],\"stellar_parameters\":[{\"target\":\"J00441709+4119273\",\"param\":\"spectral_type\",\"value\":\"B[e]SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"classification\"},{\"target\":\"J00452257+4150346\",\"param\":\"spectral_type\",\"value\":\"B[e]SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"classification\"},{\"target\":\"J00452257+4150346\",\"param\":\"spectral_type\",\"value\":\"A1 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. (2013)\",\"note\":\"previous warm hypergiant classification\"},{\"target\":\"J00404307+4108459\",\"param\":\"spectral_type\",\"value\":\"hot LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"classification\"},{\"target\":\"J00433308+4112103\",\"param\":\"spectral_type\",\"value\":\"LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hubble & Sandage 1953\",\"note\":\"AF And, bonafide LBV, currently in outburst\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014ApJ...780L..10K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new GNIRS K-band spectra of M31 B[e]SGs/LBVs with detected and modelled CO first-overtone band emission from circumstellar rings.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3",
+    "quote": "The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "J00441709+4119273",
+   "J00452257+4150346",
+   "J00404307+4108459",
+   "J00433308+4112103"
+  ],
+  "paper_notes": "Gemini/GNIRS K-band spectra of four hot LBV (candidate) stars in M31; CO (12CO and 13CO) band emission is detected and modelled in two stars classified as B[e]SGs, and CO is not detected in the two LBVs.",
+  "observations": [
+   {
+    "targets": [
+     "J00441709+4119273",
+     "J00452257+4150346",
+     "J00404307+4108459",
+     "J00433308+4112103"
+    ],
+    "facility": "Gemini North GNIRS K-band longslit",
+    "spectral_coverage": "2.23 to 2.40 µm",
+    "sensitivity": "",
+    "beam": "0.30\" slit",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "we achieved a resolving power of ∼ 5900 and a wavelength coverage from 2.23 to 2.40 µm"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "J00441709+4119273",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands (v=2-0 band heads)"
+    ],
+    "region": "detached rotating ring/disk",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1850",
+      "error": "± 150",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO band model fit (Kraus et al. 2000 code)",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.5 ± 0.5"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.5e21",
+      "error": "± 0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.5 ± 0.5"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "7",
+      "error": "± 2",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.2",
+       "quote": "we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1850",
+       "tokens": [
+        "1850"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e21",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "J00441709+4119273",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "detached rotating ring/disk",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1850",
+      "error": "± 150",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.5 ± 0.5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "The spectra also contain emission from the molecular isotope 13CO, and we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1850",
+       "tokens": [
+        "1850"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "J00452257+4150346",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands (v=2-0 band heads)"
+    ],
+    "region": "detached rotating ring/disk",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1850",
+      "error": "± 150",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO band model fit (rotational broadening adopted)",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.3 ± 0.7"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.3e21",
+      "error": "± 0.7e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.3 ± 0.7"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "7",
+      "error": "± 2",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3.2",
+       "quote": "we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1850",
+       "tokens": [
+        "1850"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e21",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "J00452257+4150346",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads"
+    ],
+    "region": "detached rotating ring/disk",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1850",
+      "error": "± 150",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO band model fit",
+      "evidence": {
+       "page": 15,
+       "location": "Table 2",
+       "quote": "1850 ± 150           | 1.3 ± 0.7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "The spectra also contain emission from the molecular isotope 13CO, and we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1850",
+       "tokens": [
+        "1850"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "J00404307+4108459",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4",
+     "quote": "Its near-infrared spectrum clearly displays emission from the hydrogen Pfund series, but no indication for CO band emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "J00433308+4112103",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bands"
+    ],
+    "region": "",
+    "facility": "Gemini North GNIRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "The spectrum of J00433308+4112103 is rather noisy, but there is no evidence for either CO band or Pfund line features."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "J00441709+4119273",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J00452257+4150346",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J00452257+4150346",
+    "param": "spectral_type",
+    "value": "A1 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. (2013)",
+    "note": "previous warm hypergiant classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J00404307+4108459",
+    "param": "spectral_type",
+    "value": "hot LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J00433308+4112103",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hubble & Sandage 1953",
+    "note": "AF And, bonafide LBV, currently in outburst",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J00404307+4108459",
+    "param": "spectral_type",
+    "value": "hot LBV candidate",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey et al. (2007)",
+    "note": "previous classification from optical spectra",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J00441709+4119273",
+    "param": "spectral_type",
+    "value": "LBV candidate",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "King et al. (1998)",
+    "note": "previous tentative classification (named k350)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J00452257+4150346",
+    "param": "spectral_type",
+    "value": "hot LBV candidate",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey et al. (2007)",
+    "note": "previous classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2014,
+ "audit_summary": {
+  "exact": 6
+ }
+}

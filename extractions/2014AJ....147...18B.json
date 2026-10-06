@@ -1,0 +1,661 @@
+{
+ "bibcode": "2014AJ....147...18B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "3b90d066826f634a6ff670feed22d69e3c42cb8d072cfcb80da5f1a6485aef9d",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 39277,
+    "sha256": "e442e2c1b30b4536cb739d768d3aee566b2676e8ed7dbe5685e01daf0300d245"
+   }
+  },
+  "source_sha256": "e442e2c1b30b4536cb739d768d3aee566b2676e8ed7dbe5685e01daf0300d245",
+  "started": "2026-10-05T14:31:01+00:00",
+  "finished": "2026-10-05T14:31:35+00:00",
+  "conversation_id": "10dfb441-bde7-4cbd-9da6-547ee2e3916e",
+  "usage": {
+   "input_tokens": 25942,
+   "output_tokens": 2593,
+   "thinking_tokens": 503,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 21153,
+   "total_tokens": 28535,
+   "cost_usd": 0.2220494
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T14:31:22+00:00",
+    "seconds": 21.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "10dfb441-bde7-4cbd-9da6-547ee2e3916e",
+    "usage": {
+     "input_tokens": 25942,
+     "output_tokens": 2593,
+     "thinking_tokens": 503,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 21153,
+     "total_tokens": 28535,
+     "cost_usd": 0.2220494
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "48fd3d3e19dc666ed0898d4453f45db179fa9d418401df37d2fa67cccee0a790",
+   "notes": "Added two alternative distance estimates for WR60-6 (3.2 kpc kinematic from this paper's APEX velocity, 2.0 kpc stellar from Chené et al. 2013a); no molecular records or quantities were missing.",
+   "added": [
+    "parameter WR60-6 distance=3.2",
+    "parameter WR60-6 distance=2.0"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-05T14:31:35+00:00",
+     "seconds": 13.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "748c8130-e1bc-4dbf-9d4c-1e88ec9d34d8",
+     "usage": {
+      "input_tokens": 44324,
+      "output_tokens": 1028,
+      "thinking_tokens": 358,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 41015,
+      "total_tokens": 45352,
+      "cost_usd": 0.34934940000000003
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2014AJ....147...18B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new APEX 12CO(3-2) mapping of the detached shell around the Wolf-Rayet star WR60-6 and attributes the -40 to -60 km/s component to the shell.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3",
+    "quote": "The velocity component between -40 and -60 km s -1 is related to the shell."
+   }
+  },
+  "targets": [
+   "WR60-6"
+  ],
+  "paper_notes": "The paper reports the discovery of a detached 24 μm dust shell around the WN6 star WR60-6 and new APEX 12CO(3-2) on-the-fly mapping of the region. One 12CO record was extracted for the shell velocity component. Foreground components and cited 13CO/H2CO data were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "WR60-6"
+    ],
+    "facility": "APEX APEX-2 heterodyne receiver (OTF map 5' x 4')",
+    "spectral_coverage": "12 CO(3 → 2) line (345.79 GHz)",
+    "sensitivity": "",
+    "beam": "18.2\" (FWHM)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We used the APEX-2 heterodyne receiver, centered at the 12 CO(3 → 2) line (345.79 GHz). The telescope beam size at this frequency is 18. ′′ 2 (FWHM)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR60-6",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "detached shell (vlsr -40 to -60 km/s), incl. central star position and G312.13+00.20 spot",
+    "facility": "APEX APEX-2",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2465",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (virial mass of gas in whole mapped area)",
+      "method": "virial mass following Ungerechts et al. (2000)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5",
+       "quote": "The virial mass Mvir = 2465 M⊙ of the gas in the whole area, as defined by 12 CO(3 → 2) APEX observations, is calculated following Ungerechts et al. (2000)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Despite the low S/N and resolution, in general, the 12 CO(3 → 2) distribution follows the MIPS 24 μm structure."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR60-6",
+    "param": "spectral_type",
+    "value": "WN6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chené et al. 2013a",
+    "note": ""
+   },
+   {
+    "target": "WR60-6",
+    "param": "teff",
+    "value": "30,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 30000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "VOSA SED fit with the TLUSTY grid"
+   },
+   {
+    "target": "WR60-6",
+    "param": "teff",
+    "value": "33,890",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 33890,
+    "origin": "adopted",
+    "cited": "Chené et al. 2013b",
+    "note": "CMFGEN"
+   },
+   {
+    "target": "WR60-6",
+    "param": "luminosity",
+    "value": "4.23e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.63,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.1 kpc"
+   },
+   {
+    "target": "WR60-6",
+    "param": "luminosity",
+    "value": "5.5",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.5,
+    "origin": "adopted",
+    "cited": "Chené et al. 2013b",
+    "note": ""
+   },
+   {
+    "target": "WR60-6",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average of kinematic and stellar distances, ±0.8"
+   },
+   {
+    "target": "WR60-6",
+    "param": "initial_mass",
+    "value": "35-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 37.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Ekström et al. (2012) evolutionary tracks"
+   },
+   {
+    "target": "WR60-6",
+    "param": "current_mass",
+    "value": "32",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 32,
+    "origin": "adopted",
+    "cited": "Chené et al. 2013b",
+    "note": "CMFGEN stellar mass"
+   },
+   {
+    "target": "WR60-6",
+    "param": "systemic_velocity",
+    "value": "-45.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -45.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±2.3; molecular emission of the region"
+   },
+   {
+    "target": "WR60-6",
+    "param": "expansion_velocity",
+    "value": "16.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±1; shell"
+   },
+   {
+    "target": "WR60-6",
+    "param": "shell_size",
+    "value": "0.15-0.90",
+    "unit": "pc",
+    "limit": "range",
+    "numeric": 0.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner and outer radii"
+   },
+   {
+    "target": "WR60-6",
+    "param": "shell_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "gas mass from a dust mass of 0.15 M_sun, assuming gas-to-dust ratio 100"
+   },
+   {
+    "target": "WR60-6",
+    "param": "age",
+    "value": "2.8e4",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 28000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of the shell"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2014AJ....147...18B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new APEX 12CO(3-2) mapping of the detached shell around the Wolf-Rayet star WR60-6 and attributes the -40 to -60 km/s component to the shell.\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"The velocity component between -40 and -60 km s -1 is related to the shell.\"}},\"targets\":[\"WR60-6\"],\"paper_notes\":\"The paper reports the discovery of a detached 24 μm dust shell around the WN6 star WR60-6 and new APEX 12CO(3-2) on-the-fly mapping of the region. One 12CO record was extracted for the shell velocity component. Foreground components and cited 13CO/H2CO data were not extracted.\",\"observations\":[{\"targets\":[\"WR60-6\"],\"facility\":\"APEX APEX-2 heterodyne receiver (OTF map 5' x 4')\",\"spectral_coverage\":\"12 CO(3 → 2) line (345.79 GHz)\",\"sensitivity\":\"\",\"beam\":\"18.2\\\" (FWHM)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We used the APEX-2 heterodyne receiver, centered at the 12 CO(3 → 2) line (345.79 GHz). The telescope beam size at this frequency is 18. ′′ 2 (FWHM).\"}}],\"records\":[{\"target\":\"WR60-6\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"detached shell (vlsr -40 to -60 km/s), incl. central star position and G312.13+00.20 spot\",\"facility\":\"APEX APEX-2\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"2465\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (virial mass of gas in whole mapped area)\",\"method\":\"virial mass following Ungerechts et al. (2000)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 5\",\"quote\":\"The virial mass Mvir = 2465 M⊙ of the gas in the whole area, as defined by 12 CO(3 → 2) APEX observations, is calculated following Ungerechts et al. (2000).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Despite the low S/N and resolution, in general, the 12 CO(3 → 2) distribution follows the MIPS 24 μm structure.\"}}],\"stellar_parameters\":[{\"target\":\"WR60-6\",\"param\":\"spectral_type\",\"value\":\"WN6\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Chené et al. 2013a\",\"note\":\"\"},{\"target\":\"WR60-6\",\"param\":\"teff\",\"value\":\"30,000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":30000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"VOSA SED fit with the TLUSTY grid\"},{\"target\":\"WR60-6\",\"param\":\"teff\",\"value\":\"33,890\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":33890,\"origin\":\"adopted\",\"cited\":\"Chené et al. 2013b\",\"note\":\"CMFGEN\"},{\"target\":\"WR60-6\",\"param\":\"luminosity\",\"value\":\"4.23e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.63,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"at 3.1 kpc\"},{\"target\":\"WR60-6\",\"param\":\"luminosity\",\"value\":\"5.5\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.5,\"origin\":\"adopted\",\"cited\":\"Chené et al. 2013b\",\"note\":\"\"},{\"target\":\"WR60-6\",\"param\":\"distance\",\"value\":\"3.1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"average of kinematic and stellar distances, ±0.8\"},{\"target\":\"WR60-6\",\"param\":\"initial_mass\",\"value\":\"35-40\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":37.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from Ekström et al. (2012) evolutionary tracks\"},{\"target\":\"WR60-6\",\"param\":\"current_mass\",\"value\":\"32\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":32,\"origin\":\"adopted\",\"cited\":\"Chené et al. 2013b\",\"note\":\"CMFGEN stellar mass\"},{\"target\":\"WR60-6\",\"param\":\"systemic_velocity\",\"value\":\"-45.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-45.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±2.3; molecular emission of the region\"},{\"target\":\"WR60-6\",\"param\":\"expansion_velocity\",\"value\":\"16.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":16.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±1; shell\"},{\"target\":\"WR60-6\",\"param\":\"shell_size\",\"value\":\"0.15-0.90\",\"unit\":\"pc\",\"limit\":\"range\",\"numeric\":0.9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"inner and outer radii\"},{\"target\":\"WR60-6\",\"param\":\"shell_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"gas mass from a dust mass of 0.15 M_sun, assuming gas-to-dust ratio 100\"},{\"target\":\"WR60-6\",\"param\":\"age\",\"value\":\"2.8e4\",\"unit\":\"yr\",\"limit\":\"none\",\"numeric\":28000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"age of the shell\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014AJ....147...18B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new APEX 12CO(3-2) mapping of the detached shell around the Wolf-Rayet star WR60-6 and attributes the -40 to -60 km/s component to the shell.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3",
+    "quote": "The velocity component between -40 and -60 km s -1 is related to the shell."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 4
+   }
+  },
+  "targets": [
+   "WR60-6"
+  ],
+  "paper_notes": "The paper reports the discovery of a detached 24 μm dust shell around the WN6 star WR60-6 and new APEX 12CO(3-2) on-the-fly mapping of the region. One 12CO record was extracted for the shell velocity component. Foreground components and cited 13CO/H2CO data were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "WR60-6"
+    ],
+    "facility": "APEX APEX-2 heterodyne receiver (OTF map 5' x 4')",
+    "spectral_coverage": "12 CO(3 → 2) line (345.79 GHz)",
+    "sensitivity": "",
+    "beam": "18.2\" (FWHM)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We used the APEX-2 heterodyne receiver, centered at the 12 CO(3 → 2) line (345.79 GHz). The telescope beam size at this frequency is 18. ′′ 2 (FWHM)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR60-6",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "detached shell (vlsr -40 to -60 km/s), incl. central star position and G312.13+00.20 spot",
+    "facility": "APEX APEX-2",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2465",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (virial mass of gas in whole mapped area)",
+      "method": "virial mass following Ungerechts et al. (2000)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5",
+       "quote": "The virial mass Mvir = 2465 M⊙ of the gas in the whole area, as defined by 12 CO(3 → 2) APEX observations, is calculated following Ungerechts et al. (2000)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Despite the low S/N and resolution, in general, the 12 CO(3 → 2) distribution follows the MIPS 24 μm structure."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "2465",
+       "tokens": [
+        "2465"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR60-6",
+    "param": "spectral_type",
+    "value": "WN6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chené et al. 2013a",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "teff",
+    "value": "30,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 30000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "VOSA SED fit with the TLUSTY grid",
+    "audit": {
+     "tokens": [
+      "30000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "teff",
+    "value": "33,890",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 33890,
+    "origin": "adopted",
+    "cited": "Chené et al. 2013b",
+    "note": "CMFGEN",
+    "audit": {
+     "tokens": [
+      "33890"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "luminosity",
+    "value": "4.23e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.63,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.1 kpc",
+    "audit": {
+     "tokens": [
+      "4.23"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "luminosity",
+    "value": "5.5",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.5,
+    "origin": "adopted",
+    "cited": "Chené et al. 2013b",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average of kinematic and stellar distances, ±0.8",
+    "audit": {
+     "tokens": [
+      "3.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "initial_mass",
+    "value": "35-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 37.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Ekström et al. (2012) evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "35",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "current_mass",
+    "value": "32",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 32,
+    "origin": "adopted",
+    "cited": "Chené et al. 2013b",
+    "note": "CMFGEN stellar mass",
+    "audit": {
+     "tokens": [
+      "32"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "systemic_velocity",
+    "value": "-45.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -45.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±2.3; molecular emission of the region",
+    "audit": {
+     "tokens": [
+      "45.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "expansion_velocity",
+    "value": "16.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±1; shell",
+    "audit": {
+     "tokens": [
+      "16.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "shell_size",
+    "value": "0.15-0.90",
+    "unit": "pc",
+    "limit": "range",
+    "numeric": 0.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner and outer radii",
+    "audit": {
+     "tokens": [
+      "0.15",
+      "0.90"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "shell_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "gas mass from a dust mass of 0.15 M_sun, assuming gas-to-dust ratio 100",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "age",
+    "value": "2.8e4",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 28000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of the shell",
+    "audit": {
+     "tokens": [
+      "2.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "distance",
+    "value": "3.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±0.7; kinematic distance from APEX systemic velocity -45.7 km/s",
+    "audit": {
+     "tokens": [
+      "3.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR60-6",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Chené et al. 2013a",
+    "note": "±1.0; stellar distance from spectral parallaxes and isochrone fitting of VVV CL036",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2014,
+ "audit_summary": {
+  "exact": 1
+ }
+}
