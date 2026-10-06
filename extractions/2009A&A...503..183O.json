@@ -1,0 +1,520 @@
+{
+ "bibcode": "2009A&A...503..183O",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "70ec82a91ecbb940b023eb13071145e25d7a31af6e8a7471ea9f0347c548f033",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 82956,
+    "sha256": "b50442cb04ad3c93650e09baea462614fb9fdd60e82adc01607f3ab9a5f30b94"
+   }
+  },
+  "source_sha256": "b50442cb04ad3c93650e09baea462614fb9fdd60e82adc01607f3ab9a5f30b94",
+  "started": "2026-10-05T10:47:12+00:00",
+  "finished": "2026-10-05T10:48:10+00:00",
+  "conversation_id": "43b42674-e1ae-4441-8b94-48f346cba8b9",
+  "usage": {
+   "input_tokens": 87395,
+   "output_tokens": 4402,
+   "thinking_tokens": 929,
+   "cache_read_tokens": 47081,
+   "cache_write_tokens": 40310,
+   "total_tokens": 91797,
+   "cost_usd": 0.4199522
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T10:47:51+00:00",
+    "seconds": 38.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "43b42674-e1ae-4441-8b94-48f346cba8b9",
+    "usage": {
+     "input_tokens": 87395,
+     "output_tokens": 4402,
+     "thinking_tokens": 929,
+     "cache_read_tokens": 47081,
+     "cache_write_tokens": 40310,
+     "total_tokens": 91797,
+     "cost_usd": 0.4199522
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "49dd130ef3c740577f71d78953b4fdb53d5dcad72c6716c5542f07328959b8d8",
+   "notes": "Added the 10-15 km/s CO velocity-field amplitude from the model to the CO record, plus three uniform-disk angular diameters (43.19, 42.69 and 42.02 mas) the paper derives.",
+   "added": [
+    "quantity Betelgeuse CO other=10 - 15",
+    "parameter Betelgeuse radius=43.19",
+    "parameter Betelgeuse radius=42.69",
+    "parameter Betelgeuse radius=42.02"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-05T10:48:10+00:00",
+     "seconds": 19.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "fa64d81d-72fd-427e-bdd6-1cbacbe82a33",
+     "usage": {
+      "input_tokens": 76426,
+      "output_tokens": 2004,
+      "thinking_tokens": 641,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 73117,
+      "total_tokens": 78430,
+      "cost_usd": 0.6256854000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2009A&A...503..183O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLTI/AMBER spectro-interferometry of the CO first overtone lines toward the red supergiant Betelgeuse and models a CO MOLsphere, giving its column density.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Also, the AMBER data are consistent with the presence of warm molecular layers (so-called MOLsphere) extending to ∼1.4-1.5 R⋆ with a CO column density of ∼1 × 10 20 cm -2 ."
+   }
+  },
+  "targets": [
+   "Betelgeuse"
+  ],
+  "paper_notes": "The paper reports VLTI/AMBER high-resolution K-band (2.28–2.31 µm) observations of Betelgeuse that spatially resolve the CO first overtone lines. A two-layer patchy model (photosphere plus MOLsphere) gives the CO column density of the MOLsphere, so one CO record was extracted for the MOLsphere. Weak photospheric features (e.g. Ti + HF) and the continuum-only MR K and VINCI data were not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "VLTI/AMBER HR K (3 ATs, E0-G0-H0)",
+    "spectral_coverage": "2.28 to 2.31 µm",
+    "sensitivity": "",
+    "beam": "9 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "We used the K-band highresolution mode (HR K) of AMBER with a spectral resolution of 12000 covering wavelengths from 2.28 to 2.31 µm."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Betelgeuse",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone (2,0) band head region",
+     "R(29)",
+     "R(72)"
+    ],
+    "region": "photosphere (inner layer) and MOLsphere (outer layer, ~1.45 R*), with an inhomogeneous velocity field",
+    "facility": "VLTI/AMBER HR K",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "patchy two-layer model, outer (MOLsphere) layer; approximate value (~); uncertainty range 5e19-2e20",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "extending to ∼1.4-1.5 R⋆ with a CO column density of ∼1 × 10 20 cm -2 ."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1800",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature of the outer CO layer (MOLsphere)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "A gas temperature of 1800 K, which lies roughly in the middle of this range, was adopted for the outer CO layer."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "Figure 1 reveals salient signatures of the CO first overtone lines in the visibilities, DPs, and CPs longward of 2.293 µm."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "spectral_type",
+    "value": "M1-2Ia-Ibe",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "adopted",
+    "cited": "Perrin et al. 2004",
+    "note": "blackbody adopted in model"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "systemic_velocity",
+    "value": "24",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric, from CO line positions"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "43.56",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 43.56,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "limb-darkened disk angular diameter in K-band continuum (uniform disk 43.19 mas)"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_size",
+    "value": "1.45",
+    "unit": "R*",
+    "limit": "none",
+    "numeric": 1.45,
+    "origin": "adopted",
+    "cited": "Ohnaka 2004a",
+    "note": "MOLsphere radius adopted for model"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2009A&A...503..183O\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLTI/AMBER spectro-interferometry of the CO first overtone lines toward the red supergiant Betelgeuse and models a CO MOLsphere, giving its column density.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Also, the AMBER data are consistent with the presence of warm molecular layers (so-called MOLsphere) extending to ∼1.4-1.5 R⋆ with a CO column density of ∼1 × 10 20 cm -2 .\"}},\"targets\":[\"Betelgeuse\"],\"paper_notes\":\"The paper reports VLTI/AMBER high-resolution K-band (2.28–2.31 µm) observations of Betelgeuse that spatially resolve the CO first overtone lines. A two-layer patchy model (photosphere plus MOLsphere) gives the CO column density of the MOLsphere, so one CO record was extracted for the MOLsphere. Weak photospheric features (e.g. Ti + HF) and the continuum-only MR K and VINCI data were not recorded.\",\"observations\":[{\"targets\":[\"Betelgeuse\"],\"facility\":\"VLTI/AMBER HR K (3 ATs, E0-G0-H0)\",\"spectral_coverage\":\"2.28 to 2.31 µm\",\"sensitivity\":\"\",\"beam\":\"9 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"We used the K-band highresolution mode (HR K) of AMBER with a spectral resolution of 12000 covering wavelengths from 2.28 to 2.31 µm.\"}}],\"records\":[{\"target\":\"Betelgeuse\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone (2,0) band head region\",\"R(29)\",\"R(72)\"],\"region\":\"photosphere (inner layer) and MOLsphere (outer layer, ~1.45 R*), with an inhomogeneous velocity field\",\"facility\":\"VLTI/AMBER HR K\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"patchy two-layer model, outer (MOLsphere) layer; approximate value (~); uncertainty range 5e19-2e20\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"extending to ∼1.4-1.5 R⋆ with a CO column density of ∼1 × 10 20 cm -2 .\"}},{\"kind\":\"excitation_temperature\",\"value\":\"1800\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted gas temperature of the outer CO layer (MOLsphere)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4\",\"quote\":\"A gas temperature of 1800 K, which lies roughly in the middle of this range, was adopted for the outer CO layer.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"Figure 1 reveals salient signatures of the CO first overtone lines in the visibilities, DPs, and CPs longward of 2.293 µm.\"}}],\"stellar_parameters\":[{\"target\":\"Betelgeuse\",\"param\":\"spectral_type\",\"value\":\"M1-2Ia-Ibe\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Perrin et al. 2004\",\"note\":\"blackbody adopted in model\"},{\"target\":\"Betelgeuse\",\"param\":\"systemic_velocity\",\"value\":\"24\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":24,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"heliocentric, from CO line positions\"},{\"target\":\"Betelgeuse\",\"param\":\"radius\",\"value\":\"43.56\",\"unit\":\"mas\",\"limit\":\"none\",\"numeric\":43.56,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"limb-darkened disk angular diameter in K-band continuum (uniform disk 43.19 mas)\"},{\"target\":\"Betelgeuse\",\"param\":\"shell_size\",\"value\":\"1.45\",\"unit\":\"R*\",\"limit\":\"none\",\"numeric\":1.45,\"origin\":\"adopted\",\"cited\":\"Ohnaka 2004a\",\"note\":\"MOLsphere radius adopted for model\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2009A&A...503..183O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLTI/AMBER spectro-interferometry of the CO first overtone lines toward the red supergiant Betelgeuse and models a CO MOLsphere, giving its column density.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Also, the AMBER data are consistent with the presence of warm molecular layers (so-called MOLsphere) extending to ∼1.4-1.5 R⋆ with a CO column density of ∼1 × 10 20 cm -2 ."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "Betelgeuse"
+  ],
+  "paper_notes": "The paper reports VLTI/AMBER high-resolution K-band (2.28–2.31 µm) observations of Betelgeuse that spatially resolve the CO first overtone lines. A two-layer patchy model (photosphere plus MOLsphere) gives the CO column density of the MOLsphere, so one CO record was extracted for the MOLsphere. Weak photospheric features (e.g. Ti + HF) and the continuum-only MR K and VINCI data were not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "VLTI/AMBER HR K (3 ATs, E0-G0-H0)",
+    "spectral_coverage": "2.28 to 2.31 µm",
+    "sensitivity": "",
+    "beam": "9 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "We used the K-band highresolution mode (HR K) of AMBER with a spectral resolution of 12000 covering wavelengths from 2.28 to 2.31 µm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Betelgeuse",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone (2,0) band head region",
+     "R(29)",
+     "R(72)"
+    ],
+    "region": "photosphere (inner layer) and MOLsphere (outer layer, ~1.45 R*), with an inhomogeneous velocity field",
+    "facility": "VLTI/AMBER HR K",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "patchy two-layer model, outer (MOLsphere) layer; approximate value (~); uncertainty range 5e19-2e20",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "extending to ∼1.4-1.5 R⋆ with a CO column density of ∼1 × 10 20 cm -2 ."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1800",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature of the outer CO layer (MOLsphere)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "A gas temperature of 1800 K, which lies roughly in the middle of this range, was adopted for the outer CO layer."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "10 - 15",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (velocity amplitude of the inhomogeneous CO gas motion, vflow)",
+      "method": "patchy two-layer model",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "The uncertainty ranges of Tin, Nout, and vflow derived from our modeling are 2000-2500 K, 5 × 10 19 -2 × 10 20 cm -2 , and 10-15 km s -1 , respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "Figure 1 reveals salient signatures of the CO first overtone lines in the visibilities, DPs, and CPs longward of 2.293 µm."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1e20",
+       "tokens": [
+        "1020"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": false
+      },
+      {
+       "value": "1800",
+       "tokens": [
+        "1800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10 - 15",
+       "tokens": [
+        "10",
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "spectral_type",
+    "value": "M1-2Ia-Ibe",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "adopted",
+    "cited": "Perrin et al. 2004",
+    "note": "blackbody adopted in model",
+    "audit": {
+     "tokens": [
+      "3600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "systemic_velocity",
+    "value": "24",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric, from CO line positions",
+    "audit": {
+     "tokens": [
+      "24"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "43.56",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 43.56,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "limb-darkened disk angular diameter in K-band continuum (uniform disk 43.19 mas)",
+    "audit": {
+     "tokens": [
+      "43.56"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_size",
+    "value": "1.45",
+    "unit": "R*",
+    "limit": "none",
+    "numeric": 1.45,
+    "origin": "adopted",
+    "cited": "Ohnaka 2004a",
+    "note": "MOLsphere radius adopted for model",
+    "audit": {
+     "tokens": [
+      "1.45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "43.19",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 43.19,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "uniform-disk angular diameter, K-band continuum, AMBER HR K 2008",
+    "audit": {
+     "tokens": [
+      "43.19"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "42.69",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 42.69,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "uniform-disk angular diameter, AMBER MR K 2006",
+    "audit": {
+     "tokens": [
+      "42.69"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "42.02",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 42.02,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "uniform-disk angular diameter from VINCI data, first lobe, Dec 2002-Jan 2003",
+    "audit": {
+     "tokens": [
+      "42.02"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2009,
+ "audit_summary": {
+  "exact": 1
+ }
+}

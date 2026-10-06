@@ -1,0 +1,1077 @@
+{
+ "bibcode": "2009A&A...508..759C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c95787aefca382c5fb450f9e9a666df6aeb2a2723cdb2b4a88343dac6bcd4c2b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 81742,
+    "sha256": "a763aafc1fdda50632304bd78695bb544ddb448b3046921ecf053d283f34c72c"
+   }
+  },
+  "source_sha256": "a763aafc1fdda50632304bd78695bb544ddb448b3046921ecf053d283f34c72c",
+  "started": "2026-10-05T10:49:26+00:00",
+  "finished": "2026-10-05T10:50:59+00:00",
+  "conversation_id": "28bb10ff-8cc7-4df3-a2bc-4e443efd8feb",
+  "usage": {
+   "input_tokens": 93690,
+   "output_tokens": 7614,
+   "thinking_tokens": 1386,
+   "cache_read_tokens": 49293,
+   "cache_write_tokens": 44393,
+   "total_tokens": 101304,
+   "cost_usd": 0.5172985999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T10:50:31+00:00",
+    "seconds": 65.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "28bb10ff-8cc7-4df3-a2bc-4e443efd8feb",
+    "usage": {
+     "input_tokens": 93690,
+     "output_tokens": 7614,
+     "thinking_tokens": 1386,
+     "cache_read_tokens": 49293,
+     "cache_write_tokens": 44393,
+     "total_tokens": 101304,
+     "cost_usd": 0.5172985999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "35489059fc07a8d32b09a20c336c07c8b1c6535bf1b3baa7fa42a748d78e8b26",
+   "notes": "I added two missing quantities to the 12CO record: the adopted 12CO/13CO isotope ratio of 70 and the mean H2 volume density of 270±60 cm-3 from the NANTEN data. I also added 14 missing stellar parameters for WR55: other published distances and the kinematic distances, wind and bubble expansion velocities, the mass-loss rate for the O-type progenitor phase, the SEST molecular mass and the ionized mass, the shell's inner radius, and the bubble's dynamical age.",
+   "added": [
+    "quantity WR55 12CO isotopic_ratio=70",
+    "quantity WR55 12CO other=270",
+    "parameter WR55 distance=4.0",
+    "parameter WR55 distance=5.5",
+    "parameter WR55 distance=6.0",
+    "parameter WR55 distance=4.5-5.0",
+    "parameter WR55 distance=4.2",
+    "parameter WR55 distance=6.4",
+    "parameter WR55 expansion_velocity=1000 - 1200",
+    "parameter WR55 expansion_velocity=1100",
+    "parameter WR55 expansion_velocity=5",
+    "parameter WR55 mass_loss_rate=2e-6",
+    "parameter WR55 shell_mass=3.0e4",
+    "parameter WR55 shell_mass=(3-5)e3",
+    "parameter WR55 shell_size=15",
+    "parameter WR55 age=2.4e6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-05T10:50:59+00:00",
+     "seconds": 27.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6fbae5de-0806-4a4c-ae3b-71da49215d2e",
+     "usage": {
+      "input_tokens": 82529,
+      "output_tokens": 2547,
+      "thinking_tokens": 552,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 79220,
+      "total_tokens": 85076,
+      "cost_usd": 0.6853694
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2009A&A...508..759C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SEST 12CO/13CO observations, plus NANTEN CO data it analyses, of molecular gas associated with the ring nebula RCW78 around the WN7 star WR55.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the detection of molecular gas having velocities in the range -56 to -33 km s -1 associated with the western region of RCW78."
+   }
+  },
+  "targets": [
+   "WR55"
+  ],
+  "paper_notes": "The paper maps 12CO(1-0) and 12CO(2-1) with SEST and observes 13CO(1-0) and 13CO(2-1) at two positions, adding NANTEN CO(1-0) data to study the molecular gas linked to the WR ring nebula RCW78 around WR55. Records were extracted for 12CO and 13CO. H2 columns and masses come from the CO X-factor; Texc and optical depths come from the 12CO/13CO lines.",
+  "observations": [
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "SEST 115 GHz",
+    "spectral_coverage": "12CO(1-0) (115 GHz); velocity interval -90 to +10 km s-1",
+    "sensitivity": "rms 0.11 K (Tmb) at 0.44 km s-1",
+    "beam": "44\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "the typical rms noise temperature was 0.22 K (Tmb) at 230 GHz and 0.11 K at 115 GHz after an integration time of 3 min."
+    }
+   },
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "SEST 230 GHz",
+    "spectral_coverage": "12CO(2-1) (230 GHz); velocity interval -70 to -10 km s-1",
+    "sensitivity": "rms 0.22 K (Tmb) at 0.33 km s-1",
+    "beam": "22\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "the typical rms noise temperature was 0.22 K (Tmb) at 230 GHz and 0.11 K at 115 GHz after an integration time of 3 min."
+    }
+   },
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "SEST 110 GHz",
+    "spectral_coverage": "13CO(1-0) (110 GHz)",
+    "sensitivity": "rms 0.10 K at 0.46 km s-1",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "The rms noise temperature of the 13 CO(2-1) spectra was 0.20 K and 0.10 K for 13 CO(1-0) after an integration time of 6 min."
+    }
+   },
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "SEST 220 GHz",
+    "spectral_coverage": "13CO(2-1) (220 GHz)",
+    "sensitivity": "rms 0.20 K at 0.35 km s-1",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "The rms noise temperature of the 13 CO(2-1) spectra was 0.20 K and 0.10 K for 13 CO(1-0) after an integration time of 6 min."
+    }
+   },
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "NANTEN 4-m",
+    "spectral_coverage": "12CO(1-0)",
+    "sensitivity": "",
+    "beam": "2.6'",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "Intermediate angular resolution 12 CO(1-0) data obtained with the 4-m NANTEN millimeter-wave telescope of Nagoya University"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR55",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "molecular gas at -56 to -33 km s-1 surrounding the western (brightest) section of the ring nebula RCW78; a few weak patches in the eastern section",
+    "facility": "SEST, NANTEN",
+    "observations": [
+     0,
+     1,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "1.3e5",
+      "error": "0.5e5",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "CO X-factor N(H2)=2.3e20 ICO, NANTEN data, d=5 kpc",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "with a total molecular mass of (1.3±0.5)×10 5 M⊙, mainly connected to the western section"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "6.6e21",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2 (mean H2 column density)",
+      "method": "CO X-factor, NANTEN 12CO(1-0)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6.1",
+       "quote": "The corresponding values derived from the NANTEN data are: NH2 = 6.6 × 10 21 cm -2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "5 - 10",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE, optically thick 12CO(2-1)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6.1",
+       "quote": "Texc in these regions are about 5-10 K, while optical depths τ( 12 CO) ≃ 9-24."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "10",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "12CO(2-1)/12CO(1-0) ratio 0.6-0.8, LVG comparison (approximate)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 6.1",
+       "quote": "The ratios obtained range between 0.6 to 0.8 and are consistent with low ratio gas (LRG), usually subthermally excited, with kinetic temperatures of about 10K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "The CO emission distribution in the whole velocity range and its comparison with the ionized gas indicates that the molecular material detected from -57 to -33 km s -1 is very probably associated with the nebula."
+    }
+   },
+   {
+    "target": "WR55",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "two positions with strong 12CO in the western section",
+    "facility": "SEST",
+    "observations": [
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "5 - 10",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE Texc from 12CO(2-1), used for 13CO optical depth",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6.1",
+       "quote": "Texc in these regions are about 5-10 K, while optical depths τ( 12 CO) ≃ 9-24."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Table 2",
+     "quote": "| 13 CO(1-0) |      1.4 |            -38.0 |             1.0 |                1.4 |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR55",
+    "param": "spectral_type",
+    "value": "WN7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR55",
+    "param": "distance",
+    "value": "5.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "adopted ±1.0 kpc from the available estimates"
+   },
+   {
+    "target": "WR55",
+    "param": "mass_loss_rate",
+    "value": "log Mdot = -4.2",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6.3e-05,
+    "origin": "adopted",
+    "cited": "Hamann et al. 1993",
+    "note": ""
+   },
+   {
+    "target": "WR55",
+    "param": "mass_loss_rate",
+    "value": "(1-3)e-5",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 2e-05,
+    "origin": "adopted",
+    "cited": "Nugis & Lamers 2000, Cappa et al. 2004",
+    "note": "conservative value used for the energetics"
+   },
+   {
+    "target": "WR55",
+    "param": "shell_mass",
+    "value": "1.3e5",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 130000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular mass, NANTEN data"
+   },
+   {
+    "target": "WR55",
+    "param": "shell_size",
+    "value": "22",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of the bubble, 15 arcmin at 5 kpc"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2009A&A...508..759C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new SEST 12CO/13CO observations, plus NANTEN CO data it analyses, of molecular gas associated with the ring nebula RCW78 around the WN7 star WR55.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection of molecular gas having velocities in the range -56 to -33 km s -1 associated with the western region of RCW78.\"}},\"targets\":[\"WR55\"],\"paper_notes\":\"The paper maps 12CO(1-0) and 12CO(2-1) with SEST and observes 13CO(1-0) and 13CO(2-1) at two positions, adding NANTEN CO(1-0) data to study the molecular gas linked to the WR ring nebula RCW78 around WR55. Records were extracted for 12CO and 13CO. H2 columns and masses come from the CO X-factor; Texc and optical depths come from the 12CO/13CO lines.\",\"observations\":[{\"targets\":[\"WR55\"],\"facility\":\"SEST 115 GHz\",\"spectral_coverage\":\"12CO(1-0) (115 GHz); velocity interval -90 to +10 km s-1\",\"sensitivity\":\"rms 0.11 K (Tmb) at 0.44 km s-1\",\"beam\":\"44\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"the typical rms noise temperature was 0.22 K (Tmb) at 230 GHz and 0.11 K at 115 GHz after an integration time of 3 min.\"}},{\"targets\":[\"WR55\"],\"facility\":\"SEST 230 GHz\",\"spectral_coverage\":\"12CO(2-1) (230 GHz); velocity interval -70 to -10 km s-1\",\"sensitivity\":\"rms 0.22 K (Tmb) at 0.33 km s-1\",\"beam\":\"22\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"the typical rms noise temperature was 0.22 K (Tmb) at 230 GHz and 0.11 K at 115 GHz after an integration time of 3 min.\"}},{\"targets\":[\"WR55\"],\"facility\":\"SEST 110 GHz\",\"spectral_coverage\":\"13CO(1-0) (110 GHz)\",\"sensitivity\":\"rms 0.10 K at 0.46 km s-1\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"The rms noise temperature of the 13 CO(2-1) spectra was 0.20 K and 0.10 K for 13 CO(1-0) after an integration time of 6 min.\"}},{\"targets\":[\"WR55\"],\"facility\":\"SEST 220 GHz\",\"spectral_coverage\":\"13CO(2-1) (220 GHz)\",\"sensitivity\":\"rms 0.20 K at 0.35 km s-1\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"The rms noise temperature of the 13 CO(2-1) spectra was 0.20 K and 0.10 K for 13 CO(1-0) after an integration time of 6 min.\"}},{\"targets\":[\"WR55\"],\"facility\":\"NANTEN 4-m\",\"spectral_coverage\":\"12CO(1-0)\",\"sensitivity\":\"\",\"beam\":\"2.6'\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"Intermediate angular resolution 12 CO(1-0) data obtained with the 4-m NANTEN millimeter-wave telescope of Nagoya University\"}}],\"records\":[{\"target\":\"WR55\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"molecular gas at -56 to -33 km s-1 surrounding the western (brightest) section of the ring nebula RCW78; a few weak patches in the eastern section\",\"facility\":\"SEST, NANTEN\",\"observations\":[0,1,4],\"quantities\":[{\"kind\":\"mass\",\"value\":\"1.3e5\",\"error\":\"0.5e5\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"CO X-factor N(H2)=2.3e20 ICO, NANTEN data, d=5 kpc\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"with a total molecular mass of (1.3±0.5)×10 5 M⊙, mainly connected to the western section\"}},{\"kind\":\"other\",\"value\":\"6.6e21\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2 (mean H2 column density)\",\"method\":\"CO X-factor, NANTEN 12CO(1-0)\",\"evidence\":{\"page\":10,\"location\":\"Sect. 6.1\",\"quote\":\"The corresponding values derived from the NANTEN data are: NH2 = 6.6 × 10 21 cm -2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"5 - 10\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"LTE, optically thick 12CO(2-1)\",\"evidence\":{\"page\":10,\"location\":\"Sect. 6.1\",\"quote\":\"Texc in these regions are about 5-10 K, while optical depths τ( 12 CO) ≃ 9-24.\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"10\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"12CO(2-1)/12CO(1-0) ratio 0.6-0.8, LVG comparison (approximate)\",\"evidence\":{\"page\":11,\"location\":\"Sect. 6.1\",\"quote\":\"The ratios obtained range between 0.6 to 0.8 and are consistent with low ratio gas (LRG), usually subthermally excited, with kinetic temperatures of about 10K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"The CO emission distribution in the whole velocity range and its comparison with the ionized gas indicates that the molecular material detected from -57 to -33 km s -1 is very probably associated with the nebula.\"}},{\"target\":\"WR55\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"two positions with strong 12CO in the western section\",\"facility\":\"SEST\",\"observations\":[2,3],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"5 - 10\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"LTE Texc from 12CO(2-1), used for 13CO optical depth\",\"evidence\":{\"page\":10,\"location\":\"Sect. 6.1\",\"quote\":\"Texc in these regions are about 5-10 K, while optical depths τ( 12 CO) ≃ 9-24.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":12,\"location\":\"Table 2\",\"quote\":\"| 13 CO(1-0) |      1.4 |            -38.0 |             1.0 |                1.4 |\"}}],\"stellar_parameters\":[{\"target\":\"WR55\",\"param\":\"spectral_type\",\"value\":\"WN7\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR55\",\"param\":\"distance\",\"value\":\"5.0\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"adopted ±1.0 kpc from the available estimates\"},{\"target\":\"WR55\",\"param\":\"mass_loss_rate\",\"value\":\"log Mdot = -4.2\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000063,\"origin\":\"adopted\",\"cited\":\"Hamann et al. 1993\",\"note\":\"\"},{\"target\":\"WR55\",\"param\":\"mass_loss_rate\",\"value\":\"(1-3)e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00002,\"origin\":\"adopted\",\"cited\":\"Nugis & Lamers 2000, Cappa et al. 2004\",\"note\":\"conservative value used for the energetics\"},{\"target\":\"WR55\",\"param\":\"shell_mass\",\"value\":\"1.3e5\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":130000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"molecular mass, NANTEN data\"},{\"target\":\"WR55\",\"param\":\"shell_size\",\"value\":\"22\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer radius of the bubble, 15 arcmin at 5 kpc\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2009A&A...508..759C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SEST 12CO/13CO observations, plus NANTEN CO data it analyses, of molecular gas associated with the ring nebula RCW78 around the WN7 star WR55.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the detection of molecular gas having velocities in the range -56 to -33 km s -1 associated with the western region of RCW78."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "WR55"
+  ],
+  "paper_notes": "The paper maps 12CO(1-0) and 12CO(2-1) with SEST and observes 13CO(1-0) and 13CO(2-1) at two positions, adding NANTEN CO(1-0) data to study the molecular gas linked to the WR ring nebula RCW78 around WR55. Records were extracted for 12CO and 13CO. H2 columns and masses come from the CO X-factor; Texc and optical depths come from the 12CO/13CO lines.",
+  "observations": [
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "SEST 115 GHz",
+    "spectral_coverage": "12CO(1-0) (115 GHz); velocity interval -90 to +10 km s-1",
+    "sensitivity": "rms 0.11 K (Tmb) at 0.44 km s-1",
+    "beam": "44\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "the typical rms noise temperature was 0.22 K (Tmb) at 230 GHz and 0.11 K at 115 GHz after an integration time of 3 min."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "SEST 230 GHz",
+    "spectral_coverage": "12CO(2-1) (230 GHz); velocity interval -70 to -10 km s-1",
+    "sensitivity": "rms 0.22 K (Tmb) at 0.33 km s-1",
+    "beam": "22\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "the typical rms noise temperature was 0.22 K (Tmb) at 230 GHz and 0.11 K at 115 GHz after an integration time of 3 min."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "SEST 110 GHz",
+    "spectral_coverage": "13CO(1-0) (110 GHz)",
+    "sensitivity": "rms 0.10 K at 0.46 km s-1",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "The rms noise temperature of the 13 CO(2-1) spectra was 0.20 K and 0.10 K for 13 CO(1-0) after an integration time of 6 min."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "SEST 220 GHz",
+    "spectral_coverage": "13CO(2-1) (220 GHz)",
+    "sensitivity": "rms 0.20 K at 0.35 km s-1",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "The rms noise temperature of the 13 CO(2-1) spectra was 0.20 K and 0.10 K for 13 CO(1-0) after an integration time of 6 min."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "WR55"
+    ],
+    "facility": "NANTEN 4-m",
+    "spectral_coverage": "12CO(1-0)",
+    "sensitivity": "",
+    "beam": "2.6'",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "Intermediate angular resolution 12 CO(1-0) data obtained with the 4-m NANTEN millimeter-wave telescope of Nagoya University"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR55",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "molecular gas at -56 to -33 km s-1 surrounding the western (brightest) section of the ring nebula RCW78; a few weak patches in the eastern section",
+    "facility": "SEST, NANTEN",
+    "observations": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "1.3e5",
+      "error": "0.5e5",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "CO X-factor N(H2)=2.3e20 ICO, NANTEN data, d=5 kpc",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "with a total molecular mass of (1.3±0.5)×10 5 M⊙, mainly connected to the western section"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "6.6e21",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2 (mean H2 column density)",
+      "method": "CO X-factor, NANTEN 12CO(1-0)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6.1",
+       "quote": "The corresponding values derived from the NANTEN data are: NH2 = 6.6 × 10 21 cm -2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "5 - 10",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE, optically thick 12CO(2-1)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6.1",
+       "quote": "Texc in these regions are about 5-10 K, while optical depths τ( 12 CO) ≃ 9-24."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "10",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "12CO(2-1)/12CO(1-0) ratio 0.6-0.8, LVG comparison (approximate)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 6.1",
+       "quote": "The ratios obtained range between 0.6 to 0.8 and are consistent with low ratio gas (LRG), usually subthermally excited, with kinetic temperatures of about 10K"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "[12CO]/[13CO]",
+      "method": "adopted from Langer & Penzias 1990 for optical depth derivation",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6.1",
+       "quote": "[ 12 CO]/[ 13 CO] = 70 is the isotope ratio (Langer & Penzias 1990)"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "270",
+      "error": "60",
+      "limit": "none",
+      "unit": "cm-3 (mean H2 volume density)",
+      "method": "NANTEN mass distributed within 11.8 arcmin radius",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6.1",
+       "quote": "A volume density n ≃ 270±60 cm -3 was estimated by distributing the molecular material within a region of 11. ′ 8 in radius."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "The CO emission distribution in the whole velocity range and its comparison with the ionized gas indicates that the molecular material detected from -57 to -33 km s -1 is very probably associated with the nebula."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1.3e5",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.6e21",
+       "tokens": [
+        "6.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5 - 10",
+       "tokens": [
+        "5",
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "WR55",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "two positions with strong 12CO in the western section",
+    "facility": "SEST",
+    "observations": [
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "5 - 10",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE Texc from 12CO(2-1), used for 13CO optical depth",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6.1",
+       "quote": "Texc in these regions are about 5-10 K, while optical depths τ( 12 CO) ≃ 9-24."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Table 2",
+     "quote": "| 13 CO(1-0) |      1.4 |            -38.0 |             1.0 |                1.4 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": [
+      {
+       "value": "5 - 10",
+       "tokens": [
+        "5",
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR55",
+    "param": "spectral_type",
+    "value": "WN7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "distance",
+    "value": "5.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "adopted ±1.0 kpc from the available estimates",
+    "audit": {
+     "tokens": [
+      "5.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "mass_loss_rate",
+    "value": "log Mdot = -4.2",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6.3e-05,
+    "origin": "adopted",
+    "cited": "Hamann et al. 1993",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "mass_loss_rate",
+    "value": "(1-3)e-5",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 2e-05,
+    "origin": "adopted",
+    "cited": "Nugis & Lamers 2000, Cappa et al. 2004",
+    "note": "conservative value used for the energetics",
+    "audit": {
+     "tokens": [
+      "1",
+      "3",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "shell_mass",
+    "value": "1.3e5",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 130000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular mass, NANTEN data",
+    "audit": {
+     "tokens": [
+      "1.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "shell_size",
+    "value": "22",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of the bubble, 15 arcmin at 5 kpc",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "distance",
+    "value": "4.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "Georgelin et al. 1988",
+    "note": "spectrophotometric distance",
+    "audit": {
+     "tokens": [
+      "4.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "distance",
+    "value": "5.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.5,
+    "origin": "adopted",
+    "cited": "Conti & Vacca 1990",
+    "note": "spectrophotometric distance",
+    "audit": {
+     "tokens": [
+      "5.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "distance",
+    "value": "6.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "spectrophotometric distance",
+    "audit": {
+     "tokens": [
+      "6.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "distance",
+    "value": "4.5-5.0",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 4.75,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from 2MASS Ks and Crowther et al. 2006 calibration",
+    "audit": {
+     "tokens": [
+      "4.5",
+      "5.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "distance",
+    "value": "4.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "near kinematic distance of molecular gas at -45 km/s",
+    "audit": {
+     "tokens": [
+      "4.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "distance",
+    "value": "6.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "far kinematic distance of molecular gas at -45 km/s",
+    "audit": {
+     "tokens": [
+      "6.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "expansion_velocity",
+    "value": "1000 - 1200",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 1100,
+    "origin": "adopted",
+    "cited": "Hamann et al. 1993, Rochowicz & Niedzielski 1995, Niedzielski & Skórzyński 2002",
+    "note": "terminal wind velocity from CIV P Cyg profile",
+    "audit": {
+     "tokens": [
+      "1000",
+      "1200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "expansion_velocity",
+    "value": "1100",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 1100,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal wind velocity adopted for energetics",
+    "audit": {
+     "tokens": [
+      "1100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "expansion_velocity",
+    "value": "5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumed bubble expansion velocity",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "mass_loss_rate",
+    "value": "2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-06,
+    "origin": "adopted",
+    "cited": "Prinja et al. 1990; Lamers & Leitherer 1993",
+    "note": "mean value for the O-type progenitor phase",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "shell_mass",
+    "value": "3.0e4",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 30000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular mass from SEST data, ±1.2e4",
+    "audit": {
+     "tokens": [
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "shell_mass",
+    "value": "(3-5)e3",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 4000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ionized mass of the nebula",
+    "audit": {
+     "tokens": [
+      "3",
+      "5",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "shell_size",
+    "value": "15",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner radius of the shell, 10 arcmin at 5 kpc",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR55",
+    "param": "age",
+    "value": "2.4e6",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 2400000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of the wind-blown bubble",
+    "audit": {
+     "tokens": [
+      "2.4"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2009,
+ "audit_summary": {
+  "exact": 2
+ }
+}

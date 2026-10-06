@@ -1,0 +1,82 @@
+{
+ "bibcode": "2009A&A...498..127V",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6c4f39434df8e9d32db1995dd743ca1c02e07e83def380bb01ba4089f3b5c169",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 62157,
+    "sha256": "a549cbf0b6964586a2d7d686bde946db56ee816f3ff7405a758d073c20819ecd"
+   }
+  },
+  "source_sha256": "a549cbf0b6964586a2d7d686bde946db56ee816f3ff7405a758d073c20819ecd",
+  "started": "2026-10-05T10:46:20+00:00",
+  "finished": "2026-10-05T10:46:39+00:00",
+  "conversation_id": "b4547031-4d3f-4a8b-a371-ab2e43dfe37c",
+  "usage": {
+   "input_tokens": 32999,
+   "output_tokens": 1542,
+   "thinking_tokens": 946,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 32997,
+   "total_tokens": 34541,
+   "cost_usd": 0.294824
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T10:46:39+00:00",
+    "seconds": 19.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "b4547031-4d3f-4a8b-a371-ab2e43dfe37c",
+    "usage": {
+     "input_tokens": 32999,
+     "output_tokens": 1542,
+     "thinking_tokens": 946,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 32997,
+     "total_tokens": 34541,
+     "cost_usd": 0.294824
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2009A&A...498..127V\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-PHOT\",\"reason\":\"The paper models dust in ISO-SWS spectra of 27 red supergiants and treats the molecular bands as photospheric; the only hint of molecules above the photosphere is CO excess in residuals averaged over the whole sample, and it is not assigned to any individual star.\",\"evidence\":{\"page\":8,\"location\":\"Sect. 6.1\",\"quote\":\"The ISO spectra up to 8 µm are dominated by photospheric and possibly continuum dust emission. The observed spectral features should therefore mainly be photospheric molecular absorption bands.\"}},\"targets\":[],\"paper_notes\":\"The paper models dust composition from ISO-SWS 2–45 µm spectra of 27 red supergiants. Its molecular content is limited to photospheric absorption bands and a sample-averaged residual: 'strong additional absorption by CO and maybe also some water and OH', where the water and OH are attributed to atmosphere-model shortcomings. No individual star has a circumstellar molecular detection, so no records were extracted. This is a borderline exclusion: Sect. 6.1 does say that cool CO lies above the photosphere, but only in the average over the sample.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2009A&A...498..127V",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-PHOT",
+   "reason": "The paper models dust in ISO-SWS spectra of 27 red supergiants and treats the molecular bands as photospheric; the only hint of molecules above the photosphere is CO excess in residuals averaged over the whole sample, and it is not assigned to any individual star.",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 6.1",
+    "quote": "The ISO spectra up to 8 µm are dominated by photospheric and possibly continuum dust emission. The observed spectral features should therefore mainly be photospheric molecular absorption bands."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 8
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper models dust composition from ISO-SWS 2–45 µm spectra of 27 red supergiants. Its molecular content is limited to photospheric absorption bands and a sample-averaged residual: 'strong additional absorption by CO and maybe also some water and OH', where the water and OH are attributed to atmosphere-model shortcomings. No individual star has a circumstellar molecular detection, so no records were extracted. This is a borderline exclusion: Sect. 6.1 does say that cool CO lies above the photosphere, but only in the average over the sample.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2009,
+ "audit_summary": {}
+}

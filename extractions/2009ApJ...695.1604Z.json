@@ -1,0 +1,2077 @@
+{
+ "bibcode": "2009ApJ...695.1604Z",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "8f3c504de55a63135e00368f1380792104323560d3c85cd05dfe90aedc41ca60",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 67525,
+    "sha256": "cbbb6ff02f21b8893d46e883d871f854b2a086346310f882a75a0a9f5fff7641"
+   }
+  },
+  "source_sha256": "cbbb6ff02f21b8893d46e883d871f854b2a086346310f882a75a0a9f5fff7641",
+  "started": "2026-10-05T10:50:29+00:00",
+  "finished": "2026-10-05T10:52:24+00:00",
+  "conversation_id": "884f9fbe-2224-4229-a078-18aa57f630ae",
+  "usage": {
+   "input_tokens": 37877,
+   "output_tokens": 12173,
+   "thinking_tokens": 4151,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33088,
+   "total_tokens": 50050,
+   "cost_usd": 0.5091294
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-05T10:52:06+00:00",
+    "seconds": 97.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "884f9fbe-2224-4229-a078-18aa57f630ae",
+    "usage": {
+     "input_tokens": 37877,
+     "output_tokens": 12173,
+     "thinking_tokens": 4151,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33088,
+     "total_tokens": 50050,
+     "cost_usd": 0.5091294
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "9d2ccffbaadd4320ffe21c6632fe120646fbe94dc07558a3e6bbbbedf7a494e2",
+   "notes": "Added the HCO+ shell-model abundance (5e-9) for VY CMa, the 42 and 38 km/s red/blue outflow expansion velocities for VY CMa, and the NML Cyg systemic velocity (-5 km/s, from Fig. 5).",
+   "added": [
+    "quantity VY CMa HCO+ abundance=5e-9",
+    "parameter VY CMa expansion_velocity=42",
+    "parameter VY CMa expansion_velocity=38",
+    "parameter NML Cyg systemic_velocity=-5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-05T10:52:24+00:00",
+     "seconds": 18.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "be6d70be-f879-4f07-a717-943156b7bd59",
+     "usage": {
+      "input_tokens": 74856,
+      "output_tokens": 1852,
+      "thinking_tokens": 768,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 71547,
+      "total_tokens": 76708,
+      "cost_usd": 0.6100854
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2009ApJ...695.1604Z",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ARO observations and radiative-transfer modelling of molecular lines in the circumstellar envelopes of the red supergiants VY CMa and NML Cyg.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Observations of the carbon-bearing molecules CO, HCN, CS, HNC, CN, and HCO + have been conducted toward the circumstellar envelope of the oxygen-rich red supergiant star, VY Canis Majoris (VY CMa), using the Arizona Radio Observatory (ARO)."
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports ARO 12 m and SMT observations of CO, HCN, CS, HNC, CN and HCO+ toward the red supergiant VY CMa, and of CO and HCN toward NML Cyg, with non-LTE modelling to get abundances for each of VY CMa's three outflows. The AGB comparison stars (TX Cam, IK Tau, W Hya) are excluded because they are not massive stars; SO2 and Na37Cl are recorded only as blended or contaminating lines in VY CMa.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "ARO 12 m 3 mm",
+    "spectral_coverage": "HCN J=1-0 88631.6 MHz, HNC J=1-0 90663.6 MHz, HCO+ J=1-0 89188.5 MHz, CN N=1-0 113490.9 MHz, CO J=1-0 115271.2 MHz",
+    "sensitivity": "",
+    "beam": "55-71\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| VY CMa   | HCN b      | J = 1→0                   |           88631.6 |       0.90 |          71 |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m 2 mm",
+    "spectral_coverage": "CS J=3-2 146969.0 MHz, HCO+ J=2-1 178375.1 MHz",
+    "sensitivity": "",
+    "beam": "35-43\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| VY CMa   | CS b       | J = 3→2                   |          146969.0 |       0.75 |          43 |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 1 mm (ALMA Band 6 receiver)",
+    "spectral_coverage": "CO J=2-1 230538.0 MHz, HCN J=3-2 265886.4 MHz, CS J=5-4 244935.6 MHz, HNC J=3-2 271981.1 MHz, CN N=2-1 226658.9/226876.4 MHz, HCO+ J=3-2 267557.6 MHz",
+    "sensitivity": "",
+    "beam": "28-33\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| VY CMa   |            | J = 2→1                   |          230538.0 |       0.78 |          33 |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 0.8 mm",
+    "spectral_coverage": "340-360 GHz",
+    "sensitivity": "",
+    "beam": "21-22\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Measurements at 0.8 mm (340-360 GHz) were carried out using a double-sideband dual-polarization receiver."
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 0.4 mm (ALMA Band 9 mixers)",
+    "spectral_coverage": "620 to 710 GHz",
+    "sensitivity": "Tsys ∼ 1600 K, DSB",
+    "beam": "11\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "A new receiver operating from 620 to 710 GHz was used to obtain spectra of the CO: J = 6 → 5 transition at 691 GHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "spherical flow, redshifted and blueshifted outflows",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-5 - 2e-4",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer (Bieging & Tafalla 1993)",
+      "components": "3 outflows; spherical flow minimum (Table 5), redshifted flow maximum (text)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "| VY CMa   | 4 × 10 -5 a"
+      },
+      "evidence_max": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "in the redshifted flow, where f (CO/H2) ∼ 2 × 10 -4"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=3-2"
+    ],
+    "region": "all three outflows (spherical, red, blue)",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.2e-6 - 7.5e-6",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "f (HCN/H2) ∼ 1.2-7.5 × 10 -6"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.03 - 0.09",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to CO",
+      "method": "non-LTE radiative transfer",
+      "components": "spherical 0.03, red 0.04, blue 0.09 (Table 5)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "0.03 a , 0.04 b , 0.09 c"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "150 - 190",
+      "error": "",
+      "limit": "range",
+      "unit": "[HCN]/[HNC], relative to HNC",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "resulting in a [HCN]/[HNC] ratio of ∼ 150-190"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=3-2"
+    ],
+    "region": "red- and blueshifted winds only",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-8 - 5e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "HNC was only observed in the blue and redshifted winds, with f ∼ 4-5 × 10 -8"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2",
+     "J=5-4"
+    ],
+    "region": "all three outflows; confined, r ~ 0.5\"",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2e-7 - 6e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.1",
+       "quote": "Its abundance falls in the range f ∼ 2-6 × 10 -7"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=1-0 J=3/2-1/2",
+     "N=2-1 J=3/2-1/2",
+     "N=2-1 J=5/2-3/2"
+    ],
+    "region": "spherical flow (fitted only with spherical component), r ~ 5.5\"",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.8e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer, including Bachiller et al. (1997) 30 m data",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.1",
+       "quote": "The resulting abundance is f ∼ 1.8 × 10 -8 for a source radius"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.01",
+      "error": "",
+      "limit": "none",
+      "unit": "[CN]/[HCN], relative to HCN",
+      "method": "",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 5.3",
+       "quote": "Our observations of VY CMa suggests a [CN]/ [HCN] ratio of ∼0.01 in this star"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "all three outflows, extent comparable to CO",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "0.4e-8 - 1.6e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "HCO + is present in all three outflows with f ∼ 0.4-1.6 × 10 -8"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Four transitions were observed for HCO + in VY CMa, the first definitive identification of this ion in a circumstellar envelope."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13(3,11)-13(2,12)",
+     "10(4,6)-10(3,7)",
+     "244254 MHz line"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     2,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "The other two transitions are contaminated by the JKa,Kc = 133,11-132,12 and 104,6-103,7 lines of SO2 near 267537 and 356755 MHz, respectively."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Fig. 4 caption",
+     "quote": "Features due to Na 37 Cl and an unidentified molecule, labeled \"U,\" are present in the J = 3 → 2 spectrum."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=6-5"
+    ],
+    "region": "single spherical outflow",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "8e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "| NML Cyg  | 8 × 10 -5"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 270 (1e16/r)^0.5 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| NML Cyg  |            1700 | 2.0 × 10 -4       |                31 | 5 × 10 15     |         400 | 270 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "CO and HCN were also observed toward the O-rich shells of NML Cyg, TX Cam, IK Tau, and W Hya."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=3-2"
+    ],
+    "region": "single spherical outflow",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "| NML Cyg  | 8 × 10 -5        | 3.6 × 10 17        | 28               | 2.0 × 10 -6"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.03",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "| NML Cyg  | 8 × 10 -5        | 3.6 × 10 17        | 28               | 2.0 × 10 -6        | 1.5 × 10 17         | 11                | 0.03"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 270 (1e16/r)^0.5 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| NML Cyg  |            1700 | 2.0 × 10 -4       |                31 | 5 × 10 15     |         400 | 270 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "CO and HCN were also observed toward the O-rich shells of NML Cyg, TX Cam, IK Tau, and W Hya."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "Red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zubko et al. (2004)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2.0e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 200000000000000,
+    "origin": "adopted",
+    "cited": "Zubko et al. (2004)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Zubko et al. (2004)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "spherical flow; red flow 42 km/s and blue flow 38 km/s from cone modelling"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "19",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "VLSR"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "Red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 260000000000000,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "van Loon et al. 2005",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "31",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 31,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2009ApJ...695.1604Z\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ARO observations and radiative-transfer modelling of molecular lines in the circumstellar envelopes of the red supergiants VY CMa and NML Cyg.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Observations of the carbon-bearing molecules CO, HCN, CS, HNC, CN, and HCO + have been conducted toward the circumstellar envelope of the oxygen-rich red supergiant star, VY Canis Majoris (VY CMa), using the Arizona Radio Observatory (ARO).\"}},\"targets\":[\"VY CMa\",\"NML Cyg\"],\"paper_notes\":\"The paper reports ARO 12 m and SMT observations of CO, HCN, CS, HNC, CN and HCO+ toward the red supergiant VY CMa, and of CO and HCN toward NML Cyg, with non-LTE modelling to get abundances for each of VY CMa's three outflows. The AGB comparison stars (TX Cam, IK Tau, W Hya) are excluded because they are not massive stars; SO2 and Na37Cl are recorded only as blended or contaminating lines in VY CMa.\",\"observations\":[{\"targets\":[\"VY CMa\",\"NML Cyg\"],\"facility\":\"ARO 12 m 3 mm\",\"spectral_coverage\":\"HCN J=1-0 88631.6 MHz, HNC J=1-0 90663.6 MHz, HCO+ J=1-0 89188.5 MHz, CN N=1-0 113490.9 MHz, CO J=1-0 115271.2 MHz\",\"sensitivity\":\"\",\"beam\":\"55-71\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"| VY CMa   | HCN b      | J = 1→0                   |           88631.6 |       0.90 |          71 |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ARO 12 m 2 mm\",\"spectral_coverage\":\"CS J=3-2 146969.0 MHz, HCO+ J=2-1 178375.1 MHz\",\"sensitivity\":\"\",\"beam\":\"35-43\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"| VY CMa   | CS b       | J = 3→2                   |          146969.0 |       0.75 |          43 |\"}},{\"targets\":[\"VY CMa\",\"NML Cyg\"],\"facility\":\"ARO SMT 1 mm (ALMA Band 6 receiver)\",\"spectral_coverage\":\"CO J=2-1 230538.0 MHz, HCN J=3-2 265886.4 MHz, CS J=5-4 244935.6 MHz, HNC J=3-2 271981.1 MHz, CN N=2-1 226658.9/226876.4 MHz, HCO+ J=3-2 267557.6 MHz\",\"sensitivity\":\"\",\"beam\":\"28-33\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"| VY CMa   |            | J = 2→1                   |          230538.0 |       0.78 |          33 |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ARO SMT 0.8 mm\",\"spectral_coverage\":\"340-360 GHz\",\"sensitivity\":\"\",\"beam\":\"21-22\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Measurements at 0.8 mm (340-360 GHz) were carried out using a double-sideband dual-polarization receiver.\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"ARO SMT 0.4 mm (ALMA Band 9 mixers)\",\"spectral_coverage\":\"620 to 710 GHz\",\"sensitivity\":\"Tsys ∼ 1600 K, DSB\",\"beam\":\"11\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"A new receiver operating from 620 to 710 GHz was used to obtain spectra of the CO: J = 6 → 5 transition at 691 GHz.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\",\"J=3-2\"],\"region\":\"spherical flow, redshifted and blueshifted outflows\",\"facility\":\"ARO 12 m, ARO SMT\",\"observations\":[0,2,3],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4e-5 - 2e-4\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer (Bieging & Tafalla 1993)\",\"components\":\"3 outflows; spherical flow minimum (Table 5), redshifted flow maximum (text)\",\"evidence\":{\"page\":8,\"location\":\"Table 5\",\"quote\":\"| VY CMa   | 4 × 10 -5 a\"},\"evidence_max\":{\"page\":6,\"location\":\"Sect. 5.1\",\"quote\":\"in the redshifted flow, where f (CO/H2) ∼ 2 × 10 -4\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"230\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + .\"}},{\"target\":\"VY CMa\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=3-2\"],\"region\":\"all three outflows (spherical, red, blue)\",\"facility\":\"ARO 12 m, ARO SMT\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.2e-6 - 7.5e-6\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer\",\"evidence\":{\"page\":6,\"location\":\"Sect. 5.1\",\"quote\":\"f (HCN/H2) ∼ 1.2-7.5 × 10 -6\"}},{\"kind\":\"abundance_ratio\",\"value\":\"0.03 - 0.09\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to CO\",\"method\":\"non-LTE radiative transfer\",\"components\":\"spherical 0.03, red 0.04, blue 0.09 (Table 5)\",\"evidence\":{\"page\":8,\"location\":\"Table 5\",\"quote\":\"0.03 a , 0.04 b , 0.09 c\"}},{\"kind\":\"abundance_ratio\",\"value\":\"150 - 190\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"[HCN]/[HNC], relative to HNC\",\"method\":\"\",\"evidence\":{\"page\":6,\"location\":\"Sect. 5.1\",\"quote\":\"resulting in a [HCN]/[HNC] ratio of ∼ 150-190\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"230\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + .\"}},{\"target\":\"VY CMa\",\"species\":\"HNC\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=3-2\"],\"region\":\"red- and blueshifted winds only\",\"facility\":\"ARO 12 m, ARO SMT\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4e-8 - 5e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer\",\"evidence\":{\"page\":6,\"location\":\"Sect. 5.1\",\"quote\":\"HNC was only observed in the blue and redshifted winds, with f ∼ 4-5 × 10 -8\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"230\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + .\"}},{\"target\":\"VY CMa\",\"species\":\"CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\",\"J=5-4\"],\"region\":\"all three outflows; confined, r ~ 0.5\\\"\",\"facility\":\"ARO 12 m, ARO SMT\",\"observations\":[1,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2e-7 - 6e-7\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer\",\"evidence\":{\"page\":8,\"location\":\"Sect. 5.1\",\"quote\":\"Its abundance falls in the range f ∼ 2-6 × 10 -7\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"230\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + .\"}},{\"target\":\"VY CMa\",\"species\":\"CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=1-0 J=3/2-1/2\",\"N=2-1 J=3/2-1/2\",\"N=2-1 J=5/2-3/2\"],\"region\":\"spherical flow (fitted only with spherical component), r ~ 5.5\\\"\",\"facility\":\"ARO 12 m, ARO SMT\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.8e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer, including Bachiller et al. (1997) 30 m data\",\"evidence\":{\"page\":8,\"location\":\"Sect. 5.1\",\"quote\":\"The resulting abundance is f ∼ 1.8 × 10 -8 for a source radius\"}},{\"kind\":\"abundance_ratio\",\"value\":\"0.01\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"[CN]/[HCN], relative to HCN\",\"method\":\"\",\"evidence\":{\"page\":9,\"location\":\"Sect. 5.3\",\"quote\":\"Our observations of VY CMa suggests a [CN]/ [HCN] ratio of ∼0.01 in this star\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"230\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + .\"}},{\"target\":\"VY CMa\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"all three outflows, extent comparable to CO\",\"facility\":\"ARO 12 m, ARO SMT\",\"observations\":[0,1,2,3],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"0.4e-8 - 1.6e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"HCO + is present in all three outflows with f ∼ 0.4-1.6 × 10 -8\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"230\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Four transitions were observed for HCO + in VY CMa, the first definitive identification of this ion in a circumstellar envelope.\"}},{\"target\":\"VY CMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"13(3,11)-13(2,12)\",\"10(4,6)-10(3,7)\",\"244254 MHz line\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[2,3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"The other two transitions are contaminated by the JKa,Kc = 133,11-132,12 and 104,6-103,7 lines of SO2 near 267537 and 356755 MHz, respectively.\"}},{\"target\":\"VY CMa\",\"species\":\"Na37Cl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Fig. 4 caption\",\"quote\":\"Features due to Na 37 Cl and an unidentified molecule, labeled \\\"U,\\\" are present in the J = 3 → 2 spectrum.\"}},{\"target\":\"NML Cyg\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\",\"J=6-5\"],\"region\":\"single spherical outflow\",\"facility\":\"ARO 12 m, ARO SMT\",\"observations\":[0,2,4],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"8e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer\",\"evidence\":{\"page\":8,\"location\":\"Table 5\",\"quote\":\"| NML Cyg  | 8 × 10 -5\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"270\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted profile Tgas = 270 (1e16/r)^0.5 (Zubko et al. 2004)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| NML Cyg  |            1700 | 2.0 × 10 -4       |                31 | 5 × 10 15     |         400 | 270 ( 10 16 r )γ   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"CO and HCN were also observed toward the O-rich shells of NML Cyg, TX Cam, IK Tau, and W Hya.\"}},{\"target\":\"NML Cyg\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=3-2\"],\"region\":\"single spherical outflow\",\"facility\":\"ARO 12 m, ARO SMT\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.0e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer\",\"evidence\":{\"page\":8,\"location\":\"Table 5\",\"quote\":\"| NML Cyg  | 8 × 10 -5        | 3.6 × 10 17        | 28               | 2.0 × 10 -6\"}},{\"kind\":\"abundance_ratio\",\"value\":\"0.03\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to CO\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Table 5\",\"quote\":\"| NML Cyg  | 8 × 10 -5        | 3.6 × 10 17        | 28               | 2.0 × 10 -6        | 1.5 × 10 17         | 11                | 0.03\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"270\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted profile Tgas = 270 (1e16/r)^0.5 (Zubko et al. 2004)\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| NML Cyg  |            1700 | 2.0 × 10 -4       |                31 | 5 × 10 15     |         400 | 270 ( 10 16 r )γ   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"CO and HCN were also observed toward the O-rich shells of NML Cyg, TX Cam, IK Tau, and W Hya.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"Red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Zubko et al. (2004)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"2.0e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":200000000000000,\"origin\":\"adopted\",\"cited\":\"Zubko et al. (2004)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"adopted\",\"cited\":\"Zubko et al. (2004)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2.0e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2005\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"20\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"spherical flow; red flow 42 km/s and blue flow 38 km/s from cone modelling\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"19\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":19,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"VLSR\"},{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"Red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1997)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"radius\",\"value\":\"2.6e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":260000000000000,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1997)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"teff\",\"value\":\"2500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1997)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1700\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"2.0e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"van Loon et al. 2005\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"31\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":31,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2009ApJ...695.1604Z",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ARO observations and radiative-transfer modelling of molecular lines in the circumstellar envelopes of the red supergiants VY CMa and NML Cyg.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Observations of the carbon-bearing molecules CO, HCN, CS, HNC, CN, and HCO + have been conducted toward the circumstellar envelope of the oxygen-rich red supergiant star, VY Canis Majoris (VY CMa), using the Arizona Radio Observatory (ARO)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports ARO 12 m and SMT observations of CO, HCN, CS, HNC, CN and HCO+ toward the red supergiant VY CMa, and of CO and HCN toward NML Cyg, with non-LTE modelling to get abundances for each of VY CMa's three outflows. The AGB comparison stars (TX Cam, IK Tau, W Hya) are excluded because they are not massive stars; SO2 and Na37Cl are recorded only as blended or contaminating lines in VY CMa.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "ARO 12 m 3 mm",
+    "spectral_coverage": "HCN J=1-0 88631.6 MHz, HNC J=1-0 90663.6 MHz, HCO+ J=1-0 89188.5 MHz, CN N=1-0 113490.9 MHz, CO J=1-0 115271.2 MHz",
+    "sensitivity": "",
+    "beam": "55-71\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| VY CMa   | HCN b      | J = 1→0                   |           88631.6 |       0.90 |          71 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m 2 mm",
+    "spectral_coverage": "CS J=3-2 146969.0 MHz, HCO+ J=2-1 178375.1 MHz",
+    "sensitivity": "",
+    "beam": "35-43\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| VY CMa   | CS b       | J = 3→2                   |          146969.0 |       0.75 |          43 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 1 mm (ALMA Band 6 receiver)",
+    "spectral_coverage": "CO J=2-1 230538.0 MHz, HCN J=3-2 265886.4 MHz, CS J=5-4 244935.6 MHz, HNC J=3-2 271981.1 MHz, CN N=2-1 226658.9/226876.4 MHz, HCO+ J=3-2 267557.6 MHz",
+    "sensitivity": "",
+    "beam": "28-33\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "| VY CMa   |            | J = 2→1                   |          230538.0 |       0.78 |          33 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 0.8 mm",
+    "spectral_coverage": "340-360 GHz",
+    "sensitivity": "",
+    "beam": "21-22\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Measurements at 0.8 mm (340-360 GHz) were carried out using a double-sideband dual-polarization receiver."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 0.4 mm (ALMA Band 9 mixers)",
+    "spectral_coverage": "620 to 710 GHz",
+    "sensitivity": "Tsys ∼ 1600 K, DSB",
+    "beam": "11\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "A new receiver operating from 620 to 710 GHz was used to obtain spectra of the CO: J = 6 → 5 transition at 691 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "spherical flow, redshifted and blueshifted outflows",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-5 - 2e-4",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer (Bieging & Tafalla 1993)",
+      "components": "3 outflows; spherical flow minimum (Table 5), redshifted flow maximum (text)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "| VY CMa   | 4 × 10 -5 a"
+      },
+      "evidence_max": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "in the redshifted flow, where f (CO/H2) ∼ 2 × 10 -4"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "4e-5 - 2e-4",
+       "tokens": [
+        "4",
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 6
+       }
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=3-2"
+    ],
+    "region": "all three outflows (spherical, red, blue)",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.2e-6 - 7.5e-6",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "f (HCN/H2) ∼ 1.2-7.5 × 10 -6"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.03 - 0.09",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to CO",
+      "method": "non-LTE radiative transfer",
+      "components": "spherical 0.03, red 0.04, blue 0.09 (Table 5)",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "0.03 a , 0.04 b , 0.09 c"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "150 - 190",
+      "error": "",
+      "limit": "range",
+      "unit": "[HCN]/[HNC], relative to HNC",
+      "method": "",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "resulting in a [HCN]/[HNC] ratio of ∼ 150-190"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.2e-6 - 7.5e-6",
+       "tokens": [
+        "1.2",
+        "7.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.03 - 0.09",
+       "tokens": [
+        "0.03",
+        "0.09"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "150 - 190",
+       "tokens": [
+        "150",
+        "190"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=3-2"
+    ],
+    "region": "red- and blueshifted winds only",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-8 - 5e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "HNC was only observed in the blue and redshifted winds, with f ∼ 4-5 × 10 -8"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "4e-8 - 5e-8",
+       "tokens": [
+        "4",
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2",
+     "J=5-4"
+    ],
+    "region": "all three outflows; confined, r ~ 0.5\"",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2e-7 - 6e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.1",
+       "quote": "Its abundance falls in the range f ∼ 2-6 × 10 -7"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2e-7 - 6e-7",
+       "tokens": [
+        "2",
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=1-0 J=3/2-1/2",
+     "N=2-1 J=3/2-1/2",
+     "N=2-1 J=5/2-3/2"
+    ],
+    "region": "spherical flow (fitted only with spherical component), r ~ 5.5\"",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.8e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer, including Bachiller et al. (1997) 30 m data",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.1",
+       "quote": "The resulting abundance is f ∼ 1.8 × 10 -8 for a source radius"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.01",
+      "error": "",
+      "limit": "none",
+      "unit": "[CN]/[HCN], relative to HCN",
+      "method": "",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 5.3",
+       "quote": "Our observations of VY CMa suggests a [CN]/ [HCN] ratio of ∼0.01 in this star"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.8e-8",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.01",
+       "tokens": [
+        "0.01"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "all three outflows, extent comparable to CO",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "0.4e-8 - 1.6e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "HCO + is present in all three outflows with f ∼ 0.4-1.6 × 10 -8"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 230 (1e16/r)^0.62 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| VY CMa   |            1500 | 2.0 × 10 -4       |                20 | 5 × 10 15     |         400 | 230 ( 10 16 r )γ   |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer, alternative shell distribution model (peak abundance at rshell = 1.4e17 cm)",
+      "components": "spherical flow only",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4 note b",
+       "quote": "b Alternative model is a shell distribution with peak abundance of f0 = 5 × 10 -9 at rshell = 1.4 × 10 17 cm (6.3 ′′ )"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Four transitions were observed for HCO + in VY CMa, the first definitive identification of this ion in a circumstellar envelope."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.4e-8 - 1.6e-8",
+       "tokens": [
+        "0.4",
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e-9",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13(3,11)-13(2,12)",
+     "10(4,6)-10(3,7)",
+     "244254 MHz line"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     2,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "The other two transitions are contaminated by the JKa,Kc = 133,11-132,12 and 104,6-103,7 lines of SO2 near 267537 and 356755 MHz, respectively."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Fig. 4 caption",
+     "quote": "Features due to Na 37 Cl and an unidentified molecule, labeled \"U,\" are present in the J = 3 → 2 spectrum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=6-5"
+    ],
+    "region": "single spherical outflow",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "8e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "| NML Cyg  | 8 × 10 -5"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 270 (1e16/r)^0.5 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| NML Cyg  |            1700 | 2.0 × 10 -4       |                31 | 5 × 10 15     |         400 | 270 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "CO and HCN were also observed toward the O-rich shells of NML Cyg, TX Cam, IK Tau, and W Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "8e-5",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=3-2"
+    ],
+    "region": "single spherical outflow",
+    "facility": "ARO 12 m, ARO SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "| NML Cyg  | 8 × 10 -5        | 3.6 × 10 17        | 28               | 2.0 × 10 -6"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.03",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Table 5",
+       "quote": "| NML Cyg  | 8 × 10 -5        | 3.6 × 10 17        | 28               | 2.0 × 10 -6        | 1.5 × 10 17         | 11                | 0.03"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted profile Tgas = 270 (1e16/r)^0.5 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| NML Cyg  |            1700 | 2.0 × 10 -4       |                31 | 5 × 10 15     |         400 | 270 ( 10 16 r )γ   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "CO and HCN were also observed toward the O-rich shells of NML Cyg, TX Cam, IK Tau, and W Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "2.0e-6",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.03",
+       "tokens": [
+        "0.03"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "Red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zubko et al. (2004)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2.0e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 200000000000000,
+    "origin": "adopted",
+    "cited": "Zubko et al. (2004)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Zubko et al. (2004)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "spherical flow; red flow 42 km/s and blue flow 38 km/s from cone modelling",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "19",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "VLSR",
+    "audit": {
+     "tokens": [
+      "19"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "Red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 260000000000000,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "van Loon et al. 2005",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "31",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 31,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "31"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "42",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 42,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "redshifted flow, cone model fit",
+    "audit": {
+     "tokens": [
+      "42"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "38",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 38,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "blueshifted flow, cone model fit",
+    "audit": {
+     "tokens": [
+      "38"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "VLSR adopted as reference in Fig. 5",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2009,
+ "audit_summary": {
+  "exact": 10
+ }
+}
