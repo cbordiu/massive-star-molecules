@@ -318,6 +318,22 @@ td.mx .n { font-size: 12px; font-variant-numeric: tabular-nums; }
 .mol-card::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 3px; background: var(--fam); }
 .mol-card .f { font-size: 22px; font-weight: 600; }
 .mol-card .n { font-size: 12.5px; color: var(--muted); min-height: 18px; }
+/* the same shade as the inventory tiles on a star page (.mol-tile), by the best status any paper reports */
+.mol-card { background: linear-gradient(160deg, color-mix(in srgb, var(--fam) 13%, var(--surface)) 0%, var(--surface) 62%); }
+.mol-card.not_detected { background: var(--surface); border-style: dashed; }
+.mol-card.not_detected::before { opacity: .35; }
+.mol-card.tentative::before { opacity: .6; }
+.mol-card.not_detected .f { color: var(--ink-2); font-weight: 500; }
+.mol-list-name { display: inline-flex; align-items: baseline; gap: 10px; color: var(--ink); white-space: nowrap; }
+.mol-list-name .f { font-size: 16px; font-weight: 600; }
+.mol-list tr.not_detected .mol-list-name .f { color: var(--ink-2); font-weight: 500; }
+.mol-list .fam-swatch { display: inline-block; vertical-align: -1px; }
+
+/* pages of a long list */
+.pager { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-top: 14px; }
+.pager .seg button { min-width: 30px; font-variant-numeric: tabular-nums; }
+.pager .seg button:disabled { opacity: .35; cursor: default; }
+.pager-size { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; }
 
 .empty { padding: 28px; text-align: center; color: var(--ink-2); }
 .note { font-size: 13.5px; color: var(--ink-2); background: var(--surface-2); border: 1px solid var(--border); border-radius: 9px; padding: 12px 14px; }

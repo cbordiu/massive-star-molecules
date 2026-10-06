@@ -152,9 +152,9 @@
   // Cards / List layout of a set of stars, shared by the home and Stars pages; one remembered choice.
   const LAYOUT_KEY = "cse-star-layout";
   const layoutSeg = () => `<div class="seg" role="group" aria-label="Layout" id="layout-seg"><button data-layout="cards">Cards</button><button data-layout="list">List</button></div>`;
-  function wireLayout(render) {
+  function wireLayout(render, key = LAYOUT_KEY) {
     let layout = "cards";
-    try { if (localStorage.getItem(LAYOUT_KEY) === "list") layout = "list"; } catch (_) {}
+    try { if (localStorage.getItem(key) === "list") layout = "list"; } catch (_) {}
     const apply = () => {
       render(layout);
       app.querySelectorAll("#layout-seg button").forEach((b) => {
@@ -168,10 +168,48 @@
     };
     app.querySelectorAll("#layout-seg button").forEach((b) => b.addEventListener("click", () => {
       layout = b.dataset.layout;
-      try { localStorage.setItem(LAYOUT_KEY, layout); } catch (_) {}
+      try { localStorage.setItem(key, layout); } catch (_) {}
       apply();
     }));
     apply();
+  }
+
+  // Pages of a long list (stars, papers, molecules): 20 per page by default, 50 or all; one remembered page size.
+  const PAGE_KEY = "cse-page-size";
+  const PAGE_SIZES = [20, 50, 0];  // 0: all
+  let pageSize = 20;
+  try { const n = Number(localStorage.getItem(PAGE_KEY)); if (localStorage.getItem(PAGE_KEY) !== null && PAGE_SIZES.includes(n)) pageSize = n; } catch (_) {}
+  // the slice of `list` on the current page; clamps state.page when the list shrinks
+  function pageOf(list, state) {
+    if (!pageSize) { state.page = 0; return list; }
+    const last = Math.max(0, Math.ceil(list.length / pageSize) - 1);
+    state.page = Math.min(Math.max(0, state.page), last);
+    return list.slice(state.page * pageSize, (state.page + 1) * pageSize);
+  }
+  function pagerHTML(state, total, noun) {
+    if (total <= PAGE_SIZES[0]) return "";
+    const pages = pageSize ? Math.ceil(total / pageSize) : 1, p = state.page;
+    const from = pageSize ? p * pageSize + 1 : 1, to = pageSize ? Math.min(total, (p + 1) * pageSize) : total;
+    const btn = (i, label, attrs = "") => `<button data-page="${i}"${attrs}>${label}</button>`;
+    return `<nav class="pager" aria-label="Pages of ${esc(noun)}">
+      <span class="small muted">${from}–${to} of ${total} ${esc(noun)}</span>
+      ${pages > 1 ? `<div class="seg">${btn(p - 1, "‹", ` aria-label="Previous page"${p === 0 ? " disabled" : ""}`)}${Array.from({ length: pages }, (_, i) =>
+        btn(i, i + 1, i === p ? ` class="on" aria-current="page"` : "")).join("")}${btn(p + 1, "›", ` aria-label="Next page"${p === pages - 1 ? " disabled" : ""}`)}</div>` : ""}
+      <span class="pager-size small muted">Per page <span class="seg" role="group" aria-label="Per page">${PAGE_SIZES.map((n) =>
+        `<button data-size="${n}"${n === pageSize ? ` class="on" aria-pressed="true"` : ` aria-pressed="false"`}>${n || "All"}</button>`).join("")}</span></span>
+    </nav>`;
+  }
+  // `root` holds the list and its pager; it is scrolled back into view when a page change leaves its top off screen
+  function wirePager(root, state, rerender) {
+    root.querySelectorAll(".pager button").forEach((b) => b.addEventListener("click", () => {
+      if (b.dataset.size != null) {
+        pageSize = Number(b.dataset.size);
+        try { localStorage.setItem(PAGE_KEY, String(pageSize)); } catch (_) {}
+        state.page = 0;
+      } else state.page = Number(b.dataset.page);
+      rerender();
+      if (root.getBoundingClientRect().top < 0) root.scrollIntoView({ block: "start" });
+    }));
   }
 
   function viewHome() {
@@ -721,14 +759,21 @@
       const qs = q.toString();
       history.replaceState(null, "", `#/stars${qs ? "?" + qs : ""}`);
     };
+    const pages = { curated: { page: 0 }, queued: { page: 0 } };
     const render = (lay = layout) => {
       layout = lay;
       const shown = rows.filter(keep);
       const curated = sorted(shown.filter((r) => r.s.status === "curated")), queued = sorted(shown.filter((r) => r.s.status !== "curated"));
-      const body = (list) => !list.length ? `<div class="empty">No star matches these filters.</div>`
-        : layout === "list" ? listHTML(list) : `<div class="grid grid-3">${list.map(card).join("")}</div>`;
-      document.getElementById("stars-curated").innerHTML = body(curated);
-      document.getElementById("stars-queued-wrap").innerHTML = queued.length ? `<h2 style="margin-top:34px">Curation queue</h2>${body(queued)}` : "";
+      const body = (list, state) => {
+        if (!list.length) return `<div class="empty">No star matches these filters.</div>`;
+        const page = pageOf(list, state);  // listHTML sorts again; the page is already in order
+        return (layout === "list" ? listHTML(page) : `<div class="grid grid-3">${page.map(card).join("")}</div>`) + pagerHTML(state, list.length, "stars");
+      };
+      const cur = document.getElementById("stars-curated"), que = document.getElementById("stars-queued-wrap");
+      cur.innerHTML = body(curated, pages.curated);
+      que.innerHTML = queued.length ? `<h2 style="margin-top:34px">Curation queue</h2>${body(queued, pages.queued)}` : "";
+      wirePager(cur, pages.curated, render);
+      wirePager(que, pages.queued, render);
       document.getElementById("f-count").textContent = `${shown.length} of ${rows.length} stars`;
       app.querySelectorAll(".star-list button.sort").forEach((b) => b.addEventListener("click", () => {
         const col = COLS.find((c) => c.k === b.dataset.sort);
@@ -736,6 +781,7 @@
         sort.k = col.k;
         const o = document.getElementById("f-order");
         if ([...o.options].some((x) => x.value === sort.k)) o.value = sort.k;
+        pages.curated.page = pages.queued.page = 0;
         urlState(); render();
       }));
       app.querySelectorAll(".star-list tbody tr[data-href]").forEach((tr) => tr.addEventListener("click", (e) => {
@@ -748,6 +794,7 @@
         nomass: v("f-nomass").checked, det: v("f-det").checked, maser: v("f-maser").checked, search: v("f-search").checked });
       const k = v("f-order").value;
       if (k !== sort.k) { sort.k = k; sort.dir = COLS.find((c) => c.k === k).desc ? -1 : 1; }
+      pages.curated.page = pages.queued.page = 0;
       urlState(); render();
     };
     app.querySelectorAll("#star-filters select, #star-filters input").forEach((el) => el.addEventListener(el.type === "number" ? "input" : "change", read));
@@ -755,6 +802,7 @@
       Object.assign(f, { cls: "", sp: "", fam: "", mmin: "", mmax: "", nomass: false, det: false, maser: false, search: false });
       app.querySelectorAll("#star-filters select").forEach((el) => { el.value = el.id === "f-order" ? sort.k : ""; });
       app.querySelectorAll("#star-filters input").forEach((el) => { if (el.type === "checkbox") el.checked = false; else el.value = ""; });
+      pages.curated.page = pages.queued.page = 0;
       urlState(); render();
     });
     wireLayout(render);
@@ -1524,27 +1572,58 @@
   }
 
   function viewMolecules() {
-    const agg = aggregate(A.records);
+    // one flat list in family order, so a page can span families; each page is grouped again under family headings
+    const items = FAMILIES.flatMap((f) => aggregate(A.records).filter((a) => sp(a.key).family === f)
+      .sort((a, b) => sp(a.key).parent.localeCompare(sp(b.key).parent) || sp(a.key).isotopologue - sp(b.key).isotopologue));
+    const href = (a) => `#/molecule/${encodeURIComponent(a.key)}`;
+    const nameOf = (m) => esc(m.name || (m.isotopologue ? `isotopologue of ${m.parent}` : ""));
+    const metaOf = (m) => m.molecular_class ? "molecular class" : `${m.mass ? `${m.mass.toFixed(2)} u · ` : ""}${m.n_atoms} atoms${m.charge ? " · ion" : ""}`;
+    // the shade follows the best status any paper reports, as on the star pages
+    const card = (a) => {
+      const m = sp(a.key);
+      return `<a class="card mol-card ${a.status}" style="--fam:${famVar(m.family)}" href="${href(a)}">
+        <div class="f">${m.html}</div>
+        <div class="n">${nameOf(m)}</div>
+        <div class="mol-card-meta">${metaOf(m)}</div>
+        <div class="mol-card-foot">${starCounts(a.key)}<span class="small muted">${plural(a.papers.size, "paper")}</span></div>
+      </a>`;
+    };
+    const cardsHTML = (page) => FAMILIES.map((f) => {
+      const list = page.filter((a) => sp(a.key).family === f);
+      return list.length ? `<section style="margin-top:26px"><h3 style="margin-bottom:12px;display:flex;align-items:center;gap:8px"><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}</h3>
+        <div class="mol-grid">${list.map(card).join("")}</div></section>` : "";
+    }).join("");
+    const listHTML = (page) => `<div class="card" style="margin-top:26px"><div class="table-wrap"><table class="star-list mol-list">
+      <thead><tr><th>Species</th><th>Family</th><th>Properties</th><th>Stars with a record</th><th class="num">Papers</th></tr></thead>
+      <tbody>${page.map((a) => {
+        const m = sp(a.key);
+        return `<tr data-href="${href(a)}" class="${a.status}">
+          <td><a class="mol-list-name" href="${href(a)}"><span class="f">${m.html}</span><span class="small muted">${nameOf(m)}</span></a></td>
+          <td class="small"><span class="fam-swatch" style="background:${famVar(m.family)}"></span> ${esc(m.family)}</td>
+          <td class="small muted">${metaOf(m)}</td>
+          <td>${starCounts(a.key)}</td>
+          <td class="num">${a.papers.size}</td>
+        </tr>`;
+      }).join("")}</tbody></table></div></div>`;
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Molecules</div>
-      <h1>Molecules</h1>
-      <p class="lede" style="margin:10px 0 18px">Every species and isotopologue with at least one record in the atlas. Each card counts the stars with a record of the species, by the best status any paper reports: detected, tentative, or upper limits only. Stars without a record are not counted.</p>
+      <div class="toolbar"><h1 style="margin:0">Molecules</h1>${layoutSeg()}</div>
+      <p class="lede" style="margin:10px 0 18px">Every species and isotopologue with at least one record in the atlas. Each entry counts the stars with a record of the species, by the best status any paper reports: detected, tentative, or upper limits only. Stars without a record are not counted.</p>
       <div style="max-width:520px;margin-bottom:26px">${searchBox("mq", "Filter molecules…")}</div>
-      ${FAMILIES.map((f) => {
-        const items = agg.filter((a) => sp(a.key).family === f).sort((a, b) => sp(a.key).parent.localeCompare(sp(b.key).parent) || sp(a.key).isotopologue - sp(b.key).isotopologue);
-        if (!items.length) return "";
-        return `<section style="margin-top:26px"><h3 style="margin-bottom:12px;display:flex;align-items:center;gap:8px"><span class="fam-swatch" style="background:${famVar(f)}"></span>${f}</h3>
-          <div class="mol-grid">${items.map((a) => {
-            const m = sp(a.key);
-            return `<a class="card mol-card" style="--fam:${famVar(f)}" href="#/molecule/${encodeURIComponent(a.key)}">
-              <div class="f">${m.html}</div>
-              <div class="n">${esc(m.name || (m.isotopologue ? `isotopologue of ${m.parent}` : ""))}</div>
-              <div class="mol-card-meta">${m.molecular_class ? "molecular class" : `${m.mass ? `${m.mass.toFixed(2)} u · ` : ""}${m.n_atoms} atoms${m.charge ? " · ion" : ""}`}</div>
-              <div class="mol-card-foot">${starCounts(a.key)}<span class="small muted">${plural(a.papers.size, "paper")}</span></div>
-            </a>`;
-          }).join("")}</div></section>`;
-      }).join("")}`;
+      <div id="mol-list"></div>`;
+    const root = document.getElementById("mol-list"), state = { page: 0 };
+    let layout = "cards";
+    const render = (lay = layout) => {
+      layout = lay;
+      const page = pageOf(items, state);
+      root.innerHTML = (layout === "list" ? listHTML(page) : cardsHTML(page)) + pagerHTML(state, items.length, "species");
+      root.querySelectorAll("tr[data-href]").forEach((tr) => tr.addEventListener("click", (e) => {
+        if (!e.target.closest("a, button")) location.hash = tr.dataset.href;
+      }));
+      wirePager(root, state, render);
+    };
     wireSearch("mq");
+    wireLayout(render, "cse-mol-layout");
   }
 
   function viewMolecule(key) {
@@ -1905,20 +1984,26 @@
         <td><span class="when-closed">${stars.length ? starPill(stars[0]) : ""}${stars.length > 1 ? ` <span class="pill">+${stars.length - 1}</span>` : ""}</span><span class="when-open">${stars.map(starPill).join(" ")}</span></td>
         <td class="num">${p.n_records ?? "—"}</td>
         <td><span class="when-closed">${summary}</span><span class="when-open">${badges.join(" ")}</span></td></tr>`;
-    }).join("");
+    });
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Papers</div>
       <h1>Papers</h1>
       <p class="lede" style="margin:10px 0 24px">The screened corpus, 2006–2026, including papers that yielded no records and deliberate negative controls. The extraction note explains each outcome.</p>
-      <div class="card"><div class="table-wrap"><table><thead><tr><th>Paper</th><th>Title · extraction note</th><th>Stars</th><th>Records</th><th>Audit</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
-    app.querySelectorAll("tr.paper").forEach((tr) => {
-      const toggle = () => {
-        tr.classList.toggle("open");
-        tr.setAttribute("aria-expanded", String(tr.classList.contains("open")));
-      };
-      tr.addEventListener("click", (e) => { if (!e.target.closest("a")) toggle(); });
-      tr.addEventListener("keydown", (e) => { if (e.target === tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(); } });
-    });
+      <div id="papers-list"></div>`;
+    const root = document.getElementById("papers-list"), state = { page: 0 };
+    const render = () => {
+      root.innerHTML = `<div class="card"><div class="table-wrap"><table><thead><tr><th>Paper</th><th>Title · extraction note</th><th>Stars</th><th>Records</th><th>Audit</th></tr></thead><tbody>${pageOf(rows, state).join("")}</tbody></table></div></div>${pagerHTML(state, rows.length, "papers")}`;
+      root.querySelectorAll("tr.paper").forEach((tr) => {
+        const toggle = () => {
+          tr.classList.toggle("open");
+          tr.setAttribute("aria-expanded", String(tr.classList.contains("open")));
+        };
+        tr.addEventListener("click", (e) => { if (!e.target.closest("a")) toggle(); });
+        tr.addEventListener("keydown", (e) => { if (e.target === tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(); } });
+      });
+      wirePager(root, state, render);
+    };
+    render();
   }
 
   function viewMethod() {
