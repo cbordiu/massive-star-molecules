@@ -1,0 +1,836 @@
+{
+ "year": 2006,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-06T08:01:02+00:00",
+ "counts": {
+  "Q1": 40
+ },
+ "hits": [
+  {
+   "bibcode": "2006A&A...445..471B",
+   "title": "Young star cluster complexes in NGC 4038/39. Integral field spectroscopy using VIMOS-VLT",
+   "year": 2006,
+   "authors": [
+    "Bastian, N.",
+    "Emsellem, E.",
+    "Kissler-Patig, M."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "445",
+   "page": "471",
+   "doi": "10.1051/0004-6361:20053793",
+   "doctype": "article",
+   "arxiv": "astro-ph/0509249",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...445.1099P",
+   "title": "Quantitative spectroscopy of BA-type supergiants",
+   "year": 2006,
+   "authors": [
+    "Przybilla, N.",
+    "Butler, K.",
+    "Becker, S. R."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "445",
+   "page": "1099",
+   "doi": "10.1051/0004-6361:20053832",
+   "doctype": "article",
+   "arxiv": "astro-ph/0509669",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...447..311V",
+   "title": "Amorphous alumina in the extended atmosphere of α Orionis",
+   "year": 2006,
+   "authors": [
+    "Verhoelst, T.",
+    "Decin, L.",
+    "van Malderen, R."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "447",
+   "page": "311",
+   "doi": "10.1051/0004-6361:20053359",
+   "doctype": "article",
+   "arxiv": "astro-ph/0510486",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...447..623M",
+   "title": "The early star generations: the dominant effect of rotation on the CNO yields",
+   "year": 2006,
+   "authors": [
+    "Meynet, G.",
+    "Ekström, S.",
+    "Maeder, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "447",
+   "page": "623",
+   "doi": "10.1051/0004-6361:20053070",
+   "doctype": "article",
+   "arxiv": "astro-ph/0510560",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...447..691D",
+   "title": "Quantitative spectroscopic analysis of and distance to SN1999em",
+   "year": 2006,
+   "authors": [
+    "Dessart, L.",
+    "Hillier, D. J."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "447",
+   "page": "691",
+   "doi": "10.1051/0004-6361:20054044",
+   "doctype": "article",
+   "arxiv": "astro-ph/0510526",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...448..623K",
+   "title": "Extended envelopes around Galactic Cepheids. I. ℓ Carinae from near and mid-infrared interferometry with the VLTI",
+   "year": 2006,
+   "authors": [
+    "Kervella, P.",
+    "Mérand, A.",
+    "Perrin, G."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "448",
+   "page": "623",
+   "doi": "10.1051/0004-6361:20053603",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...449..997L",
+   "title": "Star formation and stellar populations in the Wolf-Rayet(?) luminous compact blue galaxy IRAS 08339+6517",
+   "year": 2006,
+   "authors": [
+    "López-Sánchez, Á. R.",
+    "Esteban, C.",
+    "García-Rojas, J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "449",
+   "page": "997",
+   "doi": "10.1051/0004-6361:20053119",
+   "doctype": "article",
+   "arxiv": "astro-ph/0512035",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...450..219P",
+   "title": "Are luminous and metal-rich Wolf-Rayet stars inflated?",
+   "year": 2006,
+   "authors": [
+    "Petrovic, J.",
+    "Pols, O.",
+    "Langer, N."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "450",
+   "page": "219",
+   "doi": "10.1051/0004-6361:20035837",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...450L...5K",
+   "title": "Chemical self-enrichment of HII regions by the Wolf-Rayet phase of an 85 M☉ star",
+   "year": 2006,
+   "authors": [
+    "Kröger, D.",
+    "Hensler, G.",
+    "Freyer, T."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "450",
+   "page": "L5",
+   "doi": "10.1051/0004-6361:200600020",
+   "doctype": "article",
+   "arxiv": "astro-ph/0603189",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...452..295E",
+   "title": "Implications of the metallicity dependence of Wolf-Rayet winds",
+   "year": 2006,
+   "authors": [
+    "Eldridge, J. J.",
+    "Vink, J. S."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "452",
+   "page": "295",
+   "doi": "10.1051/0004-6361:20065001",
+   "doctype": "article",
+   "arxiv": "astro-ph/0603188",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...454L.107M",
+   "title": "Submillimeter vibrationally excited water emission from the peculiar red supergiant VY Canis Majoris",
+   "year": 2006,
+   "authors": [
+    "Menten, K. M.",
+    "Philipp, S. D.",
+    "Güsten, R."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "454",
+   "page": "L107",
+   "doi": "10.1051/0004-6361:20065458",
+   "doctype": "article",
+   "arxiv": "astro-ph/0606057",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...456..549D",
+   "title": "Probing the mass-loss history of AGB and red supergiant stars from CO rotational line profiles. I. Theoretical model - Mass-loss history unravelled in <ASTROBJ>VY CMa</ASTROBJ>",
+   "year": 2006,
+   "authors": [
+    "Decin, L.",
+    "Hony, S.",
+    "de Koter, A."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "456",
+   "page": "549",
+   "doi": "10.1051/0004-6361:20065230",
+   "doctype": "article",
+   "arxiv": "astro-ph/0606299",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...458..225V",
+   "title": "The present status of four luminous variables in M 33",
+   "year": 2006,
+   "authors": [
+    "Viotti, R. F.",
+    "Rossi, C.",
+    "Polcaro, V. F."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "458",
+   "page": "225",
+   "doi": "10.1051/0004-6361:20065099",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&A...460..565I",
+   "title": "Population nucleosynthesis in single and binary stars. I. Model",
+   "year": 2006,
+   "authors": [
+    "Izzard, R. G.",
+    "Dray, L. M.",
+    "Karakas, A. I."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "460",
+   "page": "565",
+   "doi": "10.1051/0004-6361:20066129",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006A&AT...25..399P",
+   "title": "Water masers in red supergiants",
+   "year": 2006,
+   "authors": [
+    "Pashchenko, M. I.",
+    "Rudnitskij, G. M.",
+    "Samodurov, V. A."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomical and Astrophysical Transactions",
+   "volume": "25",
+   "page": "399",
+   "doi": "10.1080/10556790601138855",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006AJ....131..603S",
+   "title": "The Circumstellar Environments of NML Cygni and the Cool Hypergiants",
+   "year": 2006,
+   "authors": [
+    "Schuster, Michael T.",
+    "Humphreys, Roberta M.",
+    "Marengo, Massimo"
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "131",
+   "page": "603",
+   "doi": "10.1086/498395",
+   "doctype": "article",
+   "arxiv": "astro-ph/0510010",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006AJ....132.1890B",
+   "title": "A Spitzer Space Telescope Infrared Spectrograph Spectral Atlas of Luminous 8 μm Sources in the Large Magellanic Cloud",
+   "year": 2006,
+   "authors": [
+    "Buchanan, Catherine L.",
+    "Kastner, Joel H.",
+    "Forrest, William J."
+   ],
+   "n_authors": 8,
+   "pub": "The Astronomical Journal",
+   "volume": "132",
+   "page": "1890",
+   "doi": "10.1086/507329",
+   "doctype": "article",
+   "arxiv": "astro-ph/0606756",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...636.1033C",
+   "title": "An Ultraviolet to Mid-Infrared Study of the Physical and Wind Properties of HD 164270 (WC9) and Comparison to BD +30 3639 ([WC9])",
+   "year": 2006,
+   "authors": [
+    "Crowther, Paul A.",
+    "Morris, P. W.",
+    "Smith, J. D."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "636",
+   "page": "1033",
+   "doi": "10.1086/498051",
+   "doctype": "article",
+   "arxiv": "astro-ph/0509343",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...637..774C",
+   "title": "Pixie Dust: The Silicate Features in the Diffuse Interstellar Medium",
+   "year": 2006,
+   "authors": [
+    "Chiar, J. E.",
+    "Tielens, A. G. G. M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "637",
+   "page": "774",
+   "doi": "10.1086/498406",
+   "doctype": "article",
+   "arxiv": "astro-ph/0510156",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...638..183M",
+   "title": "Isolated, Massive Supergiants near the Galactic Center",
+   "year": 2006,
+   "authors": [
+    "Muno, M. P.",
+    "Bower, G. C.",
+    "Burgasser, A. J."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "638",
+   "page": "183",
+   "doi": "10.1086/498701",
+   "doctype": "article",
+   "arxiv": "astro-ph/0509617",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...642..330L",
+   "title": "Colliding Clouds: The Star Formation Trigger of the Stellar Cluster around BD +40 4124",
+   "year": 2006,
+   "authors": [
+    "Looney, Leslie W.",
+    "Wang, Shiya",
+    "Hamidouche, Murad"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "642",
+   "page": "330",
+   "doi": "10.1086/500925",
+   "doctype": "article",
+   "arxiv": "astro-ph/0601437",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...643.1166F",
+   "title": "Discovery of an Extraordinarily Massive Cluster of Red Supergiants",
+   "year": 2006,
+   "authors": [
+    "Figer, Donald F.",
+    "MacKenty, John W.",
+    "Robberto, Massimo"
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "643",
+   "page": "1166",
+   "doi": "10.1086/503275",
+   "doctype": "article",
+   "arxiv": "astro-ph/0602146",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...645..652R",
+   "title": "Water Vapor on Supergiants: The 12 μm TEXES Spectra of μ Cephei",
+   "year": 2006,
+   "authors": [
+    "Ryde, N.",
+    "Richter, M. J.",
+    "Harper, G. M."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "645",
+   "page": "652",
+   "doi": "10.1086/504287",
+   "doctype": "article",
+   "arxiv": "astro-ph/0603384",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...645.1102L",
+   "title": "The Effective Temperatures and Physical Properties of Magellanic Cloud Red Supergiants: The Effects of Metallicity",
+   "year": 2006,
+   "authors": [
+    "Levesque, Emily M.",
+    "Massey, Philip",
+    "Olsen, K. A. G."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "645",
+   "page": "1102",
+   "doi": "10.1086/504417",
+   "doctype": "article",
+   "arxiv": "astro-ph/0603596",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...645.1448T",
+   "title": "Infrared Spectra and Visibilities as Probes of the Outer Atmospheres of Red Supergiant Stars",
+   "year": 2006,
+   "authors": [
+    "Tsuji, Takashi"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "645",
+   "page": "1448",
+   "doi": "10.1086/504585",
+   "doctype": "article",
+   "arxiv": "astro-ph/0603705",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...645L..41S",
+   "title": "Cleaning Up η Carinae: Detection of Ammonia in the Homunculus Nebula",
+   "year": 2006,
+   "authors": [
+    "Smith, Nathan",
+    "Brooks, Kate J.",
+    "Koribalski, Bärbel S."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "645",
+   "page": "L41",
+   "doi": "10.1086/505934",
+   "doctype": "article",
+   "arxiv": "astro-ph/0605543",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...645L..45S",
+   "title": "On the Role of Continuum-driven Eruptions in the Evolution of Very Massive Stars and Population III Stars",
+   "year": 2006,
+   "authors": [
+    "Smith, Nathan",
+    "Owocki, Stanley P."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "645",
+   "page": "L45",
+   "doi": "10.1086/506523",
+   "doctype": "article",
+   "arxiv": "astro-ph/0606174",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...647L.139N",
+   "title": "SiO Masers in a Scutum Massive Star Cluster of Red Supergiants",
+   "year": 2006,
+   "authors": [
+    "Nakashima, Jun-ichi",
+    "Deguchi, Shuji"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "647",
+   "page": "L139",
+   "doi": "10.1086/507466",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...651.1130G",
+   "title": "On the CO Near-Infrared Band and the Line-splitting Phenomenon in the Yellow Hypergiant ρ Cassiopeiae",
+   "year": 2006,
+   "authors": [
+    "Gorlova, Nadya",
+    "Lobel, Alex",
+    "Burgasser, Adam J."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "651",
+   "page": "1130",
+   "doi": "10.1086/507590",
+   "doctype": "article",
+   "arxiv": "astro-ph/0607158",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...652..889C",
+   "title": "Cosmic Supernova Rates and the Hubble Sequence",
+   "year": 2006,
+   "authors": [
+    "Calura, Francesco",
+    "Matteucci, Francesca"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "652",
+   "page": "889",
+   "doi": "10.1086/508147",
+   "doctype": "article",
+   "arxiv": "astro-ph/0607674",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006AstL...32..257D",
+   "title": "Accretion of helium and metal-rich gas onto neutron stars and black holes at high luminosities",
+   "year": 2006,
+   "authors": [
+    "Dunkel, J.",
+    "Chluba, J.",
+    "Sunyaev, R. A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy Letters",
+   "volume": "32",
+   "page": "257",
+   "doi": "10.1134/S1063773706040062",
+   "doctype": "article",
+   "arxiv": "astro-ph/0509915",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006MNRAS.368.1169P",
+   "title": "Optical and infrared observations of the TypeIIP SN2002hh from days 3 to 397",
+   "year": 2006,
+   "authors": [
+    "Pozzo, M.",
+    "Meikle, W. P. S.",
+    "Rayner, J. T."
+   ],
+   "n_authors": 9,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "368",
+   "page": "1169",
+   "doi": "10.1111/j.1365-2966.2006.10204.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0602372",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006MNRAS.369..189C",
+   "title": "Radio observations of the planetary nebula around the OH/IR star OH354.88-0.54 (V1018 Sco)",
+   "year": 2006,
+   "authors": [
+    "Cohen, Martin",
+    "Chapman, Jessica M.",
+    "Deacon, Rachel M."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "369",
+   "page": "189",
+   "doi": "10.1111/j.1365-2966.2006.10279.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0603321",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006MNRAS.371...38W",
+   "title": "The interplay between star formation and the nuclear environment of our Galaxy: deep X-ray observations of the Galactic centre Arches and Quintuplet clusters",
+   "year": 2006,
+   "authors": [
+    "Wang, Q. Daniel",
+    "Dong, Hui",
+    "Lang, Cornelia"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "371",
+   "page": "38",
+   "doi": "10.1111/j.1365-2966.2006.10656.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0606282",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006MNRAS.371.1381G",
+   "title": "On the angular momentum evolution of merged white dwarfs",
+   "year": 2006,
+   "authors": [
+    "Gourgouliatos, K. N.",
+    "Jeffery, C. S."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "371",
+   "page": "1381",
+   "doi": "10.1111/j.1365-2966.2006.10780.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0607379",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006MNRAS.372..313O",
+   "title": "High-resolution X-ray spectroscopy of bright O-type stars",
+   "year": 2006,
+   "authors": [
+    "Oskinova, L. M.",
+    "Feldmeier, A.",
+    "Hamann, W.-R."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "372",
+   "page": "313",
+   "doi": "10.1111/j.1365-2966.2006.10858.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0603286",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006NewAR..50..484M",
+   "title": "<SUP>26</SUP>Al production from γ <SUP>2</SUP>-Velorum: Point source or diffuse emission at 1.8 MeV?",
+   "year": 2006,
+   "authors": [
+    "Mowlavi, N.",
+    "Meynet, G."
+   ],
+   "n_authors": 2,
+   "pub": "New Astronomy Reviews",
+   "volume": "50",
+   "page": "484",
+   "doi": "10.1016/j.newar.2006.06.060",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006PNAS..10312274Z",
+   "title": "Interstellar Chemistry Special Feature: The chemistry in circumstellar envelopes of evolved stars: Following the origin of the elements to the origin of life",
+   "year": 2006,
+   "authors": [
+    "Ziurys, Lucy M."
+   ],
+   "n_authors": 1,
+   "pub": "Proceedings of the National Academy of Science",
+   "volume": "103",
+   "page": "12274",
+   "doi": "10.1073/pnas.0602277103",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006POBeo..80....3C",
+   "title": "Black hole demography",
+   "year": 2006,
+   "authors": [
+    "Cherepashchuk, A. M."
+   ],
+   "n_authors": 1,
+   "pub": "Publications de l'Observatoire Astronomique de Beograd",
+   "volume": "80",
+   "page": "3",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2006RvMA...19..101H",
+   "title": "Stellar evolution of massive stars at very low metallicities (With 10 Figures)",
+   "year": 2006,
+   "authors": [
+    "Hirschi, Raphael",
+    "et al."
+   ],
+   "n_authors": 2,
+   "pub": "Reviews in Modern Astronomy",
+   "volume": "19",
+   "page": "101",
+   "doi": "10.1002/9783527619030.ch5",
+   "doctype": "article",
+   "arxiv": "astro-ph/0601502",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

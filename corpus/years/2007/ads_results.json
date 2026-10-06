@@ -1,0 +1,736 @@
+{
+ "year": 2007,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-06T07:52:03+00:00",
+ "counts": {
+  "Q1": 35
+ },
+ "hits": [
+  {
+   "bibcode": "2007A&A...461..571H",
+   "title": "Very low-metallicity massive stars:. Pre-SN evolution models and primary nitrogen production",
+   "year": 2007,
+   "authors": [
+    "Hirschi, R."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "461",
+   "page": "571",
+   "doi": "10.1051/0004-6361:20065356",
+   "doctype": "article",
+   "arxiv": "astro-ph/0608170",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...462L..37G",
+   "title": "Probing the close environment of massive young stars with spectro-astrometry",
+   "year": 2007,
+   "authors": [
+    "Grave, J. M. C.",
+    "Kumar, M. S. N."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "462",
+   "page": "L37",
+   "doi": "10.1051/0004-6361:20066611",
+   "doctype": "article",
+   "arxiv": "astro-ph/0612133",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...463..265G",
+   "title": "Chemical compositions and plasma parameters of planetary nebulae with Wolf-Rayet and wels type central stars",
+   "year": 2007,
+   "authors": [
+    "Girard, P.",
+    "Köppen, J.",
+    "Acker, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "463",
+   "page": "265",
+   "doi": "10.1051/0004-6361:20052807",
+   "doctype": "article",
+   "arxiv": "astro-ph/0611149",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...465..457C",
+   "title": "Arcsecond-resolution <SUP>12</SUP>CO mapping of the yellow hypergiants IRC +10420 and AFGL 2343",
+   "year": 2007,
+   "authors": [
+    "Castro-Carrizo, A.",
+    "Quintana-Lacaci, G.",
+    "Bujarrabal, V."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "465",
+   "page": "457",
+   "doi": "10.1051/0004-6361:20066169",
+   "doctype": "article",
+   "arxiv": "astro-ph/0702400",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...465L..29C",
+   "title": "Binary star progenitors of long gamma-ray bursts",
+   "year": 2007,
+   "authors": [
+    "Cantiello, M.",
+    "Yoon, S.-C.",
+    "Langer, N."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "465",
+   "page": "L29",
+   "doi": "10.1051/0004-6361:20077115",
+   "doctype": "article",
+   "arxiv": "astro-ph/0702540",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...466..151M",
+   "title": "Medium resolution 2.3 μm spectroscopy of the massive Galactic open cluster Westerlund 1",
+   "year": 2007,
+   "authors": [
+    "Mengel, S.",
+    "Tacconi-Garman, L. E."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "466",
+   "page": "151",
+   "doi": "10.1051/0004-6361:20066717",
+   "doctype": "article",
+   "arxiv": "astro-ph/0701415",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...468..205L",
+   "title": "Near-IR spectra of red supergiants and giants. I. Models with solar and with mixing-induced surface abundance ratios",
+   "year": 2007,
+   "authors": [
+    "Lançon, A.",
+    "Hauschildt, P. H.",
+    "Ladjal, D."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "468",
+   "page": "205",
+   "doi": "10.1051/0004-6361:20065824",
+   "doctype": "article",
+   "arxiv": "0704.2120",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...468..233M",
+   "title": "Stellar and wind properties of massive stars in the central parsec of the Galaxy",
+   "year": 2007,
+   "authors": [
+    "Martins, F.",
+    "Genzel, R.",
+    "Hillier, D. J."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "468",
+   "page": "233",
+   "doi": "10.1051/0004-6361:20066688",
+   "doctype": "article",
+   "arxiv": "astro-ph/0703211",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...469..671J",
+   "title": "Atmospheric dynamics and the mass loss process in red supergiant stars",
+   "year": 2007,
+   "authors": [
+    "Josselin, E.",
+    "Plez, B."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "469",
+   "page": "671",
+   "doi": "10.1051/0004-6361:20066353",
+   "doctype": "article",
+   "arxiv": "0705.0266",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...471..551Q",
+   "title": "The chemical composition of the circumstellar envelopes around yellow hypergiant stars",
+   "year": 2007,
+   "authors": [
+    "Quintana-Lacaci, G.",
+    "Bujarrabal, V.",
+    "Castro-Carrizo, A."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "471",
+   "page": "551",
+   "doi": "10.1051/0004-6361:20077244",
+   "doctype": "article",
+   "arxiv": "0706.1639",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...471..585B",
+   "title": "The connection between gamma-ray bursts and supernovae Ib/c",
+   "year": 2007,
+   "authors": [
+    "Bissaldi, E.",
+    "Calura, F.",
+    "Matteucci, F."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "471",
+   "page": "585",
+   "doi": "10.1051/0004-6361:20066750",
+   "doctype": "article",
+   "arxiv": "astro-ph/0702652",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...474..599P",
+   "title": "The molecular and dusty composition of Betelgeuse's inner circumstellar environment",
+   "year": 2007,
+   "authors": [
+    "Perrin, G.",
+    "Verhoelst, T.",
+    "Ridgway, S. T."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "474",
+   "page": "599",
+   "doi": "10.1051/0004-6361:20077863",
+   "doctype": "article",
+   "arxiv": "0709.0356",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...475L..19L",
+   "title": "Pair creation supernovae at low and high redshift",
+   "year": 2007,
+   "authors": [
+    "Langer, N.",
+    "Norman, C. A.",
+    "de Koter, A."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "475",
+   "page": "L19",
+   "doi": "10.1051/0004-6361:20078482",
+   "doctype": "article",
+   "arxiv": "0708.1970",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...476..745P",
+   "title": "The chemical composition of planetary nebulae and HII regions in <ASTROBJ>NGC 3109</ASTROBJ>",
+   "year": 2007,
+   "authors": [
+    "Peña, M.",
+    "Stasińska, G.",
+    "Richer, M. G."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "476",
+   "page": "745",
+   "doi": "10.1051/0004-6361:20078655",
+   "doctype": "article",
+   "arxiv": "0709.4471",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007AJ....133..489M",
+   "title": "Spectral Analysis of the Pre-WN Candidate HD 326823",
+   "year": 2007,
+   "authors": [
+    "Marcolino, W. L. F.",
+    "de Araújo, F. X.",
+    "Lorenz-Martins, S."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "133",
+   "page": "489",
+   "doi": "10.1086/510242",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007AJ....134.2366I",
+   "title": "Millimeter Interferometric HCN(1-0) and HCO<SUP>+</SUP>(1-0) Observations of Luminous Infrared Galaxies",
+   "year": 2007,
+   "authors": [
+    "Imanishi, Masatoshi",
+    "Nakanishi, Kouichiro",
+    "Tamura, Yoichi"
+   ],
+   "n_authors": 5,
+   "pub": "The Astronomical Journal",
+   "volume": "134",
+   "page": "2366",
+   "doi": "10.1086/523598",
+   "doctype": "article",
+   "arxiv": "0709.1713",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...654.1068M",
+   "title": "Detailed Far-Ultraviolet to Optical Analysis of Four [WR] Stars",
+   "year": 2007,
+   "authors": [
+    "Marcolino, W. L. F.",
+    "Hillier, D. J.",
+    "de Araujo, F. X."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "654",
+   "page": "1068",
+   "doi": "10.1086/509316",
+   "doctype": "article",
+   "arxiv": "astro-ph/0609512",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...655.1157D",
+   "title": "A Revised Prescription for the Tayler-Spruit Dynamo: Magnetic Angular Momentum Transport in Stars",
+   "year": 2007,
+   "authors": [
+    "Denissenkov, Pavel A.",
+    "Pinsonneault, Marc"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "655",
+   "page": "1157",
+   "doi": "10.1086/510345",
+   "doctype": "article",
+   "arxiv": "astro-ph/0604045",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...656..168L",
+   "title": "The Localized Chemical Pollution in NGC 5253 Revisited: Results from Deep Echelle Spectrophotometry",
+   "year": 2007,
+   "authors": [
+    "López-Sánchez, Ángel R.",
+    "Esteban, César",
+    "García-Rojas, Jorge"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "656",
+   "page": "168",
+   "doi": "10.1086/510112",
+   "doctype": "article",
+   "arxiv": "astro-ph/0609498",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...656.1109M",
+   "title": "The Molecular Envelope around the Red Supergiant VY CMa",
+   "year": 2007,
+   "authors": [
+    "Muller, S.",
+    "Dinh-V-Trung",
+    "Lim, J."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "656",
+   "page": "1109",
+   "doi": "10.1086/510513",
+   "doctype": "article",
+   "arxiv": "astro-ph/0611547",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...657..308K",
+   "title": "[Fe II] and H<SUB>2</SUB> Filaments in the Supernova Remnant G11.2-0.3: Supernova Ejecta and Presupernova Circumstellar Wind",
+   "year": 2007,
+   "authors": [
+    "Koo, Bon-Chul",
+    "Moon, Dae-Sik",
+    "Lee, Ho-Gyu"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "657",
+   "page": "308",
+   "doi": "10.1086/510550",
+   "doctype": "article",
+   "arxiv": "astro-ph/0611102",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...670.1115S",
+   "title": "Spitzer IRS Observations of the Galactic Center: Shocked Gas in the Radio Arc Bubble",
+   "year": 2007,
+   "authors": [
+    "Simpson, Janet P.",
+    "Colgan, Sean W. J.",
+    "Cotera, Angela S."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "670",
+   "page": "1115",
+   "doi": "10.1086/522295",
+   "doctype": "article",
+   "arxiv": "0708.2103",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...671..781D",
+   "title": "A Massive Cluster of Red Supergiants at the Base of the Scutum-Crux Arm",
+   "year": 2007,
+   "authors": [
+    "Davies, Ben",
+    "Figer, Don F.",
+    "Kudritzki, Rolf-Peter"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "671",
+   "page": "781",
+   "doi": "10.1086/522224",
+   "doctype": "article",
+   "arxiv": "0708.0821",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...671.2028B",
+   "title": "VLT Spectroscopy of Blue Supergiants in IC 1613",
+   "year": 2007,
+   "authors": [
+    "Bresolin, Fabio",
+    "Urbaneja, Miguel A.",
+    "Gieren, Wolfgang"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "671",
+   "page": "2028",
+   "doi": "10.1086/522571",
+   "doctype": "article",
+   "arxiv": "0707.2881",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...671L..53M",
+   "title": "The Rich Mid-Infrared Environments of Two Highly Obscured X-Ray Binaries: Spitzer Observations of IGR J16318-4848 and GX 301-2",
+   "year": 2007,
+   "authors": [
+    "Moon, Dae-Sik",
+    "Kaplan, David L.",
+    "Reach, William T."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "671",
+   "page": "L53",
+   "doi": "10.1086/524730",
+   "doctype": "article",
+   "arxiv": "0710.3351",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ApJS..168..100W",
+   "title": "An X-Ray Census of Young Stars in the Massive Southern Star-forming Complex NGC 6357",
+   "year": 2007,
+   "authors": [
+    "Wang, Junfeng",
+    "Townsley, Leisa K.",
+    "Feigelson, Eric D."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "168",
+   "page": "100",
+   "doi": "10.1086/509147",
+   "doctype": "article",
+   "arxiv": "astro-ph/0609304",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007AstBu..62..217K",
+   "title": "The evolutionary status of the semiregular variable QY Sge",
+   "year": 2007,
+   "authors": [
+    "Klochkova, V. G.",
+    "Panchuk, V. E.",
+    "Chentsov, E. L."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysical Bulletin",
+   "volume": "62",
+   "page": "217",
+   "doi": "10.1134/S1990341307030030",
+   "doctype": "article",
+   "arxiv": "0708.1218",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ChJAA...7..531C",
+   "title": "Measuring the Distance of VX Sagittarii with SiO Maser Proper Motions",
+   "year": 2007,
+   "authors": [
+    "Chen, Xi",
+    "Shen, Zhi-Qiang",
+    "Xu, Ye"
+   ],
+   "n_authors": 3,
+   "pub": "Chinese Journal of Astronomy and Astrophysics",
+   "volume": "7",
+   "page": "531",
+   "doi": "10.1088/1009-9271/7/4/09",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007ChJAA...7..539S",
+   "title": "A Model for Contact Binary Systems",
+   "year": 2007,
+   "authors": [
+    "Song, Han-Feng",
+    "Huang, Run-Qian",
+    "Bi, Shao-Lan"
+   ],
+   "n_authors": 3,
+   "pub": "Chinese Journal of Astronomy and Astrophysics",
+   "volume": "7",
+   "page": "539",
+   "doi": "10.1088/1009-9271/7/4/10",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007MNRAS.377.1195P",
+   "title": "The nature of the Wolf-Rayet galaxy Mrk 209 from photoionization models",
+   "year": 2007,
+   "authors": [
+    "Pérez-Montero, Enrique",
+    "Díaz, Ángeles I."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "377",
+   "page": "1195",
+   "doi": "10.1111/j.1365-2966.2007.11670.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0703319",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007Natur.447.1094Z",
+   "title": "Chemical complexity in the winds of the oxygen-rich supergiant star VY Canis Majoris",
+   "year": 2007,
+   "authors": [
+    "Ziurys, L. M.",
+    "Milam, S. N.",
+    "Apponi, A. J."
+   ],
+   "n_authors": 4,
+   "pub": "Nature",
+   "volume": "447",
+   "page": "1094",
+   "doi": "10.1038/nature05905",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007PASJ...59..973Y",
+   "title": "Near-Infrared Spectroscopic Monitoring Observations of Three Yellow Hypergiants and Time Variation of 2.3 μm CO Features of ρ Cassiopeia",
+   "year": 2007,
+   "authors": [
+    "Yamamuro, Tomoyasu",
+    "Nishimaki, Yuichirou",
+    "Motohara, Kentaro"
+   ],
+   "n_authors": 5,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "59",
+   "page": "973",
+   "doi": "10.1093/pasj/59.5.973",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007PhRvC..76b5805M",
+   "title": "Thermal effects on nuclear symmetry energy with a momentum-dependent effective interaction",
+   "year": 2007,
+   "authors": [
+    "Moustakidis, Ch. C."
+   ],
+   "n_authors": 1,
+   "pub": "Physical Review C",
+   "volume": "76",
+   "page": "025805",
+   "doi": "10.1103/PhysRevC.76.025805",
+   "doctype": "article",
+   "arxiv": "0706.0698",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007RMxAA..43..243M",
+   "title": "The Neutral Counterpart of an Uncatalogued Nebula and a Probable Interstellar Bubble around WR 53 in the Centaurus Region",
+   "year": 2007,
+   "authors": [
+    "Martín, M. C.",
+    "Cappa, C. E.",
+    "Testori, J. C."
+   ],
+   "n_authors": 3,
+   "pub": "Revista Mexicana de Astronomia y Astrofisica",
+   "volume": "43",
+   "page": "243",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2007SSRv..130..465L",
+   "title": "The Composition of Cosmic Rays and the Mixing of the Interstellar Medium",
+   "year": 2007,
+   "authors": [
+    "Lingenfelter, R. E.",
+    "Higdon, J. C."
+   ],
+   "n_authors": 2,
+   "pub": "Space Science Reviews",
+   "volume": "130",
+   "page": "465",
+   "doi": "10.1007/s11214-007-9172-8",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

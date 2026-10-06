@@ -1,0 +1,709 @@
+{
+ "year": 2008,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-06T07:06:31+00:00",
+ "counts": {
+  "Q1": 34
+ },
+ "hits": [
+  {
+   "bibcode": "2008A&A...477..185M",
+   "title": "A multi-transition submillimeter water maser study of evolved stars. Detection of a new line near 475 GHz",
+   "year": 2008,
+   "authors": [
+    "Menten, K. M.",
+    "Lundgren, A.",
+    "Belloche, A."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "477",
+   "page": "185",
+   "doi": "10.1051/0004-6361:20078349",
+   "doctype": "article",
+   "arxiv": "0710.5225",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...477..813K",
+   "title": "The interplay between ionized gas and massive stars in the HII galaxy IIZw70: integral field spectroscopy with PMAS",
+   "year": 2008,
+   "authors": [
+    "Kehrig, C.",
+    "Vílchez, J. M.",
+    "Sánchez, S. F."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "477",
+   "page": "813",
+   "doi": "10.1051/0004-6361:20077987",
+   "doctype": "article",
+   "arxiv": "0710.5732",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...477L..21M",
+   "title": "The large scale dust lanes of the Galactic bar",
+   "year": 2008,
+   "authors": [
+    "Marshall, D. J.",
+    "Fux, R.",
+    "Robin, A. C."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "477",
+   "page": "L21",
+   "doi": "10.1051/0004-6361:20078967",
+   "doctype": "article",
+   "arxiv": "0711.2471",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...478..371P",
+   "title": "Heating of blue compact dwarf galaxies: gas distribution and photoionization by stars in I Zw 18",
+   "year": 2008,
+   "authors": [
+    "Péquignot, D."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "478",
+   "page": "371",
+   "doi": "10.1051/0004-6361:20078344",
+   "doctype": "article",
+   "arxiv": "0710.5082",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...478..769V",
+   "title": "The circumstellar medium around a rapidly rotating, chemically homogeneously evolving, possible gamma-ray burst progenitor",
+   "year": 2008,
+   "authors": [
+    "van Marle, A. J.",
+    "Langer, N.",
+    "Yoon, S.-C."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "478",
+   "page": "769",
+   "doi": "10.1051/0004-6361:20078802",
+   "doctype": "article",
+   "arxiv": "0711.4807",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...479..849S",
+   "title": "Quantitative spectroscopy of Deneb",
+   "year": 2008,
+   "authors": [
+    "Schiller, F.",
+    "Przybilla, N."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "479",
+   "page": "849",
+   "doi": "10.1051/0004-6361:20078590",
+   "doctype": "article",
+   "arxiv": "0712.0040",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...482..215M",
+   "title": "M1-78: a nitrogen-rich Galactic compact H II region beyond the Perseus arm",
+   "year": 2008,
+   "authors": [
+    "Martín-Hernández, N. L.",
+    "Esteban, C.",
+    "Mesa-Delgado, A."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "482",
+   "page": "215",
+   "doi": "10.1051/0004-6361:20079039",
+   "doctype": "article",
+   "arxiv": "0802.3026",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...482..945G",
+   "title": "Mass loss from late-type WN stars and its Z-dependence. Very massive stars approaching the Eddington limit",
+   "year": 2008,
+   "authors": [
+    "Gräfener, G.",
+    "Hamann, W.-R."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "482",
+   "page": "945",
+   "doi": "10.1051/0004-6361:20066176",
+   "doctype": "article",
+   "arxiv": "0803.0866",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...484..371O",
+   "title": "Spatially resolved dusty torus toward the red supergiant WOH G64 in the Large Magellanic Cloud",
+   "year": 2008,
+   "authors": [
+    "Ohnaka, K.",
+    "Driebe, T.",
+    "Hofmann, K.-H."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "484",
+   "page": "371",
+   "doi": "10.1051/0004-6361:200809469",
+   "doctype": "article",
+   "arxiv": "0803.3823",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...486..165L",
+   "title": "Near-infra-red spectroscopic ages of massive star clusters in M 82",
+   "year": 2008,
+   "authors": [
+    "Lançon, A.",
+    "Gallagher, J. S., III",
+    "Mouhcine, M."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "486",
+   "page": "165",
+   "doi": "10.1051/0004-6361:200809439",
+   "doctype": "article",
+   "arxiv": "0812.4888",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...486..453C",
+   "title": "The outskirts of Cygnus OB2",
+   "year": 2008,
+   "authors": [
+    "Comerón, F.",
+    "Pasquali, A.",
+    "Figueras, F."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "486",
+   "page": "453",
+   "doi": "10.1051/0004-6361:200809917",
+   "doctype": "article",
+   "arxiv": "0806.1891",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...486..807A",
+   "title": "Molecular gas associated with RCW 121 and RCW 122",
+   "year": 2008,
+   "authors": [
+    "Arnal, E. M.",
+    "Duronea, N. U.",
+    "Testori, J. C."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "486",
+   "page": "807",
+   "doi": "10.1051/0004-6361:20079126",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...486..971B",
+   "title": "Two extremely luminous WN stars in the Galactic center with circumstellar emission from dust and gas",
+   "year": 2008,
+   "authors": [
+    "Barniske, A.",
+    "Oskinova, L. M.",
+    "Hamann, W.-R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "486",
+   "page": "971",
+   "doi": "10.1051/0004-6361:200809568",
+   "doctype": "article",
+   "arxiv": "0807.2476",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...487.1055V",
+   "title": "Molecules and dust production in the Magellanic Clouds",
+   "year": 2008,
+   "authors": [
+    "van Loon, J. Th.",
+    "Cohen, M.",
+    "Oliveira, J. M."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "487",
+   "page": "1055",
+   "doi": "10.1051/0004-6361:200810036",
+   "doctype": "article",
+   "arxiv": "0806.3557",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...488..203Q",
+   "title": "The structure and chemistry of the massive shell around AFGL 2343: ^29SiO and HCN as tracers of high-excitation regions",
+   "year": 2008,
+   "authors": [
+    "Quintana-Lacaci, G.",
+    "Bujarrabal, V.",
+    "Castro-Carrizo, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "488",
+   "page": "203",
+   "doi": "10.1051/0004-6361:200809559",
+   "doctype": "article",
+   "arxiv": "0804.2367",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008A&A...489..713L",
+   "title": "High-resolution optical spectroscopy of Plaskett's star",
+   "year": 2008,
+   "authors": [
+    "Linder, N.",
+    "Rauw, G.",
+    "Martins, F."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "489",
+   "page": "713",
+   "doi": "10.1051/0004-6361:200810003",
+   "doctype": "article",
+   "arxiv": "0807.4823",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008AJ....135.1136M",
+   "title": "Measured Metallicities at the Sites of Nearby Broad-Lined Type Ic Supernovae and Implications for the Supernovae Gamma-Ray Burst Connection",
+   "year": 2008,
+   "authors": [
+    "Modjaz, M.",
+    "Kewley, L.",
+    "Kirshner, R. P."
+   ],
+   "n_authors": 9,
+   "pub": "The Astronomical Journal",
+   "volume": "135",
+   "page": "1136",
+   "doi": "10.1088/0004-6256/135/4/1136",
+   "doctype": "article",
+   "arxiv": "astro-ph/0701246",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008AJ....136..367M",
+   "title": "The Evolution of Oxygen and Magnesium in the Bulge and Disk of the Milky way",
+   "year": 2008,
+   "authors": [
+    "McWilliam, A.",
+    "Matteucci, F.",
+    "Ballero, S."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "136",
+   "page": "367",
+   "doi": "10.1088/0004-6256/136/1/367",
+   "doctype": "article",
+   "arxiv": "0708.4026",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008Ap&SS.313..201O",
+   "title": "The study of evolved stars with ALMA",
+   "year": 2008,
+   "authors": [
+    "Olofsson, Hans"
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "313",
+   "page": "201",
+   "doi": "10.1007/s10509-007-9640-3",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008ApJ...672L..77H",
+   "title": "The Submillimeter Spectrum of MnH and MnD (X<SUP>7</SUP>Σ<SUP>+</SUP>)",
+   "year": 2008,
+   "authors": [
+    "Halfen, D. T.",
+    "Ziurys, L. M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "672",
+   "page": "L77",
+   "doi": "10.1086/526399",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008ApJ...676.1016D",
+   "title": "The Cool Supergiant Population of the Massive Young Star Cluster RSGC1",
+   "year": 2008,
+   "authors": [
+    "Davies, Ben",
+    "Figer, Don F.",
+    "Law, Casey J."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "676",
+   "page": "1016",
+   "doi": "10.1086/527350",
+   "doctype": "article",
+   "arxiv": "0711.4757",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008ApJ...679L..17C",
+   "title": "Fluorine Abundances in the Milky Way Bulge",
+   "year": 2008,
+   "authors": [
+    "Cunha, Katia",
+    "Smith, Verne V.",
+    "Gibson, Brad K."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "679",
+   "page": "L17",
+   "doi": "10.1086/588816",
+   "doctype": "article",
+   "arxiv": "0804.1284",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008ApJ...681..355R",
+   "title": "Discovery of Warm and Dense Molecular Gas Surrounding the Ring Nebula G79.29+0.46",
+   "year": 2008,
+   "authors": [
+    "Rizzo, J. R.",
+    "Jiménez-Esteban, F. M.",
+    "Ortiz, E."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "681",
+   "page": "355",
+   "doi": "10.1086/588455",
+   "doctype": "article",
+   "arxiv": "0804.0266",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008ApJ...689..219K",
+   "title": "The True Shapes of the Dumbbell and the Ring",
+   "year": 2008,
+   "authors": [
+    "Kwok, Sun",
+    "Chong, Sze-Ning",
+    "Koning, Nico"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "689",
+   "page": "219",
+   "doi": "10.1086/592103",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008ApJS..174..158S",
+   "title": "The Abundances of Light Neutron-Capture Elements in Planetary Nebulae. II. s-Process Enrichments and Interpretation",
+   "year": 2008,
+   "authors": [
+    "Sterling, N. C.",
+    "Dinerstein, Harriet L."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "174",
+   "page": "158",
+   "doi": "10.1086/520845",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008BAAA...51..171P",
+   "title": "Massive stars and the Canadian Galactic Plane Survey",
+   "year": 2008,
+   "authors": [
+    "Pineault, S."
+   ],
+   "n_authors": 1,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "51",
+   "page": "171",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008BAAA...51..181C",
+   "title": "Molecular gas related to the ring nebula RCW 78 around HD 117688",
+   "year": 2008,
+   "authors": [
+    "Cappa, C. E.",
+    "Rubio, M.",
+    "Martín, M. C."
+   ],
+   "n_authors": 4,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "51",
+   "page": "181",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008EPJST.156..257M",
+   "title": "From stars to nuclei",
+   "year": 2008,
+   "authors": [
+    "Meynet, G."
+   ],
+   "n_authors": 1,
+   "pub": "European Physical Journal Special Topics",
+   "volume": "156",
+   "page": "257",
+   "doi": "10.1140/epjst/e2008-00623-1",
+   "doctype": "article",
+   "arxiv": "0709.3808",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008MNRAS.386.1464R",
+   "title": "A deep X-ray observation of M82 with XMM-Newton",
+   "year": 2008,
+   "authors": [
+    "Ranalli, P.",
+    "Comastri, A.",
+    "Origlia, L."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "386",
+   "page": "1464",
+   "doi": "10.1111/j.1365-2966.2008.13128.x",
+   "doctype": "article",
+   "arxiv": "0802.2943",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008NewAR..52..419V",
+   "title": "Mass loss and the evolution of massive stars",
+   "year": 2008,
+   "authors": [
+    "Vink, Jorick S."
+   ],
+   "n_authors": 1,
+   "pub": "New Astronomy Reviews",
+   "volume": "52",
+   "page": "419",
+   "doi": "10.1016/j.newar.2008.06.008",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008NewAR..52..450H",
+   "title": "Probing cosmic chemical evolution with GRBs",
+   "year": 2008,
+   "authors": [
+    "Hartmann, Dieter H."
+   ],
+   "n_authors": 1,
+   "pub": "New Astronomy Reviews",
+   "volume": "52",
+   "page": "450",
+   "doi": "10.1016/j.newar.2008.06.028",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008PASJ...60.1007C",
+   "title": "Distance to VY Canis Majoris with VERA",
+   "year": 2008,
+   "authors": [
+    "Choi, Yoon Kyung",
+    "Hirota, Tomoya",
+    "Honma, Mareki"
+   ],
+   "n_authors": 36,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "60",
+   "page": "1007",
+   "doi": "10.1093/pasj/60.5.1007",
+   "doctype": "article",
+   "arxiv": "0808.0641",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008PASJ...60.1069N",
+   "title": "H<SUB>2</SUB>O Maser Outflow from the Red Supergiant Star NML Cygni Observed with Japanese VLBI Network",
+   "year": 2008,
+   "authors": [
+    "Nagayama, Takumi",
+    "Takeda, Koji",
+    "Omodaka, Toshihiro"
+   ],
+   "n_authors": 20,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "60",
+   "page": "1069",
+   "doi": "10.1093/pasj/60.5.1069",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2008RPPh...71i6901A",
+   "title": "High energy astrophysics with ground-based gamma ray detectors",
+   "year": 2008,
+   "authors": [
+    "Aharonian, F.",
+    "Buckley, J.",
+    "Kifune, T."
+   ],
+   "n_authors": 4,
+   "pub": "Reports on Progress in Physics",
+   "volume": "71",
+   "page": "096901",
+   "doi": "10.1088/0034-4885/71/9/096901",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

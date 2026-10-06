@@ -1,0 +1,799 @@
+{
+ "year": 2009,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-05T10:24:49+00:00",
+ "counts": {
+  "Q1": 38
+ },
+ "hits": [
+  {
+   "bibcode": "2009A&A...495L...5P",
+   "title": "The mixed chemistry phenomenon in Galactic Bulge PNe",
+   "year": 2009,
+   "authors": [
+    "Perea-Calderón, J. V.",
+    "García-Hernández, D. A.",
+    "García-Lario, P."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "495",
+   "page": "L5",
+   "doi": "10.1051/0004-6361:200811457",
+   "doctype": "article",
+   "arxiv": "0902.1049",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...496..139G",
+   "title": "Faint recombination lines in Galactic PNe with a [WC] nucleus",
+   "year": 2009,
+   "authors": [
+    "García-Rojas, J.",
+    "Peña, M.",
+    "Peimbert, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "496",
+   "page": "139",
+   "doi": "10.1051/0004-6361:200811185",
+   "doctype": "article",
+   "arxiv": "0812.3049",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...496..841H",
+   "title": "The VLT-FLAMES survey of massive stars: constraints on stellar evolution from the chemical compositions of rapidly rotating Galactic and Magellanic Cloud B-type stars",
+   "year": 2009,
+   "authors": [
+    "Hunter, I.",
+    "Brott, I.",
+    "Langer, N."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "496",
+   "page": "841",
+   "doi": "10.1051/0004-6361/200809925",
+   "doctype": "article",
+   "arxiv": "0901.3853",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...498..127V",
+   "title": "The dust condensation sequence in red supergiant stars",
+   "year": 2009,
+   "authors": [
+    "Verhoelst, T.",
+    "van der Zypen, N.",
+    "Hony, S."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "498",
+   "page": "127",
+   "doi": "10.1051/0004-6361/20079063",
+   "doctype": "article",
+   "arxiv": "0901.1262",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...500.1089G",
+   "title": "Planetary nebulae in the direction of the Galactic bulge: on nebulae with emission-line central stars",
+   "year": 2009,
+   "authors": [
+    "Górny, S. K.",
+    "Chiappini, C.",
+    "Stasińska, G."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "500",
+   "page": "1089",
+   "doi": "10.1051/0004-6361/200810841",
+   "doctype": "article",
+   "arxiv": "0905.1826",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...502..611G",
+   "title": "The different progenitors of type Ib, Ic SNe, and of GRB",
+   "year": 2009,
+   "authors": [
+    "Georgy, C.",
+    "Meynet, G.",
+    "Walder, R."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "502",
+   "page": "611",
+   "doi": "10.1051/0004-6361/200811339",
+   "doctype": "article",
+   "arxiv": "0906.2284",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...503..183O",
+   "title": "Spatially resolving the inhomogeneous structure of the dynamical atmosphere of Betelgeuse with VLTI/AMBER",
+   "year": 2009,
+   "authors": [
+    "Ohnaka, K.",
+    "Hofmann, K.-H.",
+    "Benisty, M."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "503",
+   "page": "183",
+   "doi": "10.1051/0004-6361/200912247",
+   "doctype": "article",
+   "arxiv": "0906.4792",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...504..115K",
+   "title": "The close circumstellar environment of Betelgeuse. Adaptive optics spectro-imaging in the near-IR with VLT/NACO",
+   "year": 2009,
+   "authors": [
+    "Kervella, P.",
+    "Verhoelst, T.",
+    "Ridgway, S. T."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "504",
+   "page": "115",
+   "doi": "10.1051/0004-6361/200912521",
+   "doctype": "article",
+   "arxiv": "0907.1843",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...504..543T",
+   "title": "The K giant star Arcturus: the hybrid nature of its infrared spectrum",
+   "year": 2009,
+   "authors": [
+    "Tsuji, T."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "504",
+   "page": "543",
+   "doi": "10.1051/0004-6361/200912323",
+   "doctype": "article",
+   "arxiv": "0907.0065",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...506.1249P",
+   "title": "Supernova progenitor stars in the initial range of 23 to 33 solar masses and their relation with the SNR Cassiopeia A",
+   "year": 2009,
+   "authors": [
+    "Pérez-Rendón, B.",
+    "García-Segura, G.",
+    "Langer, N."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "506",
+   "page": "1249",
+   "doi": "10.1051/0004-6361/200809913",
+   "doctype": "article",
+   "arxiv": "0905.1101",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...506.1351C",
+   "title": "Radiative hydrodynamics simulations of red supergiant stars. I. interpretation of interferometric observations",
+   "year": 2009,
+   "authors": [
+    "Chiavassa, A.",
+    "Plez, B.",
+    "Josselin, E."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "506",
+   "page": "1351",
+   "doi": "10.1051/0004-6361/200911780",
+   "doctype": "article",
+   "arxiv": "0907.1860",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...508..355B",
+   "title": "Scaled solar tracks and isochrones in a large region of the Z-Y plane. II. From 2.5 to 20 M☉ stars",
+   "year": 2009,
+   "authors": [
+    "Bertelli, G.",
+    "Nasi, E.",
+    "Girardi, L."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "508",
+   "page": "355",
+   "doi": "10.1051/0004-6361/200912093",
+   "doctype": "article",
+   "arxiv": "0911.2419",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...508..615L",
+   "title": "Massive star formation in Wolf-Rayet galaxies. II. Optical spectroscopy results",
+   "year": 2009,
+   "authors": [
+    "López-Sánchez, A. R.",
+    "Esteban, C."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "508",
+   "page": "615",
+   "doi": "10.1051/0004-6361/200912042",
+   "doctype": "article",
+   "arxiv": "0910.1578",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...508..759C",
+   "title": "Unveiling the molecular environment of the ring nebula RCW 78",
+   "year": 2009,
+   "authors": [
+    "Cappa, C. E.",
+    "Rubio, M.",
+    "Martín, M. C."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "508",
+   "page": "759",
+   "doi": "10.1051/0004-6361/200911769",
+   "doctype": "article",
+   "arxiv": "0910.3157",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&A...508.1539M",
+   "title": "Low-temperature gas opacity. ÆSOPUS: a versatile and quick computational tool",
+   "year": 2009,
+   "authors": [
+    "Marigo, P.",
+    "Aringer, B."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "508",
+   "page": "1539",
+   "doi": "10.1051/0004-6361/200912598",
+   "doctype": "article",
+   "arxiv": "0907.3248",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009A&ARv..17..309G",
+   "title": "X-ray spectroscopy of stars",
+   "year": 2009,
+   "authors": [
+    "Güdel, Manuel",
+    "Nazé, Yaël"
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics Review",
+   "volume": "17",
+   "page": "309",
+   "doi": "10.1007/s00159-009-0022-4",
+   "doctype": "article",
+   "arxiv": "0904.3078",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009AJ....137.3558S",
+   "title": "Red Supergiants as Potential Type IIn Supernova Progenitors: Spatially Resolved 4.6 μm CO Emission Around VY CMa and Betelgeuse",
+   "year": 2009,
+   "authors": [
+    "Smith, Nathan",
+    "Hinkle, Kenneth H.",
+    "Ryde, Nils"
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "137",
+   "page": "3558",
+   "doi": "10.1088/0004-6256/137/3/3558",
+   "doctype": "article",
+   "arxiv": "0811.3037",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009AJ....137.4824A",
+   "title": "The Discovery of a Massive Cluster of Red Supergiants with GLIMPSE",
+   "year": 2009,
+   "authors": [
+    "Alexander, Michael J.",
+    "Kobulnicky, Henry A.",
+    "Clemens, Dan P."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "137",
+   "page": "4824",
+   "doi": "10.1088/0004-6256/137/6/4824",
+   "doctype": "article",
+   "arxiv": "0903.2496",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009Ap&SS.324..321M",
+   "title": "Westerlund 1: bound or unbound?",
+   "year": 2009,
+   "authors": [
+    "Mengel, Sabine",
+    "Tacconi-Garman, Lowell E."
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "324",
+   "page": "321",
+   "doi": "10.1007/s10509-009-0106-7",
+   "doctype": "article",
+   "arxiv": "0803.4471",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009Ap&SS.324..355L",
+   "title": "Interactions and star-formation activity in Wolf─Rayet galaxies",
+   "year": 2009,
+   "authors": [
+    "López-Sánchez, Ángel R.",
+    "Esteban, César"
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "324",
+   "page": "355",
+   "doi": "10.1007/s10509-009-0154-z",
+   "doctype": "article",
+   "arxiv": "0704.2846",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...690..440Y",
+   "title": "The X-Ray Spectrum of a Planetary Nebula at High Resolution: Chandra Gratings Spectroscopy of BD +30°3639",
+   "year": 2009,
+   "authors": [
+    "Yu, Young Sam",
+    "Nordon, Raanan",
+    "Kastner, Joel H."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "690",
+   "page": "440",
+   "doi": "10.1088/0004-637X/690/1/440",
+   "doctype": "article",
+   "arxiv": "0806.2281",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...691.1042L",
+   "title": "Near-Infrared [Fe II] and H<SUB>2</SUB> Line Observations of the Supernova Remnant 3C 396: Probing the Presupernova Circumstellar Materials",
+   "year": 2009,
+   "authors": [
+    "Lee, Ho-Gyu",
+    "Moon, Dae-Sik",
+    "Koo, Bon-Chul"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "691",
+   "page": "1042",
+   "doi": "10.1088/0004-637X/691/2/1042",
+   "doctype": "article",
+   "arxiv": "0810.0802",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...694...46D",
+   "title": "The Chemical Abundances in the Galactic Center from the Atmospheres of Red Supergiants",
+   "year": 2009,
+   "authors": [
+    "Davies, Ben",
+    "Origlia, Livia",
+    "Kudritzki, Rolf-Peter"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "694",
+   "page": "46",
+   "doi": "10.1088/0004-637X/694/1/46",
+   "doctype": "article",
+   "arxiv": "0811.3179",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...694..697U",
+   "title": "The Dusty Nebula Surrounding HR Car: A Spitzer View",
+   "year": 2009,
+   "authors": [
+    "Umana, G.",
+    "Buemi, C. S.",
+    "Trigilio, C."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "694",
+   "page": "697",
+   "doi": "10.1088/0004-637X/694/1/697",
+   "doctype": "article",
+   "arxiv": "0901.2447",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...695.1604Z",
+   "title": "Carbon Chemistry in the Envelope of VY Canis Majoris: Implications for Oxygen-Rich Evolved Stars",
+   "year": 2009,
+   "authors": [
+    "Ziurys, L. M.",
+    "Tenenbaum, E. D.",
+    "Pulliam, R. L."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "695",
+   "page": "1604",
+   "doi": "10.1088/0004-637X/695/2/1604",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...696..729M",
+   "title": "The Planetary Nebula Population of M33 and its Metallicity Gradient: A Look Into the Galaxy's Distant Past",
+   "year": 2009,
+   "authors": [
+    "Magrini, Laura",
+    "Stanghellini, Letizia",
+    "Villaver, Eva"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "696",
+   "page": "729",
+   "doi": "10.1088/0004-637X/696/1/729",
+   "doctype": "article",
+   "arxiv": "0901.2273",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...696.1854G",
+   "title": "<SUP>26</SUP>Al and the Formation of the Solar System from a Molecular Cloud Contaminated by Wolf-Rayet Winds",
+   "year": 2009,
+   "authors": [
+    "Gaidos, Eric",
+    "Krot, Alexander N.",
+    "Williams, Jonathan P."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "696",
+   "page": "1854",
+   "doi": "10.1088/0004-637X/696/2/1854",
+   "doctype": "article",
+   "arxiv": "0901.3364",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...696.2014D",
+   "title": "Chemical Abundance Patterns in the Inner Galaxy: The Scutum Red Supergiant Clusters",
+   "year": 2009,
+   "authors": [
+    "Davies, Ben",
+    "Origlia, Livia",
+    "Kudritzki, Rolf-Peter"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "696",
+   "page": "2014",
+   "doi": "10.1088/0004-637X/696/2/2014",
+   "doctype": "article",
+   "arxiv": "0902.2378",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...697..409D",
+   "title": "Probing the Mass-Loss History of the Yellow Hypergiant IRC+10420",
+   "year": 2009,
+   "authors": [
+    "Dinh-V.-Trung",
+    "Muller, Sébastien",
+    "Lim, Jeremy"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "697",
+   "page": "409",
+   "doi": "10.1088/0004-637X/697/1/409",
+   "doctype": "article",
+   "arxiv": "0903.3714",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...697.1180K",
+   "title": "A Young Super Star Cluster in the Nuclear Region of NGC 253",
+   "year": 2009,
+   "authors": [
+    "Kornei, Katherine A.",
+    "McCrady, Nate"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "697",
+   "page": "1180",
+   "doi": "10.1088/0004-637X/697/2/1180",
+   "doctype": "article",
+   "arxiv": "0902.4027",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...698.1852B",
+   "title": "Near-IR Integral Field Spectroscopy Study of the Star Formation and AGN of the LIRG NGC 5135",
+   "year": 2009,
+   "authors": [
+    "Bedregal, Alejandro G.",
+    "Colina, Luis",
+    "Alonso-Herrero, Almudena"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "698",
+   "page": "1852",
+   "doi": "10.1088/0004-637X/698/2/1852",
+   "doctype": "article",
+   "arxiv": "0904.3324",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...700..309B",
+   "title": "Extragalactic Chemical Abundances: Do H II Regions and Young Stars Tell the Same Story? The Case of the Spiral Galaxy NGC 300",
+   "year": 2009,
+   "authors": [
+    "Bresolin, Fabio",
+    "Gieren, Wolfgang",
+    "Kudritzki, Rolf-Peter"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "700",
+   "page": "309",
+   "doi": "10.1088/0004-637X/700/1/309",
+   "doctype": "article",
+   "arxiv": "0905.2791",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...703..420M",
+   "title": "Red Supergiants in the Andromeda Galaxy (M31)",
+   "year": 2009,
+   "authors": [
+    "Massey, Philip",
+    "Silva, David R.",
+    "Levesque, Emily M."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "703",
+   "page": "420",
+   "doi": "10.1088/0004-637X/703/1/420",
+   "doctype": "article",
+   "arxiv": "0907.3767",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009BAAA...52..139D",
+   "title": "Gas molecular en la nebulosa anillo alrededor de WR 16",
+   "year": 2009,
+   "authors": [
+    "Duronea, N. U.",
+    "Arnal, E. M."
+   ],
+   "n_authors": 2,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "52",
+   "page": "139",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009CoAst.159....3S",
+   "title": "Preface",
+   "year": 2009,
+   "authors": [
+    "Schuh, S.",
+    "Handler, G."
+   ],
+   "n_authors": 2,
+   "pub": "Communications in Asteroseismology",
+   "volume": "159",
+   "page": "3",
+   "doi": "10.1553/cia159s3",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009MNRAS.393..538J",
+   "title": "The stellar association around Gamma Velorum and its relationship with Vela OB2",
+   "year": 2009,
+   "authors": [
+    "Jeffries, R. D.",
+    "Naylor, Tim",
+    "Walter, F. M."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "393",
+   "page": "538",
+   "doi": "10.1111/j.1365-2966.2008.14162.x",
+   "doctype": "article",
+   "arxiv": "0810.5320",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009MNRAS.395.2045V",
+   "title": "Multifrequency study of the ring nebula SG13",
+   "year": 2009,
+   "authors": [
+    "Vasquez, J.",
+    "Cappa, C. E.",
+    "Pineault, S."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "395",
+   "page": "2045",
+   "doi": "10.1111/j.1365-2966.2008.14188.x",
+   "doctype": "article",
+   "arxiv": "0811.3349",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2009RvMA...21...97M",
+   "title": "Evolution of Massive Stars along the Cosmic History",
+   "year": 2009,
+   "authors": [
+    "Meynet, Georges",
+    "Ekström, Sylvia",
+    "Georgy, Cyril"
+   ],
+   "n_authors": 5,
+   "pub": "Reviews in Modern Astronomy",
+   "volume": "21",
+   "page": "97",
+   "doi": "10.1002/9783527629190.ch5",
+   "doctype": "article",
+   "arxiv": "0901.4489",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
