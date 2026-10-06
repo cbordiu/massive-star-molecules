@@ -1,5 +1,185 @@
 [
  {
+  "bibcode": "2009A&A...503..183O",
+  "title": "Spatially resolving the inhomogeneous structure of the dynamical atmosphere of Betelgeuse with VLTI/AMBER",
+  "year": 2009,
+  "first_author": "Ohnaka, K.",
+  "second_author": "Hofmann, K.-H.",
+  "n_authors": 11,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "503",
+  "page": "183",
+  "doi": "10.1051/0004-6361/200912247",
+  "arxiv": "0906.4792",
+  "citations": 78,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "Betelgeuse": "alf-ori"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
+  "bibcode": "2009A&A...504..115K",
+  "title": "The close circumstellar environment of Betelgeuse. Adaptive optics spectro-imaging in the near-IR with VLT/NACO",
+  "year": 2009,
+  "first_author": "Kervella, P.",
+  "second_author": "Verhoelst, T.",
+  "n_authors": 7,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "504",
+  "page": "115",
+  "doi": "10.1051/0004-6361/200912521",
+  "arxiv": "0907.1843",
+  "citations": 77,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "Betelgeuse": "alf-ori"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
+  "bibcode": "2009A&A...508..759C",
+  "title": "Unveiling the molecular environment of the ring nebula RCW 78",
+  "year": 2009,
+  "first_author": "Cappa, C. E.",
+  "second_author": "Rubio, M.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "508",
+  "page": "759",
+  "doi": "10.1051/0004-6361/200911769",
+  "arxiv": "0910.3157",
+  "citations": 11,
+  "stars": [
+   "hd-117688"
+  ],
+  "target_ids": {
+   "WR55": "hd-117688"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
+  "bibcode": "2009AJ....137.3558S",
+  "title": "Red Supergiants as Potential Type IIn Supernova Progenitors: Spatially Resolved 4.6 μm CO Emission Around VY CMa and Betelgeuse",
+  "year": 2009,
+  "first_author": "Smith, Nathan",
+  "second_author": "Hinkle, Kenneth H.",
+  "n_authors": 3,
+  "journal": "The Astronomical Journal",
+  "volume": "137",
+  "page": "3558",
+  "doi": "10.1088/0004-6256/137/3/3558",
+  "arxiv": "0811.3037",
+  "citations": 180,
+  "stars": [
+   "alf-ori",
+   "vy-cma"
+  ],
+  "target_ids": {
+   "Betelgeuse": "alf-ori",
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
+  "bibcode": "2009ApJ...695.1604Z",
+  "title": "Carbon Chemistry in the Envelope of VY Canis Majoris: Implications for Oxygen-Rich Evolved Stars",
+  "year": 2009,
+  "first_author": "Ziurys, L. M.",
+  "second_author": "Tenenbaum, E. D.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal",
+  "volume": "695",
+  "page": "1604",
+  "doi": "10.1088/0004-637X/695/2/1604",
+  "arxiv": null,
+  "citations": 52,
+  "stars": [
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
+  "bibcode": "2009ApJ...697..409D",
+  "title": "Probing the Mass-Loss History of the Yellow Hypergiant IRC+10420",
+  "year": 2009,
+  "first_author": "Dinh-V.-Trung",
+  "second_author": "Muller, Sébastien",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal",
+  "volume": "697",
+  "page": "409",
+  "doi": "10.1088/0004-637X/697/1/409",
+  "arxiv": "0903.3714",
+  "citations": 17,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC+10420": "irc-+10420"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
+  "bibcode": "2009BAAA...52..139D",
+  "title": "Gas molecular en la nebulosa anillo alrededor de WR 16",
+  "year": 2009,
+  "first_author": "Duronea, N. U.",
+  "second_author": "Arnal, E. M.",
+  "n_authors": 2,
+  "journal": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+  "volume": "52",
+  "page": "139",
+  "doi": null,
+  "arxiv": null,
+  "citations": 0,
+  "stars": [
+   "hd-86161"
+  ],
+  "target_ids": {
+   "WR 16": "hd-86161"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
+  "bibcode": "2009MNRAS.395.2045V",
+  "title": "Multifrequency study of the ring nebula SG13",
+  "year": 2009,
+  "first_author": "Vasquez, J.",
+  "second_author": "Cappa, C. E.",
+  "n_authors": 3,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "395",
+  "page": "2045",
+  "doi": "10.1111/j.1365-2966.2008.14188.x",
+  "arxiv": "0811.3349",
+  "citations": 4,
+  "stars": [
+   "hd-219460b"
+  ],
+  "target_ids": {
+   "WR157": "hd-219460b"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
   "bibcode": "2011A&A...525A..56R",
   "title": "Observational evidence for the shrinking of bright maser spots",
   "year": 2011,
@@ -41,6 +221,242 @@
    "Betelgeuse": "alf-ori"
   },
   "search_year": 2011,
+  "control": false
+ },
+ {
+  "bibcode": "2014A&A...561A..47O",
+  "title": "High spectral resolution spectroscopy of the SiO fundamental lines in red giants and red supergiants with VLT/VISIR",
+  "year": 2014,
+  "first_author": "Ohnaka, K.",
+  "second_author": null,
+  "n_authors": 1,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "561",
+  "page": "A47",
+  "doi": "10.1051/0004-6361/201321581",
+  "arxiv": "1310.7972",
+  "citations": 17,
+  "stars": [
+   "vy-cma",
+   "vx-sgr",
+   "alf-her"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr",
+   "α Her": "alf-her"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014A&A...564A..21R",
+  "title": "Ammonia observations in the LBV nebula G79.29+0.46. Discovery of a cold ring and some warm spots",
+  "year": 2014,
+  "first_author": "Rizzo, J. R.",
+  "second_author": "Palau, Aina",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "564",
+  "page": "A21",
+  "doi": "10.1051/0004-6361/201323170",
+  "arxiv": "1401.6186",
+  "citations": 17,
+  "stars": [
+   "g79-29+0-46"
+  ],
+  "target_ids": {
+   "G79.29+0.46": "g79-29+0-46"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014A&A...572A..17M",
+  "title": "Properties of the CO and H<SUB>2</SUB>O MOLsphere of the red supergiant Betelgeuse from VLTI/AMBER observations",
+  "year": 2014,
+  "first_author": "Montargès, M.",
+  "second_author": "Kervella, P.",
+  "n_authors": 7,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "572",
+  "page": "A17",
+  "doi": "10.1051/0004-6361/201423538",
+  "arxiv": "1408.2994",
+  "citations": 53,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "Betelgeuse": "alf-ori"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014A&A...572L...9R",
+  "title": "ALMA sub-mm maser and dust distribution of VY Canis Majoris",
+  "year": 2014,
+  "first_author": "Richards, A. M. S.",
+  "second_author": "Impellizzeri, C. M. V.",
+  "n_authors": 28,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "572",
+  "page": "L9",
+  "doi": "10.1051/0004-6361/201425024",
+  "arxiv": "1409.5497",
+  "citations": 62,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014AJ....147...18B",
+  "title": "Detached Dust Shell around Wolf-Rayet Star WR60-6 in the Young Stellar Cluster VVV CL036",
+  "year": 2014,
+  "first_author": "Borissova, J.",
+  "second_author": "Kumar, M. S. N.",
+  "n_authors": 6,
+  "journal": "The Astronomical Journal",
+  "volume": "147",
+  "page": "18",
+  "doi": "10.1088/0004-6256/147/1/18",
+  "arxiv": null,
+  "citations": 3,
+  "stars": [
+   "wr-60-6"
+  ],
+  "target_ids": {
+   "WR60-6": "wr-60-6"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014ApJ...780L..10K",
+  "title": "Discovery of the First B[e] Supergiants in M 31",
+  "year": 2014,
+  "first_author": "Kraus, M.",
+  "second_author": "Cidale, L. S.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "780",
+  "page": "L10",
+  "doi": "10.1088/2041-8205/780/1/L10",
+  "arxiv": "1312.1836",
+  "citations": 37,
+  "stars": [
+   "ba-1-47",
+   "amb2011-hii-3520",
+   "ba-1-425",
+   "basw-19"
+  ],
+  "target_ids": {
+   "J00441709+4119273": "ba-1-47",
+   "J00452257+4150346": "amb2011-hii-3520",
+   "J00404307+4108459": "ba-1-425",
+   "J00433308+4112103": "basw-19"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014ApJ...784L..21P",
+  "title": "A Luminous Blue Variable Star Interacting with a Nearby Infrared Dark Cloud",
+  "year": 2014,
+  "first_author": "Palau, Aina",
+  "second_author": "Rizzo, J. Ricardo",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "784",
+  "page": "L21",
+  "doi": "10.1088/2041-8205/784/2/L21",
+  "arxiv": "1401.8248",
+  "citations": 8,
+  "stars": [
+   "g79-29+0-46"
+  ],
+  "target_ids": {
+   "G79.29+0.46": "g79-29+0-46"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014MNRAS.437..532M",
+  "title": "Herschel SPIRE and PACS observations of the red supergiant VY CMa: analysis of the molecular line spectra",
+  "year": 2014,
+  "first_author": "Matsuura, Mikako",
+  "second_author": "Yates, J. A.",
+  "n_authors": 13,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "437",
+  "page": "532",
+  "doi": "10.1093/mnras/stt1906",
+  "arxiv": "1310.2947",
+  "citations": 25,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014MNRAS.437..843G",
+  "title": "IRC -10414: a bow-shock-producing red supergiant star",
+  "year": 2014,
+  "first_author": "Gvaramadze, V. V.",
+  "second_author": "Menten, K. M.",
+  "n_authors": 8,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "437",
+  "page": "843",
+  "doi": "10.1093/mnras/stt1943",
+  "arxiv": "1310.2245",
+  "citations": 52,
+  "stars": [
+   "irc-10414"
+  ],
+  "target_ids": {
+   "IRC-10414": "irc-10414"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014MNRAS.443..947L",
+  "title": "A K-band spectral mini-survey of Galactic B[e] stars",
+  "year": 2014,
+  "first_author": "Liermann, A.",
+  "second_author": "Schnurr, O.",
+  "n_authors": 6,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "443",
+  "page": "947",
+  "doi": "10.1093/mnras/stu1174",
+  "arxiv": "1407.3900",
+  "citations": 29,
+  "stars": [
+   "mwc-137",
+   "bd+14-3887",
+   "ci-cam",
+   "mwc-300"
+  ],
+  "target_ids": {
+   "MWC 137": "mwc-137",
+   "MWC 314": "bd+14-3887",
+   "MWC 84": "ci-cam",
+   "MWC 300": "mwc-300"
+  },
+  "search_year": 2014,
   "control": false
  },
  {
@@ -1554,6 +1970,28 @@
   "control": false
  },
  {
+  "bibcode": "2024A&A...688A.143M",
+  "title": "SiO maser polarization and magnetic field in evolved cool stars",
+  "year": 2024,
+  "first_author": "Marinho, L.",
+  "second_author": "Herpin, F.",
+  "n_authors": 9,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "688",
+  "page": "A143",
+  "doi": "10.1051/0004-6361/202349014",
+  "arxiv": "2405.12103",
+  "citations": 4,
+  "stars": [
+   "mu-cep"
+  ],
+  "target_ids": {
+   "µ Cep": "mu-cep"
+  },
+  "search_year": 2024,
+  "control": false
+ },
+ {
   "bibcode": "2024AJ....167...94H",
   "title": "The Hidden Clumps in VY CMa Uncovered by the Atacama Large Millimeter/submillimeter Array",
   "year": 2024,
@@ -1571,6 +2009,28 @@
   ],
   "target_ids": {
    "VY CMa": "vy-cma"
+  },
+  "search_year": 2024,
+  "control": false
+ },
+ {
+  "bibcode": "2024AJ....168...53Y",
+  "title": "Investigating Asymmetry Development from SiO to H<SUB>2</SUB>O Maser Regions in VX Sagittarii",
+  "year": 2024,
+  "first_author": "Yoon, Dong-Hwan",
+  "second_author": "Cho, Se-Hyung",
+  "n_authors": 5,
+  "journal": "The Astronomical Journal",
+  "volume": "168",
+  "page": "53",
+  "doi": "10.3847/1538-3881/ad5005",
+  "arxiv": null,
+  "citations": 1,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
   },
   "search_year": 2024,
   "control": false
