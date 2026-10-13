@@ -1,0 +1,631 @@
+{
+ "year": 2005,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-08T13:06:14+00:00",
+ "counts": {
+  "Q1": 30
+ },
+ "hits": [
+  {
+   "bibcode": "2005A&A...429..581M",
+   "title": "Stellar evolution with rotation. XI. Wolf-Rayet star populations at different metallicities",
+   "year": 2005,
+   "authors": [
+    "Meynet, G.",
+    "Maeder, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "429",
+   "page": "581",
+   "doi": "10.1051/0004-6361:20047106",
+   "doctype": "article",
+   "arxiv": "astro-ph/0408319",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005A&A...432..985R",
+   "title": "The spectrum of the very massive binary system WR 20a (WN6ha + WN6ha): Fundamental parameters and wind interactions",
+   "year": 2005,
+   "authors": [
+    "Rauw, G.",
+    "Crowther, P. A.",
+    "De Becker, M."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "432",
+   "page": "985",
+   "doi": "10.1051/0004-6361:20042136",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005A&A...433..797O",
+   "title": "A new infrared view of evolved stars in IZw 18",
+   "year": 2005,
+   "authors": [
+    "Östlin, G.",
+    "Mouhcine, M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "433",
+   "page": "797",
+   "doi": "10.1051/0004-6361:20041172",
+   "doctype": "article",
+   "arxiv": "astro-ph/0411217",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005A&A...434..181H",
+   "title": "Molecular hydrogen kinematics in the ring-like planetary nebula NGC 6781",
+   "year": 2005,
+   "authors": [
+    "Hiriart, D."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "434",
+   "page": "181",
+   "doi": "10.1051/0004-6361:20042010",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005A&A...435..247P",
+   "title": "Which massive stars are gamma-ray burst progenitors?",
+   "year": 2005,
+   "authors": [
+    "Petrovic, J.",
+    "Langer, N.",
+    "Yoon, S.-C."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "435",
+   "page": "247",
+   "doi": "10.1051/0004-6361:20042545",
+   "doctype": "article",
+   "arxiv": "astro-ph/0504175",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005A&A...436..155C",
+   "title": "H I bubbles surrounding southern optical ring nebulae: Anon (WR 23) and RCW 52",
+   "year": 2005,
+   "authors": [
+    "Cappa, C.",
+    "Niemela, V. S.",
+    "Martín, M. C."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "436",
+   "page": "155",
+   "doi": "10.1051/0004-6361:20042344",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005A&A...442..587V",
+   "title": "On the metallicity dependence of Wolf-Rayet winds",
+   "year": 2005,
+   "authors": [
+    "Vink, Jorick S.",
+    "de Koter, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "442",
+   "page": "587",
+   "doi": "10.1051/0004-6361:20052862",
+   "doctype": "article",
+   "arxiv": "astro-ph/0507352",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005A&A...443..163M",
+   "title": "VLT L-band mapping of the Galactic center IRS 3-IRS 13 region. Evidence for new Wolf-Rayet type stars",
+   "year": 2005,
+   "authors": [
+    "Moultaka, J.",
+    "Eckart, A.",
+    "Schödel, R."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "443",
+   "page": "163",
+   "doi": "10.1051/0004-6361:20052819",
+   "doctype": "article",
+   "arxiv": "astro-ph/0507161",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005A&A...443..643Y",
+   "title": "Evolution of rapidly rotating metal-poor massive stars towards gamma-ray bursts",
+   "year": 2005,
+   "authors": [
+    "Yoon, S.-C.",
+    "Langer, N."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "443",
+   "page": "643",
+   "doi": "10.1051/0004-6361:20054030",
+   "doctype": "article",
+   "arxiv": "astro-ph/0508242",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005A&A...444..837V",
+   "title": "Constraints on gamma-ray burst and supernova progenitors through circumstellar absorption lines",
+   "year": 2005,
+   "authors": [
+    "van Marle, A. J.",
+    "Langer, N.",
+    "García-Segura, G."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "444",
+   "page": "837",
+   "doi": "10.1051/0004-6361:20053520",
+   "doctype": "article",
+   "arxiv": "astro-ph/0507659",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005AJ....130..126W",
+   "title": "Hubble Space Telescope Imaging of the WR 38/WR 38a Cluster",
+   "year": 2005,
+   "authors": [
+    "Wallace, Debra J.",
+    "Gies, Douglas R.",
+    "Moffat, Anthony F. J."
+   ],
+   "n_authors": 5,
+   "pub": "The Astronomical Journal",
+   "volume": "130",
+   "page": "126",
+   "doi": "10.1086/430671",
+   "doctype": "article",
+   "arxiv": "astro-ph/0404197",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005AJ....130.1635K",
+   "title": "A <SUP>12</SUP>CO J = 4--&gt;3 High-Velocity Cloud in the Large Magellanic Cloud",
+   "year": 2005,
+   "authors": [
+    "Kim, Sungeun",
+    "Walsh, Wilfred",
+    "Xiao, Kecheng"
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "130",
+   "page": "1635",
+   "doi": "10.1086/432933",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005AJ....130.1778S",
+   "title": "The [O III] Veil: Astropause of η Carinae's Wind?",
+   "year": 2005,
+   "authors": [
+    "Smith, Nathan",
+    "Morse, Jon A.",
+    "Bally, John"
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "130",
+   "page": "1778",
+   "doi": "10.1086/444562",
+   "doctype": "article",
+   "arxiv": "astro-ph/0507187",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005ApJ...619..884F",
+   "title": "Far Ultraviolet Spectroscopic Explorer Measurements of Interstellar Fluorine",
+   "year": 2005,
+   "authors": [
+    "Federman, S. R.",
+    "Sheffer, Yaron",
+    "Lambert, David L."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "619",
+   "page": "884",
+   "doi": "10.1086/426778",
+   "doctype": "article",
+   "arxiv": "astro-ph/0410362",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005ApJ...628..758K",
+   "title": "An Unusual System of H I Filaments near WR 5 and HD 17603",
+   "year": 2005,
+   "authors": [
+    "Knee, Lewis B. G.",
+    "Wallace, Bradley J.",
+    "Normandeau, Magdalen"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "628",
+   "page": "758",
+   "doi": "10.1086/430939",
+   "doctype": "article",
+   "arxiv": "astro-ph/0505388",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005ApJ...628..973L",
+   "title": "The Effective Temperature Scale of Galactic Red Supergiants: Cool, but Not As Cool As We Thought",
+   "year": 2005,
+   "authors": [
+    "Levesque, Emily M.",
+    "Massey, Philip",
+    "Olsen, K. A. G."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "628",
+   "page": "973",
+   "doi": "10.1086/430901",
+   "doctype": "article",
+   "arxiv": "astro-ph/0504337",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005ApJ...628L.123K",
+   "title": "Early-Time Spitzer Observations of the Type II Plateau Supernova SN 2004dj",
+   "year": 2005,
+   "authors": [
+    "Kotak, Rubina",
+    "Meikle, Peter",
+    "van Dyk, Schuyler D."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "628",
+   "page": "L123",
+   "doi": "10.1086/432719",
+   "doctype": "article",
+   "arxiv": "astro-ph/0506407",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005ApJ...629..482P",
+   "title": "Bulk Velocities, Chemical Composition, and Ionization Structure of the X-Ray Shocks in WR 140 near Periastron as Revealed by the Chandra Gratings",
+   "year": 2005,
+   "authors": [
+    "Pollock, A. M. T.",
+    "Corcoran, Michael F.",
+    "Stevens, Ian R."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "629",
+   "page": "482",
+   "doi": "10.1086/431193",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005ApJ...629.1034V",
+   "title": "Discovery of CH and OH in the -513 km s<SUP>-1</SUP> Ejecta of η Carinae",
+   "year": 2005,
+   "authors": [
+    "Verner, E.",
+    "Bruhweiler, F.",
+    "Nielsen, K. E."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "629",
+   "page": "1034",
+   "doi": "10.1086/431917",
+   "doctype": "article",
+   "arxiv": "astro-ph/0505353",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005ApJ...631L..61Z",
+   "title": "Fluorine Abundances in Planetary Nebulae",
+   "year": 2005,
+   "authors": [
+    "Zhang, Y.",
+    "Liu, X.-W."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "631",
+   "page": "L61",
+   "doi": "10.1086/497113",
+   "doctype": "article",
+   "arxiv": "astro-ph/0508339",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005ApJS..157...30B",
+   "title": "Comparison of Star Clusters With and Without Wolf-Rayet Stars in Wolf-Rayet Galaxies",
+   "year": 2005,
+   "authors": [
+    "Buckalew, Brent A.",
+    "Kobulnicky, Henry A.",
+    "Dufour, Reginald J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "157",
+   "page": "30",
+   "doi": "10.1086/426940",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005BAAA...48..308D",
+   "title": "12CO (J=1-0) images of the surroundings of three galactic Wolf-Rayet stars",
+   "year": 2005,
+   "authors": [
+    "Duronea, N.",
+    "Arnal, E. M."
+   ],
+   "n_authors": 2,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "48",
+   "page": "308",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005ChJAA...5..363Z",
+   "title": "Evidence of Evolution in the Dense Cores in Massive Star Forming Regions",
+   "year": 2005,
+   "authors": [
+    "Zhou, Jian-Jun",
+    "Esimbek, Jarken",
+    "Sun, Ji-Xian"
+   ],
+   "n_authors": 5,
+   "pub": "Chinese Journal of Astronomy and Astrophysics",
+   "volume": "5",
+   "page": "363",
+   "doi": "10.1088/1009-9271/5/4/004",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005JRASC..99Q.131M",
+   "title": "Canada's Little Space Telescope That Could: Another Year of Scientific Surprises From the MOST Microsatellite",
+   "year": 2005,
+   "authors": [
+    "Matthews, Jaymie"
+   ],
+   "n_authors": 1,
+   "pub": "Journal of the Royal Astronomical Society of Canada",
+   "volume": "99",
+   "page": "131",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005MNRAS.362..681V",
+   "title": "An HI interstellar bubble surrounding WR85 and RCW118",
+   "year": 2005,
+   "authors": [
+    "Vasquez, J.",
+    "Cappa, C.",
+    "McClure-Griffiths, N. M."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "362",
+   "page": "681",
+   "doi": "10.1111/j.1365-2966.2005.09349.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0507481",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005MNRAS.363..405H",
+   "title": "Millimetre continuum observations of southern massive star formation regions - I. SIMBA observations of cold cores",
+   "year": 2005,
+   "authors": [
+    "Hill, T.",
+    "Burton, M. G.",
+    "Minier, V."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "363",
+   "page": "405",
+   "doi": "10.1111/j.1365-2966.2005.09347.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0506402",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005NuPhA.758..234H",
+   "title": "Rotating massive stars: Pre-SN models and stellar yields at solar metallicity",
+   "year": 2005,
+   "authors": [
+    "Hirschi, R.",
+    "Meynet, G.",
+    "Maeder, A."
+   ],
+   "n_authors": 3,
+   "pub": "Nuclear Physics A",
+   "volume": "758",
+   "page": "234",
+   "doi": "10.1016/j.nuclphysa.2005.05.041",
+   "doctype": "article",
+   "arxiv": "astro-ph/0411670",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005NuPhA.758..324R",
+   "title": "The Evolution of Fluorine in Galactic Systems",
+   "year": 2005,
+   "authors": [
+    "Renda, A.",
+    "Fenner, Y.",
+    "Gibson, B. K."
+   ],
+   "n_authors": 9,
+   "pub": "Nuclear Physics A",
+   "volume": "758",
+   "page": "324",
+   "doi": "10.1016/j.nuclphysa.2005.05.058",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005PASJ...57L..25D",
+   "title": "Detection of SiO Maser Emission in V838 Mon",
+   "year": 2005,
+   "authors": [
+    "Deguchi, Shuji",
+    "Matsunaga, Noriyuki",
+    "Fukushi, Hinako"
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "57",
+   "page": "L25",
+   "doi": "10.1093/pasj/57.5.L25",
+   "doctype": "article",
+   "arxiv": "astro-ph/0507363",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2005SSRv..119..215B",
+   "title": "Late Stages of Stellar Evolution",
+   "year": 2005,
+   "authors": [
+    "Blommaert, Joris A. D. L.",
+    "Cami, Jan",
+    "Szczerba, Ryszard"
+   ],
+   "n_authors": 4,
+   "pub": "Space Science Reviews",
+   "volume": "119",
+   "page": "215",
+   "doi": "10.1007/s11214-005-8057-y",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
