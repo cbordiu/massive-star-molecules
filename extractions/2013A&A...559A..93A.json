@@ -1,0 +1,3228 @@
+{
+ "bibcode": "2013A&A...559A..93A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "ddcff86d8e67650854567cfc1299d9837899754df6afe1d563d2d6e82e8dfebe",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 156189,
+    "sha256": "0cadaa6385badbac73b62ea3eb93d4a48f330fe5200a1e7fba392b4559cfae06"
+   }
+  },
+  "source_sha256": "0cadaa6385badbac73b62ea3eb93d4a48f330fe5200a1e7fba392b4559cfae06",
+  "started": "2026-10-06T13:40:30+00:00",
+  "finished": "2026-10-06T13:44:32+00:00",
+  "conversation_id": "87c1e435-b888-4297-bf17-16c3736cd59c",
+  "usage": {
+   "input_tokens": 149005,
+   "output_tokens": 29746,
+   "thinking_tokens": 5698,
+   "cache_read_tokens": 70195,
+   "cache_write_tokens": 78806,
+   "total_tokens": 178751,
+   "cost_usd": 1.239423
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T13:43:53+00:00",
+    "seconds": 202.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "87c1e435-b888-4297-bf17-16c3736cd59c",
+    "usage": {
+     "input_tokens": 149005,
+     "output_tokens": 29746,
+     "thinking_tokens": 5698,
+     "cache_read_tokens": 70195,
+     "cache_write_tokens": 78806,
+     "total_tokens": 178751,
+     "cost_usd": 1.239423
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "2374b4bfc9d908118974037fe7296d0a9dd8778c7f3e7b7d86c043ee503a6b75",
+   "notes": "Added ortho-to-para ratios for H2(18)O, H2(17)O, NH3 and H2S, the HCN v=0–v2=1 excitation temperature, tentative 29SiS and 33SO candidate records, and the 1.15 kpc distance and nebula/CO emission sizes.",
+   "added": [
+    "quantity VYCMa H2(18)O abundance_ratio=3",
+    "quantity VYCMa H2(17)O abundance_ratio=3",
+    "quantity VYCMa NH3 abundance_ratio=1",
+    "quantity VYCMa H2S abundance_ratio=3",
+    "quantity VYCMa HCN excitation_temperature=210 - 350",
+    "record VYCMa 29SiS (tentative, 0 quantities)",
+    "record VYCMa 33SO (tentative, 0 quantities)",
+    "parameter VYCMa distance=1.15",
+    "parameter VYCMa shell_size=8 x 8",
+    "parameter VYCMa shell_size=~8"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T13:44:32+00:00",
+     "seconds": 39.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "263dca81-5f37-46ba-ba5e-00cfe1c40d26",
+     "usage": {
+      "input_tokens": 135201,
+      "output_tokens": 4177,
+      "thinking_tokens": 1474,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 131892,
+      "total_tokens": 139378,
+      "cost_usd": 1.1393454
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2013A&A...559A..93A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel/HIFI molecular-line observations of the circumstellar envelope of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We detected the J=6-5, J=10-9, and J=16-15 lines of 12 CO and 13 CO at ∼ 100, 300, and 750K above the ground state (and the 13 CO J=9-8 line)."
+   }
+  },
+  "targets": [
+   "VYCMa"
+  ],
+  "paper_notes": "The paper reports a HIFISTARS Herschel/HIFI line survey of the red hypergiant VY CMa in 16 frequency settings between about 557 and 1870 GHz. It detects CO, H2O, NH3, H2S, OH, SiO, SO, SO2, PO, AlO, SiS, HCN, H13CN and PN and their isotopologues, with rotational-diagram temperatures for most of them. It also gives non-detections of C18O and HDO. Ortho and para spin isomers are merged into one record per isotopologue. Unassigned features (candidate 29SiS and 33SO) are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 1B (setting 14)",
+    "spectral_coverage": "556.55-560.69 (LSB) and 568.54-572.68 (USB) GHz",
+    "sensitivity": "rms 6.6 mK (Tmb) at ~1.05 km/s",
+    "beam": "HPBW 37.5\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "556.55- 560.69"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 1B (setting 13)",
+    "spectral_coverage": "606.85-610.99 (LSB) and 618.84-622.98 (USB) GHz",
+    "sensitivity": "rms 5.4 mK (Tmb) at ~1 km/s",
+    "beam": "HPBW 34.5\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "606.85- 610.99"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 2A (setting 12)",
+    "spectral_coverage": "645.55-649.69 (LSB) and 657.54-661.68 (USB) GHz",
+    "sensitivity": "rms 7.8 mK (Tmb) at ~0.9 km/s",
+    "beam": "HPBW 32.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "645.55- 649.69"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 2A (setting 17)",
+    "spectral_coverage": "678.42-682.56 (LSB) and 690.41-694.55 (USB) GHz",
+    "sensitivity": "rms 13.4 mK (Tmb) at ~1.08 km/s",
+    "beam": "HPBW 30.8\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "678.42- 682.56"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 2B (setting 11)",
+    "spectral_coverage": "750.90-755.04 (LSB) and 762.89-767.03 (USB) GHz",
+    "sensitivity": "rms 13.6 mK (Tmb) at ~1 km/s",
+    "beam": "HPBW 27.8\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "750.90- 755.04"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 4A (setting 10)",
+    "spectral_coverage": "967.27-971.41 (LSB) and 979.26-983.40 (USB) GHz",
+    "sensitivity": "rms 19.8 mK (Tmb) at ~1.08 km/s",
+    "beam": "HPBW 21.7\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "967.27- 971.41"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 4A (setting 09)",
+    "spectral_coverage": "987.67-991.81 (LSB) and 999.66-1003.80 (USB) GHz",
+    "sensitivity": "rms 33.1 mK (Tmb) at ~1.06 km/s",
+    "beam": "HPBW 21.3\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "987.67- 991.81"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 4B (setting 08)",
+    "spectral_coverage": "1094.98-1099.11 (LSB) and 1106.97-1111.10 (USB) GHz",
+    "sensitivity": "rms 23.1 mK (Tmb) at ~1.1 km/s",
+    "beam": "HPBW 19.2\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1094.98-1099.11"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 4B (setting 07)",
+    "spectral_coverage": "1098.95-1103.09 (LSB) and 1110.94-1115.08 (USB) GHz",
+    "sensitivity": "rms 22.0 mK (Tmb) at ~1.08 km/s",
+    "beam": "HPBW 19.1\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1098.95-1103.09"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 5A (setting 06)",
+    "spectral_coverage": "1149.72-1153.85 (LSB) and 1161.71-1165.84 (USB) GHz",
+    "sensitivity": "rms 59.5 mK (Tmb) at ~1.04 km/s",
+    "beam": "HPBW 18.3\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1149.72-1153.85"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 5A (setting 05)",
+    "spectral_coverage": "1192.95-1197.08 (LSB) and 1204.94-1209.07 (USB) GHz",
+    "sensitivity": "rms 88.8 mK (Tmb) at ~1 km/s",
+    "beam": "HPBW 17.6\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1192.95-1197.08"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7A (setting 04)",
+    "spectral_coverage": "1709.11-1711.68 (LSB) and 1716.37-1718.97 (USB) GHz",
+    "sensitivity": "rms 64.5 mK (Tmb) at ~1.05 km/s",
+    "beam": "HPBW 12.4\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1709.11-1711.68"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7A (setting 03)",
+    "spectral_coverage": "1752.95-1755.52 (LSB) and 1760.20-1762.77 (USB) GHz",
+    "sensitivity": "rms 78.3 mK (Tmb) at ~1.02 km/s",
+    "beam": "HPBW 12.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1752.95-1755.52"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7A (setting 19)",
+    "spectral_coverage": "1762.23-1764.78 (LSB) and 1769.48-1772.04 (USB) GHz",
+    "sensitivity": "rms 77.8 mK (Tmb) at ~1.02 km/s",
+    "beam": "HPBW 12.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1762.23-1764.78"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7B (setting 16)",
+    "spectral_coverage": "1833.59-1836.16 (LSB) and 1840.84-1843.41 (USB) GHz",
+    "sensitivity": "rms 55.5 mK (Tmb) at ~0.98 km/s",
+    "beam": "HPBW 11.6\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1833.59-1836.16"
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7B (setting 01)",
+    "spectral_coverage": "1860.10-1862.67 (LSB) and 1867.36-1869.92 (USB) GHz",
+    "sensitivity": "rms 90.9 mK (Tmb) at ~0.96 km/s",
+    "beam": "HPBW 11.4\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1860.10-1862.67"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VYCMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=6-5",
+     "v=0 J=10-9",
+     "v=0 J=16-15",
+     "v=1 J=5-4 (not detected)",
+     "v=1 J=15-14 (not detected)"
+    ],
+    "region": "central component and two high expansion velocity winds (HEVWs)",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3,
+     9,
+     14,
+     0,
+     11
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "120 - 210",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram, central component",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.1",
+       "quote": "Data for the main central component yield values between 120 and 210K for 12 CO"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "We detected all the v=0 lines that we observed: the 12 CO J=6-5, J=10-9, and J=16-15, and the 13 CO J=6-5, J=9-8, J=10-9, and J=16-15."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=9-8",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "central component and HEVWs",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     6,
+     8,
+     12
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "We detected all the v=0 lines that we observed: the 12 CO J=6-5, J=10-9, and J=16-15, and the 13 CO J=6-5, J=9-8, J=10-9, and J=16-15."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "C18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.50",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1 (Tmb)",
+      "method": "rms 7.8 mK at 0.91 km/s; HPBW 32\"",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "≲0.50"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "We did not detect the J=6-5 line of C 18 O"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "ortho v=0 1(1,0)-1(0,1)",
+     "ortho v=0 3(0,3)-2(1,2)",
+     "ortho v=0 3(1,2)-3(0,3)",
+     "ortho v=0 3(1,2)-2(2,1)",
+     "ortho v=0 3(2,1)-3(1,2)",
+     "ortho v=0 5(3,2)-4(4,1) (maser)",
+     "ortho v=0 5(3,2)-5(2,3)",
+     "ortho v2=1 1(1,0)-1(0,1) (maser)",
+     "ortho v2=1 2(1,2)-1(0,1)",
+     "ortho v2=1 8(2,7)-8(3,4)",
+     "ortho v1,2=1,1 3(1,2)-3(0,3) (maser?)",
+     "ortho v3=1 3(0,3)-2(1,2) (not detected)",
+     "para v=0 1(1,1)-0(0,0)",
+     "para v=0 2(0,2)-1(1,1)",
+     "para v=0 2(1,1)-2(0,2)",
+     "para v=0 4(2,2)-4(1,3)",
+     "para v=0 5(2,4)-4(3,1) (maser)",
+     "para v=0 6(3,3)-6(2,4)",
+     "para v=0 5(3,3)-6(0,6) (blended, not detected)",
+     "para v2=1 1(1,1)-0(0,0)",
+     "para v2=2 2(1,1)-2(0,2)",
+     "para v1=1 3(2,2)-3(1,3) (tentative)",
+     "para v3=1 6(3,3)-6(2,4) (tentative)"
+    ],
+    "region": "central component and HEVWs (blue HEVW in absorption, red in emission); vibrationally excited lines from inner envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, central component, ortho and para (approximate)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "we can estimate a rotation temperature of about 200K for both ortho- and para-H2O"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500 - 3000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "relative excitation between vibrationally excited states",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 3.2",
+       "quote": "for which we derive excitation temperatures between 1500 and 3000K"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "upper",
+      "unit": "ortho-to-para ratio",
+      "method": "rotational diagram comparison",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "the result suggests that the true ortho-to-para ratio must be lower than 3"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "In total we have detected 27 water lines."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2(18)O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho v=0 3(1,2)-3(0,3)",
+     "para v=0 1(1,1)-0(0,0)",
+     "5(3,2)-4(4,1) (not detected)",
+     "ortho v2=1 1(1,0)-1(0,1) (not detected)"
+    ],
+    "region": "central component; P-Cygni absorption by blue HEVW",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7,
+     8
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.2",
+     "quote": "For the rare oxygen isotopic substitutions of water, H 17 2 O and H 18 2 O, we only detected lines from their ground-vibrational levels with Eupp/k below 250K."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2(17)O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho v=0 3(0,3)-2(1,2)",
+     "ortho v=0 3(1,2)-3(0,3)",
+     "para v=0 1(1,1)-0(0,0)",
+     "para v=0 2(0,2)-1(1,1) (tentative)",
+     "5(3,2)-4(4,1) (not detected)"
+    ],
+    "region": "central component; P-Cygni absorption by blue HEVW",
+    "facility": "Herschel HIFI",
+    "observations": [
+     11,
+     7,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.2",
+     "quote": "For the rare oxygen isotopic substitutions of water, H 17 2 O and H 18 2 O, we only detected lines from their ground-vibrational levels with Eupp/k below 250K."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "HDO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "3(1,2)-3(0,3)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.00",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1 (Tmb)",
+      "method": "rms 13.6 mK at 1.00 km/s; HPBW 27.8\"",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "≲1.00"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "Frequencies of several HDO transitions were also within the observed bands but, as expected, no HDO line was detected."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho JK=1+0-0-0",
+     "ortho JK=3+0-2-0",
+     "para JK=3+2-2-2",
+     "para JK=3-1-2+1 (not detected)"
+    ],
+    "region": "central component and HEVWs (1-0 line); central only for J=3-2",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     13
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "55",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "two ortho-NH3 lines, central component",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.3.1",
+       "quote": "we derive a rotational temperature of 55K for the central component"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.1",
+     "quote": "Our fitting shows that both the JK=3 + 0 -2 - 0 and 3 + 2 -2 - 2 lines are well detected"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho 3(1,2)-2(2,1)",
+     "para 3(1,3)-2(0,2) (tentative)",
+     "para 5(2,4)-5(1,3) (tentative)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     10,
+     6,
+     15
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "165",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, assumed ortho-to-para 3:1",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.3.2",
+       "quote": "we derive a rotational temperature of 165K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.3.2",
+     "quote": "We detected three lines of H2S: the JKa,Kc =31,2-22,1 of orthoH2S, and the 31,3-20,2 and 52,4-51,3 of para-H2S."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "central component and HEVWs",
+    "facility": "Herschel HIFI band 7B",
+    "observations": [
+     14
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.2",
+     "quote": "We detected the 2 Π1/2 J=3/2-1/2 transition of OH at 1834.747GHz (see Fig. 8)."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=14-13",
+     "v=0 J=16-15",
+     "v=1 J=13-12",
+     "v=1 J=15-14",
+     "v=1 J=23-22",
+     "v=1 J=27-26",
+     "v=1 J=40-39",
+     "v=2 J=26-25",
+     "v=2 J=27-26 (possible maser)",
+     "v=2 J=28-27 (tentative)",
+     "v>=3 (not detected)"
+    ],
+    "region": "central component and HEVWs (v=0); inner envelope (vibrationally excited)",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2,
+     3,
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational excitation between v=0 and v=1 ladders (2500 K between v=1 and v=2)",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.4",
+       "quote": "we infer vibrational excitation temperatures of 1500K between the v=0 and v=1 rotational ladders of 28 SiO"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "300 - 550",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram, v=1 lines",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.4",
+       "quote": "for which we obtain values between 300 and 550K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "For the main isotopic substitution, 28 SiO, we detected the only two lines from the ground-vibrational state, v=0, that we observed, the J=14-13 and 16-15 transitions"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=13-12",
+     "v=0 J=26-25",
+     "v=1 J=16-15",
+     "v=1 J=18-17 (blended, inconclusive)",
+     "v>=2 (not detected)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     8,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "We detected all the observed rotational lines of 29 SiO and 30 SiO from the ground v=0 vibrational state."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=26-25",
+     "v=0 J=42-41 (tentative)",
+     "v=1 J=41-40 (not detected)",
+     "v>=2 (not detected)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     8,
+     13
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "We detected all the observed rotational lines of 29 SiO and 30 SiO from the ground v=0 vibrational state."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 JN=13_14-12_13",
+     "v=0 JN=13_12-12_11",
+     "v=0 JN=13_13-12_12",
+     "v=0 JN=15_16-14_15",
+     "v=0 JN=23_24-22_23",
+     "v=0 JN=23_22-22_21",
+     "v=0 JN=23_23-22_22",
+     "v=0 JN=9_9-8_9 (not detected)",
+     "v=0 JN=10_10-9_10 (not detected)",
+     "v=0 J=41-40 (not significant)",
+     "v=1 JN=23_24-22_23",
+     "v=1 JN=26_27-25_26",
+     "v=1 JN=26_25-25_24",
+     "v=1 JN=26_26-25_25",
+     "v=1 JN=27_28-26_27",
+     "v=1 JN=27_26-26_25",
+     "v=1 JN=27_27-26_26"
+    ],
+    "region": "central component and weak HEVWs",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2,
+     5,
+     6,
+     7,
+     9,
+     12
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "200-250",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram, central component",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. A.1",
+       "quote": "We derive a rotation temperature of about 200-250K"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational excitation between v=0 and v=1 (approximate)",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. A.1",
+       "quote": "citation temperatures of about 2000K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. A.1",
+     "quote": "We detected three rotational JN-(J-1)(N-1) triplets (N=J, J-1 and J+1) of SO, the J=13-12, 15-14 (only one component), and 23-22"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SO2",
+    "status": "tentative",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "33 v=0 lines (Table A.2), e.g. JKa,Kc=10(6,4)-9(5,5), 16(5,11)-15(4,12)",
+     "v2=1 JKa,Kc=6(5,1)-6(2,4) (tentative, maser)"
+    ],
+    "region": "central component; maser feature from inner envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "250-300",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "unresolved optically thin emission, consistency check",
+      "evidence": {
+       "page": 19,
+       "location": "Sect. A.2",
+       "quote": "compatible with an unresolved, optically thin emission with a rotational excitation of about 250-300K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. A.2",
+     "quote": "We tentatively detected 33 SO2 lines in our spectra, see TableA.2."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π3/2 J=35/2-33/2 l=e,f",
+     "2Π3/2 J=45/2-43/2 l=e,f",
+     "2Π3/2 J=51/2-49/2 l=e,f",
+     "2Π1/2 J=31/2-29/2"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "400",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 20,
+       "location": "Sect. A.3",
+       "quote": "The rotational diagram suggests an excitation temperature of 400K (Fig. A.1)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Sect. A.3",
+     "quote": "We detected several lines of PO, both from the 2 Π1/2 and 2 Π3/2 electronic states."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=20-19",
+     "N=29-28 (tentative)",
+     "N=45-44 (not detected)",
+     "N=49-48 (not detected)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     4,
+     7
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "160",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (very uncertain)",
+      "evidence": {
+       "page": 20,
+       "location": "Sect. A.3",
+       "quote": "we derive a value of 160K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Sect. A.3",
+     "quote": "We also detected two lines of AlO: the N=20-19 and 29-28 transitions with Eupp/k of 386 and 798K."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=61-60",
+     "v=1 J=61-60 (tentative)",
+     "v=1 J=62-61 (tentative)",
+     "v=1 J=55-54 (not detected)",
+     "v=1 J=64-63 (not detected)",
+     "v>=2 (not detected)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. A.4",
+     "quote": "We detected only one v=0 rotational line of SiS, the J=61-60 at 1102.029 GHz."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=7-6",
+     "v=0 J=13-12",
+     "v=0 J=20-19",
+     "v2=1 J=7-6 l=1e",
+     "v2=1 J=11-10 l=1f",
+     "v2=1 J=13-12 l=1e",
+     "v2=1 J=20-19 l=1e",
+     "v2=2 J=11-10 l=2e",
+     "v1=1 (not detected)",
+     "v3=1 (not detected)"
+    ],
+    "region": "central component; vibrationally excited lines from inner envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     5,
+     9,
+     13
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "90 - 250",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram, v=0 lines",
+      "evidence": {
+       "page": 21,
+       "location": "Sect. A.5",
+       "quote": "The rotational diagram for HCN shows excitation temperatures between 90 and 250K for the v=0 lines"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. A.5",
+     "quote": "We detected all the observed rotational transitions of HCN from the ground vibrational state: the J=7-6, 13-12, and 20-19 lines"
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=8-7",
+     "v=0 J=14-13 (tentative)",
+     "v2=1 J=7-6 (not detected)",
+     "v2=1 J=8-7 (not detected)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3,
+     10
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "90",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (tentative, approximate)",
+      "evidence": {
+       "page": 21,
+       "location": "Sect. A.5",
+       "quote": "We derive an excitation temperature of about 90K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. A.5",
+     "quote": "We detected the v=0 J=8-7 and (tentatively) the J=14-13 lines, with Eupp/k of 145 and 435, respectively."
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=13-12",
+     "N=16-15",
+     "v=1 N=12-11 (not detected)",
+     "v=1 N=25-24 (not detected)"
+    ],
+    "region": "inner shells of the envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     4,
+     9
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "220",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (approximate)",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. A.6",
+       "quote": "The excitation temperature derived from the rotational diagram is about 220K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. A.6",
+     "quote": "We detected the only two (ground-vibrational state) rotational lines covered by our observations"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VYCMa",
+    "param": "spectral_type",
+    "value": "M2.5 - M5e Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wallerstein 1958; Humphreys 1974",
+    "note": ""
+   },
+   {
+    "target": "VYCMa",
+    "param": "distance",
+    "value": "1.10-1.25",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 1.175,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008; Zhang et al. 2012",
+    "note": "trigonometric parallax of masers; 1.15 kpc used in text"
+   },
+   {
+    "target": "VYCMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Smith et al. 2001",
+    "note": ""
+   },
+   {
+    "target": "VYCMa",
+    "param": "radius",
+    "value": "1420±120",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1420,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VYCMa",
+    "param": "initial_mass",
+    "value": "15 to 50",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 32.5,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 1998; Knapp et al. 1993; Smith et al. 2001; Choi et al. 2008; Wittkowski et al. 2012",
+    "note": "uncertain"
+   },
+   {
+    "target": "VYCMa",
+    "param": "mass_loss_rate",
+    "value": "5e-5 to 1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 7.5e-05,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006",
+    "note": ""
+   },
+   {
+    "target": "VYCMa",
+    "param": "mass_loss_rate",
+    "value": "2e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.002,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "during at least the past 300 yr"
+   },
+   {
+    "target": "VYCMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR; assumed for line identification"
+   },
+   {
+    "target": "VYCMa",
+    "param": "expansion_velocity",
+    "value": "±50",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "extreme velocities w.r.t. systemic; HEVWs at ~22±26 km/s"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2013A&A...559A..93A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new Herschel/HIFI molecular-line observations of the circumstellar envelope of the red hypergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We detected the J=6-5, J=10-9, and J=16-15 lines of 12 CO and 13 CO at ∼ 100, 300, and 750K above the ground state (and the 13 CO J=9-8 line).\"}},\"targets\":[\"VYCMa\"],\"paper_notes\":\"The paper reports a HIFISTARS Herschel/HIFI line survey of the red hypergiant VY CMa in 16 frequency settings between about 557 and 1870 GHz. It detects CO, H2O, NH3, H2S, OH, SiO, SO, SO2, PO, AlO, SiS, HCN, H13CN and PN and their isotopologues, with rotational-diagram temperatures for most of them. It also gives non-detections of C18O and HDO. Ortho and para spin isomers are merged into one record per isotopologue. Unassigned features (candidate 29SiS and 33SO) are not recorded.\",\"observations\":[{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 1B (setting 14)\",\"spectral_coverage\":\"556.55-560.69 (LSB) and 568.54-572.68 (USB) GHz\",\"sensitivity\":\"rms 6.6 mK (Tmb) at ~1.05 km/s\",\"beam\":\"HPBW 37.5\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"556.55- 560.69\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 1B (setting 13)\",\"spectral_coverage\":\"606.85-610.99 (LSB) and 618.84-622.98 (USB) GHz\",\"sensitivity\":\"rms 5.4 mK (Tmb) at ~1 km/s\",\"beam\":\"HPBW 34.5\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"606.85- 610.99\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 2A (setting 12)\",\"spectral_coverage\":\"645.55-649.69 (LSB) and 657.54-661.68 (USB) GHz\",\"sensitivity\":\"rms 7.8 mK (Tmb) at ~0.9 km/s\",\"beam\":\"HPBW 32.0\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"645.55- 649.69\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 2A (setting 17)\",\"spectral_coverage\":\"678.42-682.56 (LSB) and 690.41-694.55 (USB) GHz\",\"sensitivity\":\"rms 13.4 mK (Tmb) at ~1.08 km/s\",\"beam\":\"HPBW 30.8\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"678.42- 682.56\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 2B (setting 11)\",\"spectral_coverage\":\"750.90-755.04 (LSB) and 762.89-767.03 (USB) GHz\",\"sensitivity\":\"rms 13.6 mK (Tmb) at ~1 km/s\",\"beam\":\"HPBW 27.8\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"750.90- 755.04\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 4A (setting 10)\",\"spectral_coverage\":\"967.27-971.41 (LSB) and 979.26-983.40 (USB) GHz\",\"sensitivity\":\"rms 19.8 mK (Tmb) at ~1.08 km/s\",\"beam\":\"HPBW 21.7\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"967.27- 971.41\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 4A (setting 09)\",\"spectral_coverage\":\"987.67-991.81 (LSB) and 999.66-1003.80 (USB) GHz\",\"sensitivity\":\"rms 33.1 mK (Tmb) at ~1.06 km/s\",\"beam\":\"HPBW 21.3\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"987.67- 991.81\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 4B (setting 08)\",\"spectral_coverage\":\"1094.98-1099.11 (LSB) and 1106.97-1111.10 (USB) GHz\",\"sensitivity\":\"rms 23.1 mK (Tmb) at ~1.1 km/s\",\"beam\":\"HPBW 19.2\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"1094.98-1099.11\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 4B (setting 07)\",\"spectral_coverage\":\"1098.95-1103.09 (LSB) and 1110.94-1115.08 (USB) GHz\",\"sensitivity\":\"rms 22.0 mK (Tmb) at ~1.08 km/s\",\"beam\":\"HPBW 19.1\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"1098.95-1103.09\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 5A (setting 06)\",\"spectral_coverage\":\"1149.72-1153.85 (LSB) and 1161.71-1165.84 (USB) GHz\",\"sensitivity\":\"rms 59.5 mK (Tmb) at ~1.04 km/s\",\"beam\":\"HPBW 18.3\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"1149.72-1153.85\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 5A (setting 05)\",\"spectral_coverage\":\"1192.95-1197.08 (LSB) and 1204.94-1209.07 (USB) GHz\",\"sensitivity\":\"rms 88.8 mK (Tmb) at ~1 km/s\",\"beam\":\"HPBW 17.6\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"1192.95-1197.08\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 7A (setting 04)\",\"spectral_coverage\":\"1709.11-1711.68 (LSB) and 1716.37-1718.97 (USB) GHz\",\"sensitivity\":\"rms 64.5 mK (Tmb) at ~1.05 km/s\",\"beam\":\"HPBW 12.4\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"1709.11-1711.68\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 7A (setting 03)\",\"spectral_coverage\":\"1752.95-1755.52 (LSB) and 1760.20-1762.77 (USB) GHz\",\"sensitivity\":\"rms 78.3 mK (Tmb) at ~1.02 km/s\",\"beam\":\"HPBW 12.0\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"1752.95-1755.52\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 7A (setting 19)\",\"spectral_coverage\":\"1762.23-1764.78 (LSB) and 1769.48-1772.04 (USB) GHz\",\"sensitivity\":\"rms 77.8 mK (Tmb) at ~1.02 km/s\",\"beam\":\"HPBW 12.0\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"1762.23-1764.78\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 7B (setting 16)\",\"spectral_coverage\":\"1833.59-1836.16 (LSB) and 1840.84-1843.41 (USB) GHz\",\"sensitivity\":\"rms 55.5 mK (Tmb) at ~0.98 km/s\",\"beam\":\"HPBW 11.6\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"1833.59-1836.16\"}},{\"targets\":[\"VYCMa\"],\"facility\":\"Herschel HIFI band 7B (setting 01)\",\"spectral_coverage\":\"1860.10-1862.67 (LSB) and 1867.36-1869.92 (USB) GHz\",\"sensitivity\":\"rms 90.9 mK (Tmb) at ~0.96 km/s\",\"beam\":\"HPBW 11.4\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"1860.10-1862.67\"}}],\"records\":[{\"target\":\"VYCMa\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=6-5\",\"v=0 J=10-9\",\"v=0 J=16-15\",\"v=1 J=5-4 (not detected)\",\"v=1 J=15-14 (not detected)\"],\"region\":\"central component and two high expansion velocity winds (HEVWs)\",\"facility\":\"Herschel HIFI\",\"observations\":[3,9,14,0,11],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"120 - 210\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"rotational diagram, central component\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1\",\"quote\":\"Data for the main central component yield values between 120 and 210K for 12 CO\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1\",\"quote\":\"We detected all the v=0 lines that we observed: the 12 CO J=6-5, J=10-9, and J=16-15, and the 13 CO J=6-5, J=9-8, J=10-9, and J=16-15.\"}},{\"target\":\"VYCMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=9-8\",\"J=10-9\",\"J=16-15\"],\"region\":\"central component and HEVWs\",\"facility\":\"Herschel HIFI\",\"observations\":[2,6,8,12],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1\",\"quote\":\"We detected all the v=0 lines that we observed: the 12 CO J=6-5, J=10-9, and J=16-15, and the 13 CO J=6-5, J=9-8, J=10-9, and J=16-15.\"}},{\"target\":\"VYCMa\",\"species\":\"C18O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[2],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"0.50\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K km s-1 (Tmb)\",\"method\":\"rms 7.8 mK at 0.91 km/s; HPBW 32\\\"\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"≲0.50\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1\",\"quote\":\"We did not detect the J=6-5 line of C 18 O\"}},{\"target\":\"VYCMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"ortho v=0 1(1,0)-1(0,1)\",\"ortho v=0 3(0,3)-2(1,2)\",\"ortho v=0 3(1,2)-3(0,3)\",\"ortho v=0 3(1,2)-2(2,1)\",\"ortho v=0 3(2,1)-3(1,2)\",\"ortho v=0 5(3,2)-4(4,1) (maser)\",\"ortho v=0 5(3,2)-5(2,3)\",\"ortho v2=1 1(1,0)-1(0,1) (maser)\",\"ortho v2=1 2(1,2)-1(0,1)\",\"ortho v2=1 8(2,7)-8(3,4)\",\"ortho v1,2=1,1 3(1,2)-3(0,3) (maser?)\",\"ortho v3=1 3(0,3)-2(1,2) (not detected)\",\"para v=0 1(1,1)-0(0,0)\",\"para v=0 2(0,2)-1(1,1)\",\"para v=0 2(1,1)-2(0,2)\",\"para v=0 4(2,2)-4(1,3)\",\"para v=0 5(2,4)-4(3,1) (maser)\",\"para v=0 6(3,3)-6(2,4)\",\"para v=0 5(3,3)-6(0,6) (blended, not detected)\",\"para v2=1 1(1,1)-0(0,0)\",\"para v2=2 2(1,1)-2(0,2)\",\"para v1=1 3(2,2)-3(1,3) (tentative)\",\"para v3=1 6(3,3)-6(2,4) (tentative)\"],\"region\":\"central component and HEVWs (blue HEVW in absorption, red in emission); vibrationally excited lines from inner envelope\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1,2,4,5,6,7,8,9,10,11,12,15],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram, central component, ortho and para (approximate)\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"we can estimate a rotation temperature of about 200K for both ortho- and para-H2O\"}},{\"kind\":\"excitation_temperature\",\"value\":\"1500 - 3000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"relative excitation between vibrationally excited states\",\"evidence\":{\"page\":10,\"location\":\"Sect. 3.2\",\"quote\":\"for which we derive excitation temperatures between 1500 and 3000K\"}},{\"kind\":\"abundance_ratio\",\"value\":\"3\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"ortho-to-para ratio\",\"method\":\"rotational diagram comparison\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"the result suggests that the true ortho-to-para ratio must be lower than 3\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"In total we have detected 27 water lines.\"}},{\"target\":\"VYCMa\",\"species\":\"H2(18)O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"ortho v=0 3(1,2)-3(0,3)\",\"para v=0 1(1,1)-0(0,0)\",\"5(3,2)-4(4,1) (not detected)\",\"ortho v2=1 1(1,0)-1(0,1) (not detected)\"],\"region\":\"central component; P-Cygni absorption by blue HEVW\",\"facility\":\"Herschel HIFI\",\"observations\":[7,8],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.2\",\"quote\":\"For the rare oxygen isotopic substitutions of water, H 17 2 O and H 18 2 O, we only detected lines from their ground-vibrational levels with Eupp/k below 250K.\"}},{\"target\":\"VYCMa\",\"species\":\"H2(17)O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"ortho v=0 3(0,3)-2(1,2)\",\"ortho v=0 3(1,2)-3(0,3)\",\"para v=0 1(1,1)-0(0,0)\",\"para v=0 2(0,2)-1(1,1) (tentative)\",\"5(3,2)-4(4,1) (not detected)\"],\"region\":\"central component; P-Cygni absorption by blue HEVW\",\"facility\":\"Herschel HIFI\",\"observations\":[11,7,6],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.2\",\"quote\":\"For the rare oxygen isotopic substitutions of water, H 17 2 O and H 18 2 O, we only detected lines from their ground-vibrational levels with Eupp/k below 250K.\"}},{\"target\":\"VYCMa\",\"species\":\"HDO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"3(1,2)-3(0,3)\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[4],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"1.00\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K km s-1 (Tmb)\",\"method\":\"rms 13.6 mK at 1.00 km/s; HPBW 27.8\\\"\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"≲1.00\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"Frequencies of several HDO transitions were also within the observed bands but, as expected, no HDO line was detected.\"}},{\"target\":\"VYCMa\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"ortho JK=1+0-0-0\",\"ortho JK=3+0-2-0\",\"para JK=3+2-2-2\",\"para JK=3-1-2+1 (not detected)\"],\"region\":\"central component and HEVWs (1-0 line); central only for J=3-2\",\"facility\":\"Herschel HIFI\",\"observations\":[0,13],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"55\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"two ortho-NH3 lines, central component\",\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.1\",\"quote\":\"we derive a rotational temperature of 55K for the central component\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.1\",\"quote\":\"Our fitting shows that both the JK=3 + 0 -2 - 0 and 3 + 2 -2 - 2 lines are well detected\"}},{\"target\":\"VYCMa\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"ortho 3(1,2)-2(2,1)\",\"para 3(1,3)-2(0,2) (tentative)\",\"para 5(2,4)-5(1,3) (tentative)\"],\"region\":\"central component\",\"facility\":\"Herschel HIFI\",\"observations\":[10,6,15],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"165\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram, assumed ortho-to-para 3:1\",\"evidence\":{\"page\":13,\"location\":\"Sect. 3.3.2\",\"quote\":\"we derive a rotational temperature of 165K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":13,\"location\":\"Sect. 3.3.2\",\"quote\":\"We detected three lines of H2S: the JKa,Kc =31,2-22,1 of orthoH2S, and the 31,3-20,2 and 52,4-51,3 of para-H2S.\"}},{\"target\":\"VYCMa\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π1/2 J=3/2-1/2\"],\"region\":\"central component and HEVWs\",\"facility\":\"Herschel HIFI band 7B\",\"observations\":[14],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3.2\",\"quote\":\"We detected the 2 Π1/2 J=3/2-1/2 transition of OH at 1834.747GHz (see Fig. 8).\"}},{\"target\":\"VYCMa\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=14-13\",\"v=0 J=16-15\",\"v=1 J=13-12\",\"v=1 J=15-14\",\"v=1 J=23-22\",\"v=1 J=27-26\",\"v=1 J=40-39\",\"v=2 J=26-25\",\"v=2 J=27-26 (possible maser)\",\"v=2 J=28-27 (tentative)\",\"v>=3 (not detected)\"],\"region\":\"central component and HEVWs (v=0); inner envelope (vibrationally excited)\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1,2,3,6,8,9,10,11],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibrational excitation between v=0 and v=1 ladders (2500 K between v=1 and v=2)\",\"evidence\":{\"page\":13,\"location\":\"Sect. 3.4\",\"quote\":\"we infer vibrational excitation temperatures of 1500K between the v=0 and v=1 rotational ladders of 28 SiO\"}},{\"kind\":\"rotational_temperature\",\"value\":\"300 - 550\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"rotational diagram, v=1 lines\",\"evidence\":{\"page\":13,\"location\":\"Sect. 3.4\",\"quote\":\"for which we obtain values between 300 and 550K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":13,\"location\":\"Sect. 3.4\",\"quote\":\"For the main isotopic substitution, 28 SiO, we detected the only two lines from the ground-vibrational state, v=0, that we observed, the J=14-13 and 16-15 transitions\"}},{\"target\":\"VYCMa\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=13-12\",\"v=0 J=26-25\",\"v=1 J=16-15\",\"v=1 J=18-17 (blended, inconclusive)\",\"v>=2 (not detected)\"],\"region\":\"central component\",\"facility\":\"Herschel HIFI\",\"observations\":[0,8,3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":13,\"location\":\"Sect. 3.4\",\"quote\":\"We detected all the observed rotational lines of 29 SiO and 30 SiO from the ground v=0 vibrational state.\"}},{\"target\":\"VYCMa\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=26-25\",\"v=0 J=42-41 (tentative)\",\"v=1 J=41-40 (not detected)\",\"v>=2 (not detected)\"],\"region\":\"central component\",\"facility\":\"Herschel HIFI\",\"observations\":[8,13],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":13,\"location\":\"Sect. 3.4\",\"quote\":\"We detected all the observed rotational lines of 29 SiO and 30 SiO from the ground v=0 vibrational state.\"}},{\"target\":\"VYCMa\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 JN=13_14-12_13\",\"v=0 JN=13_12-12_11\",\"v=0 JN=13_13-12_12\",\"v=0 JN=15_16-14_15\",\"v=0 JN=23_24-22_23\",\"v=0 JN=23_22-22_21\",\"v=0 JN=23_23-22_22\",\"v=0 JN=9_9-8_9 (not detected)\",\"v=0 JN=10_10-9_10 (not detected)\",\"v=0 J=41-40 (not significant)\",\"v=1 JN=23_24-22_23\",\"v=1 JN=26_27-25_26\",\"v=1 JN=26_25-25_24\",\"v=1 JN=26_26-25_25\",\"v=1 JN=27_28-26_27\",\"v=1 JN=27_26-26_25\",\"v=1 JN=27_27-26_26\"],\"region\":\"central component and weak HEVWs\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1,2,5,6,7,9,12],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"200-250\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"rotational diagram, central component\",\"evidence\":{\"page\":17,\"location\":\"Sect. A.1\",\"quote\":\"We derive a rotation temperature of about 200-250K\"}},{\"kind\":\"excitation_temperature\",\"value\":\"2000\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibrational excitation between v=0 and v=1 (approximate)\",\"evidence\":{\"page\":18,\"location\":\"Sect. A.1\",\"quote\":\"citation temperatures of about 2000K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Sect. A.1\",\"quote\":\"We detected three rotational JN-(J-1)(N-1) triplets (N=J, J-1 and J+1) of SO, the J=13-12, 15-14 (only one component), and 23-22\"}},{\"target\":\"VYCMa\",\"species\":\"SO2\",\"status\":\"tentative\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"33 v=0 lines (Table A.2), e.g. JKa,Kc=10(6,4)-9(5,5), 16(5,11)-15(4,12)\",\"v2=1 JKa,Kc=6(5,1)-6(2,4) (tentative, maser)\"],\"region\":\"central component; maser feature from inner envelope\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1,2,4,5,6,7,8],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"250-300\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"unresolved optically thin emission, consistency check\",\"evidence\":{\"page\":19,\"location\":\"Sect. A.2\",\"quote\":\"compatible with an unresolved, optically thin emission with a rotational excitation of about 250-300K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Sect. A.2\",\"quote\":\"We tentatively detected 33 SO2 lines in our spectra, see TableA.2.\"}},{\"target\":\"VYCMa\",\"species\":\"PO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π3/2 J=35/2-33/2 l=e,f\",\"2Π3/2 J=45/2-43/2 l=e,f\",\"2Π3/2 J=51/2-49/2 l=e,f\",\"2Π1/2 J=31/2-29/2\"],\"region\":\"central component\",\"facility\":\"Herschel HIFI\",\"observations\":[3,4,5,7,8],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"400\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram\",\"evidence\":{\"page\":20,\"location\":\"Sect. A.3\",\"quote\":\"The rotational diagram suggests an excitation temperature of 400K (Fig. A.1).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":20,\"location\":\"Sect. A.3\",\"quote\":\"We detected several lines of PO, both from the 2 Π1/2 and 2 Π3/2 electronic states.\"}},{\"target\":\"VYCMa\",\"species\":\"AlO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=20-19\",\"N=29-28 (tentative)\",\"N=45-44 (not detected)\",\"N=49-48 (not detected)\"],\"region\":\"central component\",\"facility\":\"Herschel HIFI\",\"observations\":[4,7],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"160\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram (very uncertain)\",\"evidence\":{\"page\":20,\"location\":\"Sect. A.3\",\"quote\":\"we derive a value of 160K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":20,\"location\":\"Sect. A.3\",\"quote\":\"We also detected two lines of AlO: the N=20-19 and 29-28 transitions with Eupp/k of 386 and 798K.\"}},{\"target\":\"VYCMa\",\"species\":\"SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=61-60\",\"v=1 J=61-60 (tentative)\",\"v=1 J=62-61 (tentative)\",\"v=1 J=55-54 (not detected)\",\"v=1 J=64-63 (not detected)\",\"v>=2 (not detected)\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[6,7,8,9],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":21,\"location\":\"Sect. A.4\",\"quote\":\"We detected only one v=0 rotational line of SiS, the J=61-60 at 1102.029 GHz.\"}},{\"target\":\"VYCMa\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=7-6\",\"v=0 J=13-12\",\"v=0 J=20-19\",\"v2=1 J=7-6 l=1e\",\"v2=1 J=11-10 l=1f\",\"v2=1 J=13-12 l=1e\",\"v2=1 J=20-19 l=1e\",\"v2=2 J=11-10 l=2e\",\"v1=1 (not detected)\",\"v3=1 (not detected)\"],\"region\":\"central component; vibrationally excited lines from inner envelope\",\"facility\":\"Herschel HIFI\",\"observations\":[1,5,9,13],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"90 - 250\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"rotational diagram, v=0 lines\",\"evidence\":{\"page\":21,\"location\":\"Sect. A.5\",\"quote\":\"The rotational diagram for HCN shows excitation temperatures between 90 and 250K for the v=0 lines\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":21,\"location\":\"Sect. A.5\",\"quote\":\"We detected all the observed rotational transitions of HCN from the ground vibrational state: the J=7-6, 13-12, and 20-19 lines\"}},{\"target\":\"VYCMa\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=8-7\",\"v=0 J=14-13 (tentative)\",\"v2=1 J=7-6 (not detected)\",\"v2=1 J=8-7 (not detected)\"],\"region\":\"central component\",\"facility\":\"Herschel HIFI\",\"observations\":[3,10],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"90\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram (tentative, approximate)\",\"evidence\":{\"page\":21,\"location\":\"Sect. A.5\",\"quote\":\"We derive an excitation temperature of about 90K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":21,\"location\":\"Sect. A.5\",\"quote\":\"We detected the v=0 J=8-7 and (tentatively) the J=14-13 lines, with Eupp/k of 145 and 435, respectively.\"}},{\"target\":\"VYCMa\",\"species\":\"PN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=13-12\",\"N=16-15\",\"v=1 N=12-11 (not detected)\",\"v=1 N=25-24 (not detected)\"],\"region\":\"inner shells of the envelope\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1,4,9],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"220\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram (approximate)\",\"evidence\":{\"page\":23,\"location\":\"Sect. A.6\",\"quote\":\"The excitation temperature derived from the rotational diagram is about 220K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":23,\"location\":\"Sect. A.6\",\"quote\":\"We detected the only two (ground-vibrational state) rotational lines covered by our observations\"}}],\"stellar_parameters\":[{\"target\":\"VYCMa\",\"param\":\"spectral_type\",\"value\":\"M2.5 - M5e Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Wallerstein 1958; Humphreys 1974\",\"note\":\"\"},{\"target\":\"VYCMa\",\"param\":\"distance\",\"value\":\"1.10-1.25\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":1.175,\"origin\":\"adopted\",\"cited\":\"Choi et al. 2008; Zhang et al. 2012\",\"note\":\"trigonometric parallax of masers; 1.15 kpc used in text\"},{\"target\":\"VYCMa\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.48,\"origin\":\"adopted\",\"cited\":\"Smith et al. 2001\",\"note\":\"\"},{\"target\":\"VYCMa\",\"param\":\"radius\",\"value\":\"1420±120\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1420,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VYCMa\",\"param\":\"initial_mass\",\"value\":\"15 to 50\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":32.5,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 1998; Knapp et al. 1993; Smith et al. 2001; Choi et al. 2008; Wittkowski et al. 2012\",\"note\":\"uncertain\"},{\"target\":\"VYCMa\",\"param\":\"mass_loss_rate\",\"value\":\"5e-5 to 1e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.000075,\"origin\":\"adopted\",\"cited\":\"Decin et al. 2006\",\"note\":\"\"},{\"target\":\"VYCMa\",\"param\":\"mass_loss_rate\",\"value\":\"2e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.002,\"origin\":\"adopted\",\"cited\":\"Smith et al. 2009\",\"note\":\"during at least the past 300 yr\"},{\"target\":\"VYCMa\",\"param\":\"systemic_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR; assumed for line identification\"},{\"target\":\"VYCMa\",\"param\":\"expansion_velocity\",\"value\":\"±50\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":50,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"extreme velocities w.r.t. systemic; HEVWs at ~22±26 km/s\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2013A&A...559A..93A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel/HIFI molecular-line observations of the circumstellar envelope of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We detected the J=6-5, J=10-9, and J=16-15 lines of 12 CO and 13 CO at ∼ 100, 300, and 750K above the ground state (and the 13 CO J=9-8 line)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VYCMa"
+  ],
+  "paper_notes": "The paper reports a HIFISTARS Herschel/HIFI line survey of the red hypergiant VY CMa in 16 frequency settings between about 557 and 1870 GHz. It detects CO, H2O, NH3, H2S, OH, SiO, SO, SO2, PO, AlO, SiS, HCN, H13CN and PN and their isotopologues, with rotational-diagram temperatures for most of them. It also gives non-detections of C18O and HDO. Ortho and para spin isomers are merged into one record per isotopologue. Unassigned features (candidate 29SiS and 33SO) are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 1B (setting 14)",
+    "spectral_coverage": "556.55-560.69 (LSB) and 568.54-572.68 (USB) GHz",
+    "sensitivity": "rms 6.6 mK (Tmb) at ~1.05 km/s",
+    "beam": "HPBW 37.5\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "556.55- 560.69"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 1B (setting 13)",
+    "spectral_coverage": "606.85-610.99 (LSB) and 618.84-622.98 (USB) GHz",
+    "sensitivity": "rms 5.4 mK (Tmb) at ~1 km/s",
+    "beam": "HPBW 34.5\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "606.85- 610.99"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 2A (setting 12)",
+    "spectral_coverage": "645.55-649.69 (LSB) and 657.54-661.68 (USB) GHz",
+    "sensitivity": "rms 7.8 mK (Tmb) at ~0.9 km/s",
+    "beam": "HPBW 32.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "645.55- 649.69"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 2A (setting 17)",
+    "spectral_coverage": "678.42-682.56 (LSB) and 690.41-694.55 (USB) GHz",
+    "sensitivity": "rms 13.4 mK (Tmb) at ~1.08 km/s",
+    "beam": "HPBW 30.8\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "678.42- 682.56"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 2B (setting 11)",
+    "spectral_coverage": "750.90-755.04 (LSB) and 762.89-767.03 (USB) GHz",
+    "sensitivity": "rms 13.6 mK (Tmb) at ~1 km/s",
+    "beam": "HPBW 27.8\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "750.90- 755.04"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 4A (setting 10)",
+    "spectral_coverage": "967.27-971.41 (LSB) and 979.26-983.40 (USB) GHz",
+    "sensitivity": "rms 19.8 mK (Tmb) at ~1.08 km/s",
+    "beam": "HPBW 21.7\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "967.27- 971.41"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 4A (setting 09)",
+    "spectral_coverage": "987.67-991.81 (LSB) and 999.66-1003.80 (USB) GHz",
+    "sensitivity": "rms 33.1 mK (Tmb) at ~1.06 km/s",
+    "beam": "HPBW 21.3\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "987.67- 991.81"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 4B (setting 08)",
+    "spectral_coverage": "1094.98-1099.11 (LSB) and 1106.97-1111.10 (USB) GHz",
+    "sensitivity": "rms 23.1 mK (Tmb) at ~1.1 km/s",
+    "beam": "HPBW 19.2\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1094.98-1099.11"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 4B (setting 07)",
+    "spectral_coverage": "1098.95-1103.09 (LSB) and 1110.94-1115.08 (USB) GHz",
+    "sensitivity": "rms 22.0 mK (Tmb) at ~1.08 km/s",
+    "beam": "HPBW 19.1\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1098.95-1103.09"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 5A (setting 06)",
+    "spectral_coverage": "1149.72-1153.85 (LSB) and 1161.71-1165.84 (USB) GHz",
+    "sensitivity": "rms 59.5 mK (Tmb) at ~1.04 km/s",
+    "beam": "HPBW 18.3\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1149.72-1153.85"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 5A (setting 05)",
+    "spectral_coverage": "1192.95-1197.08 (LSB) and 1204.94-1209.07 (USB) GHz",
+    "sensitivity": "rms 88.8 mK (Tmb) at ~1 km/s",
+    "beam": "HPBW 17.6\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1192.95-1197.08"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7A (setting 04)",
+    "spectral_coverage": "1709.11-1711.68 (LSB) and 1716.37-1718.97 (USB) GHz",
+    "sensitivity": "rms 64.5 mK (Tmb) at ~1.05 km/s",
+    "beam": "HPBW 12.4\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1709.11-1711.68"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7A (setting 03)",
+    "spectral_coverage": "1752.95-1755.52 (LSB) and 1760.20-1762.77 (USB) GHz",
+    "sensitivity": "rms 78.3 mK (Tmb) at ~1.02 km/s",
+    "beam": "HPBW 12.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1752.95-1755.52"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7A (setting 19)",
+    "spectral_coverage": "1762.23-1764.78 (LSB) and 1769.48-1772.04 (USB) GHz",
+    "sensitivity": "rms 77.8 mK (Tmb) at ~1.02 km/s",
+    "beam": "HPBW 12.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1762.23-1764.78"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7B (setting 16)",
+    "spectral_coverage": "1833.59-1836.16 (LSB) and 1840.84-1843.41 (USB) GHz",
+    "sensitivity": "rms 55.5 mK (Tmb) at ~0.98 km/s",
+    "beam": "HPBW 11.6\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1833.59-1836.16"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VYCMa"
+    ],
+    "facility": "Herschel HIFI band 7B (setting 01)",
+    "spectral_coverage": "1860.10-1862.67 (LSB) and 1867.36-1869.92 (USB) GHz",
+    "sensitivity": "rms 90.9 mK (Tmb) at ~0.96 km/s",
+    "beam": "HPBW 11.4\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "1860.10-1862.67"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VYCMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=6-5",
+     "v=0 J=10-9",
+     "v=0 J=16-15",
+     "v=1 J=5-4 (not detected)",
+     "v=1 J=15-14 (not detected)"
+    ],
+    "region": "central component and two high expansion velocity winds (HEVWs)",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3,
+     9,
+     14,
+     0,
+     11
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "120 - 210",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram, central component",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.1",
+       "quote": "Data for the main central component yield values between 120 and 210K for 12 CO"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "We detected all the v=0 lines that we observed: the 12 CO J=6-5, J=10-9, and J=16-15, and the 13 CO J=6-5, J=9-8, J=10-9, and J=16-15."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "120 - 210",
+       "tokens": [
+        "120",
+        "210"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=9-8",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "central component and HEVWs",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     6,
+     8,
+     12
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "We detected all the v=0 lines that we observed: the 12 CO J=6-5, J=10-9, and J=16-15, and the 13 CO J=6-5, J=9-8, J=10-9, and J=16-15."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "C18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.50",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1 (Tmb)",
+      "method": "rms 7.8 mK at 0.91 km/s; HPBW 32\"",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "≲0.50"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.1",
+     "quote": "We did not detect the J=6-5 line of C 18 O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "0.50",
+       "tokens": [
+        "0.50"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 6,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "ortho v=0 1(1,0)-1(0,1)",
+     "ortho v=0 3(0,3)-2(1,2)",
+     "ortho v=0 3(1,2)-3(0,3)",
+     "ortho v=0 3(1,2)-2(2,1)",
+     "ortho v=0 3(2,1)-3(1,2)",
+     "ortho v=0 5(3,2)-4(4,1) (maser)",
+     "ortho v=0 5(3,2)-5(2,3)",
+     "ortho v2=1 1(1,0)-1(0,1) (maser)",
+     "ortho v2=1 2(1,2)-1(0,1)",
+     "ortho v2=1 8(2,7)-8(3,4)",
+     "ortho v1,2=1,1 3(1,2)-3(0,3) (maser?)",
+     "ortho v3=1 3(0,3)-2(1,2) (not detected)",
+     "para v=0 1(1,1)-0(0,0)",
+     "para v=0 2(0,2)-1(1,1)",
+     "para v=0 2(1,1)-2(0,2)",
+     "para v=0 4(2,2)-4(1,3)",
+     "para v=0 5(2,4)-4(3,1) (maser)",
+     "para v=0 6(3,3)-6(2,4)",
+     "para v=0 5(3,3)-6(0,6) (blended, not detected)",
+     "para v2=1 1(1,1)-0(0,0)",
+     "para v2=2 2(1,1)-2(0,2)",
+     "para v1=1 3(2,2)-3(1,3) (tentative)",
+     "para v3=1 6(3,3)-6(2,4) (tentative)"
+    ],
+    "region": "central component and HEVWs (blue HEVW in absorption, red in emission); vibrationally excited lines from inner envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, central component, ortho and para (approximate)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "we can estimate a rotation temperature of about 200K for both ortho- and para-H2O"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500 - 3000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "relative excitation between vibrationally excited states",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 3.2",
+       "quote": "for which we derive excitation temperatures between 1500 and 3000K"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "upper",
+      "unit": "ortho-to-para ratio",
+      "method": "rotational diagram comparison",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.2",
+       "quote": "the result suggests that the true ortho-to-para ratio must be lower than 3"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "In total we have detected 27 water lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1500 - 3000",
+       "tokens": [
+        "1500",
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2(18)O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho v=0 3(1,2)-3(0,3)",
+     "para v=0 1(1,1)-0(0,0)",
+     "5(3,2)-4(4,1) (not detected)",
+     "ortho v2=1 1(1,0)-1(0,1) (not detected)"
+    ],
+    "region": "central component; P-Cygni absorption by blue HEVW",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7,
+     8
+    ],
+    "quantities": [
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "upper",
+      "unit": "ortho-to-para ratio",
+      "method": "rotational diagram, all H2(17)O and H2(18)O transitions together",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 3.2",
+       "quote": "again an ortho-to-para abundance ratio lower than 3:1 fits the data better"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.2",
+     "quote": "For the rare oxygen isotopic substitutions of water, H 17 2 O and H 18 2 O, we only detected lines from their ground-vibrational levels with Eupp/k below 250K."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2(17)O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho v=0 3(0,3)-2(1,2)",
+     "ortho v=0 3(1,2)-3(0,3)",
+     "para v=0 1(1,1)-0(0,0)",
+     "para v=0 2(0,2)-1(1,1) (tentative)",
+     "5(3,2)-4(4,1) (not detected)"
+    ],
+    "region": "central component; P-Cygni absorption by blue HEVW",
+    "facility": "Herschel HIFI",
+    "observations": [
+     6,
+     7,
+     11
+    ],
+    "quantities": [
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "upper",
+      "unit": "ortho-to-para ratio",
+      "method": "rotational diagram, all H2(17)O and H2(18)O transitions together",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 3.2",
+       "quote": "again an ortho-to-para abundance ratio lower than 3:1 fits the data better"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.2",
+     "quote": "For the rare oxygen isotopic substitutions of water, H 17 2 O and H 18 2 O, we only detected lines from their ground-vibrational levels with Eupp/k below 250K."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "HDO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "3(1,2)-3(0,3)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "1.00",
+      "error": "",
+      "limit": "upper",
+      "unit": "K km s-1 (Tmb)",
+      "method": "rms 13.6 mK at 1.00 km/s; HPBW 27.8\"",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "≲1.00"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "Frequencies of several HDO transitions were also within the observed bands but, as expected, no HDO line was detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "1.00",
+       "tokens": [
+        "1.00"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 6,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho JK=1+0-0-0",
+     "ortho JK=3+0-2-0",
+     "para JK=3+2-2-2",
+     "para JK=3-1-2+1 (not detected)"
+    ],
+    "region": "central component and HEVWs (1-0 line); central only for J=3-2",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     13
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "55",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "two ortho-NH3 lines, central component",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.3.1",
+       "quote": "we derive a rotational temperature of 55K for the central component"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-to-para ratio",
+      "method": "adopted; consistent with 55 K rotational temperature",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 3.3.1",
+       "quote": "This excitation value also agrees with the detected intensity of the 3 + 2 -2 - 2 transition if we adopt an ortho-topara abundance ratio of 1:1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.1",
+     "quote": "Our fitting shows that both the JK=3 + 0 -2 - 0 and 3 + 2 -2 - 2 lines are well detected"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "55",
+       "tokens": [
+        "55"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1",
+       "tokens": [
+        "1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho 3(1,2)-2(2,1)",
+     "para 3(1,3)-2(0,2) (tentative)",
+     "para 5(2,4)-5(1,3) (tentative)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     6,
+     10,
+     15
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "165",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, assumed ortho-to-para 3:1",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.3.2",
+       "quote": "we derive a rotational temperature of 165K"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-to-para ratio",
+      "method": "assumed for rotational diagram",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.3.2",
+       "quote": "Assuming an ortho-to-para abundance ratio of 3:1, we derive a rotational temperature of 165K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.3.2",
+     "quote": "We detected three lines of H2S: the JKa,Kc =31,2-22,1 of orthoH2S, and the 31,3-20,2 and 52,4-51,3 of para-H2S."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "165",
+       "tokens": [
+        "165"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "central component and HEVWs",
+    "facility": "Herschel HIFI band 7B",
+    "observations": [
+     14
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.2",
+     "quote": "We detected the 2 Π1/2 J=3/2-1/2 transition of OH at 1834.747GHz (see Fig. 8)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=14-13",
+     "v=0 J=16-15",
+     "v=1 J=13-12",
+     "v=1 J=15-14",
+     "v=1 J=23-22",
+     "v=1 J=27-26",
+     "v=1 J=40-39",
+     "v=2 J=26-25",
+     "v=2 J=27-26 (possible maser)",
+     "v=2 J=28-27 (tentative)",
+     "v>=3 (not detected)"
+    ],
+    "region": "central component and HEVWs (v=0); inner envelope (vibrationally excited)",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2,
+     3,
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational excitation between v=0 and v=1 ladders (2500 K between v=1 and v=2)",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.4",
+       "quote": "we infer vibrational excitation temperatures of 1500K between the v=0 and v=1 rotational ladders of 28 SiO"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "300 - 550",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram, v=1 lines",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 3.4",
+       "quote": "for which we obtain values between 300 and 550K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "For the main isotopic substitution, 28 SiO, we detected the only two lines from the ground-vibrational state, v=0, that we observed, the J=14-13 and 16-15 transitions"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "300 - 550",
+       "tokens": [
+        "300",
+        "550"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=13-12",
+     "v=0 J=26-25",
+     "v=1 J=16-15",
+     "v=1 J=18-17 (blended, inconclusive)",
+     "v>=2 (not detected)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     8,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "We detected all the observed rotational lines of 29 SiO and 30 SiO from the ground v=0 vibrational state."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=26-25",
+     "v=0 J=42-41 (tentative)",
+     "v=1 J=41-40 (not detected)",
+     "v>=2 (not detected)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     8,
+     13
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 3.4",
+     "quote": "We detected all the observed rotational lines of 29 SiO and 30 SiO from the ground v=0 vibrational state."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 JN=13_14-12_13",
+     "v=0 JN=13_12-12_11",
+     "v=0 JN=13_13-12_12",
+     "v=0 JN=15_16-14_15",
+     "v=0 JN=23_24-22_23",
+     "v=0 JN=23_22-22_21",
+     "v=0 JN=23_23-22_22",
+     "v=0 JN=9_9-8_9 (not detected)",
+     "v=0 JN=10_10-9_10 (not detected)",
+     "v=0 J=41-40 (not significant)",
+     "v=1 JN=23_24-22_23",
+     "v=1 JN=26_27-25_26",
+     "v=1 JN=26_25-25_24",
+     "v=1 JN=26_26-25_25",
+     "v=1 JN=27_28-26_27",
+     "v=1 JN=27_26-26_25",
+     "v=1 JN=27_27-26_26"
+    ],
+    "region": "central component and weak HEVWs",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2,
+     5,
+     6,
+     7,
+     9,
+     12
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "200-250",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram, central component",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. A.1",
+       "quote": "We derive a rotation temperature of about 200-250K"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational excitation between v=0 and v=1 (approximate)",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. A.1",
+       "quote": "citation temperatures of about 2000K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. A.1",
+     "quote": "We detected three rotational JN-(J-1)(N-1) triplets (N=J, J-1 and J+1) of SO, the J=13-12, 15-14 (only one component), and 23-22"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "200-250",
+       "tokens": [
+        "200",
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2000",
+       "tokens": [
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SO2",
+    "status": "tentative",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "33 v=0 lines (Table A.2), e.g. JKa,Kc=10(6,4)-9(5,5), 16(5,11)-15(4,12)",
+     "v2=1 JKa,Kc=6(5,1)-6(2,4) (tentative, maser)"
+    ],
+    "region": "central component; maser feature from inner envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "250-300",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "unresolved optically thin emission, consistency check",
+      "evidence": {
+       "page": 19,
+       "location": "Sect. A.2",
+       "quote": "compatible with an unresolved, optically thin emission with a rotational excitation of about 250-300K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. A.2",
+     "quote": "We tentatively detected 33 SO2 lines in our spectra, see TableA.2."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": [
+      {
+       "value": "250-300",
+       "tokens": [
+        "250",
+        "300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π3/2 J=35/2-33/2 l=e,f",
+     "2Π3/2 J=45/2-43/2 l=e,f",
+     "2Π3/2 J=51/2-49/2 l=e,f",
+     "2Π1/2 J=31/2-29/2"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "400",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 20,
+       "location": "Sect. A.3",
+       "quote": "The rotational diagram suggests an excitation temperature of 400K (Fig. A.1)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Sect. A.3",
+     "quote": "We detected several lines of PO, both from the 2 Π1/2 and 2 Π3/2 electronic states."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "400",
+       "tokens": [
+        "400"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 20
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=20-19",
+     "N=29-28 (tentative)",
+     "N=45-44 (not detected)",
+     "N=49-48 (not detected)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     4,
+     7
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "160",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (very uncertain)",
+      "evidence": {
+       "page": 20,
+       "location": "Sect. A.3",
+       "quote": "we derive a value of 160K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Sect. A.3",
+     "quote": "We also detected two lines of AlO: the N=20-19 and 29-28 transitions with Eupp/k of 386 and 798K."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "160",
+       "tokens": [
+        "160"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 20
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=61-60",
+     "v=1 J=61-60 (tentative)",
+     "v=1 J=62-61 (tentative)",
+     "v=1 J=55-54 (not detected)",
+     "v=1 J=64-63 (not detected)",
+     "v>=2 (not detected)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. A.4",
+     "quote": "We detected only one v=0 rotational line of SiS, the J=61-60 at 1102.029 GHz."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=7-6",
+     "v=0 J=13-12",
+     "v=0 J=20-19",
+     "v2=1 J=7-6 l=1e",
+     "v2=1 J=11-10 l=1f",
+     "v2=1 J=13-12 l=1e",
+     "v2=1 J=20-19 l=1e",
+     "v2=2 J=11-10 l=2e",
+     "v1=1 (not detected)",
+     "v3=1 (not detected)"
+    ],
+    "region": "central component; vibrationally excited lines from inner envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     5,
+     9,
+     13
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "90 - 250",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram, v=0 lines",
+      "evidence": {
+       "page": 21,
+       "location": "Sect. A.5",
+       "quote": "The rotational diagram for HCN shows excitation temperatures between 90 and 250K for the v=0 lines"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "210 - 350",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational excitation between v=0 and v2=1 ladders",
+      "evidence": {
+       "page": 21,
+       "location": "Sect. A.5",
+       "quote": "we obtain excitation temperatures of 210-350K between the v=0 and v2=1 ladders"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. A.5",
+     "quote": "We detected all the observed rotational transitions of HCN from the ground vibrational state: the J=7-6, 13-12, and 20-19 lines"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": [
+      {
+       "value": "90 - 250",
+       "tokens": [
+        "90",
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      },
+      {
+       "value": "210 - 350",
+       "tokens": [
+        "210",
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=8-7",
+     "v=0 J=14-13 (tentative)",
+     "v2=1 J=7-6 (not detected)",
+     "v2=1 J=8-7 (not detected)"
+    ],
+    "region": "central component",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3,
+     10
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "90",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (tentative, approximate)",
+      "evidence": {
+       "page": 21,
+       "location": "Sect. A.5",
+       "quote": "We derive an excitation temperature of about 90K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. A.5",
+     "quote": "We detected the v=0 J=8-7 and (tentatively) the J=14-13 lines, with Eupp/k of 145 and 435, respectively."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": [
+      {
+       "value": "90",
+       "tokens": [
+        "90"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=13-12",
+     "N=16-15",
+     "v=1 N=12-11 (not detected)",
+     "v=1 N=25-24 (not detected)"
+    ],
+    "region": "inner shells of the envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     4,
+     9
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "220",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (approximate)",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. A.6",
+       "quote": "The excitation temperature derived from the rotational diagram is about 220K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. A.6",
+     "quote": "We detected the only two (ground-vibrational state) rotational lines covered by our observations"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": [
+      {
+       "value": "220",
+       "tokens": [
+        "220"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 23
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "29SiS",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "J=32-31",
+     "J=35-34"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. A.7",
+     "quote": "For the two in settings13 and 14, 29 SiS is a good candidate."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VYCMa",
+    "species": "33SO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "JN=18_18-17_17"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. A.7",
+     "quote": "For the other U-line in setting11, the most likely candidate is 33 SO (JN=1818-1717 at 766.263GHz)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VYCMa",
+    "param": "spectral_type",
+    "value": "M2.5 - M5e Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wallerstein 1958; Humphreys 1974",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "distance",
+    "value": "1.10-1.25",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 1.175,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008; Zhang et al. 2012",
+    "note": "trigonometric parallax of masers; 1.15 kpc used in text",
+    "audit": {
+     "tokens": [
+      "1.10",
+      "1.25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Smith et al. 2001",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "radius",
+    "value": "1420±120",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1420,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1420",
+      "120"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "initial_mass",
+    "value": "15 to 50",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 32.5,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 1998; Knapp et al. 1993; Smith et al. 2001; Choi et al. 2008; Wittkowski et al. 2012",
+    "note": "uncertain",
+    "audit": {
+     "tokens": [
+      "15",
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "mass_loss_rate",
+    "value": "5e-5 to 1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 7.5e-05,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5",
+      "10-4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "mass_loss_rate",
+    "value": "2e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.002,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "during at least the past 300 yr",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR; assumed for line identification",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "expansion_velocity",
+    "value": "±50",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "extreme velocities w.r.t. systemic; HEVWs at ~22±26 km/s",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "distance",
+    "value": "1.15",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "distance used to convert OH maser region size",
+    "audit": {
+     "tokens": [
+      "1.15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "shell_size",
+    "value": "8 x 8",
+    "unit": "arcsec",
+    "limit": "upper",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Smith et al. 2001; Humphreys et al. 2007",
+    "note": "optical/IR reflection nebula, at most",
+    "audit": {
+     "tokens": [
+      "8",
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VYCMa",
+    "param": "shell_size",
+    "value": "~8",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": 8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "FWHM size of 12CO J=2-1 emitting region from IRAM30m/JCMT flux ratio; up to ~12.5 arcsec at 12-22 km/s; upper limits",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2013,
+ "audit_summary": {
+  "exact": 23
+ }
+}

@@ -1,0 +1,705 @@
+{
+ "bibcode": "2013A&A...555A..24O",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "ad1fcba28fb4ef89aea6010ade18d7b3901dbb1719da9f5b10f6e8601f157f98",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 116941,
+    "sha256": "041f6c94c4cd4dccb31302e9a97795cee4639e374b41a28fced6d69acd30f3ea"
+   }
+  },
+  "source_sha256": "041f6c94c4cd4dccb31302e9a97795cee4639e374b41a28fced6d69acd30f3ea",
+  "started": "2026-10-06T13:37:44+00:00",
+  "finished": "2026-10-06T13:38:52+00:00",
+  "conversation_id": "46375ca1-a971-4aff-969d-623ddacb8616",
+  "usage": {
+   "input_tokens": 101957,
+   "output_tokens": 4904,
+   "thinking_tokens": 615,
+   "cache_read_tokens": 54288,
+   "cache_write_tokens": 47665,
+   "total_tokens": 106861,
+   "cost_usd": 0.4902736
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T13:38:20+00:00",
+    "seconds": 36.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "46375ca1-a971-4aff-969d-623ddacb8616",
+    "usage": {
+     "input_tokens": 101957,
+     "output_tokens": 4904,
+     "thinking_tokens": 615,
+     "cache_read_tokens": 54288,
+     "cache_write_tokens": 47665,
+     "total_tokens": 106861,
+     "cost_usd": 0.4902736
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "452d2ba4cd9ec88f2ca97d1f5ae01041660e69417644f276ae9eb28a8e0cf054",
+   "notes": "Added the CO-derived MOLsphere gas density, plus the parallax distance, the MOLsphere extent as shell size, and the comparison stellar parameters quoted from Pecaut et al. 2012 and Levesque et al. 2005.",
+   "added": [
+    "quantity Antares CO other=1e-14",
+    "parameter Antares distance=5.89",
+    "parameter Antares shell_size=1.2-1.4",
+    "parameter Antares teff=3707",
+    "parameter Antares teff=3710",
+    "parameter Antares luminosity=4.99",
+    "parameter Antares initial_mass=17.2",
+    "parameter Antares age=12 +3 -1"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T13:38:52+00:00",
+     "seconds": 31.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "860cedff-d0d6-4399-88a2-9454f1a85ef9",
+     "usage": {
+      "input_tokens": 184863,
+      "output_tokens": 3549,
+      "thinking_tokens": 644,
+      "cache_read_tokens": 94521,
+      "cache_write_tokens": 90338,
+      "total_tokens": 188412,
+      "cost_usd": 0.8126042
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2013A&A...555A..24O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLTI/AMBER spectro-interferometric observations of CO first overtone lines from the MOLsphere of the red supergiant Antares.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Our modeling of these AMBER data suggests that there is an outer atmosphere (MOLsphere) extending to 1.2-1.4 R⋆ with CO column densities of (0.5-1) × 10 20 cm -2 and a temperature of ∼2000 K."
+   }
+  },
+  "targets": [
+   "Antares"
+  ],
+  "paper_notes": "The paper uses VLTI/AMBER (2009 and 2010) to image Antares in the CO first overtone lines at 2.28–2.31 µm. A two-layer model of these images gives the column density and temperature of CO in the MOLsphere. One CO record was extracted. H2O and TiO are mentioned only from other works, so they have no records.",
+  "observations": [
+   {
+    "targets": [
+     "Antares"
+    ],
+    "facility": "VLTI/AMBER HR K-band (UTs/ATs, 2009 and 2010)",
+    "spectral_coverage": "2.28 to 2.31 µm",
+    "sensitivity": "",
+    "beam": "9.8 × 63.2 mas (2009 clean beam); 7.2 mas resolution in 2010",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "we used the high resolution mode in the K-band (HR K) with a spectral resolution of 12000 and covered wavelengths from 2.28 to 2.31 µm to observe the CO first overtone lines near the (2,0) band head."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Antares",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone lines near the (2,0) band head"
+    ],
+    "region": "MOLsphere (outer atmosphere) extending to 1.2-1.4 R⋆, asymmetric extended component off the limb",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.5e20 - 1e20",
+      "error": "factor of 2",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "two-layer MOLsphere model (outer layer), 2009 and 2010 epochs",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Our modeling of these AMBER data suggests that there is an outer atmosphere (MOLsphere) extending to 1.2-1.4 R⋆ with CO column densities of (0.5-1) × 10 20 cm -2 and a temperature of ∼2000 K."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "±200 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "two-layer MOLsphere model (outer layer); approximate (~2000 K)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Our modeling of these AMBER data suggests that there is an outer atmosphere (MOLsphere) extending to 1.2-1.4 R⋆ with CO column densities of (0.5-1) × 10 20 cm -2 and a temperature of ∼2000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "The resolved extended component is present off the limb of the star (i.e., outside the stellar disk) particularly on the western side of the line center image and also-albeit weaker-in the red wing image. This represents the second imaging of the MOLsphere in RSGs within individual CO lines"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Antares",
+    "param": "spectral_type",
+    "value": "M1.5Iab-b",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Antares",
+    "param": "teff",
+    "value": "3660",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3660,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±120 K, both 2009 and 2010"
+   },
+   {
+    "target": "Antares",
+    "param": "luminosity",
+    "value": "4.88",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.88,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±0.23; uses parallax 5.89 ± 1.00 mas (van Leeuwen 2007)"
+   },
+   {
+    "target": "Antares",
+    "param": "radius",
+    "value": "680",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 680,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "3.2 AU"
+   },
+   {
+    "target": "Antares",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±5 M_sun, from evolutionary tracks"
+   },
+   {
+    "target": "Antares",
+    "param": "current_mass",
+    "value": "11-14.3",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 12.65,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "13-14.3 without rotation, 11-14.3 with rotation"
+   },
+   {
+    "target": "Antares",
+    "param": "age",
+    "value": "11-15",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 13,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Antares",
+    "param": "mass_loss_rate",
+    "value": "2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 2e-06,
+    "origin": "adopted",
+    "cited": "Braun et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "Antares",
+    "param": "systemic_velocity",
+    "value": "-3.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -3.5,
+    "origin": "adopted",
+    "cited": "Gontscharov 2006",
+    "note": "heliocentric"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2013A&A...555A..24O\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new VLTI/AMBER spectro-interferometric observations of CO first overtone lines from the MOLsphere of the red supergiant Antares.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Our modeling of these AMBER data suggests that there is an outer atmosphere (MOLsphere) extending to 1.2-1.4 R⋆ with CO column densities of (0.5-1) × 10 20 cm -2 and a temperature of ∼2000 K.\"}},\"targets\":[\"Antares\"],\"paper_notes\":\"The paper uses VLTI/AMBER (2009 and 2010) to image Antares in the CO first overtone lines at 2.28–2.31 µm. A two-layer model of these images gives the column density and temperature of CO in the MOLsphere. One CO record was extracted. H2O and TiO are mentioned only from other works, so they have no records.\",\"observations\":[{\"targets\":[\"Antares\"],\"facility\":\"VLTI/AMBER HR K-band (UTs/ATs, 2009 and 2010)\",\"spectral_coverage\":\"2.28 to 2.31 µm\",\"sensitivity\":\"\",\"beam\":\"9.8 × 63.2 mas (2009 clean beam); 7.2 mas resolution in 2010\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"we used the high resolution mode in the K-band (HR K) with a spectral resolution of 12000 and covered wavelengths from 2.28 to 2.31 µm to observe the CO first overtone lines near the (2,0) band head.\"}}],\"records\":[{\"target\":\"Antares\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone lines near the (2,0) band head\"],\"region\":\"MOLsphere (outer atmosphere) extending to 1.2-1.4 R⋆, asymmetric extended component off the limb\",\"facility\":\"VLTI/AMBER\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.5e20 - 1e20\",\"error\":\"factor of 2\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"two-layer MOLsphere model (outer layer), 2009 and 2010 epochs\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Our modeling of these AMBER data suggests that there is an outer atmosphere (MOLsphere) extending to 1.2-1.4 R⋆ with CO column densities of (0.5-1) × 10 20 cm -2 and a temperature of ∼2000 K.\"}},{\"kind\":\"excitation_temperature\",\"value\":\"2000\",\"error\":\"±200 K\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"two-layer MOLsphere model (outer layer); approximate (~2000 K)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Our modeling of these AMBER data suggests that there is an outer atmosphere (MOLsphere) extending to 1.2-1.4 R⋆ with CO column densities of (0.5-1) × 10 20 cm -2 and a temperature of ∼2000 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"The resolved extended component is present off the limb of the star (i.e., outside the stellar disk) particularly on the western side of the line center image and also-albeit weaker-in the red wing image. This represents the second imaging of the MOLsphere in RSGs within individual CO lines\"}}],\"stellar_parameters\":[{\"target\":\"Antares\",\"param\":\"spectral_type\",\"value\":\"M1.5Iab-b\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Antares\",\"param\":\"teff\",\"value\":\"3660\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3660,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±120 K, both 2009 and 2010\"},{\"target\":\"Antares\",\"param\":\"luminosity\",\"value\":\"4.88\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.88,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±0.23; uses parallax 5.89 ± 1.00 mas (van Leeuwen 2007)\"},{\"target\":\"Antares\",\"param\":\"radius\",\"value\":\"680\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":680,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"3.2 AU\"},{\"target\":\"Antares\",\"param\":\"initial_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±5 M_sun, from evolutionary tracks\"},{\"target\":\"Antares\",\"param\":\"current_mass\",\"value\":\"11-14.3\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":12.65,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"13-14.3 without rotation, 11-14.3 with rotation\"},{\"target\":\"Antares\",\"param\":\"age\",\"value\":\"11-15\",\"unit\":\"Myr\",\"limit\":\"range\",\"numeric\":13,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Antares\",\"param\":\"mass_loss_rate\",\"value\":\"2e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.000002,\"origin\":\"adopted\",\"cited\":\"Braun et al. 2012\",\"note\":\"\"},{\"target\":\"Antares\",\"param\":\"systemic_velocity\",\"value\":\"-3.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-3.5,\"origin\":\"adopted\",\"cited\":\"Gontscharov 2006\",\"note\":\"heliocentric\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2013A&A...555A..24O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLTI/AMBER spectro-interferometric observations of CO first overtone lines from the MOLsphere of the red supergiant Antares.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Our modeling of these AMBER data suggests that there is an outer atmosphere (MOLsphere) extending to 1.2-1.4 R⋆ with CO column densities of (0.5-1) × 10 20 cm -2 and a temperature of ∼2000 K."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "Antares"
+  ],
+  "paper_notes": "The paper uses VLTI/AMBER (2009 and 2010) to image Antares in the CO first overtone lines at 2.28–2.31 µm. A two-layer model of these images gives the column density and temperature of CO in the MOLsphere. One CO record was extracted. H2O and TiO are mentioned only from other works, so they have no records.",
+  "observations": [
+   {
+    "targets": [
+     "Antares"
+    ],
+    "facility": "VLTI/AMBER HR K-band (UTs/ATs, 2009 and 2010)",
+    "spectral_coverage": "2.28 to 2.31 µm",
+    "sensitivity": "",
+    "beam": "9.8 × 63.2 mas (2009 clean beam); 7.2 mas resolution in 2010",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "we used the high resolution mode in the K-band (HR K) with a spectral resolution of 12000 and covered wavelengths from 2.28 to 2.31 µm to observe the CO first overtone lines near the (2,0) band head."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Antares",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone lines near the (2,0) band head"
+    ],
+    "region": "MOLsphere (outer atmosphere) extending to 1.2-1.4 R⋆, asymmetric extended component off the limb",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.5e20 - 1e20",
+      "error": "factor of 2",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "two-layer MOLsphere model (outer layer), 2009 and 2010 epochs",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Our modeling of these AMBER data suggests that there is an outer atmosphere (MOLsphere) extending to 1.2-1.4 R⋆ with CO column densities of (0.5-1) × 10 20 cm -2 and a temperature of ∼2000 K."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "±200 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "two-layer MOLsphere model (outer layer); approximate (~2000 K)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Our modeling of these AMBER data suggests that there is an outer atmosphere (MOLsphere) extending to 1.2-1.4 R⋆ with CO column densities of (0.5-1) × 10 20 cm -2 and a temperature of ∼2000 K."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e-14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (as printed; approximate gas density in the MOLsphere)",
+      "method": "from CO column density / thickness (0.2-0.4 R⋆), assuming chemical equilibrium at 2000 K",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5",
+       "quote": "The derived gas density is ∼10 -14 cm -3 , which is higher than the values predicted by the 3-D convection model by six to eleven orders of magnitude."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "The resolved extended component is present off the limb of the star (i.e., outside the stellar disk) particularly on the western side of the line center image and also-albeit weaker-in the red wing image. This represents the second imaging of the MOLsphere in RSGs within individual CO lines"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "0.5e20 - 1e20",
+       "tokens": [
+        "0.5",
+        "1020"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": false
+      },
+      {
+       "value": "2000",
+       "tokens": [
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-14",
+       "tokens": [
+        "10-14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Antares",
+    "param": "spectral_type",
+    "value": "M1.5Iab-b",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "teff",
+    "value": "3660",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3660,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±120 K, both 2009 and 2010",
+    "audit": {
+     "tokens": [
+      "3660"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "luminosity",
+    "value": "4.88",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.88,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±0.23; uses parallax 5.89 ± 1.00 mas (van Leeuwen 2007)",
+    "audit": {
+     "tokens": [
+      "4.88"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "radius",
+    "value": "680",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 680,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "3.2 AU",
+    "audit": {
+     "tokens": [
+      "680"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±5 M_sun, from evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "current_mass",
+    "value": "11-14.3",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 12.65,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "13-14.3 without rotation, 11-14.3 with rotation",
+    "audit": {
+     "tokens": [
+      "11",
+      "14.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "age",
+    "value": "11-15",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": 13,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "11",
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "mass_loss_rate",
+    "value": "2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 2e-06,
+    "origin": "adopted",
+    "cited": "Braun et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "systemic_velocity",
+    "value": "-3.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -3.5,
+    "origin": "adopted",
+    "cited": "Gontscharov 2006",
+    "note": "heliocentric",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "distance",
+    "value": "5.89",
+    "unit": "mas (parallax)",
+    "limit": "none",
+    "numeric": 0.17,
+    "origin": "adopted",
+    "cited": "van Leeuwen 2007",
+    "note": "parallax 5.89 ± 1.00 mas; numeric is 1/parallax in kpc",
+    "audit": {
+     "tokens": [
+      "5.89"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "shell_size",
+    "value": "1.2-1.4",
+    "unit": "R_star",
+    "limit": "range",
+    "numeric": 1.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "MOLsphere (outer CO layer) extent",
+    "audit": {
+     "tokens": [
+      "1.2",
+      "1.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "teff",
+    "value": "3707",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3707,
+    "origin": "adopted",
+    "cited": "Pecaut et al. 2012",
+    "note": "±77 K; comparison value",
+    "audit": {
+     "tokens": [
+      "3707"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "teff",
+    "value": "3710",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3710,
+    "origin": "adopted",
+    "cited": "Levesque et al. (2005)",
+    "note": "Teff scale for spectral type M1.5",
+    "audit": {
+     "tokens": [
+      "3710"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "luminosity",
+    "value": "4.99",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.99,
+    "origin": "adopted",
+    "cited": "Pecaut et al. 2012",
+    "note": "±0.15; comparison value",
+    "audit": {
+     "tokens": [
+      "4.99"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "initial_mass",
+    "value": "17.2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 17.2,
+    "origin": "adopted",
+    "cited": "Pecaut et al. 2012",
+    "note": "from tracks with rotation",
+    "audit": {
+     "tokens": [
+      "17.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Antares",
+    "param": "age",
+    "value": "12 +3 -1",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "adopted",
+    "cited": "Pecaut et al. 2012",
+    "note": "comparison value",
+    "audit": {
+     "tokens": [
+      "12",
+      "3",
+      "1"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2013,
+ "audit_summary": {
+  "exact": 1
+ }
+}

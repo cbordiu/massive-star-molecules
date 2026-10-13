@@ -1,0 +1,1222 @@
+{
+ "bibcode": "2013A&A...560L...2Q",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "490f2160a8969caf789022a2defd96baeb386651ce5c80350de6ea722030af26",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 28654,
+    "sha256": "77beb0eb7fc90b3a8937fd3e064a1b2cb083a993744ad7237a0121bd609df616"
+   }
+  },
+  "source_sha256": "77beb0eb7fc90b3a8937fd3e064a1b2cb083a993744ad7237a0121bd609df616",
+  "started": "2026-10-06T13:55:35+00:00",
+  "finished": "2026-10-06T13:57:02+00:00",
+  "conversation_id": "a129aeae-37e5-4869-b389-650b05ce5ed3",
+  "usage": {
+   "input_tokens": 47520,
+   "output_tokens": 9266,
+   "thinking_tokens": 1072,
+   "cache_read_tokens": 25852,
+   "cache_write_tokens": 21664,
+   "total_tokens": 56786,
+   "cost_usd": 0.3638184
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T13:56:40+00:00",
+    "seconds": 65.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a129aeae-37e5-4869-b389-650b05ce5ed3",
+    "usage": {
+     "input_tokens": 47520,
+     "output_tokens": 9266,
+     "thinking_tokens": 1072,
+     "cache_read_tokens": 25852,
+     "cache_write_tokens": 21664,
+     "total_tokens": 56786,
+     "cost_usd": 0.3638184
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "916c23ffe72c78404c5675d41c01ff07c643d8e911a05a2c5bd146159d12d8cb",
+   "notes": "Added model-input abundances for NH3 (4e-6) and HCN (2.8e-6), the N/O ≳ 2 lower limit for NO, and the outer-shell mass-loss rate, outer-shell expansion velocity and both shells' radii from Table 1.",
+   "added": [
+    "quantity IRC+10420 NH3 abundance=4e-6",
+    "quantity IRC+10420 HCN abundance=2.8e-6",
+    "quantity IRC+10420 NO abundance_ratio=2",
+    "parameter IRC+10420 mass_loss_rate=1.2e-4",
+    "parameter IRC+10420 expansion_velocity=25",
+    "parameter IRC+10420 shell_size=2.5e16-1.24e17",
+    "parameter IRC+10420 shell_size=2.2e17-5.2e17"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T13:57:02+00:00",
+     "seconds": 21.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "ffe67735-5215-4781-b713-9715f4128cb2",
+     "usage": {
+      "input_tokens": 36751,
+      "output_tokens": 2569,
+      "thinking_tokens": 725,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 33442,
+      "total_tokens": 39320,
+      "cost_usd": 0.3195854
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2013A&A...560L...2Q",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new IRAM 30m line-survey detections of NO and other N-bearing molecules in the circumstellar envelope of the yellow hypergiant IRC+10420.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "A first result of the line survey described above is the first detection of NO around an evolved star (see Fig. 1)."
+   }
+  },
+  "targets": [
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper reports an IRAM 30m 3 mm and 1 mm line survey of the yellow hypergiant IRC+10420. It presents the first circumstellar detection of NO, with LTE and LVG/chemical-model abundances, and lists other N-bearing species detected in the survey (NS, PN, N2H+, NH3, HCN, HNC, H13CN, CN), which are recorded without quantities.",
+  "observations": [
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30m EMIR E090 (3 mm)",
+    "spectral_coverage": "3 mm atmospheric window",
+    "sensitivity": "rms 0.8-1.5 mK (T*A)",
+    "beam": "21-29\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The typical rms obtained for the observations ranged between 0.8 and 1.5 mK at 3 mm and between 2.0 and 2.7 mk at 1 mm."
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30m EMIR E230 (1 mm)",
+    "spectral_coverage": "1 mm atmospheric window",
+    "sensitivity": "rms 2.0-2.7 mK (T*A)",
+    "beam": "9-13\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The typical rms obtained for the observations ranged between 0.8 and 1.5 mK at 3 mm and between 2.0 and 2.7 mk at 1 mm."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10420",
+    "species": "NO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 5/2-3/2 Π+",
+     "J = 5/2-3/2 Π-"
+    ],
+    "region": "inner detached shell (shell 1), emission assumed within 3.3\" diameter",
+    "facility": "IRAM 30m",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.5e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, Trot = 11 K, 3.3\" emission size",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "we obtain a column density of NO of 2.5 × 10 16 cm -2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4e-5",
+      "error": "± 1 3",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "which corresponds to an abundance relative to H2 of ∼4 ± 1 3 ×10 -5"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (peak)",
+      "method": "LVG (MADEX) with chemical model, N enhanced by factor 20",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 5",
+       "quote": "while the abundance needed to reproduce the observed NO spectra is ∼4×10 -5"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted mean Trot from Quintana-Lacaci et al. (2007)",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "the mean rotational temperature, Trot = 11 K, obtained by Quintana-Lacaci et al. (2007)"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7e-4",
+      "error": "",
+      "limit": "lower",
+      "unit": "elemental N/H ratio",
+      "method": "from NO LVG fit with chemical model",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 5",
+       "quote": "N/H ≳ 7 × 10 -4 and N/O ≳ 2"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "A first result of the line survey described above is the first detection of NO around an evolved star (see Fig. 1)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "N2H+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "yellow hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Tiffany et al. 2010",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "initial_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Nieuwenhuijzen & de Jager 2000",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "systemic_velocity",
+    "value": "76",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 76,
+    "origin": "adopted",
+    "cited": "",
+    "note": "VLSR used for observations"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 37,
+    "origin": "adopted",
+    "cited": "Teyssier et al. 2012",
+    "note": "inner shell 1; outer shell 25 km/s"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Teyssier et al. 2012",
+    "note": "shell 1; shell 2 1.2e-4"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_mass",
+    "value": "1",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 1,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "CSE mass"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "5e17",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "maximum extent of CSEs"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2013A&A...560L...2Q\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new IRAM 30m line-survey detections of NO and other N-bearing molecules in the circumstellar envelope of the yellow hypergiant IRC+10420.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"A first result of the line survey described above is the first detection of NO around an evolved star (see Fig. 1).\"}},\"targets\":[\"IRC+10420\"],\"paper_notes\":\"The paper reports an IRAM 30m 3 mm and 1 mm line survey of the yellow hypergiant IRC+10420. It presents the first circumstellar detection of NO, with LTE and LVG/chemical-model abundances, and lists other N-bearing species detected in the survey (NS, PN, N2H+, NH3, HCN, HNC, H13CN, CN), which are recorded without quantities.\",\"observations\":[{\"targets\":[\"IRC+10420\"],\"facility\":\"IRAM 30m EMIR E090 (3 mm)\",\"spectral_coverage\":\"3 mm atmospheric window\",\"sensitivity\":\"rms 0.8-1.5 mK (T*A)\",\"beam\":\"21-29\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The typical rms obtained for the observations ranged between 0.8 and 1.5 mK at 3 mm and between 2.0 and 2.7 mk at 1 mm.\"}},{\"targets\":[\"IRC+10420\"],\"facility\":\"IRAM 30m EMIR E230 (1 mm)\",\"spectral_coverage\":\"1 mm atmospheric window\",\"sensitivity\":\"rms 2.0-2.7 mK (T*A)\",\"beam\":\"9-13\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The typical rms obtained for the observations ranged between 0.8 and 1.5 mK at 3 mm and between 2.0 and 2.7 mk at 1 mm.\"}}],\"records\":[{\"target\":\"IRC+10420\",\"species\":\"NO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 5/2-3/2 Π+\",\"J = 5/2-3/2 Π-\"],\"region\":\"inner detached shell (shell 1), emission assumed within 3.3\\\" diameter\",\"facility\":\"IRAM 30m\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.5e16\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, Trot = 11 K, 3.3\\\" emission size\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"we obtain a column density of NO of 2.5 × 10 16 cm -2\"}},{\"kind\":\"abundance\",\"value\":\"4e-5\",\"error\":\"± 1 3\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"which corresponds to an abundance relative to H2 of ∼4 ± 1 3 ×10 -5\"}},{\"kind\":\"abundance\",\"value\":\"4e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2 (peak)\",\"method\":\"LVG (MADEX) with chemical model, N enhanced by factor 20\",\"evidence\":{\"page\":4,\"location\":\"Sect. 5\",\"quote\":\"while the abundance needed to reproduce the observed NO spectra is ∼4×10 -5\"}},{\"kind\":\"rotational_temperature\",\"value\":\"11\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted mean Trot from Quintana-Lacaci et al. (2007)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"the mean rotational temperature, Trot = 11 K, obtained by Quintana-Lacaci et al. (2007)\"}},{\"kind\":\"other\",\"value\":\"7e-4\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"elemental N/H ratio\",\"method\":\"from NO LVG fit with chemical model\",\"evidence\":{\"page\":4,\"location\":\"Sect. 5\",\"quote\":\"N/H ≳ 7 × 10 -4 and N/O ≳ 2\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"A first result of the line survey described above is the first detection of NO around an evolved star (see Fig. 1).\"}},{\"target\":\"IRC+10420\",\"species\":\"NS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above).\"}},{\"target\":\"IRC+10420\",\"species\":\"PN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above).\"}},{\"target\":\"IRC+10420\",\"species\":\"N2H+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above).\"}},{\"target\":\"IRC+10420\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above).\"}},{\"target\":\"IRC+10420\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above).\"}},{\"target\":\"IRC+10420\",\"species\":\"HNC\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above).\"}},{\"target\":\"IRC+10420\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above).\"}},{\"target\":\"IRC+10420\",\"species\":\"CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above).\"}}],\"stellar_parameters\":[{\"target\":\"IRC+10420\",\"param\":\"spectral_type\",\"value\":\"yellow hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Tiffany et al. 2010\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"initial_mass\",\"value\":\"50\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":50,\"origin\":\"adopted\",\"cited\":\"Nieuwenhuijzen & de Jager 2000\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"distance\",\"value\":\"5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Jones et al. 1993\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"systemic_velocity\",\"value\":\"76\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":76,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"VLSR used for observations\"},{\"target\":\"IRC+10420\",\"param\":\"expansion_velocity\",\"value\":\"37\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":37,\"origin\":\"adopted\",\"cited\":\"Teyssier et al. 2012\",\"note\":\"inner shell 1; outer shell 25 km/s\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"3e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0003,\"origin\":\"adopted\",\"cited\":\"Teyssier et al. 2012\",\"note\":\"shell 1; shell 2 1.2e-4\"},{\"target\":\"IRC+10420\",\"param\":\"shell_mass\",\"value\":\"1\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":1,\"origin\":\"adopted\",\"cited\":\"Castro-Carrizo et al. 2007\",\"note\":\"CSE mass\"},{\"target\":\"IRC+10420\",\"param\":\"shell_size\",\"value\":\"5e17\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Castro-Carrizo et al. 2007\",\"note\":\"maximum extent of CSEs\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2013A&A...560L...2Q",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new IRAM 30m line-survey detections of NO and other N-bearing molecules in the circumstellar envelope of the yellow hypergiant IRC+10420.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "A first result of the line survey described above is the first detection of NO around an evolved star (see Fig. 1)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper reports an IRAM 30m 3 mm and 1 mm line survey of the yellow hypergiant IRC+10420. It presents the first circumstellar detection of NO, with LTE and LVG/chemical-model abundances, and lists other N-bearing species detected in the survey (NS, PN, N2H+, NH3, HCN, HNC, H13CN, CN), which are recorded without quantities.",
+  "observations": [
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30m EMIR E090 (3 mm)",
+    "spectral_coverage": "3 mm atmospheric window",
+    "sensitivity": "rms 0.8-1.5 mK (T*A)",
+    "beam": "21-29\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The typical rms obtained for the observations ranged between 0.8 and 1.5 mK at 3 mm and between 2.0 and 2.7 mk at 1 mm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30m EMIR E230 (1 mm)",
+    "spectral_coverage": "1 mm atmospheric window",
+    "sensitivity": "rms 2.0-2.7 mK (T*A)",
+    "beam": "9-13\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The typical rms obtained for the observations ranged between 0.8 and 1.5 mK at 3 mm and between 2.0 and 2.7 mk at 1 mm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10420",
+    "species": "NO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 5/2-3/2 Π+",
+     "J = 5/2-3/2 Π-"
+    ],
+    "region": "inner detached shell (shell 1), emission assumed within 3.3\" diameter",
+    "facility": "IRAM 30m",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.5e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, Trot = 11 K, 3.3\" emission size",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "we obtain a column density of NO of 2.5 × 10 16 cm -2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4e-5",
+      "error": "± 1 3",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "which corresponds to an abundance relative to H2 of ∼4 ± 1 3 ×10 -5"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (peak)",
+      "method": "LVG (MADEX) with chemical model, N enhanced by factor 20",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 5",
+       "quote": "while the abundance needed to reproduce the observed NO spectra is ∼4×10 -5"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "11",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted mean Trot from Quintana-Lacaci et al. (2007)",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "the mean rotational temperature, Trot = 11 K, obtained by Quintana-Lacaci et al. (2007)"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7e-4",
+      "error": "",
+      "limit": "lower",
+      "unit": "elemental N/H ratio",
+      "method": "from NO LVG fit with chemical model",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 5",
+       "quote": "N/H ≳ 7 × 10 -4 and N/O ≳ 2"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2",
+      "error": "",
+      "limit": "lower",
+      "unit": "elemental N relative to O (N/O)",
+      "method": "from NO LVG fit with chemical model",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 5",
+       "quote": "N/H ≳ 7 × 10 -4 and N/O ≳ 2"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "A first result of the line survey described above is the first detection of NO around an evolved star (see Fig. 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2.5e16",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-5",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-5",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "11",
+       "tokens": [
+        "11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7e-4",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "N2H+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted chemical-model input at inner radius (Menten & Alcolea 1995; Quintana-Lacaci et al. in prep.)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "NH3 and HCN are also taken into account in our model with somewhat lower abundances relative to H2 of 4×10 -6 and 2.8×10 -6 , respectively"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "4e-6",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.8e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted chemical-model input at inner radius (Menten & Alcolea 1995; Quintana-Lacaci et al. in prep.)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "NH3 and HCN are also taken into account in our model with somewhat lower abundances relative to H2 of 4×10 -6 and 2.8×10 -6 , respectively"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2.8e-6",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "yellow hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Tiffany et al. 2010",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "initial_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Nieuwenhuijzen & de Jager 2000",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "systemic_velocity",
+    "value": "76",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 76,
+    "origin": "adopted",
+    "cited": "",
+    "note": "VLSR used for observations",
+    "audit": {
+     "tokens": [
+      "76"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 37,
+    "origin": "adopted",
+    "cited": "Teyssier et al. 2012",
+    "note": "inner shell 1; outer shell 25 km/s",
+    "audit": {
+     "tokens": [
+      "37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Teyssier et al. 2012",
+    "note": "shell 1; shell 2 1.2e-4",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_mass",
+    "value": "1",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 1,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "CSE mass",
+    "audit": {
+     "tokens": [
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "5e17",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "maximum extent of CSEs",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "1.2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00012,
+    "origin": "adopted",
+    "cited": "Teyssier et al. 2012",
+    "note": "shell 2 (outer shell), Table 1",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Teyssier et al. 2012",
+    "note": "shell 2 (outer shell), Table 1",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "2.5e16-1.24e17",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Teyssier et al. 2012",
+    "note": "inner shell 1 Rin-Rout, Table 1",
+    "audit": {
+     "tokens": [
+      "2.5",
+      "1.24"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "2.2e17-5.2e17",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Teyssier et al. 2012",
+    "note": "outer shell 2 Rin-Rout, Table 1",
+    "audit": {
+     "tokens": [
+      "2.2",
+      "5.2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2013,
+ "audit_summary": {
+  "exact": 9
+ }
+}

@@ -1,0 +1,721 @@
+{
+ "bibcode": "2013A&A...551A..71D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "cf19decace662b434f9be6d1c2a292061dedded06289b04290a13dfe995dccaa",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 60122,
+    "sha256": "b1d97be4805e0b4d314b6b09c40a72ed18aa51de937a2dfbe4b7a0ebfd99949f"
+   }
+  },
+  "source_sha256": "b1d97be4805e0b4d314b6b09c40a72ed18aa51de937a2dfbe4b7a0ebfd99949f",
+  "started": "2026-10-06T13:32:25+00:00",
+  "finished": "2026-10-06T13:33:29+00:00",
+  "conversation_id": "3b2eb7ff-0aac-45a0-a80e-e82e5993d56d",
+  "usage": {
+   "input_tokens": 34074,
+   "output_tokens": 3662,
+   "thinking_tokens": 1410,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 29285,
+   "total_tokens": 37736,
+   "cost_usd": 0.30848539999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T13:32:54+00:00",
+    "seconds": 29.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "3b2eb7ff-0aac-45a0-a80e-e82e5993d56d",
+    "usage": {
+     "input_tokens": 34074,
+     "output_tokens": 3662,
+     "thinking_tokens": 1410,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 29285,
+     "total_tokens": 37736,
+     "cost_usd": 0.30848539999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "98e44bba26a1a88d71b57d1ea0a9912b8c775cad56095f3247374fa2cca214cb",
+   "notes": "I added the adopted CO/13CO isotope ratio (~62) to the CO record. For 13CO I added the adopted N(H2)/N(13CO) abundance and the shared LTE Texc (7.1-7.3 K). I added three individual distance estimates for WR 16, plus the radius and assumed expansion velocity of component 2.",
+   "added": [
+    "quantity WR 16 CO isotopic_ratio=62",
+    "quantity WR 16 13CO abundance=5e5",
+    "quantity WR 16 13CO excitation_temperature=7.1 - 7.3",
+    "parameter WR 16 distance=2.6",
+    "parameter WR 16 distance=2",
+    "parameter WR 16 distance=2.37",
+    "parameter WR 16 shell_size=9",
+    "parameter WR 16 expansion_velocity=5-12"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T13:33:29+00:00",
+     "seconds": 35.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "15b800c3-e647-44bc-a2b3-fb3556786b7c",
+     "usage": {
+      "input_tokens": 124034,
+      "output_tokens": 4470,
+      "thinking_tokens": 842,
+      "cache_read_tokens": 63815,
+      "cache_write_tokens": 60215,
+      "total_tokens": 128504,
+      "cost_usd": 0.5838990000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2013A&A...551A..71D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new NANTEN CO and 13CO J=1-0 maps of molecular gas in the ring nebula around the WN8h star WR 16. It attributes the gas to swept-up shells, partly enriched by stellar ejecta.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "An analysis of the mass of component 1 suggests that this feature is composed by swept-up interstellar gas and is probably enriched by molecular ejecta."
+   }
+  },
+  "targets": [
+   "WR 16"
+  ],
+  "paper_notes": "The paper maps CO and 13CO J=1-0 with NANTEN around the Wolf-Rayet star WR 16 and finds three molecular components associated with its ring nebula: swept-up and partly ejecta-enriched gas. One record per isotopologue was extracted, with the components described under region; masses, the 13CO LTE column densities and Texc values were taken from the text and Table 1.",
+  "observations": [
+   {
+    "targets": [
+     "WR 16"
+    ],
+    "facility": "NANTEN 4-m CO J=1-0 (115 GHz)",
+    "spectral_coverage": "CO J=1→0 (115 GHz), total coverage ∼113 km s-1",
+    "sensitivity": "typical rms noise of ∼ 0.3 K",
+    "beam": "2 ′ .6",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "The integration time per point was 16s resulting in a typical rms noise of ∼ 0.3 K."
+    }
+   },
+   {
+    "targets": [
+     "WR 16"
+    ],
+    "facility": "NANTEN 4-m 13CO J=1-0 (110 GHz, Galactic Plane survey)",
+    "spectral_coverage": "13CO J=1→0 (110 GHz)",
+    "sensitivity": "typical rms noise is ∼0.2 K",
+    "beam": "2. ′ 7",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "The beam size of the telescope at 13 CO frequency (110 GHz) is 2. ′ 7 and the typical rms noise is ∼0.2 K."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 16",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1→0"
+    ],
+    "region": "Ring nebula: component 1 (-5 km/s; clouds b1, b2; swept-up gas mixed with ejecta), component 2 (-8.5 km/s; outer ring, swept up by the O-star wind), and component 3 (-9.5 km/s; inner ring, still to be confirmed)",
+    "facility": "NANTEN 4-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "5500",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (H2, component 1)",
+      "method": "X-factor, X = 1.6e20 cm-2 (K km s-1)-1",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1.1",
+       "quote": "we derive total molecular masses M(H2)X ≈ 5500 M⊙ and Mvir ≈ 16000 M⊙"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "16000",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (component 1)",
+      "method": "virial theorem",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1.1",
+       "quote": "we derive total molecular masses M(H2)X ≈ 5500 M⊙ and Mvir ≈ 16000 M⊙"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "7.1 - 7.3",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE",
+      "components": "CO clouds b1 and b2, Table 1",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| 7.1                 | 7.3"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report two molecular features at -5 km s -1 and -8.5 km s -1 (component 1 and component 2, respectively) having a good morphological resemblance with the Hα emission of the ring nebula."
+    }
+   },
+   {
+    "target": "WR 16",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1→0"
+    ],
+    "region": "Component 1 (clouds a1, a2, a3) around WR 16",
+    "facility": "NANTEN 4-m",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.15e15 - 1.1e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE (Dickman 1978); each value is an upper limit",
+      "components": "3 clouds (a1–a3), Table 1; all given as upper limits",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| N( 13 CO)LTE(10 15 cm -2 )  | ≲ 0.7               | ≲ 1.1               | ≲ 0.15              |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "900",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (H2, component 1)",
+      "method": "LTE, N(H2)/N(13CO) = 5e5",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1.1",
+       "quote": "which yields to a total mass M(H2)LTE ≈ 900 M⊙"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1.1",
+     "quote": "It is worth to point out that the physical parameters quoted in Table 1 are only derived for component 1, since is the only one entirely detected at 13 CO emission and morphologically defined without ambiguity."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 16",
+    "param": "spectral_type",
+    "value": "WN8h",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": ""
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Conti & Vacca 1990; Marston et al. 1999; van der Hucht 2001",
+    "note": "Average of published spectrophotometric distances, ± 0.3 kpc"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2013A&A...551A..71D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new NANTEN CO and 13CO J=1-0 maps of molecular gas in the ring nebula around the WN8h star WR 16. It attributes the gas to swept-up shells, partly enriched by stellar ejecta.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"An analysis of the mass of component 1 suggests that this feature is composed by swept-up interstellar gas and is probably enriched by molecular ejecta.\"}},\"targets\":[\"WR 16\"],\"paper_notes\":\"The paper maps CO and 13CO J=1-0 with NANTEN around the Wolf-Rayet star WR 16 and finds three molecular components associated with its ring nebula: swept-up and partly ejecta-enriched gas. One record per isotopologue was extracted, with the components described under region; masses, the 13CO LTE column densities and Texc values were taken from the text and Table 1.\",\"observations\":[{\"targets\":[\"WR 16\"],\"facility\":\"NANTEN 4-m CO J=1-0 (115 GHz)\",\"spectral_coverage\":\"CO J=1→0 (115 GHz), total coverage ∼113 km s-1\",\"sensitivity\":\"typical rms noise of ∼ 0.3 K\",\"beam\":\"2 ′ .6\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"The integration time per point was 16s resulting in a typical rms noise of ∼ 0.3 K.\"}},{\"targets\":[\"WR 16\"],\"facility\":\"NANTEN 4-m 13CO J=1-0 (110 GHz, Galactic Plane survey)\",\"spectral_coverage\":\"13CO J=1→0 (110 GHz)\",\"sensitivity\":\"typical rms noise is ∼0.2 K\",\"beam\":\"2. ′ 7\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.2\",\"quote\":\"The beam size of the telescope at 13 CO frequency (110 GHz) is 2. ′ 7 and the typical rms noise is ∼0.2 K.\"}}],\"records\":[{\"target\":\"WR 16\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1→0\"],\"region\":\"Ring nebula: component 1 (-5 km/s; clouds b1, b2; swept-up gas mixed with ejecta), component 2 (-8.5 km/s; outer ring, swept up by the O-star wind), and component 3 (-9.5 km/s; inner ring, still to be confirmed)\",\"facility\":\"NANTEN 4-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"mass\",\"value\":\"5500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (H2, component 1)\",\"method\":\"X-factor, X = 1.6e20 cm-2 (K km s-1)-1\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1.1\",\"quote\":\"we derive total molecular masses M(H2)X ≈ 5500 M⊙ and Mvir ≈ 16000 M⊙\"}},{\"kind\":\"mass\",\"value\":\"16000\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (component 1)\",\"method\":\"virial theorem\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1.1\",\"quote\":\"we derive total molecular masses M(H2)X ≈ 5500 M⊙ and Mvir ≈ 16000 M⊙\"}},{\"kind\":\"excitation_temperature\",\"value\":\"7.1 - 7.3\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"LTE\",\"components\":\"CO clouds b1 and b2, Table 1\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| 7.1                 | 7.3\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report two molecular features at -5 km s -1 and -8.5 km s -1 (component 1 and component 2, respectively) having a good morphological resemblance with the Hα emission of the ring nebula.\"}},{\"target\":\"WR 16\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1→0\"],\"region\":\"Component 1 (clouds a1, a2, a3) around WR 16\",\"facility\":\"NANTEN 4-m\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.15e15 - 1.1e15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE (Dickman 1978); each value is an upper limit\",\"components\":\"3 clouds (a1–a3), Table 1; all given as upper limits\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| N( 13 CO)LTE(10 15 cm -2 )  | ≲ 0.7               | ≲ 1.1               | ≲ 0.15              |\"}},{\"kind\":\"mass\",\"value\":\"900\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (H2, component 1)\",\"method\":\"LTE, N(H2)/N(13CO) = 5e5\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1.1\",\"quote\":\"which yields to a total mass M(H2)LTE ≈ 900 M⊙\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1.1\",\"quote\":\"It is worth to point out that the physical parameters quoted in Table 1 are only derived for component 1, since is the only one entirely detected at 13 CO emission and morphologically defined without ambiguity.\"}}],\"stellar_parameters\":[{\"target\":\"WR 16\",\"param\":\"spectral_type\",\"value\":\"WN8h\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van der Hucht 2001\",\"note\":\"\"},{\"target\":\"WR 16\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Conti & Vacca 1990; Marston et al. 1999; van der Hucht 2001\",\"note\":\"Average of published spectrophotometric distances, ± 0.3 kpc\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2013A&A...551A..71D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new NANTEN CO and 13CO J=1-0 maps of molecular gas in the ring nebula around the WN8h star WR 16. It attributes the gas to swept-up shells, partly enriched by stellar ejecta.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "An analysis of the mass of component 1 suggests that this feature is composed by swept-up interstellar gas and is probably enriched by molecular ejecta."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "WR 16"
+  ],
+  "paper_notes": "The paper maps CO and 13CO J=1-0 with NANTEN around the Wolf-Rayet star WR 16 and finds three molecular components associated with its ring nebula: swept-up and partly ejecta-enriched gas. One record per isotopologue was extracted, with the components described under region; masses, the 13CO LTE column densities and Texc values were taken from the text and Table 1.",
+  "observations": [
+   {
+    "targets": [
+     "WR 16"
+    ],
+    "facility": "NANTEN 4-m CO J=1-0 (115 GHz)",
+    "spectral_coverage": "CO J=1→0 (115 GHz), total coverage ∼113 km s-1",
+    "sensitivity": "typical rms noise of ∼ 0.3 K",
+    "beam": "2 ′ .6",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "The integration time per point was 16s resulting in a typical rms noise of ∼ 0.3 K."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "WR 16"
+    ],
+    "facility": "NANTEN 4-m 13CO J=1-0 (110 GHz, Galactic Plane survey)",
+    "spectral_coverage": "13CO J=1→0 (110 GHz)",
+    "sensitivity": "typical rms noise is ∼0.2 K",
+    "beam": "2. ′ 7",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "The beam size of the telescope at 13 CO frequency (110 GHz) is 2. ′ 7 and the typical rms noise is ∼0.2 K."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 16",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1→0"
+    ],
+    "region": "Ring nebula: component 1 (-5 km/s; clouds b1, b2; swept-up gas mixed with ejecta), component 2 (-8.5 km/s; outer ring, swept up by the O-star wind), and component 3 (-9.5 km/s; inner ring, still to be confirmed)",
+    "facility": "NANTEN 4-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "5500",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (H2, component 1)",
+      "method": "X-factor, X = 1.6e20 cm-2 (K km s-1)-1",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1.1",
+       "quote": "we derive total molecular masses M(H2)X ≈ 5500 M⊙ and Mvir ≈ 16000 M⊙"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "16000",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (component 1)",
+      "method": "virial theorem",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1.1",
+       "quote": "we derive total molecular masses M(H2)X ≈ 5500 M⊙ and Mvir ≈ 16000 M⊙"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "7.1 - 7.3",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE",
+      "components": "CO clouds b1 and b2, Table 1",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| 7.1                 | 7.3"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "62",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/13CO",
+      "method": "adopted (Langer & Penzias 1993), approximate (~62)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1.1",
+       "quote": "where CO/ 13 CO is the isotope ratio (assumed to be ∼62; Langer & Penzias 1993)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report two molecular features at -5 km s -1 and -8.5 km s -1 (component 1 and component 2, respectively) having a good morphological resemblance with the Hα emission of the ring nebula."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "5500",
+       "tokens": [
+        "5500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "16000",
+       "tokens": [
+        "16000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.1 - 7.3",
+       "tokens": [
+        "7.1",
+        "7.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "62",
+       "tokens": [
+        "62"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "WR 16",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1→0"
+    ],
+    "region": "Component 1 (clouds a1, a2, a3) around WR 16",
+    "facility": "NANTEN 4-m",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.15e15 - 1.1e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE (Dickman 1978); each value is an upper limit",
+      "components": "3 clouds (a1–a3), Table 1; all given as upper limits",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| N( 13 CO)LTE(10 15 cm -2 )  | ≲ 0.7               | ≲ 1.1               | ≲ 0.15              |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "900",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (H2, component 1)",
+      "method": "LTE, N(H2)/N(13CO) = 5e5",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1.1",
+       "quote": "which yields to a total mass M(H2)LTE ≈ 900 M⊙"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5e5",
+      "error": "",
+      "limit": "none",
+      "unit": "N(H2)/N(13CO) (inverse abundance relative to H2)",
+      "method": "adopted canonical value (Dickman 1978)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1.1",
+       "quote": "obtained using a \"canonical\" abundance N(H2)/N( 13 CO) = 5 × 10 5 (Dickman 1978)"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "7.1 - 7.3",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LTE, assuming Texc(CO) = Texc(13CO)",
+      "components": "CO clouds b1 and b2, Table 1; these are counterparts of 13CO clouds a1-a3",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "| Texc (K)                    | 7.1                 | 7.3                 |                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1.1",
+     "quote": "It is worth to point out that the physical parameters quoted in Table 1 are only derived for component 1, since is the only one entirely detected at 13 CO emission and morphologically defined without ambiguity."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "0.15e15 - 1.1e15",
+       "tokens": [
+        "0.15",
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "900",
+       "tokens": [
+        "900"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e5",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.1 - 7.3",
+       "tokens": [
+        "7.1",
+        "7.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 16",
+    "param": "spectral_type",
+    "value": "WN8h",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Conti & Vacca 1990; Marston et al. 1999; van der Hucht 2001",
+    "note": "Average of published spectrophotometric distances, ± 0.3 kpc",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.6,
+    "origin": "adopted",
+    "cited": "Conti & Vacca 1990",
+    "note": "spectrophotometric distance",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Marston et al. 1999",
+    "note": "spectrophotometric distance",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.37",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.37,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "spectrophotometric distance",
+    "audit": {
+     "tokens": [
+      "2.37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "shell_size",
+    "value": "9",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "averaged radius of molecular component 2 at 2.3 kpc",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "expansion_velocity",
+    "value": "5-12",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 8.5,
+    "origin": "adopted",
+    "cited": "Duronea et al. 2012; Rizzo et al. 2003",
+    "note": "assumed expansion velocity range of component 2 for dynamical age 4-9e5 yr",
+    "audit": {
+     "tokens": [
+      "5",
+      "12"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2013,
+ "audit_summary": {
+  "exact": 2
+ }
+}

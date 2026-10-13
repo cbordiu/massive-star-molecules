@@ -1,0 +1,396 @@
+{
+ "bibcode": "2013A&A...559L...8P",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "94352ce5acfa35fb7b174d1a9ae5a54d78fed4c0035928c7a23dbff0ce9351bf",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 34358,
+    "sha256": "e5e18b8cdc8b088c8f4d3fe2cc1ebd73126a9b3f1ecd2b963de9c5d96160c43a"
+   }
+  },
+  "source_sha256": "e5e18b8cdc8b088c8f4d3fe2cc1ebd73126a9b3f1ecd2b963de9c5d96160c43a",
+  "started": "2026-10-06T13:39:44+00:00",
+  "finished": "2026-10-06T13:40:26+00:00",
+  "conversation_id": "022d52b5-856a-4079-87cf-eb9cba333539",
+  "usage": {
+   "input_tokens": 24720,
+   "output_tokens": 3910,
+   "thinking_tokens": 1003,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 19931,
+   "total_tokens": 28630,
+   "cost_usd": 0.2386134
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T13:40:18+00:00",
+    "seconds": 33.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "022d52b5-856a-4079-87cf-eb9cba333539",
+    "usage": {
+     "input_tokens": 24720,
+     "output_tokens": 3910,
+     "thinking_tokens": 1003,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 19931,
+     "total_tokens": 28630,
+     "cost_usd": 0.2386134
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "edb479053dde147389e149c3fa27fb33dd3d29d2db2ae9b66376e61339a3cf1e",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-10-06T13:40:26+00:00",
+     "seconds": 7.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "bc4de41a-eb6a-401c-ac6c-8ce633b03763",
+     "usage": {
+      "input_tokens": 42060,
+      "output_tokens": 459,
+      "thinking_tokens": 318,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 38751,
+      "total_tokens": 42519,
+      "cost_usd": 0.3198574
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2013A&A...559L...8P\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new APEX and archival Herschel/HIFI observations of thermal SiO isotopologue emission toward the red supergiant VY CMa.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Observations of the SiO isotopologue lines toward VY CMa, o Ceti, W Hya, and R Leo were carried out with the 12meter APEX telescope in 2011 September and 2012 December on Llano de Chajnantor in Chile.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper observes SiO isotopologues (APEX J=6-5 and archival Herschel/HIFI J=26-25) toward evolved stars to derive 29Si/30Si ratios. Only VY CMa is an evolved massive star with this paper's own data; NML Cyg is a red supergiant, but its ratio is only cited from the literature, and the other stars are AGB stars.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"APEX APEX-1\",\"spectral_coverage\":\"28SiO, 29SiO, 30SiO v=0 J=6-5 (260518.02, 257255.22, 254216.66 MHz)\",\"sensitivity\":\"\",\"beam\":\"24.0-24.5\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 29 SiO υ=0, J=6-5   |         257255.22 |        43.3 |         24.3 | APEX-1       |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"Herschel HIFI\",\"spectral_coverage\":\"29SiO, 30SiO v=0 J=26-25 (1112832.94, 1099711.49 MHz)\",\"sensitivity\":\"\",\"beam\":\"19.6-19.8\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 29 SiO υ=0, J=26-25 |        1112832.94 |       721.6 |         19.8 | HIFI         |\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=6-5\"],\"region\":\"circumstellar envelope\",\"facility\":\"APEX APEX-1\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Fig. 1 caption\",\"quote\":\"Left: APEX ground-vibrational 28 SiO (black), 29 SiO (red), and 30 SiO (blue) J=6-5 spectra toward VY CMa, o Ceti, and W Hya.\"}},{\"target\":\"VY CMa\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=6-5\",\"v=0 J=26-25\"],\"region\":\"circumstellar envelope\",\"facility\":\"APEX APEX-1; Herschel HIFI\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"1.55\",\"error\":\"± 0.08\",\"limit\":\"none\",\"unit\":\"29Si/30Si (relative to 30SiO)\",\"method\":\"mean of 29SiO/30SiO integrated intensity ratios from APEX and HIFI, assuming optically thin emission\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"1.55 ± 0.08\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Fitting two Gaussian profiles to the 29 SiO line and the partially blended 13 CO J=10-9 line in the HIFI VY CMa spectra, we obtained a 29 SiO/ 30 SiO J=26-25 intensity ratio of 1.4±0.1, also consistent with the lowJ APEX data.\"}},{\"target\":\"VY CMa\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=6-5\",\"v=0 J=26-25\"],\"region\":\"circumstellar envelope\",\"facility\":\"APEX APEX-1; Herschel HIFI\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Fig. 1 caption\",\"quote\":\"Right: Herschel/HIFI groundvibrational 29 SiO (red) and 30 SiO (blue) J=26-25 spectra at around 1.1 THz toward the same sources.\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=10-9\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Fig. 1 caption\",\"quote\":\"The 29 SiO emission of VY CMa is blended by the 13 CO J=10-9 line from the other sideband.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1170\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.17,\"origin\":\"adopted\",\"cited\":\"Choi et al., 2008; Zhang et al., 2012\",\"note\":\"averaged from two measurements\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"46.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":46.5,\"origin\":\"adopted\",\"cited\":\"Woods et al. (2003), De Beck et al. (2010), Justtanont et al. (2012), Schöier et al. (2013)\",\"note\":\"terminal velocity of CO envelope\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2.0e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"Woods et al. (2003), De Beck et al. (2010), Justtanont et al. (2012), Schöier et al. (2013)\",\"note\":\"mean mass-loss rate\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M2/4II\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"SIMBAD\",\"note\":\"RSG\"},{\"target\":\"VY CMa\",\"param\":\"initial_mass\",\"value\":\"25-32\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":28.5,\"origin\":\"adopted\",\"cited\":\"Portinari et al., 1998\",\"note\":\"assumed mass\"},{\"target\":\"VY CMa\",\"param\":\"age\",\"value\":\"10^7\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":10000000,\"origin\":\"adopted\",\"cited\":\"Portinari et al., 1998\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2013A&A...559L...8P",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new APEX and archival Herschel/HIFI observations of thermal SiO isotopologue emission toward the red supergiant VY CMa.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 2",
+    "quote": "Observations of the SiO isotopologue lines toward VY CMa, o Ceti, W Hya, and R Leo were carried out with the 12meter APEX telescope in 2011 September and 2012 December on Llano de Chajnantor in Chile."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper observes SiO isotopologues (APEX J=6-5 and archival Herschel/HIFI J=26-25) toward evolved stars to derive 29Si/30Si ratios. Only VY CMa is an evolved massive star with this paper's own data; NML Cyg is a red supergiant, but its ratio is only cited from the literature, and the other stars are AGB stars.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "APEX APEX-1",
+    "spectral_coverage": "28SiO, 29SiO, 30SiO v=0 J=6-5 (260518.02, 257255.22, 254216.66 MHz)",
+    "sensitivity": "",
+    "beam": "24.0-24.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 29 SiO υ=0, J=6-5   |         257255.22 |        43.3 |         24.3 | APEX-1       |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel HIFI",
+    "spectral_coverage": "29SiO, 30SiO v=0 J=26-25 (1112832.94, 1099711.49 MHz)",
+    "sensitivity": "",
+    "beam": "19.6-19.8\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 29 SiO υ=0, J=26-25 |        1112832.94 |       721.6 |         19.8 | HIFI         |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=6-5"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "APEX APEX-1",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption",
+     "quote": "Left: APEX ground-vibrational 28 SiO (black), 29 SiO (red), and 30 SiO (blue) J=6-5 spectra toward VY CMa, o Ceti, and W Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=6-5",
+     "v=0 J=26-25"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "APEX APEX-1; Herschel HIFI",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "1.55",
+      "error": "± 0.08",
+      "limit": "none",
+      "unit": "29Si/30Si (relative to 30SiO)",
+      "method": "mean of 29SiO/30SiO integrated intensity ratios from APEX and HIFI, assuming optically thin emission",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "1.55 ± 0.08"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Fitting two Gaussian profiles to the 29 SiO line and the partially blended 13 CO J=10-9 line in the HIFI VY CMa spectra, we obtained a 29 SiO/ 30 SiO J=26-25 intensity ratio of 1.4±0.1, also consistent with the lowJ APEX data."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.55",
+       "tokens": [
+        "1.55"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=6-5",
+     "v=0 J=26-25"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "APEX APEX-1; Herschel HIFI",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption",
+     "quote": "Right: Herschel/HIFI groundvibrational 29 SiO (red) and 30 SiO (blue) J=26-25 spectra at around 1.1 THz toward the same sources."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=10-9"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption",
+     "quote": "The 29 SiO emission of VY CMa is blended by the 13 CO J=10-9 line from the other sideband."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1170",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.17,
+    "origin": "adopted",
+    "cited": "Choi et al., 2008; Zhang et al., 2012",
+    "note": "averaged from two measurements",
+    "audit": {
+     "tokens": [
+      "1170"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "46.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 46.5,
+    "origin": "adopted",
+    "cited": "Woods et al. (2003), De Beck et al. (2010), Justtanont et al. (2012), Schöier et al. (2013)",
+    "note": "terminal velocity of CO envelope",
+    "audit": {
+     "tokens": [
+      "46.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Woods et al. (2003), De Beck et al. (2010), Justtanont et al. (2012), Schöier et al. (2013)",
+    "note": "mean mass-loss rate",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M2/4II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": "RSG",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25-32",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 28.5,
+    "origin": "adopted",
+    "cited": "Portinari et al., 1998",
+    "note": "assumed mass",
+    "audit": {
+     "tokens": [
+      "25",
+      "32"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "age",
+    "value": "10^7",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 10000000,
+    "origin": "adopted",
+    "cited": "Portinari et al., 1998",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "107"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2013,
+ "audit_summary": {
+  "exact": 4
+ }
+}

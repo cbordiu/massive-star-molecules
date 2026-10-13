@@ -1,0 +1,4893 @@
+{
+ "bibcode": "2013ApJS..209...38K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "926593996501f3f5e9d3fcc33c13ce44e60d0b194f0705df481a416d0be79392",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 210703,
+    "sha256": "3988942ce0d5d0ab31307867f9701587cb89ecfbe8daf01665c5e62f8a1eb0d9"
+   }
+  },
+  "source_sha256": "3988942ce0d5d0ab31307867f9701587cb89ecfbe8daf01665c5e62f8a1eb0d9",
+  "started": "2026-10-06T13:48:42+00:00",
+  "finished": "2026-10-06T13:54:01+00:00",
+  "conversation_id": "6df1a0fa-e8c1-442e-a73f-6a83e8049c98",
+  "usage": {
+   "input_tokens": 192097,
+   "output_tokens": 43756,
+   "thinking_tokens": 8592,
+   "cache_read_tokens": 87330,
+   "cache_write_tokens": 104763,
+   "total_tokens": 235853,
+   "cost_usd": 1.730706
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T13:53:39+00:00",
+    "seconds": 297.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6df1a0fa-e8c1-442e-a73f-6a83e8049c98",
+    "usage": {
+     "input_tokens": 192097,
+     "output_tokens": 43756,
+     "thinking_tokens": 8592,
+     "cache_read_tokens": 87330,
+     "cache_write_tokens": 104763,
+     "total_tokens": 235853,
+     "cost_usd": 1.730706
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "84171db2a6a3b1dea08fc40f09769fd1353cb689c67e18b9c28c3a3fe22997b1",
+   "notes": "Added the SiS v=0 rotational-diagram column density, the NaCl v<=3 vibrational-diagram column density, and the nebula size (about 10″, 0.06 pc) for VY CMa.",
+   "added": [
+    "quantity VY CMa SiS column_density=3.6e16",
+    "quantity VY CMa NaCl column_density=4.8e15",
+    "parameter VY CMa shell_size=0.06"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T13:54:01+00:00",
+     "seconds": 21.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "58de5c0e-e789-4693-a5c2-d27ff9fe74b0",
+     "usage": {
+      "input_tokens": 176392,
+      "output_tokens": 2070,
+      "thinking_tokens": 999,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 173083,
+      "total_tokens": 178462,
+      "cost_usd": 1.4267333999999998
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2013ApJS..209...38K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new SMA interferometric line-survey observations of molecules in the circumstellar nebula of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Two hundred twenty three spectral features from 19 molecules (not counting isotopic species of some of them) were observed, including the rotational spectra of TiO, TiO2, and AlCl for the first time in this source."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "This is an SMA interferometric line survey of the red supergiant VY CMa from 279 to 355 GHz, at about 0.9\" resolution. It covers 223 features from 19 molecules plus their isotopologues, and Appendix B gives population-diagram temperatures and column densities. There is one record per species and isotopologue, plus records for the molecular ions that were searched for and not detected (H13CO+, HC15N and the others).",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SMA 345 GHz band (extended configuration)",
+    "spectral_coverage": "279-355 GHz",
+    "sensitivity": "typical rms 0.1 Jy per 0.8 MHz (up to 2.4 Jy at 320-327 GHz)",
+    "beam": "0.9\"",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 2",
+     "quote": "The typical rms noise level is of 0.1Jy per 0.8MHz, except for the region between about 320 and 327GHz, where it is as high as 2.4Jy owing to a telluric water band."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "15(1,15)-14(0,14)",
+     "16(0,16)-15(1,15)",
+     "18(0,18)-17(1,17)",
+     "17(1,17)-16(0,16)",
+     "19(1,19)-18(0,18)",
+     "16(4,12)-16(3,13)",
+     "20(1,19)-19(2,18)",
+     "26(4,22)-26(3,23)",
+     "3(3,1)-2(2,0)",
+     "ν2=1 16(0,16)-15(1,15)",
+     "ν2=1 19(1,19)-18(0,18)",
+     "ν2=1 17(3,15)-17(2,16)"
+    ],
+    "region": "extended (central source, NE source, NW Arc, S Arc, Arc 2; central/red/blue velocity components)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "55 - 407",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram",
+      "components": "central source (3 velocity components), NE source, NW Arc; Table 5",
+      "evidence": {
+       "page": 59,
+       "location": "Sect. B.1",
+       "quote": "The rotational temperatures of the different components are within a broad range from 55 K in the NWArc to 407 K for the central velocity component in the central source."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.1e15 - 1.1e16",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "components": "5 spatial/velocity components, Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SO2 v = 0    | 1.63    | 160 ± 11   | (1.1 ± 0.1) × 1015 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SO2 v = 0    | 1.63    | 407 ± 58   | (1.1 ± 0.1) × 1016 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "6 - 10",
+      "error": "±3",
+      "limit": "range",
+      "unit": "N(SO2)/N(34SO2)",
+      "method": "rotational diagram, same excitation assumed",
+      "evidence": {
+       "page": 59,
+       "location": "Sect. B.1",
+       "quote": "the N(SO2)/N(34SO2) ratio is 6±3 for the negative velocity component and 10±3 for the central velocity component"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.1.1",
+     "quote": "In the SMA survey, SO2 is the molecule with the highest number of observed transitions (50), which constitute nearly a quarter of all observed features."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "34SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "19(1,19)-18(0,18)",
+     "57(6,52)-56(7,49)"
+    ],
+    "region": "central source (negative and central velocity components)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "59 - 407",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "assumed equal to SO2",
+      "components": "negative and central velocity components, Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO2 v = 0 | 1.63    | 59a        | (6.3 ± 1.4) × 1014 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO2 v = 0 | 1.63    | 407a       | (1.1 ± 0.2) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.3e14 - 1.1e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "population diagram with assumed Tex",
+      "components": "negative and central velocity components, Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO2 v = 0 | 1.63    | 59a        | (6.3 ± 1.4) × 1014 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO2 v = 0 | 1.63    | 407a       | (1.1 ± 0.2) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 59,
+     "location": "Sect. B.1",
+     "quote": "Only the line of 34 SO2 at 344.6GHz was analyzed."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "6(7)-5(6)",
+     "7(7)-6(6)",
+     "8(7)-7(6)",
+     "7(8)-6(7)",
+     "8(8)-7(7)",
+     "9(8)-8(7)",
+     "3(3)-3(2)",
+     "10(11)-10(10)",
+     "1(1)-1(0)?",
+     "1(2)-0(1)?",
+     "v=1 6(7)-5(6)",
+     "v=1 7(7)-6(6)",
+     "v=1 8(7)-7(6)",
+     "v=1 7(8)-6(7)",
+     "v=1 8(8)-7(7)",
+     "v=1 9(8)-8(7)"
+    ],
+    "region": "v=0 extended by 2-3\" (SW, W, NW Arcs); v=1 compact central",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "67",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, v=0",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.2",
+       "quote": "(Tvib = 590 K vs. Trot = 67 K)"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "590",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature, v=0 and 1 diagram",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.2",
+       "quote": "(Tvib = 590 K vs. Trot = 67 K)"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.4e16",
+      "error": "0.3e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram, v=0, central 10:30 km/s",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SO v = 0     | 1.54    | 67 ± 13    | (1.4 ± 0.3) × 1016 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.2e16",
+      "error": "0.8e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "vibrational diagram, v<=1, central 10:30 km/s",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SO v ≤ 1     | 1.54    | 590 ± 36   | (6.2 ± 0.8) × 1016 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "14",
+      "error": "±3",
+      "limit": "none",
+      "unit": "SO/34SO",
+      "method": "population diagram",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.2",
+       "quote": "The derived SO/34SO ratio of 14±3 is higher than that found for SO2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.1.2",
+     "quote": "Among 17 identified lines of sulfur monoxide, five lines in the ground vibrational level (v = 0) are very prominent and observed at a very high S/N (≲ 150)."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "34SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "6(7)-5(6)",
+     "7(7)-6(6)",
+     "8(7)-7(6)",
+     "10(11)-10(10)",
+     "7(8)-6(7)",
+     "8(8)-7(7)",
+     "9(8)-8(7)",
+     "3(3)-3(2)",
+     "1(2)-1(0)?"
+    ],
+    "region": "central compact source (<=0.6\")",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "69",
+      "error": "32",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram combined with APEX and ARO",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO v = 0  | 1.54    | 69 ± 32    | (9.6 ± 4.3) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "9.6e15",
+      "error": "4.3e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram combined with single-dish data",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO v = 0  | 1.54    | 69 ± 32    | (9.6 ± 4.3) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "4.5e15",
+      "error": "0.3e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "assumed Tvib of SO (590 K)",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO v = 0  | 1.54    | 590a       | (4.5 ± 0.3) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.1.2",
+     "quote": "Six lines in v = 1 and nine lines of 34SO in v = 0 were also observed."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-15",
+     "17-16",
+     "19-18",
+     "v=1 16-15",
+     "v=1 17-16",
+     "v=1 19-18",
+     "v=2 16-15",
+     "v=2 17-16"
+    ],
+    "region": "central source plus SW Clump (cometary tail to SW)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "160",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram combined with other data (approximate)",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.3",
+       "quote": "it appears that Trot is about 160 K"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "580",
+      "error": "40",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature diagram",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.3",
+       "quote": "The vibrational temperature derived for SiS of Tvib = 580 ± 40 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "9.0e16",
+      "error": "1.8e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "vibrational diagram, v<=2",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SiS v ≤ 2    | 1.74    | 576 ± 39   | (9.0 ± 1.8) × 1016 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "18",
+      "error": "±5",
+      "limit": "none",
+      "unit": "N(SiS)/N(Si34S)",
+      "method": "population diagram",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.3",
+       "quote": "The ratio of column densities N(SiS)/N(Si34 S) of 18±5"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "10",
+      "error": "± 1",
+      "limit": "none",
+      "unit": "28Si/29Si (SiS/29SiS)",
+      "method": "column densities, same Tvib assumed",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 3.2",
+       "quote": "we estimate a 28Si/29Si ratio of 10± 1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.1.3",
+     "quote": "All nine transitions in the main isotopic species (28 Si32S) were observed"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Si34S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-15",
+     "17-16",
+     "18-17",
+     "19-18",
+     "20-19",
+     "v=1 20-19"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "436",
+      "error": "10",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| Si34 S v = 0 | 1.74    | 436 ± 10   | (5.1 ± 0.3) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5.1e15",
+      "error": "0.3e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| Si34 S v = 0 | 1.74    | 436 ± 10   | (5.1 ± 0.3) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.1.3",
+     "quote": "Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-15",
+     "17-16",
+     "19-18",
+     "v=1 16-15?",
+     "v=1 19-18"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "576",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed Tvib of SiS",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 29 SiS v = 0 | 1.74    | 576a       | (9.1 ± 0.6) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "9.1e15",
+      "error": "0.6e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram with assumed Tvib",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 29 SiS v = 0 | 1.74    | 576a       | (9.1 ± 0.6) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.1.3",
+     "quote": "Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-15",
+     "17-16",
+     "19-18",
+     "20-19"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.1.3",
+     "quote": "Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3(3,0)-3(2,1)"
+    ],
+    "region": "central source and SW Clump",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "192",
+      "error": "17",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram combined with ARO and APEX",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| H2S v = 0    | 0.98    | 192 ± 17   | (1.9 ± 0.2) × 1017 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.9e17",
+      "error": "0.2e17",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| H2S v = 0    | 0.98    | 192 ± 17   | (1.9 ± 0.2) × 1017 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. 3.1.4",
+     "quote": "The spectra of H2S and CS are very sparse, with only one intense line of H2S and two of CS observed in the survey, all in v = 0."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "6-5",
+     "7-6"
+    ],
+    "region": "central source and SW Clump/SW Arc",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "16 - 39",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram incl. Fu et al. 5-4 line",
+      "components": "central, SW Arc, full source; Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| CS v = 0     | 1.96    | 16 ± 4     | (1.1 ± 0.8) × 1015 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| CS v = 0     | 1.96    | 39 ± 1     | (1.4 ± 0.1) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.1e15 - 1.6e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "components": "central, SW Arc, full source; Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| CS v = 0     | 1.96    | 16 ± 4     | (1.1 ± 0.8) × 1015 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| CS v = 0     | 1.96    | 28 ± 4     | (1.6 ± 0.4) × 1015 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "13.5",
+      "error": "",
+      "limit": "none",
+      "unit": "CS/C34S",
+      "method": "column densities",
+      "evidence": {
+       "page": 61,
+       "location": "Sect. B.4",
+       "quote": "The derived CS/C34S ratio of 13.5 is in good agreement"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. 3.1.4",
+     "quote": "The spectra of H2S and CS are very sparse, with only one intense line of H2S and two of CS observed in the survey, all in v = 0."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C34S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "7-6"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "39",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (CS central)",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| C34 S v = 0  | 1.96    | 39a        | ≈ 1.2 × 1014       |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.2e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "approximate; single line, assumed Tex",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| C34 S v = 0  | 1.96    | 39a        | ≈ 1.2 × 1014       |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 3.1.4",
+     "quote": "In addition to the main isotopic species, one line of C34 S was also observed in the central region."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=13/2-11/2 e",
+     "2Π1/2 J=13/2-11/2 f",
+     "2Π3/2 J=13/2-11/2",
+     "2Π1/2 J=15/2-13/2 e",
+     "2Π1/2 J=15/2-13/2 f",
+     "2Π3/2 J=15/2-13/2",
+     "v>0 (not detected)"
+    ],
+    "region": "compact central source (0.4\")",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "244",
+      "error": "30",
+      "limit": "none",
+      "unit": "K",
+      "method": "population diagram combined with SMA Fu+, ARO, Herschel",
+      "evidence": {
+       "page": 61,
+       "location": "Sect. B.6",
+       "quote": "is Trot = 244 ± 30 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.5e16",
+      "error": "1.2e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| PO           | 1.88    | 244 ± 29   | (6.5 ± 1.2) × 1016 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 3.1.5",
+     "quote": "Two rotational transitions of the phosphorous monoxide radical in the X 2Π electronic ground state (J =6.5-5.5 and 7.5-6.5) were observed with a S/N of 30-40."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=7-6"
+    ],
+    "region": "compact central source (0.5\")",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "130",
+      "error": "10",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram combined with Fu+, ARO, Herschel",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| PN v = 0     | 2.75    | 130 ± 10   | (3.7 ± 0.3) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3.7e15",
+      "error": "0.3e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| PN v = 0     | 2.75    | 130 ± 10   | (3.7 ± 0.3) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 3.1.5",
+     "quote": "Only two lines of PN (J = 6-5 and 7-6, both with good S/N) were observed in the survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "22-21",
+     "23-22",
+     "24-23",
+     "26-25",
+     "27-26",
+     "v=1",
+     "v=2",
+     "v=3"
+    ],
+    "region": "compact central source, slight SW emission",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "210",
+      "error": "25",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, v=0, combined data",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| NaCl v = 0   | 9.00    | 210 ± 25   | (1.3 ± 0.1) × 1015 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "960",
+      "error": "120",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature",
+      "evidence": {
+       "page": 19,
+       "location": "Sect. 3.1.6",
+       "quote": "The high observed vibrational temperature (Tvib) of 960±120 K is consistent with the compact emission."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.3e15",
+      "error": "0.1e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram, v=0",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| NaCl v = 0   | 9.00    | 210 ± 25   | (1.3 ± 0.1) × 1015 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "±1",
+      "limit": "none",
+      "unit": "35Cl/37Cl (NaCl/Na37Cl)",
+      "method": "population diagrams",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 3.2",
+       "quote": "From Na35Cl and Na37Cl, we obtained 35Cl/37Cl= 4 ±1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 3.1.6",
+     "quote": "Lines of NaCl are fairly intense with a S/N of about 9."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "22-21",
+     "23-22",
+     "24-23",
+     "25-24",
+     "26-25",
+     "27-26",
+     "v=1 23-22",
+     "v=1 24-23",
+     "v=1 25-24",
+     "v=1 26-25",
+     "v=1 27-26",
+     "v=1 28-27?"
+    ],
+    "region": "compact central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "562",
+      "error": "139",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature, v=0 and 1",
+      "evidence": {
+       "page": 63,
+       "location": "Sect. B.8",
+       "quote": "Tvib = 562±139 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.2e15",
+      "error": "0.1e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "Na37 Cl v ≤ 1 9.00 562 ± 139 (1.2 ± 0.1) × 1015"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 3.1.6",
+     "quote": "Similarly, lines of the less abundant isotopic species Na37Cl were observed in the ground and first excited vibrational level."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=8-7",
+     "N=9-8"
+    ],
+    "region": "compact unresolved central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "1060",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "approximate; rotational diagram combined with ARO and Herschel",
+      "evidence": {
+       "page": 62,
+       "location": "Sect. B.7",
+       "quote": "we obtain Trot ≈ 1060 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.9e16",
+      "error": "0.1e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| AlO v = 0    | 4.60    | 1055 ± 191 | (1.9 ± 0.1) × 1016 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Sect. 3.1.7",
+     "quote": "Three aluminum-bearing molecules (AlO, AlOH, and AlCl) were observed in the survey, all in a compact unresolved region."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "9-8",
+     "11-10"
+    ],
+    "region": "compact unresolved central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "rotational diagram combined with single-dish data",
+      "evidence": {
+       "page": 62,
+       "location": "Sect. B.7",
+       "quote": "we found Trot(AlOH) > 50 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "approximate (~); rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| AlOH v = 0   | 1.04    | > 50       | ∼ 1016             |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Sect. 3.1.7",
+     "quote": "Three aluminum-bearing molecules (AlO, AlOH, and AlCl) were observed in the survey, all in a compact unresolved region."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "20-19",
+     "21-20",
+     "22-21",
+     "23-22",
+     "24-23"
+    ],
+    "region": "compact unresolved central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "290",
+      "error": "150",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (low significance; Trot >~120 K)",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| AlCl v = 0   | 1.00    | 290 ± 150  | (1.0 ± 0.3)×1016   |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.0e16",
+      "error": "0.3e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| AlCl v = 0   | 1.00    | 290 ± 150  | (1.0 ± 0.3)×1016   |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3",
+     "quote": "including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3∆1 J=9-8",
+     "3∆2 J=9-8",
+     "3∆3 J=9-8",
+     "3∆1 J=10-9",
+     "3∆2 J=10-9",
+     "3∆1 J=11-10",
+     "3∆2 J=11-10"
+    ],
+    "region": "point-like central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3",
+     "quote": "including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "TiO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "20(1,19)-19(2,18)",
+     "21(1,21)-20(0,20)",
+     "20(2,18)-19(3,17)",
+     "23(1,23)-22(0,22)",
+     "22(1,21)-21(2,20)",
+     "26(0,26)-25(1,25)",
+     "25(2,24)-24(1,23)",
+     "24(1,23)-23(2,22)",
+     "16(7,9)-16(6,10)",
+     "25(7,19)-25(6,20)"
+    ],
+    "region": "point-like central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3",
+     "quote": "including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "50TiO2",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "25(1,25)-24(0,24)",
+     "24(1,23)-23(2,22)"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Table 3",
+     "quote": "| 50 TiO2   |              1 | 147"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "10(2,9)-9(3,6)",
+     "5(1,5)-4(2,2)",
+     "ν2=1 6(6,1)-7(5,2)",
+     "ν2=1 6(6,0)-7(5,3)",
+     "ν2=1 5(2,3)-6(1,6)",
+     "ν2=2 3(2,1)-4(1,4)"
+    ],
+    "region": "unresolved, <=0.2\" near star",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. 3.1.8",
+     "quote": "Six transitions of water were observed in this survey: two in the ground state"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=7-6 v=0",
+     "J=7-6 v=1",
+     "J=7-6 v=2",
+     "J=7-6 v=3",
+     "J=8-7 v=0",
+     "J=8-7 v=1",
+     "J=8-7 v=2",
+     "J=8-7 v=3",
+     "J=8-7 v=4",
+     "J=8-7 v=5"
+    ],
+    "region": "v=0 extended with intense central component; vibrationally excited lines compact",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Sect. 3.1.9",
+     "quote": "For the main isotopic species, the J = 7-6 transition was observed in the ground and excited vibrational levels at least up to v = 3, and the J = 8-7 transition was observed in vibrational levels as high as v = 5."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=7-6 v=0",
+     "J=7-6 v=1",
+     "J=7-6 v=2",
+     "J=8-7 v=0",
+     "J=8-7 v=1",
+     "J=8-7 v=2",
+     "J=8-7 v=3"
+    ],
+    "region": "central compact",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Sect. 3.1.9",
+     "quote": "For the silicon-29 and silicon-30 species5 , the J = 7 - 6 transition in v = 0, 1, 2, and J = 8 - 7 transition in v = 0,. . .,3 were observed."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=7-6 v=0",
+     "J=7-6 v=1",
+     "J=7-6 v=2",
+     "J=8-7 v=0",
+     "J=8-7 v=1",
+     "J=8-7 v=2",
+     "J=8-7 v=3"
+    ],
+    "region": "central compact",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Sect. 3.1.9",
+     "quote": "For the silicon-29 and silicon-30 species5 , the J = 7 - 6 transition in v = 0, 1, 2, and J = 8 - 7 transition in v = 0,. . .,3 were observed."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Si18O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=7-6 v=1",
+     "J=8-7 v=0 (tentative)"
+    ],
+    "region": "central compact",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 22,
+     "location": "Sect. 3.1.9",
+     "quote": "Another surprising result is our detection of the J = 7 - 6 transition in the v = 1 level of Si18O, because emission in Si18O is rare in astronomical sources (e.g., Cho et al. 2005), and this is the first observation of this rare molecule in VYCMa."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=15/2-13/2, f"
+    ],
+    "region": "central source and SW Clump",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.10",
+     "quote": "The only useful line of NS (2Π1/2 J = 15/2 - 13/2, f at 346.2 GHz) is partially blended with an emission feature of AlOH (see Fig. 6)."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=3-2 J=5/2-3/2",
+     "N=3-2 J=7/2-5/2"
+    ],
+    "region": "hollow ring-like outer nebula",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.10",
+     "quote": "Two rotational lines of the CN (X 2Σ) radical were observed, i.e. the J = 5/2 - 3/2 and 7/2 - 5/2 spin-rotation components in N = 3-2 near 340.0 and 340.2GHz."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "extended (up to 5\"; arcs, NE emission)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "15",
+      "error": "",
+      "limit": "lower",
+      "unit": "12C/13C (CO/13CO line intensity ratio)",
+      "method": "line intensity ratio, optically thick",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 3.2",
+       "quote": "(≳5 from HCN and ≳15 from CO; Fig. 8)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.11",
+     "quote": "The emission of the J =3-2 transition of both CO and 13CO is extended (Fig. 9), with CO having the highest extent among all features in the survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "extended",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.11",
+     "quote": "The emission of the J =3-2 transition of both CO and 13CO is extended (Fig. 9), with CO having the highest extent among all features in the survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3",
+     "ν2=1 J=4-3 (tentative, blended)"
+    ],
+    "region": "extended, morphology similar to SO",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "",
+      "limit": "lower",
+      "unit": "12C/13C (HCN/H13CN line intensity ratio)",
+      "method": "line intensity ratio, optically thick",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 3.2",
+       "quote": "(≳5 from HCN and ≳15 from CO; Fig. 8)"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "200",
+      "error": "",
+      "limit": "lower",
+      "unit": "14N/15N (HCN/HC15N)",
+      "method": "line intensity ratio, HC15N non-detection",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 3.2",
+       "quote": "implying that the isotopic ratio is greater than about 200"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.12",
+     "quote": "The rotational transition of HCN in the ground vibrational state (J = 4-3 at 354.5GHz) is one of the strongest features in the survey (Fig. 2)."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3",
+     "ν2=1 J=4-3 l=1e",
+     "ν2=1 J=4-3 l=1f"
+    ],
+    "region": "central; ν2=1 compact near continuum peak",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.12",
+     "quote": "The J = 4-3 transition of H13CN in the ground vibrational state (at 345.34GHz), and two features in the ν2 = 1 level (l-type doublets e and f at 345.24 and 346.96GHz) are present in the spectrum of VYCMa."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HN13C",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "central",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.12",
+     "quote": "We did not cover HNC in the ground vibrational level, but there is possible evidence for the J = 4-3 line of the rarer species HN13C."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HC15N",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Sect. 3.2",
+     "quote": "The J =4-3 line of HC15N at 344.2GHz is at least ∼200 times less intense than that"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H13CO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.4",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy km s-1",
+      "method": "rms",
+      "evidence": {
+       "page": 25,
+       "location": "Sect. 3.1.13",
+       "quote": "but was not detected at an rms of 0.4Jykms-1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "However, the J = 4 - 3 transition of H13CO+ was covered (at 347.0GHz), but was not detected at an rms of 0.4Jykms-1 ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H3O+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SH+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCS+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HOCO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NNH+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HOSO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1500-3000",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": 2250,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "17",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0004,
+    "origin": "adopted",
+    "cited": "Monnier et al. 1999",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M4-M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Le Sidaner & Le Bertre (1996)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3000,
+    "origin": "adopted",
+    "cited": "Le Sidaner & Le Bertre (1996)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M1",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3650",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3650,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012; Choi et al. 2008",
+    "note": "±0.1 kpc, parallax"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Tenenbaum et al. 2010",
+    "note": "VLSR of central compact component"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2013ApJS..209...38K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new SMA interferometric line-survey observations of molecules in the circumstellar nebula of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Two hundred twenty three spectral features from 19 molecules (not counting isotopic species of some of them) were observed, including the rotational spectra of TiO, TiO2, and AlCl for the first time in this source.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"This is an SMA interferometric line survey of the red supergiant VY CMa from 279 to 355 GHz, at about 0.9\\\" resolution. It covers 223 features from 19 molecules plus their isotopologues, and Appendix B gives population-diagram temperatures and column densities. There is one record per species and isotopologue, plus records for the molecular ions that were searched for and not detected (H13CO+, HC15N and the others).\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"SMA 345 GHz band (extended configuration)\",\"spectral_coverage\":\"279-355 GHz\",\"sensitivity\":\"typical rms 0.1 Jy per 0.8 MHz (up to 2.4 Jy at 320-327 GHz)\",\"beam\":\"0.9\\\"\",\"evidence\":{\"page\":6,\"location\":\"Sect. 2\",\"quote\":\"The typical rms noise level is of 0.1Jy per 0.8MHz, except for the region between about 320 and 327GHz, where it is as high as 2.4Jy owing to a telluric water band.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"15(1,15)-14(0,14)\",\"16(0,16)-15(1,15)\",\"18(0,18)-17(1,17)\",\"17(1,17)-16(0,16)\",\"19(1,19)-18(0,18)\",\"16(4,12)-16(3,13)\",\"20(1,19)-19(2,18)\",\"26(4,22)-26(3,23)\",\"3(3,1)-2(2,0)\",\"ν2=1 16(0,16)-15(1,15)\",\"ν2=1 19(1,19)-18(0,18)\",\"ν2=1 17(3,15)-17(2,16)\"],\"region\":\"extended (central source, NE source, NW Arc, S Arc, Arc 2; central/red/blue velocity components)\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"55 - 407\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"rotational diagram\",\"components\":\"central source (3 velocity components), NE source, NW Arc; Table 5\",\"evidence\":{\"page\":59,\"location\":\"Sect. B.1\",\"quote\":\"The rotational temperatures of the different components are within a broad range from 55 K in the NWArc to 407 K for the central velocity component in the central source.\"}},{\"kind\":\"column_density\",\"value\":\"1.1e15 - 1.1e16\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"rotational diagram\",\"components\":\"5 spatial/velocity components, Table 5\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| SO2 v = 0    | 1.63    | 160 ± 11   | (1.1 ± 0.1) × 1015 |\"},\"evidence_max\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| SO2 v = 0    | 1.63    | 407 ± 58   | (1.1 ± 0.1) × 1016 |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"6 - 10\",\"error\":\"±3\",\"limit\":\"range\",\"unit\":\"N(SO2)/N(34SO2)\",\"method\":\"rotational diagram, same excitation assumed\",\"evidence\":{\"page\":59,\"location\":\"Sect. B.1\",\"quote\":\"the N(SO2)/N(34SO2) ratio is 6±3 for the negative velocity component and 10±3 for the central velocity component\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. 3.1.1\",\"quote\":\"In the SMA survey, SO2 is the molecule with the highest number of observed transitions (50), which constitute nearly a quarter of all observed features.\"}},{\"target\":\"VY CMa\",\"species\":\"34SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"19(1,19)-18(0,18)\",\"57(6,52)-56(7,49)\"],\"region\":\"central source (negative and central velocity components)\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"59 - 407\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"assumed equal to SO2\",\"components\":\"negative and central velocity components, Table 5\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| 34 SO2 v = 0 | 1.63    | 59a        | (6.3 ± 1.4) × 1014 |\"},\"evidence_max\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| 34 SO2 v = 0 | 1.63    | 407a       | (1.1 ± 0.2) × 1015 |\"}},{\"kind\":\"column_density\",\"value\":\"6.3e14 - 1.1e15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"population diagram with assumed Tex\",\"components\":\"negative and central velocity components, Table 5\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| 34 SO2 v = 0 | 1.63    | 59a        | (6.3 ± 1.4) × 1014 |\"},\"evidence_max\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| 34 SO2 v = 0 | 1.63    | 407a       | (1.1 ± 0.2) × 1015 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":59,\"location\":\"Sect. B.1\",\"quote\":\"Only the line of 34 SO2 at 344.6GHz was analyzed.\"}},{\"target\":\"VY CMa\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"6(7)-5(6)\",\"7(7)-6(6)\",\"8(7)-7(6)\",\"7(8)-6(7)\",\"8(8)-7(7)\",\"9(8)-8(7)\",\"3(3)-3(2)\",\"10(11)-10(10)\",\"1(1)-1(0)?\",\"1(2)-0(1)?\",\"v=1 6(7)-5(6)\",\"v=1 7(7)-6(6)\",\"v=1 8(7)-7(6)\",\"v=1 7(8)-6(7)\",\"v=1 8(8)-7(7)\",\"v=1 9(8)-8(7)\"],\"region\":\"v=0 extended by 2-3\\\" (SW, W, NW Arcs); v=1 compact central\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"67\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram, v=0\",\"evidence\":{\"page\":60,\"location\":\"Sect. B.2\",\"quote\":\"(Tvib = 590 K vs. Trot = 67 K)\"}},{\"kind\":\"excitation_temperature\",\"value\":\"590\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibrational temperature, v=0 and 1 diagram\",\"evidence\":{\"page\":60,\"location\":\"Sect. B.2\",\"quote\":\"(Tvib = 590 K vs. Trot = 67 K)\"}},{\"kind\":\"column_density\",\"value\":\"1.4e16\",\"error\":\"0.3e16\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"rotational diagram, v=0, central 10:30 km/s\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| SO v = 0     | 1.54    | 67 ± 13    | (1.4 ± 0.3) × 1016 |\"}},{\"kind\":\"column_density\",\"value\":\"6.2e16\",\"error\":\"0.8e16\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"vibrational diagram, v<=1, central 10:30 km/s\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| SO v ≤ 1     | 1.54    | 590 ± 36   | (6.2 ± 0.8) × 1016 |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"14\",\"error\":\"±3\",\"limit\":\"none\",\"unit\":\"SO/34SO\",\"method\":\"population diagram\",\"evidence\":{\"page\":60,\"location\":\"Sect. B.2\",\"quote\":\"The derived SO/34SO ratio of 14±3 is higher than that found for SO2\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. 3.1.2\",\"quote\":\"Among 17 identified lines of sulfur monoxide, five lines in the ground vibrational level (v = 0) are very prominent and observed at a very high S/N (≲ 150).\"}},{\"target\":\"VY CMa\",\"species\":\"34SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"6(7)-5(6)\",\"7(7)-6(6)\",\"8(7)-7(6)\",\"10(11)-10(10)\",\"7(8)-6(7)\",\"8(8)-7(7)\",\"9(8)-8(7)\",\"3(3)-3(2)\",\"1(2)-1(0)?\"],\"region\":\"central compact source (<=0.6\\\")\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"69\",\"error\":\"32\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram combined with APEX and ARO\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| 34 SO v = 0  | 1.54    | 69 ± 32    | (9.6 ± 4.3) × 1015 |\"}},{\"kind\":\"column_density\",\"value\":\"9.6e15\",\"error\":\"4.3e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"rotational diagram combined with single-dish data\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| 34 SO v = 0  | 1.54    | 69 ± 32    | (9.6 ± 4.3) × 1015 |\"}},{\"kind\":\"column_density\",\"value\":\"4.5e15\",\"error\":\"0.3e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"assumed Tvib of SO (590 K)\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| 34 SO v = 0  | 1.54    | 590a       | (4.5 ± 0.3) × 1015 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. 3.1.2\",\"quote\":\"Six lines in v = 1 and nine lines of 34SO in v = 0 were also observed.\"}},{\"target\":\"VY CMa\",\"species\":\"SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"16-15\",\"17-16\",\"19-18\",\"v=1 16-15\",\"v=1 17-16\",\"v=1 19-18\",\"v=2 16-15\",\"v=2 17-16\"],\"region\":\"central source plus SW Clump (cometary tail to SW)\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"160\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram combined with other data (approximate)\",\"evidence\":{\"page\":60,\"location\":\"Sect. B.3\",\"quote\":\"it appears that Trot is about 160 K\"}},{\"kind\":\"excitation_temperature\",\"value\":\"580\",\"error\":\"40\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibrational temperature diagram\",\"evidence\":{\"page\":60,\"location\":\"Sect. B.3\",\"quote\":\"The vibrational temperature derived for SiS of Tvib = 580 ± 40 K\"}},{\"kind\":\"column_density\",\"value\":\"9.0e16\",\"error\":\"1.8e16\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"vibrational diagram, v<=2\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| SiS v ≤ 2    | 1.74    | 576 ± 39   | (9.0 ± 1.8) × 1016 |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"18\",\"error\":\"±5\",\"limit\":\"none\",\"unit\":\"N(SiS)/N(Si34S)\",\"method\":\"population diagram\",\"evidence\":{\"page\":60,\"location\":\"Sect. B.3\",\"quote\":\"The ratio of column densities N(SiS)/N(Si34 S) of 18±5\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"10\",\"error\":\"± 1\",\"limit\":\"none\",\"unit\":\"28Si/29Si (SiS/29SiS)\",\"method\":\"column densities, same Tvib assumed\",\"evidence\":{\"page\":26,\"location\":\"Sect. 3.2\",\"quote\":\"we estimate a 28Si/29Si ratio of 10± 1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.1.3\",\"quote\":\"All nine transitions in the main isotopic species (28 Si32S) were observed\"}},{\"target\":\"VY CMa\",\"species\":\"Si34S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"16-15\",\"17-16\",\"18-17\",\"19-18\",\"20-19\",\"v=1 20-19\"],\"region\":\"central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"436\",\"error\":\"10\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibrational temperature diagram\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| Si34 S v = 0 | 1.74    | 436 ± 10   | (5.1 ± 0.3) × 1015 |\"}},{\"kind\":\"column_density\",\"value\":\"5.1e15\",\"error\":\"0.3e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"population diagram\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| Si34 S v = 0 | 1.74    | 436 ± 10   | (5.1 ± 0.3) × 1015 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.1.3\",\"quote\":\"Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS.\"}},{\"target\":\"VY CMa\",\"species\":\"29SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"16-15\",\"17-16\",\"19-18\",\"v=1 16-15?\",\"v=1 19-18\"],\"region\":\"central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"576\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed Tvib of SiS\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| 29 SiS v = 0 | 1.74    | 576a       | (9.1 ± 0.6) × 1015 |\"}},{\"kind\":\"column_density\",\"value\":\"9.1e15\",\"error\":\"0.6e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"population diagram with assumed Tvib\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| 29 SiS v = 0 | 1.74    | 576a       | (9.1 ± 0.6) × 1015 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.1.3\",\"quote\":\"Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS.\"}},{\"target\":\"VY CMa\",\"species\":\"30SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"16-15\",\"17-16\",\"19-18\",\"20-19\"],\"region\":\"central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.1.3\",\"quote\":\"Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS.\"}},{\"target\":\"VY CMa\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"3(3,0)-3(2,1)\"],\"region\":\"central source and SW Clump\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"192\",\"error\":\"17\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram combined with ARO and APEX\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| H2S v = 0    | 0.98    | 192 ± 17   | (1.9 ± 0.2) × 1017 |\"}},{\"kind\":\"column_density\",\"value\":\"1.9e17\",\"error\":\"0.2e17\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"rotational diagram\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| H2S v = 0    | 0.98    | 192 ± 17   | (1.9 ± 0.2) × 1017 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Sect. 3.1.4\",\"quote\":\"The spectra of H2S and CS are very sparse, with only one intense line of H2S and two of CS observed in the survey, all in v = 0.\"}},{\"target\":\"VY CMa\",\"species\":\"CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"6-5\",\"7-6\"],\"region\":\"central source and SW Clump/SW Arc\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"16 - 39\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"rotational diagram incl. Fu et al. 5-4 line\",\"components\":\"central, SW Arc, full source; Table 5\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| CS v = 0     | 1.96    | 16 ± 4     | (1.1 ± 0.8) × 1015 |\"},\"evidence_max\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| CS v = 0     | 1.96    | 39 ± 1     | (1.4 ± 0.1) × 1015 |\"}},{\"kind\":\"column_density\",\"value\":\"1.1e15 - 1.6e15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"rotational diagram\",\"components\":\"central, SW Arc, full source; Table 5\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| CS v = 0     | 1.96    | 16 ± 4     | (1.1 ± 0.8) × 1015 |\"},\"evidence_max\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| CS v = 0     | 1.96    | 28 ± 4     | (1.6 ± 0.4) × 1015 |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"13.5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"CS/C34S\",\"method\":\"column densities\",\"evidence\":{\"page\":61,\"location\":\"Sect. B.4\",\"quote\":\"The derived CS/C34S ratio of 13.5 is in good agreement\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Sect. 3.1.4\",\"quote\":\"The spectra of H2S and CS are very sparse, with only one intense line of H2S and two of CS observed in the survey, all in v = 0.\"}},{\"target\":\"VY CMa\",\"species\":\"C34S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"7-6\"],\"region\":\"central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"39\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed (CS central)\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| C34 S v = 0  | 1.96    | 39a        | ≈ 1.2 × 1014       |\"}},{\"kind\":\"column_density\",\"value\":\"1.2e14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"approximate; single line, assumed Tex\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| C34 S v = 0  | 1.96    | 39a        | ≈ 1.2 × 1014       |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Sect. 3.1.4\",\"quote\":\"In addition to the main isotopic species, one line of C34 S was also observed in the central region.\"}},{\"target\":\"VY CMa\",\"species\":\"PO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π1/2 J=13/2-11/2 e\",\"2Π1/2 J=13/2-11/2 f\",\"2Π3/2 J=13/2-11/2\",\"2Π1/2 J=15/2-13/2 e\",\"2Π1/2 J=15/2-13/2 f\",\"2Π3/2 J=15/2-13/2\",\"v>0 (not detected)\"],\"region\":\"compact central source (0.4\\\")\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"244\",\"error\":\"30\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"population diagram combined with SMA Fu+, ARO, Herschel\",\"evidence\":{\"page\":61,\"location\":\"Sect. B.6\",\"quote\":\"is Trot = 244 ± 30 K\"}},{\"kind\":\"column_density\",\"value\":\"6.5e16\",\"error\":\"1.2e16\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"population diagram\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| PO           | 1.88    | 244 ± 29   | (6.5 ± 1.2) × 1016 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Sect. 3.1.5\",\"quote\":\"Two rotational transitions of the phosphorous monoxide radical in the X 2Π electronic ground state (J =6.5-5.5 and 7.5-6.5) were observed with a S/N of 30-40.\"}},{\"target\":\"VY CMa\",\"species\":\"PN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=7-6\"],\"region\":\"compact central source (0.5\\\")\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"130\",\"error\":\"10\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram combined with Fu+, ARO, Herschel\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| PN v = 0     | 2.75    | 130 ± 10   | (3.7 ± 0.3) × 1015 |\"}},{\"kind\":\"column_density\",\"value\":\"3.7e15\",\"error\":\"0.3e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"rotational diagram\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| PN v = 0     | 2.75    | 130 ± 10   | (3.7 ± 0.3) × 1015 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Sect. 3.1.5\",\"quote\":\"Only two lines of PN (J = 6-5 and 7-6, both with good S/N) were observed in the survey\"}},{\"target\":\"VY CMa\",\"species\":\"NaCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"22-21\",\"23-22\",\"24-23\",\"26-25\",\"27-26\",\"v=1\",\"v=2\",\"v=3\"],\"region\":\"compact central source, slight SW emission\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"210\",\"error\":\"25\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram, v=0, combined data\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| NaCl v = 0   | 9.00    | 210 ± 25   | (1.3 ± 0.1) × 1015 |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"960\",\"error\":\"120\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibrational temperature\",\"evidence\":{\"page\":19,\"location\":\"Sect. 3.1.6\",\"quote\":\"The high observed vibrational temperature (Tvib) of 960±120 K is consistent with the compact emission.\"}},{\"kind\":\"column_density\",\"value\":\"1.3e15\",\"error\":\"0.1e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"rotational diagram, v=0\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| NaCl v = 0   | 9.00    | 210 ± 25   | (1.3 ± 0.1) × 1015 |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"4\",\"error\":\"±1\",\"limit\":\"none\",\"unit\":\"35Cl/37Cl (NaCl/Na37Cl)\",\"method\":\"population diagrams\",\"evidence\":{\"page\":26,\"location\":\"Sect. 3.2\",\"quote\":\"From Na35Cl and Na37Cl, we obtained 35Cl/37Cl= 4 ±1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Sect. 3.1.6\",\"quote\":\"Lines of NaCl are fairly intense with a S/N of about 9.\"}},{\"target\":\"VY CMa\",\"species\":\"Na37Cl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"22-21\",\"23-22\",\"24-23\",\"25-24\",\"26-25\",\"27-26\",\"v=1 23-22\",\"v=1 24-23\",\"v=1 25-24\",\"v=1 26-25\",\"v=1 27-26\",\"v=1 28-27?\"],\"region\":\"compact central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"562\",\"error\":\"139\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibrational temperature, v=0 and 1\",\"evidence\":{\"page\":63,\"location\":\"Sect. B.8\",\"quote\":\"Tvib = 562±139 K\"}},{\"kind\":\"column_density\",\"value\":\"1.2e15\",\"error\":\"0.1e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"population diagram\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"Na37 Cl v ≤ 1 9.00 562 ± 139 (1.2 ± 0.1) × 1015\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Sect. 3.1.6\",\"quote\":\"Similarly, lines of the less abundant isotopic species Na37Cl were observed in the ground and first excited vibrational level.\"}},{\"target\":\"VY CMa\",\"species\":\"AlO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=8-7\",\"N=9-8\"],\"region\":\"compact unresolved central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"1060\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"approximate; rotational diagram combined with ARO and Herschel\",\"evidence\":{\"page\":62,\"location\":\"Sect. B.7\",\"quote\":\"we obtain Trot ≈ 1060 K\"}},{\"kind\":\"column_density\",\"value\":\"1.9e16\",\"error\":\"0.1e16\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"rotational diagram\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| AlO v = 0    | 4.60    | 1055 ± 191 | (1.9 ± 0.1) × 1016 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":20,\"location\":\"Sect. 3.1.7\",\"quote\":\"Three aluminum-bearing molecules (AlO, AlOH, and AlCl) were observed in the survey, all in a compact unresolved region.\"}},{\"target\":\"VY CMa\",\"species\":\"AlOH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"9-8\",\"11-10\"],\"region\":\"compact unresolved central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"rotational diagram combined with single-dish data\",\"evidence\":{\"page\":62,\"location\":\"Sect. B.7\",\"quote\":\"we found Trot(AlOH) > 50 K\"}},{\"kind\":\"column_density\",\"value\":\"1e16\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"approximate (~); rotational diagram\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| AlOH v = 0   | 1.04    | > 50       | ∼ 1016             |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":20,\"location\":\"Sect. 3.1.7\",\"quote\":\"Three aluminum-bearing molecules (AlO, AlOH, and AlCl) were observed in the survey, all in a compact unresolved region.\"}},{\"target\":\"VY CMa\",\"species\":\"AlCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"20-19\",\"21-20\",\"22-21\",\"23-22\",\"24-23\"],\"region\":\"compact unresolved central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"290\",\"error\":\"150\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram (low significance; Trot >~120 K)\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| AlCl v = 0   | 1.00    | 290 ± 150  | (1.0 ± 0.3)×1016   |\"}},{\"kind\":\"column_density\",\"value\":\"1.0e16\",\"error\":\"0.3e16\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"rotational diagram\",\"evidence\":{\"page\":58,\"location\":\"Table 5\",\"quote\":\"| AlCl v = 0   | 1.00    | 290 ± 150  | (1.0 ± 0.3)×1016   |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":8,\"location\":\"Sect. 3\",\"quote\":\"including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa.\"}},{\"target\":\"VY CMa\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"3∆1 J=9-8\",\"3∆2 J=9-8\",\"3∆3 J=9-8\",\"3∆1 J=10-9\",\"3∆2 J=10-9\",\"3∆1 J=11-10\",\"3∆2 J=11-10\"],\"region\":\"point-like central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":8,\"location\":\"Sect. 3\",\"quote\":\"including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa.\"}},{\"target\":\"VY CMa\",\"species\":\"TiO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"20(1,19)-19(2,18)\",\"21(1,21)-20(0,20)\",\"20(2,18)-19(3,17)\",\"23(1,23)-22(0,22)\",\"22(1,21)-21(2,20)\",\"26(0,26)-25(1,25)\",\"25(2,24)-24(1,23)\",\"24(1,23)-23(2,22)\",\"16(7,9)-16(6,10)\",\"25(7,19)-25(6,20)\"],\"region\":\"point-like central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":8,\"location\":\"Sect. 3\",\"quote\":\"including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa.\"}},{\"target\":\"VY CMa\",\"species\":\"50TiO2\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"25(1,25)-24(0,24)\",\"24(1,23)-23(2,22)\"],\"region\":\"central source\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"Table 3\",\"quote\":\"| 50 TiO2   |              1 | 147\"}},{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"10(2,9)-9(3,6)\",\"5(1,5)-4(2,2)\",\"ν2=1 6(6,1)-7(5,2)\",\"ν2=1 6(6,0)-7(5,3)\",\"ν2=1 5(2,3)-6(1,6)\",\"ν2=2 3(2,1)-4(1,4)\"],\"region\":\"unresolved, <=0.2\\\" near star\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":21,\"location\":\"Sect. 3.1.8\",\"quote\":\"Six transitions of water were observed in this survey: two in the ground state\"}},{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"J=7-6 v=0\",\"J=7-6 v=1\",\"J=7-6 v=2\",\"J=7-6 v=3\",\"J=8-7 v=0\",\"J=8-7 v=1\",\"J=8-7 v=2\",\"J=8-7 v=3\",\"J=8-7 v=4\",\"J=8-7 v=5\"],\"region\":\"v=0 extended with intense central component; vibrationally excited lines compact\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":22,\"location\":\"Sect. 3.1.9\",\"quote\":\"For the main isotopic species, the J = 7-6 transition was observed in the ground and excited vibrational levels at least up to v = 3, and the J = 8-7 transition was observed in vibrational levels as high as v = 5.\"}},{\"target\":\"VY CMa\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"J=7-6 v=0\",\"J=7-6 v=1\",\"J=7-6 v=2\",\"J=8-7 v=0\",\"J=8-7 v=1\",\"J=8-7 v=2\",\"J=8-7 v=3\"],\"region\":\"central compact\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":22,\"location\":\"Sect. 3.1.9\",\"quote\":\"For the silicon-29 and silicon-30 species5 , the J = 7 - 6 transition in v = 0, 1, 2, and J = 8 - 7 transition in v = 0,. . .,3 were observed.\"}},{\"target\":\"VY CMa\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"J=7-6 v=0\",\"J=7-6 v=1\",\"J=7-6 v=2\",\"J=8-7 v=0\",\"J=8-7 v=1\",\"J=8-7 v=2\",\"J=8-7 v=3\"],\"region\":\"central compact\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":22,\"location\":\"Sect. 3.1.9\",\"quote\":\"For the silicon-29 and silicon-30 species5 , the J = 7 - 6 transition in v = 0, 1, 2, and J = 8 - 7 transition in v = 0,. . .,3 were observed.\"}},{\"target\":\"VY CMa\",\"species\":\"Si18O\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"J=7-6 v=1\",\"J=8-7 v=0 (tentative)\"],\"region\":\"central compact\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":22,\"location\":\"Sect. 3.1.9\",\"quote\":\"Another surprising result is our detection of the J = 7 - 6 transition in the v = 1 level of Si18O, because emission in Si18O is rare in astronomical sources (e.g., Cho et al. 2005), and this is the first observation of this rare molecule in VYCMa.\"}},{\"target\":\"VY CMa\",\"species\":\"NS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π1/2 J=15/2-13/2, f\"],\"region\":\"central source and SW Clump\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":24,\"location\":\"Sect. 3.1.10\",\"quote\":\"The only useful line of NS (2Π1/2 J = 15/2 - 13/2, f at 346.2 GHz) is partially blended with an emission feature of AlOH (see Fig. 6).\"}},{\"target\":\"VY CMa\",\"species\":\"CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N=3-2 J=5/2-3/2\",\"N=3-2 J=7/2-5/2\"],\"region\":\"hollow ring-like outer nebula\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":24,\"location\":\"Sect. 3.1.10\",\"quote\":\"Two rotational lines of the CN (X 2Σ) radical were observed, i.e. the J = 5/2 - 3/2 and 7/2 - 5/2 spin-rotation components in N = 3-2 near 340.0 and 340.2GHz.\"}},{\"target\":\"VY CMa\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"extended (up to 5\\\"; arcs, NE emission)\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"15\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"12C/13C (CO/13CO line intensity ratio)\",\"method\":\"line intensity ratio, optically thick\",\"evidence\":{\"page\":26,\"location\":\"Sect. 3.2\",\"quote\":\"(≳5 from HCN and ≳15 from CO; Fig. 8)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":24,\"location\":\"Sect. 3.1.11\",\"quote\":\"The emission of the J =3-2 transition of both CO and 13CO is extended (Fig. 9), with CO having the highest extent among all features in the survey\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"extended\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":24,\"location\":\"Sect. 3.1.11\",\"quote\":\"The emission of the J =3-2 transition of both CO and 13CO is extended (Fig. 9), with CO having the highest extent among all features in the survey\"}},{\"target\":\"VY CMa\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\",\"ν2=1 J=4-3 (tentative, blended)\"],\"region\":\"extended, morphology similar to SO\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"5\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"12C/13C (HCN/H13CN line intensity ratio)\",\"method\":\"line intensity ratio, optically thick\",\"evidence\":{\"page\":26,\"location\":\"Sect. 3.2\",\"quote\":\"(≳5 from HCN and ≳15 from CO; Fig. 8)\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"200\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"14N/15N (HCN/HC15N)\",\"method\":\"line intensity ratio, HC15N non-detection\",\"evidence\":{\"page\":27,\"location\":\"Sect. 3.2\",\"quote\":\"implying that the isotopic ratio is greater than about 200\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":24,\"location\":\"Sect. 3.1.12\",\"quote\":\"The rotational transition of HCN in the ground vibrational state (J = 4-3 at 354.5GHz) is one of the strongest features in the survey (Fig. 2).\"}},{\"target\":\"VY CMa\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\",\"ν2=1 J=4-3 l=1e\",\"ν2=1 J=4-3 l=1f\"],\"region\":\"central; ν2=1 compact near continuum peak\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.12\",\"quote\":\"The J = 4-3 transition of H13CN in the ground vibrational state (at 345.34GHz), and two features in the ν2 = 1 level (l-type doublets e and f at 345.24 and 346.96GHz) are present in the spectrum of VYCMa.\"}},{\"target\":\"VY CMa\",\"species\":\"HN13C\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"central\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.12\",\"quote\":\"We did not cover HNC in the ground vibrational level, but there is possible evidence for the J = 4-3 line of the rarer species HN13C.\"}},{\"target\":\"VY CMa\",\"species\":\"HC15N\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":26,\"location\":\"Sect. 3.2\",\"quote\":\"The J =4-3 line of HC15N at 344.2GHz is at least ∼200 times less intense than that\"}},{\"target\":\"VY CMa\",\"species\":\"H13CO+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"0.4\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy km s-1\",\"method\":\"rms\",\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"but was not detected at an rms of 0.4Jykms-1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"However, the J = 4 - 3 transition of H13CO+ was covered (at 347.0GHz), but was not detected at an rms of 0.4Jykms-1 .\"}},{\"target\":\"VY CMa\",\"species\":\"H3O+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"We were unable to identify any of the positive molecular ions referred to here in our survey\"}},{\"target\":\"VY CMa\",\"species\":\"H2O+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"We were unable to identify any of the positive molecular ions referred to here in our survey\"}},{\"target\":\"VY CMa\",\"species\":\"SH+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"We were unable to identify any of the positive molecular ions referred to here in our survey\"}},{\"target\":\"VY CMa\",\"species\":\"SO+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"We were unable to identify any of the positive molecular ions referred to here in our survey\"}},{\"target\":\"VY CMa\",\"species\":\"HCS+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"We were unable to identify any of the positive molecular ions referred to here in our survey\"}},{\"target\":\"VY CMa\",\"species\":\"CO+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"We were unable to identify any of the positive molecular ions referred to here in our survey\"}},{\"target\":\"VY CMa\",\"species\":\"HOCO+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"We were unable to identify any of the positive molecular ions referred to here in our survey\"}},{\"target\":\"VY CMa\",\"species\":\"NNH+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"We were unable to identify any of the positive molecular ions referred to here in our survey\"}},{\"target\":\"VY CMa\",\"species\":\"HOSO+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 3.1.13\",\"quote\":\"We were unable to identify any of the positive molecular ions referred to here in our survey\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.48,\"origin\":\"adopted\",\"cited\":\"Choi et al. 2008\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1500-3000\",\"unit\":\"R_sun\",\"limit\":\"range\",\"numeric\":2250,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"17\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":17,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"4e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0004,\"origin\":\"adopted\",\"cited\":\"Monnier et al. 1999\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M4-M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Le Sidaner & Le Bertre (1996)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3000\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":3000,\"origin\":\"adopted\",\"cited\":\"Le Sidaner & Le Bertre (1996)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M1\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Massey et al. (2006)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3650\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3650,\"origin\":\"adopted\",\"cited\":\"Massey et al. (2006)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012; Choi et al. 2008\",\"note\":\"±0.1 kpc, parallax\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"Tenenbaum et al. 2010\",\"note\":\"VLSR of central compact component\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2013ApJS..209...38K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new SMA interferometric line-survey observations of molecules in the circumstellar nebula of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Two hundred twenty three spectral features from 19 molecules (not counting isotopic species of some of them) were observed, including the rotational spectra of TiO, TiO2, and AlCl for the first time in this source."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "This is an SMA interferometric line survey of the red supergiant VY CMa from 279 to 355 GHz, at about 0.9\" resolution. It covers 223 features from 19 molecules plus their isotopologues, and Appendix B gives population-diagram temperatures and column densities. There is one record per species and isotopologue, plus records for the molecular ions that were searched for and not detected (H13CO+, HC15N and the others).",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SMA 345 GHz band (extended configuration)",
+    "spectral_coverage": "279-355 GHz",
+    "sensitivity": "typical rms 0.1 Jy per 0.8 MHz (up to 2.4 Jy at 320-327 GHz)",
+    "beam": "0.9\"",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 2",
+     "quote": "The typical rms noise level is of 0.1Jy per 0.8MHz, except for the region between about 320 and 327GHz, where it is as high as 2.4Jy owing to a telluric water band."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "15(1,15)-14(0,14)",
+     "16(0,16)-15(1,15)",
+     "18(0,18)-17(1,17)",
+     "17(1,17)-16(0,16)",
+     "19(1,19)-18(0,18)",
+     "16(4,12)-16(3,13)",
+     "20(1,19)-19(2,18)",
+     "26(4,22)-26(3,23)",
+     "3(3,1)-2(2,0)",
+     "ν2=1 16(0,16)-15(1,15)",
+     "ν2=1 19(1,19)-18(0,18)",
+     "ν2=1 17(3,15)-17(2,16)"
+    ],
+    "region": "extended (central source, NE source, NW Arc, S Arc, Arc 2; central/red/blue velocity components)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "55 - 407",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram",
+      "components": "central source (3 velocity components), NE source, NW Arc; Table 5",
+      "evidence": {
+       "page": 59,
+       "location": "Sect. B.1",
+       "quote": "The rotational temperatures of the different components are within a broad range from 55 K in the NWArc to 407 K for the central velocity component in the central source."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.1e15 - 1.1e16",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "components": "5 spatial/velocity components, Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SO2 v = 0    | 1.63    | 160 ± 11   | (1.1 ± 0.1) × 1015 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SO2 v = 0    | 1.63    | 407 ± 58   | (1.1 ± 0.1) × 1016 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "6 - 10",
+      "error": "±3",
+      "limit": "range",
+      "unit": "N(SO2)/N(34SO2)",
+      "method": "rotational diagram, same excitation assumed",
+      "evidence": {
+       "page": 59,
+       "location": "Sect. B.1",
+       "quote": "the N(SO2)/N(34SO2) ratio is 6±3 for the negative velocity component and 10±3 for the central velocity component"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.1.1",
+     "quote": "In the SMA survey, SO2 is the molecule with the highest number of observed transitions (50), which constitute nearly a quarter of all observed features."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": [
+      {
+       "value": "55 - 407",
+       "tokens": [
+        "55",
+        "407"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 59
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.1e15 - 1.1e16",
+       "tokens": [
+        "1.1",
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 58
+       }
+      },
+      {
+       "value": "6 - 10",
+       "tokens": [
+        "6",
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 59
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "34SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "19(1,19)-18(0,18)",
+     "57(6,52)-56(7,49)"
+    ],
+    "region": "central source (negative and central velocity components)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "59 - 407",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "assumed equal to SO2",
+      "components": "negative and central velocity components, Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO2 v = 0 | 1.63    | 59a        | (6.3 ± 1.4) × 1014 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO2 v = 0 | 1.63    | 407a       | (1.1 ± 0.2) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.3e14 - 1.1e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "population diagram with assumed Tex",
+      "components": "negative and central velocity components, Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO2 v = 0 | 1.63    | 59a        | (6.3 ± 1.4) × 1014 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO2 v = 0 | 1.63    | 407a       | (1.1 ± 0.2) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 59,
+     "location": "Sect. B.1",
+     "quote": "Only the line of 34 SO2 at 344.6GHz was analyzed."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 59
+     },
+     "values": [
+      {
+       "value": "59 - 407",
+       "tokens": [
+        "59",
+        "407"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 58
+       }
+      },
+      {
+       "value": "6.3e14 - 1.1e15",
+       "tokens": [
+        "6.3",
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 58
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "6(7)-5(6)",
+     "7(7)-6(6)",
+     "8(7)-7(6)",
+     "7(8)-6(7)",
+     "8(8)-7(7)",
+     "9(8)-8(7)",
+     "3(3)-3(2)",
+     "10(11)-10(10)",
+     "1(1)-1(0)?",
+     "1(2)-0(1)?",
+     "v=1 6(7)-5(6)",
+     "v=1 7(7)-6(6)",
+     "v=1 8(7)-7(6)",
+     "v=1 7(8)-6(7)",
+     "v=1 8(8)-7(7)",
+     "v=1 9(8)-8(7)"
+    ],
+    "region": "v=0 extended by 2-3\" (SW, W, NW Arcs); v=1 compact central",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "67",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, v=0",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.2",
+       "quote": "(Tvib = 590 K vs. Trot = 67 K)"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "590",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature, v=0 and 1 diagram",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.2",
+       "quote": "(Tvib = 590 K vs. Trot = 67 K)"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.4e16",
+      "error": "0.3e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram, v=0, central 10:30 km/s",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SO v = 0     | 1.54    | 67 ± 13    | (1.4 ± 0.3) × 1016 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.2e16",
+      "error": "0.8e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "vibrational diagram, v<=1, central 10:30 km/s",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SO v ≤ 1     | 1.54    | 590 ± 36   | (6.2 ± 0.8) × 1016 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "14",
+      "error": "±3",
+      "limit": "none",
+      "unit": "SO/34SO",
+      "method": "population diagram",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.2",
+       "quote": "The derived SO/34SO ratio of 14±3 is higher than that found for SO2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.1.2",
+     "quote": "Among 17 identified lines of sulfur monoxide, five lines in the ground vibrational level (v = 0) are very prominent and observed at a very high S/N (≲ 150)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": [
+      {
+       "value": "67",
+       "tokens": [
+        "67"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 60
+       },
+       "in_quote": true
+      },
+      {
+       "value": "590",
+       "tokens": [
+        "590"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 60
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.4e16",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.2e16",
+       "tokens": [
+        "6.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14",
+       "tokens": [
+        "14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 60
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "34SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "6(7)-5(6)",
+     "7(7)-6(6)",
+     "8(7)-7(6)",
+     "10(11)-10(10)",
+     "7(8)-6(7)",
+     "8(8)-7(7)",
+     "9(8)-8(7)",
+     "3(3)-3(2)",
+     "1(2)-1(0)?"
+    ],
+    "region": "central compact source (<=0.6\")",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "69",
+      "error": "32",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram combined with APEX and ARO",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO v = 0  | 1.54    | 69 ± 32    | (9.6 ± 4.3) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "9.6e15",
+      "error": "4.3e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram combined with single-dish data",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO v = 0  | 1.54    | 69 ± 32    | (9.6 ± 4.3) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "4.5e15",
+      "error": "0.3e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "assumed Tvib of SO (590 K)",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 34 SO v = 0  | 1.54    | 590a       | (4.5 ± 0.3) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.1.2",
+     "quote": "Six lines in v = 1 and nine lines of 34SO in v = 0 were also observed."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": [
+      {
+       "value": "69",
+       "tokens": [
+        "69"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.6e15",
+       "tokens": [
+        "9.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.5e15",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-15",
+     "17-16",
+     "19-18",
+     "v=1 16-15",
+     "v=1 17-16",
+     "v=1 19-18",
+     "v=2 16-15",
+     "v=2 17-16"
+    ],
+    "region": "central source plus SW Clump (cometary tail to SW)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "160",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram combined with other data (approximate)",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.3",
+       "quote": "it appears that Trot is about 160 K"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "580",
+      "error": "40",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature diagram",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.3",
+       "quote": "The vibrational temperature derived for SiS of Tvib = 580 ± 40 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "9.0e16",
+      "error": "1.8e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "vibrational diagram, v<=2",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SiS v ≤ 2    | 1.74    | 576 ± 39   | (9.0 ± 1.8) × 1016 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "18",
+      "error": "±5",
+      "limit": "none",
+      "unit": "N(SiS)/N(Si34S)",
+      "method": "population diagram",
+      "evidence": {
+       "page": 60,
+       "location": "Sect. B.3",
+       "quote": "The ratio of column densities N(SiS)/N(Si34 S) of 18±5"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "10",
+      "error": "± 1",
+      "limit": "none",
+      "unit": "28Si/29Si (SiS/29SiS)",
+      "method": "column densities, same Tvib assumed",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 3.2",
+       "quote": "we estimate a 28Si/29Si ratio of 10± 1"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3.6e16",
+      "error": "0.7e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram, v=0 (Texc 157 K)",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| SiS v = 0    | 1.74    | 157 ± 34   | (3.6 ± 0.7) × 1016 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.1.3",
+     "quote": "All nine transitions in the main isotopic species (28 Si32S) were observed"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "160",
+       "tokens": [
+        "160"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 60
+       },
+       "in_quote": true
+      },
+      {
+       "value": "580",
+       "tokens": [
+        "580"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 60
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.0e16",
+       "tokens": [
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "18",
+       "tokens": [
+        "18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 60
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 26
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.6e16",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Si34S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-15",
+     "17-16",
+     "18-17",
+     "19-18",
+     "20-19",
+     "v=1 20-19"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "436",
+      "error": "10",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| Si34 S v = 0 | 1.74    | 436 ± 10   | (5.1 ± 0.3) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5.1e15",
+      "error": "0.3e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| Si34 S v = 0 | 1.74    | 436 ± 10   | (5.1 ± 0.3) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.1.3",
+     "quote": "Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "436",
+       "tokens": [
+        "436"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.1e15",
+       "tokens": [
+        "5.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-15",
+     "17-16",
+     "19-18",
+     "v=1 16-15?",
+     "v=1 19-18"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "576",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed Tvib of SiS",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 29 SiS v = 0 | 1.74    | 576a       | (9.1 ± 0.6) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "9.1e15",
+      "error": "0.6e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram with assumed Tvib",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| 29 SiS v = 0 | 1.74    | 576a       | (9.1 ± 0.6) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.1.3",
+     "quote": "Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "576",
+       "tokens": [
+        "576"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.1e15",
+       "tokens": [
+        "9.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16-15",
+     "17-16",
+     "19-18",
+     "20-19"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.1.3",
+     "quote": "Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3(3,0)-3(2,1)"
+    ],
+    "region": "central source and SW Clump",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "192",
+      "error": "17",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram combined with ARO and APEX",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| H2S v = 0    | 0.98    | 192 ± 17   | (1.9 ± 0.2) × 1017 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.9e17",
+      "error": "0.2e17",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| H2S v = 0    | 0.98    | 192 ± 17   | (1.9 ± 0.2) × 1017 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. 3.1.4",
+     "quote": "The spectra of H2S and CS are very sparse, with only one intense line of H2S and two of CS observed in the survey, all in v = 0."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "192",
+       "tokens": [
+        "192"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.9e17",
+       "tokens": [
+        "1.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "6-5",
+     "7-6"
+    ],
+    "region": "central source and SW Clump/SW Arc",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "16 - 39",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "rotational diagram incl. Fu et al. 5-4 line",
+      "components": "central, SW Arc, full source; Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| CS v = 0     | 1.96    | 16 ± 4     | (1.1 ± 0.8) × 1015 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| CS v = 0     | 1.96    | 39 ± 1     | (1.4 ± 0.1) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.1e15 - 1.6e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "components": "central, SW Arc, full source; Table 5",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| CS v = 0     | 1.96    | 16 ± 4     | (1.1 ± 0.8) × 1015 |"
+      },
+      "evidence_max": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| CS v = 0     | 1.96    | 28 ± 4     | (1.6 ± 0.4) × 1015 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "13.5",
+      "error": "",
+      "limit": "none",
+      "unit": "CS/C34S",
+      "method": "column densities",
+      "evidence": {
+       "page": 61,
+       "location": "Sect. B.4",
+       "quote": "The derived CS/C34S ratio of 13.5 is in good agreement"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. 3.1.4",
+     "quote": "The spectra of H2S and CS are very sparse, with only one intense line of H2S and two of CS observed in the survey, all in v = 0."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "16 - 39",
+       "tokens": [
+        "16",
+        "39"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 58
+       }
+      },
+      {
+       "value": "1.1e15 - 1.6e15",
+       "tokens": [
+        "1.1",
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 58
+       }
+      },
+      {
+       "value": "13.5",
+       "tokens": [
+        "13.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 61
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C34S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "7-6"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "39",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (CS central)",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| C34 S v = 0  | 1.96    | 39a        | ≈ 1.2 × 1014       |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.2e14",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "approximate; single line, assumed Tex",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| C34 S v = 0  | 1.96    | 39a        | ≈ 1.2 × 1014       |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 3.1.4",
+     "quote": "In addition to the main isotopic species, one line of C34 S was also observed in the central region."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": [
+      {
+       "value": "39",
+       "tokens": [
+        "39"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e14",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=13/2-11/2 e",
+     "2Π1/2 J=13/2-11/2 f",
+     "2Π3/2 J=13/2-11/2",
+     "2Π1/2 J=15/2-13/2 e",
+     "2Π1/2 J=15/2-13/2 f",
+     "2Π3/2 J=15/2-13/2",
+     "v>0 (not detected)"
+    ],
+    "region": "compact central source (0.4\")",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "244",
+      "error": "30",
+      "limit": "none",
+      "unit": "K",
+      "method": "population diagram combined with SMA Fu+, ARO, Herschel",
+      "evidence": {
+       "page": 61,
+       "location": "Sect. B.6",
+       "quote": "is Trot = 244 ± 30 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6.5e16",
+      "error": "1.2e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| PO           | 1.88    | 244 ± 29   | (6.5 ± 1.2) × 1016 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 3.1.5",
+     "quote": "Two rotational transitions of the phosphorous monoxide radical in the X 2Π electronic ground state (J =6.5-5.5 and 7.5-6.5) were observed with a S/N of 30-40."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": [
+      {
+       "value": "244",
+       "tokens": [
+        "244"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 61
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.5e16",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=7-6"
+    ],
+    "region": "compact central source (0.5\")",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "130",
+      "error": "10",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram combined with Fu+, ARO, Herschel",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| PN v = 0     | 2.75    | 130 ± 10   | (3.7 ± 0.3) × 1015 |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3.7e15",
+      "error": "0.3e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| PN v = 0     | 2.75    | 130 ± 10   | (3.7 ± 0.3) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 3.1.5",
+     "quote": "Only two lines of PN (J = 6-5 and 7-6, both with good S/N) were observed in the survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": [
+      {
+       "value": "130",
+       "tokens": [
+        "130"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.7e15",
+       "tokens": [
+        "3.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "22-21",
+     "23-22",
+     "24-23",
+     "26-25",
+     "27-26",
+     "v=1",
+     "v=2",
+     "v=3"
+    ],
+    "region": "compact central source, slight SW emission",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "210",
+      "error": "25",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram, v=0, combined data",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| NaCl v = 0   | 9.00    | 210 ± 25   | (1.3 ± 0.1) × 1015 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "960",
+      "error": "120",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature",
+      "evidence": {
+       "page": 19,
+       "location": "Sect. 3.1.6",
+       "quote": "The high observed vibrational temperature (Tvib) of 960±120 K is consistent with the compact emission."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.3e15",
+      "error": "0.1e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram, v=0",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| NaCl v = 0   | 9.00    | 210 ± 25   | (1.3 ± 0.1) × 1015 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "4",
+      "error": "±1",
+      "limit": "none",
+      "unit": "35Cl/37Cl (NaCl/Na37Cl)",
+      "method": "population diagrams",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 3.2",
+       "quote": "From Na35Cl and Na37Cl, we obtained 35Cl/37Cl= 4 ±1"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "4.8e15",
+      "error": "0.3e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "vibrational temperature diagram, v<=3 (Tvib 959 K)",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| NaCl v ≤ 3d  | 9.1c    | 959 ± 123  | (4.8 ± 0.3) × 1015 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Sect. 3.1.6",
+     "quote": "Lines of NaCl are fairly intense with a S/N of about 9."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": [
+      {
+       "value": "210",
+       "tokens": [
+        "210"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "960",
+       "tokens": [
+        "960"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.3e15",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 26
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.8e15",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Na37Cl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "22-21",
+     "23-22",
+     "24-23",
+     "25-24",
+     "26-25",
+     "27-26",
+     "v=1 23-22",
+     "v=1 24-23",
+     "v=1 25-24",
+     "v=1 26-25",
+     "v=1 27-26",
+     "v=1 28-27?"
+    ],
+    "region": "compact central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "562",
+      "error": "139",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature, v=0 and 1",
+      "evidence": {
+       "page": 63,
+       "location": "Sect. B.8",
+       "quote": "Tvib = 562±139 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.2e15",
+      "error": "0.1e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "population diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "Na37 Cl v ≤ 1 9.00 562 ± 139 (1.2 ± 0.1) × 1015"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 3.1.6",
+     "quote": "Similarly, lines of the less abundant isotopic species Na37Cl were observed in the ground and first excited vibrational level."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": [
+      {
+       "value": "562",
+       "tokens": [
+        "562"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 63
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e15",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=8-7",
+     "N=9-8"
+    ],
+    "region": "compact unresolved central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "1060",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "approximate; rotational diagram combined with ARO and Herschel",
+      "evidence": {
+       "page": 62,
+       "location": "Sect. B.7",
+       "quote": "we obtain Trot ≈ 1060 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.9e16",
+      "error": "0.1e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| AlO v = 0    | 4.60    | 1055 ± 191 | (1.9 ± 0.1) × 1016 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Sect. 3.1.7",
+     "quote": "Three aluminum-bearing molecules (AlO, AlOH, and AlCl) were observed in the survey, all in a compact unresolved region."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "1060",
+       "tokens": [
+        "1060"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 62
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.9e16",
+       "tokens": [
+        "1.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "9-8",
+     "11-10"
+    ],
+    "region": "compact unresolved central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "rotational diagram combined with single-dish data",
+      "evidence": {
+       "page": 62,
+       "location": "Sect. B.7",
+       "quote": "we found Trot(AlOH) > 50 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "approximate (~); rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| AlOH v = 0   | 1.04    | > 50       | ∼ 1016             |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 20,
+     "location": "Sect. 3.1.7",
+     "quote": "Three aluminum-bearing molecules (AlO, AlOH, and AlCl) were observed in the survey, all in a compact unresolved region."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 20
+     },
+     "values": [
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 62
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e16",
+       "tokens": [
+        "1016"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "20-19",
+     "21-20",
+     "22-21",
+     "23-22",
+     "24-23"
+    ],
+    "region": "compact unresolved central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "290",
+      "error": "150",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram (low significance; Trot >~120 K)",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| AlCl v = 0   | 1.00    | 290 ± 150  | (1.0 ± 0.3)×1016   |"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1.0e16",
+      "error": "0.3e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 58,
+       "location": "Table 5",
+       "quote": "| AlCl v = 0   | 1.00    | 290 ± 150  | (1.0 ± 0.3)×1016   |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3",
+     "quote": "including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "290",
+       "tokens": [
+        "290"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0e16",
+       "tokens": [
+        "1016"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 58
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3∆1 J=9-8",
+     "3∆2 J=9-8",
+     "3∆3 J=9-8",
+     "3∆1 J=10-9",
+     "3∆2 J=10-9",
+     "3∆1 J=11-10",
+     "3∆2 J=11-10"
+    ],
+    "region": "point-like central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3",
+     "quote": "including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "TiO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "20(1,19)-19(2,18)",
+     "21(1,21)-20(0,20)",
+     "20(2,18)-19(3,17)",
+     "23(1,23)-22(0,22)",
+     "22(1,21)-21(2,20)",
+     "26(0,26)-25(1,25)",
+     "25(2,24)-24(1,23)",
+     "24(1,23)-23(2,22)",
+     "16(7,9)-16(6,10)",
+     "25(7,19)-25(6,20)"
+    ],
+    "region": "point-like central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3",
+     "quote": "including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "50TiO2",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "25(1,25)-24(0,24)",
+     "24(1,23)-23(2,22)"
+    ],
+    "region": "central source",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Table 3",
+     "quote": "| 50 TiO2   |              1 | 147"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "10(2,9)-9(3,6)",
+     "5(1,5)-4(2,2)",
+     "ν2=1 6(6,1)-7(5,2)",
+     "ν2=1 6(6,0)-7(5,3)",
+     "ν2=1 5(2,3)-6(1,6)",
+     "ν2=2 3(2,1)-4(1,4)"
+    ],
+    "region": "unresolved, <=0.2\" near star",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. 3.1.8",
+     "quote": "Six transitions of water were observed in this survey: two in the ground state"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=7-6 v=0",
+     "J=7-6 v=1",
+     "J=7-6 v=2",
+     "J=7-6 v=3",
+     "J=8-7 v=0",
+     "J=8-7 v=1",
+     "J=8-7 v=2",
+     "J=8-7 v=3",
+     "J=8-7 v=4",
+     "J=8-7 v=5"
+    ],
+    "region": "v=0 extended with intense central component; vibrationally excited lines compact",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Sect. 3.1.9",
+     "quote": "For the main isotopic species, the J = 7-6 transition was observed in the ground and excited vibrational levels at least up to v = 3, and the J = 8-7 transition was observed in vibrational levels as high as v = 5."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 22
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=7-6 v=0",
+     "J=7-6 v=1",
+     "J=7-6 v=2",
+     "J=8-7 v=0",
+     "J=8-7 v=1",
+     "J=8-7 v=2",
+     "J=8-7 v=3"
+    ],
+    "region": "central compact",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Sect. 3.1.9",
+     "quote": "For the silicon-29 and silicon-30 species5 , the J = 7 - 6 transition in v = 0, 1, 2, and J = 8 - 7 transition in v = 0,. . .,3 were observed."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 22
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=7-6 v=0",
+     "J=7-6 v=1",
+     "J=7-6 v=2",
+     "J=8-7 v=0",
+     "J=8-7 v=1",
+     "J=8-7 v=2",
+     "J=8-7 v=3"
+    ],
+    "region": "central compact",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 22,
+     "location": "Sect. 3.1.9",
+     "quote": "For the silicon-29 and silicon-30 species5 , the J = 7 - 6 transition in v = 0, 1, 2, and J = 8 - 7 transition in v = 0,. . .,3 were observed."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 22
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Si18O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=7-6 v=1",
+     "J=8-7 v=0 (tentative)"
+    ],
+    "region": "central compact",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 22,
+     "location": "Sect. 3.1.9",
+     "quote": "Another surprising result is our detection of the J = 7 - 6 transition in the v = 1 level of Si18O, because emission in Si18O is rare in astronomical sources (e.g., Cho et al. 2005), and this is the first observation of this rare molecule in VYCMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 22
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=15/2-13/2, f"
+    ],
+    "region": "central source and SW Clump",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.10",
+     "quote": "The only useful line of NS (2Π1/2 J = 15/2 - 13/2, f at 346.2 GHz) is partially blended with an emission feature of AlOH (see Fig. 6)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 24
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N=3-2 J=5/2-3/2",
+     "N=3-2 J=7/2-5/2"
+    ],
+    "region": "hollow ring-like outer nebula",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.10",
+     "quote": "Two rotational lines of the CN (X 2Σ) radical were observed, i.e. the J = 5/2 - 3/2 and 7/2 - 5/2 spin-rotation components in N = 3-2 near 340.0 and 340.2GHz."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 24
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "extended (up to 5\"; arcs, NE emission)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "15",
+      "error": "",
+      "limit": "lower",
+      "unit": "12C/13C (CO/13CO line intensity ratio)",
+      "method": "line intensity ratio, optically thick",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 3.2",
+       "quote": "(≳5 from HCN and ≳15 from CO; Fig. 8)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.11",
+     "quote": "The emission of the J =3-2 transition of both CO and 13CO is extended (Fig. 9), with CO having the highest extent among all features in the survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 24
+     },
+     "values": [
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 26
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "extended",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.11",
+     "quote": "The emission of the J =3-2 transition of both CO and 13CO is extended (Fig. 9), with CO having the highest extent among all features in the survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 24
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3",
+     "ν2=1 J=4-3 (tentative, blended)"
+    ],
+    "region": "extended, morphology similar to SO",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "",
+      "limit": "lower",
+      "unit": "12C/13C (HCN/H13CN line intensity ratio)",
+      "method": "line intensity ratio, optically thick",
+      "evidence": {
+       "page": 26,
+       "location": "Sect. 3.2",
+       "quote": "(≳5 from HCN and ≳15 from CO; Fig. 8)"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "200",
+      "error": "",
+      "limit": "lower",
+      "unit": "14N/15N (HCN/HC15N)",
+      "method": "line intensity ratio, HC15N non-detection",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 3.2",
+       "quote": "implying that the isotopic ratio is greater than about 200"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 3.1.12",
+     "quote": "The rotational transition of HCN in the ground vibrational state (J = 4-3 at 354.5GHz) is one of the strongest features in the survey (Fig. 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 24
+     },
+     "values": [
+      {
+       "value": "5",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 26
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3",
+     "ν2=1 J=4-3 l=1e",
+     "ν2=1 J=4-3 l=1f"
+    ],
+    "region": "central; ν2=1 compact near continuum peak",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.12",
+     "quote": "The J = 4-3 transition of H13CN in the ground vibrational state (at 345.34GHz), and two features in the ν2 = 1 level (l-type doublets e and f at 345.24 and 346.96GHz) are present in the spectrum of VYCMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HN13C",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "central",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.12",
+     "quote": "We did not cover HNC in the ground vibrational level, but there is possible evidence for the J = 4-3 line of the rarer species HN13C."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HC15N",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Sect. 3.2",
+     "quote": "The J =4-3 line of HC15N at 344.2GHz is at least ∼200 times less intense than that"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 26
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H13CO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.4",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy km s-1",
+      "method": "rms",
+      "evidence": {
+       "page": 25,
+       "location": "Sect. 3.1.13",
+       "quote": "but was not detected at an rms of 0.4Jykms-1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "However, the J = 4 - 3 transition of H13CO+ was covered (at 347.0GHz), but was not detected at an rms of 0.4Jykms-1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": [
+      {
+       "value": "0.4",
+       "tokens": [
+        "0.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H3O+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SH+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCS+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HOCO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NNH+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HOSO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 3.1.13",
+     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1500-3000",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": 2250,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500",
+      "3000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "17",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0004,
+    "origin": "adopted",
+    "cited": "Monnier et al. 1999",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M4-M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Le Sidaner & Le Bertre (1996)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3000,
+    "origin": "adopted",
+    "cited": "Le Sidaner & Le Bertre (1996)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M1",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3650",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3650,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3650"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012; Choi et al. 2008",
+    "note": "±0.1 kpc, parallax",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Tenenbaum et al. 2010",
+    "note": "VLSR of central compact component",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "0.06",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "dimensions of entire optical nebula up to about 10 arcsec (0.06 pc)",
+    "audit": {
+     "tokens": [
+      "0.06"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2013,
+ "audit_summary": {
+  "exact": 44
+ }
+}
