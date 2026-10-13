@@ -1,0 +1,818 @@
+{
+ "bibcode": "2005ApJ...629.1034V",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "420aec2f6eaa1fc3e157d6308cded82a5e315027dfccac62851eb3a910aa6f33",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 38722,
+    "sha256": "33336d1d0bc5846f7cac73db72e237989013b1c33a55f4d8a8dfb2f9ee53ddbc"
+   }
+  },
+  "source_sha256": "33336d1d0bc5846f7cac73db72e237989013b1c33a55f4d8a8dfb2f9ee53ddbc",
+  "started": "2026-10-08T13:24:18+00:00",
+  "finished": "2026-10-08T13:25:00+00:00",
+  "conversation_id": "55d39f04-8f38-4c1a-91b2-67653e597b6f",
+  "usage": {
+   "input_tokens": 24993,
+   "output_tokens": 3726,
+   "thinking_tokens": 782,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 20204,
+   "total_tokens": 28719,
+   "cost_usd": 0.23711739999999998
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-08T13:24:47+00:00",
+    "seconds": 29.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "55d39f04-8f38-4c1a-91b2-67653e597b6f",
+    "usage": {
+     "input_tokens": 24993,
+     "output_tokens": 3726,
+     "thinking_tokens": 782,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 20204,
+     "total_tokens": 28719,
+     "cost_usd": 0.23711739999999998
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f66f88907e457fbd22f94e43d6c906b340fe5b452eb232f3eef854a0f6816f74",
+   "notes": "Added the adopted 760 K temperature used for the H2 column-density estimate; nothing else missing.",
+   "added": [
+    "quantity Eta Carinae H2 excitation_temperature=760"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-08T13:25:00+00:00",
+     "seconds": 12.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "4dc70f94-6e31-45ea-8eaa-40c47de3f941",
+     "usage": {
+      "input_tokens": 43308,
+      "output_tokens": 1124,
+      "thinking_tokens": 518,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 39999,
+      "total_tokens": 44432,
+      "cost_usd": 0.3431414
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2005ApJ...629.1034V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own HST/STIS UV absorption detections of CH, H2 and probable OH, plus a CO upper limit, in the -513 km/s ejecta of the LBV Eta Carinae.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The molecules, H2, CH, and most likely OH, have been identified in the -513 kms-1 absorption spectrum."
+   }
+  },
+  "targets": [
+   "Eta Carinae"
+  ],
+  "paper_notes": "The paper analyses HST/STIS E140M and E230H echelle absorption spectra of the -513 km/s ejecta component of Eta Carinae. It reports CH (detected), OH (probable), H2 (lower limit on the column density) and a CO upper limit, and compares them with Cloudy photoionization models. Model-predicted species such as NH, NH3, CH+ and CH2 were not searched for, so they are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "HST/STIS E140M",
+    "spectral_coverage": "1150-1729 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 14,
+     "location": "Table 1",
+     "quote": "| E140M     | 1150-1729                | H2, C I, CO        |"
+    }
+   },
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "HST/STIS E230H (January 2002)",
+    "spectral_coverage": "2886-3158 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 14,
+     "location": "Table 1",
+     "quote": "| 2002-01-20       |         2294.831 | E230H     | 2886-3158                | OH, CH             |"
+    }
+   },
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "HST/STIS E230H (September 2003)",
+    "spectral_coverage": "2378-3158 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 14,
+     "location": "Table 1",
+     "quote": "| 2003-09-21       |         2904.012 | E230H     | 2378-3158                | OH, CH             |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Eta Carinae",
+    "species": "CH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "C2Σ+-X2Π 0-0 band λ3144.079",
+     "λ3144.102",
+     "λ3146.922",
+     "λ3145.836",
+     "λ3140.221",
+     "λ3148.683",
+     "λ3145.071 (not detected)",
+     "λ3150.749 (not detected)",
+     "λ3145.679 (not detected)",
+     "λ3151.330 (not detected)"
+    ],
+    "region": "-513 km/s high-velocity ejecta component (line of sight)",
+    "facility": "HST/STIS E230H",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.4e13",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "linear curve-of-growth, b=2.1 km/s",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1",
+       "quote": "Based on the results (Table 2), the total CH column density is NCH=5.4×1013 cm-2 ."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "upper",
+      "unit": "K",
+      "method": "absence of absorption from levels above 18 cm-1",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1",
+       "quote": "The absence of absorption from energy levels higher than 18 cm-1 implies a very low excitation temperature for CH, T ≤ 30 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "The molecule CH is definitely present in the circumstellar environment of η Car."
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "A2Σ+-X2Π3/2 0-0 λ3079.362",
+     "λ3082.559"
+    ],
+    "region": "-513 km/s high-velocity ejecta component (line of sight)",
+    "facility": "HST/STIS E230H",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e13",
+      "error": "1e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "equivalent widths, linear curve-of-growth",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "we adopt an OH column density of NOH = (3 ± 1) x 1013 cm-2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "Given the weakness of these two lines, even though there is a good velocity correlation, we consider OH a probable detection in the circumstellar gas in the line-of-sight to η Car."
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "A1Π-X1Σ+ (0-0) R(0)",
+     "A1Π-X1Σ+ (1-0) R(0)",
+     "A1Π-X1Σ+ bands (0-0 through 7-0)"
+    ],
+    "region": "-513 km/s high-velocity ejecta component (line of sight)",
+    "facility": "HST/STIS E140M",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "12.95",
+      "error": "",
+      "limit": "upper",
+      "unit": "log cm-2",
+      "method": "f-value of R(0) (0-0) line; Wλ ≤ 3 mÅ",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "Using the f-values for the R(0) transition in the (0-0) band to impose an upper limit, we find that log (NCO/cm-2 )≤ 12.95."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In all cases, we have equivalent width upper limits of Wλ ≤ 3m˚A for the R(0) lines of the (0-0) and (1-0) bands. Likewise, features from other, weaker bands yielded non-detections."
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "Lyman bands (high vibrational and rotational states)"
+    ],
+    "region": "-513 km/s high-velocity ejecta component (line of sight)",
+    "facility": "HST/STIS E140M",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "Lyman absorption from E>11000 cm-1 levels, Boltzmann statistics with T = 760 K",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.3",
+       "quote": "For T = 760 K, we estimate a lower limit to the H2 column density to be ∼ 1016 cm-2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "As stated earlier, over 800 features arising from the Lyman bands have been identified."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Eta Carinae",
+    "param": "spectral_type",
+    "value": "Luminous Blue Variable",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "current_mass",
+    "value": "100",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "mass_loss_rate",
+    "value": "1e-3",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.001,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": "current mass-loss rate"
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "teff",
+    "value": "15000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15000,
+    "origin": "adopted",
+    "cited": "Verner et al. 2002",
+    "note": "radiation field of the primary B star adopted for modelling"
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "binarity",
+    "value": "binary: luminous B star plus a less luminous O or WN star, 5.54 yr period",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli 1996",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2005ApJ...629.1034V\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own HST/STIS UV absorption detections of CH, H2 and probable OH, plus a CO upper limit, in the -513 km/s ejecta of the LBV Eta Carinae.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The molecules, H2, CH, and most likely OH, have been identified in the -513 kms-1 absorption spectrum.\"}},\"targets\":[\"Eta Carinae\"],\"paper_notes\":\"The paper analyses HST/STIS E140M and E230H echelle absorption spectra of the -513 km/s ejecta component of Eta Carinae. It reports CH (detected), OH (probable), H2 (lower limit on the column density) and a CO upper limit, and compares them with Cloudy photoionization models. Model-predicted species such as NH, NH3, CH+ and CH2 were not searched for, so they are not recorded.\",\"observations\":[{\"targets\":[\"Eta Carinae\"],\"facility\":\"HST/STIS E140M\",\"spectral_coverage\":\"1150-1729 Å\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":14,\"location\":\"Table 1\",\"quote\":\"| E140M     | 1150-1729                | H2, C I, CO        |\"}},{\"targets\":[\"Eta Carinae\"],\"facility\":\"HST/STIS E230H (January 2002)\",\"spectral_coverage\":\"2886-3158 Å\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":14,\"location\":\"Table 1\",\"quote\":\"| 2002-01-20       |         2294.831 | E230H     | 2886-3158                | OH, CH             |\"}},{\"targets\":[\"Eta Carinae\"],\"facility\":\"HST/STIS E230H (September 2003)\",\"spectral_coverage\":\"2378-3158 Å\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":14,\"location\":\"Table 1\",\"quote\":\"| 2003-09-21       |         2904.012 | E230H     | 2378-3158                | OH, CH             |\"}}],\"records\":[{\"target\":\"Eta Carinae\",\"species\":\"CH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"C2Σ+-X2Π 0-0 band λ3144.079\",\"λ3144.102\",\"λ3146.922\",\"λ3145.836\",\"λ3140.221\",\"λ3148.683\",\"λ3145.071 (not detected)\",\"λ3150.749 (not detected)\",\"λ3145.679 (not detected)\",\"λ3151.330 (not detected)\"],\"region\":\"-513 km/s high-velocity ejecta component (line of sight)\",\"facility\":\"HST/STIS E230H\",\"observations\":[1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"5.4e13\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"linear curve-of-growth, b=2.1 km/s\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"Based on the results (Table 2), the total CH column density is NCH=5.4×1013 cm-2 .\"}},{\"kind\":\"excitation_temperature\",\"value\":\"30\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K\",\"method\":\"absence of absorption from levels above 18 cm-1\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"The absence of absorption from energy levels higher than 18 cm-1 implies a very low excitation temperature for CH, T ≤ 30 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"The molecule CH is definitely present in the circumstellar environment of η Car.\"}},{\"target\":\"Eta Carinae\",\"species\":\"OH\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"A2Σ+-X2Π3/2 0-0 λ3079.362\",\"λ3082.559\"],\"region\":\"-513 km/s high-velocity ejecta component (line of sight)\",\"facility\":\"HST/STIS E230H\",\"observations\":[1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3e13\",\"error\":\"1e13\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"equivalent widths, linear curve-of-growth\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"we adopt an OH column density of NOH = (3 ± 1) x 1013 cm-2\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"Given the weakness of these two lines, even though there is a good velocity correlation, we consider OH a probable detection in the circumstellar gas in the line-of-sight to η Car.\"}},{\"target\":\"Eta Carinae\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"A1Π-X1Σ+ (0-0) R(0)\",\"A1Π-X1Σ+ (1-0) R(0)\",\"A1Π-X1Σ+ bands (0-0 through 7-0)\"],\"region\":\"-513 km/s high-velocity ejecta component (line of sight)\",\"facility\":\"HST/STIS E140M\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"12.95\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"log cm-2\",\"method\":\"f-value of R(0) (0-0) line; Wλ ≤ 3 mÅ\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"Using the f-values for the R(0) transition in the (0-0) band to impose an upper limit, we find that log (NCO/cm-2 )≤ 12.95.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"In all cases, we have equivalent width upper limits of Wλ ≤ 3m˚A for the R(0) lines of the (0-0) and (1-0) bands. Likewise, features from other, weaker bands yielded non-detections.\"}},{\"target\":\"Eta Carinae\",\"species\":\"H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"Lyman bands (high vibrational and rotational states)\"],\"region\":\"-513 km/s high-velocity ejecta component (line of sight)\",\"facility\":\"HST/STIS E140M\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e16\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"cm-2\",\"method\":\"Lyman absorption from E>11000 cm-1 levels, Boltzmann statistics with T = 760 K\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.3\",\"quote\":\"For T = 760 K, we estimate a lower limit to the H2 column density to be ∼ 1016 cm-2\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.3\",\"quote\":\"As stated earlier, over 800 features arising from the Lyman bands have been identified.\"}}],\"stellar_parameters\":[{\"target\":\"Eta Carinae\",\"param\":\"spectral_type\",\"value\":\"Luminous Blue Variable\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Eta Carinae\",\"param\":\"current_mass\",\"value\":\"100\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":100,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Eta Carinae\",\"param\":\"mass_loss_rate\",\"value\":\"1e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.001,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001\",\"note\":\"current mass-loss rate\"},{\"target\":\"Eta Carinae\",\"param\":\"teff\",\"value\":\"15000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":15000,\"origin\":\"adopted\",\"cited\":\"Verner et al. 2002\",\"note\":\"radiation field of the primary B star adopted for modelling\"},{\"target\":\"Eta Carinae\",\"param\":\"binarity\",\"value\":\"binary: luminous B star plus a less luminous O or WN star, 5.54 yr period\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Damineli 1996\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2005ApJ...629.1034V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own HST/STIS UV absorption detections of CH, H2 and probable OH, plus a CO upper limit, in the -513 km/s ejecta of the LBV Eta Carinae.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The molecules, H2, CH, and most likely OH, have been identified in the -513 kms-1 absorption spectrum."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "Eta Carinae"
+  ],
+  "paper_notes": "The paper analyses HST/STIS E140M and E230H echelle absorption spectra of the -513 km/s ejecta component of Eta Carinae. It reports CH (detected), OH (probable), H2 (lower limit on the column density) and a CO upper limit, and compares them with Cloudy photoionization models. Model-predicted species such as NH, NH3, CH+ and CH2 were not searched for, so they are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "HST/STIS E140M",
+    "spectral_coverage": "1150-1729 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 14,
+     "location": "Table 1",
+     "quote": "| E140M     | 1150-1729                | H2, C I, CO        |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 14
+    }
+   },
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "HST/STIS E230H (January 2002)",
+    "spectral_coverage": "2886-3158 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 14,
+     "location": "Table 1",
+     "quote": "| 2002-01-20       |         2294.831 | E230H     | 2886-3158                | OH, CH             |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 14
+    }
+   },
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "HST/STIS E230H (September 2003)",
+    "spectral_coverage": "2378-3158 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 14,
+     "location": "Table 1",
+     "quote": "| 2003-09-21       |         2904.012 | E230H     | 2378-3158                | OH, CH             |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 14
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Eta Carinae",
+    "species": "CH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "C2Σ+-X2Π 0-0 band λ3144.079",
+     "λ3144.102",
+     "λ3146.922",
+     "λ3145.836",
+     "λ3140.221",
+     "λ3148.683",
+     "λ3145.071 (not detected)",
+     "λ3150.749 (not detected)",
+     "λ3145.679 (not detected)",
+     "λ3151.330 (not detected)"
+    ],
+    "region": "-513 km/s high-velocity ejecta component (line of sight)",
+    "facility": "HST/STIS E230H",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.4e13",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "linear curve-of-growth, b=2.1 km/s",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1",
+       "quote": "Based on the results (Table 2), the total CH column density is NCH=5.4×1013 cm-2 ."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "upper",
+      "unit": "K",
+      "method": "absence of absorption from levels above 18 cm-1",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1",
+       "quote": "The absence of absorption from energy levels higher than 18 cm-1 implies a very low excitation temperature for CH, T ≤ 30 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "The molecule CH is definitely present in the circumstellar environment of η Car."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "5.4e13",
+       "tokens": [
+        "5.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "A2Σ+-X2Π3/2 0-0 λ3079.362",
+     "λ3082.559"
+    ],
+    "region": "-513 km/s high-velocity ejecta component (line of sight)",
+    "facility": "HST/STIS E230H",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e13",
+      "error": "1e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "equivalent widths, linear curve-of-growth",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "we adopt an OH column density of NOH = (3 ± 1) x 1013 cm-2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "Given the weakness of these two lines, even though there is a good velocity correlation, we consider OH a probable detection in the circumstellar gas in the line-of-sight to η Car."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3e13",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "A1Π-X1Σ+ (0-0) R(0)",
+     "A1Π-X1Σ+ (1-0) R(0)",
+     "A1Π-X1Σ+ bands (0-0 through 7-0)"
+    ],
+    "region": "-513 km/s high-velocity ejecta component (line of sight)",
+    "facility": "HST/STIS E140M",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "12.95",
+      "error": "",
+      "limit": "upper",
+      "unit": "log cm-2",
+      "method": "f-value of R(0) (0-0) line; Wλ ≤ 3 mÅ",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "Using the f-values for the R(0) transition in the (0-0) band to impose an upper limit, we find that log (NCO/cm-2 )≤ 12.95."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In all cases, we have equivalent width upper limits of Wλ ≤ 3m˚A for the R(0) lines of the (0-0) and (1-0) bands. Likewise, features from other, weaker bands yielded non-detections."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "12.95",
+       "tokens": [
+        "12.95"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "Lyman bands (high vibrational and rotational states)"
+    ],
+    "region": "-513 km/s high-velocity ejecta component (line of sight)",
+    "facility": "HST/STIS E140M",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "Lyman absorption from E>11000 cm-1 levels, Boltzmann statistics with T = 760 K",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.3",
+       "quote": "For T = 760 K, we estimate a lower limit to the H2 column density to be ∼ 1016 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "760",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted (from Ti II level populations) for Boltzmann estimate of H2 column density",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.3",
+       "quote": "For T = 760 K, we estimate a lower limit to the H2 column density to be ∼ 1016 cm-2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "As stated earlier, over 800 features arising from the Lyman bands have been identified."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1e16",
+       "tokens": [
+        "1016"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "760",
+       "tokens": [
+        "760"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Eta Carinae",
+    "param": "spectral_type",
+    "value": "Luminous Blue Variable",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "current_mass",
+    "value": "100",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "mass_loss_rate",
+    "value": "1e-3",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.001,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": "current mass-loss rate",
+    "audit": {
+     "tokens": [
+      "10-3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "teff",
+    "value": "15000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15000,
+    "origin": "adopted",
+    "cited": "Verner et al. 2002",
+    "note": "radiation field of the primary B star adopted for modelling",
+    "audit": {
+     "tokens": [
+      "15000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "binarity",
+    "value": "binary: luminous B star plus a less luminous O or WN star, 5.54 yr period",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli 1996",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2005,
+ "audit_summary": {
+  "exact": 4
+ }
+}

@@ -1,0 +1,509 @@
+{
+ "bibcode": "2005A&A...436..155C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b6e11b9d4b47cbbd218571ec831f565d28b66a97d4be66dfc88110ea3e711d13",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 52386,
+    "sha256": "0014f597b8448584f66422b00725572baa78098916c79e61d46e3e245ad1bafa"
+   }
+  },
+  "source_sha256": "0014f597b8448584f66422b00725572baa78098916c79e61d46e3e245ad1bafa",
+  "started": "2026-10-08T13:39:12+00:00",
+  "finished": "2026-10-08T13:39:45+00:00",
+  "conversation_id": "89c70ad7-edbf-45cc-aa9a-6d32415a4f0e",
+  "usage": {
+   "input_tokens": 30799,
+   "output_tokens": 2319,
+   "thinking_tokens": 810,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 26010,
+   "total_tokens": 33118,
+   "cost_usd": 0.25542539999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-08T13:39:32+00:00",
+    "seconds": 20.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "89c70ad7-edbf-45cc-aa9a-6d32415a4f0e",
+    "usage": {
+     "input_tokens": 30799,
+     "output_tokens": 2319,
+     "thinking_tokens": 810,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 26010,
+     "total_tokens": 33118,
+     "cost_usd": 0.25542539999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "11c2d63001aeb19f1950f13d74488f87b6b18f7877c03059328bce0c307471d5",
+   "notes": "Added WR 23 bubble parameters (H I expansion and systemic velocity, dynamical age, ionized shell mass and radius); no molecular records or quantities were missing.",
+   "added": [
+    "parameter WR 23 expansion_velocity=10",
+    "parameter WR 23 systemic_velocity=-17",
+    "parameter WR 23 age=7e5",
+    "parameter WR 23 shell_mass=500-680",
+    "parameter WR 23 shell_size=9.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-08T13:39:45+00:00",
+     "seconds": 12.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "df0f818f-8a53-44cc-bb1b-d4a6ea26dddc",
+     "usage": {
+      "input_tokens": 53099,
+      "output_tokens": 1249,
+      "thinking_tokens": 335,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 49790,
+      "total_tokens": 54348,
+      "cost_usd": 0.4239694
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2005A&A...436..155C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses CO(1-0) survey data and finds a molecular cavity and shell around the wind-blown bubble of the Wolf-Rayet star WR 23, which it attributes to the action of the star.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 5.2",
+    "quote": "The agreement both in velocity between the H and CO shells and in position among the H, CO and IR shells indicate that the voids and shells observed in the distributions of the neutral components (H, CO and dust) are the neutral gas counterparts of the optical ring nebula"
+   }
+  },
+  "targets": [
+   "WR 23"
+  ],
+  "paper_notes": "The paper studies H I 21 cm (SGPS), IRAS and CO(1-0) data (Dame et al. 2001 survey) around WR 23 (WC6) and the O8V star LSS 1887. One CO record is extracted for the wind-blown molecular cavity and shell around WR 23. LSS 1887 is a main-sequence O star, so it is not included, and the paper derives no molecular quantities.",
+  "observations": [
+   {
+    "targets": [
+     "WR 23"
+    ],
+    "facility": "CfA/Dame et al. (2001) CO survey, CO(1-0)",
+    "spectral_coverage": "CO(1-0); velocity coverage (-160, +160) km s-1",
+    "sensitivity": "0.2 K",
+    "beam": "8. ′ 8",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| RMS noise level     | 0.2 K               |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 23",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "molecular cavity and surrounding shell coincident with the H I bubble around Anon (WR 23), -24.1 to -5.9 km/s; swept-up interstellar gas",
+    "facility": "CfA/Dame et al. (2001) CO survey",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 5.2",
+     "quote": "Figure 4 reveals a region lacking molecular material almost coincident with both the H voids linked to WR23 and the one centered at higher galactic latitudes"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 23",
+    "param": "spectral_type",
+    "value": "WC6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": ""
+   },
+   {
+    "target": "WR 23",
+    "param": "distance",
+    "value": "2.5 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "adopted from published Car OB1 distances"
+   },
+   {
+    "target": "WR 23",
+    "param": "distance",
+    "value": "3.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.2,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "based on Tr 14/Tr 16 distances"
+   },
+   {
+    "target": "WR 23",
+    "param": "mass_loss_rate",
+    "value": "1.3e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 1.3e-05,
+    "origin": "adopted",
+    "cited": "Nugis & Lamers 2000",
+    "note": ""
+   },
+   {
+    "target": "WR 23",
+    "param": "expansion_velocity",
+    "value": "2250",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2250,
+    "origin": "adopted",
+    "cited": "Eenens & Williams 1994",
+    "note": "terminal wind velocity"
+   },
+   {
+    "target": "WR 23",
+    "param": "shell_size",
+    "value": "13.3",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 13.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the H I bubble"
+   },
+   {
+    "target": "WR 23",
+    "param": "shell_mass",
+    "value": "830",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 830,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "swept-up atomic mass of the H I bubble"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2005A&A...436..155C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses CO(1-0) survey data and finds a molecular cavity and shell around the wind-blown bubble of the Wolf-Rayet star WR 23, which it attributes to the action of the star.\",\"evidence\":{\"page\":4,\"location\":\"Sect. 5.2\",\"quote\":\"The agreement both in velocity between the H and CO shells and in position among the H, CO and IR shells indicate that the voids and shells observed in the distributions of the neutral components (H, CO and dust) are the neutral gas counterparts of the optical ring nebula\"}},\"targets\":[\"WR 23\"],\"paper_notes\":\"The paper studies H I 21 cm (SGPS), IRAS and CO(1-0) data (Dame et al. 2001 survey) around WR 23 (WC6) and the O8V star LSS 1887. One CO record is extracted for the wind-blown molecular cavity and shell around WR 23. LSS 1887 is a main-sequence O star, so it is not included, and the paper derives no molecular quantities.\",\"observations\":[{\"targets\":[\"WR 23\"],\"facility\":\"CfA/Dame et al. (2001) CO survey, CO(1-0)\",\"spectral_coverage\":\"CO(1-0); velocity coverage (-160, +160) km s-1\",\"sensitivity\":\"0.2 K\",\"beam\":\"8. ′ 8\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| RMS noise level     | 0.2 K               |\"}}],\"records\":[{\"target\":\"WR 23\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"molecular cavity and surrounding shell coincident with the H I bubble around Anon (WR 23), -24.1 to -5.9 km/s; swept-up interstellar gas\",\"facility\":\"CfA/Dame et al. (2001) CO survey\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 5.2\",\"quote\":\"Figure 4 reveals a region lacking molecular material almost coincident with both the H voids linked to WR23 and the one centered at higher galactic latitudes\"}}],\"stellar_parameters\":[{\"target\":\"WR 23\",\"param\":\"spectral_type\",\"value\":\"WC6\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van der Hucht 2001\",\"note\":\"\"},{\"target\":\"WR 23\",\"param\":\"distance\",\"value\":\"2.5 ± 0.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"adopted from published Car OB1 distances\"},{\"target\":\"WR 23\",\"param\":\"distance\",\"value\":\"3.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.2,\"origin\":\"adopted\",\"cited\":\"van der Hucht 2001\",\"note\":\"based on Tr 14/Tr 16 distances\"},{\"target\":\"WR 23\",\"param\":\"mass_loss_rate\",\"value\":\"1.3e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.000013,\"origin\":\"adopted\",\"cited\":\"Nugis & Lamers 2000\",\"note\":\"\"},{\"target\":\"WR 23\",\"param\":\"expansion_velocity\",\"value\":\"2250\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":2250,\"origin\":\"adopted\",\"cited\":\"Eenens & Williams 1994\",\"note\":\"terminal wind velocity\"},{\"target\":\"WR 23\",\"param\":\"shell_size\",\"value\":\"13.3\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":13.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"radius of the H I bubble\"},{\"target\":\"WR 23\",\"param\":\"shell_mass\",\"value\":\"830\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":830,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"swept-up atomic mass of the H I bubble\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2005A&A...436..155C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses CO(1-0) survey data and finds a molecular cavity and shell around the wind-blown bubble of the Wolf-Rayet star WR 23, which it attributes to the action of the star.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 5.2",
+    "quote": "The agreement both in velocity between the H and CO shells and in position among the H, CO and IR shells indicate that the voids and shells observed in the distributions of the neutral components (H, CO and dust) are the neutral gas counterparts of the optical ring nebula"
+   },
+   "audit": {
+    "verdict": "fuzzy",
+    "page": 4,
+    "similarity": 1.0
+   }
+  },
+  "targets": [
+   "WR 23"
+  ],
+  "paper_notes": "The paper studies H I 21 cm (SGPS), IRAS and CO(1-0) data (Dame et al. 2001 survey) around WR 23 (WC6) and the O8V star LSS 1887. One CO record is extracted for the wind-blown molecular cavity and shell around WR 23. LSS 1887 is a main-sequence O star, so it is not included, and the paper derives no molecular quantities.",
+  "observations": [
+   {
+    "targets": [
+     "WR 23"
+    ],
+    "facility": "CfA/Dame et al. (2001) CO survey, CO(1-0)",
+    "spectral_coverage": "CO(1-0); velocity coverage (-160, +160) km s-1",
+    "sensitivity": "0.2 K",
+    "beam": "8. ′ 8",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| RMS noise level     | 0.2 K               |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 23",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "molecular cavity and surrounding shell coincident with the H I bubble around Anon (WR 23), -24.1 to -5.9 km/s; swept-up interstellar gas",
+    "facility": "CfA/Dame et al. (2001) CO survey",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 5.2",
+     "quote": "Figure 4 reveals a region lacking molecular material almost coincident with both the H voids linked to WR23 and the one centered at higher galactic latitudes"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 4,
+      "similarity": 1.0
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 23",
+    "param": "spectral_type",
+    "value": "WC6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "distance",
+    "value": "2.5 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "adopted from published Car OB1 distances",
+    "audit": {
+     "tokens": [
+      "2.5",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "distance",
+    "value": "3.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.2,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "based on Tr 14/Tr 16 distances",
+    "audit": {
+     "tokens": [
+      "3.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "mass_loss_rate",
+    "value": "1.3e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 1.3e-05,
+    "origin": "adopted",
+    "cited": "Nugis & Lamers 2000",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "expansion_velocity",
+    "value": "2250",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2250,
+    "origin": "adopted",
+    "cited": "Eenens & Williams 1994",
+    "note": "terminal wind velocity",
+    "audit": {
+     "tokens": [
+      "2250"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "shell_size",
+    "value": "13.3",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 13.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the H I bubble",
+    "audit": {
+     "tokens": [
+      "13.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "shell_mass",
+    "value": "830",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 830,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "swept-up atomic mass of the H I bubble",
+    "audit": {
+     "tokens": [
+      "830"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "expansion_velocity",
+    "value": "10",
+    "unit": "km s-1",
+    "limit": "lower",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity of the H I bubble (lower limit, Table 2)",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "systemic_velocity",
+    "value": "-17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "H I systemic velocity of the bubble (LSR)",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "age",
+    "value": "7e5",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 700000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of the H I bubble",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "shell_mass",
+    "value": "500-680",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 590,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ionized mass of the ring nebula Anon (WR 23)",
+    "audit": {
+     "tokens": [
+      "500",
+      "680"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 23",
+    "param": "shell_size",
+    "value": "9.5",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 9.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "linear radius of the ionized nebula",
+    "audit": {
+     "tokens": [
+      "9.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2005,
+ "audit_summary": {
+  "fuzzy": 1
+ }
+}

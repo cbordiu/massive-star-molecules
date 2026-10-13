@@ -1,0 +1,628 @@
+{
+ "bibcode": "2005PASJ...57L..25D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "7e5684e0d512b42139750627c04a116f9fc016c91ceefe85883350c0930cb9fa",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 24097,
+    "sha256": "01aa3465d4fc50a95966af7818b4f944b5380954d0f200fbfbcedcb723f8e14d"
+   }
+  },
+  "source_sha256": "01aa3465d4fc50a95966af7818b4f944b5380954d0f200fbfbcedcb723f8e14d",
+  "started": "2026-10-08T13:24:48+00:00",
+  "finished": "2026-10-08T13:25:30+00:00",
+  "conversation_id": "c48099f9-429c-4fb9-8a74-28ba59881d68",
+  "usage": {
+   "input_tokens": 19639,
+   "output_tokens": 2700,
+   "thinking_tokens": 720,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 14850,
+   "total_tokens": 22339,
+   "cost_usd": 0.17376540000000001
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-08T13:25:11+00:00",
+    "seconds": 22.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c48099f9-429c-4fb9-8a74-28ba59881d68",
+    "usage": {
+     "input_tokens": 19639,
+     "output_tokens": 2700,
+     "thinking_tokens": 720,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 14850,
+     "total_tokens": 22339,
+     "cost_usd": 0.17376540000000001
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "bbd42831b5b90b796988d48d5048b324b43ee9270bfcc68a7d8d9ca2675f194f",
+   "notes": "Added missing stellar parameters: the optical systemic velocities, the assumed 20 km/s outflow, the 7-8 kpc flux-based distance, the progenitor binary and the earlier A-F supergiant type for V838 Mon, plus the 'a few kpc' distance for V4332 Sgr; no molecular records were missing.",
+   "added": [
+    "parameter V838 Mon systemic_velocity=55-65",
+    "parameter V838 Mon systemic_velocity=42-52",
+    "parameter V838 Mon expansion_velocity=20",
+    "parameter V838 Mon distance=7-8",
+    "parameter V838 Mon binarity=progenitor binary of two main-sequence stars such as B1.5V and B3V",
+    "parameter V838 Mon spectral_type=A-F supergiant",
+    "parameter V4332 Sgr distance=a few"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-08T13:25:30+00:00",
+     "seconds": 18.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6e46a465-31f9-4b30-b59a-ff50045baf9a",
+     "usage": {
+      "input_tokens": 31349,
+      "output_tokens": 1795,
+      "thinking_tokens": 394,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 28040,
+      "total_tokens": 33144,
+      "cost_usd": 0.2608894
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2005PASJ...57L..25D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Nobeyama 45-m SiO maser observations of V838 Mon, which it describes as a mass-losing M-type supergiant, and a non-detection toward V4332 Sgr.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 2",
+    "quote": "We detected SiO maser emission in both J = 1-0 v = 1 and 2 transitions at VLSR ∼ 54 km s-1 in V838 Mon in about 11 minutes on-source integration time."
+   }
+  },
+  "targets": [
+   "V838 Mon",
+   "V4332 Sgr"
+  ],
+  "paper_notes": "Nobeyama 45-m observations detected SiO J=1-0 v=1 and v=2 masers in the post-eruption M supergiant V838 Mon; the SiO J=2-1 v=1 line was not detected. SiO J=1-0 masers were also searched for in V4332 Sgr and not detected. These are maser lines only, so no quantities were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon",
+     "V4332 Sgr"
+    ],
+    "facility": "Nobeyama 45m SIS receiver, 43 GHz (AOS-H/AOS-W)",
+    "spectral_coverage": "SiO J = 1-0, v = 1 and 2 at 43.122 and 42.821 GHz",
+    "sensitivity": "rms 0.034-0.070 K (Ta*) (Table 1)",
+    "beam": "HPFBW about 40''",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "The first observation of V838 Mon with Nobeyama 45-m telescope was made on 2005 February 23 in the SiO maser lines (J = 1-0, v = 1 and 2) at 43.122 and 42.821 GHz, respectively. The half-power full beam width (HPFBW) was about 40′′ at 43 GHz."
+    }
+   },
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "Nobeyama 45m, 86 GHz",
+    "spectral_coverage": "SiO J = 2-1, v = 1 (86.243 GHz)",
+    "sensitivity": "rms 0.034 K (Ta*) (Table 1)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "A short follow-up observation with the same telescope was made on 2005 April 24 for V838 Mon in the SiO J =10, v = 1 and 2, and J = 2-1, v = 1 (86.243 GHz) lines."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J=1-0 v=1",
+     "J=1-0 v=2",
+     "J=2-1 v=1"
+    ],
+    "region": "outer envelope, a few stellar radii (SiO maser zone); J=2-1 v=1 not detected",
+    "facility": "Nobeyama 45m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We detected SiO maser emission in both J = 1-0 v = 1 and 2 transitions at VLSR ∼ 54 km s-1 in V838 Mon in about 11 minutes on-source integration time."
+    }
+   },
+   {
+    "target": "V4332 Sgr",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "J=1-0 v=1",
+     "J=1-0 v=2"
+    ],
+    "region": "",
+    "facility": "Nobeyama 45m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "No maser was detected in this star."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "54",
+    "unit": "km s-1 (VLSR)",
+    "limit": "approx",
+    "numeric": 54,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the SiO maser velocity"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "7",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "8-10",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 9,
+    "origin": "adopted",
+    "cited": "Munari et al. 2005",
+    "note": ""
+   },
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "M-type supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Munari et al. 2002",
+    "note": "after the 2002 eruption"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "B3V hot companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Munari et al. 2005",
+    "note": ""
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "1.0e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lane et al. 2005",
+    "note": "photospheric radius from near-IR interferometry at 2.2 µm"
+   },
+   {
+    "target": "V4332 Sgr",
+    "param": "spectral_type",
+    "value": "early M-type",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2005b",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2005PASJ...57L..25D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new Nobeyama 45-m SiO maser observations of V838 Mon, which it describes as a mass-losing M-type supergiant, and a non-detection toward V4332 Sgr.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We detected SiO maser emission in both J = 1-0 v = 1 and 2 transitions at VLSR ∼ 54 km s-1 in V838 Mon in about 11 minutes on-source integration time.\"}},\"targets\":[\"V838 Mon\",\"V4332 Sgr\"],\"paper_notes\":\"Nobeyama 45-m observations detected SiO J=1-0 v=1 and v=2 masers in the post-eruption M supergiant V838 Mon; the SiO J=2-1 v=1 line was not detected. SiO J=1-0 masers were also searched for in V4332 Sgr and not detected. These are maser lines only, so no quantities were extracted.\",\"observations\":[{\"targets\":[\"V838 Mon\",\"V4332 Sgr\"],\"facility\":\"Nobeyama 45m SIS receiver, 43 GHz (AOS-H/AOS-W)\",\"spectral_coverage\":\"SiO J = 1-0, v = 1 and 2 at 43.122 and 42.821 GHz\",\"sensitivity\":\"rms 0.034-0.070 K (Ta*) (Table 1)\",\"beam\":\"HPFBW about 40''\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"The first observation of V838 Mon with Nobeyama 45-m telescope was made on 2005 February 23 in the SiO maser lines (J = 1-0, v = 1 and 2) at 43.122 and 42.821 GHz, respectively. The half-power full beam width (HPFBW) was about 40′′ at 43 GHz.\"}},{\"targets\":[\"V838 Mon\"],\"facility\":\"Nobeyama 45m, 86 GHz\",\"spectral_coverage\":\"SiO J = 2-1, v = 1 (86.243 GHz)\",\"sensitivity\":\"rms 0.034 K (Ta*) (Table 1)\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"A short follow-up observation with the same telescope was made on 2005 April 24 for V838 Mon in the SiO J =10, v = 1 and 2, and J = 2-1, v = 1 (86.243 GHz) lines.\"}}],\"records\":[{\"target\":\"V838 Mon\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J=1-0 v=1\",\"J=1-0 v=2\",\"J=2-1 v=1\"],\"region\":\"outer envelope, a few stellar radii (SiO maser zone); J=2-1 v=1 not detected\",\"facility\":\"Nobeyama 45m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We detected SiO maser emission in both J = 1-0 v = 1 and 2 transitions at VLSR ∼ 54 km s-1 in V838 Mon in about 11 minutes on-source integration time.\"}},{\"target\":\"V4332 Sgr\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"J=1-0 v=1\",\"J=1-0 v=2\"],\"region\":\"\",\"facility\":\"Nobeyama 45m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"No maser was detected in this star.\"}}],\"stellar_parameters\":[{\"target\":\"V838 Mon\",\"param\":\"systemic_velocity\",\"value\":\"54\",\"unit\":\"km s-1 (VLSR)\",\"limit\":\"approx\",\"numeric\":54,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from the SiO maser velocity\"},{\"target\":\"V838 Mon\",\"param\":\"distance\",\"value\":\"7\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic distance\"},{\"target\":\"V838 Mon\",\"param\":\"distance\",\"value\":\"8-10\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":9,\"origin\":\"adopted\",\"cited\":\"Munari et al. 2005\",\"note\":\"\"},{\"target\":\"V838 Mon\",\"param\":\"spectral_type\",\"value\":\"M-type supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Munari et al. 2002\",\"note\":\"after the 2002 eruption\"},{\"target\":\"V838 Mon\",\"param\":\"binarity\",\"value\":\"B3V hot companion\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Munari et al. 2005\",\"note\":\"\"},{\"target\":\"V838 Mon\",\"param\":\"radius\",\"value\":\"1.0e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Lane et al. 2005\",\"note\":\"photospheric radius from near-IR interferometry at 2.2 µm\"},{\"target\":\"V4332 Sgr\",\"param\":\"spectral_type\",\"value\":\"early M-type\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Tylenda et al. 2005b\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2005PASJ...57L..25D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Nobeyama 45-m SiO maser observations of V838 Mon, which it describes as a mass-losing M-type supergiant, and a non-detection toward V4332 Sgr.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 2",
+    "quote": "We detected SiO maser emission in both J = 1-0 v = 1 and 2 transitions at VLSR ∼ 54 km s-1 in V838 Mon in about 11 minutes on-source integration time."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "V838 Mon",
+   "V4332 Sgr"
+  ],
+  "paper_notes": "Nobeyama 45-m observations detected SiO J=1-0 v=1 and v=2 masers in the post-eruption M supergiant V838 Mon; the SiO J=2-1 v=1 line was not detected. SiO J=1-0 masers were also searched for in V4332 Sgr and not detected. These are maser lines only, so no quantities were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon",
+     "V4332 Sgr"
+    ],
+    "facility": "Nobeyama 45m SIS receiver, 43 GHz (AOS-H/AOS-W)",
+    "spectral_coverage": "SiO J = 1-0, v = 1 and 2 at 43.122 and 42.821 GHz",
+    "sensitivity": "rms 0.034-0.070 K (Ta*) (Table 1)",
+    "beam": "HPFBW about 40''",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "The first observation of V838 Mon with Nobeyama 45-m telescope was made on 2005 February 23 in the SiO maser lines (J = 1-0, v = 1 and 2) at 43.122 and 42.821 GHz, respectively. The half-power full beam width (HPFBW) was about 40′′ at 43 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "Nobeyama 45m, 86 GHz",
+    "spectral_coverage": "SiO J = 2-1, v = 1 (86.243 GHz)",
+    "sensitivity": "rms 0.034 K (Ta*) (Table 1)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "A short follow-up observation with the same telescope was made on 2005 April 24 for V838 Mon in the SiO J =10, v = 1 and 2, and J = 2-1, v = 1 (86.243 GHz) lines."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J=1-0 v=1",
+     "J=1-0 v=2",
+     "J=2-1 v=1"
+    ],
+    "region": "outer envelope, a few stellar radii (SiO maser zone); J=2-1 v=1 not detected",
+    "facility": "Nobeyama 45m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We detected SiO maser emission in both J = 1-0 v = 1 and 2 transitions at VLSR ∼ 54 km s-1 in V838 Mon in about 11 minutes on-source integration time."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V4332 Sgr",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "J=1-0 v=1",
+     "J=1-0 v=2"
+    ],
+    "region": "",
+    "facility": "Nobeyama 45m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "No maser was detected in this star."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "54",
+    "unit": "km s-1 (VLSR)",
+    "limit": "approx",
+    "numeric": 54,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the SiO maser velocity",
+    "audit": {
+     "tokens": [
+      "54"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "7",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "8-10",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 9,
+    "origin": "adopted",
+    "cited": "Munari et al. 2005",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8",
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "M-type supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Munari et al. 2002",
+    "note": "after the 2002 eruption",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "B3V hot companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Munari et al. 2005",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "1.0e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lane et al. 2005",
+    "note": "photospheric radius from near-IR interferometry at 2.2 µm",
+    "audit": {
+     "tokens": [
+      "1014"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V4332 Sgr",
+    "param": "spectral_type",
+    "value": "early M-type",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2005b",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "55-65",
+    "unit": "km s-1 (Vhelio)",
+    "limit": "range",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Kipper et al. 2004; Tylenda et al. 2005a",
+    "note": "from P-Cygni-type optical spectra; corresponds to VLSR = 42-52 km s-1",
+    "audit": {
+     "tokens": [
+      "55",
+      "65"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "42-52",
+    "unit": "km s-1 (VLSR)",
+    "limit": "range",
+    "numeric": 47,
+    "origin": "adopted",
+    "cited": "Kipper et al. 2004; Tylenda et al. 2005a",
+    "note": "optical estimate converted to LSR",
+    "audit": {
+     "tokens": [
+      "42",
+      "52"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumed outflow velocity used in the crossing-length argument",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "7-8",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 7.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "distance consistent with the measured maser flux density",
+    "audit": {
+     "tokens": [
+      "7",
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "progenitor binary of two main-sequence stars such as B1.5V and B3V",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Tylenda et al. (2005a)",
+    "note": "merger scenario",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "A-F supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Munari et al. 2002; Crause et al. 2003",
+    "note": "at optical maximum in 2002, before evolving to M-type",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V4332 Sgr",
+    "param": "distance",
+    "value": "a few",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "inferred distance",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2005,
+ "audit_summary": {
+  "exact": 2
+ }
+}
