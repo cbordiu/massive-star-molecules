@@ -1,0 +1,1127 @@
+{
+ "bibcode": "2006ApJ...645.1448T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "e7125358b3eddb94c6014c37b22eb514c6e3d77646a7c8e0a683ff9cb3dec21d",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 95636,
+    "sha256": "fe43e4f08776cb2ed8ae28884fb2184368df617f06315a7287069e7cb3a3ea69"
+   }
+  },
+  "source_sha256": "fe43e4f08776cb2ed8ae28884fb2184368df617f06315a7287069e7cb3a3ea69",
+  "started": "2026-10-13T12:03:15+00:00",
+  "finished": "2026-10-13T12:04:22+00:00",
+  "conversation_id": "b5bd1376-26fa-4708-81e0-53f16e4d4bb0",
+  "usage": {
+   "input_tokens": 45330,
+   "output_tokens": 5644,
+   "thinking_tokens": 1540,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 40541,
+   "total_tokens": 50974,
+   "cost_usd": 0.4381734
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T12:03:58+00:00",
+    "seconds": 42.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "b5bd1376-26fa-4708-81e0-53f16e4d4bb0",
+    "usage": {
+     "input_tokens": 45330,
+     "output_tokens": 5644,
+     "thinking_tokens": 1540,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 40541,
+     "total_tokens": 50974,
+     "cost_usd": 0.4381734
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b7df41f6d1212c6f87667177b6e7574409f9ff90892f83ddadda2c8ff8b8a312",
+   "notes": "Added the derived hydrogen column density to µ Cep H2O, plus the µ Cep molsphere mass and the molsphere inner radii of both stars as stellar parameters.",
+   "added": [
+    "quantity µ Cephei H2O other=1e24",
+    "parameter µ Cephei shell_mass=10-4",
+    "parameter µ Cephei shell_size=2.0",
+    "parameter α Orionis shell_size=1.3"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T12:04:22+00:00",
+     "seconds": 24.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "3a6e27ba-63d2-44d2-886b-dad9ab6a44df",
+     "usage": {
+      "input_tokens": 172883,
+      "output_tokens": 2834,
+      "thinking_tokens": 825,
+      "cache_read_tokens": 88702,
+      "cache_write_tokens": 84177,
+      "total_tokens": 175717,
+      "cost_usd": 0.7478524
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2006ApJ...645.1448T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses Stratoscope II and ISO SWS spectra and interferometric visibilities of two red supergiants. It derives H2O and CO column densities and excitation temperatures for their circumstellar molecular layer (molsphere).",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "the basic parameters of the molsphere are estimated to be: excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2 , and located at about one stellar radii above the photosphere or Rin ≈ 2.0R∗"
+   }
+  },
+  "targets": [
+   "µ Cephei",
+   "α Orionis"
+  ],
+  "paper_notes": "The paper models existing Stratoscope II near-IR spectra, ISO SWS 6–8 µm spectra and K-band interferometric visibilities of µ Cep and α Ori with a molsphere model containing H2O and CO. Records hold the best-model column densities and excitation temperatures (Model C for µ Cep, Model H for α Ori). SiO was discussed only qualitatively and was not modelled in the molsphere, so it has no record.",
+  "observations": [
+   {
+    "targets": [
+     "µ Cephei",
+     "α Orionis"
+    ],
+    "facility": "Stratoscope II near-infrared spectrophotometry (R ≈ 200)",
+    "spectral_coverage": "H2O 1.4 and 1.9 µm bands",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.1",
+     "quote": "the near infrared spectrum observed by Stratoscope including the H2O 1.4 and 1.9 µm bands can be well matched with our prediction based on the Model A"
+    }
+   },
+   {
+    "targets": [
+     "µ Cephei",
+     "α Orionis"
+    ],
+    "facility": "ISO SWS (R ≈ 1600)",
+    "spectral_coverage": "6 - 7µm region (H2O ν2 bands); SiO fundamental near 8 µm for α Ori",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.3",
+     "quote": "We also evaluate the spectrum in the 6 - 7µm region for Ncol(H2O)= 2.8 × 1020 cm-2 and compared with the ISO data in Fig.7c."
+    }
+   },
+   {
+    "targets": [
+     "µ Cephei"
+    ],
+    "facility": "Narrow-band K interferometry (Perrin et al. 2005; K203, K215, K222, K239)",
+    "spectral_coverage": "four narrow band regions within the K band (2.03, 2.15, 2.22, 2.39 µm)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1",
+     "quote": "We now examine this model of the photosphere-molsphere with the recent visibility data for the four narrow band regions within the K band by Perrin et al. (2005)."
+    }
+   },
+   {
+    "targets": [
+     "α Orionis"
+    ],
+    "facility": "K-band interferometry (Perrin et al. 2004a)",
+    "spectral_coverage": "wide band K filter",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 4.2",
+     "quote": "For α Orionis, the visibility data at the narrow bands as for µ Cephei are not yet known, but those at the wide band K filter are available (Perrin et al. 2004a)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "µ Cephei",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1.4 µm band",
+     "1.9 µm band",
+     "ν2 band (6.3 µm)"
+    ],
+    "region": "molsphere, inner radius ≈ 2.0 R*",
+    "facility": "Stratoscope II; ISO SWS; K-band interferometry",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.0e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "isothermal spherical molsphere model (Model C), fitted to spectra and visibilities",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1600",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "molsphere model (Model C)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.1",
+     "quote": "The tendency that the H2Oν2 bands appear in emission can be well reproduced with our Model A, but the predicted emission is still not strong enough to explain the observed spectrum in the region around 6.8µm."
+    }
+   },
+   {
+    "target": "µ Cephei",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone bands (2.3-2.5 µm)",
+     "second overtone bands (1.7 µm)"
+    ],
+    "region": "molsphere, inner radius ≈ 2.0 R*",
+    "facility": "Stratoscope II; K-band interferometry",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.0e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "assumed equal to the H2O column density in the molsphere model (Model C)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1600",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "molsphere model (Model C)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.1",
+     "quote": "This is clearly seen in the CO first overtone bands around 2.5µm, whose excess absorption was too large in the previous analysis"
+    }
+   },
+   {
+    "target": "α Orionis",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1.4 µm band",
+     "1.9 µm band",
+     "ν2 band (6.3-6.6 µm)"
+    ],
+    "region": "molsphere, inner radius ≈ 1.3 R*",
+    "facility": "Stratoscope II; ISO SWS; K-band interferometry",
+    "observations": [
+     0,
+     1,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "molsphere model (Model H), from the 1.4 and 1.9 µm bands",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 4.2",
+       "quote": "we believe that the column density of H2O can be well fixed from the strengths of the 1.4 and 1.9µm bands to be Ncol ≈ 1020 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2250",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "molsphere model (Model H)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "its molsphere is closer to the photosphere (Rin ≈ 1.3R∗) with higher gas temperature (Tex ≈ 2250K) and lower gas column density (Ncol ≈ 1020 cm-2 )"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. 4.2",
+     "quote": "we believe that the column density of H2O can be well fixed from the strengths of the 1.4 and 1.9µm bands to be Ncol ≈ 1020 cm-2"
+    }
+   },
+   {
+    "target": "α Orionis",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone bands"
+    ],
+    "region": "molsphere, inner radius ≈ 1.3 R*",
+    "facility": "Stratoscope II; K-band interferometry",
+    "observations": [
+     0,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "assumed equal to the H2O column density in the molsphere model (Models E-H)",
+      "evidence": {
+       "page": 33,
+       "location": "Table 4",
+       "quote": "| Ncol(CO)/1020 cm-2  |       1.0 |       1.0 |       1.0 |       1.0 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2250",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "molsphere model (Model H)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "its molsphere is closer to the photosphere (Rin ≈ 1.3R∗) with higher gas temperature (Tex ≈ 2250K) and lower gas column density (Ncol ≈ 1020 cm-2 )"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 4.2",
+     "quote": "we may conclude that the molsphere of Betelgeuse is characterized by the rather compact size (Rin ≈ 1.3R∗ ), rather high temperature (Tex ≈ 2250K) and modest column density (Ncol ≈ 1020 cm-2 )"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "µ Cephei",
+    "param": "spectral_type",
+    "value": "M2 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "µ Cephei",
+    "param": "teff",
+    "value": "3800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3800,
+    "origin": "adopted",
+    "cited": "Perrin et al. 2005",
+    "note": "chosen based on the 3789 K measured by Perrin et al. 2005"
+   },
+   {
+    "target": "µ Cephei",
+    "param": "current_mass",
+    "value": "15.0",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "model assumption, Table 1"
+   },
+   {
+    "target": "µ Cephei",
+    "param": "radius",
+    "value": "650",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "adopted",
+    "cited": "",
+    "note": "model assumption, Table 1"
+   },
+   {
+    "target": "µ Cephei",
+    "param": "mass_loss_rate",
+    "value": "10-7",
+    "unit": "M_sun year-1",
+    "limit": "approx",
+    "numeric": 1e-07,
+    "origin": "adopted",
+    "cited": "Josselin et al. 2000",
+    "note": ""
+   },
+   {
+    "target": "α Orionis",
+    "param": "spectral_type",
+    "value": "M2 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "α Orionis",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "adopted",
+    "cited": "Dyck et al. 1992, 1996, 1998; Perrin et al. 2004a",
+    "note": ""
+   },
+   {
+    "target": "α Orionis",
+    "param": "current_mass",
+    "value": "15.0",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "model assumption, Table 1"
+   },
+   {
+    "target": "α Orionis",
+    "param": "radius",
+    "value": "650",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "adopted",
+    "cited": "",
+    "note": "model assumption, Table 1"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJ...645.1448T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses Stratoscope II and ISO SWS spectra and interferometric visibilities of two red supergiants. It derives H2O and CO column densities and excitation temperatures for their circumstellar molecular layer (molsphere).\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"the basic parameters of the molsphere are estimated to be: excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2 , and located at about one stellar radii above the photosphere or Rin ≈ 2.0R∗\"}},\"targets\":[\"µ Cephei\",\"α Orionis\"],\"paper_notes\":\"The paper models existing Stratoscope II near-IR spectra, ISO SWS 6–8 µm spectra and K-band interferometric visibilities of µ Cep and α Ori with a molsphere model containing H2O and CO. Records hold the best-model column densities and excitation temperatures (Model C for µ Cep, Model H for α Ori). SiO was discussed only qualitatively and was not modelled in the molsphere, so it has no record.\",\"observations\":[{\"targets\":[\"µ Cephei\",\"α Orionis\"],\"facility\":\"Stratoscope II near-infrared spectrophotometry (R ≈ 200)\",\"spectral_coverage\":\"H2O 1.4 and 1.9 µm bands\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":10,\"location\":\"Sect. 3.1\",\"quote\":\"the near infrared spectrum observed by Stratoscope including the H2O 1.4 and 1.9 µm bands can be well matched with our prediction based on the Model A\"}},{\"targets\":[\"µ Cephei\",\"α Orionis\"],\"facility\":\"ISO SWS (R ≈ 1600)\",\"spectral_coverage\":\"6 - 7µm region (H2O ν2 bands); SiO fundamental near 8 µm for α Ori\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.3\",\"quote\":\"We also evaluate the spectrum in the 6 - 7µm region for Ncol(H2O)= 2.8 × 1020 cm-2 and compared with the ISO data in Fig.7c.\"}},{\"targets\":[\"µ Cephei\"],\"facility\":\"Narrow-band K interferometry (Perrin et al. 2005; K203, K215, K222, K239)\",\"spectral_coverage\":\"four narrow band regions within the K band (2.03, 2.15, 2.22, 2.39 µm)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.1\",\"quote\":\"We now examine this model of the photosphere-molsphere with the recent visibility data for the four narrow band regions within the K band by Perrin et al. (2005).\"}},{\"targets\":[\"α Orionis\"],\"facility\":\"K-band interferometry (Perrin et al. 2004a)\",\"spectral_coverage\":\"wide band K filter\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":19,\"location\":\"Sect. 4.2\",\"quote\":\"For α Orionis, the visibility data at the narrow bands as for µ Cephei are not yet known, but those at the wide band K filter are available (Perrin et al. 2004a).\"}}],\"records\":[{\"target\":\"µ Cephei\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"1.4 µm band\",\"1.9 µm band\",\"ν2 band (6.3 µm)\"],\"region\":\"molsphere, inner radius ≈ 2.0 R*\",\"facility\":\"Stratoscope II; ISO SWS; K-band interferometry\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.0e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"isothermal spherical molsphere model (Model C), fitted to spectra and visibilities\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"1600\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"molsphere model (Model C)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.1\",\"quote\":\"The tendency that the H2Oν2 bands appear in emission can be well reproduced with our Model A, but the predicted emission is still not strong enough to explain the observed spectrum in the region around 6.8µm.\"}},{\"target\":\"µ Cephei\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone bands (2.3-2.5 µm)\",\"second overtone bands (1.7 µm)\"],\"region\":\"molsphere, inner radius ≈ 2.0 R*\",\"facility\":\"Stratoscope II; K-band interferometry\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.0e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"assumed equal to the H2O column density in the molsphere model (Model C)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"1600\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"molsphere model (Model C)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 3.1\",\"quote\":\"This is clearly seen in the CO first overtone bands around 2.5µm, whose excess absorption was too large in the previous analysis\"}},{\"target\":\"α Orionis\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"1.4 µm band\",\"1.9 µm band\",\"ν2 band (6.3-6.6 µm)\"],\"region\":\"molsphere, inner radius ≈ 1.3 R*\",\"facility\":\"Stratoscope II; ISO SWS; K-band interferometry\",\"observations\":[0,1,3],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"molsphere model (Model H), from the 1.4 and 1.9 µm bands\",\"evidence\":{\"page\":17,\"location\":\"Sect. 4.2\",\"quote\":\"we believe that the column density of H2O can be well fixed from the strengths of the 1.4 and 1.9µm bands to be Ncol ≈ 1020 cm-2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"2250\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"molsphere model (Model H)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"its molsphere is closer to the photosphere (Rin ≈ 1.3R∗) with higher gas temperature (Tex ≈ 2250K) and lower gas column density (Ncol ≈ 1020 cm-2 )\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Sect. 4.2\",\"quote\":\"we believe that the column density of H2O can be well fixed from the strengths of the 1.4 and 1.9µm bands to be Ncol ≈ 1020 cm-2\"}},{\"target\":\"α Orionis\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone bands\"],\"region\":\"molsphere, inner radius ≈ 1.3 R*\",\"facility\":\"Stratoscope II; K-band interferometry\",\"observations\":[0,3],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.0e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"assumed equal to the H2O column density in the molsphere model (Models E-H)\",\"evidence\":{\"page\":33,\"location\":\"Table 4\",\"quote\":\"| Ncol(CO)/1020 cm-2  |       1.0 |       1.0 |       1.0 |       1.0 |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"2250\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"molsphere model (Model H)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"its molsphere is closer to the photosphere (Rin ≈ 1.3R∗) with higher gas temperature (Tex ≈ 2250K) and lower gas column density (Ncol ≈ 1020 cm-2 )\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Sect. 4.2\",\"quote\":\"we may conclude that the molsphere of Betelgeuse is characterized by the rather compact size (Rin ≈ 1.3R∗ ), rather high temperature (Tex ≈ 2250K) and modest column density (Ncol ≈ 1020 cm-2 )\"}}],\"stellar_parameters\":[{\"target\":\"µ Cephei\",\"param\":\"spectral_type\",\"value\":\"M2 supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"µ Cephei\",\"param\":\"teff\",\"value\":\"3800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3800,\"origin\":\"adopted\",\"cited\":\"Perrin et al. 2005\",\"note\":\"chosen based on the 3789 K measured by Perrin et al. 2005\"},{\"target\":\"µ Cephei\",\"param\":\"current_mass\",\"value\":\"15.0\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"model assumption, Table 1\"},{\"target\":\"µ Cephei\",\"param\":\"radius\",\"value\":\"650\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":650,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"model assumption, Table 1\"},{\"target\":\"µ Cephei\",\"param\":\"mass_loss_rate\",\"value\":\"10-7\",\"unit\":\"M_sun year-1\",\"limit\":\"approx\",\"numeric\":1e-7,\"origin\":\"adopted\",\"cited\":\"Josselin et al. 2000\",\"note\":\"\"},{\"target\":\"α Orionis\",\"param\":\"spectral_type\",\"value\":\"M2 supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"α Orionis\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Dyck et al. 1992, 1996, 1998; Perrin et al. 2004a\",\"note\":\"\"},{\"target\":\"α Orionis\",\"param\":\"current_mass\",\"value\":\"15.0\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"model assumption, Table 1\"},{\"target\":\"α Orionis\",\"param\":\"radius\",\"value\":\"650\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":650,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"model assumption, Table 1\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006ApJ...645.1448T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses Stratoscope II and ISO SWS spectra and interferometric visibilities of two red supergiants. It derives H2O and CO column densities and excitation temperatures for their circumstellar molecular layer (molsphere).",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "the basic parameters of the molsphere are estimated to be: excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2 , and located at about one stellar radii above the photosphere or Rin ≈ 2.0R∗"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "µ Cephei",
+   "α Orionis"
+  ],
+  "paper_notes": "The paper models existing Stratoscope II near-IR spectra, ISO SWS 6–8 µm spectra and K-band interferometric visibilities of µ Cep and α Ori with a molsphere model containing H2O and CO. Records hold the best-model column densities and excitation temperatures (Model C for µ Cep, Model H for α Ori). SiO was discussed only qualitatively and was not modelled in the molsphere, so it has no record.",
+  "observations": [
+   {
+    "targets": [
+     "µ Cephei",
+     "α Orionis"
+    ],
+    "facility": "Stratoscope II near-infrared spectrophotometry (R ≈ 200)",
+    "spectral_coverage": "H2O 1.4 and 1.9 µm bands",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.1",
+     "quote": "the near infrared spectrum observed by Stratoscope including the H2O 1.4 and 1.9 µm bands can be well matched with our prediction based on the Model A"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 10
+    }
+   },
+   {
+    "targets": [
+     "µ Cephei",
+     "α Orionis"
+    ],
+    "facility": "ISO SWS (R ≈ 1600)",
+    "spectral_coverage": "6 - 7µm region (H2O ν2 bands); SiO fundamental near 8 µm for α Ori",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.3",
+     "quote": "We also evaluate the spectrum in the 6 - 7µm region for Ncol(H2O)= 2.8 × 1020 cm-2 and compared with the ISO data in Fig.7c."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 15
+    }
+   },
+   {
+    "targets": [
+     "µ Cephei"
+    ],
+    "facility": "Narrow-band K interferometry (Perrin et al. 2005; K203, K215, K222, K239)",
+    "spectral_coverage": "four narrow band regions within the K band (2.03, 2.15, 2.22, 2.39 µm)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.1",
+     "quote": "We now examine this model of the photosphere-molsphere with the recent visibility data for the four narrow band regions within the K band by Perrin et al. (2005)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 9
+    }
+   },
+   {
+    "targets": [
+     "α Orionis"
+    ],
+    "facility": "K-band interferometry (Perrin et al. 2004a)",
+    "spectral_coverage": "wide band K filter",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 4.2",
+     "quote": "For α Orionis, the visibility data at the narrow bands as for µ Cephei are not yet known, but those at the wide band K filter are available (Perrin et al. 2004a)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 19
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "µ Cephei",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1.4 µm band",
+     "1.9 µm band",
+     "ν2 band (6.3 µm)"
+    ],
+    "region": "molsphere, inner radius ≈ 2.0 R*",
+    "facility": "Stratoscope II; ISO SWS; K-band interferometry",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.0e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "isothermal spherical molsphere model (Model C), fitted to spectra and visibilities",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1600",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "molsphere model (Model C)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e24",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2 (hydrogen column density of the molsphere, order of magnitude)",
+      "method": "from H2O column density 3e20 cm-2 assuming the oxygen abundance of Table 1",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. 5.1",
+       "quote": "the H2O column density of 3×1020 cm-2 estimated for µ Cep may imply the hydrogen column density of the order of 1024 cm-2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.1",
+     "quote": "The tendency that the H2Oν2 bands appear in emission can be well reproduced with our Model A, but the predicted emission is still not strong enough to explain the observed spectrum in the region around 6.8µm."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "3.0e20",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1600",
+       "tokens": [
+        "1600"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e24",
+       "tokens": [
+        "1024"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 23
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "µ Cephei",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone bands (2.3-2.5 µm)",
+     "second overtone bands (1.7 µm)"
+    ],
+    "region": "molsphere, inner radius ≈ 2.0 R*",
+    "facility": "Stratoscope II; K-band interferometry",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.0e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "assumed equal to the H2O column density in the molsphere model (Model C)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1600",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "molsphere model (Model C)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "excitation temperature Tex ≈ 1600K, column densities of CO and H2O molecules Ncol ≈ 3.0×1020 cm-2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 3.1",
+     "quote": "This is clearly seen in the CO first overtone bands around 2.5µm, whose excess absorption was too large in the previous analysis"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "3.0e20",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1600",
+       "tokens": [
+        "1600"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "α Orionis",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1.4 µm band",
+     "1.9 µm band",
+     "ν2 band (6.3-6.6 µm)"
+    ],
+    "region": "molsphere, inner radius ≈ 1.3 R*",
+    "facility": "Stratoscope II; ISO SWS; K-band interferometry",
+    "observations": [
+     0,
+     1,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "molsphere model (Model H), from the 1.4 and 1.9 µm bands",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 4.2",
+       "quote": "we believe that the column density of H2O can be well fixed from the strengths of the 1.4 and 1.9µm bands to be Ncol ≈ 1020 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2250",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "molsphere model (Model H)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "its molsphere is closer to the photosphere (Rin ≈ 1.3R∗) with higher gas temperature (Tex ≈ 2250K) and lower gas column density (Ncol ≈ 1020 cm-2 )"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. 4.2",
+     "quote": "we believe that the column density of H2O can be well fixed from the strengths of the 1.4 and 1.9µm bands to be Ncol ≈ 1020 cm-2"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "1e20",
+       "tokens": [
+        "1020"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2250",
+       "tokens": [
+        "2250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "α Orionis",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone bands"
+    ],
+    "region": "molsphere, inner radius ≈ 1.3 R*",
+    "facility": "Stratoscope II; K-band interferometry",
+    "observations": [
+     0,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "assumed equal to the H2O column density in the molsphere model (Models E-H)",
+      "evidence": {
+       "page": 33,
+       "location": "Table 4",
+       "quote": "| Ncol(CO)/1020 cm-2  |       1.0 |       1.0 |       1.0 |       1.0 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2250",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "molsphere model (Model H)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "its molsphere is closer to the photosphere (Rin ≈ 1.3R∗) with higher gas temperature (Tex ≈ 2250K) and lower gas column density (Ncol ≈ 1020 cm-2 )"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 4.2",
+     "quote": "we may conclude that the molsphere of Betelgeuse is characterized by the rather compact size (Rin ≈ 1.3R∗ ), rather high temperature (Tex ≈ 2250K) and modest column density (Ncol ≈ 1020 cm-2 )"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": [
+      {
+       "value": "1.0e20",
+       "tokens": [
+        "1020"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 33
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2250",
+       "tokens": [
+        "2250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "µ Cephei",
+    "param": "spectral_type",
+    "value": "M2 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cephei",
+    "param": "teff",
+    "value": "3800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3800,
+    "origin": "adopted",
+    "cited": "Perrin et al. 2005",
+    "note": "chosen based on the 3789 K measured by Perrin et al. 2005",
+    "audit": {
+     "tokens": [
+      "3800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cephei",
+    "param": "current_mass",
+    "value": "15.0",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "model assumption, Table 1",
+    "audit": {
+     "tokens": [
+      "15.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cephei",
+    "param": "radius",
+    "value": "650",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "adopted",
+    "cited": "",
+    "note": "model assumption, Table 1",
+    "audit": {
+     "tokens": [
+      "650"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cephei",
+    "param": "mass_loss_rate",
+    "value": "10-7",
+    "unit": "M_sun year-1",
+    "limit": "approx",
+    "numeric": 1e-07,
+    "origin": "adopted",
+    "cited": "Josselin et al. 2000",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10-7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Orionis",
+    "param": "spectral_type",
+    "value": "M2 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Orionis",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "adopted",
+    "cited": "Dyck et al. 1992, 1996, 1998; Perrin et al. 2004a",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Orionis",
+    "param": "current_mass",
+    "value": "15.0",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "model assumption, Table 1",
+    "audit": {
+     "tokens": [
+      "15.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Orionis",
+    "param": "radius",
+    "value": "650",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "adopted",
+    "cited": "",
+    "note": "model assumption, Table 1",
+    "audit": {
+     "tokens": [
+      "650"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cephei",
+    "param": "shell_mass",
+    "value": "10-4",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.0001,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total mass of the molsphere, from H2O column density and assumed O abundance",
+    "audit": {
+     "tokens": [
+      "10-4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cephei",
+    "param": "shell_size",
+    "value": "2.0",
+    "unit": "R*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molsphere inner radius Rin (Model C)",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Orionis",
+    "param": "shell_size",
+    "value": "1.3",
+    "unit": "R*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molsphere inner radius Rin (Model H)",
+    "audit": {
+     "tokens": [
+      "1.3"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2006,
+ "audit_summary": {
+  "exact": 4
+ }
+}

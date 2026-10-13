@@ -1,0 +1,845 @@
+{
+ "bibcode": "2006A&A...456..549D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2514801930191ec0a8db0c5b96636ddb4c75fd7b14b2f3efb5b718bce82d9d2d",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 89998,
+    "sha256": "093e21857fe6cdaa898199815d4be4c89672a7f46aa7b0cab27274071ad48257"
+   }
+  },
+  "source_sha256": "093e21857fe6cdaa898199815d4be4c89672a7f46aa7b0cab27274071ad48257",
+  "started": "2026-10-13T11:58:20+00:00",
+  "finished": "2026-10-13T11:59:09+00:00",
+  "conversation_id": "0c1f13fb-e3bc-457c-a1b9-07fbbd27f232",
+  "usage": {
+   "input_tokens": 45391,
+   "output_tokens": 3200,
+   "thinking_tokens": 840,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 40602,
+   "total_tokens": 48591,
+   "cost_usd": 0.3897814
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T11:58:46+00:00",
+    "seconds": 26.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "0c1f13fb-e3bc-457c-a1b9-07fbbd27f232",
+    "usage": {
+     "input_tokens": 45391,
+     "output_tokens": 3200,
+     "thinking_tokens": 840,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 40602,
+     "total_tokens": 48591,
+     "cost_usd": 0.3897814
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8ad12e3977e30a5aa8bee590af60555885af90272065dce480edc9301a606bde",
+   "notes": "The CO record was missing its region-A kinetic temperature (above ~100 K) and the constant mass-loss best fit (3.3e-5 M_sun/yr); I also added further VY CMa stellar parameters: luminosity range, extra mass-loss rates, maser expansion velocity and the Smith et al. (2001) values from Table 2.",
+   "added": [
+    "quantity VY CMa CO kinetic_temperature=100",
+    "quantity VY CMa CO other=3.3e-5",
+    "parameter VY CMa luminosity=2-5e5",
+    "parameter VY CMa mass_loss_rate=1-3e-6",
+    "parameter VY CMa mass_loss_rate=5e-5 to 1e-4",
+    "parameter VY CMa mass_loss_rate=0.75e-4",
+    "parameter VY CMa mass_loss_rate=3.3e-5",
+    "parameter VY CMa mass_loss_rate=2.3e-5 - 4e-4",
+    "parameter VY CMa expansion_velocity=30-40",
+    "parameter VY CMa teff=3000",
+    "parameter VY CMa luminosity=1.6e5",
+    "parameter VY CMa radius=2e13"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T11:59:09+00:00",
+     "seconds": 22.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "20f111c2-2626-4f6f-b68d-c815870c1f93",
+     "usage": {
+      "input_tokens": 83343,
+      "output_tokens": 2529,
+      "thinking_tokens": 638,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 80034,
+      "total_tokens": 85872,
+      "cost_usd": 0.6915214
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2006A&A...456..549D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses observed CO rotational line profiles (JCMT and SEST data) of the red supergiant VY CMa's circumstellar envelope with a non-LTE model to derive its mass-loss history.",
+   "evidence": {
+    "page": 11,
+    "location": "Sect. 4",
+    "quote": "To illustrate the diagnostic strength of the rotational CO profiles, we now apply our code to model the observed CO rotational line transitions emitted in the CSE around VY CMa."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "This is mainly a modelling paper: it presents a non-LTE CO radiative transfer code and tests it on GX Mon, an AGB star that is only a test case. It then reanalyses published JCMT CO(2-1), (3-2), (6-5) and (7-6) profiles and the SEST CO(1-0) profile of the red supergiant VY CMa to derive a variable mass-loss history. That gives one CO record for VY CMa.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "JCMT",
+    "spectral_coverage": "CO (2-1), (3-2), (6-5) and (7-6)",
+    "sensitivity": "",
+    "beam": "HPBW 19.7\" (CO 2-1), 13.2\" (CO 3-2), 8.0\" (CO 6-5), 6.0\" (CO 7-6)",
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 4.2",
+     "quote": "The rotational CO (2-1), (3-2), (6-5) and (7-6) line profiles have been observed by Kemper et al. (2003) with the JCMT"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SEST",
+    "spectral_coverage": "CO (1-0)",
+    "sensitivity": "rms noise of 0.019K",
+    "beam": "HPBW 45\"",
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 4.2",
+     "quote": "The CO(1-0) line has a main beam temperature of 0.06K, with an rms noise of 0.019K (Nyman et al. 1992)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=6-5",
+     "J=7-6"
+    ],
+    "region": "circumstellar envelope; the model has regions A (out to 80 R*), B (80-600 R*), C (about 600-700 R*, high mass-loss episode) and D (outermost)",
+    "facility": "JCMT; SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "5.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mean gas mass-loss rate over the full envelope)",
+      "method": "non-LTE comoving-frame radiative transfer modelling of the CO line profiles with a variable mass-loss rate",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 4.5",
+       "quote": "Values for the mass-loss rate traced by dust characteristics are generally larger than our mean mass-loss rate of 5.1 × 10 -5 M⊙ yr -1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. 5",
+     "quote": "For the first time, we could pinpoint the mass-loss history of this supergiant from the analysis of the CO(1-0), (21), (3-2), (6-5), and (7-6) line profiles"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M2/3II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.477,
+    "origin": "adopted",
+    "cited": "Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999",
+    "note": "Table 2; the literature range is 2-5e5 L_sun"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 1998",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal velocity v_inf, Table 2"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "8e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "current mass-loss rate (region A, out to 80 R*)"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3.2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00032,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "high mass-loss phase about 1000 yr ago, lasting about 100 yr"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 1e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "low mass-loss phase lasting about 800 yr"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "5.1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean over the full envelope"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2006A&A...456..549D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses observed CO rotational line profiles (JCMT and SEST data) of the red supergiant VY CMa's circumstellar envelope with a non-LTE model to derive its mass-loss history.\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4\",\"quote\":\"To illustrate the diagnostic strength of the rotational CO profiles, we now apply our code to model the observed CO rotational line transitions emitted in the CSE around VY CMa.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"This is mainly a modelling paper: it presents a non-LTE CO radiative transfer code and tests it on GX Mon, an AGB star that is only a test case. It then reanalyses published JCMT CO(2-1), (3-2), (6-5) and (7-6) profiles and the SEST CO(1-0) profile of the red supergiant VY CMa to derive a variable mass-loss history. That gives one CO record for VY CMa.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"JCMT\",\"spectral_coverage\":\"CO (2-1), (3-2), (6-5) and (7-6)\",\"sensitivity\":\"\",\"beam\":\"HPBW 19.7\\\" (CO 2-1), 13.2\\\" (CO 3-2), 8.0\\\" (CO 6-5), 6.0\\\" (CO 7-6)\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4.2\",\"quote\":\"The rotational CO (2-1), (3-2), (6-5) and (7-6) line profiles have been observed by Kemper et al. (2003) with the JCMT\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"SEST\",\"spectral_coverage\":\"CO (1-0)\",\"sensitivity\":\"rms noise of 0.019K\",\"beam\":\"HPBW 45\\\"\",\"evidence\":{\"page\":12,\"location\":\"Sect. 4.2\",\"quote\":\"The CO(1-0) line has a main beam temperature of 0.06K, with an rms noise of 0.019K (Nyman et al. 1992).\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\",\"J=3-2\",\"J=6-5\",\"J=7-6\"],\"region\":\"circumstellar envelope; the model has regions A (out to 80 R*), B (80-600 R*), C (about 600-700 R*, high mass-loss episode) and D (outermost)\",\"facility\":\"JCMT; SEST\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"other\",\"value\":\"5.1e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mean gas mass-loss rate over the full envelope)\",\"method\":\"non-LTE comoving-frame radiative transfer modelling of the CO line profiles with a variable mass-loss rate\",\"evidence\":{\"page\":15,\"location\":\"Sect. 4.5\",\"quote\":\"Values for the mass-loss rate traced by dust characteristics are generally larger than our mean mass-loss rate of 5.1 × 10 -5 M⊙ yr -1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":17,\"location\":\"Sect. 5\",\"quote\":\"For the first time, we could pinpoint the mass-loss history of this supergiant from the analysis of the CO(1-0), (21), (3-2), (6-5), and (7-6) line profiles\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M2/3II\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"adopted\",\"cited\":\"Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.477,\"origin\":\"adopted\",\"cited\":\"Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999\",\"note\":\"Table 2; the literature range is 2-5e5 L_sun\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 1998\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1.6e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"35\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":35,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity v_inf, Table 2\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"8e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00008,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"current mass-loss rate (region A, out to 80 R*)\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"3.2e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00032,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"high mass-loss phase about 1000 yr ago, lasting about 100 yr\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"1e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.000001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"low mass-loss phase lasting about 800 yr\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"5.1e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000051,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"mean over the full envelope\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006A&A...456..549D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses observed CO rotational line profiles (JCMT and SEST data) of the red supergiant VY CMa's circumstellar envelope with a non-LTE model to derive its mass-loss history.",
+   "evidence": {
+    "page": 11,
+    "location": "Sect. 4",
+    "quote": "To illustrate the diagnostic strength of the rotational CO profiles, we now apply our code to model the observed CO rotational line transitions emitted in the CSE around VY CMa."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 11
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "This is mainly a modelling paper: it presents a non-LTE CO radiative transfer code and tests it on GX Mon, an AGB star that is only a test case. It then reanalyses published JCMT CO(2-1), (3-2), (6-5) and (7-6) profiles and the SEST CO(1-0) profile of the red supergiant VY CMa to derive a variable mass-loss history. That gives one CO record for VY CMa.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "JCMT",
+    "spectral_coverage": "CO (2-1), (3-2), (6-5) and (7-6)",
+    "sensitivity": "",
+    "beam": "HPBW 19.7\" (CO 2-1), 13.2\" (CO 3-2), 8.0\" (CO 6-5), 6.0\" (CO 7-6)",
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 4.2",
+     "quote": "The rotational CO (2-1), (3-2), (6-5) and (7-6) line profiles have been observed by Kemper et al. (2003) with the JCMT"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 11
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SEST",
+    "spectral_coverage": "CO (1-0)",
+    "sensitivity": "rms noise of 0.019K",
+    "beam": "HPBW 45\"",
+    "evidence": {
+     "page": 12,
+     "location": "Sect. 4.2",
+     "quote": "The CO(1-0) line has a main beam temperature of 0.06K, with an rms noise of 0.019K (Nyman et al. 1992)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 12
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=6-5",
+     "J=7-6"
+    ],
+    "region": "circumstellar envelope; the model has regions A (out to 80 R*), B (80-600 R*), C (about 600-700 R*, high mass-loss episode) and D (outermost)",
+    "facility": "JCMT; SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "5.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mean gas mass-loss rate over the full envelope)",
+      "method": "non-LTE comoving-frame radiative transfer modelling of the CO line profiles with a variable mass-loss rate",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 4.5",
+       "quote": "Values for the mass-loss rate traced by dust characteristics are generally larger than our mean mass-loss rate of 5.1 × 10 -5 M⊙ yr -1"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "100",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "self-consistent gas kinetic temperature from the non-LTE CO line-profile model",
+      "components": "region A (inner envelope, out to 80 R*); region C is below 90 K",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 4.4",
+       "quote": "Region (A) is responsible for the main contribution to the high-excitation CO(7-6) and (6-5) lines. With a temperature above ∼ 100K, the density in this region results in an optically-thick, nonresolved Gaussian line profile"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3.3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (gas mass-loss rate, constant mass-loss best fit)",
+      "method": "best fit to the CO line profiles assuming a constant mass-loss rate; the paper rejects this model",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 4.5",
+       "quote": "Assuming a constant mass-loss rate, the best fit model is obtained at ˙M=3.3×10 -5 M⊙ yr -1 (see Fig. 10)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 17,
+     "location": "Sect. 5",
+     "quote": "For the first time, we could pinpoint the mass-loss history of this supergiant from the analysis of the CO(1-0), (21), (3-2), (6-5), and (7-6) line profiles"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 17
+     },
+     "values": [
+      {
+       "value": "5.1e-5",
+       "tokens": [
+        "5.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100",
+       "tokens": [
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.3e-5",
+       "tokens": [
+        "3.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M2/3II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.477,
+    "origin": "adopted",
+    "cited": "Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999",
+    "note": "Table 2; the literature range is 2-5e5 L_sun",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 1998",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal velocity v_inf, Table 2",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "8e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "current mass-loss rate (region A, out to 80 R*)",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3.2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00032,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "high mass-loss phase about 1000 yr ago, lasting about 100 yr",
+    "audit": {
+     "tokens": [
+      "3.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 1e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "low mass-loss phase lasting about 800 yr",
+    "audit": {
+     "tokens": [
+      "10-6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "5.1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean over the full envelope",
+    "audit": {
+     "tokens": [
+      "5.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2-5e5",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.544,
+    "origin": "adopted",
+    "cited": "Harwit et al. 2001; Le Sidaner & Le Bertre 1996; Monnier et al. 1999",
+    "note": "range of literature estimates",
+    "audit": {
+     "tokens": [
+      "2",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1-3e-6",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 2e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "region B (80-600 R*), low mass-loss phase",
+    "audit": {
+     "tokens": [
+      "1",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "5e-5 to 1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 7.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "current mass-loss rate (Summary)",
+    "audit": {
+     "tokens": [
+      "5",
+      "10-4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "0.75e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 7.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean out to 100 R*, ±0.25e-4",
+    "audit": {
+     "tokens": [
+      "0.75"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3.3e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.3e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best fit with a constant mass-loss model (rejected)",
+    "audit": {
+     "tokens": [
+      "3.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.3e-5 - 4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Table 3 literature",
+    "note": "literature values scaled to 1500 pc",
+    "audit": {
+     "tokens": [
+      "2.3",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "30-40",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "Reid & Dickinson 1976; Snyder & Buhl 1975; Reid & Muhleman 1978",
+    "note": "from OH, H2O and SiO masers",
+    "audit": {
+     "tokens": [
+      "30",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3000,
+    "origin": "adopted",
+    "cited": "Smith et al. (2001)",
+    "note": "comparison column of Table 2",
+    "audit": {
+     "tokens": [
+      "3000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "1.6e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.204,
+    "origin": "adopted",
+    "cited": "Smith et al. (2001)",
+    "note": "comparison column of Table 2",
+    "audit": {
+     "tokens": [
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2e13",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Smith et al. (2001)",
+    "note": "comparison column of Table 2",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2006,
+ "audit_summary": {
+  "exact": 1
+ }
+}

@@ -1,0 +1,581 @@
+{
+ "bibcode": "2006A&A...454L.107M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c0feed2ddb33236232a721559ffeb606e949c50ee030f08e95ea0eb6f2667c26",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 22510,
+    "sha256": "e6612dc78f10f930ceaff0e8861b05df8988f49503cddcdc230f3568521e660a"
+   }
+  },
+  "source_sha256": "e6612dc78f10f930ceaff0e8861b05df8988f49503cddcdc230f3568521e660a",
+  "started": "2026-10-13T11:57:47+00:00",
+  "finished": "2026-10-13T11:58:34+00:00",
+  "conversation_id": "3d7daf48-757e-4a08-ae25-0e8a9009701f",
+  "usage": {
+   "input_tokens": 18845,
+   "output_tokens": 2802,
+   "thinking_tokens": 1169,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 18843,
+   "total_tokens": 21647,
+   "cost_usd": 0.20679199999999998
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T11:58:12+00:00",
+    "seconds": 24.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "3d7daf48-757e-4a08-ae25-0e8a9009701f",
+    "usage": {
+     "input_tokens": 18845,
+     "output_tokens": 2802,
+     "thinking_tokens": 1169,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 18843,
+     "total_tokens": 21647,
+     "cost_usd": 0.20679199999999998
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "a508d77cfa612f0f5da5c3857cc56293542b64ea4e6e0cff57977157d1495a48",
+   "notes": "Added to the VY CMa H2O record: the adopted [H2O/H2] abundance of 4e-4, the 3:1 ortho-to-para ratio, the adopted H2 density (2e9 cm-3) and H2 column density (2e24 cm-2), and the ν2=1 550-643 transition (observed by Menten & Melnick 1989, not in this paper; include only if that reanalysis counts).",
+   "added": [
+    "quantity VY CMa H2O abundance=4e-4",
+    "quantity VY CMa H2O abundance_ratio=3",
+    "quantity VY CMa H2O other=2e9",
+    "quantity VY CMa H2O other=2e24",
+    "transition VY CMa H2O ν2=1 550-643"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T11:58:34+00:00",
+     "seconds": 22.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "77734d1b-f1c4-48f4-93fc-03830e2d93b3",
+     "usage": {
+      "input_tokens": 29372,
+      "output_tokens": 2316,
+      "thinking_tokens": 749,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 29370,
+      "total_tokens": 31688,
+      "cost_usd": 0.281288
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2006A&A...454L.107M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new APEX observations of vibrationally excited H2O and SiO isotopologue lines from the inner circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We detect the two ortho-H2O lines (523 - 616 and 661 - 752), but not the latter line's para H2O-equivalent (660 - 753)."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports APEX observations near 300 GHz of VY CMa: two H2O ν2=1 lines were detected, one weakly masing and one consistent with thermal emission, and a third was not detected. 29SiO and 30SiO J=8-7 lines were detected in several vibrational states. The CO J=3-2 line was used only for pointing and is not reported as a result.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "APEX 2a receiver + MPIfR FFTS",
+    "spectral_coverage": "278-375GHz",
+    "sensitivity": "",
+    "beam": "19\" at 336GHz and 21\" at 294GHz",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The APEX 2a facility receiver was used (Risacher et al., this issue), which covers the 278-375GHz frequency range that contains the frequencies of several H2O lines including the ones we observed."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "ν2=1 661-752",
+     "ν2=1 523-616",
+     "ν2=1 660-753"
+    ],
+    "region": "innermost envelope, same region as SiO masers (~10^15 cm)",
+    "facility": "APEX 2a",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for LTE estimate",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "In the following we adopt 1000K for the temperature."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We detect the two ortho-H2O lines (523 - 616 and 661 - 752), but not the latter line's para H2O-equivalent (660 - 753)."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "v=3 J=8-7",
+     "v=0 J=8-7"
+    ],
+    "region": "inner envelope / outflow",
+    "facility": "APEX 2a",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The very narrow width of v=3 29 SiO line (∼ 8km s -1 ) indicates maser action."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=8-7"
+    ],
+    "region": "inner envelope",
+    "facility": "APEX 2a",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The 30 SiO, v=1 line clearly shows maser action expressed in multiple emission spikes"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3.5 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.544,
+    "origin": "adopted",
+    "cited": "Sopka et al. 1985",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2-310 -4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00025,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": "2-3e-4"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2006A&A...454L.107M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new APEX observations of vibrationally excited H2O and SiO isotopologue lines from the inner circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We detect the two ortho-H2O lines (523 - 616 and 661 - 752), but not the latter line's para H2O-equivalent (660 - 753).\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports APEX observations near 300 GHz of VY CMa: two H2O ν2=1 lines were detected, one weakly masing and one consistent with thermal emission, and a third was not detected. 29SiO and 30SiO J=8-7 lines were detected in several vibrational states. The CO J=3-2 line was used only for pointing and is not reported as a result.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"APEX 2a receiver + MPIfR FFTS\",\"spectral_coverage\":\"278-375GHz\",\"sensitivity\":\"\",\"beam\":\"19\\\" at 336GHz and 21\\\" at 294GHz\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The APEX 2a facility receiver was used (Risacher et al., this issue), which covers the 278-375GHz frequency range that contains the frequencies of several H2O lines including the ones we observed.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"ν2=1 661-752\",\"ν2=1 523-616\",\"ν2=1 660-753\"],\"region\":\"innermost envelope, same region as SiO masers (~10^15 cm)\",\"facility\":\"APEX 2a\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1000\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted for LTE estimate\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.2\",\"quote\":\"In the following we adopt 1000K for the temperature.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We detect the two ortho-H2O lines (523 - 616 and 661 - 752), but not the latter line's para H2O-equivalent (660 - 753).\"}},{\"target\":\"VY CMa\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"v=3 J=8-7\",\"v=0 J=8-7\"],\"region\":\"inner envelope / outflow\",\"facility\":\"APEX 2a\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"The very narrow width of v=3 29 SiO line (∼ 8km s -1 ) indicates maser action.\"}},{\"target\":\"VY CMa\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1 J=8-7\"],\"region\":\"inner envelope\",\"facility\":\"APEX 2a\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"The 30 SiO, v=1 line clearly shows maser action expressed in multiple emission spikes\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"3.5 10 5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.544,\"origin\":\"adopted\",\"cited\":\"Sopka et al. 1985\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2-310 -4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00025,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994\",\"note\":\"2-3e-4\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Lada & Reid 1978\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006A&A...454L.107M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new APEX observations of vibrationally excited H2O and SiO isotopologue lines from the inner circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We detect the two ortho-H2O lines (523 - 616 and 661 - 752), but not the latter line's para H2O-equivalent (660 - 753)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports APEX observations near 300 GHz of VY CMa: two H2O ν2=1 lines were detected, one weakly masing and one consistent with thermal emission, and a third was not detected. 29SiO and 30SiO J=8-7 lines were detected in several vibrational states. The CO J=3-2 line was used only for pointing and is not reported as a result.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "APEX 2a receiver + MPIfR FFTS",
+    "spectral_coverage": "278-375GHz",
+    "sensitivity": "",
+    "beam": "19\" at 336GHz and 21\" at 294GHz",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The APEX 2a facility receiver was used (Risacher et al., this issue), which covers the 278-375GHz frequency range that contains the frequencies of several H2O lines including the ones we observed."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "ν2=1 661-752",
+     "ν2=1 523-616",
+     "ν2=1 660-753",
+     "ν2=1 550-643"
+    ],
+    "region": "innermost envelope, same region as SiO masers (~10^15 cm)",
+    "facility": "APEX 2a",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for LTE estimate",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "In the following we adopt 1000K for the temperature."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted model input (Gonzalez-Alfonso & Cernicharo 1999; consistent with Zubko et al. 2004)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "We use the upper range of the [H2O/H2] abundance ratios of 4 10 -4 that Gonz´alez-Alfonso&Cernicharo (1999) derive for stars with high mass-loss rates"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-H2O relative to para-H2O",
+      "method": "assumed",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "The lower value of the 297GHz para-line as compared to the 294GHz ortho-line is due to the 3:1 ortho-to-para ratio."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2e9",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (H2 density, n(H2), within 1e15 cm)",
+      "method": "adopted for LTE optical depth estimate",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "In the following we assume a constant density of 2 10 9 cm -3 within 10 15 cm."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2e24",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2 (H2 column density of emitting region)",
+      "method": "homogeneous medium, n(H2)=2e9 cm-3 within 1e15 cm",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "Assuming a homogeneous medium, we obtain an column density of 2 10 24 cm -2 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We detect the two ortho-H2O lines (523 - 616 and 661 - 752), but not the latter line's para H2O-equivalent (660 - 753)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1000",
+       "tokens": [
+        "1000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2e9",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2e24",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "v=3 J=8-7",
+     "v=0 J=8-7"
+    ],
+    "region": "inner envelope / outflow",
+    "facility": "APEX 2a",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The very narrow width of v=3 29 SiO line (∼ 8km s -1 ) indicates maser action."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=8-7"
+    ],
+    "region": "inner envelope",
+    "facility": "APEX 2a",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The 30 SiO, v=1 line clearly shows maser action expressed in multiple emission spikes"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3.5 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.544,
+    "origin": "adopted",
+    "cited": "Sopka et al. 1985",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.5",
+      "10",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2-310 -4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00025,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": "2-3e-4",
+    "audit": {
+     "tokens": [
+      "2",
+      "310",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2006,
+ "audit_summary": {
+  "exact": 3
+ }
+}

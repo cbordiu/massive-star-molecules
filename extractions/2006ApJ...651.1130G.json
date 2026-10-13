@@ -1,0 +1,1207 @@
+{
+ "bibcode": "2006ApJ...651.1130G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "aa9b8a1df735b832ecde49d873d2e10f7317af1f31b56a579566095a0691f418",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 130037,
+    "sha256": "dd1b64428e632436f3811ee5693ce00e9b608f43919661f7ec74253e910020fe"
+   }
+  },
+  "source_sha256": "dd1b64428e632436f3811ee5693ce00e9b608f43919661f7ec74253e910020fe",
+  "started": "2026-10-13T12:05:34+00:00",
+  "finished": "2026-10-13T12:06:36+00:00",
+  "conversation_id": "de92f5fd-e63f-4e27-a951-4a9e9b8220bc",
+  "usage": {
+   "input_tokens": 56996,
+   "output_tokens": 5827,
+   "thinking_tokens": 1669,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 52207,
+   "total_tokens": 62823,
+   "cost_usd": 0.5351614
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T12:06:18+00:00",
+    "seconds": 44.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "de92f5fd-e63f-4e27-a951-4a9e9b8220bc",
+    "usage": {
+     "input_tokens": 56996,
+     "output_tokens": 5827,
+     "thinking_tokens": 1669,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 52207,
+     "total_tokens": 62823,
+     "cost_usd": 0.5351614
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "aae1b7239a4bc6c0852c85722a0fdecf8f9417ab6ce092adb92501ce19c6b916",
+   "notes": "Added a tentative CN record for ρ Cas (outburst spectrum), the CO column mass and shock-velocity results, and three missing ρ Cas stellar parameters: Teff 6800 K (Oct 2004), Teff 4250 K during outburst, and the 30–130 R* dust envelope distance.",
+   "added": [
+    "record ρ Cas CN (tentative, 0 quantities)",
+    "quantity ρ Cas 12CO other=10^-3.1",
+    "quantity ρ Cas 12CO other=10",
+    "parameter ρ Cas teff=6800±100",
+    "parameter ρ Cas teff=4250",
+    "parameter ρ Cas shell_size=30-130"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T12:06:36+00:00",
+     "seconds": 18.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "4d9b7e13-e24b-4c49-ab9a-48d243c28ff0",
+     "usage": {
+      "input_tokens": 108841,
+      "output_tokens": 1965,
+      "thinking_tokens": 516,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 105532,
+      "total_tokens": 110806,
+      "cost_usd": 0.8842254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2006ApJ...651.1130G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own multi-epoch near-IR spectra of the first-overtone CO band in the yellow hypergiant ρ Cas. It models the CO emission as coming from a cool non-photospheric layer just above the photosphere, which counts as the circumstellar/extended atmosphere.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.1",
+    "quote": "Even more astonishing is the presence of strong CO band emission in 1998 October (CGS4 archival spectrum) when the optical spectra of Lobel et al. (2003) reveal atomic emission lines."
+   }
+  },
+  "targets": [
+   "ρ Cas",
+   "HR 8752"
+  ],
+  "paper_notes": "The paper reports near-IR CO first-overtone (Δv=2-0) spectra of ρ Cas taken in 1998–2004 (UKIRT CGS4, IRTF SpeX and VATT CorMASS). The CO emission is modelled with a cool layer (Tg ~2500 K) about 5% of R* above the photosphere. Also recorded: CO is not detected in HR 8752's CorMASS spectra, and the L-band emission lines are ruled out as SiO, HCl, OH or HCS features.",
+  "observations": [
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "UKIRT-CGS4 40 l/mm (1998 Oct, archival)",
+    "spectral_coverage": "1.820-2.450 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 1998 Oct 21 |                    51108 | UKIRT-CGS4             | 40 l/mm   | 1.820-2.450            |"
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "UKIRT-CGS4 150 l/mm (2000 Oct, outburst)",
+    "spectral_coverage": "2.192-2.353 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2000 Oct 18 |                    51836 | UKIRT-CGS4             | 150 l/mm  | 2.192-2.353            |"
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas",
+     "HR 8752"
+    ],
+    "facility": "VATT-CorMASS 40 l/mm",
+    "spectral_coverage": "0.650-2.500 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2003 Nov 20 |                    52964 | VATT-CorMASS           | 40 l/mm   | 0.650-2.500            |"
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "IRTF-SpeX ShortXD",
+    "spectral_coverage": "0.805-2.400 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2004 Sep 6  |                    53255 | IRTF-SpeX              | ShortXD   | 0.805-2.400            |"
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "IRTF-SpeX LongXD1.9",
+    "spectral_coverage": "1.910-4.104 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2004 Sep 6  |                    53255 | IRTF-SpeX              | LongXD1.9 | 1.910-4.104            |"
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "UKIRT-CGS4 40 l/mm (2004 Sep)",
+    "spectral_coverage": "1.870-2.504 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2004 Sep 16 |                    53265 | UKIRT-CGS4             | 40 l/mm   | 1.870-2.504            |"
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "UKIRT-CGS4 Echelle (2004 Sep 17)",
+    "spectral_coverage": "first overtone ∆ν 2-0 band of CO, from the bandhead at 2.29 µm to 2.322 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "the first overtone ∆ν 2-0 band of CO, from the bandhead at 2.29 µm to 2.322 µm, where the band begins to overlap with the ∆ν 3-1 CO band"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "ρ Cas",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "∆ν 2-0 bandhead",
+     "∆J 36-37",
+     "∆J 21-22",
+     "∆J 13-14",
+     "∆ν 3-1 bandhead",
+     "∆ν 4-2 bandhead",
+     "∆ν 5-3 bandhead"
+    ],
+    "region": "cool gas layer in the upper atmosphere, ~5% of R* above the photosphere (emission); absorption component of uncertain origin",
+    "facility": "UKIRT-CGS4, IRTF-SpeX, VATT-CorMASS",
+    "observations": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "2500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE radiative transfer with a modified Kurucz model (Teff=7250 K, log g=0.5) that includes a cool gas layer",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 6",
+       "quote": "We model the CO emission band spectra by inserting a cool gas layer of Tg ∼2500 K in the kinetic gas temperature structure of a plane-parallel hydrostatic Kurucz model of the photosphere with Teff =7250 K and log g =0.5."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "Even more astonishing is the presence of strong CO band emission in 1998 October (CGS4 archival spectrum) when the optical spectra of Lobel et al. (2003) reveal atomic emission lines."
+    }
+   },
+   {
+    "target": "HR 8752",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "∆ν 2-0 band"
+    ],
+    "region": "",
+    "facility": "VATT-CorMASS",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 5.2.1",
+     "quote": "We observe no trace of NIR CO in our CorMASS spectra of 2003 November and 2004 October (Fig. 1)."
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRTF-SpeX LongXD",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "HCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRTF-SpeX LongXD",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRTF-SpeX LongXD",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "HCS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRTF-SpeX LongXD",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "ρ Cas",
+    "param": "spectral_type",
+    "value": "F8-G2 Ia0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "6500-7200",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 6850,
+    "origin": "adopted",
+    "cited": "",
+    "note": "printed as 65007200 K"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "7200±100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 7200,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "for the SpeX and CGS4 emission spectra of 2004 September; 6800±100 K for the CorMASS spectrum of 2004 October"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "luminosity",
+    "value": "5.7",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "ρ Cas",
+    "param": "radius",
+    "value": "400-500",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": 450,
+    "origin": "adopted",
+    "cited": "",
+    "note": "R* = 450 R_sun adopted in Fig. 7"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "few 10-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Lobel et al. 1998, 2003",
+    "note": "in quiescence; rises by two orders of magnitude during outbursts"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "9e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 9e-05,
+    "origin": "adopted",
+    "cited": "Lobel 1997",
+    "note": "average mass-loss rate"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Lejeune & Schaerer (2001)",
+    "note": "from evolutionary tracks and membership of Cas OB5"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "age",
+    "value": "4-6",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "ρ Cas",
+    "param": "systemic_velocity",
+    "value": "-47±1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -47,
+    "origin": "adopted",
+    "cited": "",
+    "note": "heliocentric"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "binarity",
+    "value": "no indication of binarity from long-term radial velocity monitoring",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lobel et al. 2005",
+    "note": ""
+   },
+   {
+    "target": "HR 8752",
+    "param": "teff",
+    "value": "above 8000",
+    "unit": "K",
+    "limit": "lower",
+    "numeric": 8000,
+    "origin": "adopted",
+    "cited": "Israelian, Lobel & Schmidt 1999",
+    "note": ""
+   },
+   {
+    "target": "HR 8752",
+    "param": "binarity",
+    "value": "main-sequence early B-type companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "discovered with IUE"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJ...651.1130G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own multi-epoch near-IR spectra of the first-overtone CO band in the yellow hypergiant ρ Cas. It models the CO emission as coming from a cool non-photospheric layer just above the photosphere, which counts as the circumstellar/extended atmosphere.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"Even more astonishing is the presence of strong CO band emission in 1998 October (CGS4 archival spectrum) when the optical spectra of Lobel et al. (2003) reveal atomic emission lines.\"}},\"targets\":[\"ρ Cas\",\"HR 8752\"],\"paper_notes\":\"The paper reports near-IR CO first-overtone (Δv=2-0) spectra of ρ Cas taken in 1998–2004 (UKIRT CGS4, IRTF SpeX and VATT CorMASS). The CO emission is modelled with a cool layer (Tg ~2500 K) about 5% of R* above the photosphere. Also recorded: CO is not detected in HR 8752's CorMASS spectra, and the L-band emission lines are ruled out as SiO, HCl, OH or HCS features.\",\"observations\":[{\"targets\":[\"ρ Cas\"],\"facility\":\"UKIRT-CGS4 40 l/mm (1998 Oct, archival)\",\"spectral_coverage\":\"1.820-2.450 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":18,\"location\":\"Table 1\",\"quote\":\"| 1998 Oct 21 |                    51108 | UKIRT-CGS4             | 40 l/mm   | 1.820-2.450            |\"}},{\"targets\":[\"ρ Cas\"],\"facility\":\"UKIRT-CGS4 150 l/mm (2000 Oct, outburst)\",\"spectral_coverage\":\"2.192-2.353 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":18,\"location\":\"Table 1\",\"quote\":\"| 2000 Oct 18 |                    51836 | UKIRT-CGS4             | 150 l/mm  | 2.192-2.353            |\"}},{\"targets\":[\"ρ Cas\",\"HR 8752\"],\"facility\":\"VATT-CorMASS 40 l/mm\",\"spectral_coverage\":\"0.650-2.500 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":18,\"location\":\"Table 1\",\"quote\":\"| 2003 Nov 20 |                    52964 | VATT-CorMASS           | 40 l/mm   | 0.650-2.500            |\"}},{\"targets\":[\"ρ Cas\"],\"facility\":\"IRTF-SpeX ShortXD\",\"spectral_coverage\":\"0.805-2.400 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":18,\"location\":\"Table 1\",\"quote\":\"| 2004 Sep 6  |                    53255 | IRTF-SpeX              | ShortXD   | 0.805-2.400            |\"}},{\"targets\":[\"ρ Cas\"],\"facility\":\"IRTF-SpeX LongXD1.9\",\"spectral_coverage\":\"1.910-4.104 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":18,\"location\":\"Table 1\",\"quote\":\"| 2004 Sep 6  |                    53255 | IRTF-SpeX              | LongXD1.9 | 1.910-4.104            |\"}},{\"targets\":[\"ρ Cas\"],\"facility\":\"UKIRT-CGS4 40 l/mm (2004 Sep)\",\"spectral_coverage\":\"1.870-2.504 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":18,\"location\":\"Table 1\",\"quote\":\"| 2004 Sep 16 |                    53265 | UKIRT-CGS4             | 40 l/mm   | 1.870-2.504            |\"}},{\"targets\":[\"ρ Cas\"],\"facility\":\"UKIRT-CGS4 Echelle (2004 Sep 17)\",\"spectral_coverage\":\"first overtone ∆ν 2-0 band of CO, from the bandhead at 2.29 µm to 2.322 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"the first overtone ∆ν 2-0 band of CO, from the bandhead at 2.29 µm to 2.322 µm, where the band begins to overlap with the ∆ν 3-1 CO band\"}}],\"records\":[{\"target\":\"ρ Cas\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"∆ν 2-0 bandhead\",\"∆J 36-37\",\"∆J 21-22\",\"∆J 13-14\",\"∆ν 3-1 bandhead\",\"∆ν 4-2 bandhead\",\"∆ν 5-3 bandhead\"],\"region\":\"cool gas layer in the upper atmosphere, ~5% of R* above the photosphere (emission); absorption component of uncertain origin\",\"facility\":\"UKIRT-CGS4, IRTF-SpeX, VATT-CorMASS\",\"observations\":[0,1,2,3,4,5,6],\"quantities\":[{\"kind\":\"kinetic_temperature\",\"value\":\"2500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE radiative transfer with a modified Kurucz model (Teff=7250 K, log g=0.5) that includes a cool gas layer\",\"evidence\":{\"page\":14,\"location\":\"Sect. 6\",\"quote\":\"We model the CO emission band spectra by inserting a cool gas layer of Tg ∼2500 K in the kinetic gas temperature structure of a plane-parallel hydrostatic Kurucz model of the photosphere with Teff =7250 K and log g =0.5.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"Even more astonishing is the presence of strong CO band emission in 1998 October (CGS4 archival spectrum) when the optical spectra of Lobel et al. (2003) reveal atomic emission lines.\"}},{\"target\":\"HR 8752\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"∆ν 2-0 band\"],\"region\":\"\",\"facility\":\"VATT-CorMASS\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 5.2.1\",\"quote\":\"We observe no trace of NIR CO in our CorMASS spectra of 2003 November and 2004 October (Fig. 1).\"}},{\"target\":\"ρ Cas\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRTF-SpeX LongXD\",\"observations\":[4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS\"}},{\"target\":\"ρ Cas\",\"species\":\"HCl\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRTF-SpeX LongXD\",\"observations\":[4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS\"}},{\"target\":\"ρ Cas\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRTF-SpeX LongXD\",\"observations\":[4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS\"}},{\"target\":\"ρ Cas\",\"species\":\"HCS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"IRTF-SpeX LongXD\",\"observations\":[4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS\"}}],\"stellar_parameters\":[{\"target\":\"ρ Cas\",\"param\":\"spectral_type\",\"value\":\"F8-G2 Ia0\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"ρ Cas\",\"param\":\"teff\",\"value\":\"6500-7200\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":6850,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"printed as 65007200 K\"},{\"target\":\"ρ Cas\",\"param\":\"teff\",\"value\":\"7200±100\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":7200,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"for the SpeX and CGS4 emission spectra of 2004 September; 6800±100 K for the CorMASS spectrum of 2004 October\"},{\"target\":\"ρ Cas\",\"param\":\"luminosity\",\"value\":\"5.7\",\"unit\":\"log L/L_sun\",\"limit\":\"approx\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"ρ Cas\",\"param\":\"radius\",\"value\":\"400-500\",\"unit\":\"R_sun\",\"limit\":\"range\",\"numeric\":450,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"R* = 450 R_sun adopted in Fig. 7\"},{\"target\":\"ρ Cas\",\"param\":\"mass_loss_rate\",\"value\":\"few 10-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"Lobel et al. 1998, 2003\",\"note\":\"in quiescence; rises by two orders of magnitude during outbursts\"},{\"target\":\"ρ Cas\",\"param\":\"mass_loss_rate\",\"value\":\"9e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00009,\"origin\":\"adopted\",\"cited\":\"Lobel 1997\",\"note\":\"average mass-loss rate\"},{\"target\":\"ρ Cas\",\"param\":\"current_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":40,\"origin\":\"adopted\",\"cited\":\"Lejeune & Schaerer (2001)\",\"note\":\"from evolutionary tracks and membership of Cas OB5\"},{\"target\":\"ρ Cas\",\"param\":\"age\",\"value\":\"4-6\",\"unit\":\"Myr\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"ρ Cas\",\"param\":\"systemic_velocity\",\"value\":\"-47±1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-47,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"heliocentric\"},{\"target\":\"ρ Cas\",\"param\":\"binarity\",\"value\":\"no indication of binarity from long-term radial velocity monitoring\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Lobel et al. 2005\",\"note\":\"\"},{\"target\":\"HR 8752\",\"param\":\"teff\",\"value\":\"above 8000\",\"unit\":\"K\",\"limit\":\"lower\",\"numeric\":8000,\"origin\":\"adopted\",\"cited\":\"Israelian, Lobel & Schmidt 1999\",\"note\":\"\"},{\"target\":\"HR 8752\",\"param\":\"binarity\",\"value\":\"main-sequence early B-type companion\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"discovered with IUE\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006ApJ...651.1130G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own multi-epoch near-IR spectra of the first-overtone CO band in the yellow hypergiant ρ Cas. It models the CO emission as coming from a cool non-photospheric layer just above the photosphere, which counts as the circumstellar/extended atmosphere.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.1",
+    "quote": "Even more astonishing is the presence of strong CO band emission in 1998 October (CGS4 archival spectrum) when the optical spectra of Lobel et al. (2003) reveal atomic emission lines."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [
+   "ρ Cas",
+   "HR 8752"
+  ],
+  "paper_notes": "The paper reports near-IR CO first-overtone (Δv=2-0) spectra of ρ Cas taken in 1998–2004 (UKIRT CGS4, IRTF SpeX and VATT CorMASS). The CO emission is modelled with a cool layer (Tg ~2500 K) about 5% of R* above the photosphere. Also recorded: CO is not detected in HR 8752's CorMASS spectra, and the L-band emission lines are ruled out as SiO, HCl, OH or HCS features.",
+  "observations": [
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "UKIRT-CGS4 40 l/mm (1998 Oct, archival)",
+    "spectral_coverage": "1.820-2.450 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 1998 Oct 21 |                    51108 | UKIRT-CGS4             | 40 l/mm   | 1.820-2.450            |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "UKIRT-CGS4 150 l/mm (2000 Oct, outburst)",
+    "spectral_coverage": "2.192-2.353 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2000 Oct 18 |                    51836 | UKIRT-CGS4             | 150 l/mm  | 2.192-2.353            |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas",
+     "HR 8752"
+    ],
+    "facility": "VATT-CorMASS 40 l/mm",
+    "spectral_coverage": "0.650-2.500 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2003 Nov 20 |                    52964 | VATT-CorMASS           | 40 l/mm   | 0.650-2.500            |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "IRTF-SpeX ShortXD",
+    "spectral_coverage": "0.805-2.400 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2004 Sep 6  |                    53255 | IRTF-SpeX              | ShortXD   | 0.805-2.400            |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "IRTF-SpeX LongXD1.9",
+    "spectral_coverage": "1.910-4.104 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2004 Sep 6  |                    53255 | IRTF-SpeX              | LongXD1.9 | 1.910-4.104            |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "UKIRT-CGS4 40 l/mm (2004 Sep)",
+    "spectral_coverage": "1.870-2.504 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 2004 Sep 16 |                    53265 | UKIRT-CGS4             | 40 l/mm   | 1.870-2.504            |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "UKIRT-CGS4 Echelle (2004 Sep 17)",
+    "spectral_coverage": "first overtone ∆ν 2-0 band of CO, from the bandhead at 2.29 µm to 2.322 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "the first overtone ∆ν 2-0 band of CO, from the bandhead at 2.29 µm to 2.322 µm, where the band begins to overlap with the ∆ν 3-1 CO band"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "ρ Cas",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "∆ν 2-0 bandhead",
+     "∆J 36-37",
+     "∆J 21-22",
+     "∆J 13-14",
+     "∆ν 3-1 bandhead",
+     "∆ν 4-2 bandhead",
+     "∆ν 5-3 bandhead"
+    ],
+    "region": "cool gas layer in the upper atmosphere, ~5% of R* above the photosphere (emission); absorption component of uncertain origin",
+    "facility": "UKIRT-CGS4, IRTF-SpeX, VATT-CorMASS",
+    "observations": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "2500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE radiative transfer with a modified Kurucz model (Teff=7250 K, log g=0.5) that includes a cool gas layer",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 6",
+       "quote": "We model the CO emission band spectra by inserting a cool gas layer of Tg ∼2500 K in the kinetic gas temperature structure of a plane-parallel hydrostatic Kurucz model of the photosphere with Teff =7250 K and log g =0.5."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "10^-3.1",
+      "error": "±0.1",
+      "limit": "none",
+      "unit": "g cm-2 (column mass of the cool CO layer along the line of sight)",
+      "method": "LTE radiative transfer fit of the CO bandhead emission with a modified Kurucz model",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 6",
+       "quote": "We determine an atmospheric column mass along the line of sight of 10-3.1±0.1 g cm-2 ."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "10",
+      "error": "",
+      "limit": "lower",
+      "unit": "km s-1 (shock velocity u1)",
+      "method": "Rankine-Hugoniot jump relations with T2/T1 = 4200/2500 K from the CO emission model",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.3",
+       "quote": "We thus obtain a shock velocity of u1 ∼10 kms-1."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "Even more astonishing is the presence of strong CO band emission in 1998 October (CGS4 archival spectrum) when the optical spectra of Lobel et al. (2003) reveal atomic emission lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "2500",
+       "tokens": [
+        "2500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10^-3.1",
+       "tokens": [
+        "10-3.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HR 8752",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "∆ν 2-0 band"
+    ],
+    "region": "",
+    "facility": "VATT-CorMASS",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 5.2.1",
+     "quote": "We observe no trace of NIR CO in our CorMASS spectra of 2003 November and 2004 October (Fig. 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRTF-SpeX LongXD",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "HCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRTF-SpeX LongXD",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRTF-SpeX LongXD",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "HCS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "IRTF-SpeX LongXD",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "CN",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "outburst spectrum, 2000 October",
+    "facility": "UKIRT-CGS4 150 l/mm",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "and possibly also a CN band but which is in the noisy region of telluric absorption"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "ρ Cas",
+    "param": "spectral_type",
+    "value": "F8-G2 Ia0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "6500-7200",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 6850,
+    "origin": "adopted",
+    "cited": "",
+    "note": "printed as 65007200 K",
+    "audit": {
+     "tokens": [
+      "6500",
+      "7200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "7200±100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 7200,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "for the SpeX and CGS4 emission spectra of 2004 September; 6800±100 K for the CorMASS spectrum of 2004 October",
+    "audit": {
+     "tokens": [
+      "7200",
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "luminosity",
+    "value": "5.7",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "radius",
+    "value": "400-500",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": 450,
+    "origin": "adopted",
+    "cited": "",
+    "note": "R* = 450 R_sun adopted in Fig. 7",
+    "audit": {
+     "tokens": [
+      "400",
+      "500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "few 10-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Lobel et al. 1998, 2003",
+    "note": "in quiescence; rises by two orders of magnitude during outbursts",
+    "audit": {
+     "tokens": [
+      "10",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "9e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 9e-05,
+    "origin": "adopted",
+    "cited": "Lobel 1997",
+    "note": "average mass-loss rate",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Lejeune & Schaerer (2001)",
+    "note": "from evolutionary tracks and membership of Cas OB5",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "age",
+    "value": "4-6",
+    "unit": "Myr",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "systemic_velocity",
+    "value": "-47±1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -47,
+    "origin": "adopted",
+    "cited": "",
+    "note": "heliocentric",
+    "audit": {
+     "tokens": [
+      "47",
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "binarity",
+    "value": "no indication of binarity from long-term radial velocity monitoring",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lobel et al. 2005",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "teff",
+    "value": "above 8000",
+    "unit": "K",
+    "limit": "lower",
+    "numeric": 8000,
+    "origin": "adopted",
+    "cited": "Israelian, Lobel & Schmidt 1999",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "binarity",
+    "value": "main-sequence early B-type companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "discovered with IUE",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "6800±100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6800,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "for the CorMASS absorption spectrum of 2004 October",
+    "audit": {
+     "tokens": [
+      "6800",
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "4250",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 4250,
+    "origin": "adopted",
+    "cited": "Lobel et al. (2003)",
+    "note": "during the 2000-01 outburst",
+    "audit": {
+     "tokens": [
+      "4250"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "shell_size",
+    "value": "30-130",
+    "unit": "R*",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1990",
+    "note": "distance of the dust envelope from the star",
+    "audit": {
+     "tokens": [
+      "30",
+      "130"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2006,
+ "audit_summary": {
+  "exact": 7
+ }
+}

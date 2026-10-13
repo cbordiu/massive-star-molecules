@@ -1,0 +1,463 @@
+{
+ "bibcode": "2006ApJ...645L..41S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "803997238db54c3b5e8409548cbc84c1983cc43aad5baa2fcc14ca8e1b4afee9",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 24647,
+    "sha256": "a8be0f78ebebd3021cb26e7953c958ed7e3f2a0e5eb5c6d9c7450866f5eaafd6"
+   }
+  },
+  "source_sha256": "a8be0f78ebebd3021cb26e7953c958ed7e3f2a0e5eb5c6d9c7450866f5eaafd6",
+  "started": "2026-10-13T12:01:40+00:00",
+  "finished": "2026-10-13T12:02:12+00:00",
+  "conversation_id": "d07faf0b-4650-4528-87fa-9699767c13d3",
+  "usage": {
+   "input_tokens": 19829,
+   "output_tokens": 2232,
+   "thinking_tokens": 540,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 15040,
+   "total_tokens": 22061,
+   "cost_usd": 0.1659254
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T12:01:59+00:00",
+    "seconds": 19.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d07faf0b-4650-4528-87fa-9699767c13d3",
+    "usage": {
+     "input_tokens": 19829,
+     "output_tokens": 2232,
+     "thinking_tokens": 540,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 15040,
+     "total_tokens": 22061,
+     "cost_usd": 0.1659254
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8ccffa5b8b6a0d822bf7d591acb9a46a06eec6d832a8717ca2f1b5d71e815e36",
+   "notes": "Added the NH3 (3,3) emission optical depth (0.045–0.09) for component 1 as an 'other' quantity; nothing else is missing.",
+   "added": [
+    "quantity η Carinae NH3 other=0.045 - 0.09"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T12:02:12+00:00",
+     "seconds": 12.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "12bb92c6-3dcc-4c26-9c43-2fdbe83abbee",
+     "usage": {
+      "input_tokens": 31332,
+      "output_tokens": 1131,
+      "thinking_tokens": 388,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 28023,
+      "total_tokens": 32463,
+      "cost_usd": 0.2474734
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2006ApJ...645L..41S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ATCA detections of NH3 (3,3) emission and absorption from the Homunculus ejecta nebula of the LBV η Carinae.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the first detection of ammonia in the Homunculus nebula around η Carinae, which is also the first detection of emission from a polyatomic molecule in this or any other luminous blue variable (LBV) nebula."
+   }
+  },
+  "targets": [
+   "η Carinae"
+  ],
+  "paper_notes": "The paper reports ATCA observations of NH3 (3,3) toward the Homunculus of η Car. NH3 was detected in emission (components 1 and 3) and in absorption (component 2), and the paper derives a column density and an abundance. H2 and CO are only cited from other work, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "ATCA 12 mm (1.5C, 6A, H75 configurations)",
+    "spectral_coverage": "NH3 (3,3) at 23.870129 GHz (128 MHz bandwidth centred on 23.870 GHz)",
+    "sensitivity": "∼0.4 mJy beam-1 per 25 km s-1",
+    "beam": "3.2\" x 2.9\" (natural); 1.0\" x 0.7\" (uniform)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The rms noise taken from an emission-free channel is ∼0.4 mJy beam-1 per 25 km s-1 ."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Carinae",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(J,K)=(3,3)"
+    ],
+    "region": "Homunculus: back wall of the SE lobe at the equatorial waist (component 1); absorption against the equatorial dust condensations/Weigelt knots (component 2); \"strontium filament\" in the equatorial disk (component 3)",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "10^15.7 - 10^15.8",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "single transition; partition function from Ungerechts et al. (1986); assumed T = 140 K (min) or 250 K (max)",
+      "components": "component 1 only; range spans the assumed temperatures 140-250 K",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "we find a total ammonia column density of 1015.7 cm-2 assuming a temperature of"
+      },
+      "evidence_max": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "140 K, or 1015.8 cm-2 assuming 250 K."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.6e-7 - 2e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) of several ×1022 cm-2",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "N(NH3)/N(H2)=(1.6-2)×10-7"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "140 - 250",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "assumed equal to the observed dust temperature",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "so we take the range of observed dust temperature of 140-250 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Observations of the NH3 (J,K)=(3,3) inversion transition made with the Australia Telescope Compact Array reveal emission at locations where infrared H2 emission had been detected previously, near the strongest dust emission in the core of the Homunculus."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Carinae",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "luminous blue variable"
+   },
+   {
+    "target": "η Carinae",
+    "param": "systemic_velocity",
+    "value": "-8.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -8.1,
+    "origin": "adopted",
+    "cited": "Smith 2004",
+    "note": "heliocentric"
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Smith et al. 2003",
+    "note": "Homunculus mass, more than 10 M_sun"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJ...645L..41S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ATCA detections of NH3 (3,3) emission and absorption from the Homunculus ejecta nebula of the LBV η Carinae.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the first detection of ammonia in the Homunculus nebula around η Carinae, which is also the first detection of emission from a polyatomic molecule in this or any other luminous blue variable (LBV) nebula.\"}},\"targets\":[\"η Carinae\"],\"paper_notes\":\"The paper reports ATCA observations of NH3 (3,3) toward the Homunculus of η Car. NH3 was detected in emission (components 1 and 3) and in absorption (component 2), and the paper derives a column density and an abundance. H2 and CO are only cited from other work, so they get no records.\",\"observations\":[{\"targets\":[\"η Carinae\"],\"facility\":\"ATCA 12 mm (1.5C, 6A, H75 configurations)\",\"spectral_coverage\":\"NH3 (3,3) at 23.870129 GHz (128 MHz bandwidth centred on 23.870 GHz)\",\"sensitivity\":\"∼0.4 mJy beam-1 per 25 km s-1\",\"beam\":\"3.2\\\" x 2.9\\\" (natural); 1.0\\\" x 0.7\\\" (uniform)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The rms noise taken from an emission-free channel is ∼0.4 mJy beam-1 per 25 km s-1 .\"}}],\"records\":[{\"target\":\"η Carinae\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(J,K)=(3,3)\"],\"region\":\"Homunculus: back wall of the SE lobe at the equatorial waist (component 1); absorption against the equatorial dust condensations/Weigelt knots (component 2); \\\"strontium filament\\\" in the equatorial disk (component 3)\",\"facility\":\"ATCA\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"10^15.7 - 10^15.8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"single transition; partition function from Ungerechts et al. (1986); assumed T = 140 K (min) or 250 K (max)\",\"components\":\"component 1 only; range spans the assumed temperatures 140-250 K\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"we find a total ammonia column density of 1015.7 cm-2 assuming a temperature of\"},\"evidence_max\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"140 K, or 1015.8 cm-2 assuming 250 K.\"}},{\"kind\":\"abundance\",\"value\":\"1.6e-7 - 2e-7\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"assumed N(H2) of several ×1022 cm-2\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"N(NH3)/N(H2)=(1.6-2)×10-7\"}},{\"kind\":\"excitation_temperature\",\"value\":\"140 - 250\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"assumed equal to the observed dust temperature\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"so we take the range of observed dust temperature of 140-250 K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Observations of the NH3 (J,K)=(3,3) inversion transition made with the Australia Telescope Compact Array reveal emission at locations where infrared H2 emission had been detected previously, near the strongest dust emission in the core of the Homunculus.\"}}],\"stellar_parameters\":[{\"target\":\"η Carinae\",\"param\":\"spectral_type\",\"value\":\"LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"luminous blue variable\"},{\"target\":\"η Carinae\",\"param\":\"systemic_velocity\",\"value\":\"-8.1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-8.1,\"origin\":\"adopted\",\"cited\":\"Smith 2004\",\"note\":\"heliocentric\"},{\"target\":\"η Carinae\",\"param\":\"shell_mass\",\"value\":\"10\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":10,\"origin\":\"adopted\",\"cited\":\"Smith et al. 2003\",\"note\":\"Homunculus mass, more than 10 M_sun\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006ApJ...645L..41S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ATCA detections of NH3 (3,3) emission and absorption from the Homunculus ejecta nebula of the LBV η Carinae.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the first detection of ammonia in the Homunculus nebula around η Carinae, which is also the first detection of emission from a polyatomic molecule in this or any other luminous blue variable (LBV) nebula."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "η Carinae"
+  ],
+  "paper_notes": "The paper reports ATCA observations of NH3 (3,3) toward the Homunculus of η Car. NH3 was detected in emission (components 1 and 3) and in absorption (component 2), and the paper derives a column density and an abundance. H2 and CO are only cited from other work, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "ATCA 12 mm (1.5C, 6A, H75 configurations)",
+    "spectral_coverage": "NH3 (3,3) at 23.870129 GHz (128 MHz bandwidth centred on 23.870 GHz)",
+    "sensitivity": "∼0.4 mJy beam-1 per 25 km s-1",
+    "beam": "3.2\" x 2.9\" (natural); 1.0\" x 0.7\" (uniform)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The rms noise taken from an emission-free channel is ∼0.4 mJy beam-1 per 25 km s-1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Carinae",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(J,K)=(3,3)"
+    ],
+    "region": "Homunculus: back wall of the SE lobe at the equatorial waist (component 1); absorption against the equatorial dust condensations/Weigelt knots (component 2); \"strontium filament\" in the equatorial disk (component 3)",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "10^15.7 - 10^15.8",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "single transition; partition function from Ungerechts et al. (1986); assumed T = 140 K (min) or 250 K (max)",
+      "components": "component 1 only; range spans the assumed temperatures 140-250 K",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "we find a total ammonia column density of 1015.7 cm-2 assuming a temperature of"
+      },
+      "evidence_max": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "140 K, or 1015.8 cm-2 assuming 250 K."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.6e-7 - 2e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) of several ×1022 cm-2",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "N(NH3)/N(H2)=(1.6-2)×10-7"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "140 - 250",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "assumed equal to the observed dust temperature",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "so we take the range of observed dust temperature of 140-250 K"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.045 - 0.09",
+      "error": "",
+      "limit": "range",
+      "unit": "emission optical depth of NH3 (3,3), component 1",
+      "method": "assuming gas temperature 140-250 K",
+      "components": "component 1 only; range spans the assumed temperatures 140-250 K",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "If this gas is at 140-250 K (see below), then the emission optical depth of this feature is 0.045 to 0.09."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Observations of the NH3 (J,K)=(3,3) inversion transition made with the Australia Telescope Compact Array reveal emission at locations where infrared H2 emission had been detected previously, near the strongest dust emission in the core of the Homunculus."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "10^15.7 - 10^15.8",
+       "tokens": [
+        "1015.7",
+        "1015.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 4
+       }
+      },
+      {
+       "value": "1.6e-7 - 2e-7",
+       "tokens": [
+        "1.6",
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "140 - 250",
+       "tokens": [
+        "140",
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.045 - 0.09",
+       "tokens": [
+        "0.045",
+        "0.09"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Carinae",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "luminous blue variable",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "systemic_velocity",
+    "value": "-8.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -8.1,
+    "origin": "adopted",
+    "cited": "Smith 2004",
+    "note": "heliocentric",
+    "audit": {
+     "tokens": [
+      "8.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Smith et al. 2003",
+    "note": "Homunculus mass, more than 10 M_sun",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2006,
+ "audit_summary": {
+  "exact": 1
+ }
+}
