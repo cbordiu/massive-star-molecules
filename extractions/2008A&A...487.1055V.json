@@ -1,0 +1,834 @@
+{
+ "bibcode": "2008A&A...487.1055V",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "153be8041900985a630481417016c8afcb3698e4ab08d73b95087afda2eb0bfd",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 110333,
+    "sha256": "911050820097a2fd4adb33b3fedcc61f0aefd9218ace897c0a6360c7fc55f5db"
+   }
+  },
+  "source_sha256": "911050820097a2fd4adb33b3fedcc61f0aefd9218ace897c0a6360c7fc55f5db",
+  "started": "2026-10-13T07:21:18+00:00",
+  "finished": "2026-10-13T07:22:14+00:00",
+  "conversation_id": "8ca4d808-8dcc-4bc4-a601-b281b32b1b99",
+  "usage": {
+   "input_tokens": 54620,
+   "output_tokens": 4100,
+   "thinking_tokens": 1438,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 49831,
+   "total_tokens": 58720,
+   "cost_usd": 0.48161339999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T07:21:52+00:00",
+    "seconds": 33.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "8ca4d808-8dcc-4bc4-a601-b281b32b1b99",
+    "usage": {
+     "input_tokens": 54620,
+     "output_tokens": 4100,
+     "thinking_tokens": 1438,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 49831,
+     "total_tokens": 58720,
+     "cost_usd": 0.48161339999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "6ff999c018cdfdb8c73746f31602ba5e3c6c3efba62dcfc40f60745c6e65fa1d",
+   "notes": "Added tentative OH records (Table 6 WOH, shift-averaged OH lines) for PMMR 41 and IRAS 00483-7347, a tentative H2O record for IRAS 00483-7347 (M8 star with molecular curvature), and the averaged OH line transitions for HV 1652.",
+   "added": [
+    "record PMMR 41 OH (tentative, 0 quantities)",
+    "record IRAS 00483-7347 OH (tentative, 0 quantities)",
+    "record IRAS 00483-7347 H2O (tentative, 0 quantities)",
+    "transition HV 1652 OH OH 1-0 P13-16",
+    "transition HV 1652 OH OH 2-1 P14 & P15"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T07:22:14+00:00",
+     "seconds": 22.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "ba3af342-c0fb-46bf-b0a1-e5141954223d",
+     "usage": {
+      "input_tokens": 102252,
+      "output_tokens": 2394,
+      "thinking_tokens": 1025,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 98943,
+      "total_tokens": 104646,
+      "cost_usd": 0.8400934
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2008A&A...487.1055V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLT/ISAAC L-band spectra of SMC red supergiants and identifies SiO (often in emission), OH and H2O bands from their extended molecular atmospheres.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.5",
+    "quote": "RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084."
+   }
+  },
+  "targets": [
+   "PMMR 41",
+   "HV 2084",
+   "HV 1652",
+   "IRAS 00483-7347"
+  ],
+  "paper_notes": "The paper presents VLT/ISAAC 2.9–4.1 µm spectra of SMC carbon stars, O-rich AGB stars and red supergiants. Records cover only the stars the paper explicitly names as red supergiants: SiO first-overtone emission or absorption, plus tentative H2O, OH and TiO in HV 1652, all attributed to the extended molecular atmosphere. The carbon stars, AGB stars, post-AGB objects and YSOs are not massive evolved stars and are left out.",
+  "observations": [
+   {
+    "targets": [
+     "PMMR 41",
+     "HV 2084",
+     "HV 1652",
+     "IRAS 00483-7347"
+    ],
+    "facility": "VLT ISAAC L-band long-slit spectroscopy",
+    "spectral_coverage": "2.9-4.1 µm",
+    "sensitivity": "",
+    "beam": "slit width 2′′, R 200-400",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "was used on the nights of 19 to 22 September 2005 and 25 to 28 August 2006 to obtain lowresolution long-slit spectra between 2.9 and 4.1 µm. At a slit width of 2′′ the spectral resolving power was essentially determined by the seeing and was 200<∼R <∼ 400."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "PMMR 41",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band (Δv=2)"
+    ],
+    "region": "molecular atmosphere (emission)",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.5",
+     "quote": "RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084."
+    }
+   },
+   {
+    "target": "HV 2084",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band (Δv=2)"
+    ],
+    "region": "molecular atmosphere (emission)",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.5",
+     "quote": "RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084."
+    }
+   },
+   {
+    "target": "HV 1652",
+    "species": "SiO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band (Δv=2)"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 4.2",
+     "quote": "There is also a hint of narrow SiO lines appearing in emission (Fig. 17)."
+    }
+   },
+   {
+    "target": "HV 1652",
+    "species": "H2O",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "2.7-µm band"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 4.2",
+     "quote": "It shows very strong absorption around 2.9 µm (Fig. 6), which may be attributed to the 2.7-µm water vapour band (Merrill & Stein 1976)."
+    }
+   },
+   {
+    "target": "HV 1652",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "3.4-3.75 µm depression"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.5",
+     "quote": "There is also a broad depression running from about 3.4 until 3.75 µm - possibly due to OH (Wallace & Hinkle 2002)."
+    }
+   },
+   {
+    "target": "HV 1652",
+    "species": "TiO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "3.4-3.7 µm depression"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 4.2",
+     "quote": "The depression between 3.4 and 3.7 µm may be due to OH, or TiO (Schwenke 1998)."
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "species": "SiO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band (Δv=2)"
+    ],
+    "region": "molecular atmosphere (absorption)",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Table 6",
+     "quote": "| IRAS 00483-7347        |   0.22 |  2.77 | A?    | M8     |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "PMMR 41",
+    "param": "spectral_type",
+    "value": "M0 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2"
+   },
+   {
+    "target": "HV 2084",
+    "param": "spectral_type",
+    "value": "M2 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2"
+   },
+   {
+    "target": "HV 1652",
+    "param": "spectral_type",
+    "value": "M0.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2"
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "spectral_type",
+    "value": "M8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2"
+   },
+   {
+    "target": "PMMR 41",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SMC distance"
+   },
+   {
+    "target": "HV 2084",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SMC distance"
+   },
+   {
+    "target": "HV 1652",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SMC distance"
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SMC distance"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2008A&A...487.1055V\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own VLT/ISAAC L-band spectra of SMC red supergiants and identifies SiO (often in emission), OH and H2O bands from their extended molecular atmospheres.\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.5\",\"quote\":\"RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084.\"}},\"targets\":[\"PMMR 41\",\"HV 2084\",\"HV 1652\",\"IRAS 00483-7347\"],\"paper_notes\":\"The paper presents VLT/ISAAC 2.9–4.1 µm spectra of SMC carbon stars, O-rich AGB stars and red supergiants. Records cover only the stars the paper explicitly names as red supergiants: SiO first-overtone emission or absorption, plus tentative H2O, OH and TiO in HV 1652, all attributed to the extended molecular atmosphere. The carbon stars, AGB stars, post-AGB objects and YSOs are not massive evolved stars and are left out.\",\"observations\":[{\"targets\":[\"PMMR 41\",\"HV 2084\",\"HV 1652\",\"IRAS 00483-7347\"],\"facility\":\"VLT ISAAC L-band long-slit spectroscopy\",\"spectral_coverage\":\"2.9-4.1 µm\",\"sensitivity\":\"\",\"beam\":\"slit width 2′′, R 200-400\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.2\",\"quote\":\"was used on the nights of 19 to 22 September 2005 and 25 to 28 August 2006 to obtain lowresolution long-slit spectra between 2.9 and 4.1 µm. At a slit width of 2′′ the spectral resolving power was essentially determined by the seeing and was 200<∼R <∼ 400.\"}}],\"records\":[{\"target\":\"PMMR 41\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band (Δv=2)\"],\"region\":\"molecular atmosphere (emission)\",\"facility\":\"VLT ISAAC\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.5\",\"quote\":\"RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084.\"}},{\"target\":\"HV 2084\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band (Δv=2)\"],\"region\":\"molecular atmosphere (emission)\",\"facility\":\"VLT ISAAC\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.5\",\"quote\":\"RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084.\"}},{\"target\":\"HV 1652\",\"species\":\"SiO\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band (Δv=2)\"],\"region\":\"extended molecular atmosphere\",\"facility\":\"VLT ISAAC\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 4.2\",\"quote\":\"There is also a hint of narrow SiO lines appearing in emission (Fig. 17).\"}},{\"target\":\"HV 1652\",\"species\":\"H2O\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"2.7-µm band\"],\"region\":\"extended molecular atmosphere\",\"facility\":\"VLT ISAAC\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 4.2\",\"quote\":\"It shows very strong absorption around 2.9 µm (Fig. 6), which may be attributed to the 2.7-µm water vapour band (Merrill & Stein 1976).\"}},{\"target\":\"HV 1652\",\"species\":\"OH\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"3.4-3.75 µm depression\"],\"region\":\"extended molecular atmosphere\",\"facility\":\"VLT ISAAC\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.5\",\"quote\":\"There is also a broad depression running from about 3.4 until 3.75 µm - possibly due to OH (Wallace & Hinkle 2002).\"}},{\"target\":\"HV 1652\",\"species\":\"TiO\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"3.4-3.7 µm depression\"],\"region\":\"extended molecular atmosphere\",\"facility\":\"VLT ISAAC\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 4.2\",\"quote\":\"The depression between 3.4 and 3.7 µm may be due to OH, or TiO (Schwenke 1998).\"}},{\"target\":\"IRAS 00483-7347\",\"species\":\"SiO\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band (Δv=2)\"],\"region\":\"molecular atmosphere (absorption)\",\"facility\":\"VLT ISAAC\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Table 6\",\"quote\":\"| IRAS 00483-7347        |   0.22 |  2.77 | A?    | M8     |\"}}],\"stellar_parameters\":[{\"target\":\"PMMR 41\",\"param\":\"spectral_type\",\"value\":\"M0 Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"HV 2084\",\"param\":\"spectral_type\",\"value\":\"M2 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"HV 1652\",\"param\":\"spectral_type\",\"value\":\"M0.5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"IRAS 00483-7347\",\"param\":\"spectral_type\",\"value\":\"M8\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"PMMR 41\",\"param\":\"distance\",\"value\":\"60\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":60,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"SMC distance\"},{\"target\":\"HV 2084\",\"param\":\"distance\",\"value\":\"60\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":60,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"SMC distance\"},{\"target\":\"HV 1652\",\"param\":\"distance\",\"value\":\"60\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":60,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"SMC distance\"},{\"target\":\"IRAS 00483-7347\",\"param\":\"distance\",\"value\":\"60\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":60,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"SMC distance\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008A&A...487.1055V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLT/ISAAC L-band spectra of SMC red supergiants and identifies SiO (often in emission), OH and H2O bands from their extended molecular atmospheres.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.5",
+    "quote": "RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 7
+   }
+  },
+  "targets": [
+   "PMMR 41",
+   "HV 2084",
+   "HV 1652",
+   "IRAS 00483-7347"
+  ],
+  "paper_notes": "The paper presents VLT/ISAAC 2.9–4.1 µm spectra of SMC carbon stars, O-rich AGB stars and red supergiants. Records cover only the stars the paper explicitly names as red supergiants: SiO first-overtone emission or absorption, plus tentative H2O, OH and TiO in HV 1652, all attributed to the extended molecular atmosphere. The carbon stars, AGB stars, post-AGB objects and YSOs are not massive evolved stars and are left out.",
+  "observations": [
+   {
+    "targets": [
+     "PMMR 41",
+     "HV 2084",
+     "HV 1652",
+     "IRAS 00483-7347"
+    ],
+    "facility": "VLT ISAAC L-band long-slit spectroscopy",
+    "spectral_coverage": "2.9-4.1 µm",
+    "sensitivity": "",
+    "beam": "slit width 2′′, R 200-400",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "was used on the nights of 19 to 22 September 2005 and 25 to 28 August 2006 to obtain lowresolution long-slit spectra between 2.9 and 4.1 µm. At a slit width of 2′′ the spectral resolving power was essentially determined by the seeing and was 200<∼R <∼ 400."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "PMMR 41",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band (Δv=2)"
+    ],
+    "region": "molecular atmosphere (emission)",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.5",
+     "quote": "RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HV 2084",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band (Δv=2)"
+    ],
+    "region": "molecular atmosphere (emission)",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.5",
+     "quote": "RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HV 1652",
+    "species": "SiO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band (Δv=2)"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 4.2",
+     "quote": "There is also a hint of narrow SiO lines appearing in emission (Fig. 17)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HV 1652",
+    "species": "H2O",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "2.7-µm band"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 4.2",
+     "quote": "It shows very strong absorption around 2.9 µm (Fig. 6), which may be attributed to the 2.7-µm water vapour band (Merrill & Stein 1976)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HV 1652",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "3.4-3.75 µm depression",
+     "OH 1-0 P13-16",
+     "OH 2-1 P14 & P15"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.5",
+     "quote": "There is also a broad depression running from about 3.4 until 3.75 µm - possibly due to OH (Wallace & Hinkle 2002)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HV 1652",
+    "species": "TiO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "3.4-3.7 µm depression"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 4.2",
+     "quote": "The depression between 3.4 and 3.7 µm may be due to OH, or TiO (Schwenke 1998)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "species": "SiO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "first overtone band (Δv=2)"
+    ],
+    "region": "molecular atmosphere (absorption)",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Table 6",
+     "quote": "| IRAS 00483-7347        |   0.22 |  2.77 | A?    | M8     |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "PMMR 41",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "OH 1-0 P13-16",
+     "OH 2-1 P14 & P15"
+    ],
+    "region": "molecular atmosphere (absorption)",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Table 6",
+     "quote": "| PMMR 41                |  -0.15 |  3.67 | E     | M0 Iab |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "OH 1-0 P13-16",
+     "OH 2-1 P14 & P15"
+    ],
+    "region": "molecular atmosphere (absorption)",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Table 6",
+     "quote": "| IRAS 00483-7347        |   0.22 |  2.77 | A?    | M8     |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "species": "H2O",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "extended molecular atmosphere (absorption)",
+    "facility": "VLT ISAAC",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. 4.2",
+     "quote": "Indeed, all SMC stars with spectral types later than M2 show the molecular signature in their spectra (see Table 6)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "PMMR 41",
+    "param": "spectral_type",
+    "value": "M0 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 2084",
+    "param": "spectral_type",
+    "value": "M2 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 1652",
+    "param": "spectral_type",
+    "value": "M0.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "spectral_type",
+    "value": "M8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "PMMR 41",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 2084",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 1652",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2008,
+ "audit_summary": {
+  "exact": 10
+ }
+}

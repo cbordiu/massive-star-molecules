@@ -1,0 +1,1332 @@
+{
+ "bibcode": "2008A&A...486..971B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "bc587a6e3006264540c5d7b255d48838e8bf15bbd0949945d1073b3d7b00b169",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 79488,
+    "sha256": "e98ea1374a81af01e05f2bd9866f57c801ec873fcb1cfb583735462076b58b77"
+   }
+  },
+  "source_sha256": "e98ea1374a81af01e05f2bd9866f57c801ec873fcb1cfb583735462076b58b77",
+  "started": "2026-10-13T07:19:22+00:00",
+  "finished": "2026-10-13T07:20:49+00:00",
+  "conversation_id": "2a3a909c-7408-4c6a-a2f0-57de61167958",
+  "usage": {
+   "input_tokens": 88635,
+   "output_tokens": 9341,
+   "thinking_tokens": 1238,
+   "cache_read_tokens": 46311,
+   "cache_write_tokens": 42320,
+   "total_tokens": 97976,
+   "cost_usd": 0.5346582
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T07:20:29+00:00",
+    "seconds": 66.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "2a3a909c-7408-4c6a-a2f0-57de61167958",
+    "usage": {
+     "input_tokens": 88635,
+     "output_tokens": 9341,
+     "thinking_tokens": 1238,
+     "cache_read_tokens": 46311,
+     "cache_write_tokens": 42320,
+     "total_tokens": 97976,
+     "cost_usd": 0.5346582
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "41855a27e01fb1a0969db4367b3c890115b7c109514d233701b57b1b4b93d077",
+   "notes": "Added missing stellar/nebular parameters (earlier spectral classifications, WR 102c Teff range, dust and ionized-gas masses, dust-shell, H II region and peony-nebula sizes); no molecular species or quantities were missing.",
+   "added": [
+    "parameter WR 102ka spectral_type=WN10",
+    "parameter WR 102c spectral_type=WN6",
+    "parameter WR 102c teff=40-60",
+    "parameter WR 102ka shell_mass=0.005",
+    "parameter WR 102c shell_mass=0.08",
+    "parameter WR 102ka shell_mass=> 5",
+    "parameter WR 102c shell_mass=> 10",
+    "parameter WR 102ka shell_size=0.4",
+    "parameter WR 102c shell_size=0.4",
+    "parameter WR 102ka shell_size=0.6 ... 6",
+    "parameter WR 102c shell_size=0.6 ... 6",
+    "parameter WR 102ka shell_size=1.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T07:20:49+00:00",
+     "seconds": 20.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "bf835119-dd72-4048-aa93-780d0fc99f74",
+     "usage": {
+      "input_tokens": 77640,
+      "output_tokens": 2270,
+      "thinking_tokens": 557,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 74331,
+      "total_tokens": 79910,
+      "cost_usd": 0.6407174
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2008A&A...486..971B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own Spitzer IRS detections of pure-rotational H2 lines in the circumstellar nebulae of the WN stars WR 102ka and WR 102c.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4.2",
+    "quote": "Here, we identify lines of pure-rotational (ν = 0) transitions of molecular hydrogen at λ31 = 17.04µm [J=3-1] and λ42 = 12.28µm [J=4-2] in the Spitzer spectra of WR 102ka and WR 102c (cf. Figs. 7, 8 and Table4)."
+   }
+  },
+  "targets": [
+   "WR 102ka",
+   "WR 102c"
+  ],
+  "paper_notes": "The paper models K-band spectra and Spitzer IRS SH spectra of two Galactic-centre WN stars. It detects the pure-rotational H2 S(1) and S(2) lines in both nebulae and derives the gas temperature, column density and mass, which are extracted here. The archival K-band spectrum of WR 102ka shows no fluorescent H2 emission.",
+  "observations": [
+   {
+    "targets": [
+     "WR 102ka",
+     "WR 102c"
+    ],
+    "facility": "Spitzer IRS Short-High (SH)",
+    "spectral_coverage": "9.9 - 19.6µm",
+    "sensitivity": "",
+    "beam": "slit 4.7\" x 11.2\"",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The Spitzer Infrared Spectrograph (IRS) Short-High (SH) module covers the wavelength range 9.9 - 19.6µm and provides a moderate spectral resolving power of R ≈ 600 with a slit aperture of 4. ′′ 7 × 11. ′′ 2 (Houck et al. 2004)."
+    }
+   },
+   {
+    "targets": [
+     "WR 102ka"
+    ],
+    "facility": "ESO NTT SOFI K-band",
+    "spectral_coverage": "K-band",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The only available part of the stellar spectrum of WR102ka is the near-IR K-band spectrum obtained with SOFI at the ESO 3.6m New Technology Telescope (Homeier et al. 2003)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 102ka",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-1 S(1) 17.04 µm",
+     "J=4-2 S(2) 12.28 µm"
+    ],
+    "region": "warm PDR of the compact circumstellar (peony) nebula, central part covered by the IRS slit; no fluorescent H2 in the K-band spectrum",
+    "facility": "Spitzer IRS SH",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "460",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "S(1)/S(2) line intensity ratio, assuming uniform density and temperature (approximate, ≈)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.2",
+       "quote": "the temperature of warm molecular hydrogen gas in the vicinity of WR102ka equals ≈460K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "7e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "de-reddened line intensities with a Boltzmann distribution",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.2",
+       "quote": "The resulting column density of warm molecular hydrogen in the vicinity of WR 102ka is N(H2) ≈ 7 · 10 20 cm -2"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.8",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "M = 2 mH N(H2) Aslit within the IRS slit (lower limit per Table 8)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.2",
+       "quote": "results as 0.8M⊙ for WR102ka and 0.7M⊙ for WR102c"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e5",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (H2 density nH2)",
+      "method": "Kaufman et al. 2006 PDR models",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.3",
+       "quote": "yielded TH2 ≈500K and nH2 ≈10 5 cm -3"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.2",
+     "quote": "To our knowledge, this is the first detection of purerotational transitions of molecular hydrogen in massive star nebulae."
+    }
+   },
+   {
+    "target": "WR 102c",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-1 S(1) 17.04 µm",
+     "J=4-2 S(2) 12.28 µm"
+    ],
+    "region": "warm PDR of the compact H II region/nebula around the star (Sickle Handle), covered by the IRS slit",
+    "facility": "Spitzer IRS SH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "570",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "S(1)/S(2) line intensity ratio, assuming uniform density and temperature (approximate, ≈)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.2",
+       "quote": "A higher temperature of the H2 gas is inferred from the IRS spectrum of WR102c, T ≈ 570K."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "de-reddened line intensities with a Boltzmann distribution",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.2",
+       "quote": "and in the vicinity WR 102c N(H2) ≈ 6 · 10 20 cm -2 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.7",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "M = 2 mH N(H2) Aslit within the IRS slit (lower limit per Table 8)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.2",
+       "quote": "results as 0.8M⊙ for WR102ka and 0.7M⊙ for WR102c"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e5",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (H2 density nH2)",
+      "method": "Kaufman et al. 2006 PDR models",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.3",
+       "quote": "yielded TH2 ≈500K and nH2 ≈10 5 cm -3"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.2",
+     "quote": "To our knowledge, this is the first detection of purerotational transitions of molecular hydrogen in massive star nebulae."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 102ka",
+    "param": "spectral_type",
+    "value": "Ofpe/WN9",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR 102ka",
+    "param": "expansion_velocity",
+    "value": "400",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal wind velocity"
+   },
+   {
+    "target": "WR 102ka",
+    "param": "luminosity",
+    "value": "6.5 ± 0.2",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR 102ka",
+    "param": "teff",
+    "value": "25.1",
+    "unit": "kK",
+    "limit": "none",
+    "numeric": 25100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "T*"
+   },
+   {
+    "target": "WR 102ka",
+    "param": "mass_loss_rate",
+    "value": "-4.4",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.98e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR 102ka",
+    "param": "radius",
+    "value": "92",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 92,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR 102ka",
+    "param": "distance",
+    "value": "8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Reid 1993",
+    "note": ""
+   },
+   {
+    "target": "WR 102ka",
+    "param": "initial_mass",
+    "value": "150 ... 200",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 175,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Figer et al. (1998) evolutionary tracks"
+   },
+   {
+    "target": "WR 102ka",
+    "param": "binarity",
+    "value": "possible Ofpe/WN9+WNE binary",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "tentative, from weak N V and He II features"
+   },
+   {
+    "target": "WR 102c",
+    "param": "spectral_type",
+    "value": "WN6(h?)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR 102c",
+    "param": "expansion_velocity",
+    "value": "1300",
+    "unit": "km s-1",
+    "limit": "lower",
+    "numeric": 1300,
+    "origin": "adopted",
+    "cited": "Hamann et al. (2006)",
+    "note": "terminal wind velocity adopted from WR 115"
+   },
+   {
+    "target": "WR 102c",
+    "param": "luminosity",
+    "value": "6.3 ± 0.3",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR 102c",
+    "param": "teff",
+    "value": "50",
+    "unit": "kK",
+    "limit": "approx",
+    "numeric": 50000,
+    "origin": "adopted",
+    "cited": "Hamann et al. (2006)",
+    "note": "adopted from WR 115"
+   },
+   {
+    "target": "WR 102c",
+    "param": "mass_loss_rate",
+    "value": "-4.0",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0001,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR 102c",
+    "param": "radius",
+    "value": "20",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR 102c",
+    "param": "distance",
+    "value": "8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Reid 1993",
+    "note": ""
+   },
+   {
+    "target": "WR 102c",
+    "param": "initial_mass",
+    "value": "100 ... 150",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 125,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Figer et al. (1998) evolutionary tracks"
+   },
+   {
+    "target": "WR 102c",
+    "param": "current_mass",
+    "value": "45 ... 55",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from v_inf/v_esc scaling"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2008A&A...486..971B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own Spitzer IRS detections of pure-rotational H2 lines in the circumstellar nebulae of the WN stars WR 102ka and WR 102c.\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.2\",\"quote\":\"Here, we identify lines of pure-rotational (ν = 0) transitions of molecular hydrogen at λ31 = 17.04µm [J=3-1] and λ42 = 12.28µm [J=4-2] in the Spitzer spectra of WR 102ka and WR 102c (cf. Figs. 7, 8 and Table4).\"}},\"targets\":[\"WR 102ka\",\"WR 102c\"],\"paper_notes\":\"The paper models K-band spectra and Spitzer IRS SH spectra of two Galactic-centre WN stars. It detects the pure-rotational H2 S(1) and S(2) lines in both nebulae and derives the gas temperature, column density and mass, which are extracted here. The archival K-band spectrum of WR 102ka shows no fluorescent H2 emission.\",\"observations\":[{\"targets\":[\"WR 102ka\",\"WR 102c\"],\"facility\":\"Spitzer IRS Short-High (SH)\",\"spectral_coverage\":\"9.9 - 19.6µm\",\"sensitivity\":\"\",\"beam\":\"slit 4.7\\\" x 11.2\\\"\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"The Spitzer Infrared Spectrograph (IRS) Short-High (SH) module covers the wavelength range 9.9 - 19.6µm and provides a moderate spectral resolving power of R ≈ 600 with a slit aperture of 4. ′′ 7 × 11. ′′ 2 (Houck et al. 2004).\"}},{\"targets\":[\"WR 102ka\"],\"facility\":\"ESO NTT SOFI K-band\",\"spectral_coverage\":\"K-band\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1\",\"quote\":\"The only available part of the stellar spectrum of WR102ka is the near-IR K-band spectrum obtained with SOFI at the ESO 3.6m New Technology Telescope (Homeier et al. 2003).\"}}],\"records\":[{\"target\":\"WR 102ka\",\"species\":\"H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-1 S(1) 17.04 µm\",\"J=4-2 S(2) 12.28 µm\"],\"region\":\"warm PDR of the compact circumstellar (peony) nebula, central part covered by the IRS slit; no fluorescent H2 in the K-band spectrum\",\"facility\":\"Spitzer IRS SH\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"460\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"S(1)/S(2) line intensity ratio, assuming uniform density and temperature (approximate, ≈)\",\"evidence\":{\"page\":10,\"location\":\"Sect. 4.2\",\"quote\":\"the temperature of warm molecular hydrogen gas in the vicinity of WR102ka equals ≈460K\"}},{\"kind\":\"column_density\",\"value\":\"7e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"de-reddened line intensities with a Boltzmann distribution\",\"evidence\":{\"page\":10,\"location\":\"Sect. 4.2\",\"quote\":\"The resulting column density of warm molecular hydrogen in the vicinity of WR 102ka is N(H2) ≈ 7 · 10 20 cm -2\"}},{\"kind\":\"mass\",\"value\":\"0.8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"M = 2 mH N(H2) Aslit within the IRS slit (lower limit per Table 8)\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4.2\",\"quote\":\"results as 0.8M⊙ for WR102ka and 0.7M⊙ for WR102c\"}},{\"kind\":\"other\",\"value\":\"1e5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-3 (H2 density nH2)\",\"method\":\"Kaufman et al. 2006 PDR models\",\"evidence\":{\"page\":12,\"location\":\"Sect. 4.3\",\"quote\":\"yielded TH2 ≈500K and nH2 ≈10 5 cm -3\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":9,\"location\":\"Sect. 4.2\",\"quote\":\"To our knowledge, this is the first detection of purerotational transitions of molecular hydrogen in massive star nebulae.\"}},{\"target\":\"WR 102c\",\"species\":\"H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-1 S(1) 17.04 µm\",\"J=4-2 S(2) 12.28 µm\"],\"region\":\"warm PDR of the compact H II region/nebula around the star (Sickle Handle), covered by the IRS slit\",\"facility\":\"Spitzer IRS SH\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"570\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"S(1)/S(2) line intensity ratio, assuming uniform density and temperature (approximate, ≈)\",\"evidence\":{\"page\":10,\"location\":\"Sect. 4.2\",\"quote\":\"A higher temperature of the H2 gas is inferred from the IRS spectrum of WR102c, T ≈ 570K.\"}},{\"kind\":\"column_density\",\"value\":\"6e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"de-reddened line intensities with a Boltzmann distribution\",\"evidence\":{\"page\":10,\"location\":\"Sect. 4.2\",\"quote\":\"and in the vicinity WR 102c N(H2) ≈ 6 · 10 20 cm -2 .\"}},{\"kind\":\"mass\",\"value\":\"0.7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"M = 2 mH N(H2) Aslit within the IRS slit (lower limit per Table 8)\",\"evidence\":{\"page\":11,\"location\":\"Sect. 4.2\",\"quote\":\"results as 0.8M⊙ for WR102ka and 0.7M⊙ for WR102c\"}},{\"kind\":\"other\",\"value\":\"1e5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-3 (H2 density nH2)\",\"method\":\"Kaufman et al. 2006 PDR models\",\"evidence\":{\"page\":12,\"location\":\"Sect. 4.3\",\"quote\":\"yielded TH2 ≈500K and nH2 ≈10 5 cm -3\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":9,\"location\":\"Sect. 4.2\",\"quote\":\"To our knowledge, this is the first detection of purerotational transitions of molecular hydrogen in massive star nebulae.\"}}],\"stellar_parameters\":[{\"target\":\"WR 102ka\",\"param\":\"spectral_type\",\"value\":\"Ofpe/WN9\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR 102ka\",\"param\":\"expansion_velocity\",\"value\":\"400\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":400,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal wind velocity\"},{\"target\":\"WR 102ka\",\"param\":\"luminosity\",\"value\":\"6.5 ± 0.2\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":6.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR 102ka\",\"param\":\"teff\",\"value\":\"25.1\",\"unit\":\"kK\",\"limit\":\"none\",\"numeric\":25100,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"T*\"},{\"target\":\"WR 102ka\",\"param\":\"mass_loss_rate\",\"value\":\"-4.4\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000398,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR 102ka\",\"param\":\"radius\",\"value\":\"92\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":92,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR 102ka\",\"param\":\"distance\",\"value\":\"8\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":8,\"origin\":\"adopted\",\"cited\":\"Reid 1993\",\"note\":\"\"},{\"target\":\"WR 102ka\",\"param\":\"initial_mass\",\"value\":\"150 ... 200\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":175,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from Figer et al. (1998) evolutionary tracks\"},{\"target\":\"WR 102ka\",\"param\":\"binarity\",\"value\":\"possible Ofpe/WN9+WNE binary\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"tentative, from weak N V and He II features\"},{\"target\":\"WR 102c\",\"param\":\"spectral_type\",\"value\":\"WN6(h?)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR 102c\",\"param\":\"expansion_velocity\",\"value\":\"1300\",\"unit\":\"km s-1\",\"limit\":\"lower\",\"numeric\":1300,\"origin\":\"adopted\",\"cited\":\"Hamann et al. (2006)\",\"note\":\"terminal wind velocity adopted from WR 115\"},{\"target\":\"WR 102c\",\"param\":\"luminosity\",\"value\":\"6.3 ± 0.3\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":6.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR 102c\",\"param\":\"teff\",\"value\":\"50\",\"unit\":\"kK\",\"limit\":\"approx\",\"numeric\":50000,\"origin\":\"adopted\",\"cited\":\"Hamann et al. (2006)\",\"note\":\"adopted from WR 115\"},{\"target\":\"WR 102c\",\"param\":\"mass_loss_rate\",\"value\":\"-4.0\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR 102c\",\"param\":\"radius\",\"value\":\"20\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR 102c\",\"param\":\"distance\",\"value\":\"8\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":8,\"origin\":\"adopted\",\"cited\":\"Reid 1993\",\"note\":\"\"},{\"target\":\"WR 102c\",\"param\":\"initial_mass\",\"value\":\"100 ... 150\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":125,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from Figer et al. (1998) evolutionary tracks\"},{\"target\":\"WR 102c\",\"param\":\"current_mass\",\"value\":\"45 ... 55\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":50,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from v_inf/v_esc scaling\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008A&A...486..971B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own Spitzer IRS detections of pure-rotational H2 lines in the circumstellar nebulae of the WN stars WR 102ka and WR 102c.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4.2",
+    "quote": "Here, we identify lines of pure-rotational (ν = 0) transitions of molecular hydrogen at λ31 = 17.04µm [J=3-1] and λ42 = 12.28µm [J=4-2] in the Spitzer spectra of WR 102ka and WR 102c (cf. Figs. 7, 8 and Table4)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 9
+   }
+  },
+  "targets": [
+   "WR 102ka",
+   "WR 102c"
+  ],
+  "paper_notes": "The paper models K-band spectra and Spitzer IRS SH spectra of two Galactic-centre WN stars. It detects the pure-rotational H2 S(1) and S(2) lines in both nebulae and derives the gas temperature, column density and mass, which are extracted here. The archival K-band spectrum of WR 102ka shows no fluorescent H2 emission.",
+  "observations": [
+   {
+    "targets": [
+     "WR 102ka",
+     "WR 102c"
+    ],
+    "facility": "Spitzer IRS Short-High (SH)",
+    "spectral_coverage": "9.9 - 19.6µm",
+    "sensitivity": "",
+    "beam": "slit 4.7\" x 11.2\"",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "The Spitzer Infrared Spectrograph (IRS) Short-High (SH) module covers the wavelength range 9.9 - 19.6µm and provides a moderate spectral resolving power of R ≈ 600 with a slit aperture of 4. ′′ 7 × 11. ′′ 2 (Houck et al. 2004)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "WR 102ka"
+    ],
+    "facility": "ESO NTT SOFI K-band",
+    "spectral_coverage": "K-band",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The only available part of the stellar spectrum of WR102ka is the near-IR K-band spectrum obtained with SOFI at the ESO 3.6m New Technology Telescope (Homeier et al. 2003)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 102ka",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-1 S(1) 17.04 µm",
+     "J=4-2 S(2) 12.28 µm"
+    ],
+    "region": "warm PDR of the compact circumstellar (peony) nebula, central part covered by the IRS slit; no fluorescent H2 in the K-band spectrum",
+    "facility": "Spitzer IRS SH",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "460",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "S(1)/S(2) line intensity ratio, assuming uniform density and temperature (approximate, ≈)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.2",
+       "quote": "the temperature of warm molecular hydrogen gas in the vicinity of WR102ka equals ≈460K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "7e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "de-reddened line intensities with a Boltzmann distribution",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.2",
+       "quote": "The resulting column density of warm molecular hydrogen in the vicinity of WR 102ka is N(H2) ≈ 7 · 10 20 cm -2"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.8",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "M = 2 mH N(H2) Aslit within the IRS slit (lower limit per Table 8)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.2",
+       "quote": "results as 0.8M⊙ for WR102ka and 0.7M⊙ for WR102c"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e5",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (H2 density nH2)",
+      "method": "Kaufman et al. 2006 PDR models",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.3",
+       "quote": "yielded TH2 ≈500K and nH2 ≈10 5 cm -3"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.2",
+     "quote": "To our knowledge, this is the first detection of purerotational transitions of molecular hydrogen in massive star nebulae."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "460",
+       "tokens": [
+        "460"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7e20",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.8",
+       "tokens": [
+        "0.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e5",
+       "tokens": [
+        "105"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "WR 102c",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-1 S(1) 17.04 µm",
+     "J=4-2 S(2) 12.28 µm"
+    ],
+    "region": "warm PDR of the compact H II region/nebula around the star (Sickle Handle), covered by the IRS slit",
+    "facility": "Spitzer IRS SH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "570",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "S(1)/S(2) line intensity ratio, assuming uniform density and temperature (approximate, ≈)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.2",
+       "quote": "A higher temperature of the H2 gas is inferred from the IRS spectrum of WR102c, T ≈ 570K."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "de-reddened line intensities with a Boltzmann distribution",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 4.2",
+       "quote": "and in the vicinity WR 102c N(H2) ≈ 6 · 10 20 cm -2 ."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.7",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "M = 2 mH N(H2) Aslit within the IRS slit (lower limit per Table 8)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.2",
+       "quote": "results as 0.8M⊙ for WR102ka and 0.7M⊙ for WR102c"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e5",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-3 (H2 density nH2)",
+      "method": "Kaufman et al. 2006 PDR models",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 4.3",
+       "quote": "yielded TH2 ≈500K and nH2 ≈10 5 cm -3"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.2",
+     "quote": "To our knowledge, this is the first detection of purerotational transitions of molecular hydrogen in massive star nebulae."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "570",
+       "tokens": [
+        "570"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6e20",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.7",
+       "tokens": [
+        "0.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e5",
+       "tokens": [
+        "105"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 102ka",
+    "param": "spectral_type",
+    "value": "Ofpe/WN9",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "expansion_velocity",
+    "value": "400",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal wind velocity",
+    "audit": {
+     "tokens": [
+      "400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "luminosity",
+    "value": "6.5 ± 0.2",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.5",
+      "0.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "teff",
+    "value": "25.1",
+    "unit": "kK",
+    "limit": "none",
+    "numeric": 25100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "T*",
+    "audit": {
+     "tokens": [
+      "25.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "mass_loss_rate",
+    "value": "-4.4",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.98e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "radius",
+    "value": "92",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 92,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "92"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "distance",
+    "value": "8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Reid 1993",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "initial_mass",
+    "value": "150 ... 200",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 175,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Figer et al. (1998) evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "150",
+      "200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "binarity",
+    "value": "possible Ofpe/WN9+WNE binary",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "tentative, from weak N V and He II features",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "spectral_type",
+    "value": "WN6(h?)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "expansion_velocity",
+    "value": "1300",
+    "unit": "km s-1",
+    "limit": "lower",
+    "numeric": 1300,
+    "origin": "adopted",
+    "cited": "Hamann et al. (2006)",
+    "note": "terminal wind velocity adopted from WR 115",
+    "audit": {
+     "tokens": [
+      "1300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "luminosity",
+    "value": "6.3 ± 0.3",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.3",
+      "0.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "teff",
+    "value": "50",
+    "unit": "kK",
+    "limit": "approx",
+    "numeric": 50000,
+    "origin": "adopted",
+    "cited": "Hamann et al. (2006)",
+    "note": "adopted from WR 115",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "mass_loss_rate",
+    "value": "-4.0",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0001,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "radius",
+    "value": "20",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "distance",
+    "value": "8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Reid 1993",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "initial_mass",
+    "value": "100 ... 150",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 125,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Figer et al. (1998) evolutionary tracks",
+    "audit": {
+     "tokens": [
+      "100",
+      "150"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "current_mass",
+    "value": "45 ... 55",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from v_inf/v_esc scaling",
+    "audit": {
+     "tokens": [
+      "45",
+      "55"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "spectral_type",
+    "value": "WN10",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Homeier et al. (2003)",
+    "note": "earlier classification; this paper adopts Ofpe/WN9",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "spectral_type",
+    "value": "WN6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Figer et al. (1999a)",
+    "note": "earlier classification by similarity to WR 115",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "teff",
+    "value": "40-60",
+    "unit": "kK",
+    "limit": "range",
+    "numeric": 50000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "limits on T* from qualitative comparison of K-band spectrum with PoWR models",
+    "audit": {
+     "tokens": [
+      "40",
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "shell_mass",
+    "value": "0.005",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.005,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "warm dust mass (DUSTY model), Table 8",
+    "audit": {
+     "tokens": [
+      "0.005"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "shell_mass",
+    "value": "0.08",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.08,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "warm dust mass (DUSTY model), Table 8",
+    "audit": {
+     "tokens": [
+      "0.08"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "shell_mass",
+    "value": "> 5",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ionized gas mass of H II region, Table 8",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "shell_mass",
+    "value": "> 10",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ionized gas mass of H II region, Table 8",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "shell_size",
+    "value": "0.4",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust shell outer radius (inner radius 0.06 pc), Table 8",
+    "audit": {
+     "tokens": [
+      "0.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "shell_size",
+    "value": "0.4",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust shell outer radius (inner radius 0.07 pc), Table 8",
+    "audit": {
+     "tokens": [
+      "0.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "shell_size",
+    "value": "0.6 ... 6",
+    "unit": "pc",
+    "limit": "range",
+    "numeric": 3.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "H II region radius from H2/PDR models, Table 8",
+    "audit": {
+     "tokens": [
+      "0.6",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102c",
+    "param": "shell_size",
+    "value": "0.6 ... 6",
+    "unit": "pc",
+    "limit": "range",
+    "numeric": 3.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "H II region radius from H2/PDR models, Table 8",
+    "audit": {
+     "tokens": [
+      "0.6",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 102ka",
+    "param": "shell_size",
+    "value": "1.5",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": 1.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the 24 µm peony nebula (about 50 arcsec), MIPS",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2008,
+ "audit_summary": {
+  "exact": 2
+ }
+}

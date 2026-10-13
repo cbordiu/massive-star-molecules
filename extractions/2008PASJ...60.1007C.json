@@ -1,0 +1,624 @@
+{
+ "bibcode": "2008PASJ...60.1007C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "9f938dd483092d764cc085ed2f9786e78ae8ef0ed37c071f72755a6e118e345f",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 32633,
+    "sha256": "99fe29d3f73216304cfc25d1059ac8ccbebcea49a9a37eff5d82062a44d0d77b"
+   }
+  },
+  "source_sha256": "99fe29d3f73216304cfc25d1059ac8ccbebcea49a9a37eff5d82062a44d0d77b",
+  "started": "2026-10-13T07:22:48+00:00",
+  "finished": "2026-10-13T07:23:21+00:00",
+  "conversation_id": "5eca2227-56fe-4645-b30f-31d77065bc32",
+  "usage": {
+   "input_tokens": 22428,
+   "output_tokens": 1882,
+   "thinking_tokens": 384,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 17639,
+   "total_tokens": 24310,
+   "cost_usd": 0.17971739999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T07:23:04+00:00",
+    "seconds": 15.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "5eca2227-56fe-4645-b30f-31d77065bc32",
+    "usage": {
+     "input_tokens": 22428,
+     "output_tokens": 1882,
+     "thinking_tokens": 384,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 17639,
+     "total_tokens": 24310,
+     "cost_usd": 0.17971739999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c1b1d7ccee37c7fdf5635c816b961f65e885c9f44e52ddd635f9dc53d0417908",
+   "notes": "No molecular records were missing; I added 11 stellar parameters for VY CMa: the M4-M5 spectral type, the 2800 K Teff, two earlier distances, seven luminosities (cited values and values rescaled to 1.14 kpc), and the alternative 15 M_sun initial mass.",
+   "added": [
+    "parameter VY CMa spectral_type=M4-M5",
+    "parameter VY CMa teff=2800",
+    "parameter VY CMa distance=1.4 ± 0.2",
+    "parameter VY CMa distance=2.1",
+    "parameter VY CMa luminosity=6.0 × 10^4",
+    "parameter VY CMa luminosity=9 × 10^5",
+    "parameter VY CMa luminosity=2.6 × 10^5",
+    "parameter VY CMa luminosity=5 × 10^5",
+    "parameter VY CMa luminosity=3.0 × 10^5",
+    "parameter VY CMa luminosity=(2-5) × 10^5",
+    "parameter VY CMa initial_mass=15"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T07:23:21+00:00",
+     "seconds": 16.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "1a79dee4-f282-445c-a36e-c09a25b1475b",
+     "usage": {
+      "input_tokens": 36342,
+      "output_tokens": 2057,
+      "thinking_tokens": 328,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 33033,
+      "total_tokens": 38399,
+      "cost_usd": 0.3060734
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2008PASJ...60.1007C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VERA VLBI observations of 22 GHz H2O masers in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report astrometric observations of H2O masers around the red supergiant VY Canis Majoris (VY CMa) carried out with VLBI Exploration of Radio Astrometry (VERA)."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "VERA astrometric monitoring of the 22 GHz H2O masers in the circumstellar envelope of VY CMa, over 10 epochs, gives a trigonometric parallax distance of 1.14 kpc and a revised luminosity. One H2O maser record was extracted, without quantities because maser lines carry none.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VERA (22 GHz, dual-beam VLBI)",
+    "spectral_coverage": "H2O 616-523 transition at the rest frequency of 22.235080 GHz",
+    "sensitivity": "",
+    "beam": "2 mas × 1 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We have observed H2O masers (H2O 616-523 transition at the rest frequency of 22.235080 GHz) in the red supergiant VY CMa with VERA at 10 epochs over 13 months."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "circumstellar envelope; 55 maser features with LSR velocities from -5 to 35 km s-1, the moderately red-shifted ones lying along a NE-SW line of 150 mas",
+    "facility": "VERA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "We detected 55 maser features that have signal-to-noise ratio larger than 7 in two adjacent channels."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14 +0.11 -0.09",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "trigonometric parallax 0.88 ± 0.08 mas"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": "previously accepted distance"
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "(3 ± 0.5) × 10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "bolometric flux from the SED at 1.14 kpc"
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "Meynet & Maeder (2003)",
+    "note": "from comparison with evolutionary tracks, assuming Teff = 3650 K"
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3650 ± 25",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3650,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3000,
+    "origin": "adopted",
+    "cited": "Smith et al. (2001)",
+    "note": "alternative value"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M2.5I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey et al. 2006",
+    "note": "previously accepted spectral type M4-M5"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2008PASJ...60.1007C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VERA VLBI observations of 22 GHz H2O masers in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report astrometric observations of H2O masers around the red supergiant VY Canis Majoris (VY CMa) carried out with VLBI Exploration of Radio Astrometry (VERA).\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"VERA astrometric monitoring of the 22 GHz H2O masers in the circumstellar envelope of VY CMa, over 10 epochs, gives a trigonometric parallax distance of 1.14 kpc and a revised luminosity. One H2O maser record was extracted, without quantities because maser lines carry none.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"VERA (22 GHz, dual-beam VLBI)\",\"spectral_coverage\":\"H2O 616-523 transition at the rest frequency of 22.235080 GHz\",\"sensitivity\":\"\",\"beam\":\"2 mas × 1 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We have observed H2O masers (H2O 616-523 transition at the rest frequency of 22.235080 GHz) in the red supergiant VY CMa with VERA at 10 epochs over 13 months.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"616-523\"],\"region\":\"circumstellar envelope; 55 maser features with LSR velocities from -5 to 35 km s-1, the moderately red-shifted ones lying along a NE-SW line of 150 mas\",\"facility\":\"VERA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"We detected 55 maser features that have signal-to-noise ratio larger than 7 in two adjacent channels.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.14 +0.11 -0.09\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.14,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"trigonometric parallax 0.88 ± 0.08 mas\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Lada & Reid 1978\",\"note\":\"previously accepted distance\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"(3 ± 0.5) × 10^5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.48,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"bolometric flux from the SED at 1.14 kpc\"},{\"target\":\"VY CMa\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"this_paper\",\"cited\":\"Meynet & Maeder (2003)\",\"note\":\"from comparison with evolutionary tracks, assuming Teff = 3650 K\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3650 ± 25\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3650,\"origin\":\"adopted\",\"cited\":\"Massey et al. (2006)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3000,\"origin\":\"adopted\",\"cited\":\"Smith et al. (2001)\",\"note\":\"alternative value\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M2.5I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Massey et al. 2006\",\"note\":\"previously accepted spectral type M4-M5\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008PASJ...60.1007C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VERA VLBI observations of 22 GHz H2O masers in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report astrometric observations of H2O masers around the red supergiant VY Canis Majoris (VY CMa) carried out with VLBI Exploration of Radio Astrometry (VERA)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "VERA astrometric monitoring of the 22 GHz H2O masers in the circumstellar envelope of VY CMa, over 10 epochs, gives a trigonometric parallax distance of 1.14 kpc and a revised luminosity. One H2O maser record was extracted, without quantities because maser lines carry none.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VERA (22 GHz, dual-beam VLBI)",
+    "spectral_coverage": "H2O 616-523 transition at the rest frequency of 22.235080 GHz",
+    "sensitivity": "",
+    "beam": "2 mas × 1 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We have observed H2O masers (H2O 616-523 transition at the rest frequency of 22.235080 GHz) in the red supergiant VY CMa with VERA at 10 epochs over 13 months."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "circumstellar envelope; 55 maser features with LSR velocities from -5 to 35 km s-1, the moderately red-shifted ones lying along a NE-SW line of 150 mas",
+    "facility": "VERA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "We detected 55 maser features that have signal-to-noise ratio larger than 7 in two adjacent channels."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14 +0.11 -0.09",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "trigonometric parallax 0.88 ± 0.08 mas",
+    "audit": {
+     "tokens": [
+      "1.14",
+      "0.11",
+      "0.09"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": "previously accepted distance",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "(3 ± 0.5) × 10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "bolometric flux from the SED at 1.14 kpc",
+    "audit": {
+     "tokens": [
+      "3",
+      "0.5",
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "Meynet & Maeder (2003)",
+    "note": "from comparison with evolutionary tracks, assuming Teff = 3650 K",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3650 ± 25",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3650,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3650",
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3000,
+    "origin": "adopted",
+    "cited": "Smith et al. (2001)",
+    "note": "alternative value",
+    "audit": {
+     "tokens": [
+      "3000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M2.5I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey et al. 2006",
+    "note": "previously accepted spectral type M4-M5",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M4-M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Le Sidaner & Le Bertre (1996)",
+    "note": "previously accepted spectral type",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Le Sidaner & Le Bertre (1996)",
+    "note": "based on spectral type M4-M5",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.4 ± 0.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.4,
+    "origin": "adopted",
+    "cited": "Marvel et al. (1998)",
+    "note": "statistical parallax from H2O maser proper motions",
+    "audit": {
+     "tokens": [
+      "1.4",
+      "0.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "2.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.1,
+    "origin": "adopted",
+    "cited": "Le Sidaner & Le Bertre (1996)",
+    "note": "kinematic distance",
+    "audit": {
+     "tokens": [
+      "2.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "6.0 × 10^4",
+    "unit": "L_sun",
+    "limit": "lower",
+    "numeric": 4.78,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": "probably a lower limit, at 1.5 kpc",
+    "audit": {
+     "tokens": [
+      "6.0",
+      "104"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "9 × 10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.95,
+    "origin": "adopted",
+    "cited": "Le Sidaner & Le Bertre (1996)",
+    "note": "at 2.1 kpc",
+    "audit": {
+     "tokens": [
+      "9",
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2.6 × 10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.41,
+    "origin": "this_paper",
+    "cited": "Le Sidaner & Le Bertre (1996)",
+    "note": "rescaled to 1.14 kpc",
+    "audit": {
+     "tokens": [
+      "2.6",
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5 × 10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Smith et al. (2001)",
+    "note": "at 1.5 kpc",
+    "audit": {
+     "tokens": [
+      "5",
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3.0 × 10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "this_paper",
+    "cited": "Smith et al. (2001)",
+    "note": "Smith et al. value rescaled to 1.14 kpc",
+    "audit": {
+     "tokens": [
+      "3.0",
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "(2-5) × 10^5",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.54,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1999), Smith et al. (2001), Humphreys, Helton, & Jones (2007)",
+    "note": "from SED assuming 1.5 kpc",
+    "audit": {
+     "tokens": [
+      "2",
+      "5",
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "alternative, consistent with Massey et al. (2006) lower-limit luminosity",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2008,
+ "audit_summary": {
+  "exact": 1
+ }
+}

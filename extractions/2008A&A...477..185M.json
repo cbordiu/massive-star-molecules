@@ -1,0 +1,512 @@
+{
+ "bibcode": "2008A&A...477..185M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d720ea30f9937889e81c9dec69c68c5d21aaba10b75ecb447a2124b3c3057471",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 53237,
+    "sha256": "28dc766a20d002c322017ecc00a95986249acdbcb25cc67caa5c0585ba29f003"
+   }
+  },
+  "source_sha256": "28dc766a20d002c322017ecc00a95986249acdbcb25cc67caa5c0585ba29f003",
+  "started": "2026-10-13T07:17:33+00:00",
+  "finished": "2026-10-13T07:18:16+00:00",
+  "conversation_id": "21d10a59-b3d9-46ff-b4fa-bca9a8ca87b0",
+  "usage": {
+   "input_tokens": 29246,
+   "output_tokens": 3376,
+   "thinking_tokens": 950,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 24457,
+   "total_tokens": 32622,
+   "cost_usd": 0.26414139999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T07:18:00+00:00",
+    "seconds": 27.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "21d10a59-b3d9-46ff-b4fa-bca9a8ca87b0",
+    "usage": {
+     "input_tokens": 29246,
+     "output_tokens": 3376,
+     "thinking_tokens": 950,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 24457,
+     "total_tokens": 32622,
+     "cost_usd": 0.26414139999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "fb8bbabb26e664b2b308ee88b266d0af55e8cb9ba25745435da86530464570f5",
+   "notes": "Added the 770 x 440 AU size of VY CMa's 22.2 GHz H2O maser emission region (Richards et al. 1998) as a stellar parameter; no molecular species, transitions or quantities were missing.",
+   "added": [
+    "parameter VY CMa shell_size=770 x 440"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T07:18:16+00:00",
+     "seconds": 15.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "5b7e9955-887f-4bad-a521-b496fd3c8589",
+     "usage": {
+      "input_tokens": 50614,
+      "output_tokens": 1538,
+      "thinking_tokens": 585,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 47305,
+      "total_tokens": 52152,
+      "cost_usd": 0.4098694
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2008A&A...477..185M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new APEX and Effelsberg observations of H2O maser lines and CO J=3-2 toward the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The 533 - 440 transition near 475 GHz was clearly detected toward VY CMa and W Hya. Many other H2O lines were detected toward all three target stars."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports a multi-transition study of submillimetre H2O masers made with APEX (FLASH and APEX 2a) plus Effelsberg 22.2 GHz spectra toward R Leo, W Hya (AGB stars, excluded as non-massive) and the red supergiant VY CMa, including the first detection of the 475 GHz 5(3,3)-4(4,0) maser. For VY CMa, the H2O maser lines and the CO J=3-2 line are recorded.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Effelsberg 100m",
+    "spectral_coverage": "22.2 GHz 616 - 523 H2O line",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Observations of the 22.2 GHz 616 - 523 transition were made with the Effelsberg 100m telescope on 2006 June 27, i.e., ca. 1-2 weeks after the submillimeter observations."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "APEX FLASH",
+    "spectral_coverage": "434, 437, 439, 443, 471, and 475 GHz lines",
+    "sensitivity": "",
+    "beam": "13\" FWHM at 475 GHz",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The 434, 437, 439, 443, 471, and 475 GHz lines (see Table 1) were observed with the First Light APEX Submillimeter Heterodyne instrument (FLASH, Heyminck et al. 2006)"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "APEX 2a",
+    "spectral_coverage": "321, 325, and 355 GHz H2O lines and CO J = 3 - 2",
+    "sensitivity": "",
+    "beam": "20\" FWHM at 321 GHz",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the APEX 2a facility receiver (Risacher et al. 2006) was used to observe the 321, 325, and 355 GHz lines as well as the J = 3 - 2 line of CO"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616 - 523 (22.2 GHz)",
+     "1029 - 936 (321 GHz)",
+     "515 - 422 (325 GHz)",
+     "174,13 - 167,10 (355 GHz, not detected)",
+     "753 - 660 (437 GHz)",
+     "643 - 550 (439 GHz)",
+     "752 - 661 (443 GHz, not detected)",
+     "642 - 551 (471 GHz)",
+     "533 - 440 (475 GHz)"
+    ],
+    "region": "inner circumstellar envelope; 22.2 GHz masers over ~770 x 440 AU region, possibly shocks in high-velocity outflow",
+    "facility": "APEX FLASH, APEX 2a, Effelsberg 100m",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The 533 - 440 transition near 475 GHz was clearly detected toward VY CMa and W Hya. Many other H2O lines were detected toward all three target stars."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 3 - 2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "APEX 2a",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 3 caption",
+     "quote": "The bottom panels shows the 345.8 GHz J = 3 - 2 line of CO."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Sopka et al. 1985",
+    "note": "corrected for revised distance"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1-2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00015,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.1,
+    "origin": "adopted",
+    "cited": "Reid & Menten, in preparation",
+    "note": "VLBI parallax of SiO masers; 1.5 kpc usually assumed (Lada & Reid 1978)"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": "usually assumed value, superseded in this paper by 1.1 kpc"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2008A&A...477..185M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new APEX and Effelsberg observations of H2O maser lines and CO J=3-2 toward the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The 533 - 440 transition near 475 GHz was clearly detected toward VY CMa and W Hya. Many other H2O lines were detected toward all three target stars.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports a multi-transition study of submillimetre H2O masers made with APEX (FLASH and APEX 2a) plus Effelsberg 22.2 GHz spectra toward R Leo, W Hya (AGB stars, excluded as non-massive) and the red supergiant VY CMa, including the first detection of the 475 GHz 5(3,3)-4(4,0) maser. For VY CMa, the H2O maser lines and the CO J=3-2 line are recorded.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"Effelsberg 100m\",\"spectral_coverage\":\"22.2 GHz 616 - 523 H2O line\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Observations of the 22.2 GHz 616 - 523 transition were made with the Effelsberg 100m telescope on 2006 June 27, i.e., ca. 1-2 weeks after the submillimeter observations.\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"APEX FLASH\",\"spectral_coverage\":\"434, 437, 439, 443, 471, and 475 GHz lines\",\"sensitivity\":\"\",\"beam\":\"13\\\" FWHM at 475 GHz\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The 434, 437, 439, 443, 471, and 475 GHz lines (see Table 1) were observed with the First Light APEX Submillimeter Heterodyne instrument (FLASH, Heyminck et al. 2006)\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"APEX 2a\",\"spectral_coverage\":\"321, 325, and 355 GHz H2O lines and CO J = 3 - 2\",\"sensitivity\":\"\",\"beam\":\"20\\\" FWHM at 321 GHz\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"the APEX 2a facility receiver (Risacher et al. 2006) was used to observe the 321, 325, and 355 GHz lines as well as the J = 3 - 2 line of CO\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"616 - 523 (22.2 GHz)\",\"1029 - 936 (321 GHz)\",\"515 - 422 (325 GHz)\",\"174,13 - 167,10 (355 GHz, not detected)\",\"753 - 660 (437 GHz)\",\"643 - 550 (439 GHz)\",\"752 - 661 (443 GHz, not detected)\",\"642 - 551 (471 GHz)\",\"533 - 440 (475 GHz)\"],\"region\":\"inner circumstellar envelope; 22.2 GHz masers over ~770 x 440 AU region, possibly shocks in high-velocity outflow\",\"facility\":\"APEX FLASH, APEX 2a, Effelsberg 100m\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The 533 - 440 transition near 475 GHz was clearly detected toward VY CMa and W Hya. Many other H2O lines were detected toward all three target stars.\"}},{\"target\":\"VY CMa\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 3 - 2\"],\"region\":\"circumstellar envelope\",\"facility\":\"APEX 2a\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Fig. 3 caption\",\"quote\":\"The bottom panels shows the 345.8 GHz J = 3 - 2 line of CO.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"2e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Sopka et al. 1985\",\"note\":\"corrected for revised distance\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"1-2e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00015,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.1,\"origin\":\"adopted\",\"cited\":\"Reid & Menten, in preparation\",\"note\":\"VLBI parallax of SiO masers; 1.5 kpc usually assumed (Lada & Reid 1978)\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Lada & Reid 1978\",\"note\":\"usually assumed value, superseded in this paper by 1.1 kpc\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008A&A...477..185M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new APEX and Effelsberg observations of H2O maser lines and CO J=3-2 toward the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The 533 - 440 transition near 475 GHz was clearly detected toward VY CMa and W Hya. Many other H2O lines were detected toward all three target stars."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports a multi-transition study of submillimetre H2O masers made with APEX (FLASH and APEX 2a) plus Effelsberg 22.2 GHz spectra toward R Leo, W Hya (AGB stars, excluded as non-massive) and the red supergiant VY CMa, including the first detection of the 475 GHz 5(3,3)-4(4,0) maser. For VY CMa, the H2O maser lines and the CO J=3-2 line are recorded.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Effelsberg 100m",
+    "spectral_coverage": "22.2 GHz 616 - 523 H2O line",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Observations of the 22.2 GHz 616 - 523 transition were made with the Effelsberg 100m telescope on 2006 June 27, i.e., ca. 1-2 weeks after the submillimeter observations."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "APEX FLASH",
+    "spectral_coverage": "434, 437, 439, 443, 471, and 475 GHz lines",
+    "sensitivity": "",
+    "beam": "13\" FWHM at 475 GHz",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The 434, 437, 439, 443, 471, and 475 GHz lines (see Table 1) were observed with the First Light APEX Submillimeter Heterodyne instrument (FLASH, Heyminck et al. 2006)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "APEX 2a",
+    "spectral_coverage": "321, 325, and 355 GHz H2O lines and CO J = 3 - 2",
+    "sensitivity": "",
+    "beam": "20\" FWHM at 321 GHz",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the APEX 2a facility receiver (Risacher et al. 2006) was used to observe the 321, 325, and 355 GHz lines as well as the J = 3 - 2 line of CO"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616 - 523 (22.2 GHz)",
+     "1029 - 936 (321 GHz)",
+     "515 - 422 (325 GHz)",
+     "174,13 - 167,10 (355 GHz, not detected)",
+     "753 - 660 (437 GHz)",
+     "643 - 550 (439 GHz)",
+     "752 - 661 (443 GHz, not detected)",
+     "642 - 551 (471 GHz)",
+     "533 - 440 (475 GHz)"
+    ],
+    "region": "inner circumstellar envelope; 22.2 GHz masers over ~770 x 440 AU region, possibly shocks in high-velocity outflow",
+    "facility": "APEX FLASH, APEX 2a, Effelsberg 100m",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The 533 - 440 transition near 475 GHz was clearly detected toward VY CMa and W Hya. Many other H2O lines were detected toward all three target stars."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 3 - 2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "APEX 2a",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 3 caption",
+     "quote": "The bottom panels shows the 345.8 GHz J = 3 - 2 line of CO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Sopka et al. 1985",
+    "note": "corrected for revised distance",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1-2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00015,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.1,
+    "origin": "adopted",
+    "cited": "Reid & Menten, in preparation",
+    "note": "VLBI parallax of SiO masers; 1.5 kpc usually assumed (Lada & Reid 1978)",
+    "audit": {
+     "tokens": [
+      "1.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": "usually assumed value, superseded in this paper by 1.1 kpc",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "770 x 440",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Richards et al. 1998",
+    "note": "Linear size of the 22.2 GHz H2O maser emission region (0.7 x 0.4 arcsec at 1.1 kpc), not a dust or molecular shell size",
+    "audit": {
+     "tokens": [
+      "770",
+      "440"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2008,
+ "audit_summary": {
+  "exact": 2
+ }
+}

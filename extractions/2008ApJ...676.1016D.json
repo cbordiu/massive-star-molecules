@@ -1,0 +1,803 @@
+{
+ "bibcode": "2008ApJ...676.1016D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "519170348d899ea38d46aa1e1cf7b29d7f8b8b7b13e433667b85f277f4755050",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 68327,
+    "sha256": "68dc4a679de109602f9f8cbe7295adee604d6d2f48cf2ce21d076346172ff50f"
+   }
+  },
+  "source_sha256": "68dc4a679de109602f9f8cbe7295adee604d6d2f48cf2ce21d076346172ff50f",
+  "started": "2026-10-13T07:21:54+00:00",
+  "finished": "2026-10-13T07:22:32+00:00",
+  "conversation_id": "6f3ceba8-bad0-466b-8954-9fb6ae0d4504",
+  "usage": {
+   "input_tokens": 35884,
+   "output_tokens": 2964,
+   "thinking_tokens": 625,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 31095,
+   "total_tokens": 38848,
+   "cost_usd": 0.3090054
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T07:22:18+00:00",
+    "seconds": 23.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6f3ceba8-bad0-466b-8954-9fb6ae0d4504",
+    "usage": {
+     "input_tokens": 35884,
+     "output_tokens": 2964,
+     "thinking_tokens": 625,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 31095,
+     "total_tokens": 38848,
+     "cost_usd": 0.3090054
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "9e015e9ad758e92b0b68baf026bd526ccb9a867d67ea7a44ab57176d643b4d33",
+   "notes": "Added stellar parameters: the adopted SiO maser velocity of F13 (Nakashima & Deguchi 2006), F15's earlier G6 I type from FMR06, its 8 Myr post-blue-loop age and the 12±2 Myr age of its host cluster; no molecular records are missing.",
+   "added": [
+    "parameter F13 systemic_velocity=120.5 ± 2.0",
+    "parameter F15 spectral_type=G6 I",
+    "parameter F15 age=8",
+    "parameter F15 age=12±2"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T07:22:32+00:00",
+     "seconds": 13.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "cd201c33-2dec-4edb-9bbd-42e39ffcf115",
+     "usage": {
+      "input_tokens": 64423,
+      "output_tokens": 1421,
+      "thinking_tokens": 452,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 61114,
+      "total_tokens": 65844,
+      "cost_usd": 0.5180014000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2008ApJ...676.1016D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLA 1612 MHz OH maser observations and associates the double-peaked maser with the outflow of the red supergiant F13 in RSGC1.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.1",
+    "quote": "From this evidence, it seems highly likely that the OH maser originates in the outflow of F13."
+   }
+  },
+  "targets": [
+   "F13",
+   "F15"
+  ],
+  "paper_notes": "The paper combines Keck/NIRSPEC CO-bandhead spectroscopy, which is photospheric and was used for radial velocities and temperatures, with new VLA 1612 MHz OH maser observations of OH25.25-0.16, which the authors associate with the RSG F13. Records were extracted for the OH maser detected toward F13 and for the stated absence of maser emission from the yellow hypergiant F15; the SiO and H2O masers are only cited from Nakashima & Deguchi (2006), so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "F13",
+     "F15"
+    ],
+    "facility": "VLA 18 cm (OH 1612 MHz), AB configuration",
+    "spectral_coverage": "1612 MHz OH line; 1.56 MHz bandwidth centred at vLSR = 100 km s-1",
+    "sensitivity": "rms about 4 mJy beam-1 per 4 kHz channel",
+    "beam": "3.5\" x 1.8\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The beam size is 3.5′′×1.8′′ . The total integration time was 340 minutes, giving an rms error of about 4 mJy beam-1 per 4 kHz channel."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "F13",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "outflow of F13 (double-peaked maser profile, OH25.25-0.16)",
+    "facility": "VLA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Our new observation of the OH maser source is shown in velocity-space in Fig. 1. Here it can be seen that we clearly detect the second peak."
+    }
+   },
+   {
+    "target": "F15",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "VLA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 28,
+     "location": "Sect. 4.4",
+     "quote": "Finally, we note that the YHG F15 is not observed to have maser emission, unlike the prototype post-RSG IRC +10420."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "F13",
+    "param": "spectral_type",
+    "value": "K2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "accurate to ±2 subtypes"
+   },
+   {
+    "target": "F13",
+    "param": "teff",
+    "value": "4015±140",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 4015,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "F13",
+    "param": "luminosity",
+    "value": "5.45+0.12-0.13",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "F13",
+    "param": "systemic_velocity",
+    "value": "125.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 125.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR from the CO bandhead, ±4 km s-1"
+   },
+   {
+    "target": "F13",
+    "param": "systemic_velocity",
+    "value": "120.9 ± 0.9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 120.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "centre of the double-peaked OH maser profile"
+   },
+   {
+    "target": "F13",
+    "param": "expansion_velocity",
+    "value": "17.1±0.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outflow speed from the OH maser peak separation"
+   },
+   {
+    "target": "F13",
+    "param": "distance",
+    "value": "6.60±0.89",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance to the cluster"
+   },
+   {
+    "target": "F13",
+    "param": "age",
+    "value": "12±2",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cluster age"
+   },
+   {
+    "target": "F13",
+    "param": "initial_mass",
+    "value": "18+4-2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "initial mass range of the RSGs in RSGC1"
+   },
+   {
+    "target": "F15",
+    "param": "spectral_type",
+    "value": "G0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Yellow Hypergiant, ±2 subtypes"
+   },
+   {
+    "target": "F15",
+    "param": "teff",
+    "value": "6500 - 7200",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 6850,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 2 gives 6850±350"
+   },
+   {
+    "target": "F15",
+    "param": "luminosity",
+    "value": "5.36+0.14-0.16",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.36,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "F15",
+    "param": "systemic_velocity",
+    "value": "120.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 120.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR from the CO bandhead"
+   },
+   {
+    "target": "F15",
+    "param": "distance",
+    "value": "6.60±0.89",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance to the cluster"
+   },
+   {
+    "target": "F15",
+    "param": "initial_mass",
+    "value": "18",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the Geneva models"
+   },
+   {
+    "target": "F15",
+    "param": "age",
+    "value": "10",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "isochrone fit, pre blue-loop; 8 Myr if post blue-loop"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2008ApJ...676.1016D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLA 1612 MHz OH maser observations and associates the double-peaked maser with the outflow of the red supergiant F13 in RSGC1.\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.1\",\"quote\":\"From this evidence, it seems highly likely that the OH maser originates in the outflow of F13.\"}},\"targets\":[\"F13\",\"F15\"],\"paper_notes\":\"The paper combines Keck/NIRSPEC CO-bandhead spectroscopy, which is photospheric and was used for radial velocities and temperatures, with new VLA 1612 MHz OH maser observations of OH25.25-0.16, which the authors associate with the RSG F13. Records were extracted for the OH maser detected toward F13 and for the stated absence of maser emission from the yellow hypergiant F15; the SiO and H2O masers are only cited from Nakashima & Deguchi (2006), so they were not extracted.\",\"observations\":[{\"targets\":[\"F13\",\"F15\"],\"facility\":\"VLA 18 cm (OH 1612 MHz), AB configuration\",\"spectral_coverage\":\"1612 MHz OH line; 1.56 MHz bandwidth centred at vLSR = 100 km s-1\",\"sensitivity\":\"rms about 4 mJy beam-1 per 4 kHz channel\",\"beam\":\"3.5\\\" x 1.8\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1\",\"quote\":\"The beam size is 3.5′′×1.8′′ . The total integration time was 340 minutes, giving an rms error of about 4 mJy beam-1 per 4 kHz channel.\"}}],\"records\":[{\"target\":\"F13\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"outflow of F13 (double-peaked maser profile, OH25.25-0.16)\",\"facility\":\"VLA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"Our new observation of the OH maser source is shown in velocity-space in Fig. 1. Here it can be seen that we clearly detect the second peak.\"}},{\"target\":\"F15\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"VLA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":28,\"location\":\"Sect. 4.4\",\"quote\":\"Finally, we note that the YHG F15 is not observed to have maser emission, unlike the prototype post-RSG IRC +10420.\"}}],\"stellar_parameters\":[{\"target\":\"F13\",\"param\":\"spectral_type\",\"value\":\"K2\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"accurate to ±2 subtypes\"},{\"target\":\"F13\",\"param\":\"teff\",\"value\":\"4015±140\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":4015,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"luminosity\",\"value\":\"5.45+0.12-0.13\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.45,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"systemic_velocity\",\"value\":\"125.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":125.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR from the CO bandhead, ±4 km s-1\"},{\"target\":\"F13\",\"param\":\"systemic_velocity\",\"value\":\"120.9 ± 0.9\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":120.9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"centre of the double-peaked OH maser profile\"},{\"target\":\"F13\",\"param\":\"expansion_velocity\",\"value\":\"17.1±0.6\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outflow speed from the OH maser peak separation\"},{\"target\":\"F13\",\"param\":\"distance\",\"value\":\"6.60±0.89\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":6.6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic distance to the cluster\"},{\"target\":\"F13\",\"param\":\"age\",\"value\":\"12±2\",\"unit\":\"Myr\",\"limit\":\"none\",\"numeric\":12,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"cluster age\"},{\"target\":\"F13\",\"param\":\"initial_mass\",\"value\":\"18+4-2\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":18,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"initial mass range of the RSGs in RSGC1\"},{\"target\":\"F15\",\"param\":\"spectral_type\",\"value\":\"G0\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Yellow Hypergiant, ±2 subtypes\"},{\"target\":\"F15\",\"param\":\"teff\",\"value\":\"6500 - 7200\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":6850,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 2 gives 6850±350\"},{\"target\":\"F15\",\"param\":\"luminosity\",\"value\":\"5.36+0.14-0.16\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.36,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F15\",\"param\":\"systemic_velocity\",\"value\":\"120.8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":120.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR from the CO bandhead\"},{\"target\":\"F15\",\"param\":\"distance\",\"value\":\"6.60±0.89\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":6.6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic distance to the cluster\"},{\"target\":\"F15\",\"param\":\"initial_mass\",\"value\":\"18\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":18,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from the Geneva models\"},{\"target\":\"F15\",\"param\":\"age\",\"value\":\"10\",\"unit\":\"Myr\",\"limit\":\"none\",\"numeric\":10,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"isochrone fit, pre blue-loop; 8 Myr if post blue-loop\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008ApJ...676.1016D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLA 1612 MHz OH maser observations and associates the double-peaked maser with the outflow of the red supergiant F13 in RSGC1.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.1",
+    "quote": "From this evidence, it seems highly likely that the OH maser originates in the outflow of F13."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 7
+   }
+  },
+  "targets": [
+   "F13",
+   "F15"
+  ],
+  "paper_notes": "The paper combines Keck/NIRSPEC CO-bandhead spectroscopy, which is photospheric and was used for radial velocities and temperatures, with new VLA 1612 MHz OH maser observations of OH25.25-0.16, which the authors associate with the RSG F13. Records were extracted for the OH maser detected toward F13 and for the stated absence of maser emission from the yellow hypergiant F15; the SiO and H2O masers are only cited from Nakashima & Deguchi (2006), so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "F13",
+     "F15"
+    ],
+    "facility": "VLA 18 cm (OH 1612 MHz), AB configuration",
+    "spectral_coverage": "1612 MHz OH line; 1.56 MHz bandwidth centred at vLSR = 100 km s-1",
+    "sensitivity": "rms about 4 mJy beam-1 per 4 kHz channel",
+    "beam": "3.5\" x 1.8\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The beam size is 3.5′′×1.8′′ . The total integration time was 340 minutes, giving an rms error of about 4 mJy beam-1 per 4 kHz channel."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "F13",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "outflow of F13 (double-peaked maser profile, OH25.25-0.16)",
+    "facility": "VLA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Our new observation of the OH maser source is shown in velocity-space in Fig. 1. Here it can be seen that we clearly detect the second peak."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "F15",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "VLA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 28,
+     "location": "Sect. 4.4",
+     "quote": "Finally, we note that the YHG F15 is not observed to have maser emission, unlike the prototype post-RSG IRC +10420."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 28
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "F13",
+    "param": "spectral_type",
+    "value": "K2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "accurate to ±2 subtypes",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "teff",
+    "value": "4015±140",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 4015,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4015",
+      "140"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "luminosity",
+    "value": "5.45+0.12-0.13",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.45",
+      "0.12",
+      "0.13"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "systemic_velocity",
+    "value": "125.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 125.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR from the CO bandhead, ±4 km s-1",
+    "audit": {
+     "tokens": [
+      "125.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "systemic_velocity",
+    "value": "120.9 ± 0.9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 120.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "centre of the double-peaked OH maser profile",
+    "audit": {
+     "tokens": [
+      "120.9",
+      "0.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "expansion_velocity",
+    "value": "17.1±0.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outflow speed from the OH maser peak separation",
+    "audit": {
+     "tokens": [
+      "17.1",
+      "0.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "distance",
+    "value": "6.60±0.89",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance to the cluster",
+    "audit": {
+     "tokens": [
+      "6.60",
+      "0.89"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "age",
+    "value": "12±2",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cluster age",
+    "audit": {
+     "tokens": [
+      "12",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "initial_mass",
+    "value": "18+4-2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "initial mass range of the RSGs in RSGC1",
+    "audit": {
+     "tokens": [
+      "18",
+      "4",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "spectral_type",
+    "value": "G0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Yellow Hypergiant, ±2 subtypes",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "teff",
+    "value": "6500 - 7200",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 6850,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 2 gives 6850±350",
+    "audit": {
+     "tokens": [
+      "6500",
+      "7200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "luminosity",
+    "value": "5.36+0.14-0.16",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.36,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.36",
+      "0.14",
+      "0.16"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "systemic_velocity",
+    "value": "120.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 120.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR from the CO bandhead",
+    "audit": {
+     "tokens": [
+      "120.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "distance",
+    "value": "6.60±0.89",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance to the cluster",
+    "audit": {
+     "tokens": [
+      "6.60",
+      "0.89"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "initial_mass",
+    "value": "18",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the Geneva models",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "age",
+    "value": "10",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "isochrone fit, pre blue-loop; 8 Myr if post blue-loop",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "systemic_velocity",
+    "value": "120.5 ± 2.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 120.5,
+    "origin": "adopted",
+    "cited": "Nakashima & Deguchi (2006)",
+    "note": "vLSR from SiO maser observation of F13",
+    "audit": {
+     "tokens": [
+      "120.5",
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "spectral_type",
+    "value": "G6 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "FMR06",
+    "note": "earlier classification, revised to G0 in this paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "age",
+    "value": "8",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "rotating Geneva isochrone fit, post blue-loop",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F15",
+    "param": "age",
+    "value": "12±2",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of the host cluster RSGC1",
+    "audit": {
+     "tokens": [
+      "12",
+      "2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2008,
+ "audit_summary": {
+  "exact": 2
+ }
+}

@@ -1,0 +1,545 @@
+{
+ "bibcode": "2008BAAA...51..181C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6b1456c58b7e5ba0ddad9b8557defcaa470f0f204e954662705eb63486ade765",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 10299,
+    "sha256": "87e0c440c78b2a9e8026c88be849ad3efd5c6e2f603cf98a1036ea3c34eec718"
+   }
+  },
+  "source_sha256": "87e0c440c78b2a9e8026c88be849ad3efd5c6e2f603cf98a1036ea3c34eec718",
+  "started": "2026-10-13T07:22:33+00:00",
+  "finished": "2026-10-13T07:23:06+00:00",
+  "conversation_id": "c1f38c9e-0f34-43ed-99b2-c900397b4a9a",
+  "usage": {
+   "input_tokens": 13879,
+   "output_tokens": 2298,
+   "thinking_tokens": 546,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 9090,
+   "total_tokens": 16177,
+   "cost_usd": 0.11964540000000001
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T07:22:52+00:00",
+    "seconds": 19.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c1f38c9e-0f34-43ed-99b2-c900397b4a9a",
+    "usage": {
+     "input_tokens": 13879,
+     "output_tokens": 2298,
+     "thinking_tokens": 546,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 9090,
+     "total_tokens": 16177,
+     "cost_usd": 0.11964540000000001
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "35e4cea08a5cfc621f5579c698ba6f9926a72fb984f93fa81bb37ca8e969acc2",
+   "notes": "Added the cited distance ranges (4.0-6.0 and 4.5-5.0 kpc), the 4.2/6.4 kpc kinematic distances, the -45 km/s radial velocity (recorded as systemic_velocity, approx) and the 10'x6' size of the brightest part of the nebula; no molecular records or quantities were missing.",
+   "added": [
+    "parameter HD117688 distance=4.0-6.0",
+    "parameter HD117688 distance=4.5-5.0",
+    "parameter HD117688 distance=4.2",
+    "parameter HD117688 distance=6.4",
+    "parameter HD117688 systemic_velocity=-45",
+    "parameter HD117688 shell_size=10x6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T07:23:06+00:00",
+     "seconds": 14.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "c221be55-1639-428c-8186-4f34cb08dbee",
+     "usage": {
+      "input_tokens": 19513,
+      "output_tokens": 1542,
+      "thinking_tokens": 394,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 16204,
+      "total_tokens": 21055,
+      "cost_usd": 0.1611414
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2008BAAA...51..181C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own SEST CO(1-0) observations, plus NANTEN survey data, of molecular gas associated with the ring nebula RCW78 around the WN7 star HD117688. It interprets this gas as parental cloud material photodissociated, ionized and swept up by the star.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "The SEST observations allow to detect CO emission having velocities in the range [-56,-33] km s-1 encircling the brightest section of the nebula (Fig.1, upper left panel)."
+   }
+  },
+  "targets": [
+   "HD117688"
+  ],
+  "paper_notes": "The paper maps 12CO(1-0) with SEST and uses NANTEN survey data. It finds molecular gas linked to the western section of the WR ring nebula RCW78 around HD117688 (WR55), which it interprets as a parental cloud carved by the star's UV photons and winds. One 12CO record was extracted, with the molecular mass.",
+  "observations": [
+   {
+    "targets": [
+     "HD117688"
+    ],
+    "facility": "SEST 15-m",
+    "spectral_coverage": "12CO(1-0) (115 GHz)",
+    "sensitivity": "",
+    "beam": "44''",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "High resolution 12CO(1-0) (115 GHz) observations of the brightest region of the nebula were carried out during two observing runs in February 2002 and March 2003, with the 15-m Swedish-European Submillimeter Telescope (SEST) at La Silla, Chile."
+    }
+   },
+   {
+    "targets": [
+     "HD117688"
+    ],
+    "facility": "NANTEN 4-m",
+    "spectral_coverage": "CO(1-0)",
+    "sensitivity": "",
+    "beam": "2.6'",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Intermediate angular resolution CO(1-0) data obtained with the 4-m NANTEN millimeter-wave telescope of Nagoya University were used to investigate the large scale distribution of the molecular gas in the environs of the whole RCW78 nebula."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD117688",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "Arc-like molecular feature encircling the brightest, western section of the ring nebula RCW78 (velocities -52.5 to -43.5 km/s), plus a second feature at -43.5 to -38.5 km/s; interpreted as the parental cloud, photodissociated and partly swept up by the star",
+    "facility": "SEST 15-m; NANTEN 4-m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "3.7e4",
+      "error": "1.4e4",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "CO emission, assuming a distance of 5.0±1.0 kpc",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "At a distance of 5.0±1.0 kpc, the amount of molecular mass is (3.7±1.4)×104 M⊙."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The SEST observations allow to detect CO emission having velocities in the range [-56,-33] km s-1 encircling the brightest section of the nebula (Fig.1, upper left panel)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD117688",
+    "param": "spectral_type",
+    "value": "WN7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "HD117688",
+    "param": "distance",
+    "value": "5.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Georgelin et al. 1988, Conti & Vacca 1990, van der Hucht 2001, Crowther et al. 2006",
+    "note": "±1.0 kpc; adopted from the available distance estimates"
+   },
+   {
+    "target": "HD117688",
+    "param": "shell_mass",
+    "value": "3.7e4",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 37000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Molecular mass associated with RCW78, ±1.4e4"
+   },
+   {
+    "target": "HD117688",
+    "param": "shell_mass",
+    "value": "3-5e3",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 4000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Ionized mass of RCW78"
+   },
+   {
+    "target": "HD117688",
+    "param": "shell_size",
+    "value": "35",
+    "unit": "arcmin",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Diameter of the ring nebula RCW78"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2008BAAA...51..181C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own SEST CO(1-0) observations, plus NANTEN survey data, of molecular gas associated with the ring nebula RCW78 around the WN7 star HD117688. It interprets this gas as parental cloud material photodissociated, ionized and swept up by the star.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The SEST observations allow to detect CO emission having velocities in the range [-56,-33] km s-1 encircling the brightest section of the nebula (Fig.1, upper left panel).\"}},\"targets\":[\"HD117688\"],\"paper_notes\":\"The paper maps 12CO(1-0) with SEST and uses NANTEN survey data. It finds molecular gas linked to the western section of the WR ring nebula RCW78 around HD117688 (WR55), which it interprets as a parental cloud carved by the star's UV photons and winds. One 12CO record was extracted, with the molecular mass.\",\"observations\":[{\"targets\":[\"HD117688\"],\"facility\":\"SEST 15-m\",\"spectral_coverage\":\"12CO(1-0) (115 GHz)\",\"sensitivity\":\"\",\"beam\":\"44''\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"High resolution 12CO(1-0) (115 GHz) observations of the brightest region of the nebula were carried out during two observing runs in February 2002 and March 2003, with the 15-m Swedish-European Submillimeter Telescope (SEST) at La Silla, Chile.\"}},{\"targets\":[\"HD117688\"],\"facility\":\"NANTEN 4-m\",\"spectral_coverage\":\"CO(1-0)\",\"sensitivity\":\"\",\"beam\":\"2.6'\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Intermediate angular resolution CO(1-0) data obtained with the 4-m NANTEN millimeter-wave telescope of Nagoya University were used to investigate the large scale distribution of the molecular gas in the environs of the whole RCW78 nebula.\"}}],\"records\":[{\"target\":\"HD117688\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"Arc-like molecular feature encircling the brightest, western section of the ring nebula RCW78 (velocities -52.5 to -43.5 km/s), plus a second feature at -43.5 to -38.5 km/s; interpreted as the parental cloud, photodissociated and partly swept up by the star\",\"facility\":\"SEST 15-m; NANTEN 4-m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"mass\",\"value\":\"3.7e4\",\"error\":\"1.4e4\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"CO emission, assuming a distance of 5.0±1.0 kpc\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"At a distance of 5.0±1.0 kpc, the amount of molecular mass is (3.7±1.4)×104 M⊙.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The SEST observations allow to detect CO emission having velocities in the range [-56,-33] km s-1 encircling the brightest section of the nebula (Fig.1, upper left panel).\"}}],\"stellar_parameters\":[{\"target\":\"HD117688\",\"param\":\"spectral_type\",\"value\":\"WN7\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"HD117688\",\"param\":\"distance\",\"value\":\"5.0\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Georgelin et al. 1988, Conti & Vacca 1990, van der Hucht 2001, Crowther et al. 2006\",\"note\":\"±1.0 kpc; adopted from the available distance estimates\"},{\"target\":\"HD117688\",\"param\":\"shell_mass\",\"value\":\"3.7e4\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":37000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Molecular mass associated with RCW78, ±1.4e4\"},{\"target\":\"HD117688\",\"param\":\"shell_mass\",\"value\":\"3-5e3\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":4000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Ionized mass of RCW78\"},{\"target\":\"HD117688\",\"param\":\"shell_size\",\"value\":\"35\",\"unit\":\"arcmin\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Diameter of the ring nebula RCW78\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008BAAA...51..181C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own SEST CO(1-0) observations, plus NANTEN survey data, of molecular gas associated with the ring nebula RCW78 around the WN7 star HD117688. It interprets this gas as parental cloud material photodissociated, ionized and swept up by the star.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "The SEST observations allow to detect CO emission having velocities in the range [-56,-33] km s-1 encircling the brightest section of the nebula (Fig.1, upper left panel)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "HD117688"
+  ],
+  "paper_notes": "The paper maps 12CO(1-0) with SEST and uses NANTEN survey data. It finds molecular gas linked to the western section of the WR ring nebula RCW78 around HD117688 (WR55), which it interprets as a parental cloud carved by the star's UV photons and winds. One 12CO record was extracted, with the molecular mass.",
+  "observations": [
+   {
+    "targets": [
+     "HD117688"
+    ],
+    "facility": "SEST 15-m",
+    "spectral_coverage": "12CO(1-0) (115 GHz)",
+    "sensitivity": "",
+    "beam": "44''",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "High resolution 12CO(1-0) (115 GHz) observations of the brightest region of the nebula were carried out during two observing runs in February 2002 and March 2003, with the 15-m Swedish-European Submillimeter Telescope (SEST) at La Silla, Chile."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "HD117688"
+    ],
+    "facility": "NANTEN 4-m",
+    "spectral_coverage": "CO(1-0)",
+    "sensitivity": "",
+    "beam": "2.6'",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Intermediate angular resolution CO(1-0) data obtained with the 4-m NANTEN millimeter-wave telescope of Nagoya University were used to investigate the large scale distribution of the molecular gas in the environs of the whole RCW78 nebula."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD117688",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "Arc-like molecular feature encircling the brightest, western section of the ring nebula RCW78 (velocities -52.5 to -43.5 km/s), plus a second feature at -43.5 to -38.5 km/s; interpreted as the parental cloud, photodissociated and partly swept up by the star",
+    "facility": "SEST 15-m; NANTEN 4-m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "3.7e4",
+      "error": "1.4e4",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "CO emission, assuming a distance of 5.0±1.0 kpc",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "At a distance of 5.0±1.0 kpc, the amount of molecular mass is (3.7±1.4)×104 M⊙."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The SEST observations allow to detect CO emission having velocities in the range [-56,-33] km s-1 encircling the brightest section of the nebula (Fig.1, upper left panel)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3.7e4",
+       "tokens": [
+        "3.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD117688",
+    "param": "spectral_type",
+    "value": "WN7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "distance",
+    "value": "5.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Georgelin et al. 1988, Conti & Vacca 1990, van der Hucht 2001, Crowther et al. 2006",
+    "note": "±1.0 kpc; adopted from the available distance estimates",
+    "audit": {
+     "tokens": [
+      "5.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "shell_mass",
+    "value": "3.7e4",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 37000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Molecular mass associated with RCW78, ±1.4e4",
+    "audit": {
+     "tokens": [
+      "3.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "shell_mass",
+    "value": "3-5e3",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 4000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Ionized mass of RCW78",
+    "audit": {
+     "tokens": [
+      "3",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "shell_size",
+    "value": "35",
+    "unit": "arcmin",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Diameter of the ring nebula RCW78",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "distance",
+    "value": "4.0-6.0",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Georgelin et al. 1988, Conti & Vacca 1990, van der Hucht 2001",
+    "note": "Spectrophotometric distances",
+    "audit": {
+     "tokens": [
+      "4.0",
+      "6.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "distance",
+    "value": "4.5-5.0",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 4.75,
+    "origin": "adopted",
+    "cited": "Crowther et al. 2006",
+    "note": "NIR K-band calibrations",
+    "audit": {
+     "tokens": [
+      "4.5",
+      "5.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "distance",
+    "value": "4.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Near kinematical distance for radial velocity -45 km/s (circular galactic rotation model, e.g. Brand & Blitz 1993)",
+    "audit": {
+     "tokens": [
+      "4.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "distance",
+    "value": "6.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Far kinematical distance for radial velocity -45 km/s",
+    "audit": {
+     "tokens": [
+      "6.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "systemic_velocity",
+    "value": "-45",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Radial velocity of the associated molecular/ionized gas used for kinematic distance",
+    "audit": {
+     "tokens": [
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD117688",
+    "param": "shell_size",
+    "value": "10x6",
+    "unit": "arcmin",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chu et al. 1983",
+    "note": "Size of the brightest (northwestern) part of RCW78",
+    "audit": {
+     "tokens": [
+      "10",
+      "6"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2008,
+ "audit_summary": {
+  "exact": 1
+ }
+}

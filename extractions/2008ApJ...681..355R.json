@@ -1,0 +1,914 @@
+{
+ "bibcode": "2008ApJ...681..355R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "50fdd4378a8512ff2c4b90328fa1c4c6ab277dd0f2a8183f0c639dced4ad752a",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 49349,
+    "sha256": "040d5b80d0e5e1a9e675e0c064060f559e2740f08deb981533a2fa65d67748d4"
+   }
+  },
+  "source_sha256": "040d5b80d0e5e1a9e675e0c064060f559e2740f08deb981533a2fa65d67748d4",
+  "started": "2026-10-13T07:22:07+00:00",
+  "finished": "2026-10-13T07:22:53+00:00",
+  "conversation_id": "15f2b8ec-e4ae-47c2-b68d-8fa963f1458b",
+  "usage": {
+   "input_tokens": 27986,
+   "output_tokens": 3956,
+   "thinking_tokens": 1029,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 23197,
+   "total_tokens": 31942,
+   "cost_usd": 0.2656614
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T07:22:38+00:00",
+    "seconds": 31.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "15f2b8ec-e4ae-47c2-b68d-8fa963f1458b",
+    "usage": {
+     "input_tokens": 27986,
+     "output_tokens": 3956,
+     "thinking_tokens": 1029,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 23197,
+     "total_tokens": 31942,
+     "cost_usd": 0.2656614
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "a795353c45574c3afcc02496fc526ce6a6a4cef0577168bf56b5b8c9bed734df",
+   "notes": "I added four CO quantities: the adopted CO abundance (8e-5), the adopted CO/13CO ratio (70), the rotational temperature (40 K or more) and the LVG excitation temperature (above 40 K); for 13CO I added the 40–100 K kinetic-temperature grid assumed in the LVG fits.",
+   "added": [
+    "quantity G79.29+0.46 CO abundance=8e-5",
+    "quantity G79.29+0.46 CO isotopic_ratio=70",
+    "quantity G79.29+0.46 CO rotational_temperature=40",
+    "quantity G79.29+0.46 CO excitation_temperature=40",
+    "quantity G79.29+0.46 13CO kinetic_temperature=40 - 100"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T07:22:53+00:00",
+     "seconds": 14.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "40f9f525-fc93-4e12-bf11-104e978b1e5c",
+     "usage": {
+      "input_tokens": 49251,
+      "output_tokens": 1672,
+      "thinking_tokens": 438,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 45942,
+      "total_tokens": 50923,
+      "cost_usd": 0.4016454
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2008ApJ...681..355R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own SMT maps of CO and 13CO and links the small-scale molecular gas to the ring nebula around the LBV candidate G79.29+0.46.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present for the first time the detection of mid-J CO line emission in the outskirts of an evolved massive star, which indicates the presence of warm and/or high density molecular gas."
+   }
+  },
+  "targets": [
+   "G79.29+0.46"
+  ],
+  "paper_notes": "The paper reports SMT on-the-fly maps of CO J=2-1, CO J=3-2 and 13CO J=2-1 around the LBV-candidate ring nebula G79.29+0.46, with LVG modelling of the background-subtracted features linked to the nebula. Records were extracted for CO and 13CO; quantities come from the regions linked to the nebula (A, B, C), and control region D is excluded.",
+  "observations": [
+   {
+    "targets": [
+     "G79.29+0.46"
+    ],
+    "facility": "SMT SIS-230",
+    "spectral_coverage": "CO J = 2 → 1 (230.5380000 GHz)",
+    "sensitivity": "rms 0.4 K (TMB)",
+    "beam": "36\"",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| CO J = 2 → 1   |       230.5380000 |           36 |  0.85 |        0.4 |"
+    }
+   },
+   {
+    "targets": [
+     "G79.29+0.46"
+    ],
+    "facility": "SMT SIS-230",
+    "spectral_coverage": "13CO J = 2 → 1 (220.3986765 GHz)",
+    "sensitivity": "rms 0.2 K (TMB)",
+    "beam": "38\"",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 13CO J = 2 → 1 |       220.3986765 |           38 |  0.86 |        0.2 |"
+    }
+   },
+   {
+    "targets": [
+     "G79.29+0.46"
+    ],
+    "facility": "SMT SIS-345",
+    "spectral_coverage": "CO J = 3 → 2 (345.7959899 GHz)",
+    "sensitivity": "rms 0.6 K (TMB)",
+    "beam": "24\"",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| CO J = 3 → 2   |       345.7959899 |           24 |  0.60 |        0.6 |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "G79.29+0.46",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1",
+     "J = 3 → 2"
+    ],
+    "region": "Small-scale arc bordering the ring nebula, southwestern clump (region A), Rexc peak (region B) and extended emission coincident with the ring (region C)",
+    "facility": "SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.3e16 - 1.4e17",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG",
+      "components": "Regions A, B (positive and negative velocities) and C, Table 2; control region D excluded",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "| C        | 4.0 10-7      | 40                   | 1.7 104              | 1.3 1016                   | 3.4                        | Most extended              |"
+      },
+      "evidence_max": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "| A        | 5.5 10-8      | 40                   | 2.4 105              | 1.4 1017                   | 5.2                        | Southwestern clump.        |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "13 - 15",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "LVG; assumed CO abundance 8e-5 and distance 1.7 kpc",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 6",
+       "quote": "The total molecular mass associated to the nebula is ∼ 13 to 15M⊙"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "LVG",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 6",
+       "quote": "A minimum Tk of 40K was determined in an extended area which have densities of the order of 104 cm-3 ."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e4",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-3 (H2 density n(H2))",
+      "method": "CO J=3-2 / J=2-1 line intensities",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.1",
+       "quote": "indicates that we are dealing with densities (n(H2)) above 104 cm-3 , and rotational temperatures (Trot) of 40K or more."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 6",
+     "quote": "We report for the first time the detection of a mid-J CO emission line from the surroundings of a LBV nebula."
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "Small-scale features matching the infrared ring nebula, especially its western half",
+    "facility": "SMT SIS-230",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "Strikingly, at negative velocities (Figs. 4d to 4f), the emission of the three lines closely match the infrared nebula, especially in the western half of the ring."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "G79.29+0.46",
+    "param": "spectral_type",
+    "value": "LBV candidate",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Clark et al. 2005",
+    "note": ""
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Massey & Thompson 1991",
+    "note": "assumed distance (Cygnus OB2)"
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "distance",
+    "value": "2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Voors et al. 2000",
+    "note": "range 1-4 kpc"
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "luminosity",
+    "value": ">1e5",
+    "unit": "L_sun",
+    "limit": "lower",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Waters et al. 1996; Voors et al. 2000",
+    "note": ""
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "mass_loss_rate",
+    "value": "> 1e-6",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 1e-06,
+    "origin": "adopted",
+    "cited": "Waters et al. 1996; Voors et al. 2000",
+    "note": "current"
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "mass_loss_rate",
+    "value": "5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0005,
+    "origin": "adopted",
+    "cited": "Waters et al. 1996",
+    "note": "past high mass-loss epoch that formed the detached shell"
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "shell_mass",
+    "value": "14",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 14,
+    "origin": "adopted",
+    "cited": "Waters et al. 1996",
+    "note": "from IRAS dust shell"
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "shell_size",
+    "value": "3.2",
+    "unit": "arcmin",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wendker et al. 1991",
+    "note": "ring diameter"
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "systemic_velocity",
+    "value": "-3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -3,
+    "origin": "adopted",
+    "cited": "Higgs et al. 1994",
+    "note": "HI bubble LSR velocity"
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "age",
+    "value": "1e3-1e4",
+    "unit": "yr",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of the shocked molecular clump / mass eruption"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2008ApJ...681..355R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own SMT maps of CO and 13CO and links the small-scale molecular gas to the ring nebula around the LBV candidate G79.29+0.46.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We present for the first time the detection of mid-J CO line emission in the outskirts of an evolved massive star, which indicates the presence of warm and/or high density molecular gas.\"}},\"targets\":[\"G79.29+0.46\"],\"paper_notes\":\"The paper reports SMT on-the-fly maps of CO J=2-1, CO J=3-2 and 13CO J=2-1 around the LBV-candidate ring nebula G79.29+0.46, with LVG modelling of the background-subtracted features linked to the nebula. Records were extracted for CO and 13CO; quantities come from the regions linked to the nebula (A, B, C), and control region D is excluded.\",\"observations\":[{\"targets\":[\"G79.29+0.46\"],\"facility\":\"SMT SIS-230\",\"spectral_coverage\":\"CO J = 2 → 1 (230.5380000 GHz)\",\"sensitivity\":\"rms 0.4 K (TMB)\",\"beam\":\"36\\\"\",\"evidence\":{\"page\":18,\"location\":\"Table 1\",\"quote\":\"| CO J = 2 → 1   |       230.5380000 |           36 |  0.85 |        0.4 |\"}},{\"targets\":[\"G79.29+0.46\"],\"facility\":\"SMT SIS-230\",\"spectral_coverage\":\"13CO J = 2 → 1 (220.3986765 GHz)\",\"sensitivity\":\"rms 0.2 K (TMB)\",\"beam\":\"38\\\"\",\"evidence\":{\"page\":18,\"location\":\"Table 1\",\"quote\":\"| 13CO J = 2 → 1 |       220.3986765 |           38 |  0.86 |        0.2 |\"}},{\"targets\":[\"G79.29+0.46\"],\"facility\":\"SMT SIS-345\",\"spectral_coverage\":\"CO J = 3 → 2 (345.7959899 GHz)\",\"sensitivity\":\"rms 0.6 K (TMB)\",\"beam\":\"24\\\"\",\"evidence\":{\"page\":18,\"location\":\"Table 1\",\"quote\":\"| CO J = 3 → 2   |       345.7959899 |           24 |  0.60 |        0.6 |\"}}],\"records\":[{\"target\":\"G79.29+0.46\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 → 1\",\"J = 3 → 2\"],\"region\":\"Small-scale arc bordering the ring nebula, southwestern clump (region A), Rexc peak (region B) and extended emission coincident with the ring (region C)\",\"facility\":\"SMT\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.3e16 - 1.4e17\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LVG\",\"components\":\"Regions A, B (positive and negative velocities) and C, Table 2; control region D excluded\",\"evidence\":{\"page\":19,\"location\":\"Table 2\",\"quote\":\"| C        | 4.0 10-7      | 40                   | 1.7 104              | 1.3 1016                   | 3.4                        | Most extended              |\"},\"evidence_max\":{\"page\":19,\"location\":\"Table 2\",\"quote\":\"| A        | 5.5 10-8      | 40                   | 2.4 105              | 1.4 1017                   | 5.2                        | Southwestern clump.        |\"}},{\"kind\":\"mass\",\"value\":\"13 - 15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"LVG; assumed CO abundance 8e-5 and distance 1.7 kpc\",\"evidence\":{\"page\":13,\"location\":\"Sect. 6\",\"quote\":\"The total molecular mass associated to the nebula is ∼ 13 to 15M⊙\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"40\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"LVG\",\"evidence\":{\"page\":13,\"location\":\"Sect. 6\",\"quote\":\"A minimum Tk of 40K was determined in an extended area which have densities of the order of 104 cm-3 .\"}},{\"kind\":\"other\",\"value\":\"1e4\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"cm-3 (H2 density n(H2))\",\"method\":\"CO J=3-2 / J=2-1 line intensities\",\"evidence\":{\"page\":10,\"location\":\"Sect. 5.1\",\"quote\":\"indicates that we are dealing with densities (n(H2)) above 104 cm-3 , and rotational temperatures (Trot) of 40K or more.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":13,\"location\":\"Sect. 6\",\"quote\":\"We report for the first time the detection of a mid-J CO emission line from the surroundings of a LBV nebula.\"}},{\"target\":\"G79.29+0.46\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 → 1\"],\"region\":\"Small-scale features matching the infrared ring nebula, especially its western half\",\"facility\":\"SMT SIS-230\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4\",\"quote\":\"Strikingly, at negative velocities (Figs. 4d to 4f), the emission of the three lines closely match the infrared nebula, especially in the western half of the ring.\"}}],\"stellar_parameters\":[{\"target\":\"G79.29+0.46\",\"param\":\"spectral_type\",\"value\":\"LBV candidate\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Clark et al. 2005\",\"note\":\"\"},{\"target\":\"G79.29+0.46\",\"param\":\"distance\",\"value\":\"1.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Massey & Thompson 1991\",\"note\":\"assumed distance (Cygnus OB2)\"},{\"target\":\"G79.29+0.46\",\"param\":\"distance\",\"value\":\"2\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":2,\"origin\":\"adopted\",\"cited\":\"Voors et al. 2000\",\"note\":\"range 1-4 kpc\"},{\"target\":\"G79.29+0.46\",\"param\":\"luminosity\",\"value\":\">1e5\",\"unit\":\"L_sun\",\"limit\":\"lower\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Waters et al. 1996; Voors et al. 2000\",\"note\":\"\"},{\"target\":\"G79.29+0.46\",\"param\":\"mass_loss_rate\",\"value\":\"> 1e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"lower\",\"numeric\":0.000001,\"origin\":\"adopted\",\"cited\":\"Waters et al. 1996; Voors et al. 2000\",\"note\":\"current\"},{\"target\":\"G79.29+0.46\",\"param\":\"mass_loss_rate\",\"value\":\"5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0005,\"origin\":\"adopted\",\"cited\":\"Waters et al. 1996\",\"note\":\"past high mass-loss epoch that formed the detached shell\"},{\"target\":\"G79.29+0.46\",\"param\":\"shell_mass\",\"value\":\"14\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":14,\"origin\":\"adopted\",\"cited\":\"Waters et al. 1996\",\"note\":\"from IRAS dust shell\"},{\"target\":\"G79.29+0.46\",\"param\":\"shell_size\",\"value\":\"3.2\",\"unit\":\"arcmin\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Wendker et al. 1991\",\"note\":\"ring diameter\"},{\"target\":\"G79.29+0.46\",\"param\":\"systemic_velocity\",\"value\":\"-3\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":-3,\"origin\":\"adopted\",\"cited\":\"Higgs et al. 1994\",\"note\":\"HI bubble LSR velocity\"},{\"target\":\"G79.29+0.46\",\"param\":\"age\",\"value\":\"1e3-1e4\",\"unit\":\"yr\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"age of the shocked molecular clump / mass eruption\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008ApJ...681..355R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own SMT maps of CO and 13CO and links the small-scale molecular gas to the ring nebula around the LBV candidate G79.29+0.46.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present for the first time the detection of mid-J CO line emission in the outskirts of an evolved massive star, which indicates the presence of warm and/or high density molecular gas."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "G79.29+0.46"
+  ],
+  "paper_notes": "The paper reports SMT on-the-fly maps of CO J=2-1, CO J=3-2 and 13CO J=2-1 around the LBV-candidate ring nebula G79.29+0.46, with LVG modelling of the background-subtracted features linked to the nebula. Records were extracted for CO and 13CO; quantities come from the regions linked to the nebula (A, B, C), and control region D is excluded.",
+  "observations": [
+   {
+    "targets": [
+     "G79.29+0.46"
+    ],
+    "facility": "SMT SIS-230",
+    "spectral_coverage": "CO J = 2 → 1 (230.5380000 GHz)",
+    "sensitivity": "rms 0.4 K (TMB)",
+    "beam": "36\"",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| CO J = 2 → 1   |       230.5380000 |           36 |  0.85 |        0.4 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   },
+   {
+    "targets": [
+     "G79.29+0.46"
+    ],
+    "facility": "SMT SIS-230",
+    "spectral_coverage": "13CO J = 2 → 1 (220.3986765 GHz)",
+    "sensitivity": "rms 0.2 K (TMB)",
+    "beam": "38\"",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| 13CO J = 2 → 1 |       220.3986765 |           38 |  0.86 |        0.2 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   },
+   {
+    "targets": [
+     "G79.29+0.46"
+    ],
+    "facility": "SMT SIS-345",
+    "spectral_coverage": "CO J = 3 → 2 (345.7959899 GHz)",
+    "sensitivity": "rms 0.6 K (TMB)",
+    "beam": "24\"",
+    "evidence": {
+     "page": 18,
+     "location": "Table 1",
+     "quote": "| CO J = 3 → 2   |       345.7959899 |           24 |  0.60 |        0.6 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 18
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "G79.29+0.46",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1",
+     "J = 3 → 2"
+    ],
+    "region": "Small-scale arc bordering the ring nebula, southwestern clump (region A), Rexc peak (region B) and extended emission coincident with the ring (region C)",
+    "facility": "SMT",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.3e16 - 1.4e17",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG",
+      "components": "Regions A, B (positive and negative velocities) and C, Table 2; control region D excluded",
+      "evidence": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "| C        | 4.0 10-7      | 40                   | 1.7 104              | 1.3 1016                   | 3.4                        | Most extended              |"
+      },
+      "evidence_max": {
+       "page": 19,
+       "location": "Table 2",
+       "quote": "| A        | 5.5 10-8      | 40                   | 2.4 105              | 1.4 1017                   | 5.2                        | Southwestern clump.        |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "13 - 15",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "LVG; assumed CO abundance 8e-5 and distance 1.7 kpc",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 6",
+       "quote": "The total molecular mass associated to the nebula is ∼ 13 to 15M⊙"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "LVG",
+      "evidence": {
+       "page": 13,
+       "location": "Sect. 6",
+       "quote": "A minimum Tk of 40K was determined in an extended area which have densities of the order of 104 cm-3 ."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e4",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-3 (H2 density n(H2))",
+      "method": "CO J=3-2 / J=2-1 line intensities",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.1",
+       "quote": "indicates that we are dealing with densities (n(H2)) above 104 cm-3 , and rotational temperatures (Trot) of 40K or more."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "8e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted for mass derivation",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.1",
+       "quote": "the total molecular mass was derived from N(CO), by assuming a CO abundance of 8 10-5 , a distance of 1.7 kpc"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/13CO (relative to 13CO)",
+      "method": "adopted (Wilson & Matteucci 1992)",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.1",
+       "quote": "The CO column density (N(CO)) was obtained from N(13CO) by assuming a CO to 13CO relative abundance of 70 (Wilson & Matteucci 1992)."
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "CO J=3-2 / J=2-1 line intensities",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.1",
+       "quote": "indicates that we are dealing with densities (n(H2)) above 104 cm-3 , and rotational temperatures (Trot) of 40K or more."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "LVG, positive velocities",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.1",
+       "quote": "For positive velocities, the LVG modelling needs an excitation temperature above 40K, indicating a Tk well above such value."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Sect. 6",
+     "quote": "We report for the first time the detection of a mid-J CO emission line from the surroundings of a LBV nebula."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": [
+      {
+       "value": "1.3e16 - 1.4e17",
+       "tokens": [
+        "1.3",
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 19
+       }
+      },
+      {
+       "value": "13 - 15",
+       "tokens": [
+        "13",
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e4",
+       "tokens": [
+        "104"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8e-5",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "Small-scale features matching the infrared ring nebula, especially its western half",
+    "facility": "SMT SIS-230",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "40 - 100",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "assumed Tk grid for LVG modelling (40, 70, 100 K)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.1",
+       "quote": "We have modelled the CO emission for different values of the kinetic temperature (Tk), namely 40, 70, and 100K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "Strikingly, at negative velocities (Figs. 4d to 4f), the emission of the three lines closely match the infrared nebula, especially in the western half of the ring."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "40 - 100",
+       "tokens": [
+        "40",
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "G79.29+0.46",
+    "param": "spectral_type",
+    "value": "LBV candidate",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Clark et al. 2005",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Massey & Thompson 1991",
+    "note": "assumed distance (Cygnus OB2)",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "distance",
+    "value": "2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Voors et al. 2000",
+    "note": "range 1-4 kpc",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "luminosity",
+    "value": ">1e5",
+    "unit": "L_sun",
+    "limit": "lower",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Waters et al. 1996; Voors et al. 2000",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "mass_loss_rate",
+    "value": "> 1e-6",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 1e-06,
+    "origin": "adopted",
+    "cited": "Waters et al. 1996; Voors et al. 2000",
+    "note": "current",
+    "audit": {
+     "tokens": [
+      "10-6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "mass_loss_rate",
+    "value": "5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0005,
+    "origin": "adopted",
+    "cited": "Waters et al. 1996",
+    "note": "past high mass-loss epoch that formed the detached shell",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "shell_mass",
+    "value": "14",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 14,
+    "origin": "adopted",
+    "cited": "Waters et al. 1996",
+    "note": "from IRAS dust shell",
+    "audit": {
+     "tokens": [
+      "14"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "shell_size",
+    "value": "3.2",
+    "unit": "arcmin",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wendker et al. 1991",
+    "note": "ring diameter",
+    "audit": {
+     "tokens": [
+      "3.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "systemic_velocity",
+    "value": "-3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -3,
+    "origin": "adopted",
+    "cited": "Higgs et al. 1994",
+    "note": "HI bubble LSR velocity",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "G79.29+0.46",
+    "param": "age",
+    "value": "1e3-1e4",
+    "unit": "yr",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of the shocked molecular clump / mass eruption",
+    "audit": {
+     "tokens": [
+      "103",
+      "104"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2008,
+ "audit_summary": {
+  "exact": 2
+ }
+}
