@@ -1,0 +1,1010 @@
+{
+ "bibcode": "2007A&A...465..457C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5c5c653554955a839bc9641620e9d7d33b81e68172c89406254d715db2dbf619",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 69371,
+    "sha256": "077495089f6a74740a8f12c200cc2d207de60bab661a7b69ef8ebffb8098651e"
+   }
+  },
+  "source_sha256": "077495089f6a74740a8f12c200cc2d207de60bab661a7b69ef8ebffb8098651e",
+  "started": "2026-10-13T09:04:26+00:00",
+  "finished": "2026-10-13T09:05:41+00:00",
+  "conversation_id": "d87a6187-a7ba-423e-a15f-487f32adceed",
+  "usage": {
+   "input_tokens": 79608,
+   "output_tokens": 8660,
+   "thinking_tokens": 1338,
+   "cache_read_tokens": 41943,
+   "cache_write_tokens": 37661,
+   "total_tokens": 88268,
+   "cost_usd": 0.4828926
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T09:05:28+00:00",
+    "seconds": 61.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d87a6187-a7ba-423e-a15f-487f32adceed",
+    "usage": {
+     "input_tokens": 79608,
+     "output_tokens": 8660,
+     "thinking_tokens": 1338,
+     "cache_read_tokens": 41943,
+     "cache_write_tokens": 37661,
+     "total_tokens": 88268,
+     "cost_usd": 0.4828926
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "ec8f033160ab2ed73d6c27fbadd600acb8872e557aa712136401279bf9452880",
+   "notes": "Added the J=6-5 transition (high-J data reused in the modelling) to IRC+10420 12CO, outer envelope radii as shell sizes for both stars, and Teff < 1e4 K upper limits for both.",
+   "added": [
+    "transition IRC+10420 12CO J=6-5",
+    "parameter IRC+10420 shell_size=5.2e17",
+    "parameter AFGL2343 shell_size=5e17",
+    "parameter IRC+10420 teff=1e4",
+    "parameter AFGL2343 teff=1e4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T09:05:41+00:00",
+     "seconds": 13.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6848faa6-40ee-4fa1-aadb-b8f8266491bf",
+     "usage": {
+      "input_tokens": 68316,
+      "output_tokens": 1387,
+      "thinking_tokens": 381,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 65007,
+      "total_tokens": 69703,
+      "cost_usd": 0.5484654
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2007A&A...465..457C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new PdBI and IRAM 30m maps of 12CO J=2-1 and 1-0 in the circumstellar envelopes of the yellow hypergiants IRC+10420 and AFGL2343.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We have mapped the 12 CO J=2�1 and 1�0 emission in these YHGs with the IRAM Plateau de Bure interferometer and the 30m telescope."
+   }
+  },
+  "targets": [
+   "IRC+10420",
+   "AFGL2343"
+  ],
+  "paper_notes": "The paper maps 12CO J=2-1 and 1-0 at arcsecond resolution in two yellow hypergiants (PdBI plus 30m short spacings) and uses LVG modelling to derive their mass-loss histories, temperatures and envelope masses. One 12CO record was extracted per star; 13CO, SiO and OH are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "IRAM Plateau de Bure interferometer 1.3 mm",
+    "spectral_coverage": "12CO J=2-1 (230.538 GHz)",
+    "sensitivity": "first contour 11σ = 0.14 Jy/beam (IRC+10420); 14σ = 0.2 Jy/beam (AFGL2343); 5 km/s channels",
+    "beam": "1.5\" x 1.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "We observed the emission of the rotational transitions of 12 CO J=2�1 at 1.3mm (230.538GHz) and J=1�0 at 2.6mm (115.2712GHz) in IRC+10420 and AFGL2343 with the IRAM interferometer at Plateau de Bure (PdB, France)."
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "IRAM Plateau de Bure interferometer 2.6 mm",
+    "spectral_coverage": "12CO J=1-0 (115.2712 GHz)",
+    "sensitivity": "first contour 5σ = 0.05 Jy/beam (IRC+10420); 11σ = 0.12 Jy/beam (AFGL2343); 5 km/s channels",
+    "beam": "3.1\" x 2.6\" (IRC+10420); 3.1\" x 2.9\" (AFGL2343)",
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 3 caption",
+     "quote": "The �rst contour and level step are at 5�� = 0.05 Jy/beam."
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30m OTF",
+    "spectral_coverage": "12CO J=2-1 and J=1-0",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "We performed on-the-�y (OTF) observations of the 12 CO J=2�1 and 1�0 emission in IRC+10420 with the 30m IRAM telescope located at Pico Veleta (PV, Spain)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=1-0"
+    ],
+    "region": "two detached shells: an inner shell (2.5e16-1.24e17 cm) and an extended outer shell (2.2e17-5.2e17 cm), with a central brightness minimum, clumps and aspherical features",
+    "facility": "IRAM PdBI + 30m",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model, innermost regions (approximate)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "High temperatures (� 200 K) are derived for the innermost regions in IRC+10420"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (total envelope)",
+      "method": "LVG model",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.2",
+       "quote": "The total masses deduced for the circumstellar envelopes of these YHGs are � 4 M� for AFGL2343 and � 1 M� for IRC+10420."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in LVG model",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "XCO is assumed to be 3 10 �4 and constant in the envelopes."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.2e-4 - 3e-4",
+      "error": "",
+      "limit": "range",
+      "unit": "mass-loss rate (M_sun yr-1)",
+      "method": "LVG model",
+      "components": "2 shells, Table 2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "|       2 | 2.2 10 17  | 5.2 10 17  | 1.2 10 �4       |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "|       1 | 2.5 10 16  | 1.24 10 17 | 3 10 �4         |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 2 caption",
+     "quote": "Combined PdBI + 30m-telescope channel maps of the 12 CO J=2�1 emission in IRC+10420"
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=1-0"
+    ],
+    "region": "detached clumpy shell (main shell 1.3e17-2.5e17 cm), envelope out to 5e17 cm",
+    "facility": "IRAM PdBI (+ 30m zero-spacing)",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model (approximate)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "denser and cooler (� 30 K) gas is found in AFGL2343"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (total envelope)",
+      "method": "LVG model",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.2",
+       "quote": "The total masses deduced for the circumstellar envelopes of these YHGs are � 4 M� for AFGL2343 and � 1 M� for IRC+10420."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in LVG model",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "XCO is assumed to be 3 10 �4 and constant in the envelopes."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4e-5 - 3e-3",
+      "error": "",
+      "limit": "range",
+      "unit": "mass-loss rate (M_sun yr-1)",
+      "method": "LVG model",
+      "components": "4 shells, Table 1",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "|       1 | 1 10 15    | 1.3 10 17   | 4 10 �5         |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "|       2 | 1.3 10 17  | 2.5 10 17   | 3 10 �3         |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Fig. 4 caption",
+     "quote": "PdBI (+ zero-spacing) maps of the 12 CO J=2�1 emission in AFGL 2343"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "A5Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Klochkova et al. 1997",
+    "note": "changed from F8Ia in 20 yr"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "de Jager 1998",
+    "note": ""
+   },
+   {
+    "target": "AFGL2343",
+    "param": "distance",
+    "value": "5.6",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 5.6,
+    "origin": "adopted",
+    "cited": "Hipparcos",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "37 km/s inner shell, 25 km/s outer shell in model"
+   },
+   {
+    "target": "AFGL2343",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_mass",
+    "value": "1",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL2343",
+    "param": "shell_mass",
+    "value": "4",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0003,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner shell; outer shell 1.2e-4"
+   },
+   {
+    "target": "AFGL2343",
+    "param": "mass_loss_rate",
+    "value": "3e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.003,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "main shell; 4e-5 in last ~1200 yr"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2007A&A...465..457C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new PdBI and IRAM 30m maps of 12CO J=2-1 and 1-0 in the circumstellar envelopes of the yellow hypergiants IRC+10420 and AFGL2343.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We have mapped the 12 CO J=2�1 and 1�0 emission in these YHGs with the IRAM Plateau de Bure interferometer and the 30m telescope.\"}},\"targets\":[\"IRC+10420\",\"AFGL2343\"],\"paper_notes\":\"The paper maps 12CO J=2-1 and 1-0 at arcsecond resolution in two yellow hypergiants (PdBI plus 30m short spacings) and uses LVG modelling to derive their mass-loss histories, temperatures and envelope masses. One 12CO record was extracted per star; 13CO, SiO and OH are only cited from other works.\",\"observations\":[{\"targets\":[\"IRC+10420\",\"AFGL2343\"],\"facility\":\"IRAM Plateau de Bure interferometer 1.3 mm\",\"spectral_coverage\":\"12CO J=2-1 (230.538 GHz)\",\"sensitivity\":\"first contour 11σ = 0.14 Jy/beam (IRC+10420); 14σ = 0.2 Jy/beam (AFGL2343); 5 km/s channels\",\"beam\":\"1.5\\\" x 1.3\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"We observed the emission of the rotational transitions of 12 CO J=2�1 at 1.3mm (230.538GHz) and J=1�0 at 2.6mm (115.2712GHz) in IRC+10420 and AFGL2343 with the IRAM interferometer at Plateau de Bure (PdB, France).\"}},{\"targets\":[\"IRC+10420\",\"AFGL2343\"],\"facility\":\"IRAM Plateau de Bure interferometer 2.6 mm\",\"spectral_coverage\":\"12CO J=1-0 (115.2712 GHz)\",\"sensitivity\":\"first contour 5σ = 0.05 Jy/beam (IRC+10420); 11σ = 0.12 Jy/beam (AFGL2343); 5 km/s channels\",\"beam\":\"3.1\\\" x 2.6\\\" (IRC+10420); 3.1\\\" x 2.9\\\" (AFGL2343)\",\"evidence\":{\"page\":4,\"location\":\"Fig. 3 caption\",\"quote\":\"The �rst contour and level step are at 5�� = 0.05 Jy/beam.\"}},{\"targets\":[\"IRC+10420\"],\"facility\":\"IRAM 30m OTF\",\"spectral_coverage\":\"12CO J=2-1 and J=1-0\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"We performed on-the-�y (OTF) observations of the 12 CO J=2�1 and 1�0 emission in IRC+10420 with the 30m IRAM telescope located at Pico Veleta (PV, Spain).\"}}],\"records\":[{\"target\":\"IRC+10420\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=1-0\"],\"region\":\"two detached shells: an inner shell (2.5e16-1.24e17 cm) and an extended outer shell (2.2e17-5.2e17 cm), with a central brightness minimum, clumps and aspherical features\",\"facility\":\"IRAM PdBI + 30m\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"kinetic_temperature\",\"value\":\"200\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LVG model, innermost regions (approximate)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"High temperatures (� 200 K) are derived for the innermost regions in IRC+10420\"}},{\"kind\":\"mass\",\"value\":\"1\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (total envelope)\",\"method\":\"LVG model\",\"evidence\":{\"page\":11,\"location\":\"Sect. 5.2\",\"quote\":\"The total masses deduced for the circumstellar envelopes of these YHGs are � 4 M� for AFGL2343 and � 1 M� for IRC+10420.\"}},{\"kind\":\"abundance\",\"value\":\"3e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed in LVG model\",\"evidence\":{\"page\":7,\"location\":\"Sect. 4\",\"quote\":\"XCO is assumed to be 3 10 �4 and constant in the envelopes.\"}},{\"kind\":\"other\",\"value\":\"1.2e-4 - 3e-4\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"mass-loss rate (M_sun yr-1)\",\"method\":\"LVG model\",\"components\":\"2 shells, Table 2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"|       2 | 2.2 10 17  | 5.2 10 17  | 1.2 10 �4       |\"},\"evidence_max\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"|       1 | 2.5 10 16  | 1.24 10 17 | 3 10 �4         |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Fig. 2 caption\",\"quote\":\"Combined PdBI + 30m-telescope channel maps of the 12 CO J=2�1 emission in IRC+10420\"}},{\"target\":\"AFGL2343\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=1-0\"],\"region\":\"detached clumpy shell (main shell 1.3e17-2.5e17 cm), envelope out to 5e17 cm\",\"facility\":\"IRAM PdBI (+ 30m zero-spacing)\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"kinetic_temperature\",\"value\":\"30\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LVG model (approximate)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"denser and cooler (� 30 K) gas is found in AFGL2343\"}},{\"kind\":\"mass\",\"value\":\"4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (total envelope)\",\"method\":\"LVG model\",\"evidence\":{\"page\":11,\"location\":\"Sect. 5.2\",\"quote\":\"The total masses deduced for the circumstellar envelopes of these YHGs are � 4 M� for AFGL2343 and � 1 M� for IRC+10420.\"}},{\"kind\":\"abundance\",\"value\":\"3e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed in LVG model\",\"evidence\":{\"page\":7,\"location\":\"Sect. 4\",\"quote\":\"XCO is assumed to be 3 10 �4 and constant in the envelopes.\"}},{\"kind\":\"other\",\"value\":\"4e-5 - 3e-3\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"mass-loss rate (M_sun yr-1)\",\"method\":\"LVG model\",\"components\":\"4 shells, Table 1\",\"evidence\":{\"page\":8,\"location\":\"Table 1\",\"quote\":\"|       1 | 1 10 15    | 1.3 10 17   | 4 10 �5         |\"},\"evidence_max\":{\"page\":8,\"location\":\"Table 1\",\"quote\":\"|       2 | 1.3 10 17  | 2.5 10 17   | 3 10 �3         |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Fig. 4 caption\",\"quote\":\"PdBI (+ zero-spacing) maps of the 12 CO J=2�1 emission in AFGL 2343\"}}],\"stellar_parameters\":[{\"target\":\"IRC+10420\",\"param\":\"spectral_type\",\"value\":\"A5Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Klochkova et al. 1997\",\"note\":\"changed from F8Ia in 20 yr\"},{\"target\":\"IRC+10420\",\"param\":\"distance\",\"value\":\"5\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"de Jager 1998\",\"note\":\"\"},{\"target\":\"AFGL2343\",\"param\":\"distance\",\"value\":\"5.6\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":5.6,\"origin\":\"adopted\",\"cited\":\"Hipparcos\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"expansion_velocity\",\"value\":\"35\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":35,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"37 km/s inner shell, 25 km/s outer shell in model\"},{\"target\":\"AFGL2343\",\"param\":\"expansion_velocity\",\"value\":\"35\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":35,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"shell_mass\",\"value\":\"1\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL2343\",\"param\":\"shell_mass\",\"value\":\"4\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"3e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0003,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"inner shell; outer shell 1.2e-4\"},{\"target\":\"AFGL2343\",\"param\":\"mass_loss_rate\",\"value\":\"3e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.003,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"main shell; 4e-5 in last ~1200 yr\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2007A&A...465..457C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new PdBI and IRAM 30m maps of 12CO J=2-1 and 1-0 in the circumstellar envelopes of the yellow hypergiants IRC+10420 and AFGL2343.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We have mapped the 12 CO J=2�1 and 1�0 emission in these YHGs with the IRAM Plateau de Bure interferometer and the 30m telescope."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRC+10420",
+   "AFGL2343"
+  ],
+  "paper_notes": "The paper maps 12CO J=2-1 and 1-0 at arcsecond resolution in two yellow hypergiants (PdBI plus 30m short spacings) and uses LVG modelling to derive their mass-loss histories, temperatures and envelope masses. One 12CO record was extracted per star; 13CO, SiO and OH are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "IRAM Plateau de Bure interferometer 1.3 mm",
+    "spectral_coverage": "12CO J=2-1 (230.538 GHz)",
+    "sensitivity": "first contour 11σ = 0.14 Jy/beam (IRC+10420); 14σ = 0.2 Jy/beam (AFGL2343); 5 km/s channels",
+    "beam": "1.5\" x 1.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "We observed the emission of the rotational transitions of 12 CO J=2�1 at 1.3mm (230.538GHz) and J=1�0 at 2.6mm (115.2712GHz) in IRC+10420 and AFGL2343 with the IRAM interferometer at Plateau de Bure (PdB, France)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "IRAM Plateau de Bure interferometer 2.6 mm",
+    "spectral_coverage": "12CO J=1-0 (115.2712 GHz)",
+    "sensitivity": "first contour 5σ = 0.05 Jy/beam (IRC+10420); 11σ = 0.12 Jy/beam (AFGL2343); 5 km/s channels",
+    "beam": "3.1\" x 2.6\" (IRC+10420); 3.1\" x 2.9\" (AFGL2343)",
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 3 caption",
+     "quote": "The �rst contour and level step are at 5�� = 0.05 Jy/beam."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30m OTF",
+    "spectral_coverage": "12CO J=2-1 and J=1-0",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "We performed on-the-�y (OTF) observations of the 12 CO J=2�1 and 1�0 emission in IRC+10420 with the 30m IRAM telescope located at Pico Veleta (PV, Spain)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=1-0",
+     "J=6-5"
+    ],
+    "region": "two detached shells: an inner shell (2.5e16-1.24e17 cm) and an extended outer shell (2.2e17-5.2e17 cm), with a central brightness minimum, clumps and aspherical features",
+    "facility": "IRAM PdBI + 30m",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "200",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model, innermost regions (approximate)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "High temperatures (� 200 K) are derived for the innermost regions in IRC+10420"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (total envelope)",
+      "method": "LVG model",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.2",
+       "quote": "The total masses deduced for the circumstellar envelopes of these YHGs are � 4 M� for AFGL2343 and � 1 M� for IRC+10420."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in LVG model",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "XCO is assumed to be 3 10 �4 and constant in the envelopes."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.2e-4 - 3e-4",
+      "error": "",
+      "limit": "range",
+      "unit": "mass-loss rate (M_sun yr-1)",
+      "method": "LVG model",
+      "components": "2 shells, Table 2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "|       2 | 2.2 10 17  | 5.2 10 17  | 1.2 10 �4       |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "|       1 | 2.5 10 16  | 1.24 10 17 | 3 10 �4         |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 2 caption",
+     "quote": "Combined PdBI + 30m-telescope channel maps of the 12 CO J=2�1 emission in IRC+10420"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1",
+       "tokens": [
+        "1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e-4 - 3e-4",
+       "tokens": [
+        "1.2",
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=1-0"
+    ],
+    "region": "detached clumpy shell (main shell 1.3e17-2.5e17 cm), envelope out to 5e17 cm",
+    "facility": "IRAM PdBI (+ 30m zero-spacing)",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG model (approximate)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "denser and cooler (� 30 K) gas is found in AFGL2343"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (total envelope)",
+      "method": "LVG model",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 5.2",
+       "quote": "The total masses deduced for the circumstellar envelopes of these YHGs are � 4 M� for AFGL2343 and � 1 M� for IRC+10420."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in LVG model",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "XCO is assumed to be 3 10 �4 and constant in the envelopes."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4e-5 - 3e-3",
+      "error": "",
+      "limit": "range",
+      "unit": "mass-loss rate (M_sun yr-1)",
+      "method": "LVG model",
+      "components": "4 shells, Table 1",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "|       1 | 1 10 15    | 1.3 10 17   | 4 10 �5         |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "|       2 | 1.3 10 17  | 2.5 10 17   | 3 10 �3         |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Fig. 4 caption",
+     "quote": "PdBI (+ zero-spacing) maps of the 12 CO J=2�1 emission in AFGL 2343"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-5 - 3e-3",
+       "tokens": [
+        "4",
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "A5Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Klochkova et al. 1997",
+    "note": "changed from F8Ia in 20 yr",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "de Jager 1998",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "distance",
+    "value": "5.6",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 5.6,
+    "origin": "adopted",
+    "cited": "Hipparcos",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "37 km/s inner shell, 25 km/s outer shell in model",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_mass",
+    "value": "1",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "shell_mass",
+    "value": "4",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0003,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner shell; outer shell 1.2e-4",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "mass_loss_rate",
+    "value": "3e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.003,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "main shell; 4e-5 in last ~1200 yr",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "5.2e17",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of outer CO shell (Table 2)",
+    "audit": {
+     "tokens": [
+      "5.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "shell_size",
+    "value": "5e17",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of outermost CO shell (Table 1)",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "teff",
+    "value": "1e4",
+    "unit": "K",
+    "limit": "upper",
+    "numeric": 10000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stars stated to be cooler than 10^4 K",
+    "audit": {
+     "tokens": [
+      "104"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "teff",
+    "value": "1e4",
+    "unit": "K",
+    "limit": "upper",
+    "numeric": 10000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stars stated to be cooler than 10^4 K",
+    "audit": {
+     "tokens": [
+      "104"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2007,
+ "audit_summary": {
+  "exact": 2
+ }
+}

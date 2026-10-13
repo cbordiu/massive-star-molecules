@@ -1,0 +1,1084 @@
+{
+ "bibcode": "2007ApJ...656.1109M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "f45c2ca82bebbbd0a96d4c1430adfabe573718613bfa72efabdf86c325e5470e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 54623,
+    "sha256": "19a8c1d48c38112a1418f63a703e17b680d12868e4c98c00fa9282cb6a693cf5"
+   }
+  },
+  "source_sha256": "19a8c1d48c38112a1418f63a703e17b680d12868e4c98c00fa9282cb6a693cf5",
+  "started": "2026-10-13T09:06:16+00:00",
+  "finished": "2026-10-13T09:07:32+00:00",
+  "conversation_id": "aa3d4612-caa8-4727-858b-a6329c31c78d",
+  "usage": {
+   "input_tokens": 66259,
+   "output_tokens": 7482,
+   "thinking_tokens": 631,
+   "cache_read_tokens": 35742,
+   "cache_write_tokens": 30513,
+   "total_tokens": 73741,
+   "cost_usd": 0.4009084
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T09:07:10+00:00",
+    "seconds": 53.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "aa3d4612-caa8-4727-858b-a6329c31c78d",
+    "usage": {
+     "input_tokens": 66259,
+     "output_tokens": 7482,
+     "thinking_tokens": 631,
+     "cache_read_tokens": 35742,
+     "cache_write_tokens": 30513,
+     "total_tokens": 73741,
+     "cost_usd": 0.4009084
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "89a51b5119295c71551cb8923b05388df6ca06c2eff8cba6f030e1d08f83c165",
+   "notes": "Added the adopted model kinetic temperature to the 12CO and 13CO records, the Kemper et al. JCMT CO transitions this paper models and the CO model mass-loss law to the 12CO record, and four derived stellar parameters: shell mass, shell size, inner mass-loss rate and envelope age.",
+   "added": [
+    "quantity VY CMa 12CO kinetic_temperature=500",
+    "quantity VY CMa 12CO other=4.5e-5",
+    "transition VY CMa 12CO J=3-2",
+    "transition VY CMa 12CO J=6-5",
+    "transition VY CMa 12CO J=7-6",
+    "quantity VY CMa 13CO kinetic_temperature=500",
+    "parameter VY CMa shell_mass=0.15",
+    "parameter VY CMa shell_size=8 1016",
+    "parameter VY CMa mass_loss_rate=6.4 10-5",
+    "parameter VY CMa age=2400"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T09:07:32+00:00",
+     "seconds": 21.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "4ae27bff-b703-4fd8-9668-4be3c9d34782",
+     "usage": {
+      "input_tokens": 55734,
+      "output_tokens": 2576,
+      "thinking_tokens": 599,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 52425,
+      "total_tokens": 58310,
+      "cost_usd": 0.4715894
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2007ApJ...656.1109M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SMA interferometric observations of CO, 13CO and SO line emission from the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The high angular resolution (< 2′′ ) allows us to derive the structure of the envelope as observed in the 1.3 mm continuum, 12CO(2-1), 13CO(2-1) and SO(65-54) lines emission."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents SMA 1.3 mm observations of VY CMa in the 12CO(2-1), 13CO(2-1) and SO(65-54) lines and in the continuum, and models the CO emission with an LVG model of an envelope plus bipolar outflow. One record was extracted for each of the three species, with the SO column density and abundance, the 12C/13C ratio, and the CO model abundance and gas mass.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SMA 1.3 mm (230 GHz) receivers",
+    "spectral_coverage": "12CO(2-1) in USB; 13CO(2-1) and SO(65-54) in LSB (2 GHz per sideband)",
+    "sensitivity": "1σ rms 140 mJy/beam (12CO, 4.2 km/s), 65 mJy/beam (13CO, 11 km/s), 110 mJy/beam (SO, 4.4 km/s)",
+    "beam": "1.94\" x 1.67\" (12CO); 2.65\" x 2.30\" (13CO); 1.99\" x 1.80\" (SO)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The heterodyne receivers were tuned to allow multiline observations including the 12CO(2-1) line in the upper side band (USB) and the 13CO(2-1) and SO(65-54) lines in the lower side band (LSB)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "slowly expanding envelope (N-S elongated) plus east-west bipolar outflow; extends to ~7\"",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "[CO]/[H2]",
+      "method": "adopted in LVG model (from Kemper et al. 2003)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "we adopt an abundance f = [CO]/[H2] = 3 10-4 as used in the analysis of Kemper et al. (2003)"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.15",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (total molecular gas mass in envelope)",
+      "method": "LVG envelope + bipolar outflow model",
+      "evidence": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "60 0.15 M⊙"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "6.4e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate M_sun/yr in inner slowly expanding envelope (~100 yr ago)",
+      "method": "CO LVG model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.2",
+       "quote": "reaching ∼ 6.4 10-5 M⊙/yr in the inner part of the envelope (Rin) or about 100 years ago"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "The 12CO(2-1) emission (Fig.2) extends to ∼ 7′′ around the central star and is detected over a (LSR) velocity range -25 to 70 km s-1 ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "mostly bipolar outflow peaks (~-5 and +50 km/s); weak emission near systemic velocity",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LVG model fit to 13CO(2-1)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4",
+       "quote": "we estimate the isotopic ratio 12C/13C = 60"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "The two peaks are well detected at velocities ∼ -5 and +50 km s-1 , and separated by ∼ 2′′ ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "65-54"
+    ],
+    "region": "central component and bipolar outflow (same as CO)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "optically thin, Tex = 40 K, towards center (approximate, ~)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.3",
+       "quote": "we estimate a SO column density ∼ 1016 cm-2 towards the center"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, Tex = 40 K (approximate, ~)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.3",
+       "quote": "The corresponding SO abundance relative to H2 is ∼ 10-6."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted (Sahai & Wannier 1992)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.3",
+       "quote": "Assuming optically thin emission and an excitation temperature of Tex = 40 K (Sahai & Wannier 1992)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "The channel maps of the SO(65-54) emission (Fig.4) also show the same features as that of the 12CO(2-1)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid (1978)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2 10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1999)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1999)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.2 10^14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1999)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2 - 4 10-4",
+    "unit": "M_sun/yr",
+    "limit": "range",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Bowers et al. (1983), Danchi et al. (1994), Stanek et al. (1995), Harwit et al. (2001)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "4.7 10-4",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 0.00047,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from 1.3 mm dust continuum over the last ~300 yr; gas-to-dust 100"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "10-3",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 0.001,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "episode in the bipolar lobes at 6e16 cm, 350-500 yr ago (CO model)"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "15",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "slowly expanding envelope"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "45",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum velocity in the bipolar outflow"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 22,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2007ApJ...656.1109M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new SMA interferometric observations of CO, 13CO and SO line emission from the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The high angular resolution (< 2′′ ) allows us to derive the structure of the envelope as observed in the 1.3 mm continuum, 12CO(2-1), 13CO(2-1) and SO(65-54) lines emission.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents SMA 1.3 mm observations of VY CMa in the 12CO(2-1), 13CO(2-1) and SO(65-54) lines and in the continuum, and models the CO emission with an LVG model of an envelope plus bipolar outflow. One record was extracted for each of the three species, with the SO column density and abundance, the 12C/13C ratio, and the CO model abundance and gas mass.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"SMA 1.3 mm (230 GHz) receivers\",\"spectral_coverage\":\"12CO(2-1) in USB; 13CO(2-1) and SO(65-54) in LSB (2 GHz per sideband)\",\"sensitivity\":\"1σ rms 140 mJy/beam (12CO, 4.2 km/s), 65 mJy/beam (13CO, 11 km/s), 110 mJy/beam (SO, 4.4 km/s)\",\"beam\":\"1.94\\\" x 1.67\\\" (12CO); 2.65\\\" x 2.30\\\" (13CO); 1.99\\\" x 1.80\\\" (SO)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The heterodyne receivers were tuned to allow multiline observations including the 12CO(2-1) line in the upper side band (USB) and the 13CO(2-1) and SO(65-54) lines in the lower side band (LSB).\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"slowly expanding envelope (N-S elongated) plus east-west bipolar outflow; extends to ~7\\\"\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"[CO]/[H2]\",\"method\":\"adopted in LVG model (from Kemper et al. 2003)\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"we adopt an abundance f = [CO]/[H2] = 3 10-4 as used in the analysis of Kemper et al. (2003)\"}},{\"kind\":\"mass\",\"value\":\"0.15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (total molecular gas mass in envelope)\",\"method\":\"LVG envelope + bipolar outflow model\",\"evidence\":{\"page\":8,\"location\":\"Table 3\",\"quote\":\"60 0.15 M⊙\"}},{\"kind\":\"other\",\"value\":\"6.4e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"mass-loss rate M_sun/yr in inner slowly expanding envelope (~100 yr ago)\",\"method\":\"CO LVG model\",\"evidence\":{\"page\":6,\"location\":\"Sect. 5.2\",\"quote\":\"reaching ∼ 6.4 10-5 M⊙/yr in the inner part of the envelope (Rin) or about 100 years ago\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2.1\",\"quote\":\"The 12CO(2-1) emission (Fig.2) extends to ∼ 7′′ around the central star and is detected over a (LSR) velocity range -25 to 70 km s-1 .\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"mostly bipolar outflow peaks (~-5 and +50 km/s); weak emission near systemic velocity\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"60\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"LVG model fit to 13CO(2-1)\",\"evidence\":{\"page\":5,\"location\":\"Sect. 4\",\"quote\":\"we estimate the isotopic ratio 12C/13C = 60\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2.1\",\"quote\":\"The two peaks are well detected at velocities ∼ -5 and +50 km s-1 , and separated by ∼ 2′′ .\"}},{\"target\":\"VY CMa\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"65-54\"],\"region\":\"central component and bipolar outflow (same as CO)\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e16\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"optically thin, Tex = 40 K, towards center (approximate, ~)\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2.3\",\"quote\":\"we estimate a SO column density ∼ 1016 cm-2 towards the center\"}},{\"kind\":\"abundance\",\"value\":\"1e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, Tex = 40 K (approximate, ~)\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2.3\",\"quote\":\"The corresponding SO abundance relative to H2 is ∼ 10-6.\"}},{\"kind\":\"excitation_temperature\",\"value\":\"40\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted (Sahai & Wannier 1992)\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2.3\",\"quote\":\"Assuming optically thin emission and an excitation temperature of Tex = 40 K (Sahai & Wannier 1992)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2.1\",\"quote\":\"The channel maps of the SO(65-54) emission (Fig.4) also show the same features as that of the 12CO(2-1).\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Lada & Reid (1978)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"2 10^5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1999)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1999)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1.2 10^14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1999)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2 - 4 10-4\",\"unit\":\"M_sun/yr\",\"limit\":\"range\",\"numeric\":0.0003,\"origin\":\"adopted\",\"cited\":\"Bowers et al. (1983), Danchi et al. (1994), Stanek et al. (1995), Harwit et al. (2001)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"4.7 10-4\",\"unit\":\"M_sun/yr\",\"limit\":\"none\",\"numeric\":0.00047,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from 1.3 mm dust continuum over the last ~300 yr; gas-to-dust 100\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"10-3\",\"unit\":\"M_sun/yr\",\"limit\":\"none\",\"numeric\":0.001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"episode in the bipolar lobes at 6e16 cm, 350-500 yr ago (CO model)\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"15\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"slowly expanding envelope\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"45\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":45,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"maximum velocity in the bipolar outflow\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":22,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2007ApJ...656.1109M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SMA interferometric observations of CO, 13CO and SO line emission from the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The high angular resolution (< 2′′ ) allows us to derive the structure of the envelope as observed in the 1.3 mm continuum, 12CO(2-1), 13CO(2-1) and SO(65-54) lines emission."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents SMA 1.3 mm observations of VY CMa in the 12CO(2-1), 13CO(2-1) and SO(65-54) lines and in the continuum, and models the CO emission with an LVG model of an envelope plus bipolar outflow. One record was extracted for each of the three species, with the SO column density and abundance, the 12C/13C ratio, and the CO model abundance and gas mass.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SMA 1.3 mm (230 GHz) receivers",
+    "spectral_coverage": "12CO(2-1) in USB; 13CO(2-1) and SO(65-54) in LSB (2 GHz per sideband)",
+    "sensitivity": "1σ rms 140 mJy/beam (12CO, 4.2 km/s), 65 mJy/beam (13CO, 11 km/s), 110 mJy/beam (SO, 4.4 km/s)",
+    "beam": "1.94\" x 1.67\" (12CO); 2.65\" x 2.30\" (13CO); 1.99\" x 1.80\" (SO)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The heterodyne receivers were tuned to allow multiline observations including the 12CO(2-1) line in the upper side band (USB) and the 13CO(2-1) and SO(65-54) lines in the lower side band (LSB)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=6-5",
+     "J=7-6"
+    ],
+    "region": "slowly expanding envelope (N-S elongated) plus east-west bipolar outflow; extends to ~7\"",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "[CO]/[H2]",
+      "method": "adopted in LVG model (from Kemper et al. 2003)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "we adopt an abundance f = [CO]/[H2] = 3 10-4 as used in the analysis of Kemper et al. (2003)"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.15",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (total molecular gas mass in envelope)",
+      "method": "LVG envelope + bipolar outflow model",
+      "evidence": {
+       "page": 8,
+       "location": "Table 3",
+       "quote": "60 0.15 M⊙"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "6.4e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate M_sun/yr in inner slowly expanding envelope (~100 yr ago)",
+      "method": "CO LVG model",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.2",
+       "quote": "reaching ∼ 6.4 10-5 M⊙/yr in the inner part of the envelope (Rin) or about 100 years ago"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K (at 2.25e15 cm; T(r) ∝ r^-0.7)",
+      "method": "adopted temperature law in LVG envelope model",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "we assume in our calculations, for the sake of simplicity, that the kinetic temperature varies as T(r)= 500 K (2.25 1015 cm/r)0.7"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4.5e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate M_sun/yr at 1e16 cm, varying as (1e16 cm/r)^0.5 in slowly expanding envelope",
+      "method": "CO LVG model density law",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "This adopted distribution corresponds to a mass loss rate ˙M = 4.5 10-5 (1016 cm/r)0.5 M⊙/yr"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "The 12CO(2-1) emission (Fig.2) extends to ∼ 7′′ around the central star and is detected over a (LSR) velocity range -25 to 70 km s-1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.15",
+       "tokens": [
+        "0.15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6.4e-5",
+       "tokens": [
+        "6.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.5e-5",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "mostly bipolar outflow peaks (~-5 and +50 km/s); weak emission near systemic velocity",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LVG model fit to 13CO(2-1)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4",
+       "quote": "we estimate the isotopic ratio 12C/13C = 60"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K (at 2.25e15 cm; T(r) ∝ r^-0.7)",
+      "method": "adopted temperature law in LVG envelope model used to fit 13CO(2-1)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "we assume in our calculations, for the sake of simplicity, that the kinetic temperature varies as T(r)= 500 K (2.25 1015 cm/r)0.7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "The two peaks are well detected at velocities ∼ -5 and +50 km s-1 , and separated by ∼ 2′′ ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "65-54"
+    ],
+    "region": "central component and bipolar outflow (same as CO)",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "optically thin, Tex = 40 K, towards center (approximate, ~)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.3",
+       "quote": "we estimate a SO column density ∼ 1016 cm-2 towards the center"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, Tex = 40 K (approximate, ~)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.3",
+       "quote": "The corresponding SO abundance relative to H2 is ∼ 10-6."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "40",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted (Sahai & Wannier 1992)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.3",
+       "quote": "Assuming optically thin emission and an excitation temperature of Tex = 40 K (Sahai & Wannier 1992)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "The channel maps of the SO(65-54) emission (Fig.4) also show the same features as that of the 12CO(2-1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "1e16",
+       "tokens": [
+        "1016"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-6",
+       "tokens": [
+        "10-6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid (1978)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2 10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1999)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2",
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1999)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.2 10^14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1999)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.2",
+      "1014"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2 - 4 10-4",
+    "unit": "M_sun/yr",
+    "limit": "range",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Bowers et al. (1983), Danchi et al. (1994), Stanek et al. (1995), Harwit et al. (2001)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2",
+      "4",
+      "10",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "4.7 10-4",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 0.00047,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from 1.3 mm dust continuum over the last ~300 yr; gas-to-dust 100",
+    "audit": {
+     "tokens": [
+      "4.7",
+      "10",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "10-3",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 0.001,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "episode in the bipolar lobes at 6e16 cm, 350-500 yr ago (CO model)",
+    "audit": {
+     "tokens": [
+      "10-3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "15",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "slowly expanding envelope",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "45",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum velocity in the bipolar outflow",
+    "audit": {
+     "tokens": [
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 22,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total molecular gas mass in the envelope (CO model, Table 3)",
+    "audit": {
+     "tokens": [
+      "0.15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "8 1016",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "envelope outer radius in model (Table 3)",
+    "audit": {
+     "tokens": [
+      "8",
+      "1016"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "6.4 10-5",
+    "unit": "M_sun/yr",
+    "limit": "approx",
+    "numeric": 6.4e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner slowly expanding envelope, ~100 yr ago (CO model)",
+    "audit": {
+     "tokens": [
+      "6.4",
+      "10",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "age",
+    "value": "2400",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 2400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical timescale of slowly expanding envelope (~5\" at 15 km/s)",
+    "audit": {
+     "tokens": [
+      "2400"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2007,
+ "audit_summary": {
+  "exact": 3
+ }
+}

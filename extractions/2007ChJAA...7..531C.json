@@ -1,0 +1,601 @@
+{
+ "bibcode": "2007ChJAA...7..531C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "fab4b7c04bb39a973f882abee62ea03445a391e2ea2161422332e8062fcdded7",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 49549,
+    "sha256": "89cfd4c80bd2b76f92808eaf5812fce76e32b30dedd0929248b216071f8fab7a"
+   }
+  },
+  "source_sha256": "89cfd4c80bd2b76f92808eaf5812fce76e32b30dedd0929248b216071f8fab7a",
+  "started": "2026-10-13T09:07:03+00:00",
+  "finished": "2026-10-13T09:07:34+00:00",
+  "conversation_id": "04560a3f-e563-45e5-b9b0-ddbd34f8e2e7",
+  "usage": {
+   "input_tokens": 25239,
+   "output_tokens": 1725,
+   "thinking_tokens": 316,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 20450,
+   "total_tokens": 26964,
+   "cost_usd": 0.1990654
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T09:07:18+00:00",
+    "seconds": 14.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "04560a3f-e563-45e5-b9b0-ddbd34f8e2e7",
+    "usage": {
+     "input_tokens": 25239,
+     "output_tokens": 1725,
+     "thinking_tokens": 316,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 20450,
+     "total_tokens": 26964,
+     "cost_usd": 0.1990654
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "d062164bd01f67351720ebb15360a5932969e05954e03acaa3099364094589af",
+   "notes": "I found no missing molecular records; I added the stellar parameters that were missing: the intermediate statistical-parallax distances, the literature distances from Table 1, the kinematic distances, the assumed luminosity from Loup et al. (1993) and the red supergiant classification.",
+   "added": [
+    "parameter VX Sgr distance=1.48±0.14",
+    "parameter VX Sgr distance=1.65±0.16",
+    "parameter VX Sgr distance=1.57±0.19",
+    "parameter VX Sgr distance=1.7-2.0",
+    "parameter VX Sgr distance=0.8",
+    "parameter VX Sgr distance=0.238",
+    "parameter VX Sgr distance=0.41",
+    "parameter VX Sgr distance=1.7±0.3",
+    "parameter VX Sgr distance=1.8±0.5",
+    "parameter VX Sgr distance=0.3-0.5",
+    "parameter VX Sgr distance=4.5 and 15.5",
+    "parameter VX Sgr luminosity=10^5",
+    "parameter VX Sgr spectral_type=red supergiant"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T09:07:34+00:00",
+     "seconds": 16.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "4480d282-e9ea-46d4-ad23-2b6d4e3f2500",
+     "usage": {
+      "input_tokens": 41812,
+      "output_tokens": 2041,
+      "thinking_tokens": 509,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 38503,
+      "total_tokens": 43853,
+      "cost_usd": 0.34951340000000003
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2007ChJAA...7..531C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLBA observations of 43 GHz SiO v=1 J=1-0 masers in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 2,
+    "location": "Abstract",
+    "quote": "We report on 43GHz v=1, J=1-0 SiO maser proper motions in the circumstellar envelope of the M-type semi-regular variable star VX Sgr, observed by Very Long Baseline Array (VLBA) at 3 epochs during 1999 April-May."
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper uses three epochs of VLBA observations of the 43 GHz SiO v=1 J=1-0 maser toward the red supergiant VX Sgr to measure feature proper motions, and derives a statistical-parallax distance of 1.57±0.27 kpc. It has a single maser-only SiO record with no quantities; the H2O, OH and CH3OH masers it mentions are only cited from other work.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA 43 GHz",
+    "spectral_coverage": "43GHz v=1, J=1-0 SiO maser line; 8MHz band",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The 43GHz v=1, J=1-0 SiO maser emission toward VX Sgr was observed at 3 epochs (in 39 days), 1999 April 24, May 23 and May 31, using the Very Long Baseline Array (VLBA) of the NRAO 1 ."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=1-0"
+    ],
+    "region": "SiO maser shell in the inner circumstellar envelope; 105-110 maser features per epoch, 42 of them matched across all three epochs",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Abstract",
+     "quote": "We report on 43GHz v=1, J=1-0 SiO maser proper motions in the circumstellar envelope of the M-type semi-regular variable star VX Sgr"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.57±0.27",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "statistical parallax of SiO maser proper motions"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Murakawa et al. 2003",
+    "note": "generally adopted value; used for Fig. 1"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4e Ia to M9.8",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lockwood & Wing 1982",
+    "note": "variable spectral type"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "2400-3300",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 2850,
+    "origin": "adopted",
+    "cited": "Lockwood & Wing 1982",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "from OH 1612 MHz expanding-envelope model"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2007ChJAA...7..531C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLBA observations of 43 GHz SiO v=1 J=1-0 masers in the circumstellar envelope of the red supergiant VX Sgr.\",\"evidence\":{\"page\":2,\"location\":\"Abstract\",\"quote\":\"We report on 43GHz v=1, J=1-0 SiO maser proper motions in the circumstellar envelope of the M-type semi-regular variable star VX Sgr, observed by Very Long Baseline Array (VLBA) at 3 epochs during 1999 April-May.\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"The paper uses three epochs of VLBA observations of the 43 GHz SiO v=1 J=1-0 maser toward the red supergiant VX Sgr to measure feature proper motions, and derives a statistical-parallax distance of 1.57±0.27 kpc. It has a single maser-only SiO record with no quantities; the H2O, OH and CH3OH masers it mentions are only cited from other work.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"VLBA 43 GHz\",\"spectral_coverage\":\"43GHz v=1, J=1-0 SiO maser line; 8MHz band\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"The 43GHz v=1, J=1-0 SiO maser emission toward VX Sgr was observed at 3 epochs (in 39 days), 1999 April 24, May 23 and May 31, using the Very Long Baseline Array (VLBA) of the NRAO 1 .\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1, J=1-0\"],\"region\":\"SiO maser shell in the inner circumstellar envelope; 105-110 maser features per epoch, 42 of them matched across all three epochs\",\"facility\":\"VLBA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Abstract\",\"quote\":\"We report on 43GHz v=1, J=1-0 SiO maser proper motions in the circumstellar envelope of the M-type semi-regular variable star VX Sgr\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.57±0.27\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.57,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"statistical parallax of SiO maser proper motions\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Murakawa et al. 2003\",\"note\":\"generally adopted value; used for Fig. 1\"},{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4e Ia to M9.8\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Lockwood & Wing 1982\",\"note\":\"variable spectral type\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"2400-3300\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":2850,\"origin\":\"adopted\",\"cited\":\"Lockwood & Wing 1982\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen 1986\",\"note\":\"from OH 1612 MHz expanding-envelope model\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2007ChJAA...7..531C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLBA observations of 43 GHz SiO v=1 J=1-0 masers in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 2,
+    "location": "Abstract",
+    "quote": "We report on 43GHz v=1, J=1-0 SiO maser proper motions in the circumstellar envelope of the M-type semi-regular variable star VX Sgr, observed by Very Long Baseline Array (VLBA) at 3 epochs during 1999 April-May."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper uses three epochs of VLBA observations of the 43 GHz SiO v=1 J=1-0 maser toward the red supergiant VX Sgr to measure feature proper motions, and derives a statistical-parallax distance of 1.57±0.27 kpc. It has a single maser-only SiO record with no quantities; the H2O, OH and CH3OH masers it mentions are only cited from other work.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA 43 GHz",
+    "spectral_coverage": "43GHz v=1, J=1-0 SiO maser line; 8MHz band",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The 43GHz v=1, J=1-0 SiO maser emission toward VX Sgr was observed at 3 epochs (in 39 days), 1999 April 24, May 23 and May 31, using the Very Long Baseline Array (VLBA) of the NRAO 1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=1-0"
+    ],
+    "region": "SiO maser shell in the inner circumstellar envelope; 105-110 maser features per epoch, 42 of them matched across all three epochs",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Abstract",
+     "quote": "We report on 43GHz v=1, J=1-0 SiO maser proper motions in the circumstellar envelope of the M-type semi-regular variable star VX Sgr"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.57±0.27",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "statistical parallax of SiO maser proper motions",
+    "audit": {
+     "tokens": [
+      "1.57",
+      "0.27"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Murakawa et al. 2003",
+    "note": "generally adopted value; used for Fig. 1",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4e Ia to M9.8",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lockwood & Wing 1982",
+    "note": "variable spectral type",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "2400-3300",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 2850,
+    "origin": "adopted",
+    "cited": "Lockwood & Wing 1982",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2400",
+      "3300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "from OH 1612 MHz expanding-envelope model",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.48±0.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.48,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "weighted mean of R.A. and Dec. statistical-parallax distances, epoch 2-1",
+    "audit": {
+     "tokens": [
+      "1.48",
+      "0.14"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.65±0.16",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.65,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "weighted mean of R.A. and Dec. statistical-parallax distances, epoch 3-1",
+    "audit": {
+     "tokens": [
+      "1.65",
+      "0.16"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.57±0.19",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "final value with statistical error only, before systematic errors",
+    "audit": {
+     "tokens": [
+      "1.57",
+      "0.19"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7-2.0",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 1.85,
+    "origin": "adopted",
+    "cited": "Morgan, Whitford & Code (1953); Alter, Balázs & Ruprecht (1970); Humphreys, Strecker & Ney (1972)",
+    "note": "Sgr OB1 association membership (Table 1)",
+    "audit": {
+     "tokens": [
+      "1.7",
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "0.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 0.8,
+    "origin": "adopted",
+    "cited": "Humphreys (1974)",
+    "note": "photometry (Table 1)",
+    "audit": {
+     "tokens": [
+      "0.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "0.238",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 0.238,
+    "origin": "adopted",
+    "cited": "Celis (1975)",
+    "note": "photometry (Table 1)",
+    "audit": {
+     "tokens": [
+      "0.238"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "0.41",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 0.41,
+    "origin": "adopted",
+    "cited": "Loup et al. (1993)",
+    "note": "assuming Lbol=1e5 L_sun for an M supergiant (Table 1)",
+    "audit": {
+     "tokens": [
+      "0.41"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7±0.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Marvel, Diamond & Kemball (1998)",
+    "note": "H2O maser proper motions, VLBA (Table 1)",
+    "audit": {
+     "tokens": [
+      "1.7",
+      "0.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.8±0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "Murakawa et al. (2003)",
+    "note": "H2O maser proper motions, MERLIN (Table 1)",
+    "audit": {
+     "tokens": [
+      "1.8",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "0.3-0.5",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 0.4,
+    "origin": "adopted",
+    "cited": "Pourbaix et al. (2003)",
+    "note": "Hipparcos trigonometric parallax, HIP 88838 (Table 1)",
+    "audit": {
+     "tokens": [
+      "0.3",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "4.5 and 15.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys 1974",
+    "note": "ambiguous kinematic distance",
+    "audit": {
+     "tokens": [
+      "4.5",
+      "15.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Loup et al. (1993)",
+    "note": "assumed Lbol for an M supergiant to derive 0.41 kpc distance",
+    "audit": {
+     "tokens": [
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classification confirmed at the derived distance of 1.57 kpc",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2007,
+ "audit_summary": {
+  "exact": 1
+ }
+}
