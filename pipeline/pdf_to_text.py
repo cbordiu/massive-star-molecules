@@ -7,6 +7,7 @@ Two renderings are produced per paper, because neither is good at everything:
 Page numbers are PDF page indices (1-based) of the downloaded file, which for
 arXiv preprints differ from the journal pagination. The atlas links evidence to
 `<pdf>#page=N`, so these are the numbers that matter for auditing.
+Each paper's text source (typeset or scanned) is recorded by text_source.py.
 """
 
 import json
@@ -14,6 +15,7 @@ import subprocess
 from pathlib import Path
 
 import fetch_corpus
+import text_source
 from progress import log
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -46,7 +48,9 @@ def main() -> None:
                 f"\n=== PAGE {i} ===\n{text}" for i, text in enumerate(pages, start=1)
             )
             (TEXT_DIR / f"{p['bibcode']}{suffix}").write_text(body)
-        log("pdf2txt", f"{p['bibcode']}: {len(pages)} pages")
+        src = text_source.record(p["bibcode"], pdf)["source"]
+        log("pdf2txt", f"{p['bibcode']}: {len(pages)} pages"
+            + ("" if src == "text_layer" else f", {text_source.SOURCE_LABEL[src]}"))
 
 
 if __name__ == "__main__":

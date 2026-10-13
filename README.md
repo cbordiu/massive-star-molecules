@@ -126,6 +126,7 @@ ADS query ─► corpus/bibcodes.txt ─► fetch_corpus.py ─► corpus/pdf/*.
                                                           │
                                            pdf_to_text.py ▼
                      corpus/text/<bib>.txt (reading order) + .layout.txt (tables)
+                     corpus/text_sources.json  (typeset or scanned: text_source.py)
                                                           │
         extract.py  (claude -p, no tools, JSON schema, empty workspace per paper: pipeline/llm.py)
                                                           ▼

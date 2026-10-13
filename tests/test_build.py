@@ -11,6 +11,7 @@ import fixtures as F
 
 import build_site
 import promote
+import text_source
 import verify
 
 
@@ -80,11 +81,16 @@ class Build(unittest.TestCase):
                  "stars": ["star-a", "star-b"], "target_ids": {"Star A": "star-a", "Star B": "star-b"}}
         (root / "corpus" / "papers.json").write_text(json.dumps([paper]))
         stars = [{"id": s, "name": s, "type": "Red supergiant", "status": "queued"} for s in ("star-a", "star-b")]
+        sources = root / "corpus" / "text_sources.json"
+        sources.write_text(json.dumps({F.BIB: {"source": "scan_ocr", "pages": 2, "scanned_pages": 2, "scanned_without_text": 0}}))
         out = root / "site" / "data" / "atlas.js"
         for name, value in (("ROOT", root), ("EXTRACTIONS", root / "extractions"), ("OUT", out), ("STARS", stars)):
             patcher = mock.patch.object(build_site, name, value)
             patcher.start()
             self.addCleanup(patcher.stop)
+        patcher = mock.patch.object(text_source, "SOURCES", sources)
+        patcher.start()
+        self.addCleanup(patcher.stop)
         with contextlib.redirect_stdout(io.StringIO()):
             build_site.main()
         s = out.read_text()
@@ -123,6 +129,9 @@ class Build(unittest.TestCase):
         self.assertEqual([(p["param"], p["cited"], p["audit"]["in_paper"]) for p in params["star-a"]],
                          [("distance", "Zhang et al. 2012", True)])
         self.assertFalse(params["star-b"][0]["audit"]["in_paper"])
+
+    def test_scanned_paper_flagged(self):
+        self.assertEqual(self.atlas["papers"][0]["text_source"], "scan_ocr")
 
     def test_star_with_records_is_curated(self):
         self.assertEqual({s["id"]: s["status"] for s in self.atlas["stars"]}, {"star-a": "curated", "star-b": "curated"})

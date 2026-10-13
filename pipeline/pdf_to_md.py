@@ -13,6 +13,8 @@ lines of the PDF text layer that the Markdown lacks are appended under a
 The plain-text renderings from pdf_to_text.py are kept: verify.py searches all
 renderings, so a quote is found even where the converter dropped something.
 Runs on CPU; expect a minute or more per paper. Existing files are kept.
+OCR is off: a scan with an OCR text layer is converted from that layer (and
+flagged by text_source.py); a scan without one is skipped.
 
 Usage:
     python pipeline/pdf_to_md.py [BIBCODE ...]     # no bibcodes: every corpus paper with a PDF
@@ -25,6 +27,7 @@ import sys
 import time
 from pathlib import Path
 
+import text_source
 from progress import log
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -108,6 +111,9 @@ def main() -> None:
         out = TEXT_DIR / f"{bib}.md"
         if out.exists():
             log("pdf2md", f"{bib}: exists, skipped")
+            continue
+        if text_source.source_of(bib) == "scan_no_text":  # OCR is off: the Markdown would be empty
+            log("pdf2md", f"{bib}: scan without a text layer, skipped")
             continue
         conv = conv or converter()
         log("pdf2md", f"{bib}: converting (Docling)")

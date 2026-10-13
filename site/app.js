@@ -19,6 +19,15 @@
   const STATUS_SHORT = { detected: "Detected", tentative: "Tentative", not_detected: "Not detected" };
   const RANK = { detected: 0, tentative: 1, not_detected: 2 };
   // records made before protocol v5 carry no `emission`: masers were out of scope, so their lines are thermal
+  // a scanned paper's text layer is OCR, so its audit matched quotes against OCR text, not the print
+  const SCAN = {
+    scan_ocr: { label: "Scan · OCR text", tip: "A scanned paper: its text layer was made by OCR. Quotes were matched against that text, not against the printed page; check them on the page." },
+    scan_no_text: { label: "Scan · no text", tip: "A scanned paper without a text layer: nothing could be read for extraction." },
+  };
+  const verified = (p) => p?.text_source === "scan_ocr"
+    ? `<span class="badge ok" title="${esc(SCAN.scan_ocr.tip)}">${ICON.ok}Verified in OCR text</span>`
+    : `<span class="badge ok">${ICON.ok}Verified</span>`;
+  const scanTag = (p) => SCAN[p?.text_source] ? `<span class="badge neutral" title="${esc(SCAN[p.text_source].tip)}">${SCAN[p.text_source].label}</span>` : "";
   const EMISSION = { thermal: "Thermal lines", maser: "Maser lines only", thermal_and_maser: "Thermal and maser lines" };
   const emissionOf = (r) => r.emission || "thermal";
   const maserTag = (r) => emissionOf(r) === "thermal" ? "" : ` <span class="pill pill-sm" title="${EMISSION[emissionOf(r)]}">${emissionOf(r) === "maser" ? "maser" : "+ maser"}</span>`;
@@ -66,15 +75,15 @@
     if (a.verdict === "fuzzy") return `<span class="badge warn">${icon.warn}Near-verbatim ${pct(a.similarity)}</span>`;
     const bad = vals.filter((v) => !valueOk(v)).length;
     if (bad) return `<span class="badge warn">${icon.warn}${bad} value${bad > 1 ? "s" : ""} to check</span>`;
-    return `<span class="badge ok">${icon.ok}Verified</span>`;
+    return verified(paperOf[rec.bibcode]);
   }
-  function valueBadge(v) {
+  function valueBadge(v, p) {
     if (!v) return "";
     const q = worstQuote(v);
     if (q && q.verdict === "not_found") return `<span class="badge bad">${ICON.bad}Quote not found</span>`;
     if (q && q.verdict === "fuzzy") return `<span class="badge warn">${ICON.warn}Near-verbatim ${pct(q.similarity)}</span>`;
     if (!v.in_quote) return `<span class="badge warn">${ICON.warn}Number not in quote</span>`;
-    return `<span class="badge ok">${ICON.ok}Verified</span>`;
+    return verified(p);
   }
   const auditLevel = (rec) => {
     const a = rec.audit?.quote;
@@ -947,6 +956,7 @@
             <div>
               <div class="eyebrow" style="margin:8px 0 6px">Evidence · ${esc(r.evidence.location || "")}, page ${esc(page)}</div>
               <blockquote class="quote">${esc(r.evidence.quote)}</blockquote>
+              ${p.text_source === "scan_ocr" ? `<div class="small amend">${esc(SCAN.scan_ocr.tip)}</div>` : ""}
               ${r.evidence.amended ? `<div class="small amend">Quote amended during integration: ${esc(r.evidence.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(r.evidence.original_quote)}”</span></div>` : ""}
               <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:13px">
                 ${pdf ? `<a href="${esc(pdf)}" target="_blank" rel="noopener">Open page ${esc(page)} in the arXiv PDF ↗</a>` : ""}
@@ -960,7 +970,7 @@
                   const ev = x.evidence || r.evidence;
                   const vp = v?.quote?.page ?? ev.page;
                   return `<div class="value-item">
-                    <div class="value-head">${qtyHTML(x)}${valueBadge(v)}</div>
+                    <div class="value-head">${qtyHTML(x)}${valueBadge(v, p)}</div>
                     ${x.method ? `<div class="small muted">${esc(x.method)}</div>` : ""}
                     ${x.components ? `<div class="small muted">Across ${esc(x.components)}</div>` : ""}
                     <blockquote class="quote small-quote">${esc(ev.quote)}</blockquote>
@@ -1375,7 +1385,7 @@
       <tbody>${rows.sort((a, b) => a.p.year - b.p.year).map(({ o, p }) => `<tr>
         <td style="white-space:nowrap">${esc(p.label)}</td><td>${esc(o.facility) || "—"}</td>
         <td>${esc(o.spectral_coverage) || "—"}</td><td>${esc(o.sensitivity) || "—"}</td><td>${esc(o.beam) || "—"}</td>
-        <td title="${esc(`${o.evidence?.location || ""}, p. ${o.evidence?.page}: “${o.evidence?.quote || ""}”`)}">${o.audit ? (quoteOk(o.audit) ? `<span class="badge ok">${ICON.ok}Verified</span>` : `<span class="badge warn">${ICON.warn}Check quote</span>`) : `<span class="badge neutral">Not audited</span>`}</td></tr>`).join("")}</tbody></table></div></div>${note}`;
+        <td title="${esc(`${o.evidence?.location || ""}, p. ${o.evidence?.page}: “${o.evidence?.quote || ""}”`)}">${o.audit ? (quoteOk(o.audit) ? verified(p) : `<span class="badge warn">${ICON.warn}Check quote</span>`) : `<span class="badge neutral">Not audited</span>`}</td></tr>`).join("")}</tbody></table></div></div>${note}`;
   }
 
   function ratiosHTML(recs) {
@@ -1974,7 +1984,7 @@
       const starPill = (sid) => byId[sid]?.status === "curated" ? `<a class="pill" href="#/star/${sid}">${esc(starName(sid))}</a>` : `<span class="pill">${esc(starName(sid))}</span>`;
       const stars = p.stars || [];
       return `<tr class="paper" tabindex="0" aria-expanded="false">
-        <td style="white-space:nowrap"><b>${esc(p.label)}</b>${p.control ? ` <span class="pill pill-sm">control</span>` : ""}<div class="small muted journal">${esc(p.journal || "")} ${esc(p.volume || "")}${p.page ? `, ${esc(p.page)}` : ""}</div></td>
+        <td style="white-space:nowrap"><b>${esc(p.label)}</b>${p.control ? ` <span class="pill pill-sm">control</span>` : ""}${scanTag(p) ? ` ${scanTag(p)}` : ""}<div class="small muted journal">${esc(p.journal || "")} ${esc(p.volume || "")}${p.page ? `, ${esc(p.page)}` : ""}</div></td>
         <td class="paper-title"><div class="t">${esc(p.title)}</div><div class="when-open">${notes}
           <div class="small" style="margin-top:4px;display:flex;gap:12px;flex-wrap:wrap">
             ${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ↗</a>` : ""}
@@ -2027,7 +2037,7 @@
       ${stage(1, "Identification", "NASA ADS class query Q1, one publication year at a time", src("corpus/years", "corpus/years/<Y>/ads_results.json"))}
       ${stage(2, "Screening ×2", `Title and abstract, two independent models: A ${esc(scr.A?.model || "")}, B ${esc(scr.B?.model || "")}`, src("corpus/years", "screening.jsonl"))}
       ${stage(3, "Human check (gate)", "Every paper either screener passed, and a random sample of joint exclusions. Nothing is read in full before it passes.", src("corpus/years", "human_check.md"), true)}
-      ${stage(4, "Full text", "PDF (arXiv, else publisher) converted to Markdown with page markers and figure text", "corpus/text/ (local only)")}
+      ${stage(4, "Full text", "PDF (arXiv, else publisher) converted to Markdown with page markers and figure text. Scans are flagged: their text is the OCR layer, and a scan without one is not read", "corpus/text/ (local only)")}
       ${stage(5, "Extraction", `One read per paper by ${esc(ex.model || "")}: eligibility, targets, records, searches, stellar parameters; then a completeness pass`, src("extractions", "extractions/<bibcode>.json"))}
       ${stage(6, "Audit", "Deterministic string matching, no model: every quote on its page, every number in its quote", src("pipeline/verify.py"))}
       ${stage(7, "Stars", "Targets resolved in SIMBAD; class from the papers", src("pipeline/classify.py", "promote.py · classify.py"))}

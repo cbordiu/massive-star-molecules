@@ -11,6 +11,7 @@ import re
 from pathlib import Path
 
 import classify
+import text_source
 from progress import log
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -406,10 +407,13 @@ def main() -> None:
     species: dict[str, dict] = {}
     records = []
     stellar_params: dict[str, list] = {}  # star id -> cited parameters from the per-paper extractions
+    sources = text_source.load()
     for p in papers:
         p["label"] = author_label(p)
         p["pdf_url"] = f"https://arxiv.org/pdf/{p['arxiv']}" if p["arxiv"] else None
         p["fulltext"] = (ROOT / "corpus" / "text" / f"{p['bibcode']}.txt").exists()
+        # a scan's text layer is OCR: its quotes are checked against that, not against the print
+        p["text_source"] = (sources.get(p["bibcode"]) or {}).get("source")
         p.setdefault("stars", [])
         p["by_star"] = {}
         # protocol v3: one extraction per paper, records tagged with their target name

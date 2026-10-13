@@ -37,6 +37,7 @@ import jsonschema
 
 import llm
 import progress
+import text_source
 
 ROOT = Path(__file__).resolve().parent.parent
 TEXT_DIR = ROOT / "corpus" / "text"
@@ -330,6 +331,12 @@ def main() -> None:
                     {"bibcode": bibcode, "year": args.year, "ok": False, "outcome": "no_fulltext", "checked": now(),
                      "note": "no PDF from arXiv or the publisher; add it to corpus/pdf/ by hand and re-run"}, indent=1))
                 progress.log("fetch", f"{bibcode}: NO PDF (add it to corpus/pdf/ by hand)")
+                return
+            if text_source.record(bibcode, ROOT / "corpus" / "pdf" / f"{bibcode}.pdf")["source"] == "scan_no_text":
+                (FAILED_DIR / f"{bibcode}.json").write_text(json.dumps(
+                    {"bibcode": bibcode, "year": args.year, "ok": False, "outcome": "no_text_layer", "checked": now(),
+                     "note": "scanned PDF without a text layer; OCR is not part of the pipeline (text_source.py)"}, indent=1))
+                progress.log("extract", f"{bibcode}: SKIPPED, scan without a text layer")
                 return
             res = extract(bibcode, args.model, validator, args.effort)
             res["year"] = args.year

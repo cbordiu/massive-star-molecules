@@ -230,6 +230,37 @@ comes from and SIMBAD's type when it differs. Result: no generic stars left
 (RSGC1 F01–F14 RSG and F15 post-RSG from 2024A&A...681A..17D; four YHGs from
 2023Galax..11...76K; V460 Car RSG; V838 Mon a luminous red nova remnant).
 
+## Tenth decision: scanned papers are detected and flagged (2026-10-13)
+
+Going back in time, more papers exist only as scans. A scan's text layer, when
+it has one, was made by OCR (by ADS or the publisher), so `verify.py` then
+matches quotes against OCR text, not against what the paper printed: an OCR
+misreading can be copied by the extraction and pass, and a correct quote can
+fail. The audit means less for these papers, and the site should say so. OCR
+in our own pipeline (Docling with RapidOCR) is not adopted: it would change the
+text the audit checks, and its quality on molecular notation and tables is
+untested.
+
+- **Detection.** `pipeline/text_source.py` (deterministic, poppler): a page is
+  scanned when its images cover at least 60% of it, a paper is a scan when
+  most of its pages are. Sources: `text_layer` (typeset), `scan_ocr` (scanned,
+  with an OCR text layer), `scan_no_text` (scanned, a majority of the scanned
+  pages with under 50 letters or digits). Recorded per paper in
+  `corpus/text_sources.json` by `pdf_to_text.py` and by `extract.py`. All 182
+  corpus PDFs (2005–2026) are `text_layer`. Typeset papers with full-page
+  figures have some pages counted as scanned (at most 17 of 47, in
+  2022MNRAS.510..383A), but none comes near the majority. An ADS scan,
+  1985ApJ...292..640K, is `scan_ocr` (30 of 30 pages); its OCR layer prints
+  the bibcode as "1985ApJ. . .292 . .640K".
+- **Pipeline.** A `scan_ocr` paper is converted and extracted as usual, from
+  its OCR layer. A `scan_no_text` paper is not converted by `pdf_to_md.py` and
+  not sent to the model: `extract.py` writes it to `extractions/failed/` with
+  outcome `no_text_layer`.
+- **Site.** A scanned paper carries a "Scan · OCR text" tag in the Papers
+  view; its passed audits read "Verified in OCR text", and its records' evidence
+  says the quote was matched against OCR text and should be checked on the
+  page. Typeset papers are unchanged. The extraction contract is unchanged.
+
 ## 1. Coverage: "curated" overstates what is there
 
 | Star | Papers screened | Extracted | Pending | No full text |
