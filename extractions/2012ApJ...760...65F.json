@@ -1,0 +1,1510 @@
+{
+ "bibcode": "2012ApJ...760...65F",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5c692bcfb1d055d15ff4c264785f405960961ef595ea1864f0543fa1cb64d664",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 137082,
+    "sha256": "56728f651478ceaddafec591a95c873abae8d973505f8a11b72b2deffb83f83a"
+   }
+  },
+  "source_sha256": "56728f651478ceaddafec591a95c873abae8d973505f8a11b72b2deffb83f83a",
+  "started": "2026-10-06T18:42:14+00:00",
+  "finished": "2026-10-06T18:43:19+00:00",
+  "conversation_id": "9fb01152-d263-4465-af9c-3ea9dee4790a",
+  "usage": {
+   "input_tokens": 59284,
+   "output_tokens": 5890,
+   "thinking_tokens": 1311,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 54495,
+   "total_tokens": 65174,
+   "cost_usd": 0.5547254
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T18:43:02+00:00",
+    "seconds": 47.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "9fb01152-d263-4465-af9c-3ea9dee4790a",
+    "usage": {
+     "input_tokens": 59284,
+     "output_tokens": 5890,
+     "thinking_tokens": 1311,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 54495,
+     "total_tokens": 65174,
+     "cost_usd": 0.5547254
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "e11a0429b9036c9261a5a6b8dbf26fec16428753ed54937185861b3b2c41b090",
+   "notes": "Added stellar parameters: H2O-maser systemic velocities, linear luminosities for W 26 and W 237, the 3.0 kpc kinematic distance for all four stars, and RSG classification; no molecular records were missing.",
+   "added": [
+    "parameter W 26 systemic_velocity=-39.3",
+    "parameter W 237 systemic_velocity=-48.5",
+    "parameter W 26 luminosity=1.1e6",
+    "parameter W 237 luminosity=2.3e5",
+    "parameter W 26 distance=3.0",
+    "parameter W 237 distance=3.0",
+    "parameter W 20 distance=3.0",
+    "parameter W 75 distance=3.0",
+    "parameter W 26 spectral_type=RSG",
+    "parameter W 237 spectral_type=RSG"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T18:43:19+00:00",
+     "seconds": 16.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "a8a3b426-2dde-435d-8ac5-61b74342f6ef",
+     "usage": {
+      "input_tokens": 113672,
+      "output_tokens": 1950,
+      "thinking_tokens": 417,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 110363,
+      "total_tokens": 115622,
+      "cost_usd": 0.9225734
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2012ApJ...760...65F",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ATCA SiO and reanalysed archival ATCA H2O maser observations of red supergiants in Westerlund 1, with detections and non-detections.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.2",
+    "quote": "we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1, and also detected the H2O 616-523 line toward the same two RSGs."
+   }
+  },
+  "targets": [
+   "W 26",
+   "W 237",
+   "W 20",
+   "W 75"
+  ],
+  "paper_notes": "ATCA observations of the SiO v=1 J=1-0 (new) and H2O 22 GHz (archival) maser lines toward the Westerlund 1 RSGs: both masers are detected toward W 26 and W 237, and neither toward W 20 or W 75 (rms limits in Table 4). Maser results for RSGs in other clusters are only cited from earlier work and were not extracted; IRAS 16105-4205 is a check source, not an evolved massive star.",
+  "observations": [
+   {
+    "targets": [
+     "W 26",
+     "W 237",
+     "W 20",
+     "W 75"
+    ],
+    "facility": "ATCA 43 GHz (SiO v=1 J=1-0)",
+    "spectral_coverage": "43.148 to 43.116 GHz",
+    "sensitivity": "",
+    "beam": "6.5′′ ×2.4′′ (averaged synthesized beam)",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The frequency coverage was ranged from 43.148 to 43.116 GHz."
+    }
+   },
+   {
+    "targets": [
+     "W 26",
+     "W 237",
+     "W 20",
+     "W 75"
+    ],
+    "facility": "ATCA 22 GHz (H2O 6(16)-5(23), archival)",
+    "spectral_coverage": "22.243 GHz to 22.227 GHz",
+    "sensitivity": "",
+    "beam": "1.3′′ ×0.4′′ (averaged synthesized beam)",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "The frequency coverage is ranged from 22.243 GHz to 22.227 GHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "W 26",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1-0"
+    ],
+    "region": "inner envelope (maser region)",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1"
+    }
+   },
+   {
+    "target": "W 237",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1-0"
+    ],
+    "region": "inner envelope (maser region)",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1"
+    }
+   },
+   {
+    "target": "W 26",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "circumstellar envelope (maser region)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "and also detected the H2O 616-523 line toward the same two RSGs."
+    }
+   },
+   {
+    "target": "W 237",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "circumstellar envelope (maser region)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "and also detected the H2O 616-523 line toward the same two RSGs."
+    }
+   },
+   {
+    "target": "W 20",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1-0"
+    ],
+    "region": "",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.005",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (rms noise of flux density)",
+      "method": "1σ rms noise level; detection threshold 3σ",
+      "evidence": {
+       "page": 35,
+       "location": "Table 4",
+       "quote": "| W 20     |            0.005 |            0.028 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
+    }
+   },
+   {
+    "target": "W 20",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.028",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (rms noise of flux density)",
+      "method": "1σ rms noise level; detection threshold 3σ",
+      "evidence": {
+       "page": 35,
+       "location": "Table 4",
+       "quote": "| W 20     |            0.005 |            0.028 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
+    }
+   },
+   {
+    "target": "W 75",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1-0"
+    ],
+    "region": "",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.009",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (rms noise of flux density)",
+      "method": "1σ rms noise level; detection threshold 3σ",
+      "evidence": {
+       "page": 35,
+       "location": "Table 4",
+       "quote": "| W 75     |            0.009 |            0.094 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
+    }
+   },
+   {
+    "target": "W 75",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.094",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (rms noise of flux density)",
+      "method": "1σ rms noise level; detection threshold 3σ",
+      "evidence": {
+       "page": 35,
+       "location": "Table 4",
+       "quote": "| W 75     |            0.009 |            0.094 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "W 237",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY best-fit"
+   },
+   {
+    "target": "W 237",
+    "param": "luminosity",
+    "value": "5.37",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.37,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc"
+   },
+   {
+    "target": "W 237",
+    "param": "mass_loss_rate",
+    "value": "-5.00",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY, rgd=200"
+   },
+   {
+    "target": "W 237",
+    "param": "systemic_velocity",
+    "value": "-41.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -41.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "median velocity of SiO maser profile"
+   },
+   {
+    "target": "W 237",
+    "param": "systemic_velocity",
+    "value": "-57.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -57.5,
+    "origin": "adopted",
+    "cited": "Mengel & Tacconi-Garman 2009",
+    "note": "CO band-head"
+   },
+   {
+    "target": "W 237",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "representative distance to Wd1"
+   },
+   {
+    "target": "W 26",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY best-fit"
+   },
+   {
+    "target": "W 26",
+    "param": "luminosity",
+    "value": "6.03",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.03,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc"
+   },
+   {
+    "target": "W 26",
+    "param": "mass_loss_rate",
+    "value": "-4.65",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.24e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY, rgd=200"
+   },
+   {
+    "target": "W 26",
+    "param": "systemic_velocity",
+    "value": "-38.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "median velocity of SiO maser profile"
+   },
+   {
+    "target": "W 26",
+    "param": "systemic_velocity",
+    "value": "-44.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -44.5,
+    "origin": "adopted",
+    "cited": "Mengel & Tacconi-Garman 2009",
+    "note": "CO band-head"
+   },
+   {
+    "target": "W 26",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "representative distance to Wd1"
+   },
+   {
+    "target": "W 20",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY best-fit"
+   },
+   {
+    "target": "W 20",
+    "param": "luminosity",
+    "value": "5.10",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc"
+   },
+   {
+    "target": "W 20",
+    "param": "mass_loss_rate",
+    "value": "-5.07",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 8.51e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY, rgd=200"
+   },
+   {
+    "target": "W 20",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "representative distance to Wd1"
+   },
+   {
+    "target": "W 75",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY best-fit"
+   },
+   {
+    "target": "W 75",
+    "param": "luminosity",
+    "value": "4.83",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.83,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc"
+   },
+   {
+    "target": "W 75",
+    "param": "mass_loss_rate",
+    "value": "-5.69",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.04e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY, rgd=200"
+   },
+   {
+    "target": "W 75",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "representative distance to Wd1"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012ApJ...760...65F\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new ATCA SiO and reanalysed archival ATCA H2O maser observations of red supergiants in Westerlund 1, with detections and non-detections.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1, and also detected the H2O 616-523 line toward the same two RSGs.\"}},\"targets\":[\"W 26\",\"W 237\",\"W 20\",\"W 75\"],\"paper_notes\":\"ATCA observations of the SiO v=1 J=1-0 (new) and H2O 22 GHz (archival) maser lines toward the Westerlund 1 RSGs: both masers are detected toward W 26 and W 237, and neither toward W 20 or W 75 (rms limits in Table 4). Maser results for RSGs in other clusters are only cited from earlier work and were not extracted; IRAS 16105-4205 is a check source, not an evolved massive star.\",\"observations\":[{\"targets\":[\"W 26\",\"W 237\",\"W 20\",\"W 75\"],\"facility\":\"ATCA 43 GHz (SiO v=1 J=1-0)\",\"spectral_coverage\":\"43.148 to 43.116 GHz\",\"sensitivity\":\"\",\"beam\":\"6.5′′ ×2.4′′ (averaged synthesized beam)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"The frequency coverage was ranged from 43.148 to 43.116 GHz.\"}},{\"targets\":[\"W 26\",\"W 237\",\"W 20\",\"W 75\"],\"facility\":\"ATCA 22 GHz (H2O 6(16)-5(23), archival)\",\"spectral_coverage\":\"22.243 GHz to 22.227 GHz\",\"sensitivity\":\"\",\"beam\":\"1.3′′ ×0.4′′ (averaged synthesized beam)\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"The frequency coverage is ranged from 22.243 GHz to 22.227 GHz.\"}}],\"records\":[{\"target\":\"W 26\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v = 1, J = 1-0\"],\"region\":\"inner envelope (maser region)\",\"facility\":\"ATCA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1\"}},{\"target\":\"W 237\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v = 1, J = 1-0\"],\"region\":\"inner envelope (maser region)\",\"facility\":\"ATCA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1\"}},{\"target\":\"W 26\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"616-523\"],\"region\":\"circumstellar envelope (maser region)\",\"facility\":\"ATCA\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"and also detected the H2O 616-523 line toward the same two RSGs.\"}},{\"target\":\"W 237\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"616-523\"],\"region\":\"circumstellar envelope (maser region)\",\"facility\":\"ATCA\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"and also detected the H2O 616-523 line toward the same two RSGs.\"}},{\"target\":\"W 20\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"v = 1, J = 1-0\"],\"region\":\"\",\"facility\":\"ATCA\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.005\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy (rms noise of flux density)\",\"method\":\"1σ rms noise level; detection threshold 3σ\",\"evidence\":{\"page\":35,\"location\":\"Table 4\",\"quote\":\"| W 20     |            0.005 |            0.028 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"In Table 4 we present rms noise levels toward two known RSGs with no maser emission.\"}},{\"target\":\"W 20\",\"species\":\"H2O\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"616-523\"],\"region\":\"\",\"facility\":\"ATCA\",\"observations\":[1],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.028\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy (rms noise of flux density)\",\"method\":\"1σ rms noise level; detection threshold 3σ\",\"evidence\":{\"page\":35,\"location\":\"Table 4\",\"quote\":\"| W 20     |            0.005 |            0.028 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"In Table 4 we present rms noise levels toward two known RSGs with no maser emission.\"}},{\"target\":\"W 75\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"v = 1, J = 1-0\"],\"region\":\"\",\"facility\":\"ATCA\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.009\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy (rms noise of flux density)\",\"method\":\"1σ rms noise level; detection threshold 3σ\",\"evidence\":{\"page\":35,\"location\":\"Table 4\",\"quote\":\"| W 75     |            0.009 |            0.094 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"In Table 4 we present rms noise levels toward two known RSGs with no maser emission.\"}},{\"target\":\"W 75\",\"species\":\"H2O\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"616-523\"],\"region\":\"\",\"facility\":\"ATCA\",\"observations\":[1],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.094\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy (rms noise of flux density)\",\"method\":\"1σ rms noise level; detection threshold 3σ\",\"evidence\":{\"page\":35,\"location\":\"Table 4\",\"quote\":\"| W 75     |            0.009 |            0.094 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"In Table 4 we present rms noise levels toward two known RSGs with no maser emission.\"}}],\"stellar_parameters\":[{\"target\":\"W 237\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY best-fit\"},{\"target\":\"W 237\",\"param\":\"luminosity\",\"value\":\"5.37\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.37,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"at 3.5 kpc\"},{\"target\":\"W 237\",\"param\":\"mass_loss_rate\",\"value\":\"-5.00\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY, rgd=200\"},{\"target\":\"W 237\",\"param\":\"systemic_velocity\",\"value\":\"-41.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-41.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"median velocity of SiO maser profile\"},{\"target\":\"W 237\",\"param\":\"systemic_velocity\",\"value\":\"-57.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-57.5,\"origin\":\"adopted\",\"cited\":\"Mengel & Tacconi-Garman 2009\",\"note\":\"CO band-head\"},{\"target\":\"W 237\",\"param\":\"distance\",\"value\":\"3.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"representative distance to Wd1\"},{\"target\":\"W 26\",\"param\":\"teff\",\"value\":\"3700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3700,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY best-fit\"},{\"target\":\"W 26\",\"param\":\"luminosity\",\"value\":\"6.03\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":6.03,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"at 3.5 kpc\"},{\"target\":\"W 26\",\"param\":\"mass_loss_rate\",\"value\":\"-4.65\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000224,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY, rgd=200\"},{\"target\":\"W 26\",\"param\":\"systemic_velocity\",\"value\":\"-38.1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-38.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"median velocity of SiO maser profile\"},{\"target\":\"W 26\",\"param\":\"systemic_velocity\",\"value\":\"-44.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-44.5,\"origin\":\"adopted\",\"cited\":\"Mengel & Tacconi-Garman 2009\",\"note\":\"CO band-head\"},{\"target\":\"W 26\",\"param\":\"distance\",\"value\":\"3.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"representative distance to Wd1\"},{\"target\":\"W 20\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY best-fit\"},{\"target\":\"W 20\",\"param\":\"luminosity\",\"value\":\"5.10\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"at 3.5 kpc\"},{\"target\":\"W 20\",\"param\":\"mass_loss_rate\",\"value\":\"-5.07\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00000851,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY, rgd=200\"},{\"target\":\"W 20\",\"param\":\"distance\",\"value\":\"3.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"representative distance to Wd1\"},{\"target\":\"W 75\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY best-fit\"},{\"target\":\"W 75\",\"param\":\"luminosity\",\"value\":\"4.83\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.83,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"at 3.5 kpc\"},{\"target\":\"W 75\",\"param\":\"mass_loss_rate\",\"value\":\"-5.69\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00000204,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY, rgd=200\"},{\"target\":\"W 75\",\"param\":\"distance\",\"value\":\"3.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"representative distance to Wd1\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012ApJ...760...65F",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ATCA SiO and reanalysed archival ATCA H2O maser observations of red supergiants in Westerlund 1, with detections and non-detections.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3.2",
+    "quote": "we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1, and also detected the H2O 616-523 line toward the same two RSGs."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [
+   "W 26",
+   "W 237",
+   "W 20",
+   "W 75"
+  ],
+  "paper_notes": "ATCA observations of the SiO v=1 J=1-0 (new) and H2O 22 GHz (archival) maser lines toward the Westerlund 1 RSGs: both masers are detected toward W 26 and W 237, and neither toward W 20 or W 75 (rms limits in Table 4). Maser results for RSGs in other clusters are only cited from earlier work and were not extracted; IRAS 16105-4205 is a check source, not an evolved massive star.",
+  "observations": [
+   {
+    "targets": [
+     "W 26",
+     "W 237",
+     "W 20",
+     "W 75"
+    ],
+    "facility": "ATCA 43 GHz (SiO v=1 J=1-0)",
+    "spectral_coverage": "43.148 to 43.116 GHz",
+    "sensitivity": "",
+    "beam": "6.5′′ ×2.4′′ (averaged synthesized beam)",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The frequency coverage was ranged from 43.148 to 43.116 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "W 26",
+     "W 237",
+     "W 20",
+     "W 75"
+    ],
+    "facility": "ATCA 22 GHz (H2O 6(16)-5(23), archival)",
+    "spectral_coverage": "22.243 GHz to 22.227 GHz",
+    "sensitivity": "",
+    "beam": "1.3′′ ×0.4′′ (averaged synthesized beam)",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "The frequency coverage is ranged from 22.243 GHz to 22.227 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "W 26",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1-0"
+    ],
+    "region": "inner envelope (maser region)",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "W 237",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1-0"
+    ],
+    "region": "inner envelope (maser region)",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "W 26",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "circumstellar envelope (maser region)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "and also detected the H2O 616-523 line toward the same two RSGs."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "W 237",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "circumstellar envelope (maser region)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "and also detected the H2O 616-523 line toward the same two RSGs."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "W 20",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1-0"
+    ],
+    "region": "",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.005",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (rms noise of flux density)",
+      "method": "1σ rms noise level; detection threshold 3σ",
+      "evidence": {
+       "page": 35,
+       "location": "Table 4",
+       "quote": "| W 20     |            0.005 |            0.028 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "0.005",
+       "tokens": [
+        "0.005"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 35
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "W 20",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.028",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (rms noise of flux density)",
+      "method": "1σ rms noise level; detection threshold 3σ",
+      "evidence": {
+       "page": 35,
+       "location": "Table 4",
+       "quote": "| W 20     |            0.005 |            0.028 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "0.028",
+       "tokens": [
+        "0.028"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 35
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "W 75",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1-0"
+    ],
+    "region": "",
+    "facility": "ATCA",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.009",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (rms noise of flux density)",
+      "method": "1σ rms noise level; detection threshold 3σ",
+      "evidence": {
+       "page": 35,
+       "location": "Table 4",
+       "quote": "| W 75     |            0.009 |            0.094 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "0.009",
+       "tokens": [
+        "0.009"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 35
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "W 75",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.094",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (rms noise of flux density)",
+      "method": "1σ rms noise level; detection threshold 3σ",
+      "evidence": {
+       "page": 35,
+       "location": "Table 4",
+       "quote": "| W 75     |            0.009 |            0.094 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "0.094",
+       "tokens": [
+        "0.094"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 35
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "W 237",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY best-fit",
+    "audit": {
+     "tokens": [
+      "3600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 237",
+    "param": "luminosity",
+    "value": "5.37",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.37,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc",
+    "audit": {
+     "tokens": [
+      "5.37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 237",
+    "param": "mass_loss_rate",
+    "value": "-5.00",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY, rgd=200",
+    "audit": {
+     "tokens": [
+      "5.00"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 237",
+    "param": "systemic_velocity",
+    "value": "-41.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -41.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "median velocity of SiO maser profile",
+    "audit": {
+     "tokens": [
+      "41.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 237",
+    "param": "systemic_velocity",
+    "value": "-57.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -57.5,
+    "origin": "adopted",
+    "cited": "Mengel & Tacconi-Garman 2009",
+    "note": "CO band-head",
+    "audit": {
+     "tokens": [
+      "57.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 237",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "representative distance to Wd1",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY best-fit",
+    "audit": {
+     "tokens": [
+      "3700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "luminosity",
+    "value": "6.03",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.03,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc",
+    "audit": {
+     "tokens": [
+      "6.03"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "mass_loss_rate",
+    "value": "-4.65",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.24e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY, rgd=200",
+    "audit": {
+     "tokens": [
+      "4.65"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "systemic_velocity",
+    "value": "-38.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "median velocity of SiO maser profile",
+    "audit": {
+     "tokens": [
+      "38.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "systemic_velocity",
+    "value": "-44.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -44.5,
+    "origin": "adopted",
+    "cited": "Mengel & Tacconi-Garman 2009",
+    "note": "CO band-head",
+    "audit": {
+     "tokens": [
+      "44.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "representative distance to Wd1",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 20",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY best-fit",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 20",
+    "param": "luminosity",
+    "value": "5.10",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc",
+    "audit": {
+     "tokens": [
+      "5.10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 20",
+    "param": "mass_loss_rate",
+    "value": "-5.07",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 8.51e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY, rgd=200",
+    "audit": {
+     "tokens": [
+      "5.07"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 20",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "representative distance to Wd1",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 75",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY best-fit",
+    "audit": {
+     "tokens": [
+      "3600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 75",
+    "param": "luminosity",
+    "value": "4.83",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.83,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc",
+    "audit": {
+     "tokens": [
+      "4.83"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 75",
+    "param": "mass_loss_rate",
+    "value": "-5.69",
+    "unit": "log M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.04e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY, rgd=200",
+    "audit": {
+     "tokens": [
+      "5.69"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 75",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "representative distance to Wd1",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "systemic_velocity",
+    "value": "-39.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -39.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from H2O maser profile (peak velocity, single-peak profile)",
+    "audit": {
+     "tokens": [
+      "39.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 237",
+    "param": "systemic_velocity",
+    "value": "-48.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -48.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "median velocity of H2O maser profile",
+    "audit": {
+     "tokens": [
+      "48.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "luminosity",
+    "value": "1.1e6",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 6.04,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc, Sect. 4",
+    "audit": {
+     "tokens": [
+      "1.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 237",
+    "param": "luminosity",
+    "value": "2.3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.36,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc, Sect. 4",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "distance",
+    "value": "3.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance to Wd1 from SiO maser velocity, ±0.5 kpc",
+    "audit": {
+     "tokens": [
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 237",
+    "param": "distance",
+    "value": "3.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance to Wd1 from SiO maser velocity, ±0.5 kpc",
+    "audit": {
+     "tokens": [
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 20",
+    "param": "distance",
+    "value": "3.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance to Wd1 from SiO maser velocity, ±0.5 kpc",
+    "audit": {
+     "tokens": [
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 75",
+    "param": "distance",
+    "value": "3.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance to Wd1 from SiO maser velocity, ±0.5 kpc",
+    "audit": {
+     "tokens": [
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 26",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Mengel & Tacconi-Garman 2007",
+    "note": "red supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W 237",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Mengel & Tacconi-Garman 2007",
+    "note": "red supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2012,
+ "audit_summary": {
+  "exact": 8
+ }
+}

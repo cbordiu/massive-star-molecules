@@ -1,0 +1,3521 @@
+{
+ "bibcode": "2012A&A...545A..99T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2a2a47fe781c592320b0c4831f20181af1a407b0137b1a55c276069e11c41622",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 66982,
+    "sha256": "5c6e4e2310361a97b4d21de6d532498635e9814f0b7e60d4ab465a1949f5b56c"
+   }
+  },
+  "source_sha256": "5c6e4e2310361a97b4d21de6d532498635e9814f0b7e60d4ab465a1949f5b56c",
+  "started": "2026-10-06T18:19:24+00:00",
+  "finished": "2026-10-06T18:23:15+00:00",
+  "conversation_id": "b7d8d3d1-cbe6-4468-a148-8a11845ca5ba",
+  "usage": {
+   "input_tokens": 86961,
+   "output_tokens": 29091,
+   "thinking_tokens": 3923,
+   "cache_read_tokens": 39676,
+   "cache_write_tokens": 47281,
+   "total_tokens": 116052,
+   "cost_usd": 0.9680192000000001
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T18:22:43+00:00",
+    "seconds": 199.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "b7d8d3d1-cbe6-4468-a148-8a11845ca5ba",
+    "usage": {
+     "input_tokens": 86961,
+     "output_tokens": 29091,
+     "thinking_tokens": 3923,
+     "cache_read_tokens": 39676,
+     "cache_write_tokens": 47281,
+     "total_tokens": 116052,
+     "cost_usd": 0.9680192000000001
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "5a5bcbb06f3c2c0b484d7367cb4ba761587d696016453d8086944decb04566f2",
+   "notes": "Added 3-sigma peak upper limits for IRC+10420 non-detections (29SiO, 30SiO, SO, H13CN) and missing stellar parameters (IRC+10420 outer-shell mass-loss and velocity, inner and outer shell sizes; AFGL2343 recent mass-loss; Betelgeuse mass-loss range).",
+   "added": [
+    "quantity IRC+10420 29SiO other=15",
+    "quantity IRC+10420 30SiO other=60",
+    "quantity IRC+10420 SO other=15",
+    "quantity IRC+10420 H13CN other=35",
+    "parameter IRC+10420 mass_loss_rate=1.2e-4",
+    "parameter IRC+10420 expansion_velocity=25",
+    "parameter IRC+10420 shell_size=2.5e16-1.2e17",
+    "parameter IRC+10420 shell_size=2.2e17-5.2e17",
+    "parameter AFGL2343 mass_loss_rate=4e-5",
+    "parameter Betelgeuse mass_loss_rate=1e-7-1e-6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T18:23:15+00:00",
+     "seconds": 31.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6af3118b-a02d-45e1-89c3-7b7a0ebddebd",
+     "usage": {
+      "input_tokens": 74810,
+      "output_tokens": 3930,
+      "thinking_tokens": 1350,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 71501,
+      "total_tokens": 78740,
+      "cost_usd": 0.6512774
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2012A&A...545A..99T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel/HIFI observations of CO, H2O, OH, NH3 and other molecules in the circumstellar envelopes of two red supergiants and two yellow hypergiants.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We used the HIFI instrument on-board the Herschel Space Observatory to observe sub-millimetre and far-infrared (FIR) transitions of CO, water, and their isotopologues in a sample of two RSGs (NMLCyg and Betelgeuse) and two YHGs (IRC+10420 and AFGL2343) stars."
+   }
+  },
+  "targets": [
+   "NML Cyg",
+   "Betelgeuse",
+   "IRC+10420",
+   "AFGL2343"
+  ],
+  "paper_notes": "Herschel/HIFI molecular line inventory (CO, 13CO, H2O and isotopologues, SiO isotopologues, SO, H2S, HCN, NH3, OH) toward NML Cyg, Betelgeuse, IRC+10420 and AFGL2343, with LVG modelling of CO in IRC+10420. Records cover the detections and non-detections in Tables 3–4 and the appendix figures. Non-detection limits are 3σ peak temperatures.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 1B (setting 14g)",
+    "spectral_coverage": "LO 564.56 GHz (DSB, WBS 2.4-4 GHz)",
+    "sensitivity": "Tsys 93 K (DSB)",
+    "beam": "37.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 14g            |           564.56 |                      93 | 1B     | 37.5 ′′     |  0.754 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 2A (setting 12f)",
+    "spectral_coverage": "LO 653.55 GHz (DSB)",
+    "sensitivity": "Tsys 131 K (DSB)",
+    "beam": "32.4\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 12f            |           653.55 |                     131 | 2A     | 32.4 ′′     |  0.752 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 2A (setting 17)",
+    "spectral_coverage": "LO 686.42 GHz (DSB)",
+    "sensitivity": "Tsys 142 K (DSB)",
+    "beam": "30.9\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 17             |           686.42 |                     142 | 2A     | 30.9 ′′     |  0.745 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 4B (setting 07e)",
+    "spectral_coverage": "LO 1106.90 GHz (DSB)",
+    "sensitivity": "Tsys 416 K (DSB)",
+    "beam": "19.1\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 07e            |          1106.90 |                     416 | 4B     | 19.1 ′′     |  0.742 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 5A (setting 06d)",
+    "spectral_coverage": "LO 1157.67 GHz (DSB)",
+    "sensitivity": "Tsys 900 K (DSB)",
+    "beam": "18.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 06d            |          1157.67 |                     900 | 5A     | 18.3 ′′     |  0.639 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "IRC+10420"
+    ],
+    "facility": "Herschel HIFI Band 5A (setting 05c)",
+    "spectral_coverage": "LO 1200.90 GHz (DSB)",
+    "sensitivity": "Tsys 1015 K (DSB)",
+    "beam": "17.6\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 05c            |          1200.90 |                    1015 | 5A     | 17.6 ′′     |  0.633 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 7A (setting 03b)",
+    "spectral_coverage": "LO 1757.68 GHz (DSB)",
+    "sensitivity": "Tsys 1580 K (DSB)",
+    "beam": "12.1\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 03b            |          1757.68 |                    1580 | 7A     | 12.1 ′′     |  0.740 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 7B (setting 16)",
+    "spectral_coverage": "LO 1838.31 GHz (DSB)",
+    "sensitivity": "Tsys 1300 K (DSB)",
+    "beam": "11.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 16             |          1838.31 |                    1300 | 7B     | 11.5 ′′     |  0.736 |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "envelope; high-J lines from inner acceleration layers",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     4,
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "In NMLCyg, this kind of transition is particularly pronounced when looking at the evolution between the J=6-5, J=10-9, and J=16-15 transitions of 12 CO and 13 CO, respectively (see Fig. 1)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "envelope; high-J lines from inner acceleration layers",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     3,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "In NMLCyg, this kind of transition is particularly pronounced when looking at the evolution between the J=6-5, J=10-9, and J=16-15 transitions of 12 CO and 13 CO, respectively (see Fig. 1)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "o-H2O 31,2-22,1",
+     "o-H2O 32,1-31,2",
+     "p-H2O 11,1-00,0",
+     "p-H2O 42,2-41,3",
+     "p-H2O 63,3-62,4",
+     "o-H2O ν2=1 11,0-10,1 (658 GHz maser)",
+     "p-H2O ν2=1 11,1-00,0"
+    ],
+    "region": "envelope; 658 GHz maser from inner accelerating layers",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "One noticeable detection is that of the H2O maser line at 658 GHz."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "p-H218O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc =11,1-00,0"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The same behaviour is observed for increasingly higher energy levels of the p-H2O and p-H 18 2 O transitions (see Fig. 2)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=16-15",
+     "v=1 J=13-12",
+     "v=1 J=15-14"
+    ],
+    "region": "warm dense gas at centre of envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The detection of high-J transitions of SiO confirms the presence of warm and dense gas at the centre of the envelope."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12",
+     "J=26-25"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=26-25"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=1314-1213",
+     "JK=1312-1211",
+     "JK=1313-1212",
+     "JK=1516-1415"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc =31,2-22,1"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "the only RSG together with VYCMa to exhibit detectable emission from other hydrides such as HCN and H2S."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "the only RSG together with VYCMa to exhibit detectable emission from other hydrides such as HCN and H2S."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H13CN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=8-7"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "18",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~3 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| H 13 CN    | J=8-7             |           147 |            690.552 | <18 (1,6)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 3",
+     "quote": "| H 13 CN    | J=8-7             |           147 |            690.552 | <18 (1,6)"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=10-00"
+    ],
+    "region": "double-peaked; blue-shifted component at -18 km/s, possibly widely distributed over shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "NH3 is only detected in two sources (NML Cyg and IRC+10420)"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "outer layers at terminal velocity",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In contrast, OH is detected in all sources and does not seem to correlate with the water line intensities."
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "high-J lines from acceleration region",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     4,
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Betelgeuse appears as a source that is particularly strong in 12 CO and 13 CO emission."
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "high-J lines from acceleration region",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     3,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Betelgeuse appears as a source that is particularly strong in 12 CO and 13 CO emission."
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "p-H2O 11,1-00,0",
+     "o-H2O 32,1-31,2 (not detected)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     3,
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "In contrast, it exhibits faint H2O and OH lines"
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "In contrast, it exhibits faint H2O and OH lines"
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "NH3",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=10-00"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Fig. A.3 caption",
+     "quote": "The tick displayed for NH3 illustrates the expected position of this line, despite its non-detection."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "high-J lines from detached hot inner shell (2.5e16-1.2e17 cm)",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     4,
+     7
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "170",
+      "error": "",
+      "limit": "none",
+      "unit": "K (T17, at 1e17 cm)",
+      "method": "LVG model (CC07-based), inner shell, alpha=-1.2",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2",
+       "quote": "= 230K to T17 = 170K in order to fit the 12 CO J=16-15 line."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in LVG model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.2",
+       "quote": "The assumed 12 CO abundance was 3×10 -4 (typical of O-rich envelopes)"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "1/5",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO abundance ratio (of order)",
+      "method": "model assumption",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.2",
+       "quote": "This translates into a 12 CO/ 13 CO abundance ratio of order 1/5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun/yr (inner shell)",
+      "method": "LVG CO model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 5",
+       "quote": "formed by stellar mass ejection at a high rate of ∼ 3×10 -4 M⊙ yr -1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.2",
+     "quote": "The result of the fitting of the HIFI 12 CO and 13 CO lines up to J=16-15 from IRC+10420 is shown in Fig.7."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15 (not detected)"
+    ],
+    "region": "detached inner shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     3,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "170",
+      "error": "",
+      "limit": "none",
+      "unit": "K (T17, at 1e17 cm)",
+      "method": "LVG model (CC07-based), inner shell",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2",
+       "quote": "= 230K to T17 = 170K in order to fit the 12 CO J=16-15 line."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.2",
+     "quote": "The result of the fitting of the HIFI 12 CO and 13 CO lines up to J=16-15 from IRC+10420 is shown in Fig.7."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "o-H2O 31,2-22,1",
+     "o-H2O 32,1-31,2",
+     "p-H2O 11,1-00,0",
+     "p-H2O 42,2-41,3 (not detected)",
+     "p-H2O 63,3-62,4 (not detected)",
+     "o-H2O ν2=1 11,0-10,1 (not detected)",
+     "p-H2O ν2=1 11,1-00,0 (not detected)"
+    ],
+    "region": "blue-shifted excess from western halo shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "Only a handful of water lines are detected on top of the fundamental levels of o-H2O and p-H2O (see Table 3)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "p-H218O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc =11,1-00,0"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "60",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~1 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| p-H 18 2 O | JKa,Kc =11,1-00,0 |            53 |           1101.698 | 185(18) (4)     | 5.05                                   | [-24; 37]                       | <60 (1,4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 3",
+     "quote": "| p-H 18 2 O | JKa,Kc =11,1-00,0 |            53 |           1101.698 | 185(18) (4)     | 5.05                                   | [-24; 37]                       | <60 (1,4)"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=16-15",
+     "v=1 J=13-12",
+     "v=1 J=15-14"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "35",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, J=16-15, bins of ~2 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| SiO        | J=16-15           |           283 |            694.294 | 118(14) (4)     | 3.42                                   | [-32; 30]                       | <35 (1,5)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "29SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12",
+     "J=26-25"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "30SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=26-25"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "SO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=1314-1213",
+     "JK=1312-1211",
+     "JK=1313-1212",
+     "JK=1516-1415"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H2S",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc =31,2-22,1"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     5
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "144",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~1 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| H2S        | JKa,Kc =31,2-22,1 |           137 |            1196.012 | 149(33) (4)     | 3.83                                   | [-13; 22]                       | <144 (1,4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 3",
+     "quote": "| H2S        | JKa,Kc =31,2-22,1 |           137 |            1196.012 | 149(33) (4)     | 3.83                                   | [-13; 22]                       | <144 (1,4)"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "HCN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "126",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~1 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| HCN        | J=13-12           |           386 |           1151.452 | 86(27) (6)      | 3.48                                   | [-35; 32]                       | <126 (1,4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H13CN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=8-7"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=10-00"
+    ],
+    "region": "blue-shifted excess from western halo shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "Noticeably, strong lines of NH3 and OH are observed, where hydroxil is the brightest of all detected lines in this source."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "Noticeably, strong lines of NH3 and OH are observed, where hydroxil is the brightest of all detected lines in this source."
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15 (not detected)"
+    ],
+    "region": "detached shell; red-shifted clump at 125 km/s",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     4,
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)"
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9 (not detected)",
+     "J=16-15 (not detected)"
+    ],
+    "region": "detached shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     3,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "| 13 CO     | J=6-5             |           111 |            661.067 | 136(7) (3)"
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "o-H2O 32,1-31,2",
+     "p-H2O 11,1-00,0"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     3,
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)"
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)"
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "NH3",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=10-00"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Fig. A.4 caption",
+     "quote": "The ticks displayed for NH3 , 13 CO J=10-9, 12 CO J=16-15 and 13 CO J=16-15 illustrate the expected position of these lines, despite their non-detection."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "spectral_type",
+    "value": "M2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "distance",
+    "value": "150",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.15,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "luminosity",
+    "value": "4 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.6,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "mass_loss_rate",
+    "value": "2e-7",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 2e-07,
+    "origin": "adopted",
+    "cited": "De Beck et al. 2010",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Schuster et al. (2009)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Schuster et al. (2009)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "6 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.78,
+    "origin": "adopted",
+    "cited": "Schuster et al. (2009)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "8.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 8.7e-05,
+    "origin": "adopted",
+    "cited": "De Beck et al. 2010",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 0,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR, peak of 658 GHz maser"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "F8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "5000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "luminosity",
+    "value": "7 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.85,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "inner shell; outer shell 1.2e-4 M_sun/yr"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 37,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "inner shell; outer shell 25 km/s"
+   },
+   {
+    "target": "AFGL2343",
+    "param": "spectral_type",
+    "value": "G5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hawkins et al. (1995), Reddy & Hrivnak (1999)",
+    "note": ""
+   },
+   {
+    "target": "AFGL2343",
+    "param": "distance",
+    "value": "6000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Hawkins et al. (1995), Reddy & Hrivnak (1999)",
+    "note": "assuming YHG nature"
+   },
+   {
+    "target": "AFGL2343",
+    "param": "luminosity",
+    "value": "6 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.78,
+    "origin": "adopted",
+    "cited": "Hawkins et al. (1995), Reddy & Hrivnak (1999)",
+    "note": ""
+   },
+   {
+    "target": "AFGL2343",
+    "param": "mass_loss_rate",
+    "value": "3e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.003,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "past maximum; dropped to ~4e-5 about 1200 yr ago"
+   },
+   {
+    "target": "AFGL2343",
+    "param": "systemic_velocity",
+    "value": "100",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012A&A...545A..99T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new Herschel/HIFI observations of CO, H2O, OH, NH3 and other molecules in the circumstellar envelopes of two red supergiants and two yellow hypergiants.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We used the HIFI instrument on-board the Herschel Space Observatory to observe sub-millimetre and far-infrared (FIR) transitions of CO, water, and their isotopologues in a sample of two RSGs (NMLCyg and Betelgeuse) and two YHGs (IRC+10420 and AFGL2343) stars.\"}},\"targets\":[\"NML Cyg\",\"Betelgeuse\",\"IRC+10420\",\"AFGL2343\"],\"paper_notes\":\"Herschel/HIFI molecular line inventory (CO, 13CO, H2O and isotopologues, SiO isotopologues, SO, H2S, HCN, NH3, OH) toward NML Cyg, Betelgeuse, IRC+10420 and AFGL2343, with LVG modelling of CO in IRC+10420. Records cover the detections and non-detections in Tables 3–4 and the appendix figures. Non-detection limits are 3σ peak temperatures.\",\"observations\":[{\"targets\":[\"NML Cyg\",\"Betelgeuse\",\"IRC+10420\",\"AFGL2343\"],\"facility\":\"Herschel HIFI Band 1B (setting 14g)\",\"spectral_coverage\":\"LO 564.56 GHz (DSB, WBS 2.4-4 GHz)\",\"sensitivity\":\"Tsys 93 K (DSB)\",\"beam\":\"37.5\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 14g            |           564.56 |                      93 | 1B     | 37.5 ′′     |  0.754 |\"}},{\"targets\":[\"NML Cyg\",\"Betelgeuse\",\"IRC+10420\",\"AFGL2343\"],\"facility\":\"Herschel HIFI Band 2A (setting 12f)\",\"spectral_coverage\":\"LO 653.55 GHz (DSB)\",\"sensitivity\":\"Tsys 131 K (DSB)\",\"beam\":\"32.4\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 12f            |           653.55 |                     131 | 2A     | 32.4 ′′     |  0.752 |\"}},{\"targets\":[\"NML Cyg\",\"Betelgeuse\",\"IRC+10420\",\"AFGL2343\"],\"facility\":\"Herschel HIFI Band 2A (setting 17)\",\"spectral_coverage\":\"LO 686.42 GHz (DSB)\",\"sensitivity\":\"Tsys 142 K (DSB)\",\"beam\":\"30.9\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 17             |           686.42 |                     142 | 2A     | 30.9 ′′     |  0.745 |\"}},{\"targets\":[\"NML Cyg\",\"Betelgeuse\",\"IRC+10420\",\"AFGL2343\"],\"facility\":\"Herschel HIFI Band 4B (setting 07e)\",\"spectral_coverage\":\"LO 1106.90 GHz (DSB)\",\"sensitivity\":\"Tsys 416 K (DSB)\",\"beam\":\"19.1\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 07e            |          1106.90 |                     416 | 4B     | 19.1 ′′     |  0.742 |\"}},{\"targets\":[\"NML Cyg\",\"Betelgeuse\",\"IRC+10420\",\"AFGL2343\"],\"facility\":\"Herschel HIFI Band 5A (setting 06d)\",\"spectral_coverage\":\"LO 1157.67 GHz (DSB)\",\"sensitivity\":\"Tsys 900 K (DSB)\",\"beam\":\"18.3\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 06d            |          1157.67 |                     900 | 5A     | 18.3 ′′     |  0.639 |\"}},{\"targets\":[\"NML Cyg\",\"IRC+10420\"],\"facility\":\"Herschel HIFI Band 5A (setting 05c)\",\"spectral_coverage\":\"LO 1200.90 GHz (DSB)\",\"sensitivity\":\"Tsys 1015 K (DSB)\",\"beam\":\"17.6\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 05c            |          1200.90 |                    1015 | 5A     | 17.6 ′′     |  0.633 |\"}},{\"targets\":[\"NML Cyg\",\"Betelgeuse\",\"IRC+10420\",\"AFGL2343\"],\"facility\":\"Herschel HIFI Band 7A (setting 03b)\",\"spectral_coverage\":\"LO 1757.68 GHz (DSB)\",\"sensitivity\":\"Tsys 1580 K (DSB)\",\"beam\":\"12.1\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 03b            |          1757.68 |                    1580 | 7A     | 12.1 ′′     |  0.740 |\"}},{\"targets\":[\"NML Cyg\",\"Betelgeuse\",\"IRC+10420\",\"AFGL2343\"],\"facility\":\"Herschel HIFI Band 7B (setting 16)\",\"spectral_coverage\":\"LO 1838.31 GHz (DSB)\",\"sensitivity\":\"Tsys 1300 K (DSB)\",\"beam\":\"11.5\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 16             |          1838.31 |                    1300 | 7B     | 11.5 ′′     |  0.736 |\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=10-9\",\"J=16-15\"],\"region\":\"envelope; high-J lines from inner acceleration layers\",\"facility\":\"Herschel HIFI\",\"observations\":[2,4,7],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"In NMLCyg, this kind of transition is particularly pronounced when looking at the evolution between the J=6-5, J=10-9, and J=16-15 transitions of 12 CO and 13 CO, respectively (see Fig. 1).\"}},{\"target\":\"NML Cyg\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=10-9\",\"J=16-15\"],\"region\":\"envelope; high-J lines from inner acceleration layers\",\"facility\":\"Herschel HIFI\",\"observations\":[1,3,6],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"In NMLCyg, this kind of transition is particularly pronounced when looking at the evolution between the J=6-5, J=10-9, and J=16-15 transitions of 12 CO and 13 CO, respectively (see Fig. 1).\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"o-H2O 11,0-10,1\",\"o-H2O 31,2-22,1\",\"o-H2O 32,1-31,2\",\"p-H2O 11,1-00,0\",\"p-H2O 42,2-41,3\",\"p-H2O 63,3-62,4\",\"o-H2O ν2=1 11,0-10,1 (658 GHz maser)\",\"p-H2O ν2=1 11,1-00,0\"],\"region\":\"envelope; 658 GHz maser from inner accelerating layers\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1,3,4,5,6],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"One noticeable detection is that of the H2O maser line at 658 GHz.\"}},{\"target\":\"NML Cyg\",\"species\":\"p-H218O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JKa,Kc =11,1-00,0\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"The same behaviour is observed for increasingly higher energy levels of the p-H2O and p-H 18 2 O transitions (see Fig. 2).\"}},{\"target\":\"NML Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=16-15\",\"v=1 J=13-12\",\"v=1 J=15-14\"],\"region\":\"warm dense gas at centre of envelope\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"The detection of high-J transitions of SiO confirms the presence of warm and dense gas at the centre of the envelope.\"}},{\"target\":\"NML Cyg\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=13-12\",\"J=26-25\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[0,3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO\"}},{\"target\":\"NML Cyg\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=26-25\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO\"}},{\"target\":\"NML Cyg\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JK=1314-1213\",\"JK=1312-1211\",\"JK=1313-1212\",\"JK=1516-1415\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO\"}},{\"target\":\"NML Cyg\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JKa,Kc =31,2-22,1\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[5],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"the only RSG together with VYCMa to exhibit detectable emission from other hydrides such as HCN and H2S.\"}},{\"target\":\"NML Cyg\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=13-12\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"the only RSG together with VYCMa to exhibit detectable emission from other hydrides such as HCN and H2S.\"}},{\"target\":\"NML Cyg\",\"species\":\"H13CN\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=8-7\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[2],\"quantities\":[{\"kind\":\"other\",\"value\":\"18\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mK (peak Tmb, 3-sigma)\",\"method\":\"3-sigma, bins of ~3 km/s\",\"evidence\":{\"page\":5,\"location\":\"Table 3\",\"quote\":\"| H 13 CN    | J=8-7             |           147 |            690.552 | <18 (1,6)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 3\",\"quote\":\"| H 13 CN    | J=8-7             |           147 |            690.552 | <18 (1,6)\"}},{\"target\":\"NML Cyg\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JK=10-00\"],\"region\":\"double-peaked; blue-shifted component at -18 km/s, possibly widely distributed over shell\",\"facility\":\"Herschel HIFI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"NH3 is only detected in two sources (NML Cyg and IRC+10420)\"}},{\"target\":\"NML Cyg\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π1/2 J=3/2-1/2\"],\"region\":\"outer layers at terminal velocity\",\"facility\":\"Herschel HIFI\",\"observations\":[7],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In contrast, OH is detected in all sources and does not seem to correlate with the water line intensities.\"}},{\"target\":\"Betelgeuse\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=10-9\",\"J=16-15\"],\"region\":\"high-J lines from acceleration region\",\"facility\":\"Herschel HIFI\",\"observations\":[2,4,7],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"Betelgeuse appears as a source that is particularly strong in 12 CO and 13 CO emission.\"}},{\"target\":\"Betelgeuse\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=10-9\",\"J=16-15\"],\"region\":\"high-J lines from acceleration region\",\"facility\":\"Herschel HIFI\",\"observations\":[1,3,6],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"Betelgeuse appears as a source that is particularly strong in 12 CO and 13 CO emission.\"}},{\"target\":\"Betelgeuse\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"o-H2O 11,0-10,1\",\"p-H2O 11,1-00,0\",\"o-H2O 32,1-31,2 (not detected)\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[0,3,4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"In contrast, it exhibits faint H2O and OH lines\"}},{\"target\":\"Betelgeuse\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π1/2 J=3/2-1/2\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[7],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"In contrast, it exhibits faint H2O and OH lines\"}},{\"target\":\"Betelgeuse\",\"species\":\"NH3\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"JK=10-00\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":13,\"location\":\"Fig. A.3 caption\",\"quote\":\"The tick displayed for NH3 illustrates the expected position of this line, despite its non-detection.\"}},{\"target\":\"IRC+10420\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=10-9\",\"J=16-15\"],\"region\":\"high-J lines from detached hot inner shell (2.5e16-1.2e17 cm)\",\"facility\":\"Herschel HIFI\",\"observations\":[2,4,7],\"quantities\":[{\"kind\":\"kinetic_temperature\",\"value\":\"170\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K (T17, at 1e17 cm)\",\"method\":\"LVG model (CC07-based), inner shell, alpha=-1.2\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.2\",\"quote\":\"= 230K to T17 = 170K in order to fit the 12 CO J=16-15 line.\"}},{\"kind\":\"abundance\",\"value\":\"3e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed in LVG model\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.2\",\"quote\":\"The assumed 12 CO abundance was 3×10 -4 (typical of O-rich envelopes)\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"1/5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12CO/13CO abundance ratio (of order)\",\"method\":\"model assumption\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.2\",\"quote\":\"This translates into a 12 CO/ 13 CO abundance ratio of order 1/5\"}},{\"kind\":\"other\",\"value\":\"3e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"mass-loss rate, M_sun/yr (inner shell)\",\"method\":\"LVG CO model\",\"evidence\":{\"page\":9,\"location\":\"Sect. 5\",\"quote\":\"formed by stellar mass ejection at a high rate of ∼ 3×10 -4 M⊙ yr -1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 4.2\",\"quote\":\"The result of the fitting of the HIFI 12 CO and 13 CO lines up to J=16-15 from IRC+10420 is shown in Fig.7.\"}},{\"target\":\"IRC+10420\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=10-9\",\"J=16-15 (not detected)\"],\"region\":\"detached inner shell\",\"facility\":\"Herschel HIFI\",\"observations\":[1,3,6],\"quantities\":[{\"kind\":\"kinetic_temperature\",\"value\":\"170\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K (T17, at 1e17 cm)\",\"method\":\"LVG model (CC07-based), inner shell\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.2\",\"quote\":\"= 230K to T17 = 170K in order to fit the 12 CO J=16-15 line.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 4.2\",\"quote\":\"The result of the fitting of the HIFI 12 CO and 13 CO lines up to J=16-15 from IRC+10420 is shown in Fig.7.\"}},{\"target\":\"IRC+10420\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"o-H2O 11,0-10,1\",\"o-H2O 31,2-22,1\",\"o-H2O 32,1-31,2\",\"p-H2O 11,1-00,0\",\"p-H2O 42,2-41,3 (not detected)\",\"p-H2O 63,3-62,4 (not detected)\",\"o-H2O ν2=1 11,0-10,1 (not detected)\",\"p-H2O ν2=1 11,1-00,0 (not detected)\"],\"region\":\"blue-shifted excess from western halo shell\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1,3,4,5,6],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"Only a handful of water lines are detected on top of the fundamental levels of o-H2O and p-H2O (see Table 3).\"}},{\"target\":\"IRC+10420\",\"species\":\"p-H218O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"JKa,Kc =11,1-00,0\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[3],\"quantities\":[{\"kind\":\"other\",\"value\":\"60\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mK (peak Tmb, 3-sigma)\",\"method\":\"3-sigma, bins of ~1 km/s\",\"evidence\":{\"page\":5,\"location\":\"Table 3\",\"quote\":\"| p-H 18 2 O | JKa,Kc =11,1-00,0 |            53 |           1101.698 | 185(18) (4)     | 5.05                                   | [-24; 37]                       | <60 (1,4)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 3\",\"quote\":\"| p-H 18 2 O | JKa,Kc =11,1-00,0 |            53 |           1101.698 | 185(18) (4)     | 5.05                                   | [-24; 37]                       | <60 (1,4)\"}},{\"target\":\"IRC+10420\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=16-15\",\"v=1 J=13-12\",\"v=1 J=15-14\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"other\",\"value\":\"35\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mK (peak Tmb, 3-sigma)\",\"method\":\"3-sigma, J=16-15, bins of ~2 km/s\",\"evidence\":{\"page\":5,\"location\":\"Table 3\",\"quote\":\"| SiO        | J=16-15           |           283 |            694.294 | 118(14) (4)     | 3.42                                   | [-32; 30]                       | <35 (1,5)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)\"}},{\"target\":\"IRC+10420\",\"species\":\"29SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=13-12\",\"J=26-25\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[0,3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)\"}},{\"target\":\"IRC+10420\",\"species\":\"30SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=26-25\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)\"}},{\"target\":\"IRC+10420\",\"species\":\"SO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"JK=1314-1213\",\"JK=1312-1211\",\"JK=1313-1212\",\"JK=1516-1415\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)\"}},{\"target\":\"IRC+10420\",\"species\":\"H2S\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"JKa,Kc =31,2-22,1\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[5],\"quantities\":[{\"kind\":\"other\",\"value\":\"144\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mK (peak Tmb, 3-sigma)\",\"method\":\"3-sigma, bins of ~1 km/s\",\"evidence\":{\"page\":5,\"location\":\"Table 3\",\"quote\":\"| H2S        | JKa,Kc =31,2-22,1 |           137 |            1196.012 | 149(33) (4)     | 3.83                                   | [-13; 22]                       | <144 (1,4)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 3\",\"quote\":\"| H2S        | JKa,Kc =31,2-22,1 |           137 |            1196.012 | 149(33) (4)     | 3.83                                   | [-13; 22]                       | <144 (1,4)\"}},{\"target\":\"IRC+10420\",\"species\":\"HCN\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=13-12\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[4],\"quantities\":[{\"kind\":\"other\",\"value\":\"126\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mK (peak Tmb, 3-sigma)\",\"method\":\"3-sigma, bins of ~1 km/s\",\"evidence\":{\"page\":5,\"location\":\"Table 3\",\"quote\":\"| HCN        | J=13-12           |           386 |           1151.452 | 86(27) (6)      | 3.48                                   | [-35; 32]                       | <126 (1,4)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)\"}},{\"target\":\"IRC+10420\",\"species\":\"H13CN\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=8-7\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)\"}},{\"target\":\"IRC+10420\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JK=10-00\"],\"region\":\"blue-shifted excess from western halo shell\",\"facility\":\"Herschel HIFI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"Noticeably, strong lines of NH3 and OH are observed, where hydroxil is the brightest of all detected lines in this source.\"}},{\"target\":\"IRC+10420\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π1/2 J=3/2-1/2\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[7],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"Noticeably, strong lines of NH3 and OH are observed, where hydroxil is the brightest of all detected lines in this source.\"}},{\"target\":\"AFGL2343\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=10-9\",\"J=16-15 (not detected)\"],\"region\":\"detached shell; red-shifted clump at 125 km/s\",\"facility\":\"Herschel HIFI\",\"observations\":[2,4,7],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.4\",\"quote\":\"given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)\"}},{\"target\":\"AFGL2343\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=6-5\",\"J=10-9 (not detected)\",\"J=16-15 (not detected)\"],\"region\":\"detached shell\",\"facility\":\"Herschel HIFI\",\"observations\":[1,3,6],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Table 4\",\"quote\":\"| 13 CO     | J=6-5             |           111 |            661.067 | 136(7) (3)\"}},{\"target\":\"AFGL2343\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"o-H2O 11,0-10,1\",\"o-H2O 32,1-31,2\",\"p-H2O 11,1-00,0\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[0,3,4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.4\",\"quote\":\"given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)\"}},{\"target\":\"AFGL2343\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π1/2 J=3/2-1/2\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[7],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.4\",\"quote\":\"given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)\"}},{\"target\":\"AFGL2343\",\"species\":\"NH3\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"JK=10-00\"],\"region\":\"\",\"facility\":\"Herschel HIFI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"Fig. A.4 caption\",\"quote\":\"The ticks displayed for NH3 , 13 CO J=10-9, 12 CO J=16-15 and 13 CO J=16-15 illustrate the expected position of these lines, despite their non-detection.\"}}],\"stellar_parameters\":[{\"target\":\"Betelgeuse\",\"param\":\"spectral_type\",\"value\":\"M2\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Mauron & Josselin (2011)\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"distance\",\"value\":\"150\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.15,\"origin\":\"adopted\",\"cited\":\"Mauron & Josselin (2011)\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"luminosity\",\"value\":\"4 10 5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.6,\"origin\":\"adopted\",\"cited\":\"Mauron & Josselin (2011)\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"mass_loss_rate\",\"value\":\"2e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":2e-7,\"origin\":\"adopted\",\"cited\":\"De Beck et al. 2010\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"M6\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Schuster et al. (2009)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1700\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Schuster et al. (2009)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"luminosity\",\"value\":\"6 10 5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.78,\"origin\":\"adopted\",\"cited\":\"Schuster et al. (2009)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"8.7e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.000087,\"origin\":\"adopted\",\"cited\":\"De Beck et al. 2010\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":0,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR, peak of 658 GHz maser\"},{\"target\":\"IRC+10420\",\"param\":\"spectral_type\",\"value\":\"F8\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"de Jager (1998)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"distance\",\"value\":\"5000\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"de Jager (1998)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"luminosity\",\"value\":\"7 10 5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.85,\"origin\":\"adopted\",\"cited\":\"de Jager (1998)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"3e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0003,\"origin\":\"adopted\",\"cited\":\"CC07\",\"note\":\"inner shell; outer shell 1.2e-4 M_sun/yr\"},{\"target\":\"IRC+10420\",\"param\":\"expansion_velocity\",\"value\":\"37\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":37,\"origin\":\"adopted\",\"cited\":\"CC07\",\"note\":\"inner shell; outer shell 25 km/s\"},{\"target\":\"AFGL2343\",\"param\":\"spectral_type\",\"value\":\"G5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hawkins et al. (1995), Reddy & Hrivnak (1999)\",\"note\":\"\"},{\"target\":\"AFGL2343\",\"param\":\"distance\",\"value\":\"6000\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":6,\"origin\":\"adopted\",\"cited\":\"Hawkins et al. (1995), Reddy & Hrivnak (1999)\",\"note\":\"assuming YHG nature\"},{\"target\":\"AFGL2343\",\"param\":\"luminosity\",\"value\":\"6 10 5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.78,\"origin\":\"adopted\",\"cited\":\"Hawkins et al. (1995), Reddy & Hrivnak (1999)\",\"note\":\"\"},{\"target\":\"AFGL2343\",\"param\":\"mass_loss_rate\",\"value\":\"3e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.003,\"origin\":\"adopted\",\"cited\":\"CC07\",\"note\":\"past maximum; dropped to ~4e-5 about 1200 yr ago\"},{\"target\":\"AFGL2343\",\"param\":\"systemic_velocity\",\"value\":\"100\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":100,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012A&A...545A..99T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel/HIFI observations of CO, H2O, OH, NH3 and other molecules in the circumstellar envelopes of two red supergiants and two yellow hypergiants.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We used the HIFI instrument on-board the Herschel Space Observatory to observe sub-millimetre and far-infrared (FIR) transitions of CO, water, and their isotopologues in a sample of two RSGs (NMLCyg and Betelgeuse) and two YHGs (IRC+10420 and AFGL2343) stars."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "NML Cyg",
+   "Betelgeuse",
+   "IRC+10420",
+   "AFGL2343"
+  ],
+  "paper_notes": "Herschel/HIFI molecular line inventory (CO, 13CO, H2O and isotopologues, SiO isotopologues, SO, H2S, HCN, NH3, OH) toward NML Cyg, Betelgeuse, IRC+10420 and AFGL2343, with LVG modelling of CO in IRC+10420. Records cover the detections and non-detections in Tables 3–4 and the appendix figures. Non-detection limits are 3σ peak temperatures.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 1B (setting 14g)",
+    "spectral_coverage": "LO 564.56 GHz (DSB, WBS 2.4-4 GHz)",
+    "sensitivity": "Tsys 93 K (DSB)",
+    "beam": "37.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 14g            |           564.56 |                      93 | 1B     | 37.5 ′′     |  0.754 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 2A (setting 12f)",
+    "spectral_coverage": "LO 653.55 GHz (DSB)",
+    "sensitivity": "Tsys 131 K (DSB)",
+    "beam": "32.4\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 12f            |           653.55 |                     131 | 2A     | 32.4 ′′     |  0.752 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 2A (setting 17)",
+    "spectral_coverage": "LO 686.42 GHz (DSB)",
+    "sensitivity": "Tsys 142 K (DSB)",
+    "beam": "30.9\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 17             |           686.42 |                     142 | 2A     | 30.9 ′′     |  0.745 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 4B (setting 07e)",
+    "spectral_coverage": "LO 1106.90 GHz (DSB)",
+    "sensitivity": "Tsys 416 K (DSB)",
+    "beam": "19.1\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 07e            |          1106.90 |                     416 | 4B     | 19.1 ′′     |  0.742 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 5A (setting 06d)",
+    "spectral_coverage": "LO 1157.67 GHz (DSB)",
+    "sensitivity": "Tsys 900 K (DSB)",
+    "beam": "18.3\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 06d            |          1157.67 |                     900 | 5A     | 18.3 ′′     |  0.639 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "IRC+10420"
+    ],
+    "facility": "Herschel HIFI Band 5A (setting 05c)",
+    "spectral_coverage": "LO 1200.90 GHz (DSB)",
+    "sensitivity": "Tsys 1015 K (DSB)",
+    "beam": "17.6\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 05c            |          1200.90 |                    1015 | 5A     | 17.6 ′′     |  0.633 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 7A (setting 03b)",
+    "spectral_coverage": "LO 1757.68 GHz (DSB)",
+    "sensitivity": "Tsys 1580 K (DSB)",
+    "beam": "12.1\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 03b            |          1757.68 |                    1580 | 7A     | 12.1 ′′     |  0.740 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Betelgeuse",
+     "IRC+10420",
+     "AFGL2343"
+    ],
+    "facility": "Herschel HIFI Band 7B (setting 16)",
+    "spectral_coverage": "LO 1838.31 GHz (DSB)",
+    "sensitivity": "Tsys 1300 K (DSB)",
+    "beam": "11.5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 16             |          1838.31 |                    1300 | 7B     | 11.5 ′′     |  0.736 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "envelope; high-J lines from inner acceleration layers",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     4,
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "In NMLCyg, this kind of transition is particularly pronounced when looking at the evolution between the J=6-5, J=10-9, and J=16-15 transitions of 12 CO and 13 CO, respectively (see Fig. 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "envelope; high-J lines from inner acceleration layers",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     3,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "In NMLCyg, this kind of transition is particularly pronounced when looking at the evolution between the J=6-5, J=10-9, and J=16-15 transitions of 12 CO and 13 CO, respectively (see Fig. 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "o-H2O 31,2-22,1",
+     "o-H2O 32,1-31,2",
+     "p-H2O 11,1-00,0",
+     "p-H2O 42,2-41,3",
+     "p-H2O 63,3-62,4",
+     "o-H2O ν2=1 11,0-10,1 (658 GHz maser)",
+     "p-H2O ν2=1 11,1-00,0"
+    ],
+    "region": "envelope; 658 GHz maser from inner accelerating layers",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "One noticeable detection is that of the H2O maser line at 658 GHz."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "p-H218O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc =11,1-00,0"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The same behaviour is observed for increasingly higher energy levels of the p-H2O and p-H 18 2 O transitions (see Fig. 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=16-15",
+     "v=1 J=13-12",
+     "v=1 J=15-14"
+    ],
+    "region": "warm dense gas at centre of envelope",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The detection of high-J transitions of SiO confirms the presence of warm and dense gas at the centre of the envelope."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12",
+     "J=26-25"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=26-25"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=1314-1213",
+     "JK=1312-1211",
+     "JK=1313-1212",
+     "JK=1516-1415"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc =31,2-22,1"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "the only RSG together with VYCMa to exhibit detectable emission from other hydrides such as HCN and H2S."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "the only RSG together with VYCMa to exhibit detectable emission from other hydrides such as HCN and H2S."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H13CN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=8-7"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "18",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~3 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| H 13 CN    | J=8-7             |           147 |            690.552 | <18 (1,6)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 3",
+     "quote": "| H 13 CN    | J=8-7             |           147 |            690.552 | <18 (1,6)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "18",
+       "tokens": [
+        "18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=10-00"
+    ],
+    "region": "double-peaked; blue-shifted component at -18 km/s, possibly widely distributed over shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "NH3 is only detected in two sources (NML Cyg and IRC+10420)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "outer layers at terminal velocity",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In contrast, OH is detected in all sources and does not seem to correlate with the water line intensities."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "high-J lines from acceleration region",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     4,
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Betelgeuse appears as a source that is particularly strong in 12 CO and 13 CO emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "high-J lines from acceleration region",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     3,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Betelgeuse appears as a source that is particularly strong in 12 CO and 13 CO emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "p-H2O 11,1-00,0",
+     "o-H2O 32,1-31,2 (not detected)"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     3,
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "In contrast, it exhibits faint H2O and OH lines"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "In contrast, it exhibits faint H2O and OH lines"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "NH3",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=10-00"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 13,
+     "location": "Fig. A.3 caption",
+     "quote": "The tick displayed for NH3 illustrates the expected position of this line, despite its non-detection."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 13
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15"
+    ],
+    "region": "high-J lines from detached hot inner shell (2.5e16-1.2e17 cm)",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     4,
+     7
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "170",
+      "error": "",
+      "limit": "none",
+      "unit": "K (T17, at 1e17 cm)",
+      "method": "LVG model (CC07-based), inner shell, alpha=-1.2",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2",
+       "quote": "= 230K to T17 = 170K in order to fit the 12 CO J=16-15 line."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in LVG model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.2",
+       "quote": "The assumed 12 CO abundance was 3×10 -4 (typical of O-rich envelopes)"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "1/5",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO abundance ratio (of order)",
+      "method": "model assumption",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.2",
+       "quote": "This translates into a 12 CO/ 13 CO abundance ratio of order 1/5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun/yr (inner shell)",
+      "method": "LVG CO model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 5",
+       "quote": "formed by stellar mass ejection at a high rate of ∼ 3×10 -4 M⊙ yr -1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.2",
+     "quote": "The result of the fitting of the HIFI 12 CO and 13 CO lines up to J=16-15 from IRC+10420 is shown in Fig.7."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "170",
+       "tokens": [
+        "170"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1/5",
+       "tokens": [
+        "1",
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15 (not detected)"
+    ],
+    "region": "detached inner shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     3,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "170",
+      "error": "",
+      "limit": "none",
+      "unit": "K (T17, at 1e17 cm)",
+      "method": "LVG model (CC07-based), inner shell",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2",
+       "quote": "= 230K to T17 = 170K in order to fit the 12 CO J=16-15 line."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.2",
+     "quote": "The result of the fitting of the HIFI 12 CO and 13 CO lines up to J=16-15 from IRC+10420 is shown in Fig.7."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "170",
+       "tokens": [
+        "170"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "o-H2O 31,2-22,1",
+     "o-H2O 32,1-31,2",
+     "p-H2O 11,1-00,0",
+     "p-H2O 42,2-41,3 (not detected)",
+     "p-H2O 63,3-62,4 (not detected)",
+     "o-H2O ν2=1 11,0-10,1 (not detected)",
+     "p-H2O ν2=1 11,1-00,0 (not detected)"
+    ],
+    "region": "blue-shifted excess from western halo shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "Only a handful of water lines are detected on top of the fundamental levels of o-H2O and p-H2O (see Table 3)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "p-H218O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc =11,1-00,0"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "60",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~1 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| p-H 18 2 O | JKa,Kc =11,1-00,0 |            53 |           1101.698 | 185(18) (4)     | 5.05                                   | [-24; 37]                       | <60 (1,4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 3",
+     "quote": "| p-H 18 2 O | JKa,Kc =11,1-00,0 |            53 |           1101.698 | 185(18) (4)     | 5.05                                   | [-24; 37]                       | <60 (1,4)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=16-15",
+     "v=1 J=13-12",
+     "v=1 J=15-14"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "35",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, J=16-15, bins of ~2 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| SiO        | J=16-15           |           283 |            694.294 | 118(14) (4)     | 3.42                                   | [-32; 30]                       | <35 (1,5)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "35",
+       "tokens": [
+        "35"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "29SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12",
+     "J=26-25"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "15",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, J=13-12, bins of ~1 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| 29 SiO     | J=13-12           |           187 |            557.179 | 30(4) (5)       | 0.95                                   | [-25; 26]                       | <15 (1,4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "30SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=26-25"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "60",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~1 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| 30 SiO     | J=26-25           |           713 |            1099.708 | 59(14) (5)      | 0.77                                   | [-17; 24]                       | <60 (1,4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "SO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=1314-1213",
+     "JK=1312-1211",
+     "JK=1313-1212",
+     "JK=1516-1415"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "15",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, JK=1314-1213, bins of ~1 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| SO         | JK=1314-1213      |           193 |            560.178 | 13(4) (5)       | 0.40                                   | [-22; 23]                       | <15 (1,4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H2S",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc =31,2-22,1"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     5
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "144",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~1 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| H2S        | JKa,Kc =31,2-22,1 |           137 |            1196.012 | 149(33) (4)     | 3.83                                   | [-13; 22]                       | <144 (1,4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 3",
+     "quote": "| H2S        | JKa,Kc =31,2-22,1 |           137 |            1196.012 | 149(33) (4)     | 3.83                                   | [-13; 22]                       | <144 (1,4)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "144",
+       "tokens": [
+        "144"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "HCN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13-12"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "126",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~1 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| HCN        | J=13-12           |           386 |           1151.452 | 86(27) (6)      | 3.48                                   | [-35; 32]                       | <126 (1,4)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "126",
+       "tokens": [
+        "126"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H13CN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=8-7"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "35",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (peak Tmb, 3-sigma)",
+      "method": "3-sigma, bins of ~2 km/s",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3",
+       "quote": "| H 13 CN    | J=8-7             |           147 |            690.552 | <18 (1,6)       | -                                      | -                               | <35 (1,5)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "35",
+       "tokens": [
+        "35"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=10-00"
+    ],
+    "region": "blue-shifted excess from western halo shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "Noticeably, strong lines of NH3 and OH are observed, where hydroxil is the brightest of all detected lines in this source."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "Noticeably, strong lines of NH3 and OH are observed, where hydroxil is the brightest of all detected lines in this source."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9",
+     "J=16-15 (not detected)"
+    ],
+    "region": "detached shell; red-shifted clump at 125 km/s",
+    "facility": "Herschel HIFI",
+    "observations": [
+     2,
+     4,
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=6-5",
+     "J=10-9 (not detected)",
+     "J=16-15 (not detected)"
+    ],
+    "region": "detached shell",
+    "facility": "Herschel HIFI",
+    "observations": [
+     1,
+     3,
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 4",
+     "quote": "| 13 CO     | J=6-5             |           111 |            661.067 | 136(7) (3)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O 11,0-10,1",
+     "o-H2O 32,1-31,2",
+     "p-H2O 11,1-00,0"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0,
+     3,
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2 J=3/2-1/2"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "species": "NH3",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "JK=10-00"
+    ],
+    "region": "",
+    "facility": "Herschel HIFI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Fig. A.4 caption",
+     "quote": "The ticks displayed for NH3 , 13 CO J=10-9, 12 CO J=16-15 and 13 CO J=16-15 illustrate the expected position of these lines, despite their non-detection."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "spectral_type",
+    "value": "M2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "distance",
+    "value": "150",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.15,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "150"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "luminosity",
+    "value": "4 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.6,
+    "origin": "adopted",
+    "cited": "Mauron & Josselin (2011)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4",
+      "10",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "mass_loss_rate",
+    "value": "2e-7",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 2e-07,
+    "origin": "adopted",
+    "cited": "De Beck et al. 2010",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Schuster et al. (2009)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Schuster et al. (2009)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "6 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.78,
+    "origin": "adopted",
+    "cited": "Schuster et al. (2009)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6",
+      "10",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "8.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 8.7e-05,
+    "origin": "adopted",
+    "cited": "De Beck et al. 2010",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 0,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR, peak of 658 GHz maser",
+    "audit": {
+     "tokens": [
+      "0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "F8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "5000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "luminosity",
+    "value": "7 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.85,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "7",
+      "10",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "inner shell; outer shell 1.2e-4 M_sun/yr",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 37,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "inner shell; outer shell 25 km/s",
+    "audit": {
+     "tokens": [
+      "37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "spectral_type",
+    "value": "G5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hawkins et al. (1995), Reddy & Hrivnak (1999)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "distance",
+    "value": "6000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Hawkins et al. (1995), Reddy & Hrivnak (1999)",
+    "note": "assuming YHG nature",
+    "audit": {
+     "tokens": [
+      "6000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "luminosity",
+    "value": "6 10 5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.78,
+    "origin": "adopted",
+    "cited": "Hawkins et al. (1995), Reddy & Hrivnak (1999)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6",
+      "10",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "mass_loss_rate",
+    "value": "3e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.003,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "past maximum; dropped to ~4e-5 about 1200 yr ago",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "systemic_velocity",
+    "value": "100",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "1.2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00012,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "outer shell",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "outer shell",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "2.5e16-1.2e17",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "inner shell radii",
+    "audit": {
+     "tokens": [
+      "2.5",
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "2.2e17-5.2e17",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "outer shell radii",
+    "audit": {
+     "tokens": [
+      "2.2",
+      "5.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL2343",
+    "param": "mass_loss_rate",
+    "value": "4e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 4e-05,
+    "origin": "adopted",
+    "cited": "CC07",
+    "note": "after sharp drop about 1200 years ago",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "mass_loss_rate",
+    "value": "1e-7-1e-6",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 5.5e-07,
+    "origin": "adopted",
+    "cited": "Huggins et al. 1994, Mauron & Josselin 2011",
+    "note": "introduction; uncertain",
+    "audit": {
+     "tokens": [
+      "10-7",
+      "10-6"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2012,
+ "audit_summary": {
+  "exact": 36
+ }
+}

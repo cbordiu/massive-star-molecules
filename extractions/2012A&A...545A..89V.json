@@ -1,0 +1,882 @@
+{
+ "bibcode": "2012A&A...545A..89V",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "daab0405127c929c4217f9323516283d8569038ca98417d08a430e7b8a5de824",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 59546,
+    "sha256": "8dd2afa031678fca8e06c99308a695329507371ac88df7d224d71e66f49a9504"
+   }
+  },
+  "source_sha256": "8dd2afa031678fca8e06c99308a695329507371ac88df7d224d71e66f49a9504",
+  "started": "2026-10-06T18:16:30+00:00",
+  "finished": "2026-10-06T18:17:46+00:00",
+  "conversation_id": "fa134bf6-2df9-4aa4-b5da-186e2924e134",
+  "usage": {
+   "input_tokens": 76227,
+   "output_tokens": 6695,
+   "thinking_tokens": 1336,
+   "cache_read_tokens": 40809,
+   "cache_write_tokens": 35414,
+   "total_tokens": 82922,
+   "cost_usd": 0.4253898
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T18:17:20+00:00",
+    "seconds": 49.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "fa134bf6-2df9-4aa4-b5da-186e2924e134",
+    "usage": {
+     "input_tokens": 76227,
+     "output_tokens": 6695,
+     "thinking_tokens": 1336,
+     "cache_read_tokens": 40809,
+     "cache_write_tokens": 35414,
+     "total_tokens": 82922,
+     "cost_usd": 0.4253898
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "80677fecb9a64869760633a1fc89310e883cb40b2a82c7ddae5bc8b4d9e29856",
+   "notes": "Added the WR 113 stellar parameters from Table 1 (alternative distances, mass-loss rates and terminal velocities), the 2.3 kpc kinematic distance of Cloud 3, the inner-ring expansion velocity and dynamical age, the 1.0e5 yr Cloud 3 age from Sect. 5 and the Ser OB2 age used as the binary's lifetime; no molecular species or quantities were missing.",
+   "added": [
+    "parameter WR 113 distance=1.8",
+    "parameter WR 113 distance=2.5",
+    "parameter WR 113 distance=2.3",
+    "parameter WR 113 mass_loss_rate=< 5.6e-5",
+    "parameter WR 113 mass_loss_rate=2.0e-5",
+    "parameter WR 113 mass_loss_rate=2.4e-5",
+    "parameter WR 113 expansion_velocity=1400",
+    "parameter WR 113 expansion_velocity=5 - 10",
+    "parameter WR 113 age=(1.3 - 2.5) × 10^5",
+    "parameter WR 113 age=1.0e5",
+    "parameter WR 113 age=5e6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T18:17:46+00:00",
+     "seconds": 25.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "7c187edf-78bd-4699-a563-612950717b26",
+     "usage": {
+      "input_tokens": 64906,
+      "output_tokens": 3118,
+      "thinking_tokens": 721,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 61597,
+      "total_tokens": 68024,
+      "cost_usd": 0.5558054
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2012A&A...545A..89V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SEST 12CO(1-0) and (2-1) observations of a molecular cloud that it interprets as a wind-blown molecular half-shell expanding around the Wolf-Rayet star WR 113.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Morphological and kinematical properties suggest that Cloud 3 constitute a wind-blown molecular half-shell, which expands around WR 113."
+   }
+  },
+  "targets": [
+   "WR 113"
+  ],
+  "paper_notes": "The paper maps 12CO(1-0) and (2-1) with SEST, plus complementary NANTEN 12CO(1-0) data, around the WC8d+O binary WR 113 (CV Ser). It identifies Cloud 3 (+30 to +36 km/s) as a wind-blown half-shell, so one 12CO record was extracted with its excitation temperature, the derived H2 column density and the molecular mass. Clouds 1 and 2 are considered unrelated or foreground and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "WR 113"
+    ],
+    "facility": "SEST 115 GHz (12CO J=1-0)",
+    "spectral_coverage": "12CO(J=1-0) at 115 GHz; velocity range (-40,+70) km/s",
+    "sensitivity": "rms 0.25 K (Tmb) at 0.332 km/s",
+    "beam": "44\" (45\" in Table 3)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "High angular resolution 12 CO(J = 1→0) and 12 CO(J = 2→1) data at 115 and 230 GHz, respectively, were obtained with the"
+    }
+   },
+   {
+    "targets": [
+     "WR 113"
+    ],
+    "facility": "SEST 230 GHz (12CO J=2-1)",
+    "spectral_coverage": "12CO(J=2-1) at 230 GHz; velocity range (-7,+47) km/s",
+    "sensitivity": "rms 0.17 K (Tmb) at 0.221 km/s",
+    "beam": "22\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 3",
+     "quote": "| after smoothing (km s -1 ) rms noise (K) | 0.17         | 0.25         |"
+    }
+   },
+   {
+    "targets": [
+     "WR 113"
+    ],
+    "facility": "NANTEN 4-m (12CO J=1-0)",
+    "spectral_coverage": "12CO(1-0)",
+    "sensitivity": "",
+    "beam": "2.6'",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Complementary 12 CO(1-0) data obtained with the 4-m NANTEN millimeter-wave telescope of Nagoya University"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 113",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "Cloud 3, a wind-blown molecular half-shell (+30 to +36 km/s) around WR 113",
+    "facility": "SEST; NANTEN",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "From the 12CO(1-0) peak temperature, assuming optically thick emission; approximate value (~50 K) towards the brightest part of Cloud 3",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "Excitation temperatures of about ∼ 50 K are observed towards the brightest part of Cloud 3"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1600",
+      "error": "500",
+      "limit": "none",
+      "unit": "M_sun (H2)",
+      "method": "N(H2) = 1.9e20 I_CO conversion factor; d = 2.0 kpc",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5",
+       "quote": "The small value of the molecular mass (∼1600M⊙)"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4.1e21",
+      "error": "0.6e21",
+      "limit": "none",
+      "unit": "cm-2 (mean H2 column density)",
+      "method": "N(H2) = (1.9 ± 0.3) × 10^20 I_CO",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "H2 column density NH2 (10 21 cm -2 ) | 4.1 ± 0.6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The SEST data allowed us to identify a molecular component (Cloud 3) having velocities in the interval from ∼ +30 to +36 km s -1 which is most probably linked to the nebula."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 113",
+    "param": "spectral_type",
+    "value": "WC8d+O8-9IV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": ""
+   },
+   {
+    "target": "WR 113",
+    "param": "binarity",
+    "value": "eclipsing binary system CV Ser (WC8d + O8-9IV)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey & Niemela 1981",
+    "note": ""
+   },
+   {
+    "target": "WR 113",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Forbes 2000",
+    "note": "±0.6 kpc"
+   },
+   {
+    "target": "WR 113",
+    "param": "mass_loss_rate",
+    "value": "2.5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.5e-05,
+    "origin": "adopted",
+    "cited": "Nugis & Lamers 2000",
+    "note": "typical value for a WC8 star"
+   },
+   {
+    "target": "WR 113",
+    "param": "expansion_velocity",
+    "value": "1890",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 1890,
+    "origin": "adopted",
+    "cited": "Nugis & Lamers 2000",
+    "note": "wind terminal velocity"
+   },
+   {
+    "target": "WR 113",
+    "param": "expansion_velocity",
+    "value": "6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity of the molecular half-shell (Cloud 3)"
+   },
+   {
+    "target": "WR 113",
+    "param": "systemic_velocity",
+    "value": "35.5",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 35.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Cloud 3, ±1.0 km/s"
+   },
+   {
+    "target": "WR 113",
+    "param": "shell_mass",
+    "value": "1600",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 1600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular mass of Cloud 3, ±500"
+   },
+   {
+    "target": "WR 113",
+    "param": "shell_size",
+    "value": "4.0",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "linear size of Cloud 3, ±1.2 pc; radius about 2.3 pc"
+   },
+   {
+    "target": "WR 113",
+    "param": "age",
+    "value": "2e5",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 200000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of the molecular half-shell"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012A&A...545A..89V\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new SEST 12CO(1-0) and (2-1) observations of a molecular cloud that it interprets as a wind-blown molecular half-shell expanding around the Wolf-Rayet star WR 113.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Morphological and kinematical properties suggest that Cloud 3 constitute a wind-blown molecular half-shell, which expands around WR 113.\"}},\"targets\":[\"WR 113\"],\"paper_notes\":\"The paper maps 12CO(1-0) and (2-1) with SEST, plus complementary NANTEN 12CO(1-0) data, around the WC8d+O binary WR 113 (CV Ser). It identifies Cloud 3 (+30 to +36 km/s) as a wind-blown half-shell, so one 12CO record was extracted with its excitation temperature, the derived H2 column density and the molecular mass. Clouds 1 and 2 are considered unrelated or foreground and were not extracted.\",\"observations\":[{\"targets\":[\"WR 113\"],\"facility\":\"SEST 115 GHz (12CO J=1-0)\",\"spectral_coverage\":\"12CO(J=1-0) at 115 GHz; velocity range (-40,+70) km/s\",\"sensitivity\":\"rms 0.25 K (Tmb) at 0.332 km/s\",\"beam\":\"44\\\" (45\\\" in Table 3)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"High angular resolution 12 CO(J = 1→0) and 12 CO(J = 2→1) data at 115 and 230 GHz, respectively, were obtained with the\"}},{\"targets\":[\"WR 113\"],\"facility\":\"SEST 230 GHz (12CO J=2-1)\",\"spectral_coverage\":\"12CO(J=2-1) at 230 GHz; velocity range (-7,+47) km/s\",\"sensitivity\":\"rms 0.17 K (Tmb) at 0.221 km/s\",\"beam\":\"22\\\"\",\"evidence\":{\"page\":3,\"location\":\"Table 3\",\"quote\":\"| after smoothing (km s -1 ) rms noise (K) | 0.17         | 0.25         |\"}},{\"targets\":[\"WR 113\"],\"facility\":\"NANTEN 4-m (12CO J=1-0)\",\"spectral_coverage\":\"12CO(1-0)\",\"sensitivity\":\"\",\"beam\":\"2.6'\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Complementary 12 CO(1-0) data obtained with the 4-m NANTEN millimeter-wave telescope of Nagoya University\"}}],\"records\":[{\"target\":\"WR 113\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"Cloud 3, a wind-blown molecular half-shell (+30 to +36 km/s) around WR 113\",\"facility\":\"SEST; NANTEN\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"From the 12CO(1-0) peak temperature, assuming optically thick emission; approximate value (~50 K) towards the brightest part of Cloud 3\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"Excitation temperatures of about ∼ 50 K are observed towards the brightest part of Cloud 3\"}},{\"kind\":\"mass\",\"value\":\"1600\",\"error\":\"500\",\"limit\":\"none\",\"unit\":\"M_sun (H2)\",\"method\":\"N(H2) = 1.9e20 I_CO conversion factor; d = 2.0 kpc\",\"evidence\":{\"page\":7,\"location\":\"Sect. 5\",\"quote\":\"The small value of the molecular mass (∼1600M⊙)\"}},{\"kind\":\"other\",\"value\":\"4.1e21\",\"error\":\"0.6e21\",\"limit\":\"none\",\"unit\":\"cm-2 (mean H2 column density)\",\"method\":\"N(H2) = (1.9 ± 0.3) × 10^20 I_CO\",\"evidence\":{\"page\":6,\"location\":\"Table 4\",\"quote\":\"H2 column density NH2 (10 21 cm -2 ) | 4.1 ± 0.6\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The SEST data allowed us to identify a molecular component (Cloud 3) having velocities in the interval from ∼ +30 to +36 km s -1 which is most probably linked to the nebula.\"}}],\"stellar_parameters\":[{\"target\":\"WR 113\",\"param\":\"spectral_type\",\"value\":\"WC8d+O8-9IV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van der Hucht 2001\",\"note\":\"\"},{\"target\":\"WR 113\",\"param\":\"binarity\",\"value\":\"eclipsing binary system CV Ser (WC8d + O8-9IV)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Massey & Niemela 1981\",\"note\":\"\"},{\"target\":\"WR 113\",\"param\":\"distance\",\"value\":\"2.0\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"adopted\",\"cited\":\"Forbes 2000\",\"note\":\"±0.6 kpc\"},{\"target\":\"WR 113\",\"param\":\"mass_loss_rate\",\"value\":\"2.5e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000025,\"origin\":\"adopted\",\"cited\":\"Nugis & Lamers 2000\",\"note\":\"typical value for a WC8 star\"},{\"target\":\"WR 113\",\"param\":\"expansion_velocity\",\"value\":\"1890\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":1890,\"origin\":\"adopted\",\"cited\":\"Nugis & Lamers 2000\",\"note\":\"wind terminal velocity\"},{\"target\":\"WR 113\",\"param\":\"expansion_velocity\",\"value\":\"6\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"expansion velocity of the molecular half-shell (Cloud 3)\"},{\"target\":\"WR 113\",\"param\":\"systemic_velocity\",\"value\":\"35.5\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":35.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Cloud 3, ±1.0 km/s\"},{\"target\":\"WR 113\",\"param\":\"shell_mass\",\"value\":\"1600\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":1600,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"molecular mass of Cloud 3, ±500\"},{\"target\":\"WR 113\",\"param\":\"shell_size\",\"value\":\"4.0\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"linear size of Cloud 3, ±1.2 pc; radius about 2.3 pc\"},{\"target\":\"WR 113\",\"param\":\"age\",\"value\":\"2e5\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":200000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"dynamical age of the molecular half-shell\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012A&A...545A..89V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SEST 12CO(1-0) and (2-1) observations of a molecular cloud that it interprets as a wind-blown molecular half-shell expanding around the Wolf-Rayet star WR 113.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Morphological and kinematical properties suggest that Cloud 3 constitute a wind-blown molecular half-shell, which expands around WR 113."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "WR 113"
+  ],
+  "paper_notes": "The paper maps 12CO(1-0) and (2-1) with SEST, plus complementary NANTEN 12CO(1-0) data, around the WC8d+O binary WR 113 (CV Ser). It identifies Cloud 3 (+30 to +36 km/s) as a wind-blown half-shell, so one 12CO record was extracted with its excitation temperature, the derived H2 column density and the molecular mass. Clouds 1 and 2 are considered unrelated or foreground and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "WR 113"
+    ],
+    "facility": "SEST 115 GHz (12CO J=1-0)",
+    "spectral_coverage": "12CO(J=1-0) at 115 GHz; velocity range (-40,+70) km/s",
+    "sensitivity": "rms 0.25 K (Tmb) at 0.332 km/s",
+    "beam": "44\" (45\" in Table 3)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "High angular resolution 12 CO(J = 1→0) and 12 CO(J = 2→1) data at 115 and 230 GHz, respectively, were obtained with the"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "WR 113"
+    ],
+    "facility": "SEST 230 GHz (12CO J=2-1)",
+    "spectral_coverage": "12CO(J=2-1) at 230 GHz; velocity range (-7,+47) km/s",
+    "sensitivity": "rms 0.17 K (Tmb) at 0.221 km/s",
+    "beam": "22\"",
+    "evidence": {
+     "page": 3,
+     "location": "Table 3",
+     "quote": "| after smoothing (km s -1 ) rms noise (K) | 0.17         | 0.25         |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "WR 113"
+    ],
+    "facility": "NANTEN 4-m (12CO J=1-0)",
+    "spectral_coverage": "12CO(1-0)",
+    "sensitivity": "",
+    "beam": "2.6'",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Complementary 12 CO(1-0) data obtained with the 4-m NANTEN millimeter-wave telescope of Nagoya University"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 113",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "Cloud 3, a wind-blown molecular half-shell (+30 to +36 km/s) around WR 113",
+    "facility": "SEST; NANTEN",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "From the 12CO(1-0) peak temperature, assuming optically thick emission; approximate value (~50 K) towards the brightest part of Cloud 3",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "Excitation temperatures of about ∼ 50 K are observed towards the brightest part of Cloud 3"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "1600",
+      "error": "500",
+      "limit": "none",
+      "unit": "M_sun (H2)",
+      "method": "N(H2) = 1.9e20 I_CO conversion factor; d = 2.0 kpc",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5",
+       "quote": "The small value of the molecular mass (∼1600M⊙)"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "4.1e21",
+      "error": "0.6e21",
+      "limit": "none",
+      "unit": "cm-2 (mean H2 column density)",
+      "method": "N(H2) = (1.9 ± 0.3) × 10^20 I_CO",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "H2 column density NH2 (10 21 cm -2 ) | 4.1 ± 0.6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The SEST data allowed us to identify a molecular component (Cloud 3) having velocities in the interval from ∼ +30 to +36 km s -1 which is most probably linked to the nebula."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1600",
+       "tokens": [
+        "1600"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.1e21",
+       "tokens": [
+        "4.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 113",
+    "param": "spectral_type",
+    "value": "WC8d+O8-9IV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "binarity",
+    "value": "eclipsing binary system CV Ser (WC8d + O8-9IV)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey & Niemela 1981",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Forbes 2000",
+    "note": "±0.6 kpc",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "mass_loss_rate",
+    "value": "2.5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.5e-05,
+    "origin": "adopted",
+    "cited": "Nugis & Lamers 2000",
+    "note": "typical value for a WC8 star",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "expansion_velocity",
+    "value": "1890",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 1890,
+    "origin": "adopted",
+    "cited": "Nugis & Lamers 2000",
+    "note": "wind terminal velocity",
+    "audit": {
+     "tokens": [
+      "1890"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "expansion_velocity",
+    "value": "6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity of the molecular half-shell (Cloud 3)",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "systemic_velocity",
+    "value": "35.5",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 35.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Cloud 3, ±1.0 km/s",
+    "audit": {
+     "tokens": [
+      "35.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "shell_mass",
+    "value": "1600",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 1600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular mass of Cloud 3, ±500",
+    "audit": {
+     "tokens": [
+      "1600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "shell_size",
+    "value": "4.0",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "linear size of Cloud 3, ±1.2 pc; radius about 2.3 pc",
+    "audit": {
+     "tokens": [
+      "4.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "age",
+    "value": "2e5",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 200000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of the molecular half-shell",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "distance",
+    "value": "1.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "van der Hucht (2001)",
+    "note": "Table 1 catalogued distance",
+    "audit": {
+     "tokens": [
+      "1.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "distance",
+    "value": "2.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "Esteban & Rosado (1995); Nugis & Lamers (2000)",
+    "note": "Table 1 catalogued distance",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "near kinematical distance of Cloud 3, ±0.5 kpc (Brand & Blitz 1993 rotation model)",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "mass_loss_rate",
+    "value": "< 5.6e-5",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 5.6e-05,
+    "origin": "adopted",
+    "cited": "Leitherer et al. (1997)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "5.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "mass_loss_rate",
+    "value": "2.0e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-05,
+    "origin": "adopted",
+    "cited": "Lamontagne et al. (1996)",
+    "note": "Table 1, ±0.3e-5",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "mass_loss_rate",
+    "value": "2.4e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.4e-05,
+    "origin": "adopted",
+    "cited": "Nugis & Lamers (2000)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "2.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "expansion_velocity",
+    "value": "1400",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 1400,
+    "origin": "adopted",
+    "cited": "Koesterke & Hamann (1995)",
+    "note": "wind terminal velocity, Table 1",
+    "audit": {
+     "tokens": [
+      "1400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "expansion_velocity",
+    "value": "5 - 10",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 7.5,
+    "origin": "adopted",
+    "cited": "Cappa et al. (2002)",
+    "note": "expansion velocity of the inner ionized ring",
+    "audit": {
+     "tokens": [
+      "5",
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "age",
+    "value": "(1.3 - 2.5) × 10^5",
+    "unit": "yr",
+    "limit": "range",
+    "numeric": 190000,
+    "origin": "adopted",
+    "cited": "Cappa et al. (2002)",
+    "note": "dynamical age of the inner ionized shell",
+    "audit": {
+     "tokens": [
+      "1.3",
+      "2.5",
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "age",
+    "value": "1.0e5",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 100000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of Cloud 3 quoted in Sect. 5 (Sect. 6 gives ~2e5 yr)",
+    "audit": {
+     "tokens": [
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 113",
+    "param": "age",
+    "value": "5e6",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 5000000,
+    "origin": "adopted",
+    "cited": "Forbes 2000",
+    "note": "age of Ser OB2, adopted as lifetime of the binary system",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2012,
+ "audit_summary": {
+  "exact": 1
+ }
+}

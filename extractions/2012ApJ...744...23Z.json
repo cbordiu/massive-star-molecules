@@ -1,0 +1,559 @@
+{
+ "bibcode": "2012ApJ...744...23Z",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "3bb89a92177ec1c8a58917ee13d92085d12d0ba1ee5e822d6f4c055d010ecf34",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 69962,
+    "sha256": "113b8428f5b6e03e256763089aa6f186d7289d98bf954dfcc7ce4b9087849164"
+   }
+  },
+  "source_sha256": "113b8428f5b6e03e256763089aa6f186d7289d98bf954dfcc7ce4b9087849164",
+  "started": "2026-10-06T18:22:34+00:00",
+  "finished": "2026-10-06T18:23:07+00:00",
+  "conversation_id": "e6149d61-b53d-4cde-b854-95f728408722",
+  "usage": {
+   "input_tokens": 37148,
+   "output_tokens": 2527,
+   "thinking_tokens": 506,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 32359,
+   "total_tokens": 39675,
+   "cost_usd": 0.31037739999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T18:22:55+00:00",
+    "seconds": 20.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "e6149d61-b53d-4cde-b854-95f728408722",
+    "usage": {
+     "input_tokens": 37148,
+     "output_tokens": 2527,
+     "thinking_tokens": 506,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 32359,
+     "total_tokens": 39675,
+     "cost_usd": 0.31037739999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "a9cfdbbaab8dc90794388fcb4ae671c57ef3d4ab01dbceed0d07e841bf6e744a",
+   "notes": "Added stellar parameters only: the 25 M_sun evolutionary-track initial mass, the 10 mas stellar radius from Monnier et al. (2000) and the traditional 1.5 kpc distance from Lada & Reid (1978); no molecular records were missing.",
+   "added": [
+    "parameter VY CMa initial_mass=25",
+    "parameter VY CMa radius=10",
+    "parameter VY CMa distance=1.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T18:23:07+00:00",
+     "seconds": 12.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "e0a17649-4e34-4f9c-9b59-c25e0b5cec0a",
+     "usage": {
+      "input_tokens": 66401,
+      "output_tokens": 1172,
+      "thinking_tokens": 301,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 63092,
+      "total_tokens": 67573,
+      "cost_usd": 0.5288454
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2012ApJ...744...23Z",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLBA and VLA observations of 43 GHz SiO maser emission in the circumstellar envelope of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report astrometric results of phase-referencing very long baseline interferometry observations of 43 GHz SiO maser emission toward the red hypergiant VY Canis Majoris (VY CMa) using the Very Long Baseline Array (VLBA)."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper uses multi-epoch VLBA and VLA observations of the SiO v=1 J=1-0 maser toward VY CMa for astrometry (parallax, proper motion) and maser kinematics. Only an SiO maser record was extracted. The APEX CO(3-2) map traces the surrounding molecular cloud, comes from a private communication and is not circumstellar, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLBA 43 GHz",
+    "spectral_coverage": "SiO v = 1, J = 1 → 0 at 43.12208 GHz",
+    "sensitivity": "",
+    "beam": "0.5 × 0.2 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "We observed the v = 1, J = 1 → 0 SiO maser transition at a rest frequency of 43.12208 GHz toward VY CMa with 8 hr tracks on 2005 October 20, 2006 April 16 and September 29, and 2007 April 14."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLA A-configuration 43 GHz",
+    "spectral_coverage": "SiO v = 1, J = 1 → 0 at 43122.08 MHz (narrow 6.25 MHz band covering VLSR -5 to 40 km/s)",
+    "sensitivity": "rms 0.69 Jy beam-1 (integrated narrowband image)",
+    "beam": "50 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "We used a dual IF band setup with a narrow (6.25 MHz) band covering an LSR velocity range of -5 to 40 km s -1 for the v = 1, J = 1 → 0 SiO maser line (rest frequency of 43122.08 MHz)"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1 → 0"
+    ],
+    "region": "inner circumstellar envelope; partial ring-like and spoke-like maser features with a total extent of ~80 mas",
+    "facility": "VLBA; VLA",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Figure 1 shows the interferometer spectra of SiO maser emission observed with a long VLBA baseline at all four epochs. The SiO maser emission spans a VLSR range of about 6-42 km s -1 ."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.20",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "trigonometric parallax 0.83 ± 0.08 mas; +0.13 -0.10 kpc"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008a)",
+    "note": "from the VERA H2O maser parallax; cited for comparison"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Menten et al. (2006)",
+    "note": "VLSR of the star"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SiO maser expansion speed at the origin (± 1), with a gradient of 0.09 km s-1 AU-1"
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Monnier et al. (2000)",
+    "note": "stellar mass adopted for the ballistic-orbit model"
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008a)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3650",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3650,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "age",
+    "value": "8.2",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from an evolutionary track for a 25 M_sun star (Meynet & Maeder 2003)"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012ApJ...744...23Z\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLBA and VLA observations of 43 GHz SiO maser emission in the circumstellar envelope of the red hypergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report astrometric results of phase-referencing very long baseline interferometry observations of 43 GHz SiO maser emission toward the red hypergiant VY Canis Majoris (VY CMa) using the Very Long Baseline Array (VLBA).\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper uses multi-epoch VLBA and VLA observations of the SiO v=1 J=1-0 maser toward VY CMa for astrometry (parallax, proper motion) and maser kinematics. Only an SiO maser record was extracted. The APEX CO(3-2) map traces the surrounding molecular cloud, comes from a private communication and is not circumstellar, so it was not extracted.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"VLBA 43 GHz\",\"spectral_coverage\":\"SiO v = 1, J = 1 → 0 at 43.12208 GHz\",\"sensitivity\":\"\",\"beam\":\"0.5 × 0.2 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"We observed the v = 1, J = 1 → 0 SiO maser transition at a rest frequency of 43.12208 GHz toward VY CMa with 8 hr tracks on 2005 October 20, 2006 April 16 and September 29, and 2007 April 14.\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"VLA A-configuration 43 GHz\",\"spectral_coverage\":\"SiO v = 1, J = 1 → 0 at 43122.08 MHz (narrow 6.25 MHz band covering VLSR -5 to 40 km/s)\",\"sensitivity\":\"rms 0.69 Jy beam-1 (integrated narrowband image)\",\"beam\":\"50 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.2\",\"quote\":\"We used a dual IF band setup with a narrow (6.25 MHz) band covering an LSR velocity range of -5 to 40 km s -1 for the v = 1, J = 1 → 0 SiO maser line (rest frequency of 43122.08 MHz)\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v = 1, J = 1 → 0\"],\"region\":\"inner circumstellar envelope; partial ring-like and spoke-like maser features with a total extent of ~80 mas\",\"facility\":\"VLBA; VLA\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Figure 1 shows the interferometer spectra of SiO maser emission observed with a long VLBA baseline at all four epochs. The SiO maser emission spans a VLSR range of about 6-42 km s -1 .\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.20\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"trigonometric parallax 0.83 ± 0.08 mas; +0.13 -0.10 kpc\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.14\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.14,\"origin\":\"adopted\",\"cited\":\"Choi et al. (2008a)\",\"note\":\"from the VERA H2O maser parallax; cited for comparison\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"Menten et al. (2006)\",\"note\":\"VLSR of the star\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"2\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SiO maser expansion speed at the origin (± 1), with a gradient of 0.09 km s-1 AU-1\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (2000)\",\"note\":\"stellar mass adopted for the ballistic-orbit model\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.48,\"origin\":\"adopted\",\"cited\":\"Choi et al. (2008a)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3650\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3650,\"origin\":\"adopted\",\"cited\":\"Massey et al. (2006)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"age\",\"value\":\"8.2\",\"unit\":\"Myr\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from an evolutionary track for a 25 M_sun star (Meynet & Maeder 2003)\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012ApJ...744...23Z",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLBA and VLA observations of 43 GHz SiO maser emission in the circumstellar envelope of the red hypergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report astrometric results of phase-referencing very long baseline interferometry observations of 43 GHz SiO maser emission toward the red hypergiant VY Canis Majoris (VY CMa) using the Very Long Baseline Array (VLBA)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper uses multi-epoch VLBA and VLA observations of the SiO v=1 J=1-0 maser toward VY CMa for astrometry (parallax, proper motion) and maser kinematics. Only an SiO maser record was extracted. The APEX CO(3-2) map traces the surrounding molecular cloud, comes from a private communication and is not circumstellar, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLBA 43 GHz",
+    "spectral_coverage": "SiO v = 1, J = 1 → 0 at 43.12208 GHz",
+    "sensitivity": "",
+    "beam": "0.5 × 0.2 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "We observed the v = 1, J = 1 → 0 SiO maser transition at a rest frequency of 43.12208 GHz toward VY CMa with 8 hr tracks on 2005 October 20, 2006 April 16 and September 29, and 2007 April 14."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLA A-configuration 43 GHz",
+    "spectral_coverage": "SiO v = 1, J = 1 → 0 at 43122.08 MHz (narrow 6.25 MHz band covering VLSR -5 to 40 km/s)",
+    "sensitivity": "rms 0.69 Jy beam-1 (integrated narrowband image)",
+    "beam": "50 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "We used a dual IF band setup with a narrow (6.25 MHz) band covering an LSR velocity range of -5 to 40 km s -1 for the v = 1, J = 1 → 0 SiO maser line (rest frequency of 43122.08 MHz)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 1 → 0"
+    ],
+    "region": "inner circumstellar envelope; partial ring-like and spoke-like maser features with a total extent of ~80 mas",
+    "facility": "VLBA; VLA",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Figure 1 shows the interferometer spectra of SiO maser emission observed with a long VLBA baseline at all four epochs. The SiO maser emission spans a VLSR range of about 6-42 km s -1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.20",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "trigonometric parallax 0.83 ± 0.08 mas; +0.13 -0.10 kpc",
+    "audit": {
+     "tokens": [
+      "1.20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008a)",
+    "note": "from the VERA H2O maser parallax; cited for comparison",
+    "audit": {
+     "tokens": [
+      "1.14"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Menten et al. (2006)",
+    "note": "VLSR of the star",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SiO maser expansion speed at the origin (± 1), with a gradient of 0.09 km s-1 AU-1",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Monnier et al. (2000)",
+    "note": "stellar mass adopted for the ballistic-orbit model",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008a)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3650",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3650,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3650"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "age",
+    "value": "8.2",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from an evolutionary track for a 25 M_sun star (Meynet & Maeder 2003)",
+    "audit": {
+     "tokens": [
+      "8.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Meynet & Maeder 2003",
+    "note": "mass of the evolutionary track (solar metallicity, initial rotation 300 km s-1) used to derive the 8.2 Myr age",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "10",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. (2000)",
+    "note": "angular radius from mid-infrared observations; diameter of 20 mas also adopted",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": "'traditional' distance based on proximity to NGC 2362; the paper argues it is too large",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2012,
+ "audit_summary": {
+  "exact": 1
+ }
+}

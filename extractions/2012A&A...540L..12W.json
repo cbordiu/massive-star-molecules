@@ -1,0 +1,669 @@
+{
+ "bibcode": "2012A&A...540L..12W",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "736e9d89f556a584753d8c44fd33f9ae211701836bc896b6b274e56254f9e91b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 28610,
+    "sha256": "80c19ea4d99f63757dd42b68de1eb9bfb1d2eb49493ff7aec27dd4bcb5498639"
+   }
+  },
+  "source_sha256": "80c19ea4d99f63757dd42b68de1eb9bfb1d2eb49493ff7aec27dd4bcb5498639",
+  "started": "2026-10-06T18:12:53+00:00",
+  "finished": "2026-10-06T18:13:30+00:00",
+  "conversation_id": "cf5bc981-9f3b-49a3-9923-6dceee2cc707",
+  "usage": {
+   "input_tokens": 21358,
+   "output_tokens": 2949,
+   "thinking_tokens": 958,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 21356,
+   "total_tokens": 24307,
+   "cost_usd": 0.22983599999999998
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T18:13:18+00:00",
+    "seconds": 24.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "cf5bc981-9f3b-49a3-9923-6dceee2cc707",
+    "usage": {
+     "input_tokens": 21358,
+     "output_tokens": 2949,
+     "thinking_tokens": 958,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 21356,
+     "total_tokens": 24307,
+     "cost_usd": 0.22983599999999998
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "7b352bde70029f73855606e620798fb43f609d9f9ba3d6f606239ac8bce863a6",
+   "notes": "Added alternative initial and current masses from the evolutionary tracks, the M3/M4 spectral type taken from Houk & Smith-Moore and the approximate 1.2 kpc parallax distance; no molecular records were missing.",
+   "added": [
+    "parameter VY CMa initial_mass=32",
+    "parameter VY CMa current_mass=15",
+    "parameter VY CMa current_mass=19",
+    "parameter VY CMa spectral_type=M3/M4",
+    "parameter VY CMa distance=1.2"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T18:13:30+00:00",
+     "seconds": 12.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "26e8d966-fd15-4de1-a19c-2526d3b6ff9a",
+     "usage": {
+      "input_tokens": 34872,
+      "output_tokens": 1301,
+      "thinking_tokens": 312,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 34870,
+      "total_tokens": 36173,
+      "cost_usd": 0.304988
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2012A&A...540L..12W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "VLTI/AMBER spectro-interferometry shows extended molecular layers (MOLsphere) of H2O and CO around the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The visibility data indicate the presence of molecular layers of water vapor and CO in the extended atmosphere with an asymmetric morphology."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "Near-IR VLTI/AMBER spectro-interferometry (low resolution JHK and medium resolution K) of VY CMa shows extended, asymmetric H2O and CO layers that are not co-spatial. No molecular quantities are derived. 13CO is recorded only from a band-head label in Fig. 3.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLTI/AMBER Low-JHK",
+    "spectral_coverage": "1.22.5µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1 notes",
+     "quote": "The AMBER instrument modes are Low-JHK (range 1.22.5µm, spectral resolution R ∼ 30)"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLTI/AMBER MR-K 2.1",
+    "spectral_coverage": "1.92-2.26 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1 notes",
+     "quote": "MR-K 2.1 (1.92-2.26 µm, R ∼ 1500)"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLTI/AMBER MR-K 2.3",
+    "spectral_coverage": "2.12-2.47 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1 notes",
+     "quote": "MR-K 2.3 (2.12-2.47 µm, R ∼ 1500)"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "water bands at ~1.5 µm, ~1.9 µm, ~2.0 µm"
+    ],
+    "region": "extended molecular layer above the photosphere (asymmetric, possibly clumpy)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The uniform disk diameter in the water band around 2.0µm is increased by ∼20% compared to the nearcontinuum bandpass at 2.20-2.25 µm"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "CO band-heads 2.3-2.5 µm"
+    ],
+    "region": "extended molecular layer above the photosphere (asymmetric, not co-spatial with H2O)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "in the CO band at 2.3-2.5 µm it is increased by up to ∼50%"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13C16O band-head"
+    ],
+    "region": "extended atmosphere",
+    "facility": "VLTI/AMBER MR-K 2.3",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Fig. 3, line labels",
+     "quote": "C16O\nC16O\nC16O13C16O"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.17",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.17,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008) and Zhang et al. (2012)",
+    "note": "average of two parallax measurements, +0.08 -0.07"
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2.7e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.43,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "± 0.4e5"
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3490",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3490,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "± 90 K"
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1420",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1420,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Rosseland radius ± 120"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M4 (M3-M4.5)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Teff with van Belle et al. (2009) calibration"
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "± 10, from Ekström et al. (2012) tracks"
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "17",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "± 8"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012A&A...540L..12W\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"VLTI/AMBER spectro-interferometry shows extended molecular layers (MOLsphere) of H2O and CO around the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The visibility data indicate the presence of molecular layers of water vapor and CO in the extended atmosphere with an asymmetric morphology.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"Near-IR VLTI/AMBER spectro-interferometry (low resolution JHK and medium resolution K) of VY CMa shows extended, asymmetric H2O and CO layers that are not co-spatial. No molecular quantities are derived. 13CO is recorded only from a band-head label in Fig. 3.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"VLTI/AMBER Low-JHK\",\"spectral_coverage\":\"1.22.5µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1 notes\",\"quote\":\"The AMBER instrument modes are Low-JHK (range 1.22.5µm, spectral resolution R ∼ 30)\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"VLTI/AMBER MR-K 2.1\",\"spectral_coverage\":\"1.92-2.26 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1 notes\",\"quote\":\"MR-K 2.1 (1.92-2.26 µm, R ∼ 1500)\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"VLTI/AMBER MR-K 2.3\",\"spectral_coverage\":\"2.12-2.47 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1 notes\",\"quote\":\"MR-K 2.3 (2.12-2.47 µm, R ∼ 1500)\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"water bands at ~1.5 µm, ~1.9 µm, ~2.0 µm\"],\"region\":\"extended molecular layer above the photosphere (asymmetric, possibly clumpy)\",\"facility\":\"VLTI/AMBER\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The uniform disk diameter in the water band around 2.0µm is increased by ∼20% compared to the nearcontinuum bandpass at 2.20-2.25 µm\"}},{\"target\":\"VY CMa\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"CO band-heads 2.3-2.5 µm\"],\"region\":\"extended molecular layer above the photosphere (asymmetric, not co-spatial with H2O)\",\"facility\":\"VLTI/AMBER\",\"observations\":[0,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"in the CO band at 2.3-2.5 µm it is increased by up to ∼50%\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"13C16O band-head\"],\"region\":\"extended atmosphere\",\"facility\":\"VLTI/AMBER MR-K 2.3\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Fig. 3, line labels\",\"quote\":\"C16O\\nC16O\\nC16O13C16O\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.17\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.17,\"origin\":\"adopted\",\"cited\":\"Choi et al. (2008) and Zhang et al. (2012)\",\"note\":\"average of two parallax measurements, +0.08 -0.07\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"2.7e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.43,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"± 0.4e5\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3490\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3490,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"± 90 K\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1420\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1420,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Rosseland radius ± 120\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M4 (M3-M4.5)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from Teff with van Belle et al. (2009) calibration\"},{\"target\":\"VY CMa\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"± 10, from Ekström et al. (2012) tracks\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"17\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":17,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"± 8\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012A&A...540L..12W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "VLTI/AMBER spectro-interferometry shows extended molecular layers (MOLsphere) of H2O and CO around the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The visibility data indicate the presence of molecular layers of water vapor and CO in the extended atmosphere with an asymmetric morphology."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "Near-IR VLTI/AMBER spectro-interferometry (low resolution JHK and medium resolution K) of VY CMa shows extended, asymmetric H2O and CO layers that are not co-spatial. No molecular quantities are derived. 13CO is recorded only from a band-head label in Fig. 3.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLTI/AMBER Low-JHK",
+    "spectral_coverage": "1.22.5µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1 notes",
+     "quote": "The AMBER instrument modes are Low-JHK (range 1.22.5µm, spectral resolution R ∼ 30)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLTI/AMBER MR-K 2.1",
+    "spectral_coverage": "1.92-2.26 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1 notes",
+     "quote": "MR-K 2.1 (1.92-2.26 µm, R ∼ 1500)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLTI/AMBER MR-K 2.3",
+    "spectral_coverage": "2.12-2.47 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1 notes",
+     "quote": "MR-K 2.3 (2.12-2.47 µm, R ∼ 1500)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "water bands at ~1.5 µm, ~1.9 µm, ~2.0 µm"
+    ],
+    "region": "extended molecular layer above the photosphere (asymmetric, possibly clumpy)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The uniform disk diameter in the water band around 2.0µm is increased by ∼20% compared to the nearcontinuum bandpass at 2.20-2.25 µm"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "CO band-heads 2.3-2.5 µm"
+    ],
+    "region": "extended molecular layer above the photosphere (asymmetric, not co-spatial with H2O)",
+    "facility": "VLTI/AMBER",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "in the CO band at 2.3-2.5 µm it is increased by up to ∼50%"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13C16O band-head"
+    ],
+    "region": "extended atmosphere",
+    "facility": "VLTI/AMBER MR-K 2.3",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Fig. 3, line labels",
+     "quote": "C16O\nC16O\nC16O13C16O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.17",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.17,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008) and Zhang et al. (2012)",
+    "note": "average of two parallax measurements, +0.08 -0.07",
+    "audit": {
+     "tokens": [
+      "1.17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "2.7e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.43,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "± 0.4e5",
+    "audit": {
+     "tokens": [
+      "2.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3490",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3490,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "± 90 K",
+    "audit": {
+     "tokens": [
+      "3490"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1420",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1420,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Rosseland radius ± 120",
+    "audit": {
+     "tokens": [
+      "1420"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M4 (M3-M4.5)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Teff with van Belle et al. (2009) calibration",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "± 10, from Ekström et al. (2012) tracks",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "17",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "± 8",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "initial_mass",
+    "value": "32",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 32,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "alternative from Ekström et al. (2012) tracks without rotation (25 M_sun with rotation)",
+    "audit": {
+     "tokens": [
+      "32"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "current mass for 25 M_sun track with rotation (Ekström et al. 2012)",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "19",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "current mass for 32 M_sun track without rotation (Ekström et al. 2012)",
+    "audit": {
+     "tokens": [
+      "19"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M3/M4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Houk & Smith-Moore (1988)",
+    "note": "classification as used in Simbad, consistent with derived M4",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008) and Zhang et al. (2012)",
+    "note": "'about 1.2 kpc' from parallax measurements, stated in introduction",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2012,
+ "audit_summary": {
+  "exact": 3
+ }
+}

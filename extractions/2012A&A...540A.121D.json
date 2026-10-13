@@ -1,0 +1,681 @@
+{
+ "bibcode": "2012A&A...540A.121D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "29afdf505074524a1ea108c4e4726ef84d10c37485f6570da83d6d0c34a0cab3",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 65352,
+    "sha256": "220686e47b1a0c6a4b3e6600d61b03c905771186b863e47c71849e08c9ebb0a5"
+   }
+  },
+  "source_sha256": "220686e47b1a0c6a4b3e6600d61b03c905771186b863e47c71849e08c9ebb0a5",
+  "started": "2026-10-06T18:13:15+00:00",
+  "finished": "2026-10-06T18:14:12+00:00",
+  "conversation_id": "d2810ccd-22f8-4a3d-b4cd-9c5e36843384",
+  "usage": {
+   "input_tokens": 79730,
+   "output_tokens": 6486,
+   "thinking_tokens": 1061,
+   "cache_read_tokens": 42660,
+   "cache_write_tokens": 37066,
+   "total_tokens": 86216,
+   "cost_usd": 0.43479599999999996
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T18:14:03+00:00",
+    "seconds": 47.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d2810ccd-22f8-4a3d-b4cd-9c5e36843384",
+    "usage": {
+     "input_tokens": 79730,
+     "output_tokens": 6486,
+     "thinking_tokens": 1061,
+     "cache_read_tokens": 42660,
+     "cache_write_tokens": 37066,
+     "total_tokens": 86216,
+     "cost_usd": 0.43479599999999996
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c8f8ca59e5a50421b30fa5838cdc6076945e1b98e9c4294e4d4b607292470b8e",
+   "notes": "I added two stellar parameters for WR 55: the adopted wind terminal velocity (1960 km/s) and the dynamical age of the molecular belt derived in this paper (1.3e6 yr); no molecular records were missing.",
+   "added": [
+    "parameter WR 55 expansion_velocity=1960",
+    "parameter WR 55 age=1.3e6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T18:14:12+00:00",
+     "seconds": 9.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "f87fb5c5-6a3e-454b-a083-5ed862b0e6cb",
+     "usage": {
+      "input_tokens": 68542,
+      "output_tokens": 819,
+      "thinking_tokens": 299,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 65233,
+      "total_tokens": 69361,
+      "cost_usd": 0.5389134
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2012A&A...540A.121D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new NANTEN 12CO(1-0) observations of molecular gas forming an expanding ring around the WN7 star WR 55, which drives it through its wind, within the ring nebula RCW 78.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "A molecular gas component in the velocity range from ∼ -58 to -45 km s -1 , compatible with the velocity of the ionized gas, was found to be associated with the optical nebula. Adopting a distance of ∼ 5 kpc, the mass of this molecular component is about 3.4 × 10 4 M⊙."
+   }
+  },
+  "targets": [
+   "WR 55"
+  ],
+  "paper_notes": "The paper maps 12CO(1-0) with NANTEN around WR 55 and the ring nebula RCW 78 and finds a swept-up molecular belt (concentrations C2–C5) expanding at about 5 km/s, driven by WR 55. Concentration C1 is probably linked to HD 117797, and the gas at -40.7 and -29.3 km/s is unrelated background or foreground gas, so neither is attributed to WR 55. One 12CO record was extracted.",
+  "observations": [
+   {
+    "targets": [
+     "WR 55"
+    ],
+    "facility": "NANTEN 4-m",
+    "spectral_coverage": "12 CO (J=1→0) at 115 GHz",
+    "sensitivity": "rms noise of ∼0.3 K (T*R), velocity resolution ∼0.055 km/s",
+    "beam": "2'.6",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Typically, the integration time per point was 16s resulting in an rms noise of ∼0.3 K."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 55",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1→0"
+    ],
+    "region": "Expanding ring-like molecular belt (MB, concentrations C2–C5) partially surrounding WR 55 and correlated with the RCW 78 Hα nebula; C1 is probably associated with HD 117797 instead",
+    "facility": "NANTEN",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "3.4e4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "N(H2) = 1.9e20 I(12CO) conversion, d ~5 kpc",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Adopting a distance of ∼ 5 kpc, the mass of this molecular component is about 3.4 × 10 4 M⊙."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.2e21 - 4.0e21",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2 (H2)",
+      "method": "N(H2) from the I(12CO) conversion factor",
+      "components": "4 concentrations C2–C5 of the molecular belt, Table 1",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| NH2 (10 21 cm -2 ) | 0.9 ± 0.2   | 3.3 ± 0.5   | 4.0 ± 0.6   | 2.2 ± 0.3   | 3.9 ± 0.7    |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| NH2 (10 21 cm -2 ) | 0.9 ± 0.2   | 3.3 ± 0.5   | 4.0 ± 0.6   | 2.2 ± 0.3   | 3.9 ± 0.7    |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "8.9 - 11.1",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "optically thick 12CO, filling factor of unity (lower limits)",
+      "components": "4 concentrations C2–C5, Table 1",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| ¯ Texc (K)         | 7.6         | 8.9         | 10.2        | 9.4         | 11.1         |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| ¯ Texc (K)         | 7.6         | 8.9         | 10.2        | 9.4         | 11.1         |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "91 - 118",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-3 (H2 volume density)",
+      "method": "from N(H2) and size",
+      "components": "4 concentrations C2–C5, Table 1",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| nH2 (cm -3 )       | 16 ± 5      | 118 ± 50    | 108 ± 42    | 91 ± 34     | 101 ± 41     |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| nH2 (cm -3 )       | 16 ± 5      | 118 ± 50    | 108 ± 42    | 91 ± 34     | 101 ± 41     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "In the velocity range from -58 to -46 km s -1 (upper left panel of Fig. 3) the molecular gas displays a very clumpy ringlike structure which has an excellent morphologic correlation with the Hα nebula"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 55",
+    "param": "spectral_type",
+    "value": "WN7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": ""
+   },
+   {
+    "target": "WR 55",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance of the associated CO component"
+   },
+   {
+    "target": "WR 55",
+    "param": "mass_loss_rate",
+    "value": "2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-05,
+    "origin": "adopted",
+    "cited": "Smith et al. 2002",
+    "note": ""
+   },
+   {
+    "target": "WR 55",
+    "param": "expansion_velocity",
+    "value": "5",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity of the molecular belt"
+   },
+   {
+    "target": "WR 55",
+    "param": "systemic_velocity",
+    "value": "-51",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -51,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Vsyst of the molecular belt"
+   },
+   {
+    "target": "WR 55",
+    "param": "shell_mass",
+    "value": "3.4e4",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 34000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular belt, ±1.3e4"
+   },
+   {
+    "target": "WR 55",
+    "param": "shell_size",
+    "value": "13",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": 13,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "major semiaxis of the molecular belt"
+   },
+   {
+    "target": "WR 55",
+    "param": "age",
+    "value": "5e5",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 500000,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "duration of the WN phase"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012A&A...540A.121D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new NANTEN 12CO(1-0) observations of molecular gas forming an expanding ring around the WN7 star WR 55, which drives it through its wind, within the ring nebula RCW 78.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"A molecular gas component in the velocity range from ∼ -58 to -45 km s -1 , compatible with the velocity of the ionized gas, was found to be associated with the optical nebula. Adopting a distance of ∼ 5 kpc, the mass of this molecular component is about 3.4 × 10 4 M⊙.\"}},\"targets\":[\"WR 55\"],\"paper_notes\":\"The paper maps 12CO(1-0) with NANTEN around WR 55 and the ring nebula RCW 78 and finds a swept-up molecular belt (concentrations C2–C5) expanding at about 5 km/s, driven by WR 55. Concentration C1 is probably linked to HD 117797, and the gas at -40.7 and -29.3 km/s is unrelated background or foreground gas, so neither is attributed to WR 55. One 12CO record was extracted.\",\"observations\":[{\"targets\":[\"WR 55\"],\"facility\":\"NANTEN 4-m\",\"spectral_coverage\":\"12 CO (J=1→0) at 115 GHz\",\"sensitivity\":\"rms noise of ∼0.3 K (T*R), velocity resolution ∼0.055 km/s\",\"beam\":\"2'.6\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Typically, the integration time per point was 16s resulting in an rms noise of ∼0.3 K.\"}}],\"records\":[{\"target\":\"WR 55\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1→0\"],\"region\":\"Expanding ring-like molecular belt (MB, concentrations C2–C5) partially surrounding WR 55 and correlated with the RCW 78 Hα nebula; C1 is probably associated with HD 117797 instead\",\"facility\":\"NANTEN\",\"observations\":[0],\"quantities\":[{\"kind\":\"mass\",\"value\":\"3.4e4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"N(H2) = 1.9e20 I(12CO) conversion, d ~5 kpc\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Adopting a distance of ∼ 5 kpc, the mass of this molecular component is about 3.4 × 10 4 M⊙.\"}},{\"kind\":\"column_density\",\"value\":\"2.2e21 - 4.0e21\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2 (H2)\",\"method\":\"N(H2) from the I(12CO) conversion factor\",\"components\":\"4 concentrations C2–C5 of the molecular belt, Table 1\",\"evidence\":{\"page\":8,\"location\":\"Table 1\",\"quote\":\"| NH2 (10 21 cm -2 ) | 0.9 ± 0.2   | 3.3 ± 0.5   | 4.0 ± 0.6   | 2.2 ± 0.3   | 3.9 ± 0.7    |\"},\"evidence_max\":{\"page\":8,\"location\":\"Table 1\",\"quote\":\"| NH2 (10 21 cm -2 ) | 0.9 ± 0.2   | 3.3 ± 0.5   | 4.0 ± 0.6   | 2.2 ± 0.3   | 3.9 ± 0.7    |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"8.9 - 11.1\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"optically thick 12CO, filling factor of unity (lower limits)\",\"components\":\"4 concentrations C2–C5, Table 1\",\"evidence\":{\"page\":8,\"location\":\"Table 1\",\"quote\":\"| ¯ Texc (K)         | 7.6         | 8.9         | 10.2        | 9.4         | 11.1         |\"},\"evidence_max\":{\"page\":8,\"location\":\"Table 1\",\"quote\":\"| ¯ Texc (K)         | 7.6         | 8.9         | 10.2        | 9.4         | 11.1         |\"}},{\"kind\":\"other\",\"value\":\"91 - 118\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-3 (H2 volume density)\",\"method\":\"from N(H2) and size\",\"components\":\"4 concentrations C2–C5, Table 1\",\"evidence\":{\"page\":8,\"location\":\"Table 1\",\"quote\":\"| nH2 (cm -3 )       | 16 ± 5      | 118 ± 50    | 108 ± 42    | 91 ± 34     | 101 ± 41     |\"},\"evidence_max\":{\"page\":8,\"location\":\"Table 1\",\"quote\":\"| nH2 (cm -3 )       | 16 ± 5      | 118 ± 50    | 108 ± 42    | 91 ± 34     | 101 ± 41     |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"In the velocity range from -58 to -46 km s -1 (upper left panel of Fig. 3) the molecular gas displays a very clumpy ringlike structure which has an excellent morphologic correlation with the Hα nebula\"}}],\"stellar_parameters\":[{\"target\":\"WR 55\",\"param\":\"spectral_type\",\"value\":\"WN7\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van der Hucht 2001\",\"note\":\"\"},{\"target\":\"WR 55\",\"param\":\"distance\",\"value\":\"5\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic distance of the associated CO component\"},{\"target\":\"WR 55\",\"param\":\"mass_loss_rate\",\"value\":\"2e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00002,\"origin\":\"adopted\",\"cited\":\"Smith et al. 2002\",\"note\":\"\"},{\"target\":\"WR 55\",\"param\":\"expansion_velocity\",\"value\":\"5\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"expansion velocity of the molecular belt\"},{\"target\":\"WR 55\",\"param\":\"systemic_velocity\",\"value\":\"-51\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-51,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Vsyst of the molecular belt\"},{\"target\":\"WR 55\",\"param\":\"shell_mass\",\"value\":\"3.4e4\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":34000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"molecular belt, ±1.3e4\"},{\"target\":\"WR 55\",\"param\":\"shell_size\",\"value\":\"13\",\"unit\":\"pc\",\"limit\":\"approx\",\"numeric\":13,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"major semiaxis of the molecular belt\"},{\"target\":\"WR 55\",\"param\":\"age\",\"value\":\"5e5\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":500000,\"origin\":\"adopted\",\"cited\":\"van der Hucht 2001\",\"note\":\"duration of the WN phase\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012A&A...540A.121D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new NANTEN 12CO(1-0) observations of molecular gas forming an expanding ring around the WN7 star WR 55, which drives it through its wind, within the ring nebula RCW 78.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "A molecular gas component in the velocity range from ∼ -58 to -45 km s -1 , compatible with the velocity of the ionized gas, was found to be associated with the optical nebula. Adopting a distance of ∼ 5 kpc, the mass of this molecular component is about 3.4 × 10 4 M⊙."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "WR 55"
+  ],
+  "paper_notes": "The paper maps 12CO(1-0) with NANTEN around WR 55 and the ring nebula RCW 78 and finds a swept-up molecular belt (concentrations C2–C5) expanding at about 5 km/s, driven by WR 55. Concentration C1 is probably linked to HD 117797, and the gas at -40.7 and -29.3 km/s is unrelated background or foreground gas, so neither is attributed to WR 55. One 12CO record was extracted.",
+  "observations": [
+   {
+    "targets": [
+     "WR 55"
+    ],
+    "facility": "NANTEN 4-m",
+    "spectral_coverage": "12 CO (J=1→0) at 115 GHz",
+    "sensitivity": "rms noise of ∼0.3 K (T*R), velocity resolution ∼0.055 km/s",
+    "beam": "2'.6",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Typically, the integration time per point was 16s resulting in an rms noise of ∼0.3 K."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 55",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1→0"
+    ],
+    "region": "Expanding ring-like molecular belt (MB, concentrations C2–C5) partially surrounding WR 55 and correlated with the RCW 78 Hα nebula; C1 is probably associated with HD 117797 instead",
+    "facility": "NANTEN",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "3.4e4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "N(H2) = 1.9e20 I(12CO) conversion, d ~5 kpc",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Adopting a distance of ∼ 5 kpc, the mass of this molecular component is about 3.4 × 10 4 M⊙."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.2e21 - 4.0e21",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2 (H2)",
+      "method": "N(H2) from the I(12CO) conversion factor",
+      "components": "4 concentrations C2–C5 of the molecular belt, Table 1",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| NH2 (10 21 cm -2 ) | 0.9 ± 0.2   | 3.3 ± 0.5   | 4.0 ± 0.6   | 2.2 ± 0.3   | 3.9 ± 0.7    |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| NH2 (10 21 cm -2 ) | 0.9 ± 0.2   | 3.3 ± 0.5   | 4.0 ± 0.6   | 2.2 ± 0.3   | 3.9 ± 0.7    |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "8.9 - 11.1",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "optically thick 12CO, filling factor of unity (lower limits)",
+      "components": "4 concentrations C2–C5, Table 1",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| ¯ Texc (K)         | 7.6         | 8.9         | 10.2        | 9.4         | 11.1         |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| ¯ Texc (K)         | 7.6         | 8.9         | 10.2        | 9.4         | 11.1         |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "91 - 118",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-3 (H2 volume density)",
+      "method": "from N(H2) and size",
+      "components": "4 concentrations C2–C5, Table 1",
+      "evidence": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| nH2 (cm -3 )       | 16 ± 5      | 118 ± 50    | 108 ± 42    | 91 ± 34     | 101 ± 41     |"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 1",
+       "quote": "| nH2 (cm -3 )       | 16 ± 5      | 118 ± 50    | 108 ± 42    | 91 ± 34     | 101 ± 41     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "In the velocity range from -58 to -46 km s -1 (upper left panel of Fig. 3) the molecular gas displays a very clumpy ringlike structure which has an excellent morphologic correlation with the Hα nebula"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3.4e4",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2e21 - 4.0e21",
+       "tokens": [
+        "2.2",
+        "4.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
+      },
+      {
+       "value": "8.9 - 11.1",
+       "tokens": [
+        "8.9",
+        "11.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
+      },
+      {
+       "value": "91 - 118",
+       "tokens": [
+        "91",
+        "118"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 55",
+    "param": "spectral_type",
+    "value": "WN7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 55",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance of the associated CO component",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 55",
+    "param": "mass_loss_rate",
+    "value": "2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-05,
+    "origin": "adopted",
+    "cited": "Smith et al. 2002",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 55",
+    "param": "expansion_velocity",
+    "value": "5",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity of the molecular belt",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 55",
+    "param": "systemic_velocity",
+    "value": "-51",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -51,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Vsyst of the molecular belt",
+    "audit": {
+     "tokens": [
+      "51"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 55",
+    "param": "shell_mass",
+    "value": "3.4e4",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 34000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular belt, ±1.3e4",
+    "audit": {
+     "tokens": [
+      "3.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 55",
+    "param": "shell_size",
+    "value": "13",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": 13,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "major semiaxis of the molecular belt",
+    "audit": {
+     "tokens": [
+      "13"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 55",
+    "param": "age",
+    "value": "5e5",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 500000,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "duration of the WN phase",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 55",
+    "param": "expansion_velocity",
+    "value": "1960",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 1960,
+    "origin": "adopted",
+    "cited": "Smith et al. 2002",
+    "note": "wind terminal velocity of WR 55",
+    "audit": {
+     "tokens": [
+      "1960"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 55",
+    "param": "age",
+    "value": "1.3e6",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 1300000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of the expanding molecular belt (MB), momentum-conserving case",
+    "audit": {
+     "tokens": [
+      "1.3"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2012,
+ "audit_summary": {
+  "exact": 1
+ }
+}

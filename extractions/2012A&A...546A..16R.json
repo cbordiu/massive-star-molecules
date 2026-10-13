@@ -1,0 +1,882 @@
+{
+ "bibcode": "2012A&A...546A..16R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "cfd1694ac039ebd6468674fa0d12abe98a26f8b3ad25f11984b1f1ddee1e87bd",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 360967,
+    "sha256": "ee95eee89577210ce3711af55fb7297038673f3904e04a60c068fbccc417e69d"
+   }
+  },
+  "source_sha256": "ee95eee89577210ce3711af55fb7297038673f3904e04a60c068fbccc417e69d",
+  "started": "2026-10-06T18:50:47+00:00",
+  "finished": "2026-10-06T18:51:36+00:00",
+  "conversation_id": "1c9e73f9-d486-4efa-a1b8-9ad397d31d42",
+  "usage": {
+   "input_tokens": 179162,
+   "output_tokens": 3286,
+   "thinking_tokens": 818,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 174373,
+   "total_tokens": 182448,
+   "cost_usd": 1.4616694
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-06T18:51:14+00:00",
+    "seconds": 26.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "1c9e73f9-d486-4efa-a1b8-9ad397d31d42",
+    "usage": {
+     "input_tokens": 179162,
+     "output_tokens": 3286,
+     "thinking_tokens": 818,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 174373,
+     "total_tokens": 182448,
+     "cost_usd": 1.4616694
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b55bd68938d1b26b44e4b0934f834d7b6cae01b32732655d079dc24c8840956f",
+   "notes": "No molecular records to add; added stellar parameters for VX Sgr and S Per: maser shell radii, inner-shell and other-epoch outer-shell expansion velocities, mass-loss rates in maser clouds (Table 5), and VX Sgr's 1.8 kpc distance from M03.",
+   "added": [
+    "parameter VX Sgr shell_size=85-355",
+    "parameter VX Sgr expansion_velocity=9.0",
+    "parameter VX Sgr expansion_velocity=20.5",
+    "parameter VX Sgr mass_loss_rate=1.7e-5",
+    "parameter VX Sgr distance=1.8",
+    "parameter S Per shell_size=30-175",
+    "parameter S Per expansion_velocity=8.5",
+    "parameter S Per expansion_velocity=16",
+    "parameter S Per mass_loss_rate=4.8e-5",
+    "parameter S Per expansion_velocity=10"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-06T18:51:36+00:00",
+     "seconds": 22.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "50117a48-182e-4ee8-8296-f991ebf0e590",
+     "usage": {
+      "input_tokens": 351088,
+      "output_tokens": 2170,
+      "thinking_tokens": 586,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 347779,
+      "total_tokens": 353258,
+      "cost_usd": 2.8263014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2012A&A...546A..16R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new multi-epoch MERLIN images of 22-GHz H2O masers around the red supergiants VX Sgr and S Per, together with Pushchino single-dish monitoring.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "22-GHz water masers around seven evolved stars were imaged using MERLIN, at sub-AU resolution."
+   }
+  },
+  "targets": [
+   "VX Sgr",
+   "S Per"
+  ],
+  "paper_notes": "The paper reports multi-epoch MERLIN imaging and Pushchino monitoring of 22-GHz H2O masers around seven evolved stars. Only the two red supergiants (VX Sgr and S Per) are evolved massive stars, so only they get records; the AGB stars are excluded. The records hold maser lines only, so no quantities were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr",
+     "S Per"
+    ],
+    "facility": "MERLIN 22 GHz",
+    "spectral_coverage": "22.235079 GHz H2O maser line (25 or 50 km s-1 velocity coverage)",
+    "sensitivity": "sigma_rms 42-51 mJy/beam (VX Sgr), 8-17 mJy/beam (S Per) per channel",
+    "beam": "40 x 20 mas (VX Sgr); 10 x 10 mas (S Per)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Radio interferometry observations were made using 5 antennas of MERLIN, longest baseline 217 km, centred on the 22.235079 GHz H2O maser line, corrected in the correlator to the VLSR of the source."
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr",
+     "S Per"
+    ],
+    "facility": "Pushchino radio telescope 22 GHz",
+    "spectral_coverage": "22-GHz H2O maser line",
+    "sensitivity": "~10 Jy limit (sigma_rms 2-4 Jy), 0.101 km s-1 resolution",
+    "beam": "",
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 4",
+     "quote": "The sensitivity limit is � 10 Jy (�rms 2-4 Jy) and the spectral resolution is 0.101 km s �1 (close to the MERLIN resolution of 0.105 km s �1 at most epochs)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22-GHz"
+    ],
+    "region": "thick, approximately spherical maser shell, 85-355 AU from the star",
+    "facility": "MERLIN; Pushchino",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 4 caption",
+     "quote": "Fig. 4. 22-GHz H2O maser components around VX Sgr imaged in 1994 and 1999."
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22-GHz"
+    ],
+    "region": "thick, approximately spherical maser shell, 30-175 AU from the star",
+    "facility": "MERLIN; Pushchino",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 5 caption",
+     "quote": "Fig. 5. 22-GHz H2O maser components around S Per imaged in 1994 and 1999."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1 type"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "-5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen (1986)",
+    "note": "LSR"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1570",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "adopted",
+    "cited": "Chen et al. (2007)",
+    "note": "most recent distance"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "distance used in the calculations"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "7.4",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": 7.4,
+    "origin": "adopted",
+    "cited": "Monnier et al. (2004)",
+    "note": "±0.7"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "7.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 7.2e-05,
+    "origin": "adopted",
+    "cited": "D10",
+    "note": "adjusted to the adopted distance"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "20.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer H2O maser shell limit, 1994"
+   },
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1 type"
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. (1987)",
+    "note": "LSR"
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2312",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.312,
+    "origin": "adopted",
+    "cited": "Mayne & Naylor (2008)",
+    "note": "most recent distance"
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2300",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": "distance used in the calculations"
+   },
+   {
+    "target": "S Per",
+    "param": "radius",
+    "value": "8",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "H94, Levesque et al. (2005)",
+    "note": "±3; average of values from spectral fits"
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "3.8e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.8e-05,
+    "origin": "adopted",
+    "cited": "van Loon et al. (2005)",
+    "note": "adjusted to the adopted distance"
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer H2O maser shell limit, 1999"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012A&A...546A..16R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new multi-epoch MERLIN images of 22-GHz H2O masers around the red supergiants VX Sgr and S Per, together with Pushchino single-dish monitoring.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"22-GHz water masers around seven evolved stars were imaged using MERLIN, at sub-AU resolution.\"}},\"targets\":[\"VX Sgr\",\"S Per\"],\"paper_notes\":\"The paper reports multi-epoch MERLIN imaging and Pushchino monitoring of 22-GHz H2O masers around seven evolved stars. Only the two red supergiants (VX Sgr and S Per) are evolved massive stars, so only they get records; the AGB stars are excluded. The records hold maser lines only, so no quantities were extracted.\",\"observations\":[{\"targets\":[\"VX Sgr\",\"S Per\"],\"facility\":\"MERLIN 22 GHz\",\"spectral_coverage\":\"22.235079 GHz H2O maser line (25 or 50 km s-1 velocity coverage)\",\"sensitivity\":\"sigma_rms 42-51 mJy/beam (VX Sgr), 8-17 mJy/beam (S Per) per channel\",\"beam\":\"40 x 20 mas (VX Sgr); 10 x 10 mas (S Per)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Radio interferometry observations were made using 5 antennas of MERLIN, longest baseline 217 km, centred on the 22.235079 GHz H2O maser line, corrected in the correlator to the VLSR of the source.\"}},{\"targets\":[\"VX Sgr\",\"S Per\"],\"facility\":\"Pushchino radio telescope 22 GHz\",\"spectral_coverage\":\"22-GHz H2O maser line\",\"sensitivity\":\"~10 Jy limit (sigma_rms 2-4 Jy), 0.101 km s-1 resolution\",\"beam\":\"\",\"evidence\":{\"page\":15,\"location\":\"Sect. 4\",\"quote\":\"The sensitivity limit is � 10 Jy (�rms 2-4 Jy) and the spectral resolution is 0.101 km s �1 (close to the MERLIN resolution of 0.105 km s �1 at most epochs).\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22-GHz\"],\"region\":\"thick, approximately spherical maser shell, 85-355 AU from the star\",\"facility\":\"MERLIN; Pushchino\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Fig. 4 caption\",\"quote\":\"Fig. 4. 22-GHz H2O maser components around VX Sgr imaged in 1994 and 1999.\"}},{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22-GHz\"],\"region\":\"thick, approximately spherical maser shell, 30-175 AU from the star\",\"facility\":\"MERLIN; Pushchino\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Fig. 5 caption\",\"quote\":\"Fig. 5. 22-GHz H2O maser components around S Per imaged in 1994 and 1999.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"RSG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1 type\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"-5.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-5.3,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen (1986)\",\"note\":\"LSR\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1570\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.57,\"origin\":\"adopted\",\"cited\":\"Chen et al. (2007)\",\"note\":\"most recent distance\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1700\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"distance used in the calculations\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"7.4\",\"unit\":\"AU\",\"limit\":\"none\",\"numeric\":7.4,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (2004)\",\"note\":\"±0.7\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"7.2e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000072,\"origin\":\"adopted\",\"cited\":\"D10\",\"note\":\"adjusted to the adopted distance\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"20.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer H2O maser shell limit, 1994\"},{\"target\":\"S Per\",\"param\":\"spectral_type\",\"value\":\"RSG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1 type\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"-38.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-38.5,\"origin\":\"adopted\",\"cited\":\"Diamond et al. (1987)\",\"note\":\"LSR\"},{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2312\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.312,\"origin\":\"adopted\",\"cited\":\"Mayne & Naylor (2008)\",\"note\":\"most recent distance\"},{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2300\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"distance used in the calculations\"},{\"target\":\"S Per\",\"param\":\"radius\",\"value\":\"8\",\"unit\":\"AU\",\"limit\":\"none\",\"numeric\":8,\"origin\":\"adopted\",\"cited\":\"H94, Levesque et al. (2005)\",\"note\":\"±3; average of values from spectral fits\"},{\"target\":\"S Per\",\"param\":\"mass_loss_rate\",\"value\":\"3.8e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000038,\"origin\":\"adopted\",\"cited\":\"van Loon et al. (2005)\",\"note\":\"adjusted to the adopted distance\"},{\"target\":\"S Per\",\"param\":\"expansion_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer H2O maser shell limit, 1999\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012A&A...546A..16R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new multi-epoch MERLIN images of 22-GHz H2O masers around the red supergiants VX Sgr and S Per, together with Pushchino single-dish monitoring.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "22-GHz water masers around seven evolved stars were imaged using MERLIN, at sub-AU resolution."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sgr",
+   "S Per"
+  ],
+  "paper_notes": "The paper reports multi-epoch MERLIN imaging and Pushchino monitoring of 22-GHz H2O masers around seven evolved stars. Only the two red supergiants (VX Sgr and S Per) are evolved massive stars, so only they get records; the AGB stars are excluded. The records hold maser lines only, so no quantities were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr",
+     "S Per"
+    ],
+    "facility": "MERLIN 22 GHz",
+    "spectral_coverage": "22.235079 GHz H2O maser line (25 or 50 km s-1 velocity coverage)",
+    "sensitivity": "sigma_rms 42-51 mJy/beam (VX Sgr), 8-17 mJy/beam (S Per) per channel",
+    "beam": "40 x 20 mas (VX Sgr); 10 x 10 mas (S Per)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Radio interferometry observations were made using 5 antennas of MERLIN, longest baseline 217 km, centred on the 22.235079 GHz H2O maser line, corrected in the correlator to the VLSR of the source."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr",
+     "S Per"
+    ],
+    "facility": "Pushchino radio telescope 22 GHz",
+    "spectral_coverage": "22-GHz H2O maser line",
+    "sensitivity": "~10 Jy limit (sigma_rms 2-4 Jy), 0.101 km s-1 resolution",
+    "beam": "",
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 4",
+     "quote": "The sensitivity limit is � 10 Jy (�rms 2-4 Jy) and the spectral resolution is 0.101 km s �1 (close to the MERLIN resolution of 0.105 km s �1 at most epochs)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 15
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22-GHz"
+    ],
+    "region": "thick, approximately spherical maser shell, 85-355 AU from the star",
+    "facility": "MERLIN; Pushchino",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 4 caption",
+     "quote": "Fig. 4. 22-GHz H2O maser components around VX Sgr imaged in 1994 and 1999."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22-GHz"
+    ],
+    "region": "thick, approximately spherical maser shell, 30-175 AU from the star",
+    "facility": "MERLIN; Pushchino",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 5 caption",
+     "quote": "Fig. 5. 22-GHz H2O maser components around S Per imaged in 1994 and 1999."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1 type",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "-5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen (1986)",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1570",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "adopted",
+    "cited": "Chen et al. (2007)",
+    "note": "most recent distance",
+    "audit": {
+     "tokens": [
+      "1570"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "distance used in the calculations",
+    "audit": {
+     "tokens": [
+      "1700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "7.4",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": 7.4,
+    "origin": "adopted",
+    "cited": "Monnier et al. (2004)",
+    "note": "±0.7",
+    "audit": {
+     "tokens": [
+      "7.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "7.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 7.2e-05,
+    "origin": "adopted",
+    "cited": "D10",
+    "note": "adjusted to the adopted distance",
+    "audit": {
+     "tokens": [
+      "7.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "20.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer H2O maser shell limit, 1994",
+    "audit": {
+     "tokens": [
+      "20.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1 type",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. (1987)",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "38.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2312",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.312,
+    "origin": "adopted",
+    "cited": "Mayne & Naylor (2008)",
+    "note": "most recent distance",
+    "audit": {
+     "tokens": [
+      "2312"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2300",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": "distance used in the calculations",
+    "audit": {
+     "tokens": [
+      "2300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "radius",
+    "value": "8",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "H94, Levesque et al. (2005)",
+    "note": "±3; average of values from spectral fits",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "3.8e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.8e-05,
+    "origin": "adopted",
+    "cited": "van Loon et al. (2005)",
+    "note": "adjusted to the adopted distance",
+    "audit": {
+     "tokens": [
+      "3.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer H2O maser shell limit, 1999",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "85-355",
+    "unit": "AU",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "22-GHz H2O maser shell inner-outer radii ri-ro over 1994 and 1999 epochs (Table 2)",
+    "audit": {
+     "tokens": [
+      "85",
+      "355"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "9.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner H2O maser shell limit vi, 1994 (10.0 in 1999)",
+    "audit": {
+     "tokens": [
+      "9.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "20.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer H2O maser shell limit vo, 1999",
+    "audit": {
+     "tokens": [
+      "20.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "1.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.7e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mass-loss rate in H2O maser clouds (Table 5)",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "M03",
+    "note": "±0.5 kpc, from agreement of trigonometric and proper-motion velocities",
+    "audit": {
+     "tokens": [
+      "1.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "30-175",
+    "unit": "AU",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "22-GHz H2O maser shell inner-outer radii ri-ro over 1994 and 1999 epochs (Table 2)",
+    "audit": {
+     "tokens": [
+      "30",
+      "175"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "8.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 8.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner H2O maser shell limit vi, 1999 (9.0 in 1994)",
+    "audit": {
+     "tokens": [
+      "8.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "16",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer H2O maser shell limit vo, 1994 (bandwidth probably insufficient)",
+    "audit": {
+     "tokens": [
+      "16"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "4.8e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 4.8e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mass-loss rate in H2O maser clouds (Table 5)",
+    "audit": {
+     "tokens": [
+      "4.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "10",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from proper motion of one matched maser feature (Fig. 22 right)",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2012,
+ "audit_summary": {
+  "exact": 2
+ }
+}
