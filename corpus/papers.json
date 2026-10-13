@@ -1,5 +1,715 @@
 [
  {
+  "bibcode": "2005A&A...436..155C",
+  "title": "H I bubbles surrounding southern optical ring nebulae: Anon (WR 23) and RCW 52",
+  "year": 2005,
+  "first_author": "Cappa, C.",
+  "second_author": "Niemela, V. S.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "436",
+  "page": "155",
+  "doi": "10.1051/0004-6361:20042344",
+  "arxiv": null,
+  "citations": 23,
+  "stars": [
+   "hd-92809"
+  ],
+  "target_ids": {
+   "WR 23": "hd-92809"
+  },
+  "search_year": 2005,
+  "control": false
+ },
+ {
+  "bibcode": "2005ApJ...629.1034V",
+  "title": "Discovery of CH and OH in the -513 km s<SUP>-1</SUP> Ejecta of η Carinae",
+  "year": 2005,
+  "first_author": "Verner, E.",
+  "second_author": "Bruhweiler, F.",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "629",
+  "page": "1034",
+  "doi": "10.1086/431917",
+  "arxiv": "astro-ph/0505353",
+  "citations": 13,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "Eta Carinae": "eta-car"
+  },
+  "search_year": 2005,
+  "control": false
+ },
+ {
+  "bibcode": "2005BAAA...48..308D",
+  "title": "12CO (J=1-0) images of the surroundings of three galactic Wolf-Rayet stars",
+  "year": 2005,
+  "first_author": "Duronea, N.",
+  "second_author": "Arnal, E. M.",
+  "n_authors": 2,
+  "journal": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+  "volume": "48",
+  "page": "308",
+  "doi": null,
+  "arxiv": null,
+  "citations": 0,
+  "stars": [
+   "wr-32",
+   "hd-95435",
+   "wr-91"
+  ],
+  "target_ids": {
+   "WR 32": "wr-32",
+   "WR 33": "hd-95435",
+   "WR 91": "wr-91"
+  },
+  "search_year": 2005,
+  "control": false
+ },
+ {
+  "bibcode": "2005MNRAS.362..681V",
+  "title": "An HI interstellar bubble surrounding WR85 and RCW118",
+  "year": 2005,
+  "first_author": "Vasquez, J.",
+  "second_author": "Cappa, C.",
+  "n_authors": 3,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "362",
+  "page": "681",
+  "doi": "10.1111/j.1365-2966.2005.09349.x",
+  "arxiv": "astro-ph/0507481",
+  "citations": 8,
+  "stars": [
+   "ls-3982"
+  ],
+  "target_ids": {
+   "WR85": "ls-3982"
+  },
+  "search_year": 2005,
+  "control": false
+ },
+ {
+  "bibcode": "2005PASJ...57L..25D",
+  "title": "Detection of SiO Maser Emission in V838 Mon",
+  "year": 2005,
+  "first_author": "Deguchi, Shuji",
+  "second_author": "Matsunaga, Noriyuki",
+  "n_authors": 3,
+  "journal": "Publications of the Astronomical Society of Japan",
+  "volume": "57",
+  "page": "L25",
+  "doi": "10.1093/pasj/57.5.L25",
+  "arxiv": "astro-ph/0507363",
+  "citations": 39,
+  "stars": [
+   "v838-mon",
+   "v4332-sgr"
+  ],
+  "target_ids": {
+   "V838 Mon": "v838-mon",
+   "V4332 Sgr": "v4332-sgr"
+  },
+  "search_year": 2005,
+  "control": false
+ },
+ {
+  "bibcode": "2006A&A...447..311V",
+  "title": "Amorphous alumina in the extended atmosphere of α Orionis",
+  "year": 2006,
+  "first_author": "Verhoelst, T.",
+  "second_author": "Decin, L.",
+  "n_authors": 10,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "447",
+  "page": "311",
+  "doi": "10.1051/0004-6361:20053359",
+  "arxiv": "astro-ph/0510486",
+  "citations": 58,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "α Orionis": "alf-ori"
+  },
+  "search_year": 2006,
+  "control": false
+ },
+ {
+  "bibcode": "2006A&A...454L.107M",
+  "title": "Submillimeter vibrationally excited water emission from the peculiar red supergiant VY Canis Majoris",
+  "year": 2006,
+  "first_author": "Menten, K. M.",
+  "second_author": "Philipp, S. D.",
+  "n_authors": 6,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "454",
+  "page": "L107",
+  "doi": "10.1051/0004-6361:20065458",
+  "arxiv": "astro-ph/0606057",
+  "citations": 37,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2006,
+  "control": false
+ },
+ {
+  "bibcode": "2006A&A...456..549D",
+  "title": "Probing the mass-loss history of AGB and red supergiant stars from CO rotational line profiles. I. Theoretical model - Mass-loss history unravelled in <ASTROBJ>VY CMa</ASTROBJ>",
+  "year": 2006,
+  "first_author": "Decin, L.",
+  "second_author": "Hony, S.",
+  "n_authors": 6,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "456",
+  "page": "549",
+  "doi": "10.1051/0004-6361:20065230",
+  "arxiv": "astro-ph/0606299",
+  "citations": 150,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2006,
+  "control": false
+ },
+ {
+  "bibcode": "2006A&AT...25..399P",
+  "title": "Water masers in red supergiants",
+  "year": 2006,
+  "first_author": "Pashchenko, M. I.",
+  "second_author": "Rudnitskij, G. M.",
+  "n_authors": 4,
+  "journal": "Astronomical and Astrophysical Transactions",
+  "volume": "25",
+  "page": "399",
+  "doi": "10.1080/10556790601138855",
+  "arxiv": null,
+  "citations": 3,
+  "stars": [
+   "vx-sgr",
+   "irc-10414"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr",
+   "IRC-10414": "irc-10414"
+  },
+  "search_year": 2006,
+  "control": false
+ },
+ {
+  "bibcode": "2006ApJ...645.1448T",
+  "title": "Infrared Spectra and Visibilities as Probes of the Outer Atmospheres of Red Supergiant Stars",
+  "year": 2006,
+  "first_author": "Tsuji, Takashi",
+  "second_author": null,
+  "n_authors": 1,
+  "journal": "The Astrophysical Journal",
+  "volume": "645",
+  "page": "1448",
+  "doi": "10.1086/504585",
+  "arxiv": "astro-ph/0603705",
+  "citations": 34,
+  "stars": [
+   "mu-cep",
+   "alf-ori"
+  ],
+  "target_ids": {
+   "µ Cephei": "mu-cep",
+   "α Orionis": "alf-ori"
+  },
+  "search_year": 2006,
+  "control": false
+ },
+ {
+  "bibcode": "2006ApJ...645L..41S",
+  "title": "Cleaning Up η Carinae: Detection of Ammonia in the Homunculus Nebula",
+  "year": 2006,
+  "first_author": "Smith, Nathan",
+  "second_author": "Brooks, Kate J.",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "645",
+  "page": "L41",
+  "doi": "10.1086/505934",
+  "arxiv": "astro-ph/0605543",
+  "citations": 23,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "η Carinae": "eta-car"
+  },
+  "search_year": 2006,
+  "control": false
+ },
+ {
+  "bibcode": "2006ApJ...647L.139N",
+  "title": "SiO Masers in a Scutum Massive Star Cluster of Red Supergiants",
+  "year": 2006,
+  "first_author": "Nakashima, Jun-ichi",
+  "second_author": "Deguchi, Shuji",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "647",
+  "page": "L139",
+  "doi": "10.1086/507466",
+  "arxiv": null,
+  "citations": 13,
+  "stars": [
+   "fmr2006-1",
+   "fmr2006-2",
+   "fmr2006-3",
+   "fmr2006-4",
+   "fmr2006-5",
+   "fmr2006-6",
+   "fmr2006-7",
+   "fmr2006-9",
+   "fmr2006-10",
+   "fmr2006-11",
+   "fmr2006-12",
+   "oh-025-284-00-156",
+   "fmr2006-14"
+  ],
+  "target_ids": {
+   "F01": "fmr2006-1",
+   "F02": "fmr2006-2",
+   "F03": "fmr2006-3",
+   "F04": "fmr2006-4",
+   "F05": "fmr2006-5",
+   "F06": "fmr2006-6",
+   "F07": "fmr2006-7",
+   "F09": "fmr2006-9",
+   "F10": "fmr2006-10",
+   "F11": "fmr2006-11",
+   "F12": "fmr2006-12",
+   "F13": "oh-025-284-00-156",
+   "F14": "fmr2006-14"
+  },
+  "search_year": 2006,
+  "control": false
+ },
+ {
+  "bibcode": "2006ApJ...651.1130G",
+  "title": "On the CO Near-Infrared Band and the Line-splitting Phenomenon in the Yellow Hypergiant ρ Cassiopeiae",
+  "year": 2006,
+  "first_author": "Gorlova, Nadya",
+  "second_author": "Lobel, Alex",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "651",
+  "page": "1130",
+  "doi": "10.1086/507590",
+  "arxiv": "astro-ph/0607158",
+  "citations": 38,
+  "stars": [
+   "rho-cas",
+   "v509-cas"
+  ],
+  "target_ids": {
+   "ρ Cas": "rho-cas",
+   "HR 8752": "v509-cas"
+  },
+  "search_year": 2006,
+  "control": false
+ },
+ {
+  "bibcode": "2007A&A...465..457C",
+  "title": "Arcsecond-resolution <SUP>12</SUP>CO mapping of the yellow hypergiants IRC +10420 and AFGL 2343",
+  "year": 2007,
+  "first_author": "Castro-Carrizo, A.",
+  "second_author": "Quintana-Lacaci, G.",
+  "n_authors": 5,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "465",
+  "page": "457",
+  "doi": "10.1051/0004-6361:20066169",
+  "arxiv": "astro-ph/0702400",
+  "citations": 51,
+  "stars": [
+   "irc-+10420",
+   "hd-179821"
+  ],
+  "target_ids": {
+   "IRC+10420": "irc-+10420",
+   "AFGL2343": "hd-179821"
+  },
+  "search_year": 2007,
+  "control": false
+ },
+ {
+  "bibcode": "2007A&A...471..551Q",
+  "title": "The chemical composition of the circumstellar envelopes around yellow hypergiant stars",
+  "year": 2007,
+  "first_author": "Quintana-Lacaci, G.",
+  "second_author": "Bujarrabal, V.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "471",
+  "page": "551",
+  "doi": "10.1051/0004-6361:20077244",
+  "arxiv": "0706.1639",
+  "citations": 19,
+  "stars": [
+   "hd-179821",
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "AFGL2343": "hd-179821",
+   "IRC+10420": "irc-+10420"
+  },
+  "search_year": 2007,
+  "control": false
+ },
+ {
+  "bibcode": "2007A&A...474..599P",
+  "title": "The molecular and dusty composition of Betelgeuse's inner circumstellar environment",
+  "year": 2007,
+  "first_author": "Perrin, G.",
+  "second_author": "Verhoelst, T.",
+  "n_authors": 9,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "474",
+  "page": "599",
+  "doi": "10.1051/0004-6361:20077863",
+  "arxiv": "0709.0356",
+  "citations": 52,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "Betelgeuse": "alf-ori"
+  },
+  "search_year": 2007,
+  "control": false
+ },
+ {
+  "bibcode": "2007ApJ...656.1109M",
+  "title": "The Molecular Envelope around the Red Supergiant VY CMa",
+  "year": 2007,
+  "first_author": "Muller, S.",
+  "second_author": "Dinh-V-Trung",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "656",
+  "page": "1109",
+  "doi": "10.1086/510513",
+  "arxiv": "astro-ph/0611547",
+  "citations": 40,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2007,
+  "control": false
+ },
+ {
+  "bibcode": "2007ChJAA...7..531C",
+  "title": "Measuring the Distance of VX Sagittarii with SiO Maser Proper Motions",
+  "year": 2007,
+  "first_author": "Chen, Xi",
+  "second_author": "Shen, Zhi-Qiang",
+  "n_authors": 3,
+  "journal": "Chinese Journal of Astronomy and Astrophysics",
+  "volume": "7",
+  "page": "531",
+  "doi": "10.1088/1009-9271/7/4/09",
+  "arxiv": null,
+  "citations": 28,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2007,
+  "control": false
+ },
+ {
+  "bibcode": "2007Natur.447.1094Z",
+  "title": "Chemical complexity in the winds of the oxygen-rich supergiant star VY Canis Majoris",
+  "year": 2007,
+  "first_author": "Ziurys, L. M.",
+  "second_author": "Milam, S. N.",
+  "n_authors": 4,
+  "journal": "Nature",
+  "volume": "447",
+  "page": "1094",
+  "doi": "10.1038/nature05905",
+  "arxiv": null,
+  "citations": 119,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2007,
+  "control": false
+ },
+ {
+  "bibcode": "2007PASJ...59..973Y",
+  "title": "Near-Infrared Spectroscopic Monitoring Observations of Three Yellow Hypergiants and Time Variation of 2.3 μm CO Features of ρ Cassiopeia",
+  "year": 2007,
+  "first_author": "Yamamuro, Tomoyasu",
+  "second_author": "Nishimaki, Yuichirou",
+  "n_authors": 5,
+  "journal": "Publications of the Astronomical Society of Japan",
+  "volume": "59",
+  "page": "973",
+  "doi": "10.1093/pasj/59.5.973",
+  "arxiv": null,
+  "citations": 10,
+  "stars": [
+   "sub-cas"
+  ],
+  "target_ids": {
+   "SUB Cas": "sub-cas"
+  },
+  "search_year": 2007,
+  "control": false
+ },
+ {
+  "bibcode": "2008A&A...477..185M",
+  "title": "A multi-transition submillimeter water maser study of evolved stars. Detection of a new line near 475 GHz",
+  "year": 2008,
+  "first_author": "Menten, K. M.",
+  "second_author": "Lundgren, A.",
+  "n_authors": 5,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "477",
+  "page": "185",
+  "doi": "10.1051/0004-6361:20078349",
+  "arxiv": "0710.5225",
+  "citations": 33,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
+  "bibcode": "2008A&A...484..371O",
+  "title": "Spatially resolved dusty torus toward the red supergiant WOH G64 in the Large Magellanic Cloud",
+  "year": 2008,
+  "first_author": "Ohnaka, K.",
+  "second_author": "Driebe, T.",
+  "n_authors": 5,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "484",
+  "page": "371",
+  "doi": "10.1051/0004-6361:200809469",
+  "arxiv": "0803.3823",
+  "citations": 61,
+  "stars": [
+   "woh-g-64"
+  ],
+  "target_ids": {
+   "WOH G64": "woh-g-64"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
+  "bibcode": "2008A&A...486..971B",
+  "title": "Two extremely luminous WN stars in the Galactic center with circumstellar emission from dust and gas",
+  "year": 2008,
+  "first_author": "Barniske, A.",
+  "second_author": "Oskinova, L. M.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "486",
+  "page": "971",
+  "doi": "10.1051/0004-6361:200809568",
+  "arxiv": "0807.2476",
+  "citations": 48,
+  "stars": [
+   "wr-102ka",
+   "wr-102c"
+  ],
+  "target_ids": {
+   "WR 102ka": "wr-102ka",
+   "WR 102c": "wr-102c"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
+  "bibcode": "2008A&A...487.1055V",
+  "title": "Molecules and dust production in the Magellanic Clouds",
+  "year": 2008,
+  "first_author": "van Loon, J. Th.",
+  "second_author": "Cohen, M.",
+  "n_authors": 8,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "487",
+  "page": "1055",
+  "doi": "10.1051/0004-6361:200810036",
+  "arxiv": "0806.3557",
+  "citations": 109,
+  "stars": [
+   "pmmr-41",
+   "sv-hv-2084",
+   "sv-hv-1652",
+   "iras-00483-7347"
+  ],
+  "target_ids": {
+   "PMMR 41": "pmmr-41",
+   "HV 2084": "sv-hv-2084",
+   "HV 1652": "sv-hv-1652",
+   "IRAS 00483-7347": "iras-00483-7347"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
+  "bibcode": "2008A&A...488..203Q",
+  "title": "The structure and chemistry of the massive shell around AFGL 2343: ^29SiO and HCN as tracers of high-excitation regions",
+  "year": 2008,
+  "first_author": "Quintana-Lacaci, G.",
+  "second_author": "Bujarrabal, V.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "488",
+  "page": "203",
+  "doi": "10.1051/0004-6361:200809559",
+  "arxiv": "0804.2367",
+  "citations": 10,
+  "stars": [
+   "hd-179821"
+  ],
+  "target_ids": {
+   "AFGL 2343": "hd-179821"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
+  "bibcode": "2008ApJ...676.1016D",
+  "title": "The Cool Supergiant Population of the Massive Young Star Cluster RSGC1",
+  "year": 2008,
+  "first_author": "Davies, Ben",
+  "second_author": "Figer, Don F.",
+  "n_authors": 7,
+  "journal": "The Astrophysical Journal",
+  "volume": "676",
+  "page": "1016",
+  "doi": "10.1086/527350",
+  "arxiv": "0711.4757",
+  "citations": 100,
+  "stars": [
+   "oh-025-284-00-156",
+   "fmr2006-15"
+  ],
+  "target_ids": {
+   "F13": "oh-025-284-00-156",
+   "F15": "fmr2006-15"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
+  "bibcode": "2008ApJ...681..355R",
+  "title": "Discovery of Warm and Dense Molecular Gas Surrounding the Ring Nebula G79.29+0.46",
+  "year": 2008,
+  "first_author": "Rizzo, J. R.",
+  "second_author": "Jiménez-Esteban, F. M.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "681",
+  "page": "355",
+  "doi": "10.1086/588455",
+  "arxiv": "0804.0266",
+  "citations": 24,
+  "stars": [
+   "g79-29+0-46"
+  ],
+  "target_ids": {
+   "G79.29+0.46": "g79-29+0-46"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
+  "bibcode": "2008BAAA...51..181C",
+  "title": "Molecular gas related to the ring nebula RCW 78 around HD 117688",
+  "year": 2008,
+  "first_author": "Cappa, C. E.",
+  "second_author": "Rubio, M.",
+  "n_authors": 4,
+  "journal": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+  "volume": "51",
+  "page": "181",
+  "doi": null,
+  "arxiv": null,
+  "citations": 0,
+  "stars": [
+   "hd-117688"
+  ],
+  "target_ids": {
+   "HD117688": "hd-117688"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
+  "bibcode": "2008PASJ...60.1007C",
+  "title": "Distance to VY Canis Majoris with VERA",
+  "year": 2008,
+  "first_author": "Choi, Yoon Kyung",
+  "second_author": "Hirota, Tomoya",
+  "n_authors": 36,
+  "journal": "Publications of the Astronomical Society of Japan",
+  "volume": "60",
+  "page": "1007",
+  "doi": "10.1093/pasj/60.5.1007",
+  "arxiv": "0808.0641",
+  "citations": 85,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
+  "bibcode": "2008PASJ...60.1069N",
+  "title": "H<SUB>2</SUB>O Maser Outflow from the Red Supergiant Star NML Cygni Observed with Japanese VLBI Network",
+  "year": 2008,
+  "first_author": "Nagayama, Takumi",
+  "second_author": "Takeda, Koji",
+  "n_authors": 20,
+  "journal": "Publications of the Astronomical Society of Japan",
+  "volume": "60",
+  "page": "1069",
+  "doi": "10.1093/pasj/60.5.1069",
+  "arxiv": null,
+  "citations": 9,
+  "stars": [
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 2008,
+  "control": false
+ },
+ {
   "bibcode": "2009A&A...503..183O",
   "title": "Spatially resolving the inhomogeneous structure of the dynamical atmosphere of Betelgeuse with VLTI/AMBER",
   "year": 2009,
@@ -101,7 +811,7 @@
   "page": "1604",
   "doi": "10.1088/0004-637X/695/2/1604",
   "arxiv": null,
-  "citations": 52,
+  "citations": 51,
   "stars": [
    "vy-cma",
    "nml-cyg"
@@ -221,6 +931,816 @@
    "Betelgeuse": "alf-ori"
   },
   "search_year": 2011,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...538A..14P",
+  "title": "The molecular gas around the luminous blue variable star G24.73+0.69",
+  "year": 2012,
+  "first_author": "Petriella, A.",
+  "second_author": "Paron, S. A.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "538",
+  "page": "A14",
+  "doi": "10.1051/0004-6361/201118394",
+  "arxiv": "1111.6043",
+  "citations": 10,
+  "stars": [
+   "g24-73+0-69"
+  ],
+  "target_ids": {
+   "G24.73+0.69": "g24-73+0-69"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...540A.121D",
+  "title": "NANTEN <SUP>12</SUP>CO (J = 1 → 0) observations around the star WR 55",
+  "year": 2012,
+  "first_author": "Duronea, N. U.",
+  "second_author": "Arnal, E. M.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "540",
+  "page": "A121",
+  "doi": "10.1051/0004-6361/201118764",
+  "arxiv": "1202.1548",
+  "citations": 3,
+  "stars": [
+   "hd-117688"
+  ],
+  "target_ids": {
+   "WR 55": "hd-117688"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...540L..12W",
+  "title": "Fundamental properties and atmospheric structure of the red supergiant VY Canis Majoris based on VLTI/AMBER spectro-interferometry",
+  "year": 2012,
+  "first_author": "Wittkowski, M.",
+  "second_author": "Hauschildt, P. H.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "540",
+  "page": "L12",
+  "doi": "10.1051/0004-6361/201219126",
+  "arxiv": "1203.5194",
+  "citations": 75,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...541A..36V",
+  "title": "SiO maser emission from red supergiants across the Galaxy . I. Targets in massive star clusters",
+  "year": 2012,
+  "first_author": "Verheyen, L.",
+  "second_author": "Messineo, M.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "541",
+  "page": "A36",
+  "doi": "10.1051/0004-6361/201118265",
+  "arxiv": "1203.4727",
+  "citations": 25,
+  "stars": [
+   "fmr2006-1",
+   "fmr2006-3",
+   "fmr2006-4",
+   "oh-025-284-00-156",
+   "stephenson-2-dfk-1",
+   "stephenson-2-dfk-2",
+   "stephenson-2-dfk-49",
+   "w-per",
+   "s-per",
+   "my-cep",
+   "irc-+00389",
+   "cd-33-12241",
+   "fmr2006-11",
+   "fmr2006-12",
+   "fmr2006-14",
+   "2mass-j18380129-0652519",
+   "stephenson-2-dfk-3",
+   "stephenson-2-dfk-5",
+   "stephenson-2-dfk-6",
+   "stephenson-2-dfk-8",
+   "stephenson-2-dfk-9",
+   "stephenson-2-dfk-10",
+   "stephenson-2-dfk-11",
+   "stephenson-2-dfk-13",
+   "stephenson-2-dfk-14",
+   "stephenson-2-dfk-15",
+   "stephenson-2-dfk-16",
+   "stephenson-2-dfk-17",
+   "stephenson-2-dfk-18",
+   "stephenson-2-dfk-19",
+   "stephenson-2-dfk-20",
+   "stephenson-2-dfk-21",
+   "stephenson-2-dfk-23",
+   "stephenson-2-dfk-26",
+   "stephenson-2-dfk-27",
+   "stephenson-2-dfk-29",
+   "stephenson-2-dfk-30",
+   "stephenson-2-dfk-31",
+   "stephenson-2-dfk-52",
+   "stephenson-2-dfk-72",
+   "2mass-j18452360-0324139",
+   "2mass-j18452654-0323353",
+   "2mass-j18452434-0322421",
+   "2mass-j18452531-0323011",
+   "2mass-j18452326-0323441",
+   "2mass-j18452418-0323473",
+   "2mass-j18452006-0322471",
+   "2mass-j18452813-0322546",
+   "2mass-j18452902-0322374",
+   "ztf-j184522-53-032226-2",
+   "ngc-7419-bmd-435",
+   "ngc-7419-bmd-696",
+   "ngc-7419-bmd-921",
+   "ngc-7419-bmd-139",
+   "fz-per",
+   "rs-per",
+   "ad-per",
+   "gp-cas",
+   "t-per",
+   "yz-per",
+   "bu-per",
+   "v500-cas",
+   "xx-per",
+   "su-per",
+   "v466-cas",
+   "mfd2010-5",
+   "mfd2010-6",
+   "mfd2010-8",
+   "vlh96-a",
+   "vlh96-b",
+   "iras-18104-1755",
+   "bsd96-1",
+   "bsd96-14",
+   "gcirs-22",
+   "gcirs-7",
+   "bsd96-79",
+   "gcirs-19",
+   "gcirs-18",
+   "2mass-j18075072-2004092",
+   "2mass-j18083734-1950053",
+   "2mass-j18093749-1928271",
+   "2mass-j18145309-1700513",
+   "2mass-j18163818-1623339",
+   "2mass-j18165596-1609543",
+   "2mass-j18180530-1557193",
+   "2mass-j18251119-1228401",
+   "2mass-j18273907-1139230"
+  ],
+  "target_ids": {
+   "FMR2006 1": "fmr2006-1",
+   "FMR2006 3": "fmr2006-3",
+   "FMR2006 4": "fmr2006-4",
+   "FMR2006 13": "oh-025-284-00-156",
+   "Stephenson 2 DFK 1": "stephenson-2-dfk-1",
+   "Stephenson 2 DFK 2": "stephenson-2-dfk-2",
+   "Stephenson 2 DFK 49": "stephenson-2-dfk-49",
+   "W Per": "w-per",
+   "S Per": "s-per",
+   "MY Cep": "my-cep",
+   "MDI2009 GLIMPSE13 1": "irc-+00389",
+   "Cl Trumpler 27 1": "cd-33-12241",
+   "FMR2006 11": "fmr2006-11",
+   "FMR2006 12": "fmr2006-12",
+   "FMR2006 14": "fmr2006-14",
+   "FMR2006 16": "2mass-j18380129-0652519",
+   "Stephenson 2 DFK 3": "stephenson-2-dfk-3",
+   "Stephenson 2 DFK 5": "stephenson-2-dfk-5",
+   "Stephenson 2 DFK 6": "stephenson-2-dfk-6",
+   "Stephenson 2 DFK 8": "stephenson-2-dfk-8",
+   "Stephenson 2 DFK 9": "stephenson-2-dfk-9",
+   "Stephenson 2 DFK 10": "stephenson-2-dfk-10",
+   "Stephenson 2 DFK 11": "stephenson-2-dfk-11",
+   "Stephenson 2 DFK 13": "stephenson-2-dfk-13",
+   "Stephenson 2 DFK 14": "stephenson-2-dfk-14",
+   "Stephenson 2 DFK 15": "stephenson-2-dfk-15",
+   "Stephenson 2 DFK 16": "stephenson-2-dfk-16",
+   "Stephenson 2 DFK 17": "stephenson-2-dfk-17",
+   "Stephenson 2 DFK 18": "stephenson-2-dfk-18",
+   "Stephenson 2 DFK 19": "stephenson-2-dfk-19",
+   "Stephenson 2 DFK 20": "stephenson-2-dfk-20",
+   "Stephenson 2 DFK 21": "stephenson-2-dfk-21",
+   "Stephenson 2 DFK 23": "stephenson-2-dfk-23",
+   "Stephenson 2 DFK 26": "stephenson-2-dfk-26",
+   "Stephenson 2 DFK 27": "stephenson-2-dfk-27",
+   "Stephenson 2 DFK 29": "stephenson-2-dfk-29",
+   "Stephenson 2 DFK 30": "stephenson-2-dfk-30",
+   "Stephenson 2 DFK 31": "stephenson-2-dfk-31",
+   "Stephenson 2 DFK 52": "stephenson-2-dfk-52",
+   "Stephenson 2 DFK 72": "stephenson-2-dfk-72",
+   "CND2009 S1": "2mass-j18452360-0324139",
+   "CND2009 S2": "2mass-j18452654-0323353",
+   "CND2009 S3": "2mass-j18452434-0322421",
+   "CND2009 S4": "2mass-j18452531-0323011",
+   "CND2009 S5": "2mass-j18452326-0323441",
+   "CND2009 S7": "2mass-j18452418-0323473",
+   "CND2009 S8": "2mass-j18452006-0322471",
+   "CND2009 S9": "2mass-j18452813-0322546",
+   "CND2009 S14": "2mass-j18452902-0322374",
+   "2MASS J18452254-0322261": "ztf-j184522-53-032226-2",
+   "NGC 7419 BMD 435": "ngc-7419-bmd-435",
+   "NGC 7419 BMD 696": "ngc-7419-bmd-696",
+   "NGC 7419 BMD 921": "ngc-7419-bmd-921",
+   "NGC 7419 BMD 139": "ngc-7419-bmd-139",
+   "FZ Per": "fz-per",
+   "RS Per": "rs-per",
+   "AD Per": "ad-per",
+   "GP Cas": "gp-cas",
+   "T Per": "t-per",
+   "YZ Per": "yz-per",
+   "BU Per": "bu-per",
+   "V500Cas": "v500-cas",
+   "XX Per": "xx-per",
+   "SU Per": "su-per",
+   "V466 Cas": "v466-cas",
+   "MFD2010 5": "mfd2010-5",
+   "MFD2010 6": "mfd2010-6",
+   "MFD2010 8": "mfd2010-8",
+   "VLH96 A": "vlh96-a",
+   "VLH96 B": "vlh96-b",
+   "MFD2008 1": "iras-18104-1755",
+   "BSD96 1": "bsd96-1",
+   "BSD96 14": "bsd96-14",
+   "BSD96 48": "gcirs-22",
+   "BSD96 66": "gcirs-7",
+   "BSD96 79": "bsd96-79",
+   "BSD96 108": "gcirs-19",
+   "BSD96 109": "gcirs-18",
+   "CTC2004 64": "2mass-j18075072-2004092",
+   "CTC2004 70": "2mass-j18083734-1950053",
+   "CTC2004 74": "2mass-j18093749-1928271",
+   "CTC2004 97": "2mass-j18145309-1700513",
+   "CTC2004 121": "2mass-j18163818-1623339",
+   "CTC2004 125": "2mass-j18165596-1609543",
+   "CTC2004 152": "2mass-j18180530-1557193",
+   "CTC2004 184": "2mass-j18251119-1228401",
+   "CTC2004 194": "2mass-j18273907-1139230"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...543A..23P",
+  "title": "Study of the luminous blue variable star candidate G26.47+0.02 and its environment",
+  "year": 2012,
+  "first_author": "Paron, S.",
+  "second_author": "Combi, J. A.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "543",
+  "page": "A23",
+  "doi": "10.1051/0004-6361/201218919",
+  "arxiv": "1205.1469",
+  "citations": 10,
+  "stars": [
+   "g26-47+0-02"
+  ],
+  "target_ids": {
+   "G26.47+0.02": "g26-47+0-02"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...544A..42Z",
+  "title": "The distance and size of the red hypergiant NML Cygni from VLBA and VLA astrometry",
+  "year": 2012,
+  "first_author": "Zhang, B.",
+  "second_author": "Reid, M. J.",
+  "n_authors": 5,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "544",
+  "page": "A42",
+  "doi": "10.1051/0004-6361/201219587",
+  "arxiv": "1207.1850",
+  "citations": 40,
+  "stars": [
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...545A..89V",
+  "title": "Molecular gas toward G18.8+1.8",
+  "year": 2012,
+  "first_author": "Vasquez, J.",
+  "second_author": "Rubio, M.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "545",
+  "page": "A89",
+  "doi": "10.1051/0004-6361/201219147",
+  "arxiv": "1204.3907",
+  "citations": 3,
+  "stars": [
+   "hd-168206"
+  ],
+  "target_ids": {
+   "WR 113": "hd-168206"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...545A..99T",
+  "title": "Herschel/HIFI observations of red supergiants and yellow hypergiants. I. Molecular inventory",
+  "year": 2012,
+  "first_author": "Teyssier, D.",
+  "second_author": "Quintana-Lacaci, G.",
+  "n_authors": 20,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "545",
+  "page": "A99",
+  "doi": "10.1051/0004-6361/201219545",
+  "arxiv": "1208.3143",
+  "citations": 18,
+  "stars": [
+   "nml-cyg",
+   "alf-ori",
+   "irc-+10420",
+   "hd-179821"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg",
+   "Betelgeuse": "alf-ori",
+   "IRC+10420": "irc-+10420",
+   "AFGL2343": "hd-179821"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...546A..16R",
+  "title": "Evolved star water maser cloud size determined by star size",
+  "year": 2012,
+  "first_author": "Richards, A. M. S.",
+  "second_author": "Etoka, S.",
+  "n_authors": 8,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "546",
+  "page": "A16",
+  "doi": "10.1051/0004-6361/201219514",
+  "arxiv": "1207.2583",
+  "citations": 60,
+  "stars": [
+   "vx-sgr",
+   "s-per"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr",
+   "S Per": "s-per"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012ApJ...744...23Z",
+  "title": "Distance and Kinematics of the Red Hypergiant VY CMa: Very Long Baseline Array and Very Large Array Astrometry",
+  "year": 2012,
+  "first_author": "Zhang, B.",
+  "second_author": "Reid, M. J.",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal",
+  "volume": "744",
+  "page": "23",
+  "doi": "10.1088/0004-637X/744/1/23",
+  "arxiv": null,
+  "citations": 79,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012ApJ...746...42F",
+  "title": "Arcsecond Resolution Mapping of Sulfur Dioxide Emission in the Circumstellar Envelope of VY Canis Majoris",
+  "year": 2012,
+  "first_author": "Fu, Roger R.",
+  "second_author": "Moullet, Arielle",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "746",
+  "page": "42",
+  "doi": "10.1088/0004-637X/746/1/42",
+  "arxiv": "1111.7004",
+  "citations": 16,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012ApJ...751...68L",
+  "title": "Triggered Star Formation Surrounding Wolf-Rayet Star HD 211853",
+  "year": 2012,
+  "first_author": "Liu, Tie",
+  "second_author": "Wu, Yuefang",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal",
+  "volume": "751",
+  "page": "68",
+  "doi": "10.1088/0004-637X/751/1/68",
+  "arxiv": "1203.4659",
+  "citations": 33,
+  "stars": [
+   "hd-211853"
+  ],
+  "target_ids": {
+   "HD 211853": "hd-211853"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012ApJ...760...65F",
+  "title": "Maser Observations of Westerlund 1 and Comprehensive Considerations on Maser Properties of Red Supergiants Associated with Massive Clusters",
+  "year": 2012,
+  "first_author": "Fok, Thomas K. T.",
+  "second_author": "Nakashima, Jun-ichi",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal",
+  "volume": "760",
+  "page": "65",
+  "doi": "10.1088/0004-637X/760/1/65",
+  "arxiv": "1209.6427",
+  "citations": 15,
+  "stars": [
+   "w-26",
+   "w-237",
+   "w-20",
+   "cyg-x-fir-36"
+  ],
+  "target_ids": {
+   "W 26": "w-26",
+   "W 237": "w-237",
+   "W 20": "w-20",
+   "W 75": "cyg-x-fir-36"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012MNRAS.426L..56O",
+  "title": "The sudden appearance of CO emission in LHA 115-S 65",
+  "year": 2012,
+  "first_author": "Oksala, M. E.",
+  "second_author": "Kraus, M.",
+  "n_authors": 7,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "426",
+  "page": "L56",
+  "doi": "10.1111/j.1745-3933.2012.01323.x",
+  "arxiv": "1207.6294",
+  "citations": 27,
+  "stars": [
+   "s-65"
+  ],
+  "target_ids": {
+   "S 65": "s-65"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...549A...6K",
+  "title": "Aluminium oxide in the optical spectrum of VY Canis Majoris",
+  "year": 2013,
+  "first_author": "Kamiński, T.",
+  "second_author": "Schmidt, M. R.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "549",
+  "page": "A6",
+  "doi": "10.1051/0004-6361/201220650",
+  "arxiv": "1211.4156",
+  "citations": 36,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...549A..28K",
+  "title": "Molecular emission from GG Carinae's circumbinary disk",
+  "year": 2013,
+  "first_author": "Kraus, M.",
+  "second_author": "Oksala, M. E.",
+  "n_authors": 8,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "549",
+  "page": "A28",
+  "doi": "10.1051/0004-6361/201220442",
+  "arxiv": "1211.5149",
+  "citations": 45,
+  "stars": [
+   "ggcar"
+  ],
+  "target_ids": {
+   "GGCar": "ggcar"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...551A..71D",
+  "title": "Carbon monoxide in the environs of the star WR 16",
+  "year": 2013,
+  "first_author": "Duronea, N. U.",
+  "second_author": "Arnal, E. M.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "551",
+  "page": "A71",
+  "doi": "10.1051/0004-6361/201219816",
+  "arxiv": "1212.1335",
+  "citations": 5,
+  "stars": [
+   "hd-86161"
+  ],
+  "target_ids": {
+   "WR 16": "hd-86161"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...551A.113K",
+  "title": "Pure rotational spectra of TiO and TiO<SUB>2</SUB> in VY Canis Majoris",
+  "year": 2013,
+  "first_author": "Kamiński, T.",
+  "second_author": "Gottlieb, C. A.",
+  "n_authors": 10,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "551",
+  "page": "A113",
+  "doi": "10.1051/0004-6361/201220290",
+  "arxiv": "1301.4344",
+  "citations": 75,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...554A..76A",
+  "title": "The atmospheric structure and fundamental parameters of the red supergiants AH Scorpii, UY Scuti, and KW Sagittarii",
+  "year": 2013,
+  "first_author": "Arroyo-Torres, B.",
+  "second_author": "Wittkowski, M.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "554",
+  "page": "A76",
+  "doi": "10.1051/0004-6361/201220920",
+  "arxiv": "1305.6179",
+  "citations": 45,
+  "stars": [
+   "ah-sco",
+   "uy-sct",
+   "kw-sgr"
+  ],
+  "target_ids": {
+   "AH Sco": "ah-sco",
+   "UY Sct": "uy-sct",
+   "KW Sgr": "kw-sgr"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...555A..24O",
+  "title": "High spectral resolution imaging of the dynamical atmosphere of the red supergiant Antares in the CO first overtone lines with VLTI/AMBER",
+  "year": 2013,
+  "first_author": "Ohnaka, K.",
+  "second_author": "Hofmann, K.-H.",
+  "n_authors": 8,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "555",
+  "page": "A24",
+  "doi": "10.1051/0004-6361/201321063",
+  "arxiv": "1304.4800",
+  "citations": 64,
+  "stars": [
+   "alf-sco"
+  ],
+  "target_ids": {
+   "Antares": "alf-sco"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...558A..17O",
+  "title": "Probing the ejecta of evolved massive stars in transition. A VLT/SINFONI K-band survey",
+  "year": 2013,
+  "first_author": "Oksala, M. E.",
+  "second_author": "Kraus, M.",
+  "n_authors": 5,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "558",
+  "page": "A17",
+  "doi": "10.1051/0004-6361/201321568",
+  "arxiv": "1308.2103",
+  "citations": 80,
+  "stars": [
+   "lha-115-s-6",
+   "lha-115-s-18",
+   "hd-6884",
+   "cpd-75-116",
+   "hd-269723",
+   "hd-269953",
+   "lha-120-s-12",
+   "hd-34664",
+   "lha-120-s-35",
+   "lha-120-s-59",
+   "hd-268835",
+   "hd-269217",
+   "lha-120-s-93",
+   "s-dor",
+   "hd-269662",
+   "hd-37836",
+   "hd-37974",
+   "hd-269858",
+   "hd-38489",
+   "lha-120-s-137",
+   "hd-269006",
+   "mwc-137",
+   "hd-94878",
+   "wray-15-406",
+   "mr-35"
+  ],
+  "target_ids": {
+   "LHA 115-S 6": "lha-115-s-6",
+   "LHA 115-S 18": "lha-115-s-18",
+   "LHA 115-S 52": "hd-6884",
+   "LHA 115-S 65": "cpd-75-116",
+   "HD 269723": "hd-269723",
+   "HD 269953": "hd-269953",
+   "LHA 120-S 12": "lha-120-s-12",
+   "LHA 120-S 22": "hd-34664",
+   "LHA 120-S 35": "lha-120-s-35",
+   "LHA 120-S 59": "lha-120-s-59",
+   "LHA 120-S 73": "hd-268835",
+   "LHA 120-S 89": "hd-269217",
+   "LHA 120-S 93": "lha-120-s-93",
+   "LHA 120-S 96": "s-dor",
+   "LHA 120-S 116": "hd-269662",
+   "LHA 120-S 124": "hd-37836",
+   "LHA 120-S 127": "hd-37974",
+   "LHA 120-S 128": "hd-269858",
+   "LHA 120-S 134": "hd-38489",
+   "LHA 120-S 137": "lha-120-s-137",
+   "LHA 120-S 155": "hd-269006",
+   "MWC 137": "mwc-137",
+   "GG Car": "hd-94878",
+   "Hen 3-298": "wray-15-406",
+   "WRAY 15-751": "mr-35"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...559A..93A",
+  "title": "HIFISTARS Herschel/HIFI observations of VY Canis Majoris. Molecular-line inventory of the envelope around the largest known star",
+  "year": 2013,
+  "first_author": "Alcolea, J.",
+  "second_author": "Bujarrabal, V.",
+  "n_authors": 19,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "559",
+  "page": "A93",
+  "doi": "10.1051/0004-6361/201321683",
+  "arxiv": "1310.2400",
+  "citations": 23,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VYCMa": "vy-cma"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...559L...8P",
+  "title": "Silicon isotopic abundance toward evolved stars and its application for presolar grains",
+  "year": 2013,
+  "first_author": "Peng, T.-C.",
+  "second_author": "Humphreys, E. M. L.",
+  "n_authors": 11,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "559",
+  "page": "L8",
+  "doi": "10.1051/0004-6361/201322466",
+  "arxiv": "1311.3444",
+  "citations": 18,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013A&A...560L...2Q",
+  "title": "Detection of circumstellar nitric oxide. Enhanced nitrogen abundance in IRC +10420",
+  "year": 2013,
+  "first_author": "Quintana-Lacaci, G.",
+  "second_author": "Agúndez, M.",
+  "n_authors": 7,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "560",
+  "page": "L2",
+  "doi": "10.1051/0004-6361/201322728",
+  "arxiv": null,
+  "citations": 26,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC+10420": "irc-+10420"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013ApJ...774..107K",
+  "title": "Distance and Proper Motion Measurement of the Red Supergiant, PZ Cas, in Very Long Baseline Interferometry H<SUB>2</SUB>O Maser Astrometry",
+  "year": 2013,
+  "first_author": "Kusuno, K.",
+  "second_author": "Asaki, Y.",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal",
+  "volume": "774",
+  "page": "107",
+  "doi": "10.1088/0004-637X/774/2/107",
+  "arxiv": "1308.3580",
+  "citations": 27,
+  "stars": [
+   "pz-cas"
+  ],
+  "target_ids": {
+   "PZ Cas": "pz-cas"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
+  "bibcode": "2013ApJS..209...38K",
+  "title": "An Interferometric Spectral Line and Imaging Survey of VY Canis Majoris in the 345 GHz Band",
+  "year": 2013,
+  "first_author": "Kamiński, T.",
+  "second_author": "Gottlieb, C. A.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal Supplement Series",
+  "volume": "209",
+  "page": "38",
+  "doi": "10.1088/0067-0049/209/2/38",
+  "arxiv": "1309.7360",
+  "citations": 61,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2013,
   "control": false
  },
  {
@@ -685,7 +2205,7 @@
   "page": "16",
   "doi": "10.3847/0004-637X/825/1/16",
   "arxiv": "1604.07170",
-  "citations": 9,
+  "citations": 10,
   "stars": [
    "iras-19312+1950"
   ],
@@ -887,7 +2407,7 @@
   "page": "79",
   "doi": "10.3847/1538-4357/aa71b3",
   "arxiv": "1706.05112",
-  "citations": 42,
+  "citations": 44,
   "stars": [
    "eta-car"
   ],
@@ -1141,7 +2661,7 @@
   "page": "A114",
   "doi": "10.1051/0004-6361/201935408",
   "arxiv": "1903.09558",
-  "citations": 27,
+  "citations": 28,
   "stars": [
    "vy-cma"
   ],
@@ -1869,7 +3389,7 @@
   "page": "A17",
   "doi": "10.1051/0004-6361/202244635",
   "arxiv": "2303.09385",
-  "citations": 42,
+  "citations": 43,
   "stars": [
    "fmr2006-1",
    "fmr2006-2",
