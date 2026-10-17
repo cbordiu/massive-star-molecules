@@ -1,0 +1,82 @@
+{
+ "bibcode": "2004ApJ...616..506E",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "bc644ff8e47ac2d3e80953448218323dfc5592c334b2c3c47f9e9d0c0e348207",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 77380,
+    "sha256": "464497e24b228652868ed1de36cd18529a7e9f34852035330e2e40c6404b1666"
+   }
+  },
+  "source_sha256": "464497e24b228652868ed1de36cd18529a7e9f34852035330e2e40c6404b1666",
+  "started": "2026-10-13T18:19:46+00:00",
+  "finished": "2026-10-13T18:19:55+00:00",
+  "conversation_id": "8416bd15-9100-45ea-a67c-2b4db75c4f40",
+  "usage": {
+   "input_tokens": 39223,
+   "output_tokens": 975,
+   "thinking_tokens": 445,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 34434,
+   "total_tokens": 40198,
+   "cost_usd": 0.2959374
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:19:55+00:00",
+    "seconds": 9.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "8416bd15-9100-45ea-a67c-2b4db75c4f40",
+    "usage": {
+     "input_tokens": 39223,
+     "output_tokens": 975,
+     "thinking_tokens": 445,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 34434,
+     "total_tokens": 40198,
+     "cost_usd": 0.2959374
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2004ApJ...616..506E\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-CITED\",\"reason\":\"The paper's own data are near-infrared photometry, atomic-line spectroscopy and speckle imaging; the only molecules mentioned (CO, NH3) come from Corbel et al. and trace interstellar clouds along the line of sight.\",\"evidence\":{\"page\":11,\"location\":\"Sect. 3.3\",\"quote\":\"Corbel & Eikenberry (2003) also present an NH3 absorption spectrum which uses the radio emission from LBV 1806-20 as the background source, revealing strong absorption from a molecular cloud\"}},\"targets\":[],\"paper_notes\":\"The paper presents near-IR photometry, spectroscopy (H I, He I, Fe II, Mg II, Na I lines) and speckle imaging of LBV 1806-20 and nearby cluster stars. Its own data contain no molecules: CO and NH3 are cited from Corbel et al. and belong to interstellar molecular clouds, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2004ApJ...616..506E",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-CITED",
+   "reason": "The paper's own data are near-infrared photometry, atomic-line spectroscopy and speckle imaging; the only molecules mentioned (CO, NH3) come from Corbel et al. and trace interstellar clouds along the line of sight.",
+   "evidence": {
+    "page": 11,
+    "location": "Sect. 3.3",
+    "quote": "Corbel & Eikenberry (2003) also present an NH3 absorption spectrum which uses the radio emission from LBV 1806-20 as the background source, revealing strong absorption from a molecular cloud"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 11
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents near-IR photometry, spectroscopy (H I, He I, Fe II, Mg II, Na I lines) and speckle imaging of LBV 1806-20 and nearby cluster stars. Its own data contain no molecules: CO and NH3 are cited from Corbel et al. and belong to interstellar molecular clouds, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2004,
+ "audit_summary": {}
+}
