@@ -1,0 +1,490 @@
+{
+ "year": 2002,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-13T17:13:21+00:00",
+ "counts": {
+  "Q1": 23
+ },
+ "hits": [
+  {
+   "bibcode": "2002A&A...384..965B",
+   "title": "CO 1st overtone spectra of cool evolved stars: Diagnostics for hydrodynamic atmosphere models",
+   "year": 2002,
+   "authors": [
+    "Bieging, J. H.",
+    "Rieke, M. J.",
+    "Rieke, G. H."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "384",
+   "page": "965",
+   "doi": "10.1051/0004-6361:20020063",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002A&A...386L...5L",
+   "title": "Hydrogen infrared recombination lines as a diagnostic tool for the geometry of the circumstellar material of hot stars",
+   "year": 2002,
+   "authors": [
+    "Lenorzer, A.",
+    "de Koter, A.",
+    "Waters, L. B. F. M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "386",
+   "page": "L5",
+   "doi": "10.1051/0004-6361:20020322",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002A&A...389..162N",
+   "title": "The mass-loss rates of Wolf-Rayet stars explained by optically thick radiation driven wind models",
+   "year": 2002,
+   "authors": [
+    "Nugis, T.",
+    "Lamers, H. J. G. L. M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "389",
+   "page": "162",
+   "doi": "10.1051/0004-6361:20020557",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002A&A...389..446D",
+   "title": "Chemistry as a probe of the structures and evolution of massive star-forming regions",
+   "year": 2002,
+   "authors": [
+    "Doty, S. D.",
+    "van Dishoeck, E. F.",
+    "van der Tak, F. F. S."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "389",
+   "page": "446",
+   "doi": "10.1051/0004-6361:20020597",
+   "doctype": "article",
+   "arxiv": "astro-ph/0205292",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002A&A...389..874C",
+   "title": "On the massive star contents of Cygnus OB2",
+   "year": 2002,
+   "authors": [
+    "Comerón, F.",
+    "Pasquali, A.",
+    "Rodighiero, G."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "389",
+   "page": "874",
+   "doi": "10.1051/0004-6361:20020648",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002A&A...391..979S",
+   "title": "The evolutionary status of Sher 25 - implications for blue supergiants and the progenitor of SN 1987A",
+   "year": 2002,
+   "authors": [
+    "Smartt, S. J.",
+    "Lennon, D. J.",
+    "Kudritzki, R. P."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "391",
+   "page": "979",
+   "doi": "10.1051/0004-6361:20020829",
+   "doctype": "article",
+   "arxiv": "astro-ph/0205242",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002A&A...392..653C",
+   "title": "Stellar and wind properties of LMC WC4 stars. A metallicity dependence for Wolf-Rayet mass-loss rates",
+   "year": 2002,
+   "authors": [
+    "Crowther, P. A.",
+    "Dessart, L.",
+    "Hillier, D. J."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "392",
+   "page": "653",
+   "doi": "10.1051/0004-6361:20020941",
+   "doctype": "article",
+   "arxiv": "astro-ph/0206233",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002AJ....124.1625P",
+   "title": "Multiwavelength Study of the Nebula Associated with the Galactic LBV Candidate HD 168625",
+   "year": 2002,
+   "authors": [
+    "Pasquali, A.",
+    "Nota, A.",
+    "Smith, L. J."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "124",
+   "page": "1625",
+   "doi": "10.1086/341820",
+   "doctype": "article",
+   "arxiv": "astro-ph/0207613",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002AJ....124.2920N",
+   "title": "Detection of <SUP>12</SUP>CO J=1--&gt;0 and J=2--&gt;1 Emission from the Luminous Blue Variable AG Carinae: Circumstellar Envelope or Disk?",
+   "year": 2002,
+   "authors": [
+    "Nota, A.",
+    "Pasquali, A.",
+    "Marston, A. P."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "124",
+   "page": "2920",
+   "doi": "10.1086/343770",
+   "doctype": "article",
+   "arxiv": "astro-ph/0208040",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002AcA....52...81N",
+   "title": "Kinematical Structure of Wolf-Rayet Winds. I.Terminal Wind Velocity",
+   "year": 2002,
+   "authors": [
+    "Niedzielski, A.",
+    "Skorzynski, W."
+   ],
+   "n_authors": 2,
+   "pub": "Acta Astronomica",
+   "volume": "52",
+   "page": "81",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002Ap.....45...32K",
+   "title": "Ionization and Cooling of a Hot Plasma with Temperature Fluctuations",
+   "year": 2002,
+   "authors": [
+    "Kholtygin, A. F.",
+    "Bratsev, V. F.",
+    "Ochkur, V. I."
+   ],
+   "n_authors": 3,
+   "pub": "Astrophysics",
+   "volume": "45",
+   "page": "32",
+   "doi": "10.1023/A:1015394525760",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002ApJ...572..288E",
+   "title": "An Infrared Ring Nebula around MSX5C G358.5391+00.1305: The True Nature of Suspected Planetary Nebula Wray 17-96 Determined via Direct Imaging and Spectroscopy",
+   "year": 2002,
+   "authors": [
+    "Egan, Michael P.",
+    "Clark, J. Simon",
+    "Mizuno, Donald R."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "572",
+   "page": "288",
+   "doi": "10.1086/340222",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002ApJ...572L.147S",
+   "title": "On the Progenitor of the Type Ic Supernova 2002ap",
+   "year": 2002,
+   "authors": [
+    "Smartt, S. J.",
+    "Vreeswijk, P. M.",
+    "Ramirez-Ruiz, E."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "572",
+   "page": "L147",
+   "doi": "10.1086/341747",
+   "doctype": "article",
+   "arxiv": "astro-ph/0205241",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002ApJ...574..179R",
+   "title": "VLA Observations of H I in the Helix Nebula (NGC 7293)",
+   "year": 2002,
+   "authors": [
+    "Rodríguez, Luis F.",
+    "Goss, W. M.",
+    "Williams, Robert"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "574",
+   "page": "179",
+   "doi": "10.1086/340800",
+   "doctype": "article",
+   "arxiv": "astro-ph/0204088",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002ApJ...574L..83D",
+   "title": "Discovery of an Edge-on Dust Disk around the [WC10] Central Star CPD -56°8032",
+   "year": 2002,
+   "authors": [
+    "De Marco, Orsola",
+    "Barlow, M. J.",
+    "Cohen, M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "574",
+   "page": "L83",
+   "doi": "10.1086/342277",
+   "doctype": "article",
+   "arxiv": "astro-ph/0206202",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002ApJ...577L.107B",
+   "title": "Discovery and Quantitative Spectral Analysis of an Ofpe/WN9 (WN11) Star in the Sculptor Spiral Galaxy NGC 300",
+   "year": 2002,
+   "authors": [
+    "Bresolin, Fabio",
+    "Kudritzki, Rolf-Peter",
+    "Najarro, Francisco"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "577",
+   "page": "L107",
+   "doi": "10.1086/344241",
+   "doctype": "article",
+   "arxiv": "astro-ph/0208287",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002ApJ...578..335F",
+   "title": "The Limiting Stellar Initial Mass for Black Hole Formation in Close Binary Systems",
+   "year": 2002,
+   "authors": [
+    "Fryer, C. L.",
+    "Heger, A.",
+    "Langer, N."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "578",
+   "page": "335",
+   "doi": "10.1086/342307",
+   "doctype": "article",
+   "arxiv": "astro-ph/0112539",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002ApJ...579L..91C",
+   "title": "The Infrared Emission Features in the Spectrum of the Wolf-Rayet star WR 48a",
+   "year": 2002,
+   "authors": [
+    "Chiar, J. E.",
+    "Peeters, E.",
+    "Tielens, A. G. G. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "579",
+   "page": "L91",
+   "doi": "10.1086/345316",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002ApJ...581..258F",
+   "title": "Massive Stars in the Arches Cluster",
+   "year": 2002,
+   "authors": [
+    "Figer, Donald F.",
+    "Najarro, Francisco",
+    "Gilmore, Diane"
+   ],
+   "n_authors": 12,
+   "pub": "The Astrophysical Journal",
+   "volume": "581",
+   "page": "258",
+   "doi": "10.1086/344154",
+   "doctype": "article",
+   "arxiv": "astro-ph/0208145",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002MNRAS.331..521C",
+   "title": "Modelling methanol and hydroxyl masers in star-forming regions",
+   "year": 2002,
+   "authors": [
+    "Cragg, Dinah M.",
+    "Sobolev, Andrej M.",
+    "Godfrey, Peter D."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "331",
+   "page": "521",
+   "doi": "10.1046/j.1365-8711.2002.05226.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002MNRAS.332..879C",
+   "title": "The dual dust chemistries of planetary nebulae with [WCL] central stars",
+   "year": 2002,
+   "authors": [
+    "Cohen, Martin",
+    "Barlow, M. J.",
+    "Liu, X.-W."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "332",
+   "page": "879",
+   "doi": "10.1046/j.1365-8711.2002.05350.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002PASP..114..602D",
+   "title": "A New Look at the Evolution of Wolf-Rayet Central Stars of Planetary Nebulae",
+   "year": 2002,
+   "authors": [
+    "De Marco, Orsola",
+    "Soker, Noam"
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "114",
+   "page": "602",
+   "doi": "10.1086/341691",
+   "doctype": "article",
+   "arxiv": "astro-ph/0204230",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2002POBeo..73..181N",
+   "title": "Red supergiants in M31: extinction, metallicities and gas-to-dust ratio",
+   "year": 2002,
+   "authors": [
+    "Nedialkov, Petko",
+    "Veltchev, Todor"
+   ],
+   "n_authors": 2,
+   "pub": "Publications de l'Observatoire Astronomique de Beograd",
+   "volume": "73",
+   "page": "181",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

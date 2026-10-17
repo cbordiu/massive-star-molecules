@@ -1,0 +1,589 @@
+{
+ "year": 2003,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-13T17:10:11+00:00",
+ "counts": {
+  "Q1": 28
+ },
+ "hits": [
+  {
+   "bibcode": "2003A&A...400..223N",
+   "title": "Infrared observations of NGC 3603. II. A 11.9 mu m and 18 mu m survey",
+   "year": 2003,
+   "authors": [
+    "Nürnberger, D. E. A.",
+    "Stanke, T."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "400",
+   "page": "223",
+   "doi": "10.1051/0004-6361:20021894",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003A&A...401..599D",
+   "title": "Water ice growth around evolved stars",
+   "year": 2003,
+   "authors": [
+    "Dijkstra, C.",
+    "Dominik, C.",
+    "Hoogzaad, S. N."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "401",
+   "page": "599",
+   "doi": "10.1051/0004-6361:20030102",
+   "doctype": "article",
+   "arxiv": "astro-ph/0301569",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003A&A...402..653R",
+   "title": "XMM-Newton high-resolution X-ray spectroscopy  of the Wolf-Rayet object WR 25 in the Carina OB1 association",
+   "year": 2003,
+   "authors": [
+    "Raassen, A. J. J.",
+    "van der Hucht, K. A.",
+    "Mewe, R."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "402",
+   "page": "653",
+   "doi": "10.1051/0004-6361:20030119",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003A&A...404..975M",
+   "title": "Stellar evolution with rotation. X. Wolf-Rayet star populations at solar metallicity",
+   "year": 2003,
+   "authors": [
+    "Meynet, G.",
+    "Maeder, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "404",
+   "page": "975",
+   "doi": "10.1051/0004-6361:20030512",
+   "doctype": "article",
+   "arxiv": "astro-ph/0304069",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003A&A...407..237T",
+   "title": "A molecular line survey of the candidate massive Class 0 protostar IRAS 23385+6053",
+   "year": 2003,
+   "authors": [
+    "Thompson, M. A.",
+    "Macdonald, G. H."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "407",
+   "page": "237",
+   "doi": "10.1051/0004-6361:20030798",
+   "doctype": "article",
+   "arxiv": "astro-ph/0305504",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003A&A...407..609K",
+   "title": "Mass loss and rotational CO emission from Asymptotic Giant Branch stars",
+   "year": 2003,
+   "authors": [
+    "Kemper, F.",
+    "Stark, R.",
+    "Justtanont, K."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "407",
+   "page": "609",
+   "doi": "10.1051/0004-6361:20030701",
+   "doctype": "article",
+   "arxiv": "astro-ph/0305207",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003A&A...408..171N",
+   "title": "WR bubbles and He II emission",
+   "year": 2003,
+   "authors": [
+    "Nazé, Y.",
+    "Rauw, G.",
+    "Manfroid, J."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "408",
+   "page": "171",
+   "doi": "10.1051/0004-6361:20030847",
+   "doctype": "article",
+   "arxiv": "astro-ph/0306084",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003A&A...409..969H",
+   "title": "The central star of the planetary nebula N 66 in the Large Magellanic Cloud:  A detailed analysis of its dramatic evolution 1983-2000",
+   "year": 2003,
+   "authors": [
+    "Hamann, W.-R.",
+    "Peña, M.",
+    "Gräfener, G."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "409",
+   "page": "969",
+   "doi": "10.1051/0004-6361:20031109",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003A&A...411..465R",
+   "title": "Shocked gas layers surrounding the WR nebula NGC 2359",
+   "year": 2003,
+   "authors": [
+    "Rizzo, J. R.",
+    "Martín-Pintado, J.",
+    "Desmurs, J.-F."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "411",
+   "page": "465",
+   "doi": "10.1051/0004-6361:20031330",
+   "doctype": "article",
+   "arxiv": "astro-ph/0308527",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003A&A...412..185C",
+   "title": "Dusty ring nebulae around new candidate  Luminous Blue Variables",
+   "year": 2003,
+   "authors": [
+    "Clark, J. S.",
+    "Egan, M. P.",
+    "Crowther, P. A."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "412",
+   "page": "185",
+   "doi": "10.1051/0004-6361:20031372",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003AJ....125..260B",
+   "title": "WeBo 1: A Young Barium Star Surrounded by a Ringlike Planetary Nebula",
+   "year": 2003,
+   "authors": [
+    "Bond, Howard E.",
+    "Pollacco, Don L.",
+    "Webbink, Ronald F."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "125",
+   "page": "260",
+   "doi": "10.1086/344809",
+   "doctype": "article",
+   "arxiv": "astro-ph/0209418",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003AJ....126.1305C",
+   "title": "Fluorine Abundances in the Large Magellanic Cloud and ω Centauri: Evidence for Neutrino Nucleosynthesis?",
+   "year": 2003,
+   "authors": [
+    "Cunha, Katia",
+    "Smith, Verne V.",
+    "Lambert, David L."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "126",
+   "page": "1305",
+   "doi": "10.1086/377023",
+   "doctype": "article",
+   "arxiv": "astro-ph/0305303",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003AJ....126.2867M",
+   "title": "The Evolution of Massive Stars. I. Red Supergiants in the Magellanic Clouds",
+   "year": 2003,
+   "authors": [
+    "Massey, Philip",
+    "Olsen, K. A. G."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "126",
+   "page": "2867",
+   "doi": "10.1086/379558",
+   "doctype": "article",
+   "arxiv": "astro-ph/0309272",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003ApJ...583..923L",
+   "title": "High-Resolution Spectroscopy of the Yellow Hypergiant ρ Cassiopeiae from 1993 through the Outburst of 2000-2001",
+   "year": 2003,
+   "authors": [
+    "Lobel, A.",
+    "Dupree, A. K.",
+    "Stefanik, R. P."
+   ],
+   "n_authors": 10,
+   "pub": "The Astrophysical Journal",
+   "volume": "583",
+   "page": "923",
+   "doi": "10.1086/345503",
+   "doctype": "article",
+   "arxiv": "astro-ph/0301238",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003ApJ...594..605L",
+   "title": "The Predictable Collateral Consequences of Nucleosynthesis by Spallation Reactions in the Early Solar System",
+   "year": 2003,
+   "authors": [
+    "Leya, I.",
+    "Halliday, A. N.",
+    "Wieler, R."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "594",
+   "page": "605",
+   "doi": "10.1086/376795",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003ApJ...595..935M",
+   "title": "GRB 021004: A Possible Shell Nebula around a Wolf-Rayet Star Gamma-Ray Burst Progenitor",
+   "year": 2003,
+   "authors": [
+    "Mirabal, N.",
+    "Halpern, J. P.",
+    "Chornock, Ryan"
+   ],
+   "n_authors": 10,
+   "pub": "The Astrophysical Journal",
+   "volume": "595",
+   "page": "935",
+   "doi": "10.1086/377471",
+   "doctype": "article",
+   "arxiv": "astro-ph/0303616",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003ApJS..144...21R",
+   "title": "Synthetic High-Resolution Line Spectra of Star-forming Galaxies below 1200 Å",
+   "year": 2003,
+   "authors": [
+    "Robert, Carmelle",
+    "Pellerin, Anne",
+    "Aloisi, Alessandra"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "144",
+   "page": "21",
+   "doi": "10.1086/344478",
+   "doctype": "article",
+   "arxiv": "astro-ph/0209481",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003ApJS..147..265M",
+   "title": "The Complete Far Ultraviolet Spectroscopic Explorer Spectrum of the Small Magellanic Cloud Star Sk 108",
+   "year": 2003,
+   "authors": [
+    "Mallouris, Christoforos"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "147",
+   "page": "265",
+   "doi": "10.1086/375339",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003KFNTS...4..197C",
+   "title": "Wolf-Rayet stars, neutron stars, and black holes in binary systems",
+   "year": 2003,
+   "authors": [
+    "Cherepashchuk, A. M."
+   ],
+   "n_authors": 1,
+   "pub": "Kinematika i Fizika Nebesnykh Tel Supplement",
+   "volume": "4",
+   "page": "197",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003MNRAS.338..973D",
+   "title": "Chemical enrichment by Wolf-Rayet and asymptotic giant branch stars",
+   "year": 2003,
+   "authors": [
+    "Dray, Lynnette M.",
+    "Tout, Christopher A.",
+    "Karakas, Amanda I."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "338",
+   "page": "973",
+   "doi": "10.1046/j.1365-8711.2003.06142.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003MNRAS.341..299D",
+   "title": "Chemical enrichment by Wolf-Rayet stars: non-solar metallicities",
+   "year": 2003,
+   "authors": [
+    "Dray, Lynnette M.",
+    "Tout, Christopher A."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "341",
+   "page": "299",
+   "doi": "10.1046/j.1365-8711.2003.06420.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003MNRAS.341..961P",
+   "title": "More Wolf-Rayet central stars of planetary nebulae identified on the AAO/UKST Hα survey",
+   "year": 2003,
+   "authors": [
+    "Parker, Q. A.",
+    "Morgan, D. H."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "341",
+   "page": "961",
+   "doi": "10.1046/j.1365-8711.2003.06471.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003MNRAS.342....8B",
+   "title": "Sub-au imaging of water vapour clouds around four asymptotic giant branch stars",
+   "year": 2003,
+   "authors": [
+    "Bains, I.",
+    "Cohen, R. J.",
+    "Louridas, A."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "342",
+   "page": "8",
+   "doi": "10.1046/j.1365-8711.2003.06245.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0211473",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003MNRAS.344....1M",
+   "title": "The radially expanding molecular outflow of VX Sagittarii",
+   "year": 2003,
+   "authors": [
+    "Murakawa, K.",
+    "Yates, J. A.",
+    "Richards, A. M. S."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "344",
+   "page": "1",
+   "doi": "10.1046/j.1365-8711.2003.06626.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003MNRAS.345..111C",
+   "title": "Theoretical light curves of Type II-P supernovae and applications to cosmology",
+   "year": 2003,
+   "authors": [
+    "Chieffi, A.",
+    "Domínguez, I.",
+    "Höflich, P."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "345",
+   "page": "111",
+   "doi": "10.1046/j.1365-8711.2003.06958.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0306629",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003MNRAS.345..365G",
+   "title": "Very high resolution profiles of four diffuse interstellar bands",
+   "year": 2003,
+   "authors": [
+    "Galazutdinov, G. A.",
+    "Musaev, F. A.",
+    "Bondar, A. V."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "345",
+   "page": "365",
+   "doi": "10.1046/j.1365-8711.2003.06966.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003PASP..115..170S",
+   "title": "Molecular Hydrogen in the Ring Nebula: Clumpy Photodissociation Regions",
+   "year": 2003,
+   "authors": [
+    "Speck, Angela K.",
+    "Meixner, Margaret",
+    "Jacoby, George H."
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "115",
+   "page": "170",
+   "doi": "10.1086/345911",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2003PASP..115..342S",
+   "title": "The Mysterious Ring in the Open Cluster NGC 3572: Planetary Nebula or Photoevaporating Globule?",
+   "year": 2003,
+   "authors": [
+    "Smith, Nathan",
+    "Morse, Jon A.",
+    "Bally, John"
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "115",
+   "page": "342",
+   "doi": "10.1086/368098",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

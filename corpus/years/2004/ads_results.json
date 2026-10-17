@@ -1,0 +1,486 @@
+{
+ "year": 2004,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-13T17:07:42+00:00",
+ "counts": {
+  "Q1": 23
+ },
+ "hits": [
+  {
+   "bibcode": "2004A&A...418..675P",
+   "title": "Interferometric observations of the supergiant stars α Orionis and α Herculis with FLUOR at IOTA",
+   "year": 2004,
+   "authors": [
+    "Perrin, G.",
+    "Ridgway, S. T.",
+    "Coudé du Foresto, V."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "418",
+   "page": "675",
+   "doi": "10.1051/0004-6361:20040052",
+   "doctype": "article",
+   "arxiv": "astro-ph/0402099",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004A&A...419..191C",
+   "title": "The connection between W31, SGR 1806-20, and LBV 1806-20: Distance, extinction, and structure",
+   "year": 2004,
+   "authors": [
+    "Corbel, S.",
+    "Eikenberry, S. S."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "419",
+   "page": "191",
+   "doi": "10.1051/0004-6361:20034054",
+   "doctype": "article",
+   "arxiv": "astro-ph/0311313",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004A&A...425..543P",
+   "title": "AO-assisted observations of G61.48+0.09.  Massive star formation at high resolution",
+   "year": 2004,
+   "authors": [
+    "Puga, E.",
+    "Alvarez, C.",
+    "Feldt, M."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "425",
+   "page": "543",
+   "doi": "10.1051/0004-6361:20035733",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004A&A...425..649H",
+   "title": "Stellar evolution with rotation. XII. Pre-supernova models",
+   "year": 2004,
+   "authors": [
+    "Hirschi, R.",
+    "Meynet, G.",
+    "Maeder, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "425",
+   "page": "649",
+   "doi": "10.1051/0004-6361:20041095",
+   "doctype": "article",
+   "arxiv": "astro-ph/0406552",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004A&A...427..231G",
+   "title": "The populations of planetary nebulae in the direction of the Galactic bulge.  Chemical abundances and Wolf-Rayet central stars",
+   "year": 2004,
+   "authors": [
+    "Górny, S. K.",
+    "Stasińska, G.",
+    "Escudero, A. V."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "427",
+   "page": "231",
+   "doi": "10.1051/0004-6361:20047064",
+   "doctype": "article",
+   "arxiv": "astro-ph/0409532",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004A&A...427..839C",
+   "title": "Triggered massive star formation in the vicinity of WR 48a",
+   "year": 2004,
+   "authors": [
+    "Clark, J. S.",
+    "Porter, J. M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "427",
+   "page": "839",
+   "doi": "10.1051/0004-6361:20040523",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004A&A...428..425L",
+   "title": "The tidally disturbed luminous compact blue galaxy Mkn 1087 and its surroundings",
+   "year": 2004,
+   "authors": [
+    "López-Sánchez, Á. R.",
+    "Esteban, C.",
+    "Rodríguez, M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "428",
+   "page": "425",
+   "doi": "10.1051/0004-6361:20041457",
+   "doctype": "article",
+   "arxiv": "astro-ph/0409050",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004AJ....128.1196M",
+   "title": "NGC 604, the Scaled OB Association (SOBA) Prototype. I. Spatial Distribution of the Different Gas Phases and Attenuation by Dust",
+   "year": 2004,
+   "authors": [
+    "Maíz-Apellániz, J.",
+    "Pérez, E.",
+    "Mas-Hesse, J. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "128",
+   "page": "1196",
+   "doi": "10.1086/422925",
+   "doctype": "article",
+   "arxiv": "astro-ph/0406130",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ARep...48..534T",
+   "title": "The Evolutionary Status of Ultraluminous X-ray Sources",
+   "year": 2004,
+   "authors": [
+    "Tutukov, A. V.",
+    "Fedorova, A. V."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy Reports",
+   "volume": "48",
+   "page": "534",
+   "doi": "10.1134/1.1777272",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJ...600..986S",
+   "title": "Processing of Presolar Grains around Post-Asymptotic Giant Branch Stars: Silicon Carbide as the Carrier of the 21 Micron Feature",
+   "year": 2004,
+   "authors": [
+    "Speck, Angela K.",
+    "Hofmeister, Anne M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "600",
+   "page": "986",
+   "doi": "10.1086/379973",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJ...606..862O",
+   "title": "Stellar and Gaseous Abundances in M82",
+   "year": 2004,
+   "authors": [
+    "Origlia, L.",
+    "Ranalli, P.",
+    "Comastri, A."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "606",
+   "page": "862",
+   "doi": "10.1086/383018",
+   "doctype": "article",
+   "arxiv": "astro-ph/0401361",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJ...609..378H",
+   "title": "Far-Ultraviolet Spectroscopic Analyses of Four Central Stars of Planetary Nebulae",
+   "year": 2004,
+   "authors": [
+    "Herald, J. E.",
+    "Bianchi, L."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "609",
+   "page": "378",
+   "doi": "10.1086/421010",
+   "doctype": "article",
+   "arxiv": "astro-ph/0403262",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJ...611..452E",
+   "title": "Evolution of Massive Stars Up to the End of Central Oxygen Burning",
+   "year": 2004,
+   "authors": [
+    "El Eid, M. F.",
+    "Meyer, B. S.",
+    "The, L.-S."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "611",
+   "page": "452",
+   "doi": "10.1086/422162",
+   "doctype": "article",
+   "arxiv": "astro-ph/0407459",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJ...615..228B",
+   "title": "Abundances of Metal-rich H II Regions in M51",
+   "year": 2004,
+   "authors": [
+    "Bresolin, Fabio",
+    "Garnett, Donald R.",
+    "Kennicutt, Robert C., Jr."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "615",
+   "page": "228",
+   "doi": "10.1086/424377",
+   "doctype": "article",
+   "arxiv": "astro-ph/0407065",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJ...616..506E",
+   "title": "Infrared Observations of the Candidate LBV 1806-20 and Nearby Cluster Stars1,",
+   "year": 2004,
+   "authors": [
+    "Eikenberry, S. S.",
+    "Matthews, K.",
+    "LaVine, J. L."
+   ],
+   "n_authors": 13,
+   "pub": "The Astrophysical Journal",
+   "volume": "616",
+   "page": "506",
+   "doi": "10.1086/422180",
+   "doctype": "article",
+   "arxiv": "astro-ph/0404435",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJ...616L..47S",
+   "title": "Interferometric Observation of the Highly Polarized SiO Maser Emission from the v = 1, J = 5-4 Transition Associated with VY Canis Majoris",
+   "year": 2004,
+   "authors": [
+    "Shinnaga, Hiroko",
+    "Moran, James M.",
+    "Young, Ken H."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "616",
+   "page": "L47",
+   "doi": "10.1086/425133",
+   "doctype": "article",
+   "arxiv": "astro-ph/0408298",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJS..153..243L",
+   "title": "Massive Star Formation and Tidal Structures in HCG 31",
+   "year": 2004,
+   "authors": [
+    "López-Sánchez, Ángel R.",
+    "Esteban, César",
+    "Rodríguez, Mónica"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "153",
+   "page": "243",
+   "doi": "10.1086/420897",
+   "doctype": "article",
+   "arxiv": "astro-ph/0403182",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJS..153..429K",
+   "title": "Strong Emission Line H II Galaxies in the Sloan Digital Sky Survey. I. Catalog of DR1 Objects with Oxygen Abundances from T<SUB>e</SUB> Measurements",
+   "year": 2004,
+   "authors": [
+    "Kniazev, Alexei Y.",
+    "Pustilnik, Simon A.",
+    "Grebel, Eva K."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "153",
+   "page": "429",
+   "doi": "10.1086/421519",
+   "doctype": "article",
+   "arxiv": "astro-ph/0404133",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004ApJS..154..651W",
+   "title": "An Atlas of Far-Ultraviolet Spectra of Wolf-Rayet Stars from the FUSE Satellite",
+   "year": 2004,
+   "authors": [
+    "Willis, Allan J.",
+    "Crowther, Paul A.",
+    "Fullerton, Alex W."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "154",
+   "page": "651",
+   "doi": "10.1086/422825",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004AstL...30...65C",
+   "title": "Type-Ia Supernovae in Dense Circumstellar Gas",
+   "year": 2004,
+   "authors": [
+    "Chugai, N. N.",
+    "Yungelson, L. R."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy Letters",
+   "volume": "30",
+   "page": "65",
+   "doi": "10.1134/1.1646691",
+   "doctype": "article",
+   "arxiv": "astro-ph/0308297",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004MNRAS.354..575R",
+   "title": "On the origin of fluorine in the Milky Way",
+   "year": 2004,
+   "authors": [
+    "Renda, Agostino",
+    "Fenner, Yeshe",
+    "Gibson, Brad K."
+   ],
+   "n_authors": 9,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "354",
+   "page": "575",
+   "doi": "10.1111/j.1365-2966.2004.08215.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0410580",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004OAP....17..109V",
+   "title": "Abundances of r-PROCESS Elements in the Photosphere of Red Supergiant Star PMMR23 in Small Magellanic Cloud",
+   "year": 2004,
+   "authors": [
+    "Vasil'Eva, S. V.",
+    "Gopka, V. F.",
+    "Yushchenko, A. V."
+   ],
+   "n_authors": 4,
+   "pub": "Odessa Astronomical Publications",
+   "volume": "17",
+   "page": "109",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2004PASP..116.1135H",
+   "title": "Molecular Hydrogen Kinematics and Structure in the Ring Nebula",
+   "year": 2004,
+   "authors": [
+    "Hiriart, David"
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "116",
+   "page": "1135",
+   "doi": "10.1086/426926",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

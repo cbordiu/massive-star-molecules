@@ -1,0 +1,855 @@
+{
+ "year": 2000,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-13T17:34:31+00:00",
+ "counts": {
+  "Q1": 41
+ },
+ "hits": [
+  {
+   "bibcode": "2000A&A...353..834K",
+   "title": "Near-infrared line imaging of the circumnuclear starburst rings in the active galaxies NGC 1097 and NGC 6574",
+   "year": 2000,
+   "authors": [
+    "Kotilainen, J. K.",
+    "Reunanen, J.",
+    "Laine, S."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "353",
+   "page": "834",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...353..893P",
+   "title": "Circumnuclear structure and kinematics in the active galaxy NGC 6951",
+   "year": 2000,
+   "authors": [
+    "Pérez, E.",
+    "Márquez, I.",
+    "Marrero, I."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "353",
+   "page": "893",
+   "doi": "10.48550/arXiv.astro-ph/9909495",
+   "doctype": "article",
+   "arxiv": "astro-ph/9909495",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...353L...5B",
+   "title": "Molecular bullets in the planetary nebula BD+30<SUP>o</SUP>3639",
+   "year": 2000,
+   "authors": [
+    "Bachiller, R.",
+    "Forveille, T.",
+    "Huggins, P. J."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "353",
+   "page": "L5",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...355..176M",
+   "title": "Synthesis of <SUP>19</SUP>F in Wolf-Rayet stars",
+   "year": 2000,
+   "authors": [
+    "Meynet, G.",
+    "Arnould, M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "355",
+   "page": "176",
+   "doi": "10.48550/arXiv.astro-ph/0001170",
+   "doctype": "article",
+   "arxiv": "astro-ph/0001170",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...357...61O",
+   "title": "Is the [CO] index an age indicator for star forming galaxies?",
+   "year": 2000,
+   "authors": [
+    "Origlia, L.",
+    "Oliva, E."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "357",
+   "page": "61",
+   "doi": "10.48550/arXiv.astro-ph/0003131",
+   "doctype": "article",
+   "arxiv": "astro-ph/0003131",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...357..283B",
+   "title": "Kinetic theory of cosmic ray and gamma-ray production in supernova remnants expanding into wind bubbles",
+   "year": 2000,
+   "authors": [
+    "Berezhko, E. G.",
+    "Völk, H. J."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "357",
+   "page": "283",
+   "doi": "10.48550/arXiv.astro-ph/0002411",
+   "doctype": "article",
+   "arxiv": "astro-ph/0002411",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...357..572C",
+   "title": "Dust formation in carbon-rich Wolf-Rayet stars. I. Chemistry of small carbon clusters and silicon species",
+   "year": 2000,
+   "authors": [
+    "Cherchneff, I.",
+    "Le Teuff, Y. H.",
+    "Williams, P. M."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "357",
+   "page": "572",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...357L..13F",
+   "title": "FeSi as a possible new circumstellar dust component",
+   "year": 2000,
+   "authors": [
+    "Ferrarotti, A.",
+    "Gail, H.-P.",
+    "Degiorgi, L."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "357",
+   "page": "L13",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...359..138T",
+   "title": "Chemical composition of HD 179821 (IRAS 19114+0002)",
+   "year": 2000,
+   "authors": [
+    "Thévenin, F.",
+    "Parthasarathy, M.",
+    "Jasniewicz, G."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "359",
+   "page": "138",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...360..227N",
+   "title": "Mass-loss rates of Wolf-Rayet stars as a function of stellar parameters",
+   "year": 2000,
+   "authors": [
+    "Nugis, T.",
+    "Lamers, H. J. G. L. M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "360",
+   "page": "227",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...360..871O",
+   "title": "ISO observations of the Wolf-Rayet galaxy NGC 7714 and its companion NGC 7715",
+   "year": 2000,
+   "authors": [
+    "O'Halloran, B.",
+    "Metcalfe, L.",
+    "Delaney, M."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "360",
+   "page": "871",
+   "doi": "10.48550/arXiv.astro-ph/0006138",
+   "doctype": "article",
+   "arxiv": "astro-ph/0006138",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...362..236V",
+   "title": "Spectroscopy of the candidate luminous blue variable at the center of the ring nebula G79.29+0.46",
+   "year": 2000,
+   "authors": [
+    "Voors, R. H. M.",
+    "Geballe, T. R.",
+    "Waters, L. B. F. M."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "362",
+   "page": "236",
+   "doi": "10.48550/arXiv.astro-ph/0008293",
+   "doctype": "article",
+   "arxiv": "astro-ph/0008293",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...362..310C",
+   "title": "Mid-infrared imaging and spectrophotometry of N 66 in the SMC with ISOCAM",
+   "year": 2000,
+   "authors": [
+    "Contursi, A.",
+    "Lequeux, J.",
+    "Cesarsky, D."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "362",
+   "page": "310",
+   "doi": "10.48550/arXiv.astro-ph/0006185",
+   "doctype": "article",
+   "arxiv": "astro-ph/0006185",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...363..130B",
+   "title": "Infrared photometry of the Local Group dwarf irregular galaxy IC 10",
+   "year": 2000,
+   "authors": [
+    "Borissova, J.",
+    "Georgiev, L.",
+    "Rosado, M."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "363",
+   "page": "130",
+   "doi": "10.48550/arXiv.astro-ph/9903019",
+   "doctype": "article",
+   "arxiv": "astro-ph/9903019",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&ARv..10....1K",
+   "title": "The most metal-poor galaxies",
+   "year": 2000,
+   "authors": [
+    "Kunth, D.",
+    "Östlin, G."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics Review",
+   "volume": "10",
+   "page": "1",
+   "doi": "10.1007/s001590000005",
+   "doctype": "article",
+   "arxiv": "astro-ph/9911094",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000A&AS..146..437S",
+   "title": "Dust features in the 10-mu m infrared spectra of oxygen-rich evolved stars",
+   "year": 2000,
+   "authors": [
+    "Speck, A. K.",
+    "Barlow, M. J.",
+    "Sylvester, R. J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "146",
+   "page": "437",
+   "doi": "10.1051/aas:2000274",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000AJ....119.1352P",
+   "title": "R4 and Its Circumstellar Nebula: Evidence for a Binary Merger?",
+   "year": 2000,
+   "authors": [
+    "Pasquali, A.",
+    "Nota, A.",
+    "Langer, N."
+   ],
+   "n_authors": 5,
+   "pub": "The Astronomical Journal",
+   "volume": "119",
+   "page": "1352",
+   "doi": "10.1086/301257",
+   "doctype": "article",
+   "arxiv": "astro-ph/9912017",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000AJ....120.1963C",
+   "title": "A Search for Interstellar Bubbles surrounding Massive Stars in Perseus OB1",
+   "year": 2000,
+   "authors": [
+    "Cappa, C. E.",
+    "Herbstmeier, Uwe"
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "120",
+   "page": "1963",
+   "doi": "10.1086/301556",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000AJ....120.2383H",
+   "title": "The Star Clusters in the Starburst Irregular Galaxy NGC 1569",
+   "year": 2000,
+   "authors": [
+    "Hunter, Deidre A.",
+    "O'Connell, Robert W.",
+    "Gallagher, J. S."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "120",
+   "page": "2383",
+   "doi": "10.1086/316810",
+   "doctype": "article",
+   "arxiv": "astro-ph/0009280",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ARA&A..38..143M",
+   "title": "The Evolution of Rotating Stars",
+   "year": 2000,
+   "authors": [
+    "Maeder, André",
+    "Meynet, Georges"
+   ],
+   "n_authors": 2,
+   "pub": "Annual Review of Astronomy and Astrophysics",
+   "volume": "38",
+   "page": "143",
+   "doi": "10.1146/annurev.astro.38.1.143",
+   "doctype": "article",
+   "arxiv": "astro-ph/0004204",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000Ap&SS.274..343W",
+   "title": "On the Stability of Colliding Flows: Radiative Shocks, Thin Shells, and Supersonic Turbulence",
+   "year": 2000,
+   "authors": [
+    "Walder, Rolf",
+    "Folini, Doris"
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "274",
+   "page": "343",
+   "doi": "10.1023/A:1026597318472",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...529..853R",
+   "title": "Near-Infrared Line Imaging of the Circumnuclear Starburst Ring in NGC 7771",
+   "year": 2000,
+   "authors": [
+    "Reunanen, J.",
+    "Kotilainen, J. K.",
+    "Laine, S."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "529",
+   "page": "853",
+   "doi": "10.1086/308327",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...530..307C",
+   "title": "The First Stellar Abundance Measurements in the Galactic Center: The M Supergiant IRS 7",
+   "year": 2000,
+   "authors": [
+    "Carr, John S.",
+    "Sellgren, K.",
+    "Balachandran, Suchitra C."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "530",
+   "page": "307",
+   "doi": "10.1086/308340",
+   "doctype": "article",
+   "arxiv": "astro-ph/9909037",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...537..178T",
+   "title": "Stellar Dynamics and the Implications on the Merger Evolution in NGC 6240",
+   "year": 2000,
+   "authors": [
+    "Tecza, M.",
+    "Genzel, R.",
+    "Tacconi, L. J."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "537",
+   "page": "178",
+   "doi": "10.1086/309021",
+   "doctype": "article",
+   "arxiv": "astro-ph/0001424",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...538..801T",
+   "title": "Water on the Early M Supergiant Stars α Orionis and μ Cephei",
+   "year": 2000,
+   "authors": [
+    "Tsuji, T."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "538",
+   "page": "801",
+   "doi": "10.1086/309185",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...538L..51C",
+   "title": "Far Ultraviolet Spectroscopic Explorer Spectroscopy of the O VI Resonance Doublet in Sand 2 (WO)",
+   "year": 2000,
+   "authors": [
+    "Crowther, Paul A.",
+    "Fullerton, A. W.",
+    "Hillier, D. J."
+   ],
+   "n_authors": 12,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "538",
+   "page": "L51",
+   "doi": "10.1086/312783",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...539..687O",
+   "title": "Calibration of Nebular Emission-Line Diagnostics. II. Abundances",
+   "year": 2000,
+   "authors": [
+    "Oey, M. S.",
+    "Shields, J. C."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "539",
+   "page": "687",
+   "doi": "10.1086/309276",
+   "doctype": "article",
+   "arxiv": "astro-ph/0003311",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...540.1041S",
+   "title": "A Clue to the Extent of Convective Mixing Inside Massive Stars: The Surface Hydrogen Abundances of Luminous Blue Variables and Hydrogen-poor Wolf-Rayet Stars",
+   "year": 2000,
+   "authors": [
+    "Stothers, Richard B.",
+    "Chin, Chao-wen"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "540",
+   "page": "1041",
+   "doi": "10.1086/309349",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...541..660H",
+   "title": "On the Cosmic Origins of Carbon and Nitrogen",
+   "year": 2000,
+   "authors": [
+    "Henry, R. B. C.",
+    "Edmunds, M. G.",
+    "Köppen, J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "541",
+   "page": "660",
+   "doi": "10.1086/309471",
+   "doctype": "article",
+   "arxiv": "astro-ph/0004299",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...543..868M",
+   "title": "Mid-Infrared Interferometry on Spectral Lines. III. Ammonia and Silane around IRC +10216 and VY Canis Majoris",
+   "year": 2000,
+   "authors": [
+    "Monnier, J. D.",
+    "Danchi, W. C.",
+    "Hale, D. S."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "543",
+   "page": "868",
+   "doi": "10.1086/317127",
+   "doctype": "article",
+   "arxiv": "astro-ph/0007418",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...543..880S",
+   "title": "HE 2-113: A Multipolar Planetary Nebula with Rings around a Cool Wolf-Rayet Star",
+   "year": 2000,
+   "authors": [
+    "Sahai, Raghvendra",
+    "Nyman, Lars-Åke",
+    "Wootten, Alwyn"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "543",
+   "page": "880",
+   "doi": "10.1086/317123",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...544.1016H",
+   "title": "Presupernova Evolution of Rotating Massive Stars. II. Evolution of the Surface Properties",
+   "year": 2000,
+   "authors": [
+    "Heger, A.",
+    "Langer, N."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "544",
+   "page": "1016",
+   "doi": "10.1086/317239",
+   "doctype": "article",
+   "arxiv": "astro-ph/0005110",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...545..205S",
+   "title": "The Young Starburst Nucleus of the Wolf-Rayet LINER Galaxy NGC 6764",
+   "year": 2000,
+   "authors": [
+    "Schinnerer, E.",
+    "Eckart, A.",
+    "Boller, Th."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "545",
+   "page": "205",
+   "doi": "10.1086/317800",
+   "doctype": "article",
+   "arxiv": "astro-ph/0007461",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000ApJ...545..454L",
+   "title": "Modeling the Variable Chromosphere of α Orionis",
+   "year": 2000,
+   "authors": [
+    "Lobel, A.",
+    "Dupree, A. K."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "545",
+   "page": "454",
+   "doi": "10.1086/317784",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000KFNT...16..195G",
+   "title": "Wolf-Rayet galaxies",
+   "year": 2000,
+   "authors": [
+    "Guseva, N. G."
+   ],
+   "n_authors": 1,
+   "pub": "Kinematika i Fizika Nebesnykh Tel",
+   "volume": "16",
+   "page": "195",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000KFNTS...3..411U",
+   "title": "Is the small-amplitude cepheid SZ Tau a possible overtone pulsator?",
+   "year": 2000,
+   "authors": [
+    "Usenko, I. A.",
+    "Kovtyukh, V. V.",
+    "Andrievsky, S. M."
+   ],
+   "n_authors": 6,
+   "pub": "Kinematika i Fizika Nebesnykh Tel Supplement",
+   "volume": "3",
+   "page": "411",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000MNRAS.313..271P",
+   "title": "Period-luminosity relations for red supergiant variables - I.The calibration",
+   "year": 2000,
+   "authors": [
+    "Pierce, M. J.",
+    "Jurcevic, J. S.",
+    "Crabtree, D."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "313",
+   "page": "271",
+   "doi": "10.1046/j.1365-8711.2000.03196.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000MNRAS.316..129R",
+   "title": "ASCA spectroscopy of the hard X-ray emission from the colliding wind interaction in γ<SUP>2</SUP> Velorum",
+   "year": 2000,
+   "authors": [
+    "Rauw, G.",
+    "Stevens, I. R.",
+    "Pittard, J. M."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "316",
+   "page": "129",
+   "doi": "10.1046/j.1365-8711.2000.03491.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000MNRAS.318...77H",
+   "title": "The optical spectrum of the planetary nebula NGC 6543",
+   "year": 2000,
+   "authors": [
+    "Hyung, S.",
+    "Aller, L. H.",
+    "Feibelman, W. A."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "318",
+   "page": "77",
+   "doi": "10.1046/j.1365-8711.2000.03642.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000MNRAS.318..462D",
+   "title": "Chemical abundances and ionizing clusters of Hii regions in the LINER galaxy NGC 4258",
+   "year": 2000,
+   "authors": [
+    "Díaz, Angeles I.",
+    "Castellanos, Marcelo",
+    "Terlevich, Elena"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "318",
+   "page": "462",
+   "doi": "10.1046/j.1365-8711.2000.03737.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0006193",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2000PASP..112.1446W",
+   "title": "Digital Spectroscopy of O3-O5 and ON/OC Supergiants in Cygnus",
+   "year": 2000,
+   "authors": [
+    "Walborn, Nolan R.",
+    "Howarth, Ian D."
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "112",
+   "page": "1446",
+   "doi": "10.1086/317708",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

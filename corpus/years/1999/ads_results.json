@@ -1,0 +1,524 @@
+{
+ "year": 1999,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-14T12:14:23+00:00",
+ "counts": {
+  "Q1": 25
+ },
+ "hits": [
+  {
+   "bibcode": "1999A&A...341L..67V",
+   "title": "Dust in R71: first detection of crystalline silicates in the LMC",
+   "year": 1999,
+   "authors": [
+    "Voors, R. H. M.",
+    "Waters, L. B. F. M.",
+    "Morris, P. W."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "341",
+   "page": "L67",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999A&A...342..131S",
+   "title": "Evolution of massive stars under new mass-loss rates for RSG: is the mystery of the missing blue gap solved?",
+   "year": 1999,
+   "authors": [
+    "Salasnich, Bernardo",
+    "Bressan, Alessandro",
+    "Chiosi, Cesare"
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "342",
+   "page": "131",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999A&A...343..536P",
+   "title": "Spatially resolved nebulae around the Ofpe/WN9 stars S 61 and BE 381",
+   "year": 1999,
+   "authors": [
+    "Pasquali, A.",
+    "Nota, A.",
+    "Clampin, M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "343",
+   "page": "536",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999A&A...344..647B",
+   "title": "On modeling radiation-driven envelopes at arbitrary optical depths",
+   "year": 1999,
+   "authors": [
+    "Bisnovatyi-Kogan, G. S.",
+    "Dorodnitsyn, A. V."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "344",
+   "page": "647",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999A&A...346..843T",
+   "title": "ISO observations of obscured Asymptotic Giant Branch stars in the Large Magellanic Cloud",
+   "year": 1999,
+   "authors": [
+    "Trams, N. R.",
+    "van Loon, J. Th.",
+    "Waters, L. B. F. M."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "346",
+   "page": "843",
+   "doi": "10.48550/arXiv.astro-ph/9904353",
+   "doctype": "article",
+   "arxiv": "astro-ph/9904353",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999A&A...348..446E",
+   "title": "The interacting Wolf-Rayet galaxy MKN 8",
+   "year": 1999,
+   "authors": [
+    "Esteban, César",
+    "Méndez, David I."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "348",
+   "page": "446",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999A&A...350..163M",
+   "title": "The composition and nature of the dust shell surrounding the binary AFGL 4106",
+   "year": 1999,
+   "authors": [
+    "Molster, F. J.",
+    "Waters, L. B. F. M.",
+    "Trams, N. R."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "350",
+   "page": "163",
+   "doi": "10.48550/arXiv.astro-ph/9908065",
+   "doctype": "article",
+   "arxiv": "astro-ph/9908065",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999A&AS..136..333C",
+   "title": "High density molecular clumps around protostellar candidates.",
+   "year": 1999,
+   "authors": [
+    "Cesaroni, R.",
+    "Felli, M.",
+    "Walmsley, C. M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "136",
+   "page": "333",
+   "doi": "10.1051/aas:1999218",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999AJ....117..190B",
+   "title": "Deep Hα Images of the Wolf-Rayet Galaxy HE 2-10",
+   "year": 1999,
+   "authors": [
+    "Beck, S. C.",
+    "Kovo, O."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "117",
+   "page": "190",
+   "doi": "10.1086/300663",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999AJ....117..225W",
+   "title": "Some Characteristics of Current Star Formation in the 30 Doradus Nebula Revealed by HST/NICMOS",
+   "year": 1999,
+   "authors": [
+    "Walborn, Nolan R.",
+    "Barbá, Rodolfo H.",
+    "Brandner, Wolfgang"
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "117",
+   "page": "225",
+   "doi": "10.1086/300711",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999AJ....118..948C",
+   "title": "A Study of Neutral and Ionized Gas of the Wolf-Rayet Ring Nebula NGC 2359",
+   "year": 1999,
+   "authors": [
+    "Cappa, C. E.",
+    "Goss, W. M.",
+    "Niemela, V. S."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "118",
+   "page": "948",
+   "doi": "10.1086/300995",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999Ap&SS.265...77V",
+   "title": "Cosmic Lithium-Beryllium-Boron Story",
+   "year": 1999,
+   "authors": [
+    "Vangioni-Flam, Elisabeth",
+    "Cassé, Michel"
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "265",
+   "page": "77",
+   "doi": "10.1023/A:1002197712862",
+   "doctype": "article",
+   "arxiv": "astro-ph/9902073",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999Ap&SS.269..505K",
+   "title": "Near-Infrared Line Imaging of Circumnuclear Star Formation in Nearby Active Galaxies",
+   "year": 1999,
+   "authors": [
+    "Kotilainen, J. K.",
+    "Reunanen, J.",
+    "Laine, S."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "269-270",
+   "page": "505",
+   "doi": "10.1023/A:1017054609723",
+   "doctype": "article",
+   "arxiv": "astro-ph/9910149",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999Ap.....42...15K",
+   "title": "Spectral energy distribution of OH megamaser galaxies",
+   "year": 1999,
+   "authors": [
+    "Kandalian, R. A."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics",
+   "volume": "42",
+   "page": "15",
+   "doi": "10.1007/BF02700909",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999ApJ...514...96O",
+   "title": "Evolutionary Synthesis Modeling of Red Supergiant Features in the Near-Infrared",
+   "year": 1999,
+   "authors": [
+    "Origlia, Livia",
+    "Goldader, Jeffrey D.",
+    "Leitherer, Claus"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "514",
+   "page": "96",
+   "doi": "10.1086/306937",
+   "doctype": "article",
+   "arxiv": "astro-ph/9810017",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999ApJ...514..202F",
+   "title": "Massive Stars in the Quintuplet Cluster",
+   "year": 1999,
+   "authors": [
+    "Figer, Donald F.",
+    "McLean, Ian S.",
+    "Morris, Mark"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "514",
+   "page": "202",
+   "doi": "10.1086/306931",
+   "doctype": "article",
+   "arxiv": "astro-ph/9903281",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999ApJ...514..878H",
+   "title": "Spectroscopic Observations of the Planetary Nebula NGC 6818",
+   "year": 1999,
+   "authors": [
+    "Hyung, Siek",
+    "Aller, Lawrence H.",
+    "Feibelman, Walter A."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "514",
+   "page": "878",
+   "doi": "10.1086/306970",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999ApJ...518..769M",
+   "title": "Molecular Gas Associated with the Ejecta Ring Nebula around the Wolf-Rayet Star WR 16",
+   "year": 1999,
+   "authors": [
+    "Marston, A. P.",
+    "Welzmiller, J.",
+    "Bransford, M. A."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "518",
+   "page": "769",
+   "doi": "10.1086/307304",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999ApJ...519..667M",
+   "title": "Hot Expanding Shells in the Envelope of the Sagittarius B2 Molecular Cloud",
+   "year": 1999,
+   "authors": [
+    "Martín-Pintado, J.",
+    "Gaume, R. A.",
+    "Rodríguez-Fernández, N."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "519",
+   "page": "667",
+   "doi": "10.1086/307399",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999ApJ...519..726F",
+   "title": "Stellar C III Emissions as a New Classification Parameter for [WC] Central Stars",
+   "year": 1999,
+   "authors": [
+    "Feibelman, Walter A."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "519",
+   "page": "726",
+   "doi": "10.1086/307411",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999ApJ...522..387Y",
+   "title": "The Molecular Envelope of the Helix Nebula",
+   "year": 1999,
+   "authors": [
+    "Young, K.",
+    "Cox, P.",
+    "Huggins, P. J."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "522",
+   "page": "387",
+   "doi": "10.1086/307639",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999MNRAS.306..954R",
+   "title": "Maser mapping of small-scale structure in the circumstellar envelope of S Persei",
+   "year": 1999,
+   "authors": [
+    "Richards, A. M. S.",
+    "Yates, J. A.",
+    "Cohen, R. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "306",
+   "page": "954",
+   "doi": "10.1046/j.1365-8711.1999.02606.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999MNRAS.308...82C",
+   "title": "NaSt1: a Wolf-Rayet star cloaked by an eta Car-like nebula?",
+   "year": 1999,
+   "authors": [
+    "Crowther, Paul A.",
+    "Smith, Linda J."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "308",
+   "page": "82",
+   "doi": "10.1046/j.1365-8711.1999.02707.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/9903410",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999OAP....12..175C",
+   "title": "Black Hole X-ray Binaries",
+   "year": 1999,
+   "authors": [
+    "Cherepashchuk, A. M."
+   ],
+   "n_authors": 1,
+   "pub": "Odessa Astronomical Publications",
+   "volume": "12",
+   "page": "175",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1999PASP..111.1049G",
+   "title": "Massive Stars: Their Environment and Formation",
+   "year": 1999,
+   "authors": [
+    "Garay, Guido",
+    "Lizano, Susana"
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "111",
+   "page": "1049",
+   "doi": "10.1086/316416",
+   "doctype": "article",
+   "arxiv": "astro-ph/9907293",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

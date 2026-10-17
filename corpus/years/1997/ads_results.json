@@ -1,0 +1,606 @@
+{
+ "year": 1997,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-14T12:26:57+00:00",
+ "counts": {
+  "Q1": 29
+ },
+ "hits": [
+  {
+   "bibcode": "1997A&A...317..532C",
+   "title": "The distinction between OIafpe and WNLha stars. A spectral analysis of HD 151804, HD 152408 and HDE 313846.",
+   "year": 1997,
+   "authors": [
+    "Crowther, P. A.",
+    "Bohannan, B."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "317",
+   "page": "532",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997A&A...318..571P",
+   "title": "The WO stars. III. The planetary nebula NGC 5189 and its O VI sequence nucleus.",
+   "year": 1997,
+   "authors": [
+    "Polcaro, V. F.",
+    "Rossi, C.",
+    "Viotti, R."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "318",
+   "page": "571",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997A&A...320..460M",
+   "title": "Contribution of Wolf-Rayet stars to the synthesis of ^26^Al. I. The γ-ray connection.",
+   "year": 1997,
+   "authors": [
+    "Meynet, G.",
+    "Arnould, M.",
+    "Prantzos, N."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "320",
+   "page": "460",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997A&A...320..500C",
+   "title": "Fundamental parameters of Wolf-Rayet stars. VI. Large Magellanic Cloud WNL stars.",
+   "year": 1997,
+   "authors": [
+    "Crowther, P. A.",
+    "Smith, L. J."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "320",
+   "page": "500",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997A&A...324...41C",
+   "title": "Starbursts in barred spiral galaxies. II. Molecular and optical study of three Wolf-Rayet galaxies.",
+   "year": 1997,
+   "authors": [
+    "Contini, T.",
+    "Wozniak, H.",
+    "Considere, S."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "324",
+   "page": "41",
+   "doi": "10.48550/arXiv.astro-ph/9701187",
+   "doctype": "article",
+   "arxiv": "astro-ph/9701187",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997A&A...328..107P",
+   "title": "Wolf-Rayet stars and OB associations as gamma-ray line sources",
+   "year": 1997,
+   "authors": [
+    "Parizot, E.",
+    "Casse, M.",
+    "Vangioni-Flam, E."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "328",
+   "page": "107",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997AJ....114.2679C",
+   "title": "The Evolution of the Final Helium Shell Flash Star V605 Aquilae From 1917 to 1997",
+   "year": 1997,
+   "authors": [
+    "Clayton, Geoffrey C.",
+    "De Marco, Orsola"
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "114",
+   "page": "2679",
+   "doi": "10.1086/118678",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997AdSpR..19..763M",
+   "title": "Wolf-Rayet stars and isotopic anomalies in cosmic rays",
+   "year": 1997,
+   "authors": [
+    "Meynet, G.",
+    "Maeder, A."
+   ],
+   "n_authors": 2,
+   "pub": "Advances in Space Research",
+   "volume": "19",
+   "page": "763",
+   "doi": "10.1016/S0273-1177(96)00143-3",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997Ap&SS.251...55R",
+   "title": "Maser Mapping and Dust Properties of Red Supergiant Winds",
+   "year": 1997,
+   "authors": [
+    "Richards, Anita M. S.",
+    "Cohen, R. J.",
+    "Yates, J. A."
+   ],
+   "n_authors": 3,
+   "pub": "Astrophysics and Space Science",
+   "volume": "251",
+   "page": "55",
+   "doi": "10.1023/A:1000703815681",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997Ap&SS.251..311V",
+   "title": "Physical Properties of Wolf-Rayet Winds",
+   "year": 1997,
+   "authors": [
+    "Van Der Hucht, Karel A."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "251",
+   "page": "311",
+   "doi": "10.1023/A:1000739612897",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997Ap&SS.251..389L",
+   "title": "Dust Formation Chemistry in Carbon-Rich Wolf-Rayet Winds",
+   "year": 1997,
+   "authors": [
+    "Le Teuff, Yoann H.",
+    "Cherchneff, Isabelle"
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "251",
+   "page": "389",
+   "doi": "10.1023/A:1000756116532",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...477..679K",
+   "title": "Hubble Space Telescope Faint Object Spectroscope Spectroscopy of Localized Chemical Enrichment from Massive Stars in NGC 5253",
+   "year": 1997,
+   "authors": [
+    "Kobulnicky, Henry A.",
+    "Skillman, Evan D.",
+    "Roy, Jean-René"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "477",
+   "page": "679",
+   "doi": "10.1086/303742",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...481L..75S",
+   "title": "Detection of Wolf-Rayet Stars of WN and WC Subtypes in Super--Star Clusters of NGC 5253",
+   "year": 1997,
+   "authors": [
+    "Schaerer, Daniel",
+    "Contini, Thierry",
+    "Kunth, Daniel"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "481",
+   "page": "L75",
+   "doi": "10.1086/310659",
+   "doctype": "article",
+   "arxiv": "astro-ph/9703087",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...482L.149M",
+   "title": "Use of Red Supergiant Spectral Features as Age Indicators in Starburst Regions",
+   "year": 1997,
+   "authors": [
+    "Mayya, Y. D."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "482",
+   "page": "L149",
+   "doi": "10.1086/310715",
+   "doctype": "article",
+   "arxiv": "astro-ph/9704068",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...486..338N",
+   "title": "The Bipolar HR Carinae Nebula: Dynamics and Chemical Abundances",
+   "year": 1997,
+   "authors": [
+    "Nota, Antonella",
+    "Smith, Linda",
+    "Pasquali, Anna"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "486",
+   "page": "338",
+   "doi": "10.1086/304494",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...487..328G",
+   "title": "Chemical Abundances and Kinematics of the Ring Nebula and Its Halos",
+   "year": 1997,
+   "authors": [
+    "Guerrero, M. A.",
+    "Manchado, A.",
+    "Chu, Y.-H."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "487",
+   "page": "328",
+   "doi": "10.1086/304582",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...487..651W",
+   "title": "Chemical Abundances of Planetary Nebulae in the Sagittarius Dwarf Elliptical Galaxy",
+   "year": 1997,
+   "authors": [
+    "Walsh, J. R.",
+    "Dudziak, G.",
+    "Minniti, D."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "487",
+   "page": "651",
+   "doi": "10.1086/304653",
+   "doctype": "article",
+   "arxiv": "astro-ph/9705030",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...487..689S",
+   "title": "Infrared Observations of G0.18-0.04",
+   "year": 1997,
+   "authors": [
+    "Simpson, Janet P.",
+    "Colgan, Sean W. J.",
+    "Cotera, Angela S."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "487",
+   "page": "689",
+   "doi": "10.1086/304634",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...489..636K",
+   "title": "Elemental Abundance Variations and Chemical Enrichment from Massive Stars in Starbursts. II. NGC 1569",
+   "year": 1997,
+   "authors": [
+    "Kobulnicky, Henry A.",
+    "Skillman, Evan D."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "489",
+   "page": "636",
+   "doi": "10.1086/304830",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...491..233P",
+   "title": "Spectrophotometric Data of the Central Star of the Large Magellanic Cloud Planetary Nebula N66: Quantitative Analysis of Its WN-Type Spectrum",
+   "year": 1997,
+   "authors": [
+    "Peña, M.",
+    "Hamann, W.-R.",
+    "Koesterke, L."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "491",
+   "page": "233",
+   "doi": "10.1086/304943",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997ApJS..108....1I",
+   "title": "The Primordial Helium Abundance: Systematic Effects and a New Determination",
+   "year": 1997,
+   "authors": [
+    "Izotov, Yuri I.",
+    "Thuan, Trinh X.",
+    "Lipovetsky, Valentin A."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "108",
+   "page": "1",
+   "doi": "10.1086/312956",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997MNRAS.284..711K",
+   "title": "Reality and the speckle imaging of stellar surfaces - II. The asymmetry of Alpha Orionis",
+   "year": 1997,
+   "authors": [
+    "Kluckers, V. A.",
+    "Edmunds, M. G.",
+    "Morris, R. H."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "284",
+   "page": "711",
+   "doi": "10.1093/mnras/284.3.711",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997MNRAS.286..500M",
+   "title": "Quantitative spectral classification of galactic disc K-M stars from spectrophotometric measurements",
+   "year": 1997,
+   "authors": [
+    "Malyuto, V.",
+    "Oestreicher, M. O.",
+    "Schmidt-Kaler, Th."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "286",
+   "page": "500",
+   "doi": "10.1093/mnras/286.2.500",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997MNRAS.287..663H",
+   "title": "High-frequency SiO masers in long-period variable stars",
+   "year": 1997,
+   "authors": [
+    "Humphreys, E. M. L.",
+    "Gray, M. D.",
+    "Yates, J. A."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "287",
+   "page": "663",
+   "doi": "10.1093/mnras/287.3.663",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997MNRAS.290..265S",
+   "title": "The AG Carinae nebula: abundant evidence for a red supergiant progenitor?",
+   "year": 1997,
+   "authors": [
+    "Smith, L. J.",
+    "Stroud, M. P.",
+    "Esteban, C."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "290",
+   "page": "265",
+   "doi": "10.1093/mnras/290.2.265",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997MNRAS.290..465P",
+   "title": "Temperature fluctuations and starburst evolution",
+   "year": 1997,
+   "authors": [
+    "Perez, Enrique"
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "290",
+   "page": "465",
+   "doi": "10.1093/mnras/290.3.465",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997MNRAS.292...86D",
+   "title": "The WC10 central stars CPD-56 deg8032 and He 2-113 - I. Distances and nebular parameters",
+   "year": 1997,
+   "authors": [
+    "De Marco, Orsola",
+    "Barlow, M. J.",
+    "Storey, P. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "292",
+   "page": "86",
+   "doi": "10.1093/mnras/292.1.86",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997NuPhA.621..453L",
+   "title": "The Evolutionary History of a 25 M<SUB>solar</SUB> Star",
+   "year": 1997,
+   "authors": [
+    "Limongi, M.",
+    "Chieffi, A.",
+    "Straniero, O."
+   ],
+   "n_authors": 3,
+   "pub": "Nuclear Physics A",
+   "volume": "621",
+   "page": "453",
+   "doi": "10.1016/S0375-9474(97)00289-3",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1997PASP..109.1069V",
+   "title": "A Near Infrared Study of Blue Dwarf Galaxies",
+   "year": 1997,
+   "authors": [
+    "Vanzi, L."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "109",
+   "page": "1069",
+   "doi": "10.1086/133976",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

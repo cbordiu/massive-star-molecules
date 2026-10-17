@@ -1,0 +1,506 @@
+{
+ "year": 2001,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-13T17:21:38+00:00",
+ "counts": {
+  "Q1": 24
+ },
+ "hits": [
+  {
+   "bibcode": "2001A&A...366..146R",
+   "title": "On the history of the interplay between HD 56925 and NGC 2359",
+   "year": 2001,
+   "authors": [
+    "Rizzo, J. R.",
+    "Martín-Pintado, J.",
+    "Mangum, J. G."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "366",
+   "page": "146",
+   "doi": "10.1051/0004-6361:20000095",
+   "doctype": "article",
+   "arxiv": "astro-ph/0011163",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001A&A...367..983P",
+   "title": "Galactic planetary nebulae with Wolf-Rayet nuclei. II. A consistent observational data set",
+   "year": 2001,
+   "authors": [
+    "Peña, M.",
+    "Stasińska, G.",
+    "Medina, S."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "367",
+   "page": "983",
+   "doi": "10.1051/0004-6361:20000497",
+   "doctype": "article",
+   "arxiv": "astro-ph/0101523",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001A&A...368..950V",
+   "title": "Circumstellar masers in the Magellanic Clouds",
+   "year": 2001,
+   "authors": [
+    "van Loon, J. Th.",
+    "Zijlstra, A. A.",
+    "Bujarrabal, V."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "368",
+   "page": "950",
+   "doi": "10.1051/0004-6361:20010052",
+   "doctype": "article",
+   "arxiv": "astro-ph/0101125",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001A&A...374..936L",
+   "title": "Sources of carbon and the evolution of the abundance of CNO elements",
+   "year": 2001,
+   "authors": [
+    "Liang, Y. C.",
+    "Zhao, G.",
+    "Shi, J. R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "374",
+   "page": "936",
+   "doi": "10.1051/0004-6361:20010801",
+   "doctype": "article",
+   "arxiv": "astro-ph/0106164",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001A&A...376..484J",
+   "title": "A disrupted molecular ring in planetary nebula G119.3+00.3 (BV 5-1)",
+   "year": 2001,
+   "authors": [
+    "Josselin, E.",
+    "Bachiller, R."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "376",
+   "page": "484",
+   "doi": "10.1051/0004-6361:20010922",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001A&A...377..868B",
+   "title": "Mass, linear momentum and kinetic energy of bipolar flows in protoplanetary nebulae",
+   "year": 2001,
+   "authors": [
+    "Bujarrabal, V.",
+    "Castro-Carrizo, A.",
+    "Alcolea, J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "377",
+   "page": "868",
+   "doi": "10.1051/0004-6361:20011090",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001AJ....121..267K",
+   "title": "Hubble Space Telescope STIS Observations of the Wolf-Rayet Star HD 5980 in the Small Magellanic Cloud. II. The Interstellar Medium Components",
+   "year": 2001,
+   "authors": [
+    "Koenigsberger, Gloria",
+    "Georgiev, Leonid",
+    "Peimbert, Manuel"
+   ],
+   "n_authors": 9,
+   "pub": "The Astronomical Journal",
+   "volume": "121",
+   "page": "267",
+   "doi": "10.1086/318043",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001AJ....121..354B",
+   "title": "NGC 6543: The Rings Around the Cat's Eye",
+   "year": 2001,
+   "authors": [
+    "Balick, Bruce",
+    "Wilson, Jeanine",
+    "Hajian, Arsen R."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "121",
+   "page": "354",
+   "doi": "10.1086/318052",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001AJ....121.2664C",
+   "title": "CO Observations of NGC 2359: The Molecular Clouds Revisited",
+   "year": 2001,
+   "authors": [
+    "Cappa, C. E.",
+    "Rubio, M.",
+    "Goss, W. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "121",
+   "page": "2664",
+   "doi": "10.1086/320406",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ARep...45..120C",
+   "title": "Wolf-Rayet Stars and Relativistic Objects: Distinctions between the Mass Distributions in Close Binary Systems",
+   "year": 2001,
+   "authors": [
+    "Cherepashchuk, A. M."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy Reports",
+   "volume": "45",
+   "page": "120",
+   "doi": "10.1134/1.1346721",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ARep...45..517P",
+   "title": "Wolf-Rayet Stars and Cosmic Gamma-ray Bursts",
+   "year": 2001,
+   "authors": [
+    "Postnov, K. A.",
+    "Cherepashchuk, A. M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy Reports",
+   "volume": "45",
+   "page": "517",
+   "doi": "10.1134/1.1383811",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001Ap&SS.275..103C",
+   "title": "Dust properties of [WCL] CSPNS",
+   "year": 2001,
+   "authors": [
+    "Cohen, M."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "275",
+   "page": "103",
+   "doi": "10.1023/A:1002760606860",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001Ap&SS.275..113S",
+   "title": "PAH features in the ISO SWS01 spectra of [WR] planetary nebulae",
+   "year": 2001,
+   "authors": [
+    "Szczerba, R.",
+    "GÓrny, S. K.",
+    "StasiŃska, G."
+   ],
+   "n_authors": 5,
+   "pub": "Astrophysics and Space Science",
+   "volume": "275",
+   "page": "113",
+   "doi": "10.1023/A:1002716807768",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ApJ...550L.207C",
+   "title": "Circumstellar Carbonaceous Material Associated with Late-Type Dusty WC Wolf-Rayet Stars",
+   "year": 2001,
+   "authors": [
+    "Chiar, J. E.",
+    "Tielens, A. G. G. M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "550",
+   "page": "L207",
+   "doi": "10.1086/319631",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ApJ...551..764L",
+   "title": "Chemical Composition and Origin of Nebulae around Luminous Blue Variables",
+   "year": 2001,
+   "authors": [
+    "Lamers, Henny J. G. L. M.",
+    "Nota, Antonella",
+    "Panagia, Nino"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "551",
+   "page": "764",
+   "doi": "10.1086/320229",
+   "doctype": "article",
+   "arxiv": "astro-ph/0103471",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ApJ...553L.181R",
+   "title": "Shocked Ammonia in the Wolf-Rayet Nebula NGC 2359",
+   "year": 2001,
+   "authors": [
+    "Rizzo, J. R.",
+    "Martín-Pintado, J.",
+    "Henkel, C."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "553",
+   "page": "L181",
+   "doi": "10.1086/320695",
+   "doctype": "article",
+   "arxiv": "astro-ph/0104330",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ApJ...556..121K",
+   "title": "Theoretical Modeling of Starburst Galaxies",
+   "year": 2001,
+   "authors": [
+    "Kewley, L. J.",
+    "Dopita, M. A.",
+    "Sutherland, R. S."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "556",
+   "page": "121",
+   "doi": "10.1086/321545",
+   "doctype": "article",
+   "arxiv": "astro-ph/0106324",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ApJ...556..408J",
+   "title": "What Next for the Likely Presupernova HD 179821?",
+   "year": 2001,
+   "authors": [
+    "Jura, M.",
+    "Velusamy, T.",
+    "Werner, M. W."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "556",
+   "page": "408",
+   "doi": "10.1086/321553",
+   "doctype": "article",
+   "arxiv": "astro-ph/0103282",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ApJ...558..133M",
+   "title": "Far Ultraviolet Spectroscopic Explorer Observations of Interstellar Gas toward the Small Magellanic Cloud Star Sk 108",
+   "year": 2001,
+   "authors": [
+    "Mallouris, C.",
+    "Welty, D. E.",
+    "York, D. G."
+   ],
+   "n_authors": 13,
+   "pub": "The Astrophysical Journal",
+   "volume": "558",
+   "page": "133",
+   "doi": "10.1086/322461",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ApJ...558L..35H",
+   "title": "Far Ultraviolet Spectroscopic Explorer Observations of a Supernova Remnant in the Line of Sight to HD 5980 in the Small Magellanic Cloud",
+   "year": 2001,
+   "authors": [
+    "Hoopes, Charles G.",
+    "Sembach, Kenneth R.",
+    "Howk, J. Christopher"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "558",
+   "page": "L35",
+   "doi": "10.1086/323514",
+   "doctype": "article",
+   "arxiv": "astro-ph/0108049",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001ApJ...563..875M",
+   "title": "First Detections of Molecular Gas Associated with the Wolf-Rayet Ring Nebula NGC 3199",
+   "year": 2001,
+   "authors": [
+    "Marston, A. P."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "563",
+   "page": "875",
+   "doi": "10.1086/323950",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001MNRAS.325..257S",
+   "title": "Chemical abundances and winds of massive stars in M31: a B-type supergiant and a WC star in OB 10",
+   "year": 2001,
+   "authors": [
+    "Smartt, S. J.",
+    "Crowther, P. A.",
+    "Dufton, P. L."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "325",
+   "page": "257",
+   "doi": "10.1046/j.1365-8711.2001.04415.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0009156",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001MNRAS.328..301G",
+   "title": "OH maser mapping of the evolved star HD 179821: evidence for interacting outflows",
+   "year": 2001,
+   "authors": [
+    "Gledhill, T. M.",
+    "Yates, J. A.",
+    "Richards, A. M. S."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "328",
+   "page": "301",
+   "doi": "10.1046/j.1365-8711.2001.04886.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2001MNRAS.328..527D",
+   "title": "SwSt 1: an O-rich planetary nebula around a C-rich central star",
+   "year": 2001,
+   "authors": [
+    "De Marco, Orsola",
+    "Crowther, P. A.",
+    "Barlow, M. J."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "328",
+   "page": "527",
+   "doi": "10.1046/j.1365-8711.2001.04887.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0108246",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "year": 1996,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-14T16:48:29+00:00",
+ "counts": {
+  "Q1": 26
+ },
+ "hits": [
+  {
+   "bibcode": "1996A&A...305..541C",
+   "title": "An infrared spectral analysis of two Cygnus WNE stars.",
+   "year": 1996,
+   "authors": [
+    "Crowther, P. A.",
+    "Smith, L. J."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "305",
+   "page": "541",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...306L..29V",
+   "title": "Discovery of the first extragalactic SiO maser.",
+   "year": 1996,
+   "authors": [
+    "van Loon, J. T.",
+    "Zijlstra, A. A.",
+    "Bujarrabal, V."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "306",
+   "page": "L29",
+   "doi": "10.48550/arXiv.astro-ph/9601041",
+   "doctype": "article",
+   "arxiv": "astro-ph/9601041",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...310..239M",
+   "title": "The ORFEUS FUV spectrum of the WN5 Star EZ Canis Majoris.",
+   "year": 1996,
+   "authors": [
+    "Mandel, H.",
+    "Appenzeller, I.",
+    "Barnstedt, J."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "310",
+   "page": "239",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...313..159D",
+   "title": "Stellar evolution with turbulent diffusion. II. The HR diagram of supergiant stars.",
+   "year": 1996,
+   "authors": [
+    "Deng, L.",
+    "Bressan, A.",
+    "Chiosi, C."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "313",
+   "page": "159",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...313..771K",
+   "title": "Near-infrared line and continuum imaging of the nuclear starburst region of NGC 1808.",
+   "year": 1996,
+   "authors": [
+    "Kotilainen, J. K.",
+    "Forbes, D. A.",
+    "Moorwood, A. F. M."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "313",
+   "page": "771",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...314..585G",
+   "title": "NaI/KI scattering observations in circumstellar envelopes: constraints on ionization and mass-loss rates.",
+   "year": 1996,
+   "authors": [
+    "Guilain, C.",
+    "Mauron, N."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "314",
+   "page": "585",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...315..421H",
+   "title": "Stationary hydrodynamic models of Wolf-Rayet stars with optically thick winds.",
+   "year": 1996,
+   "authors": [
+    "Heger, A.",
+    "Langer, N."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "315",
+   "page": "421",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...315..555Y",
+   "title": "Photoevaporation of protostellar disks. I. The evolution of disks around early B stars.",
+   "year": 1996,
+   "authors": [
+    "Yorke, H. W.",
+    "Welz, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "315",
+   "page": "555",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...315L.105M",
+   "title": "ISO observations of Wolf-Rayet galaxy Haro 3.",
+   "year": 1996,
+   "authors": [
+    "Metcalfe, L.",
+    "Steel, S. J.",
+    "Barr, P."
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "315",
+   "page": "L105",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996Ap&SS.237..145W",
+   "title": "Wolf-Rayet Stars. Physical, Chemical and Mass Loss Properties and Evolutionary Status",
+   "year": 1996,
+   "authors": [
+    "Willis, Allan J."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "237",
+   "page": "145",
+   "doi": "10.1007/BF02424430",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996Ap&SS.238..105G",
+   "title": "[WR] nuclei of planetary nebulae: Inferences from statistical studies of the nebulae",
+   "year": 1996,
+   "authors": [
+    "Górny, Sławomir K.",
+    "Stasińska, Grazyna"
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "238",
+   "page": "105",
+   "doi": "10.1007/BF00645503",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996Ap&SS.238..107O",
+   "title": "Structure and evolution of single WR stars",
+   "year": 1996,
+   "authors": [
+    "Ødegaard, Knut Jørgen Røed"
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "238",
+   "page": "107",
+   "doi": "10.1007/BF00645504",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996Ap&SS.238..119C",
+   "title": "A quantitative analysis of the prototype [WCL] star CPD-56° 8032",
+   "year": 1996,
+   "authors": [
+    "Crowther, Paul A.",
+    "De Marco, Orsola",
+    "Barlow, M. J."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "238",
+   "page": "119",
+   "doi": "10.1007/BF00645506",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996ApJ...460..651G",
+   "title": "Tracing the Dynamics of Disk Galaxies with Optical and Infrared Surface Photometry: Color Gradients in M99",
+   "year": 1996,
+   "authors": [
+    "Gonzalez, Rosa A.",
+    "Graham, James R."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "460",
+   "page": "651",
+   "doi": "10.1086/176999",
+   "doctype": "article",
+   "arxiv": "astro-ph/9511025",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996ApJ...463..120T",
+   "title": "Hubble Space Telescope Observations of the Unusual Blue Compact Dwarf Galaxy Markarian 996",
+   "year": 1996,
+   "authors": [
+    "Thuan, Trinh X.",
+    "Izotov, Yuri I.",
+    "Lipovetsky, Valentin A."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "463",
+   "page": "120",
+   "doi": "10.1086/177228",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996ApJ...470..597M",
+   "title": "Infrared Spectra of Massive Stars in Transition: WNL, Of, Of/WN, Be, B[e], and Luminous Blue Variable Stars",
+   "year": 1996,
+   "authors": [
+    "Morris, Patrick W.",
+    "Eenens, P. R. J.",
+    "Hanson, Margaret M."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "470",
+   "page": "597",
+   "doi": "10.1086/177892",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996ApJ...471..211K",
+   "title": "Elemental Abundance Variations and Chemical Enrichment from Massive Stars in Starbursts. I. NGC 4214",
+   "year": 1996,
+   "authors": [
+    "Kobulnicky, Henry A.",
+    "Skillman, Evan D."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "471",
+   "page": "211",
+   "doi": "10.1086/177964",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996ApJ...472..588E",
+   "title": "The Starburst in the Wolf-Rayet Nucleus of the LINER NGC 6764",
+   "year": 1996,
+   "authors": [
+    "Eckart, A.",
+    "Cameron, M.",
+    "Boller, Th."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "472",
+   "page": "588",
+   "doi": "10.1086/178090",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996ApJ...473..946N",
+   "title": "The Nebula around HD 168625: Morphology, Dynamics, and Physical Properties",
+   "year": 1996,
+   "authors": [
+    "Nota, Antonella",
+    "Pasquali, Anna",
+    "Clampin, Mark"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "473",
+   "page": "946",
+   "doi": "10.1086/178205",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996GeCoA..60.1823S",
+   "title": "Ion microprobe studies of Efremovka CAIs: II. Potassium isotope composition and <SUP>41</SUP>Ca in the early Solar System",
+   "year": 1996,
+   "authors": [
+    "Srinivasan, G.",
+    "Sahijpal, S.",
+    "Ulyanov, A. A."
+   ],
+   "n_authors": 4,
+   "pub": "Geochimica et Cosmochimica Acta",
+   "volume": "60",
+   "page": "1823",
+   "doi": "10.1016/0016-7037(96)00054-3",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996Icar..121..431K",
+   "title": "Stratospheric Ammonia on Jupiter after the SL9 Collision",
+   "year": 1996,
+   "authors": [
+    "Kostiuk, Theodor",
+    "Buhl, David",
+    "Espenak, Fred"
+   ],
+   "n_authors": 8,
+   "pub": "Icarus",
+   "volume": "121",
+   "page": "431",
+   "doi": "10.1006/icar.1996.0098",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996MNRAS.279..511L",
+   "title": "Physical conditions in the transition regions around the Ring Nebula and NGC 7027",
+   "year": 1996,
+   "authors": [
+    "Liu, X.-W.",
+    "Barlow, M. J."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "279",
+   "page": "511",
+   "doi": "10.1093/mnras/279.2.511",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996MNRAS.280.1062O",
+   "title": "The spectral energy distribution and mass-loss history of IRC+10420",
+   "year": 1996,
+   "authors": [
+    "Oudmaijer, Rene D.",
+    "Groenewegen, M. A. T.",
+    "Matthews, H. E."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "280",
+   "page": "1062",
+   "doi": "10.1093/mnras/280.4.1062",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996MNRAS.281..406K",
+   "title": "The stability of Wolf-Rayet stars",
+   "year": 1996,
+   "authors": [
+    "Kiriakidis, M.",
+    "Glatzel, W.",
+    "Fricke, K. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "281",
+   "page": "406",
+   "doi": "10.1093/mnras/281.2.406",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996NewA....1..215L",
+   "title": "Near-IR spectral evolution of dusty starburst galaxies",
+   "year": 1996,
+   "authors": [
+    "Lançon, Ariane",
+    "Rocca-Volmerange, Brigitte"
+   ],
+   "n_authors": 2,
+   "pub": "New Astronomy",
+   "volume": "1",
+   "page": "215",
+   "doi": "10.1016/S1384-1076(96)00015-2",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1996PASP..108..223B",
+   "title": "The Stellar Population at the Galactic Center and the Mass Distribution in the Inner Galaxy",
+   "year": 1996,
+   "authors": [
+    "Blum, Robert David"
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "108",
+   "page": "223",
+   "doi": "10.1086/133714",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

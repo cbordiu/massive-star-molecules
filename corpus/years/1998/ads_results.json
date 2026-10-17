@@ -1,0 +1,625 @@
+{
+ "year": 1998,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-14T12:20:24+00:00",
+ "counts": {
+  "Q1": 30
+ },
+ "hits": [
+  {
+   "bibcode": "1998A&A...330L...5W",
+   "title": "ISOCAM images at 6.75mu M and 15mu m: the circumnuclear region of NGC4321 (M100)",
+   "year": 1998,
+   "authors": [
+    "Wozniak, H.",
+    "Friedli, D.",
+    "Martinet, L."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "330",
+   "page": "L5",
+   "doi": "10.48550/arXiv.astro-ph/9711149",
+   "doctype": "article",
+   "arxiv": "astro-ph/9711149",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&A...334..845S",
+   "title": "The relationship between the WR classification and stellar models. II. The WN stars without hydrogen",
+   "year": 1998,
+   "authors": [
+    "Smith, Lindsey F.",
+    "Maeder, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "334",
+   "page": "845",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&A...335..573M",
+   "title": "On some properties of very metal-rich stars",
+   "year": 1998,
+   "authors": [
+    "Mowlavi, N.",
+    "Meynet, G.",
+    "Maeder, A."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "335",
+   "page": "573",
+   "doi": "10.48550/arXiv.astro-ph/9804155",
+   "doctype": "article",
+   "arxiv": "astro-ph/9804155",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&A...337...39I",
+   "title": "Young massive stellar populations in M 33",
+   "year": 1998,
+   "authors": [
+    "Ivanov, G. R."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "337",
+   "page": "39",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&A...337..141V",
+   "title": "Discovery of H_2O maser emission from the red supergiant IRAS04553-6825 in the Large Magellanic Cloud",
+   "year": 1998,
+   "authors": [
+    "van Loon, Jacco Th.",
+    "Hekkert, Peter Te Lintel",
+    "Bujarrabal, Valentin"
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "337",
+   "page": "141",
+   "doi": "10.48550/arXiv.astro-ph/9806203",
+   "doctype": "article",
+   "arxiv": "astro-ph/9806203",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&A...337..261S",
+   "title": "ISO-SWS observations of infrared absorption bands of the diffuse interstellar medium: The 6.2 MU M feature of aromatic compounds",
+   "year": 1998,
+   "authors": [
+    "Schutte, W. A.",
+    "van der Hucht, K. A.",
+    "Whittet, D. C. B."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "337",
+   "page": "261",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&A...337..866P",
+   "title": "Galactic planetary nebulae with Wolf-Rayet nuclei. I. Objects with [WC]-early type stars",
+   "year": 1998,
+   "authors": [
+    "Pena, M.",
+    "Stasińska, G.",
+    "Esteban, C."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "337",
+   "page": "866",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&A...339..173A",
+   "title": "N 105 in the Large Magellanic Cloud: a newly evolved H II complex",
+   "year": 1998,
+   "authors": [
+    "Ambrocio-Cruz, P.",
+    "Laval, A.",
+    "Marcelin, M."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "339",
+   "page": "173",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&A...340..483H",
+   "title": "An optical and near-IR spectroscopic study of the extreme P Cygni-type supergiant HDE 316285",
+   "year": 1998,
+   "authors": [
+    "Hillier, D. J.",
+    "Crowther, P. A.",
+    "Najarro, F."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "340",
+   "page": "483",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&ARv...9...63V",
+   "title": "Massive stars",
+   "year": 1998,
+   "authors": [
+    "Vanbeveren, D.",
+    "De Loore, C.",
+    "Van Rensbergen, W."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics Review",
+   "volume": "9",
+   "page": "63",
+   "doi": "10.1007/s001590050015",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998A&AS..129..541O",
+   "title": "High resolution spectroscopy of the post-red supergiant IRC+10420. I. The data",
+   "year": 1998,
+   "authors": [
+    "Oudmaijer, R. D."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "129",
+   "page": "541",
+   "doi": "10.1051/aas:1998404",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998AJ....115..472R",
+   "title": "Young Red Supergiants and the Near-Infrared Light Appearance of Disk Galaxies",
+   "year": 1998,
+   "authors": [
+    "Rhoads, James E."
+   ],
+   "n_authors": 1,
+   "pub": "The Astronomical Journal",
+   "volume": "115",
+   "page": "472",
+   "doi": "10.1086/300202",
+   "doctype": "article",
+   "arxiv": "astro-ph/9710189",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998AJ....115.2475S",
+   "title": "Molecular Hydrogen Emission in the Wolf-Rayet Nebula NGC 2359",
+   "year": 1998,
+   "authors": [
+    "St-Louis, Nicole",
+    "Doyon, René",
+    "Chagnon, François"
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "115",
+   "page": "2475",
+   "doi": "10.1086/300351",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998ARep...42..453L",
+   "title": "Analysis of the ionized-hydrogen motions in the direction of the Cyg OB1 and Cyg OB3 associations",
+   "year": 1998,
+   "authors": [
+    "Lozinskaya, T. A.",
+    "Pravdikova, V. V.",
+    "Sitnik, T. G."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy Reports",
+   "volume": "42",
+   "page": "453",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998AcApS..18..209S",
+   "title": "CO line emission observations of bright IRAS sources.",
+   "year": 1998,
+   "authors": [
+    "Sun, Jin",
+    "Sun, Yanchun",
+    "Hua, Hai"
+   ],
+   "n_authors": 3,
+   "pub": "Acta Astrophysica Sinica",
+   "volume": "18",
+   "page": "209",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998Ap&SS.255..293T",
+   "title": "Molecules of Non-Photospheric Origin in Red Giants and Supergiants Revealed by the ISO SWS",
+   "year": 1998,
+   "authors": [
+    "Tsuji, T.",
+    "Ohnaka, K.",
+    "Aoki, W."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "255",
+   "page": "293",
+   "doi": "10.1023/A:1001579505934",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998ApJ...498L..27O",
+   "title": "Molecular Gas Superwind from the Face-On Wolf-Rayet Galaxy Markarian 1259",
+   "year": 1998,
+   "authors": [
+    "Ohyama, Youichi",
+    "Taniguchi, Yoshiaki"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "498",
+   "page": "L27",
+   "doi": "10.1086/311299",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998ApJ...500L..55K",
+   "title": "Determination of Mass-Loss Rates of PG 1159 Stars from Far-Ultraviolet Spectroscopy",
+   "year": 1998,
+   "authors": [
+    "Koesterke, Lars",
+    "Werner, Klaus"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "500",
+   "page": "L55",
+   "doi": "10.1086/311383",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998ApJ...502..265H",
+   "title": "The Anatomy of the Perseus Spiral Arm: <SUP>12</SUP>CO and IRAS Imaging Observations of the W3-W4-W5 Cloud Complex",
+   "year": 1998,
+   "authors": [
+    "Heyer, Mark H.",
+    "Terebey, S."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "502",
+   "page": "265",
+   "doi": "10.1086/305881",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998ApJ...503..278S",
+   "title": "Ejected Nebulae as Probes of the Evolution of Massive Stars in the Large Magellanic Cloud",
+   "year": 1998,
+   "authors": [
+    "Smith, Linda J.",
+    "Nota, Antonella",
+    "Pasquali, Anna"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "503",
+   "page": "278",
+   "doi": "10.1086/305980",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998ApJ...505L.131L",
+   "title": "On the Multiplicity of η Carinae",
+   "year": 1998,
+   "authors": [
+    "Lamers, Henny J. G. L. M.",
+    "Livio, Mario",
+    "Panagia, Nino"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "505",
+   "page": "L131",
+   "doi": "10.1086/311612",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998ApJ...508..831L",
+   "title": "On Water Masers in Circumstellar Shells",
+   "year": 1998,
+   "authors": [
+    "Lewis, B. M."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "508",
+   "page": "831",
+   "doi": "10.1086/306439",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998ApJS..118..455O",
+   "title": "A Large-Scale CO Survey of the Galactic Center",
+   "year": 1998,
+   "authors": [
+    "Oka, Tomoharu",
+    "Hasegawa, Tetsuo",
+    "Sato, Fumio"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "118",
+   "page": "455",
+   "doi": "10.1086/313138",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998IrAJ...25....7R",
+   "title": "Maser Mapping of Dust-Driven Winds from Red Supergiants",
+   "year": 1998,
+   "authors": [
+    "Richards, A. M. S.",
+    "Yates, J. A."
+   ],
+   "n_authors": 2,
+   "pub": "Irish Astronomical Journal",
+   "volume": "25",
+   "page": "7",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998IrAJ...25...43N",
+   "title": "The WO Stars: A Late Stage of Stellar Evolution",
+   "year": 1998,
+   "authors": [
+    "Norci, L.",
+    "Polcaro, V. F.",
+    "Rossi, C."
+   ],
+   "n_authors": 4,
+   "pub": "Irish Astronomical Journal",
+   "volume": "25",
+   "page": "43",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998MNRAS.296..367C",
+   "title": "Quantitative classification of WC and WO stars",
+   "year": 1998,
+   "authors": [
+    "Crowther, P. A.",
+    "De Marco, Orsola",
+    "Barlow, M. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "296",
+   "page": "367",
+   "doi": "10.1046/j.1365-8711.1998.01360.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998MNRAS.297.1060G",
+   "title": "CCD images and long-slit spectroscopy of the ring nebula around theta MUS",
+   "year": 1998,
+   "authors": [
+    "Gimenez de Castro, Carlos Guillermo",
+    "Niemela, Virpi S."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "297",
+   "page": "1060",
+   "doi": "10.1046/j.1365-8711.1998.01555.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998MNRAS.298..131B",
+   "title": "The 10-μm profile of molecular-cloud and diffuse ISM silicate dust",
+   "year": 1998,
+   "authors": [
+    "Bowey, J. E.",
+    "Adamson, A. J.",
+    "Whittet, D. C. B."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "298",
+   "page": "131",
+   "doi": "10.1046/j.1365-8711.1998.01640.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998MNRAS.299..625O",
+   "title": "Red supergiants in the LMC - II. Spectrophotometry and model atmospheres",
+   "year": 1998,
+   "authors": [
+    "Oestreicher, M. O.",
+    "Schmidt-Kaler, Th."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "299",
+   "page": "625",
+   "doi": "10.1046/j.1365-8711.1998.01501.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1998PASP..110..637D",
+   "title": "Gamma-Ray Line Emission from Radioactive Isotopes in Stars and Galaxies",
+   "year": 1998,
+   "authors": [
+    "Diehl, Roland",
+    "Timmes, F. X."
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "110",
+   "page": "637",
+   "doi": "10.1086/316169",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
