@@ -1,0 +1,278 @@
+{
+ "bibcode": "2000ApJ...543..868M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5a9a53514d9b7ae63d7ec2ed689c159048214ae9aae4c9ab7c5e67a8330a1ce3",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 80810,
+    "sha256": "4e2e8deb4f65643d02e3b6eff2167cdbb9dd05d50da33892db694816a417be12"
+   }
+  },
+  "source_sha256": "4e2e8deb4f65643d02e3b6eff2167cdbb9dd05d50da33892db694816a417be12",
+  "started": "2026-10-14T12:16:38+00:00",
+  "finished": "2026-10-14T12:17:14+00:00",
+  "conversation_id": "c158e046-406f-4fa6-98d3-2e0e3ed75def",
+  "usage": {
+   "input_tokens": 38671,
+   "output_tokens": 3051,
+   "thinking_tokens": 893,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33882,
+   "total_tokens": 41722,
+   "cost_usd": 0.33304140000000004
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-14T12:17:04+00:00",
+    "seconds": 26.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c158e046-406f-4fa6-98d3-2e0e3ed75def",
+    "usage": {
+     "input_tokens": 38671,
+     "output_tokens": 3051,
+     "thinking_tokens": 893,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33882,
+     "total_tokens": 41722,
+     "cost_usd": 0.33304140000000004
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "4bc54b311f3645cd0a1ea7b54c248deea01ead48bab03c97f8b951d359317ef6",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-10-14T12:17:14+00:00",
+     "seconds": 10.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "c4dc1013-b0d7-4c3a-9a8d-f61bc096649a",
+     "usage": {
+      "input_tokens": 69085,
+      "output_tokens": 922,
+      "thinking_tokens": 433,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 65776,
+      "total_tokens": 70007,
+      "cost_usd": 0.5453174000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2000ApJ...543..868M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ISI mid-infrared interferometric and spectral observations of NH3 absorption in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":25,\"location\":\"Sect. 5.0.2\",\"quote\":\"Table 5 shows the visibility ratios observed on and off of a number of NH3 absorption features in Fall 1998.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper uses heterodyne interferometry with the ISI filterbank on mid-IR NH3 and SiH4 absorption lines toward IRC +10216 (an AGB carbon star, so it is excluded as a target) and toward the red supergiant VY CMa. For VY CMa the records cover NH3: aQ(2,2) and aQ(6,6) were detected, sP(4,3) was not detected, and the paper derives a formation radius of about 40 R*.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ISI (Infrared Spatial Interferometer) RF filterbank, LO 13C16O2 R(24)\",\"spectral_coverage\":\"NH3 aQ(2,2); LO 10.738 µm\",\"sensitivity\":\"\",\"beam\":\"primary beam FWHM 3\\\"; baselines 2-4 m\",\"evidence\":{\"page\":24,\"location\":\"Table 4\",\"quote\":\"| NH3               | aQ(2,2)             | 13C16O2       | R(24)           |               10.738 | 1998 Oct 20, Oct 21, Oct 22, Nov 25                 |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ISI (Infrared Spatial Interferometer) RF filterbank, LO 13C16O2 P(30)\",\"spectral_coverage\":\"NH3 sP(4,3); LO 11.262 µm\",\"sensitivity\":\"\",\"beam\":\"primary beam FWHM 3\\\"; baselines 2-4 m\",\"evidence\":{\"page\":24,\"location\":\"Table 4\",\"quote\":\"| NH3               | sP(4,3)             | 13C16O2       | P(30)           |               11.262 | 1998 Oct 27                                         |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ISI (Infrared Spatial Interferometer) RF filterbank, LO 13C16O2 R(18)\",\"spectral_coverage\":\"NH3 aQ(6,6); LO 10.784 µm\",\"sensitivity\":\"\",\"beam\":\"primary beam FWHM 3\\\"; baselines 2-4 m\",\"evidence\":{\"page\":24,\"location\":\"Table 4\",\"quote\":\"| NH3               | aQ(6,6)             | 13C16O2       | R(18)           |               10.784 | 1998 Oct 18, Oct 19, Oct 28, Nov 05, Nov 24, Dec 11 |\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"aQ(2,2)\",\"aQ(6,6)\",\"sP(4,3)\"],\"region\":\"circumstellar outflow, near the termination of the acceleration region (~40 R*); sP(4,3) not detected\",\"facility\":\"ISI filterbank\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"other\",\"value\":\"~40\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"R* (NH3 formation radius)\",\"method\":\"Keady radiative transfer code combined with interferometric visibilities and line ratios\",\"evidence\":{\"page\":27,\"location\":\"Sect. 5.0.3\",\"quote\":\"We conclude that NH3 probably forms near the termination of the acceleration phase in the circumstellar envelope of VY CMa (∼40R⋆).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Sect. 5.0.2\",\"quote\":\"Table 5 shows the visibility ratios observed on and off of a number of NH3 absorption features in Fall 1998.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22.3,\"origin\":\"adopted\",\"cited\":\"G88\",\"note\":\"VLSR based on maser data\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"29\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":29,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"constant outflow velocity adopted in the NH3 model, matching the line profiles\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2000ApJ...543..868M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ISI mid-infrared interferometric and spectral observations of NH3 absorption in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 25,
+    "location": "Sect. 5.0.2",
+    "quote": "Table 5 shows the visibility ratios observed on and off of a number of NH3 absorption features in Fall 1998."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 25
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper uses heterodyne interferometry with the ISI filterbank on mid-IR NH3 and SiH4 absorption lines toward IRC +10216 (an AGB carbon star, so it is excluded as a target) and toward the red supergiant VY CMa. For VY CMa the records cover NH3: aQ(2,2) and aQ(6,6) were detected, sP(4,3) was not detected, and the paper derives a formation radius of about 40 R*.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ISI (Infrared Spatial Interferometer) RF filterbank, LO 13C16O2 R(24)",
+    "spectral_coverage": "NH3 aQ(2,2); LO 10.738 µm",
+    "sensitivity": "",
+    "beam": "primary beam FWHM 3\"; baselines 2-4 m",
+    "evidence": {
+     "page": 24,
+     "location": "Table 4",
+     "quote": "| NH3               | aQ(2,2)             | 13C16O2       | R(24)           |               10.738 | 1998 Oct 20, Oct 21, Oct 22, Nov 25                 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 24
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ISI (Infrared Spatial Interferometer) RF filterbank, LO 13C16O2 P(30)",
+    "spectral_coverage": "NH3 sP(4,3); LO 11.262 µm",
+    "sensitivity": "",
+    "beam": "primary beam FWHM 3\"; baselines 2-4 m",
+    "evidence": {
+     "page": 24,
+     "location": "Table 4",
+     "quote": "| NH3               | sP(4,3)             | 13C16O2       | P(30)           |               11.262 | 1998 Oct 27                                         |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 24
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ISI (Infrared Spatial Interferometer) RF filterbank, LO 13C16O2 R(18)",
+    "spectral_coverage": "NH3 aQ(6,6); LO 10.784 µm",
+    "sensitivity": "",
+    "beam": "primary beam FWHM 3\"; baselines 2-4 m",
+    "evidence": {
+     "page": 24,
+     "location": "Table 4",
+     "quote": "| NH3               | aQ(6,6)             | 13C16O2       | R(18)           |               10.784 | 1998 Oct 18, Oct 19, Oct 28, Nov 05, Nov 24, Dec 11 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 24
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "aQ(2,2)",
+     "aQ(6,6)",
+     "sP(4,3)"
+    ],
+    "region": "circumstellar outflow, near the termination of the acceleration region (~40 R*); sP(4,3) not detected",
+    "facility": "ISI filterbank",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "~40",
+      "error": "",
+      "limit": "none",
+      "unit": "R* (NH3 formation radius)",
+      "method": "Keady radiative transfer code combined with interferometric visibilities and line ratios",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 5.0.3",
+       "quote": "We conclude that NH3 probably forms near the termination of the acceleration phase in the circumstellar envelope of VY CMa (∼40R⋆)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Sect. 5.0.2",
+     "quote": "Table 5 shows the visibility ratios observed on and off of a number of NH3 absorption features in Fall 1998."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": [
+      {
+       "value": "~40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22.3,
+    "origin": "adopted",
+    "cited": "G88",
+    "note": "VLSR based on maser data",
+    "audit": {
+     "tokens": [
+      "22.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "29",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 29,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "constant outflow velocity adopted in the NH3 model, matching the line profiles",
+    "audit": {
+     "tokens": [
+      "29"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2000,
+ "audit_summary": {
+  "exact": 1
+ }
+}
