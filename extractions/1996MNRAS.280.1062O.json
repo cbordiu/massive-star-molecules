@@ -1,0 +1,819 @@
+{
+ "bibcode": "1996MNRAS.280.1062O",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "a0fe85a782ca2f487625f445de8f1a915e9123c00687225540dc488bdf9b2a2b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 48034,
+    "sha256": "2cf4518e09a0bcc9052b1dd7ad77e49c90ab25765d882b6c46acb07e9794a12f"
+   }
+  },
+  "source_sha256": "2cf4518e09a0bcc9052b1dd7ad77e49c90ab25765d882b6c46acb07e9794a12f",
+  "started": "2026-10-16T16:54:16+00:00",
+  "finished": "2026-10-16T16:55:31+00:00",
+  "conversation_id": "50e83dc3-5d75-47c3-abba-af01d4490893",
+  "usage": {
+   "input_tokens": 61478,
+   "output_tokens": 6042,
+   "thinking_tokens": 1177,
+   "cache_read_tokens": 33641,
+   "cache_write_tokens": 27833,
+   "total_tokens": 67520,
+   "cost_usd": 0.35024819999999995
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-16T16:55:11+00:00",
+    "seconds": 54.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "50e83dc3-5d75-47c3-abba-af01d4490893",
+    "usage": {
+     "input_tokens": 61478,
+     "output_tokens": 6042,
+     "thinking_tokens": 1177,
+     "cache_read_tokens": 33641,
+     "cache_write_tokens": 27833,
+     "total_tokens": 67520,
+     "cost_usd": 0.35024819999999995
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "9e4b37f39142c995fff0b8003a95a8d41eb8ded6d667bedf8670859b478a3211",
+   "notes": "I found no missing molecular records or quantities. I added the missing stellar parameters: the 1974 Teff, the literature distances (3–5 and 5 kpc), the luminosity, the distance-scaled mass-loss rates from the SED and CO formulas, the shell size, the kinematic age and the binarity statement.",
+   "added": [
+    "parameter IRC +10420 teff=6000",
+    "parameter IRC +10420 distance=3-5",
+    "parameter IRC +10420 distance=5",
+    "parameter IRC +10420 luminosity=23 400 (D/kpc)^2",
+    "parameter IRC +10420 mass_loss_rate=2.0e-4 (D/kpc)",
+    "parameter IRC +10420 mass_loss_rate=2.3e-5 (D/kpc)^2",
+    "parameter IRC +10420 shell_size=4.1e5",
+    "parameter IRC +10420 age=200",
+    "parameter IRC +10420 binarity=binary membership cannot be excluded"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-16T16:55:31+00:00",
+     "seconds": 20.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "88db8e04-6b61-4639-b6ad-6a5dcbe2b609",
+     "usage": {
+      "input_tokens": 50311,
+      "output_tokens": 2062,
+      "thinking_tokens": 819,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 47002,
+      "total_tokens": 52373,
+      "cost_usd": 0.4179254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1996MNRAS.280.1062O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new 12CO J=1-0, 2-1, 3-2 and 4-3 spectra of the circumstellar envelope of the hypergiant IRC +10420, a post-red supergiant.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In addition high-quality 12 CO spectra of the"
+   }
+  },
+  "targets": [
+   "IRC +10420"
+  ],
+  "paper_notes": "The paper models the SED of the yellow hypergiant IRC +10420 and presents new 12CO J=1-0 and 2-1 spectra (IRAM 30 m) and J=3-2 and 4-3 spectra (JCMT), which give the outflow velocity and the gas mass-loss rate. HCN(1-0) and SO observations are only mentioned as presented elsewhere, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "JCMT 345 GHz SIS receiver",
+    "spectral_coverage": "CO J=3-2 at 345 GHz",
+    "sensitivity": "rms 0.09 K (Tmb), Table 3",
+    "beam": "14.3 ± 0.5 arcsec",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "tions at 345 and 461 GHz, respectively, were made with the"
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "JCMT 461 GHz SIS receiver",
+    "spectral_coverage": "CO J=4-3 at 461 GHz",
+    "sensitivity": "rms 0.25 K (Tmb), Table 3",
+    "beam": "10.9 + 0.5 arcsec",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "tions at 345 and 461 GHz, respectively, were made with the"
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "IRAM 30m 115 GHz",
+    "spectral_coverage": "CO J=1-0 at 115 GHz",
+    "sensitivity": "rms 0.024 K (Tmb), Table 3",
+    "beam": "20.9 arcsec",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "CO / = 1-0 and 2-1 spectra at 115 and 230 GHz were"
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "IRAM 30m 230 GHz",
+    "spectral_coverage": "CO J=2-1 at 230 GHz",
+    "sensitivity": "rms 0.036 K (Tmb), Table 3",
+    "beam": "10.4 arcsec",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "CO / = 1-0 and 2-1 spectra at 115 and 230 GHz were"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "cool circumstellar envelope (outflow at 40 km/s), with blue-side excess emission",
+    "facility": "IRAM 30m; JCMT",
+    "observations": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed for the mass-loss rate formula",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "dance relative to H2of 4x 10 -4 , we find mass-loss rates of"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun yr-1 (of the order of)",
+      "method": "CO (1-0) line and SED model, for a distance of 3.5 kpc",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 6 (iv)",
+       "quote": "energy distribution, is found to be of the order of 5 x 10 -4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In addition high-quality 12 CO spectra of the"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10420",
+    "param": "expansion_velocity",
+    "value": "40",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from CO line widths"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "systemic_velocity",
+    "value": "77",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 77,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "central LSR velocity from the CO lines, Table 3 (values 76-77.5)"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "3.5-5",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 4.25,
+    "origin": "adopted",
+    "cited": "J93; Nedoluha & Bowers 1992",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0005,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc; about 1e-3 at 5 kpc"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "F8I+",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 1973",
+    "note": "1974 epoch"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "late A",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Oudmaijer, Waters & Geballe 1995",
+    "note": "recent epoch"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "teff",
+    "value": "7000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 7000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "blackbody adopted for the SED model; about 7000-7500 K in 1992 vs 6000 K in 1974"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "shell_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at a distance of 3.5 kpc"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "initial_mass",
+    "value": "20-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Schaller et al. 1992",
+    "note": "from evolutionary tracks, for a distance of 5 kpc"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1996MNRAS.280.1062O\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new 12CO J=1-0, 2-1, 3-2 and 4-3 spectra of the circumstellar envelope of the hypergiant IRC +10420, a post-red supergiant.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In addition high-quality 12 CO spectra of the\"}},\"targets\":[\"IRC +10420\"],\"paper_notes\":\"The paper models the SED of the yellow hypergiant IRC +10420 and presents new 12CO J=1-0 and 2-1 spectra (IRAM 30 m) and J=3-2 and 4-3 spectra (JCMT), which give the outflow velocity and the gas mass-loss rate. HCN(1-0) and SO observations are only mentioned as presented elsewhere, so they get no records.\",\"observations\":[{\"targets\":[\"IRC +10420\"],\"facility\":\"JCMT 345 GHz SIS receiver\",\"spectral_coverage\":\"CO J=3-2 at 345 GHz\",\"sensitivity\":\"rms 0.09 K (Tmb), Table 3\",\"beam\":\"14.3 ± 0.5 arcsec\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"tions at 345 and 461 GHz, respectively, were made with the\"}},{\"targets\":[\"IRC +10420\"],\"facility\":\"JCMT 461 GHz SIS receiver\",\"spectral_coverage\":\"CO J=4-3 at 461 GHz\",\"sensitivity\":\"rms 0.25 K (Tmb), Table 3\",\"beam\":\"10.9 + 0.5 arcsec\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"tions at 345 and 461 GHz, respectively, were made with the\"}},{\"targets\":[\"IRC +10420\"],\"facility\":\"IRAM 30m 115 GHz\",\"spectral_coverage\":\"CO J=1-0 at 115 GHz\",\"sensitivity\":\"rms 0.024 K (Tmb), Table 3\",\"beam\":\"20.9 arcsec\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"CO / = 1-0 and 2-1 spectra at 115 and 230 GHz were\"}},{\"targets\":[\"IRC +10420\"],\"facility\":\"IRAM 30m 230 GHz\",\"spectral_coverage\":\"CO J=2-1 at 230 GHz\",\"sensitivity\":\"rms 0.036 K (Tmb), Table 3\",\"beam\":\"10.4 arcsec\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"CO / = 1-0 and 2-1 spectra at 115 and 230 GHz were\"}}],\"records\":[{\"target\":\"IRC +10420\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"cool circumstellar envelope (outflow at 40 km/s), with blue-side excess emission\",\"facility\":\"IRAM 30m; JCMT\",\"observations\":[0,1,2,3],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed for the mass-loss rate formula\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"dance relative to H2of 4x 10 -4 , we find mass-loss rates of\"}},{\"kind\":\"other\",\"value\":\"5e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"mass-loss rate, M_sun yr-1 (of the order of)\",\"method\":\"CO (1-0) line and SED model, for a distance of 3.5 kpc\",\"evidence\":{\"page\":8,\"location\":\"Sect. 6 (iv)\",\"quote\":\"energy distribution, is found to be of the order of 5 x 10 -4\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In addition high-quality 12 CO spectra of the\"}}],\"stellar_parameters\":[{\"target\":\"IRC +10420\",\"param\":\"expansion_velocity\",\"value\":\"40\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":40,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO line widths\"},{\"target\":\"IRC +10420\",\"param\":\"systemic_velocity\",\"value\":\"77\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":77,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"central LSR velocity from the CO lines, Table 3 (values 76-77.5)\"},{\"target\":\"IRC +10420\",\"param\":\"distance\",\"value\":\"3.5-5\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":4.25,\"origin\":\"adopted\",\"cited\":\"J93; Nedoluha & Bowers 1992\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"mass_loss_rate\",\"value\":\"5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0005,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"at 3.5 kpc; about 1e-3 at 5 kpc\"},{\"target\":\"IRC +10420\",\"param\":\"spectral_type\",\"value\":\"F8I+\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 1973\",\"note\":\"1974 epoch\"},{\"target\":\"IRC +10420\",\"param\":\"spectral_type\",\"value\":\"late A\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Oudmaijer, Waters & Geballe 1995\",\"note\":\"recent epoch\"},{\"target\":\"IRC +10420\",\"param\":\"teff\",\"value\":\"7000\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":7000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"blackbody adopted for the SED model; about 7000-7500 K in 1992 vs 6000 K in 1974\"},{\"target\":\"IRC +10420\",\"param\":\"shell_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":40,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"at a distance of 3.5 kpc\"},{\"target\":\"IRC +10420\",\"param\":\"initial_mass\",\"value\":\"20-40\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":30,\"origin\":\"adopted\",\"cited\":\"Schaller et al. 1992\",\"note\":\"from evolutionary tracks, for a distance of 5 kpc\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1996MNRAS.280.1062O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new 12CO J=1-0, 2-1, 3-2 and 4-3 spectra of the circumstellar envelope of the hypergiant IRC +10420, a post-red supergiant.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In addition high-quality 12 CO spectra of the"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRC +10420"
+  ],
+  "paper_notes": "The paper models the SED of the yellow hypergiant IRC +10420 and presents new 12CO J=1-0 and 2-1 spectra (IRAM 30 m) and J=3-2 and 4-3 spectra (JCMT), which give the outflow velocity and the gas mass-loss rate. HCN(1-0) and SO observations are only mentioned as presented elsewhere, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "JCMT 345 GHz SIS receiver",
+    "spectral_coverage": "CO J=3-2 at 345 GHz",
+    "sensitivity": "rms 0.09 K (Tmb), Table 3",
+    "beam": "14.3 ± 0.5 arcsec",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "tions at 345 and 461 GHz, respectively, were made with the"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "JCMT 461 GHz SIS receiver",
+    "spectral_coverage": "CO J=4-3 at 461 GHz",
+    "sensitivity": "rms 0.25 K (Tmb), Table 3",
+    "beam": "10.9 + 0.5 arcsec",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "tions at 345 and 461 GHz, respectively, were made with the"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "IRAM 30m 115 GHz",
+    "spectral_coverage": "CO J=1-0 at 115 GHz",
+    "sensitivity": "rms 0.024 K (Tmb), Table 3",
+    "beam": "20.9 arcsec",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "CO / = 1-0 and 2-1 spectra at 115 and 230 GHz were"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "IRAM 30m 230 GHz",
+    "spectral_coverage": "CO J=2-1 at 230 GHz",
+    "sensitivity": "rms 0.036 K (Tmb), Table 3",
+    "beam": "10.4 arcsec",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "CO / = 1-0 and 2-1 spectra at 115 and 230 GHz were"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "cool circumstellar envelope (outflow at 40 km/s), with blue-side excess emission",
+    "facility": "IRAM 30m; JCMT",
+    "observations": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed for the mass-loss rate formula",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.2",
+       "quote": "dance relative to H2of 4x 10 -4 , we find mass-loss rates of"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun yr-1 (of the order of)",
+      "method": "CO (1-0) line and SED model, for a distance of 3.5 kpc",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 6 (iv)",
+       "quote": "energy distribution, is found to be of the order of 5 x 10 -4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In addition high-quality 12 CO spectra of the"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "4e-4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e-4",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10420",
+    "param": "expansion_velocity",
+    "value": "40",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from CO line widths",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "systemic_velocity",
+    "value": "77",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 77,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "central LSR velocity from the CO lines, Table 3 (values 76-77.5)",
+    "audit": {
+     "tokens": [
+      "77"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "3.5-5",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 4.25,
+    "origin": "adopted",
+    "cited": "J93; Nedoluha & Bowers 1992",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.5",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0005,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at 3.5 kpc; about 1e-3 at 5 kpc",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "F8I+",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 1973",
+    "note": "1974 epoch",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "late A",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Oudmaijer, Waters & Geballe 1995",
+    "note": "recent epoch",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "teff",
+    "value": "7000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 7000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "blackbody adopted for the SED model; about 7000-7500 K in 1992 vs 6000 K in 1974",
+    "audit": {
+     "tokens": [
+      "7000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "shell_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at a distance of 3.5 kpc",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "initial_mass",
+    "value": "20-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Schaller et al. 1992",
+    "note": "from evolutionary tracks, for a distance of 5 kpc",
+    "audit": {
+     "tokens": [
+      "20",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "teff",
+    "value": "6000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Kurucz fit to 1974 SED; increased to ~7000-7500 K by 1992",
+    "audit": {
+     "tokens": [
+      "6000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "3-5",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "Humphreys 1991; Nedoluha & Bowers 1992; Jones et al. 1993",
+    "note": "inferred distance from the literature",
+    "audit": {
+     "tokens": [
+      "3",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "J93; Nedoluha & Bowers 1992",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "luminosity",
+    "value": "23 400 (D/kpc)^2",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "two-shell SED model; single-shell fit gives 21 700 (D/kpc)^2 L_sun",
+    "audit": {
+     "tokens": [
+      "23400",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4 (D/kpc)",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cool shell, two-shell SED model; hot component 1.4e-5 (D/kpc); single-shell fit 1.8e-4 (D/kpc)",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "2.3e-5 (D/kpc)^2",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from CO (1-0) with Olofsson et al. 1993 formula; 5.9e-4 (D/kpc)^2 from (2-1); 2.0e-5 (D/kpc)^2 from (1-0) with Kastner 1992 formula",
+    "audit": {
+     "tokens": [
+      "2.3",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "shell_size",
+    "value": "4.1e5",
+    "unit": "stellar radii",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of model dust shell (time-scale 2.4e4 (D/kpc) yr); inner radius 486 stellar radii (single shell)",
+    "audit": {
+     "tokens": [
+      "4.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "age",
+    "value": "200",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic age of the inner radius of the cool dust shell from extinction change; 95-135 yr from model fits at 3.5-5 kpc",
+    "audit": {
+     "tokens": [
+      "200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "binarity",
+    "value": "binary membership cannot be excluded",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1996,
+ "audit_summary": {
+  "exact": 1
+ }
+}

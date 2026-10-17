@@ -1,0 +1,431 @@
+{
+ "bibcode": "1996A&A...306L..29V",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "8086c3060f05270af91e2f3177235cfc27f2a4e7d451b586b12637a1458597fe",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 21261,
+    "sha256": "0f4680cf8854e16923c3ece7ad7c4de5e3f92c4e2b152aa17253e73e10765866"
+   }
+  },
+  "source_sha256": "0f4680cf8854e16923c3ece7ad7c4de5e3f92c4e2b152aa17253e73e10765866",
+  "started": "2026-10-16T16:46:03+00:00",
+  "finished": "2026-10-16T16:46:28+00:00",
+  "conversation_id": "33496709-d984-49d5-97ce-fbf010f38c77",
+  "usage": {
+   "input_tokens": 18582,
+   "output_tokens": 1930,
+   "thinking_tokens": 343,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 13793,
+   "total_tokens": 20512,
+   "cost_usd": 0.1499094
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-16T16:46:20+00:00",
+    "seconds": 17.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "33496709-d984-49d5-97ce-fbf010f38c77",
+    "usage": {
+     "input_tokens": 18582,
+     "output_tokens": 1930,
+     "thinking_tokens": 343,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 13793,
+     "total_tokens": 20512,
+     "cost_usd": 0.1499094
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8cd1390db4a00d07c90fa589999efe7bbe3027329830ac25c921d491caf85157",
+   "notes": "I added one stellar parameter: the earlier OH-based systemic velocity of ~260 km s-1 from Wood et al. No species, quantities or other parameters were missing.",
+   "added": [
+    "parameter IRAS04553-6825 systemic_velocity=260"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-16T16:46:28+00:00",
+     "seconds": 7.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b7d28f79-e2b7-4b3c-82f1-5aced501d896",
+     "usage": {
+      "input_tokens": 28737,
+      "output_tokens": 478,
+      "thinking_tokens": 158,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 25428,
+      "total_tokens": 29215,
+      "cost_usd": 0.2136534
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1996A&A...306L..29V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own SEST detection of SiO J=2-1 v=1 maser emission from the LMC red supergiant IRAS04553-6825.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report on the detection of SiO J=2-1 v=1 maser emission from the red supergiant IRAS04553-6825 in the LMC."
+   }
+  },
+  "targets": [
+   "IRAS04553-6825"
+  ],
+  "paper_notes": "The paper reports SEST 3 mm observations of the SiO(2-1) v=1 line at 86 GHz toward the LMC red supergiant IRAS04553-6825 (WOH G064) and detects the first extragalactic SiO maser. There is one maser record and it carries no quantities. The OH masers are only cited from Wood et al., so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS04553-6825"
+    ],
+    "facility": "SEST 15m, 3 mm SIS receiver (HRS and LRS backends)",
+    "spectral_coverage": "SiO(21)v=1 at 86243.442 MHz",
+    "sensitivity": "1 σ = 63 mJy (HRS, 0.15 km s-1 channels); 29 mJy smoothed to 2.25 km s-1",
+    "beam": "57″",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "We observed the vibrationally excited rotational transition of the silicate molecule SiO(21)v=1 at 86243.442 MHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS04553-6825",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J=2-1 v=1"
+    ],
+    "region": "inner circumstellar envelope (unresolved)",
+    "facility": "SEST 3 mm SIS (HRS/LRS)",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 4",
+     "quote": "The SiO maser emission is clearly seen as a narrow, yet resolved peak at vhel ∼ 275 - 276 km s-1 , at a level of ∼ 4.6 σ."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS04553-6825",
+    "param": "spectral_type",
+    "value": "M7",
+    "unit": "",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "optical counterpart WOH G064"
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "luminosity",
+    "value": "-9.3",
+    "unit": "Mbol",
+    "limit": "approx",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "Zijlstra et al. 1995",
+    "note": "bolometric magnitude converted to log L/L_sun assuming Mbol,sun=4.74"
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "initial_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "progenitor mass is probably ~50 M_sun"
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "systemic_velocity",
+    "value": "274",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 274,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric; from the NTT Halpha peak; SiO maser peak at 275.6±0.3 km s-1"
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "expansion_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SiO peak velocity relative to the blue edge of the OH emission"
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "expansion_velocity",
+    "value": "11",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 11,
+    "origin": "adopted",
+    "cited": "Wood et al. 1992",
+    "note": "earlier value from OH; this paper argues it is too low"
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "binarity",
+    "value": "possible binary or highly flattened circumstellar distribution",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Roche et al. 1993",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1996A&A...306L..29V\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own SEST detection of SiO J=2-1 v=1 maser emission from the LMC red supergiant IRAS04553-6825.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report on the detection of SiO J=2-1 v=1 maser emission from the red supergiant IRAS04553-6825 in the LMC.\"}},\"targets\":[\"IRAS04553-6825\"],\"paper_notes\":\"The paper reports SEST 3 mm observations of the SiO(2-1) v=1 line at 86 GHz toward the LMC red supergiant IRAS04553-6825 (WOH G064) and detects the first extragalactic SiO maser. There is one maser record and it carries no quantities. The OH masers are only cited from Wood et al., so they are not extracted.\",\"observations\":[{\"targets\":[\"IRAS04553-6825\"],\"facility\":\"SEST 15m, 3 mm SIS receiver (HRS and LRS backends)\",\"spectral_coverage\":\"SiO(21)v=1 at 86243.442 MHz\",\"sensitivity\":\"1 σ = 63 mJy (HRS, 0.15 km s-1 channels); 29 mJy smoothed to 2.25 km s-1\",\"beam\":\"57″\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"We observed the vibrationally excited rotational transition of the silicate molecule SiO(21)v=1 at 86243.442 MHz.\"}}],\"records\":[{\"target\":\"IRAS04553-6825\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J=2-1 v=1\"],\"region\":\"inner circumstellar envelope (unresolved)\",\"facility\":\"SEST 3 mm SIS (HRS/LRS)\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 4\",\"quote\":\"The SiO maser emission is clearly seen as a narrow, yet resolved peak at vhel ∼ 275 - 276 km s-1 , at a level of ∼ 4.6 σ.\"}}],\"stellar_parameters\":[{\"target\":\"IRAS04553-6825\",\"param\":\"spectral_type\",\"value\":\"M7\",\"unit\":\"\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"optical counterpart WOH G064\"},{\"target\":\"IRAS04553-6825\",\"param\":\"luminosity\",\"value\":\"-9.3\",\"unit\":\"Mbol\",\"limit\":\"approx\",\"numeric\":5.62,\"origin\":\"adopted\",\"cited\":\"Zijlstra et al. 1995\",\"note\":\"bolometric magnitude converted to log L/L_sun assuming Mbol,sun=4.74\"},{\"target\":\"IRAS04553-6825\",\"param\":\"initial_mass\",\"value\":\"50\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":50,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"progenitor mass is probably ~50 M_sun\"},{\"target\":\"IRAS04553-6825\",\"param\":\"systemic_velocity\",\"value\":\"274\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":274,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"heliocentric; from the NTT Halpha peak; SiO maser peak at 275.6±0.3 km s-1\"},{\"target\":\"IRAS04553-6825\",\"param\":\"expansion_velocity\",\"value\":\"26\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":26,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SiO peak velocity relative to the blue edge of the OH emission\"},{\"target\":\"IRAS04553-6825\",\"param\":\"expansion_velocity\",\"value\":\"11\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":11,\"origin\":\"adopted\",\"cited\":\"Wood et al. 1992\",\"note\":\"earlier value from OH; this paper argues it is too low\"},{\"target\":\"IRAS04553-6825\",\"param\":\"binarity\",\"value\":\"possible binary or highly flattened circumstellar distribution\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Roche et al. 1993\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1996A&A...306L..29V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own SEST detection of SiO J=2-1 v=1 maser emission from the LMC red supergiant IRAS04553-6825.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report on the detection of SiO J=2-1 v=1 maser emission from the red supergiant IRAS04553-6825 in the LMC."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRAS04553-6825"
+  ],
+  "paper_notes": "The paper reports SEST 3 mm observations of the SiO(2-1) v=1 line at 86 GHz toward the LMC red supergiant IRAS04553-6825 (WOH G064) and detects the first extragalactic SiO maser. There is one maser record and it carries no quantities. The OH masers are only cited from Wood et al., so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS04553-6825"
+    ],
+    "facility": "SEST 15m, 3 mm SIS receiver (HRS and LRS backends)",
+    "spectral_coverage": "SiO(21)v=1 at 86243.442 MHz",
+    "sensitivity": "1 σ = 63 mJy (HRS, 0.15 km s-1 channels); 29 mJy smoothed to 2.25 km s-1",
+    "beam": "57″",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "We observed the vibrationally excited rotational transition of the silicate molecule SiO(21)v=1 at 86243.442 MHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS04553-6825",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J=2-1 v=1"
+    ],
+    "region": "inner circumstellar envelope (unresolved)",
+    "facility": "SEST 3 mm SIS (HRS/LRS)",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 4",
+     "quote": "The SiO maser emission is clearly seen as a narrow, yet resolved peak at vhel ∼ 275 - 276 km s-1 , at a level of ∼ 4.6 σ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS04553-6825",
+    "param": "spectral_type",
+    "value": "M7",
+    "unit": "",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "optical counterpart WOH G064",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "luminosity",
+    "value": "-9.3",
+    "unit": "Mbol",
+    "limit": "approx",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "Zijlstra et al. 1995",
+    "note": "bolometric magnitude converted to log L/L_sun assuming Mbol,sun=4.74",
+    "audit": {
+     "tokens": [
+      "9.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "initial_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "progenitor mass is probably ~50 M_sun",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "systemic_velocity",
+    "value": "274",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 274,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric; from the NTT Halpha peak; SiO maser peak at 275.6±0.3 km s-1",
+    "audit": {
+     "tokens": [
+      "274"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "expansion_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SiO peak velocity relative to the blue edge of the OH emission",
+    "audit": {
+     "tokens": [
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "expansion_velocity",
+    "value": "11",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 11,
+    "origin": "adopted",
+    "cited": "Wood et al. 1992",
+    "note": "earlier value from OH; this paper argues it is too low",
+    "audit": {
+     "tokens": [
+      "11"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "binarity",
+    "value": "possible binary or highly flattened circumstellar distribution",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Roche et al. 1993",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS04553-6825",
+    "param": "systemic_velocity",
+    "value": "260",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 260,
+    "origin": "adopted",
+    "cited": "Wood et al. 1992",
+    "note": "stellar velocity v*(OH) from the double-peaked OH masers; this paper argues it is wrong and revises it to ~274 km s-1",
+    "audit": {
+     "tokens": [
+      "260"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1996,
+ "audit_summary": {
+  "exact": 1
+ }
+}
