@@ -1,0 +1,1632 @@
+{
+ "bibcode": "2010A&A...518L.145R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "f3691adcb24758654feb2708c3fb59abf7efa1b183e086948c2826c23c480514",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 24295,
+    "sha256": "f8955ed46a003740fa2c5c025840898114be1016377c6077c2af5a2faa790707"
+   }
+  },
+  "source_sha256": "f8955ed46a003740fa2c5c025840898114be1016377c6077c2af5a2faa790707",
+  "started": "2026-10-13T17:54:09+00:00",
+  "finished": "2026-10-13T17:55:12+00:00",
+  "conversation_id": "2c113a7e-0e1d-4495-84a6-eb2104e2e04b",
+  "usage": {
+   "input_tokens": 20042,
+   "output_tokens": 6915,
+   "thinking_tokens": 1357,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 20040,
+   "total_tokens": 26957,
+   "cost_usd": 0.298628
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T17:55:00+00:00",
+    "seconds": 51.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "2c113a7e-0e1d-4495-84a6-eb2104e2e04b",
+    "usage": {
+     "input_tokens": 20042,
+     "output_tokens": 6915,
+     "thinking_tokens": 1357,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 20040,
+     "total_tokens": 26957,
+     "cost_usd": 0.298628
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "cf837c2729adfcf8292a70712b968f018c191ee839fa7fc9a033d582446b60e0",
+   "notes": "I added the CO/H2 abundance of 3e-4 from Table 2, where it is a fixed model input, to the 12CO record, and the 5–10 arcsec extent of the PACS emission as a shell size.",
+   "added": [
+    "quantity VY CMa 12CO abundance=3e-4",
+    "parameter VY CMa shell_size=5 to 10"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T17:55:12+00:00",
+     "seconds": 11.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "8068f099-d083-4591-ba4b-394f03d41744",
+     "usage": {
+      "input_tokens": 36838,
+      "output_tokens": 1160,
+      "thinking_tokens": 526,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 33529,
+      "total_tokens": 37998,
+      "cost_usd": 0.2921014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2010A&A...518L.145R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel PACS and SPIRE spectra of the red supergiant VY CMa, with many circumstellar molecular lines identified and modelled.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "More than 930 molecular emission lines have been detected, 95% of which we could already identify. More than 400 of these lines originate from water vapour, but many different molecules contribute to the spectra"
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents Herschel PACS (55–220 µm) and SPIRE FTS (194–671 µm) spectra of the red supergiant VY CMa. It identifies about 20 molecular species and isotopologues, plus a possible H3O+ detection. A non-LTE GASTRoNOoM model gives abundances for SiO, HCN and o-H2O, the 12CO/13CO ratio and the water ortho-to-para ratio. The [CII] line is excluded because it is atomic and interstellar.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel PACS (SED mode, all bands)",
+    "spectral_coverage": "[54-73] [102-220] [67-109.5] [134-219] µm",
+    "sensitivity": "",
+    "beam": "5'' diffraction beam at 66 µm; spaxels 9.4''x9.4''",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| PACS     | 1342 186653 |  173 | 03 Nov 2009 | Single          |                        112 |                 3655 | [54-73]            | [102-220]          |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel SPIRE FTS",
+    "spectral_coverage": "[194-313] [303-671] µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| SPIRE    | 1342 183813 |  123 | 13 Sep 2009 | Single          |                         73 |                 4249 | [194-313]          | [303-671]          |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "circumstellar envelope; spherical model, emission extended 5-10''",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "We derive a 12 CO/ 13 CO isotopic ratio of 60"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C17O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O(168,9-159,6)",
+     "o-H2O (71,6-62,5) 66.09µm",
+     "o-H2O (33,0-22,1) 66.43µm",
+     "o-H2O (73,4-72,5) 166.82µm",
+     "o-H2O (21,2-10,1) 179.53µm"
+    ],
+    "region": "circumstellar envelope, from dust formation region to outer layers; unresolved/extended 5-10''",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "o-H2O relative to Htot",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "of o-H2O being 3 × 10 -4"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1.27",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-to-para H2O ratio",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "an ortho-to-para water ratio (OPR) of 1.27:1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "More than 400 of these lines originate from water vapour"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2 17O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2 18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho",
+     "para"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to Htot",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "a fractional abundance of SiO of 3 × 10 -5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to Htot",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "of HCN we find 3 × 10 -6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H3O+",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "H3O + is possibly present as well, as reported by Phillips et al. (1992) and Polehampton et al. (2010), but due to the high density of lines, detailed modeling is needed to give a definitive answer"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "oxygen-rich"
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "> 10 5",
+    "unit": "L_sun",
+    "limit": "lower",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "",
+    "note": "quoted in abstract"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00015,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean mass-loss rate, GASTRoNOoM model"
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Decin et al. (2006)",
+    "note": "model input"
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Decin et al. (2006)",
+    "note": "model input"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1140",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v_inf in model"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2010A&A...518L.145R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new Herschel PACS and SPIRE spectra of the red supergiant VY CMa, with many circumstellar molecular lines identified and modelled.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"More than 930 molecular emission lines have been detected, 95% of which we could already identify. More than 400 of these lines originate from water vapour, but many different molecules contribute to the spectra\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents Herschel PACS (55–220 µm) and SPIRE FTS (194–671 µm) spectra of the red supergiant VY CMa. It identifies about 20 molecular species and isotopologues, plus a possible H3O+ detection. A non-LTE GASTRoNOoM model gives abundances for SiO, HCN and o-H2O, the 12CO/13CO ratio and the water ortho-to-para ratio. The [CII] line is excluded because it is atomic and interstellar.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"Herschel PACS (SED mode, all bands)\",\"spectral_coverage\":\"[54-73] [102-220] [67-109.5] [134-219] µm\",\"sensitivity\":\"\",\"beam\":\"5'' diffraction beam at 66 µm; spaxels 9.4''x9.4''\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| PACS     | 1342 186653 |  173 | 03 Nov 2009 | Single          |                        112 |                 3655 | [54-73]            | [102-220]          |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"Herschel SPIRE FTS\",\"spectral_coverage\":\"[194-313] [303-671] µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| SPIRE    | 1342 183813 |  123 | 13 Sep 2009 | Single          |                         73 |                 4249 | [194-313]          | [303-671]          |\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"circumstellar envelope; spherical model, emission extended 5-10''\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"60\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"GASTRoNOoM non-LTE radiative transfer\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"We derive a 12 CO/ 13 CO isotopic ratio of 60\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O\"}},{\"target\":\"VY CMa\",\"species\":\"C17O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O\"}},{\"target\":\"VY CMa\",\"species\":\"C18O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O\"}},{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"o-H2O(168,9-159,6)\",\"o-H2O (71,6-62,5) 66.09µm\",\"o-H2O (33,0-22,1) 66.43µm\",\"o-H2O (73,4-72,5) 166.82µm\",\"o-H2O (21,2-10,1) 179.53µm\"],\"region\":\"circumstellar envelope, from dust formation region to outer layers; unresolved/extended 5-10''\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"o-H2O relative to Htot\",\"method\":\"GASTRoNOoM non-LTE radiative transfer\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"of o-H2O being 3 × 10 -4\"}},{\"kind\":\"abundance_ratio\",\"value\":\"1.27\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"ortho-to-para H2O ratio\",\"method\":\"GASTRoNOoM non-LTE radiative transfer\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"an ortho-to-para water ratio (OPR) of 1.27:1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"More than 400 of these lines originate from water vapour\"}},{\"target\":\"VY CMa\",\"species\":\"H2 17O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"ortho\"],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH\"}},{\"target\":\"VY CMa\",\"species\":\"H2 18O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"ortho\",\"para\"],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH\"}},{\"target\":\"VY CMa\",\"species\":\"CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH\"}},{\"target\":\"VY CMa\",\"species\":\"CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH\"}},{\"target\":\"VY CMa\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH\"}},{\"target\":\"VY CMa\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH\"}},{\"target\":\"VY CMa\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH\"}},{\"target\":\"VY CMa\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to Htot\",\"method\":\"GASTRoNOoM non-LTE radiative transfer\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"a fractional abundance of SiO of 3 × 10 -5\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S\"}},{\"target\":\"VY CMa\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S\"}},{\"target\":\"VY CMa\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S\"}},{\"target\":\"VY CMa\",\"species\":\"SiS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S\"}},{\"target\":\"VY CMa\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to Htot\",\"method\":\"GASTRoNOoM non-LTE radiative transfer\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"of HCN we find 3 × 10 -6\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S\"}},{\"target\":\"VY CMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S\"}},{\"target\":\"VY CMa\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S\"}},{\"target\":\"VY CMa\",\"species\":\"H3O+\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar envelope\",\"facility\":\"Herschel PACS + SPIRE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"H3O + is possibly present as well, as reported by Phillips et al. (1992) and Polehampton et al. (2010), but due to the high density of lines, detailed modeling is needed to give a definitive answer\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"oxygen-rich\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"> 10 5\",\"unit\":\"L_sun\",\"limit\":\"lower\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"quoted in abstract\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"1.5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00015,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"mean mass-loss rate, GASTRoNOoM model\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"adopted\",\"cited\":\"Decin et al. (2006)\",\"note\":\"model input\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1.6e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Decin et al. (2006)\",\"note\":\"model input\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1140\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.14,\"origin\":\"adopted\",\"cited\":\"Choi et al. (2008)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"35\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":35,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"v_inf in model\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2010A&A...518L.145R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Herschel PACS and SPIRE spectra of the red supergiant VY CMa, with many circumstellar molecular lines identified and modelled.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "More than 930 molecular emission lines have been detected, 95% of which we could already identify. More than 400 of these lines originate from water vapour, but many different molecules contribute to the spectra"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents Herschel PACS (55–220 µm) and SPIRE FTS (194–671 µm) spectra of the red supergiant VY CMa. It identifies about 20 molecular species and isotopologues, plus a possible H3O+ detection. A non-LTE GASTRoNOoM model gives abundances for SiO, HCN and o-H2O, the 12CO/13CO ratio and the water ortho-to-para ratio. The [CII] line is excluded because it is atomic and interstellar.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel PACS (SED mode, all bands)",
+    "spectral_coverage": "[54-73] [102-220] [67-109.5] [134-219] µm",
+    "sensitivity": "",
+    "beam": "5'' diffraction beam at 66 µm; spaxels 9.4''x9.4''",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| PACS     | 1342 186653 |  173 | 03 Nov 2009 | Single          |                        112 |                 3655 | [54-73]            | [102-220]          |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel SPIRE FTS",
+    "spectral_coverage": "[194-313] [303-671] µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| SPIRE    | 1342 183813 |  123 | 13 Sep 2009 | Single          |                         73 |                 4249 | [194-313]          | [303-671]          |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "circumstellar envelope; spherical model, emission extended 5-10''",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "We derive a 12 CO/ 13 CO isotopic ratio of 60"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "[CO/H2]",
+      "method": "GASTRoNOoM non-LTE model input parameter (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| Teff [K] R⋆ [10 14 cm] [CO/H2] [10 -4 [pc]   | 2800 a 1.6 a 3 1140 b a   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C17O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "C18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "o-H2O(168,9-159,6)",
+     "o-H2O (71,6-62,5) 66.09µm",
+     "o-H2O (33,0-22,1) 66.43µm",
+     "o-H2O (73,4-72,5) 166.82µm",
+     "o-H2O (21,2-10,1) 179.53µm"
+    ],
+    "region": "circumstellar envelope, from dust formation region to outer layers; unresolved/extended 5-10''",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "o-H2O relative to Htot",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "of o-H2O being 3 × 10 -4"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1.27",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-to-para H2O ratio",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "an ortho-to-para water ratio (OPR) of 1.27:1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "More than 400 of these lines originate from water vapour"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e-4",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.27",
+       "tokens": [
+        "1.27"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2 17O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2 18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ortho",
+     "para"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to Htot",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "a fractional abundance of SiO of 3 × 10 -5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e-5",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to Htot",
+      "method": "GASTRoNOoM non-LTE radiative transfer",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "of HCN we find 3 × 10 -6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e-6",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H3O+",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar envelope",
+    "facility": "Herschel PACS + SPIRE",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "H3O + is possibly present as well, as reported by Phillips et al. (1992) and Polehampton et al. (2010), but due to the high density of lines, detailed modeling is needed to give a definitive answer"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "oxygen-rich",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "> 10 5",
+    "unit": "L_sun",
+    "limit": "lower",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "",
+    "note": "quoted in abstract",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00015,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean mass-loss rate, GASTRoNOoM model",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Decin et al. (2006)",
+    "note": "model input",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Decin et al. (2006)",
+    "note": "model input",
+    "audit": {
+     "tokens": [
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1140",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. (2008)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1140"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v_inf in model",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "5 to 10",
+    "unit": "arcsec",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "extent of the PACS emission",
+    "audit": {
+     "tokens": [
+      "5",
+      "10"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2010,
+ "audit_summary": {
+  "exact": 20
+ }
+}

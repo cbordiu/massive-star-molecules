@@ -1,0 +1,82 @@
+{
+ "bibcode": "2010ApJS..191..301A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "e99e91cdacbad61797587e7107e15cbb5106c7511cbe464119e2f3c71b72da96",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 137843,
+    "sha256": "a5fcc9e7099e2c90e619ff9aa0d25e82930c14fbc48af79e6542a9461ac73178"
+   }
+  },
+  "source_sha256": "a5fcc9e7099e2c90e619ff9aa0d25e82930c14fbc48af79e6542a9461ac73178",
+  "started": "2026-10-13T18:16:19+00:00",
+  "finished": "2026-10-13T18:16:27+00:00",
+  "conversation_id": "a62581ed-c219-4e7d-9b2c-c741187440e2",
+  "usage": {
+   "input_tokens": 60460,
+   "output_tokens": 760,
+   "thinking_tokens": 205,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 55671,
+   "total_tokens": 61220,
+   "cost_usd": 0.4615334
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:16:27+00:00",
+    "seconds": 8.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a62581ed-c219-4e7d-9b2c-c741187440e2",
+    "usage": {
+     "input_tokens": 60460,
+     "output_tokens": 760,
+     "thinking_tokens": 205,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 55671,
+     "total_tokens": 61220,
+     "cost_usd": 0.4615334
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2010ApJS..191..301A\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-PHOT\",\"reason\":\"The only molecular feature reported for an evolved massive star is photospheric SiO fundamental absorption in a K supergiant; the M supergiant, LBV and WR spectra show only dust, PAH and atomic or ionic lines, with no circumstellar molecular gas.\",\"evidence\":{\"page\":8,\"location\":\"Sect. 6.3.1\",\"quote\":\"Indeed, the K2Iab star HD 45829 presents absorption at 8μm suggestive of SiO absorption.\"}},\"targets\":[],\"paper_notes\":\"This paper is an atlas of low-resolution Spitzer IRS 5–35 μm spectra for 159 stars. For the evolved massive stars (supergiants, LBVs, WR stars) it reports only dust and PAH features, H/He and forbidden lines, and possible photospheric SiO absorption in the K2Iab star HD 45829, so no circumstellar molecular records were extracted. The SiO and H2O bands it discusses belong to the photospheres of dwarfs and giants.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2010ApJS..191..301A",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-PHOT",
+   "reason": "The only molecular feature reported for an evolved massive star is photospheric SiO fundamental absorption in a K supergiant; the M supergiant, LBV and WR spectra show only dust, PAH and atomic or ionic lines, with no circumstellar molecular gas.",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 6.3.1",
+    "quote": "Indeed, the K2Iab star HD 45829 presents absorption at 8μm suggestive of SiO absorption."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 8
+   }
+  },
+  "targets": [],
+  "paper_notes": "This paper is an atlas of low-resolution Spitzer IRS 5–35 μm spectra for 159 stars. For the evolved massive stars (supergiants, LBVs, WR stars) it reports only dust and PAH features, H/He and forbidden lines, and possible photospheric SiO absorption in the K2Iab star HD 45829, so no circumstellar molecular records were extracted. The SiO and H2O bands it discusses belong to the photospheres of dwarfs and giants.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2010,
+ "audit_summary": {}
+}

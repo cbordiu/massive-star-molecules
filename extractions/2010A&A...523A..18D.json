@@ -1,0 +1,3611 @@
+{
+ "bibcode": "2010A&A...523A..18D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6fb0158eb9db9aa0e917d9337843f4fa83b4c72f3c99bf358fb4502bad619b85",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 266758,
+    "sha256": "0dfec9c3e1df2ea93e2433fcb95824bb08ffd54103eba81f16ec91928c34bb31"
+   }
+  },
+  "source_sha256": "0dfec9c3e1df2ea93e2433fcb95824bb08ffd54103eba81f16ec91928c34bb31",
+  "started": "2026-10-13T18:08:13+00:00",
+  "finished": "2026-10-13T18:10:42+00:00",
+  "conversation_id": "a23375de-ff28-40a4-bed1-cd673b35e1df",
+  "usage": {
+   "input_tokens": 104129,
+   "output_tokens": 15321,
+   "thinking_tokens": 4987,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 99340,
+   "total_tokens": 119450,
+   "cost_usd": 1.1021054
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:10:03+00:00",
+    "seconds": 109.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a23375de-ff28-40a4-bed1-cd673b35e1df",
+    "usage": {
+     "input_tokens": 104129,
+     "output_tokens": 15321,
+     "thinking_tokens": 4987,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 99340,
+     "total_tokens": 119450,
+     "cost_usd": 1.1021054
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "6fc278a975527d4ed34280ad9085d71504248b2d08cc95ac74c4c2fa532b6820",
+   "notes": "Added Alpha Sco 12CO J=4-3/7-6 APEX transitions, adopted CO/H abundance (1e-4, O-rich) for all 12CO records, Router shell sizes for all targets, and Mu Cep expansion/systemic velocities.",
+   "added": [
+    "transition Alpha Sco 12CO J=4-3",
+    "transition Alpha Sco 12CO J=7-6",
+    "quantity NML Cyg 12CO abundance=1e-4",
+    "quantity Alpha Ori 12CO abundance=1e-4",
+    "quantity VY CMa 12CO abundance=1e-4",
+    "quantity VX Sgr 12CO abundance=1e-4",
+    "quantity Mu Cep 12CO abundance=1e-4",
+    "quantity IRC +10420 12CO abundance=1e-4",
+    "quantity AFGL 2343 12CO abundance=1e-4",
+    "parameter NML Cyg shell_size=21.8",
+    "parameter Alpha Ori shell_size=1.4",
+    "parameter VY CMa shell_size=38.6",
+    "parameter VX Sgr shell_size=20.2",
+    "parameter Mu Cep shell_size=3.5",
+    "parameter IRC +10420 shell_size=205.7",
+    "parameter AFGL 2343 shell_size=115.3",
+    "parameter Mu Cep expansion_velocity=35.0",
+    "parameter Mu Cep systemic_velocity=23.0"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T18:10:42+00:00",
+     "seconds": 38.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "0af9e63f-fb18-4b04-a34c-9c7e3db47dfd",
+     "usage": {
+      "input_tokens": 211647,
+      "output_tokens": 4779,
+      "thinking_tokens": 988,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 208338,
+      "total_tokens": 216426,
+      "cost_usd": 1.7629534
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2010A&A...523A..18D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own APEX and JCMT 12CO and 13CO rotational-line observations of the circumstellar envelopes of several red supergiants and yellow hypergiants, and derives mass-loss rates and 12C/13C ratios from them.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 2.3.2",
+    "quote": "The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)"
+   }
+  },
+  "targets": [
+   "NML Cyg",
+   "Alpha Ori",
+   "VY CMa",
+   "VX Sgr",
+   "Mu Cep",
+   "IRC +10420",
+   "AFGL 2343",
+   "Alpha Sco"
+  ],
+  "paper_notes": "This is a single-dish CO survey (12CO J=1-0 to 7-6, 13CO J=2-1 to 6-5) of 69 stars, mostly AGB stars, with APEX and JCMT plus some literature data, used to derive mass-loss rate formulae. Records were extracted only for the red supergiants and yellow hypergiants. Alpha Sco was not detected in 12CO(3-2). The quantities are the CO-based mass-loss rates (Table 7) and the first-order 12C/13C line-ratio estimates (Table 8).",
+  "observations": [
+   {
+    "targets": [
+     "AFGL 2343",
+     "Alpha Sco"
+    ],
+    "facility": "APEX APEX-2A",
+    "spectral_coverage": "279 - 381 GHz",
+    "sensitivity": "",
+    "beam": "17.3 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| APEX-2A      | 279 - 381         |          17.3 |  0.73 | 12 CO, 13 CO (3 - 2)  |"
+    }
+   },
+   {
+    "targets": [
+     "Alpha Sco"
+    ],
+    "facility": "APEX FLASH-I",
+    "spectral_coverage": "430 - 492 GHz",
+    "sensitivity": "",
+    "beam": "13.3 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| FLASH-I      | 430 - 492         |          13.3 |  0.60 | 12 CO, 13 CO (4 - 3)  |"
+    }
+   },
+   {
+    "targets": [
+     "Alpha Sco"
+    ],
+    "facility": "APEX FLASH-II",
+    "spectral_coverage": "780 - 887 GHz",
+    "sensitivity": "",
+    "beam": "7.7 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| FLASH-II     | 780 - 887         |           7.7 |  0.43 | 12 CO (7 - 6)         |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Alpha Ori",
+     "VY CMa",
+     "VX Sgr",
+     "Mu Cep",
+     "IRC +10420"
+    ],
+    "facility": "JCMT receiver A",
+    "spectral_coverage": "211 - 279 GHz",
+    "sensitivity": "",
+    "beam": "20 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| A            | 211 - 279         |            20 |  0.69 | 12 CO, 13 CO (2 - 1)  |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Alpha Ori",
+     "VY CMa",
+     "VX Sgr",
+     "Mu Cep",
+     "IRC +10420"
+    ],
+    "facility": "JCMT receiver B",
+    "spectral_coverage": "315 - 375 GHz",
+    "sensitivity": "",
+    "beam": "14 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| B            | 315 - 375         |            14 |  0.63 | 12 CO, 13 CO (3 - 2)  |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Alpha Ori",
+     "VY CMa",
+     "VX Sgr",
+     "Mu Cep",
+     "IRC +10420"
+    ],
+    "facility": "JCMT HARP",
+    "spectral_coverage": "325 - 375 GHz",
+    "sensitivity": "",
+    "beam": "14 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| HARP         | 325 - 375         |            14 |  0.63 | 12 CO, 13 CO (3 - 2)  |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Alpha Ori",
+     "VY CMa",
+     "VX Sgr",
+     "Mu Cep",
+     "IRC +10420"
+    ],
+    "facility": "JCMT RxW(C)",
+    "spectral_coverage": "430 - 510 GHz",
+    "sensitivity": "",
+    "beam": "11 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| RxW(C)       | 430 - 510         |            11 |  0.52 | 12 CO, 13 CO (4 - 3)  |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "VY CMa",
+     "IRC +10420"
+    ],
+    "facility": "JCMT RxW(D)",
+    "spectral_coverage": "626 - 710 GHz",
+    "sensitivity": "",
+    "beam": "8 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| RxW(D)       | 626 - 710         |             8 |  0.30 | 12 CO, 13 CO (6 - 5)  |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "JCMT receiver E",
+    "spectral_coverage": "790 - 840 GHz",
+    "sensitivity": "",
+    "beam": "7 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| E            | 790 - 840         |             7 |  0.25 | 12 CO (7 - 6)         |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=4-3",
+     "J=6-5"
+    ],
+    "region": "circumstellar envelope (spiked profiles, possible interstellar contamination)",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "8.7e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator from GASTRoNOoM grid, mean over 4 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| NML Cyg (!)         | 8.7×10 -5    | 0.28"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "8.7",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Sect. 5.2",
+       "quote": "We find similar ratios with a first order estimate for VYCMa of 14.8, and values of 8.7 and 8.1 for NMLCyg and IRC+10420, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "NMLCyg and αOri both have spiked line profiles, somewhat similar to those of VYCMa. In the case of NML Cyg, the lines could be contaminated with interstellar CO detection."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| NMLCyg         | 10.0"
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 3 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| Alpha Ori (!)       | 2.1×10 -7    | 0.69"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5.7",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Table 8",
+       "quote": "| α Ori          | 6.5                               | -                                 | -                                 | -                                 |                                    5.7 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "NMLCyg and αOri both have spiked line profiles, somewhat similar to those of VYCMa."
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| α Ori          | 6.5"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3",
+     "J=6-5",
+     "J=7-6"
+    ],
+    "region": "circumstellar envelope; optically thin (wing peaks) and optically thick (central peak) components",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.8e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 6 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| VY CMa (!)          | 2.8×10 -4    | 0.26"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "14.8",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Sect. 5.2",
+       "quote": "We find similar ratios with a first order estimate for VYCMa of 14.8, and values of 8.7 and 8.1 for NMLCyg and IRC+10420, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "6.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 3 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| VX Sgr              | 6.1×10 -5    | 0.19"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "19.2",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Table 8",
+       "quote": "| VX Sgr         | -                                 | 22.0                              | -                                 | -                                 |                                   19.2 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 7",
+     "quote": "| VX Sgr              | 6.1×10 -5    | 0.19"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     4,
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| VX Sgr         | -                                 | 22.0"
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "circumstellar envelope; blue-wing feature superimposed on parabolic profile",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.0e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 2 lines",
+      "evidence": {
+       "page": 19,
+       "location": "Table 7",
+       "quote": "| Mu Cep (!)   | 2.0×10 -6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "The line profiles of IRC+10420 and µ Cep exhibit asymmetries, with a blue-wing feature superimposed on a more or less parabolic profile."
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3",
+     "J=6-5"
+    ],
+    "region": "circumstellar envelope; blue-wing feature superimposed on parabolic profile",
+    "facility": "JCMT (plus IRAM, CSO literature data)",
+    "observations": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "3.6e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 10 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| IRC +10420 (!)      | 3.6×10 -3    | 0.20"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "8.1",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Sect. 5.2",
+       "quote": "We find similar ratios with a first order estimate for VYCMa of 14.8, and values of 8.7 and 8.1 for NMLCyg and IRC+10420, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "The line profiles of IRC+10420 and µ Cep exhibit asymmetries, with a blue-wing feature superimposed on a more or less parabolic profile."
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| IRC+10420      | 9.0"
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "APEX APEX-2A",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.4e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, single line",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| AFGL 2343           | 1.4×10 -3"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3.3",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Table 8",
+       "quote": "| AFGL 2343      | -                                 | 3.8                               | -                                 | -                                 |                                    3.3 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 5.1.1",
+     "quote": "For AFGL2343, the second hypergiant in our sample, we only used the J = 3 - 2 line of 12 CO to estimate the mass-loss rate"
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "APEX APEX-2A",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| AFGL 2343      | -                                 | 3.8"
+    }
+   },
+   {
+    "target": "Alpha Sco",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "",
+    "facility": "APEX",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.3",
+     "quote": "Some of the observed lines towards AGB or RSG stars in the sample were not detected, e.g. 12 CO (3 - 2) for αSco (=IRAS16262-2619)"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1220",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.22,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "3834",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3834,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from (V-K)0"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "272035",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.43,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "1183",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1183,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "8.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8.7e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO estimator"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "33.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 33,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "2.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR"
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "spectral_type",
+    "value": "M2Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": ""
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "distance",
+    "value": "131",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.131,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "teff",
+    "value": "3546",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3546,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "luminosity",
+    "value": "508887",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.71,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "radius",
+    "value": "1891",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1891,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "mass_loss_rate",
+    "value": "2.1e-7",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.1e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "expansion_velocity",
+    "value": "14.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 14,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "systemic_velocity",
+    "value": "3.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M2/4II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3605",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3605,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "428303",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.63,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1679",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1679,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.8e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00028,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "46.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 46.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "21.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 21,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4eIa",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1570",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "3535",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3535,
+    "origin": "adopted",
+    "cited": "Levesque et al. (2007)",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "102294",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.01,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "853",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 853,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6.1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "24.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "6.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 6.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR"
+   },
+   {
+    "target": "Mu Cep",
+    "param": "spectral_type",
+    "value": "M2Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": ""
+   },
+   {
+    "target": "Mu Cep",
+    "param": "distance",
+    "value": "390",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.39,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Mu Cep",
+    "param": "teff",
+    "value": "3660",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3660,
+    "origin": "adopted",
+    "cited": "Levesque et al. (2005)",
+    "note": ""
+   },
+   {
+    "target": "Mu Cep",
+    "param": "luminosity",
+    "value": "111215",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Mu Cep",
+    "param": "radius",
+    "value": "830",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 830,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Mu Cep",
+    "param": "mass_loss_rate",
+    "value": "2.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "A5Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "5000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "teff",
+    "value": "4442",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 4442,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "di Benedetto calibration; uncertain"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "luminosity",
+    "value": "5.80",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.8,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": "630957 L_sun in Table 6"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "radius",
+    "value": "1342",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1342,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "3.6e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0036,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "expansion_velocity",
+    "value": "42.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 42.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "systemic_velocity",
+    "value": "75.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 75.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR"
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "spectral_type",
+    "value": "G5Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "distance",
+    "value": "4080",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 4.08,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "teff",
+    "value": "5418",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 5418,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "luminosity",
+    "value": "5.30",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": "199526 L_sun in Table 6"
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "radius",
+    "value": "507",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 507,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "mass_loss_rate",
+    "value": "1.4e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0014,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "expansion_velocity",
+    "value": "40.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "listed as V1427 Aql"
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "systemic_velocity",
+    "value": "99.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 99,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR, listed as V1427 Aql"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2010A&A...523A..18D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own APEX and JCMT 12CO and 13CO rotational-line observations of the circumstellar envelopes of several red supergiants and yellow hypergiants, and derives mass-loss rates and 12C/13C ratios from them.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3.2\",\"quote\":\"The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)\"}},\"targets\":[\"NML Cyg\",\"Alpha Ori\",\"VY CMa\",\"VX Sgr\",\"Mu Cep\",\"IRC +10420\",\"AFGL 2343\",\"Alpha Sco\"],\"paper_notes\":\"This is a single-dish CO survey (12CO J=1-0 to 7-6, 13CO J=2-1 to 6-5) of 69 stars, mostly AGB stars, with APEX and JCMT plus some literature data, used to derive mass-loss rate formulae. Records were extracted only for the red supergiants and yellow hypergiants. Alpha Sco was not detected in 12CO(3-2). The quantities are the CO-based mass-loss rates (Table 7) and the first-order 12C/13C line-ratio estimates (Table 8).\",\"observations\":[{\"targets\":[\"AFGL 2343\",\"Alpha Sco\"],\"facility\":\"APEX APEX-2A\",\"spectral_coverage\":\"279 - 381 GHz\",\"sensitivity\":\"\",\"beam\":\"17.3 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| APEX-2A      | 279 - 381         |          17.3 |  0.73 | 12 CO, 13 CO (3 - 2)  |\"}},{\"targets\":[\"Alpha Sco\"],\"facility\":\"APEX FLASH-I\",\"spectral_coverage\":\"430 - 492 GHz\",\"sensitivity\":\"\",\"beam\":\"13.3 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| FLASH-I      | 430 - 492         |          13.3 |  0.60 | 12 CO, 13 CO (4 - 3)  |\"}},{\"targets\":[\"Alpha Sco\"],\"facility\":\"APEX FLASH-II\",\"spectral_coverage\":\"780 - 887 GHz\",\"sensitivity\":\"\",\"beam\":\"7.7 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| FLASH-II     | 780 - 887         |           7.7 |  0.43 | 12 CO (7 - 6)         |\"}},{\"targets\":[\"NML Cyg\",\"Alpha Ori\",\"VY CMa\",\"VX Sgr\",\"Mu Cep\",\"IRC +10420\"],\"facility\":\"JCMT receiver A\",\"spectral_coverage\":\"211 - 279 GHz\",\"sensitivity\":\"\",\"beam\":\"20 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| A            | 211 - 279         |            20 |  0.69 | 12 CO, 13 CO (2 - 1)  |\"}},{\"targets\":[\"NML Cyg\",\"Alpha Ori\",\"VY CMa\",\"VX Sgr\",\"Mu Cep\",\"IRC +10420\"],\"facility\":\"JCMT receiver B\",\"spectral_coverage\":\"315 - 375 GHz\",\"sensitivity\":\"\",\"beam\":\"14 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| B            | 315 - 375         |            14 |  0.63 | 12 CO, 13 CO (3 - 2)  |\"}},{\"targets\":[\"NML Cyg\",\"Alpha Ori\",\"VY CMa\",\"VX Sgr\",\"Mu Cep\",\"IRC +10420\"],\"facility\":\"JCMT HARP\",\"spectral_coverage\":\"325 - 375 GHz\",\"sensitivity\":\"\",\"beam\":\"14 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| HARP         | 325 - 375         |            14 |  0.63 | 12 CO, 13 CO (3 - 2)  |\"}},{\"targets\":[\"NML Cyg\",\"Alpha Ori\",\"VY CMa\",\"VX Sgr\",\"Mu Cep\",\"IRC +10420\"],\"facility\":\"JCMT RxW(C)\",\"spectral_coverage\":\"430 - 510 GHz\",\"sensitivity\":\"\",\"beam\":\"11 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| RxW(C)       | 430 - 510         |            11 |  0.52 | 12 CO, 13 CO (4 - 3)  |\"}},{\"targets\":[\"NML Cyg\",\"VY CMa\",\"IRC +10420\"],\"facility\":\"JCMT RxW(D)\",\"spectral_coverage\":\"626 - 710 GHz\",\"sensitivity\":\"\",\"beam\":\"8 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| RxW(D)       | 626 - 710         |             8 |  0.30 | 12 CO, 13 CO (6 - 5)  |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"JCMT receiver E\",\"spectral_coverage\":\"790 - 840 GHz\",\"sensitivity\":\"\",\"beam\":\"7 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| E            | 790 - 840         |             7 |  0.25 | 12 CO (7 - 6)         |\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\",\"J=6-5\"],\"region\":\"circumstellar envelope (spiked profiles, possible interstellar contamination)\",\"facility\":\"JCMT\",\"observations\":[3,4,5,6,7],\"quantities\":[{\"kind\":\"other\",\"value\":\"8.7e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate)\",\"method\":\"Eq. 9 estimator from GASTRoNOoM grid, mean over 4 lines\",\"evidence\":{\"page\":18,\"location\":\"Table 7\",\"quote\":\"| NML Cyg (!)         | 8.7×10 -5    | 0.28\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"8.7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)\",\"evidence\":{\"page\":25,\"location\":\"Sect. 5.2\",\"quote\":\"We find similar ratios with a first order estimate for VYCMa of 14.8, and values of 8.7 and 8.1 for NMLCyg and IRC+10420, respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3.2\",\"quote\":\"NMLCyg and αOri both have spiked line profiles, somewhat similar to those of VYCMa. In the case of NML Cyg, the lines could be contaminated with interstellar CO detection.\"}},{\"target\":\"NML Cyg\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"circumstellar envelope\",\"facility\":\"JCMT\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Table 8\",\"quote\":\"| NMLCyg         | 10.0\"}},{\"target\":\"Alpha Ori\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"circumstellar envelope\",\"facility\":\"JCMT\",\"observations\":[3,4,5,6],\"quantities\":[{\"kind\":\"other\",\"value\":\"2.1e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate)\",\"method\":\"Eq. 9 estimator, mean over 3 lines\",\"evidence\":{\"page\":18,\"location\":\"Table 7\",\"quote\":\"| Alpha Ori (!)       | 2.1×10 -7    | 0.69\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"5.7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)\",\"evidence\":{\"page\":25,\"location\":\"Table 8\",\"quote\":\"| α Ori          | 6.5                               | -                                 | -                                 | -                                 |                                    5.7 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3.2\",\"quote\":\"NMLCyg and αOri both have spiked line profiles, somewhat similar to those of VYCMa.\"}},{\"target\":\"Alpha Ori\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"circumstellar envelope\",\"facility\":\"JCMT\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Table 8\",\"quote\":\"| α Ori          | 6.5\"}},{\"target\":\"VY CMa\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\",\"J=3-2\",\"J=4-3\",\"J=6-5\",\"J=7-6\"],\"region\":\"circumstellar envelope; optically thin (wing peaks) and optically thick (central peak) components\",\"facility\":\"JCMT\",\"observations\":[3,4,5,6,7,8],\"quantities\":[{\"kind\":\"other\",\"value\":\"2.8e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate)\",\"method\":\"Eq. 9 estimator, mean over 6 lines\",\"evidence\":{\"page\":18,\"location\":\"Table 7\",\"quote\":\"| VY CMa (!)          | 2.8×10 -4    | 0.26\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"14.8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)\",\"evidence\":{\"page\":25,\"location\":\"Sect. 5.2\",\"quote\":\"We find similar ratios with a first order estimate for VYCMa of 14.8, and values of 8.7 and 8.1 for NMLCyg and IRC+10420, respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3.2\",\"quote\":\"The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\"],\"region\":\"circumstellar envelope\",\"facility\":\"JCMT\",\"observations\":[3,4,5],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3.2\",\"quote\":\"The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)\"}},{\"target\":\"VX Sgr\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"circumstellar envelope\",\"facility\":\"JCMT\",\"observations\":[3,4,5,6],\"quantities\":[{\"kind\":\"other\",\"value\":\"6.1e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate)\",\"method\":\"Eq. 9 estimator, mean over 3 lines\",\"evidence\":{\"page\":18,\"location\":\"Table 7\",\"quote\":\"| VX Sgr              | 6.1×10 -5    | 0.19\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"19.2\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)\",\"evidence\":{\"page\":25,\"location\":\"Table 8\",\"quote\":\"| VX Sgr         | -                                 | 22.0                              | -                                 | -                                 |                                   19.2 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":18,\"location\":\"Table 7\",\"quote\":\"| VX Sgr              | 6.1×10 -5    | 0.19\"}},{\"target\":\"VX Sgr\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"circumstellar envelope\",\"facility\":\"JCMT\",\"observations\":[4,5],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Table 8\",\"quote\":\"| VX Sgr         | -                                 | 22.0\"}},{\"target\":\"Mu Cep\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"circumstellar envelope; blue-wing feature superimposed on parabolic profile\",\"facility\":\"JCMT\",\"observations\":[3,4,5,6],\"quantities\":[{\"kind\":\"other\",\"value\":\"2.0e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate)\",\"method\":\"Eq. 9 estimator, mean over 2 lines\",\"evidence\":{\"page\":19,\"location\":\"Table 7\",\"quote\":\"| Mu Cep (!)   | 2.0×10 -6\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3.2\",\"quote\":\"The line profiles of IRC+10420 and µ Cep exhibit asymmetries, with a blue-wing feature superimposed on a more or less parabolic profile.\"}},{\"target\":\"IRC +10420\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\",\"J=3-2\",\"J=4-3\",\"J=6-5\"],\"region\":\"circumstellar envelope; blue-wing feature superimposed on parabolic profile\",\"facility\":\"JCMT (plus IRAM, CSO literature data)\",\"observations\":[3,4,5,6,7],\"quantities\":[{\"kind\":\"other\",\"value\":\"3.6e-3\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate)\",\"method\":\"Eq. 9 estimator, mean over 10 lines\",\"evidence\":{\"page\":18,\"location\":\"Table 7\",\"quote\":\"| IRC +10420 (!)      | 3.6×10 -3    | 0.20\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"8.1\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)\",\"evidence\":{\"page\":25,\"location\":\"Sect. 5.2\",\"quote\":\"We find similar ratios with a first order estimate for VYCMa of 14.8, and values of 8.7 and 8.1 for NMLCyg and IRC+10420, respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2.3.2\",\"quote\":\"The line profiles of IRC+10420 and µ Cep exhibit asymmetries, with a blue-wing feature superimposed on a more or less parabolic profile.\"}},{\"target\":\"IRC +10420\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\"],\"region\":\"circumstellar envelope\",\"facility\":\"JCMT\",\"observations\":[3,4,5],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Table 8\",\"quote\":\"| IRC+10420      | 9.0\"}},{\"target\":\"AFGL 2343\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"circumstellar envelope\",\"facility\":\"APEX APEX-2A\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"1.4e-3\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate)\",\"method\":\"Eq. 9 estimator, single line\",\"evidence\":{\"page\":18,\"location\":\"Table 7\",\"quote\":\"| AFGL 2343           | 1.4×10 -3\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"3.3\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)\",\"evidence\":{\"page\":25,\"location\":\"Table 8\",\"quote\":\"| AFGL 2343      | -                                 | 3.8                               | -                                 | -                                 |                                    3.3 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":24,\"location\":\"Sect. 5.1.1\",\"quote\":\"For AFGL2343, the second hypergiant in our sample, we only used the J = 3 - 2 line of 12 CO to estimate the mass-loss rate\"}},{\"target\":\"AFGL 2343\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"circumstellar envelope\",\"facility\":\"APEX APEX-2A\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":25,\"location\":\"Table 8\",\"quote\":\"| AFGL 2343      | -                                 | 3.8\"}},{\"target\":\"Alpha Sco\",\"species\":\"12CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"\",\"facility\":\"APEX\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"Some of the observed lines towards AGB or RSG stars in the sample were not detected, e.g. 12 CO (3 - 2) for αSco (=IRAS16262-2619)\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"M6I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"SIMBAD\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1220\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.22,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"teff\",\"value\":\"3834\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3834,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from (V-K)0\"},{\"target\":\"NML Cyg\",\"param\":\"luminosity\",\"value\":\"272035\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.43,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"radius\",\"value\":\"1183\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1183,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"8.7e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000087,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO estimator\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"33.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":33,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"2.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR\"},{\"target\":\"Alpha Ori\",\"param\":\"spectral_type\",\"value\":\"M2Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"SIMBAD\",\"note\":\"\"},{\"target\":\"Alpha Ori\",\"param\":\"distance\",\"value\":\"131\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.131,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Alpha Ori\",\"param\":\"teff\",\"value\":\"3546\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3546,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Alpha Ori\",\"param\":\"luminosity\",\"value\":\"508887\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.71,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Alpha Ori\",\"param\":\"radius\",\"value\":\"1891\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1891,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Alpha Ori\",\"param\":\"mass_loss_rate\",\"value\":\"2.1e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":2.1e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Alpha Ori\",\"param\":\"expansion_velocity\",\"value\":\"14.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":14,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Alpha Ori\",\"param\":\"systemic_velocity\",\"value\":\"3.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M2/4II\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"SIMBAD\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3605\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3605,\"origin\":\"adopted\",\"cited\":\"Massey et al. (2006)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"428303\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.63,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1679\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1679,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2.8e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00028,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"46.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":46.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"21.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":21,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR\"},{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4eIa\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"SIMBAD\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1570\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.57,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"3535\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3535,\"origin\":\"adopted\",\"cited\":\"Levesque et al. (2007)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"luminosity\",\"value\":\"102294\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.01,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"853\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":853,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"6.1e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000061,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"24.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":24.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"6.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":6.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR\"},{\"target\":\"Mu Cep\",\"param\":\"spectral_type\",\"value\":\"M2Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"SIMBAD\",\"note\":\"\"},{\"target\":\"Mu Cep\",\"param\":\"distance\",\"value\":\"390\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.39,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Mu Cep\",\"param\":\"teff\",\"value\":\"3660\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3660,\"origin\":\"adopted\",\"cited\":\"Levesque et al. (2005)\",\"note\":\"\"},{\"target\":\"Mu Cep\",\"param\":\"luminosity\",\"value\":\"111215\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.05,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Mu Cep\",\"param\":\"radius\",\"value\":\"830\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":830,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Mu Cep\",\"param\":\"mass_loss_rate\",\"value\":\"2.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000002,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"spectral_type\",\"value\":\"A5Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"distance\",\"value\":\"5000\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"teff\",\"value\":\"4442\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":4442,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"di Benedetto calibration; uncertain\"},{\"target\":\"IRC +10420\",\"param\":\"luminosity\",\"value\":\"5.80\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.8,\"origin\":\"adopted\",\"cited\":\"de Jager (1998)\",\"note\":\"630957 L_sun in Table 6\"},{\"target\":\"IRC +10420\",\"param\":\"radius\",\"value\":\"1342\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1342,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"mass_loss_rate\",\"value\":\"3.6e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0036,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"expansion_velocity\",\"value\":\"42.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":42.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"systemic_velocity\",\"value\":\"75.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":75.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR\"},{\"target\":\"AFGL 2343\",\"param\":\"spectral_type\",\"value\":\"G5Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL 2343\",\"param\":\"distance\",\"value\":\"4080\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":4.08,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL 2343\",\"param\":\"teff\",\"value\":\"5418\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":5418,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL 2343\",\"param\":\"luminosity\",\"value\":\"5.30\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"de Jager (1998)\",\"note\":\"199526 L_sun in Table 6\"},{\"target\":\"AFGL 2343\",\"param\":\"radius\",\"value\":\"507\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":507,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL 2343\",\"param\":\"mass_loss_rate\",\"value\":\"1.4e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0014,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AFGL 2343\",\"param\":\"expansion_velocity\",\"value\":\"40.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":40,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"listed as V1427 Aql\"},{\"target\":\"AFGL 2343\",\"param\":\"systemic_velocity\",\"value\":\"99.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":99,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR, listed as V1427 Aql\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2010A&A...523A..18D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own APEX and JCMT 12CO and 13CO rotational-line observations of the circumstellar envelopes of several red supergiants and yellow hypergiants, and derives mass-loss rates and 12C/13C ratios from them.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 2.3.2",
+    "quote": "The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [
+   "NML Cyg",
+   "Alpha Ori",
+   "VY CMa",
+   "VX Sgr",
+   "Mu Cep",
+   "IRC +10420",
+   "AFGL 2343",
+   "Alpha Sco"
+  ],
+  "paper_notes": "This is a single-dish CO survey (12CO J=1-0 to 7-6, 13CO J=2-1 to 6-5) of 69 stars, mostly AGB stars, with APEX and JCMT plus some literature data, used to derive mass-loss rate formulae. Records were extracted only for the red supergiants and yellow hypergiants. Alpha Sco was not detected in 12CO(3-2). The quantities are the CO-based mass-loss rates (Table 7) and the first-order 12C/13C line-ratio estimates (Table 8).",
+  "observations": [
+   {
+    "targets": [
+     "AFGL 2343",
+     "Alpha Sco"
+    ],
+    "facility": "APEX APEX-2A",
+    "spectral_coverage": "279 - 381 GHz",
+    "sensitivity": "",
+    "beam": "17.3 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| APEX-2A      | 279 - 381         |          17.3 |  0.73 | 12 CO, 13 CO (3 - 2)  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "Alpha Sco"
+    ],
+    "facility": "APEX FLASH-I",
+    "spectral_coverage": "430 - 492 GHz",
+    "sensitivity": "",
+    "beam": "13.3 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| FLASH-I      | 430 - 492         |          13.3 |  0.60 | 12 CO, 13 CO (4 - 3)  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "Alpha Sco"
+    ],
+    "facility": "APEX FLASH-II",
+    "spectral_coverage": "780 - 887 GHz",
+    "sensitivity": "",
+    "beam": "7.7 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| FLASH-II     | 780 - 887         |           7.7 |  0.43 | 12 CO (7 - 6)         |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Alpha Ori",
+     "VY CMa",
+     "VX Sgr",
+     "Mu Cep",
+     "IRC +10420"
+    ],
+    "facility": "JCMT receiver A",
+    "spectral_coverage": "211 - 279 GHz",
+    "sensitivity": "",
+    "beam": "20 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| A            | 211 - 279         |            20 |  0.69 | 12 CO, 13 CO (2 - 1)  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Alpha Ori",
+     "VY CMa",
+     "VX Sgr",
+     "Mu Cep",
+     "IRC +10420"
+    ],
+    "facility": "JCMT receiver B",
+    "spectral_coverage": "315 - 375 GHz",
+    "sensitivity": "",
+    "beam": "14 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| B            | 315 - 375         |            14 |  0.63 | 12 CO, 13 CO (3 - 2)  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Alpha Ori",
+     "VY CMa",
+     "VX Sgr",
+     "Mu Cep",
+     "IRC +10420"
+    ],
+    "facility": "JCMT HARP",
+    "spectral_coverage": "325 - 375 GHz",
+    "sensitivity": "",
+    "beam": "14 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| HARP         | 325 - 375         |            14 |  0.63 | 12 CO, 13 CO (3 - 2)  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "Alpha Ori",
+     "VY CMa",
+     "VX Sgr",
+     "Mu Cep",
+     "IRC +10420"
+    ],
+    "facility": "JCMT RxW(C)",
+    "spectral_coverage": "430 - 510 GHz",
+    "sensitivity": "",
+    "beam": "11 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| RxW(C)       | 430 - 510         |            11 |  0.52 | 12 CO, 13 CO (4 - 3)  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "VY CMa",
+     "IRC +10420"
+    ],
+    "facility": "JCMT RxW(D)",
+    "spectral_coverage": "626 - 710 GHz",
+    "sensitivity": "",
+    "beam": "8 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| RxW(D)       | 626 - 710         |             8 |  0.30 | 12 CO, 13 CO (6 - 5)  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "JCMT receiver E",
+    "spectral_coverage": "790 - 840 GHz",
+    "sensitivity": "",
+    "beam": "7 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| E            | 790 - 840         |             7 |  0.25 | 12 CO (7 - 6)         |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=4-3",
+     "J=6-5"
+    ],
+    "region": "circumstellar envelope (spiked profiles, possible interstellar contamination)",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "8.7e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator from GASTRoNOoM grid, mean over 4 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| NML Cyg (!)         | 8.7×10 -5    | 0.28"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "8.7",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Sect. 5.2",
+       "quote": "We find similar ratios with a first order estimate for VYCMa of 14.8, and values of 8.7 and 8.1 for NMLCyg and IRC+10420, respectively."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/H",
+      "method": "adopted fH,CO for O-rich stars in GASTRoNOoM grid / Eq. 9 estimator",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.3",
+       "quote": "The values for the fH,CO were chosen to be 1 × 10 -4 for O-rich stars (Kahane & Jura, 1994)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "NMLCyg and αOri both have spiked line profiles, somewhat similar to those of VYCMa. In the case of NML Cyg, the lines could be contaminated with interstellar CO detection."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "8.7e-5",
+       "tokens": [
+        "8.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.7",
+       "tokens": [
+        "8.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| NMLCyg         | 10.0"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 3 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| Alpha Ori (!)       | 2.1×10 -7    | 0.69"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5.7",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Table 8",
+       "quote": "| α Ori          | 6.5                               | -                                 | -                                 | -                                 |                                    5.7 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/H",
+      "method": "adopted fH,CO for O-rich stars in GASTRoNOoM grid / Eq. 9 estimator",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.3",
+       "quote": "The values for the fH,CO were chosen to be 1 × 10 -4 for O-rich stars (Kahane & Jura, 1994)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "NMLCyg and αOri both have spiked line profiles, somewhat similar to those of VYCMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "2.1e-7",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.7",
+       "tokens": [
+        "5.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| α Ori          | 6.5"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3",
+     "J=6-5",
+     "J=7-6"
+    ],
+    "region": "circumstellar envelope; optically thin (wing peaks) and optically thick (central peak) components",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.8e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 6 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| VY CMa (!)          | 2.8×10 -4    | 0.26"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "14.8",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Sect. 5.2",
+       "quote": "We find similar ratios with a first order estimate for VYCMa of 14.8, and values of 8.7 and 8.1 for NMLCyg and IRC+10420, respectively."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/H",
+      "method": "adopted fH,CO for O-rich stars in GASTRoNOoM grid / Eq. 9 estimator",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.3",
+       "quote": "The values for the fH,CO were chosen to be 1 × 10 -4 for O-rich stars (Kahane & Jura, 1994)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "2.8e-4",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14.8",
+       "tokens": [
+        "14.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "6.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 3 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| VX Sgr              | 6.1×10 -5    | 0.19"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "19.2",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Table 8",
+       "quote": "| VX Sgr         | -                                 | 22.0                              | -                                 | -                                 |                                   19.2 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/H",
+      "method": "adopted fH,CO for O-rich stars in GASTRoNOoM grid / Eq. 9 estimator",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.3",
+       "quote": "The values for the fH,CO were chosen to be 1 × 10 -4 for O-rich stars (Kahane & Jura, 1994)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 18,
+     "location": "Table 7",
+     "quote": "| VX Sgr              | 6.1×10 -5    | 0.19"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 18
+     },
+     "values": [
+      {
+       "value": "6.1e-5",
+       "tokens": [
+        "6.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "19.2",
+       "tokens": [
+        "19.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     4,
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| VX Sgr         | -                                 | 22.0"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2",
+     "J=4-3"
+    ],
+    "region": "circumstellar envelope; blue-wing feature superimposed on parabolic profile",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.0e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 2 lines",
+      "evidence": {
+       "page": 19,
+       "location": "Table 7",
+       "quote": "| Mu Cep (!)   | 2.0×10 -6"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/H",
+      "method": "adopted fH,CO for O-rich stars in GASTRoNOoM grid / Eq. 9 estimator",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.3",
+       "quote": "The values for the fH,CO were chosen to be 1 × 10 -4 for O-rich stars (Kahane & Jura, 1994)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "The line profiles of IRC+10420 and µ Cep exhibit asymmetries, with a blue-wing feature superimposed on a more or less parabolic profile."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "2.0e-6",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1",
+     "J=3-2",
+     "J=4-3",
+     "J=6-5"
+    ],
+    "region": "circumstellar envelope; blue-wing feature superimposed on parabolic profile",
+    "facility": "JCMT (plus IRAM, CSO literature data)",
+    "observations": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "3.6e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, mean over 10 lines",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| IRC +10420 (!)      | 3.6×10 -3    | 0.20"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "8.1",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Sect. 5.2",
+       "quote": "We find similar ratios with a first order estimate for VYCMa of 14.8, and values of 8.7 and 8.1 for NMLCyg and IRC+10420, respectively."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/H",
+      "method": "adopted fH,CO for O-rich stars in GASTRoNOoM grid / Eq. 9 estimator",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.3",
+       "quote": "The values for the fH,CO were chosen to be 1 × 10 -4 for O-rich stars (Kahane & Jura, 1994)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2.3.2",
+     "quote": "The line profiles of IRC+10420 and µ Cep exhibit asymmetries, with a blue-wing feature superimposed on a more or less parabolic profile."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "3.6e-3",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.1",
+       "tokens": [
+        "8.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT",
+    "observations": [
+     3,
+     4,
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| IRC+10420      | 9.0"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "APEX APEX-2A",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.4e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Eq. 9 estimator, single line",
+      "evidence": {
+       "page": 18,
+       "location": "Table 7",
+       "quote": "| AFGL 2343           | 1.4×10 -3"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3.3",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "12CO/13CO line intensity ratio corrected by 0.87 (first-order estimate)",
+      "evidence": {
+       "page": 25,
+       "location": "Table 8",
+       "quote": "| AFGL 2343      | -                                 | 3.8                               | -                                 | -                                 |                                    3.3 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/H",
+      "method": "adopted fH,CO for O-rich stars in GASTRoNOoM grid / Eq. 9 estimator",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.3",
+       "quote": "The values for the fH,CO were chosen to be 1 × 10 -4 for O-rich stars (Kahane & Jura, 1994)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 24,
+     "location": "Sect. 5.1.1",
+     "quote": "For AFGL2343, the second hypergiant in our sample, we only used the J = 3 - 2 line of 12 CO to estimate the mass-loss rate"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 24
+     },
+     "values": [
+      {
+       "value": "1.4e-3",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.3",
+       "tokens": [
+        "3.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 25
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "APEX APEX-2A",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 25,
+     "location": "Table 8",
+     "quote": "| AFGL 2343      | -                                 | 3.8"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 25
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Alpha Sco",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2",
+     "J=4-3",
+     "J=7-6"
+    ],
+    "region": "",
+    "facility": "APEX",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.3",
+     "quote": "Some of the observed lines towards AGB or RSG stars in the sample were not detected, e.g. 12 CO (3 - 2) for αSco (=IRAS16262-2619)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1220",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.22,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1220"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "3834",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3834,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from (V-K)0",
+    "audit": {
+     "tokens": [
+      "3834"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "272035",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.43,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "272035"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "1183",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1183,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1183"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "8.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8.7e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO estimator",
+    "audit": {
+     "tokens": [
+      "8.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "33.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 33,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "33.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "2.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "spectral_type",
+    "value": "M2Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "distance",
+    "value": "131",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.131,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "131"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "teff",
+    "value": "3546",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3546,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3546"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "luminosity",
+    "value": "508887",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.71,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "508887"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "radius",
+    "value": "1891",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1891,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1891"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "mass_loss_rate",
+    "value": "2.1e-7",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.1e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "expansion_velocity",
+    "value": "14.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 14,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "14.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "systemic_velocity",
+    "value": "3.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M2/4II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3605",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3605,
+    "origin": "adopted",
+    "cited": "Massey et al. (2006)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3605"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "428303",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.63,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "428303"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1679",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1679,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1679"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.8e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00028,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "46.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 46.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "46.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "21.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 21,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "21.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4eIa",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1570",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1570"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "3535",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3535,
+    "origin": "adopted",
+    "cited": "Levesque et al. (2007)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3535"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "102294",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.01,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "102294"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "853",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 853,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "853"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6.1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "24.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "24.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "6.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 6.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "6.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "param": "spectral_type",
+    "value": "M2Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "SIMBAD",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "param": "distance",
+    "value": "390",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.39,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "390"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "param": "teff",
+    "value": "3660",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3660,
+    "origin": "adopted",
+    "cited": "Levesque et al. (2005)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3660"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "param": "luminosity",
+    "value": "111215",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "111215"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "param": "radius",
+    "value": "830",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 830,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "830"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "param": "mass_loss_rate",
+    "value": "2.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "A5Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "5000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "teff",
+    "value": "4442",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 4442,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "di Benedetto calibration; uncertain",
+    "audit": {
+     "tokens": [
+      "4442"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "luminosity",
+    "value": "5.80",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.8,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": "630957 L_sun in Table 6",
+    "audit": {
+     "tokens": [
+      "5.80"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "radius",
+    "value": "1342",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1342,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1342"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "3.6e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0036,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "expansion_velocity",
+    "value": "42.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 42.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "42.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "systemic_velocity",
+    "value": "75.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 75.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR",
+    "audit": {
+     "tokens": [
+      "75.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "spectral_type",
+    "value": "G5Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "distance",
+    "value": "4080",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 4.08,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4080"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "teff",
+    "value": "5418",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 5418,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5418"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "luminosity",
+    "value": "5.30",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "de Jager (1998)",
+    "note": "199526 L_sun in Table 6",
+    "audit": {
+     "tokens": [
+      "5.30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "radius",
+    "value": "507",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 507,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "507"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "mass_loss_rate",
+    "value": "1.4e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0014,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "expansion_velocity",
+    "value": "40.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "listed as V1427 Aql",
+    "audit": {
+     "tokens": [
+      "40.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "systemic_velocity",
+    "value": "99.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 99,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR, listed as V1427 Aql",
+    "audit": {
+     "tokens": [
+      "99.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "21.8",
+    "unit": "10^16 cm",
+    "limit": "none",
+    "numeric": 21.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Router, Table 7",
+    "audit": {
+     "tokens": [
+      "21.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Ori",
+    "param": "shell_size",
+    "value": "1.4",
+    "unit": "10^16 cm",
+    "limit": "none",
+    "numeric": 1.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Router, Table 7",
+    "audit": {
+     "tokens": [
+      "1.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "38.6",
+    "unit": "10^16 cm",
+    "limit": "none",
+    "numeric": 38.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Router, Table 7",
+    "audit": {
+     "tokens": [
+      "38.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "20.2",
+    "unit": "10^16 cm",
+    "limit": "none",
+    "numeric": 20.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Router, Table 7",
+    "audit": {
+     "tokens": [
+      "20.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "param": "shell_size",
+    "value": "3.5",
+    "unit": "10^16 cm",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Router, Table 7",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "shell_size",
+    "value": "205.7",
+    "unit": "10^16 cm",
+    "limit": "none",
+    "numeric": 205.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Router, Table 7",
+    "audit": {
+     "tokens": [
+      "205.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AFGL 2343",
+    "param": "shell_size",
+    "value": "115.3",
+    "unit": "10^16 cm",
+    "limit": "none",
+    "numeric": 115.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Router, Table 7",
+    "audit": {
+     "tokens": [
+      "115.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "param": "expansion_velocity",
+    "value": "35.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v∞ from Table A.1 (row layout garbled)",
+    "audit": {
+     "tokens": [
+      "35.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Mu Cep",
+    "param": "systemic_velocity",
+    "value": "23.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 23,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR from Table A.1 (row layout garbled)",
+    "audit": {
+     "tokens": [
+      "23.0"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2010,
+ "audit_summary": {
+  "exact": 14
+ }
+}

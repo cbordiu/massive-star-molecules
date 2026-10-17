@@ -1,0 +1,1388 @@
+{
+ "bibcode": "2010ApJ...712L..93T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "71526bae1f190343c6c66219e8a334f168e347c680fe1400233534fcf1051e05",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 30036,
+    "sha256": "cdcaaef10adf504c1223774a8531b675293f4cac47b74ee050b4114caf2b84fa"
+   }
+  },
+  "source_sha256": "cdcaaef10adf504c1223774a8531b675293f4cac47b74ee050b4114caf2b84fa",
+  "started": "2026-10-13T17:57:38+00:00",
+  "finished": "2026-10-13T17:59:13+00:00",
+  "conversation_id": "da51d862-b8a0-48f9-af35-7514c56788d0",
+  "usage": {
+   "input_tokens": 50750,
+   "output_tokens": 10068,
+   "thinking_tokens": 854,
+   "cache_read_tokens": 27267,
+   "cache_write_tokens": 23479,
+   "total_tokens": 60818,
+   "cost_usd": 0.3946614
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T17:58:50+00:00",
+    "seconds": 71.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "da51d862-b8a0-48f9-af35-7514c56788d0",
+    "usage": {
+     "input_tokens": 50750,
+     "output_tokens": 10068,
+     "thinking_tokens": 854,
+     "cache_read_tokens": 27267,
+     "cache_write_tokens": 23479,
+     "total_tokens": 60818,
+     "cost_usd": 0.3946614
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "9e7c8c164018b57a0c4e59eea5268419ed62db8c35534ba21d4ab48e7b9f2938",
+   "notes": "I added the LTE-predicted abundances from Table 2 for all seven species, plus the gas kinetic temperature (~600 K at about 11 R*) and the 10–15 km/s expansion velocity for AlOH; I found no stellar parameters missing.",
+   "added": [
+    "quantity VY CMa AlOH abundance=2e-6",
+    "quantity VY CMa AlOH kinetic_temperature=600",
+    "quantity VY CMa AlOH other=10 - 15",
+    "quantity VY CMa NaOH abundance=1e-7",
+    "quantity VY CMa KOH abundance=8e-9",
+    "quantity VY CMa AlCl abundance=4e-8",
+    "quantity VY CMa NaCl abundance=1e-7",
+    "quantity VY CMa KCl abundance=6e-8",
+    "quantity VY CMa AlO abundance=3e-10"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T17:59:13+00:00",
+     "seconds": 23.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "191055a4-f84a-4622-9234-5b6777471e4b",
+     "usage": {
+      "input_tokens": 40110,
+      "output_tokens": 2863,
+      "thinking_tokens": 636,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 36801,
+      "total_tokens": 42973,
+      "cost_usd": 0.3523374
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2010ApJ...712L..93T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ARO observations of AlOH and searches for other metal-bearing molecules in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "A new interstellar molecule, AlOH, has been detected toward the envelope of VY Canis Majoris (VY CMa), an oxygen-rich red supergiant."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper uses the ARO SMT (1 mm) and the ARO 12 m (2 mm) to detect AlOH in VY CMa and derives its abundance with a non-LTE model. It reports upper limits for NaOH, KOH, AlCl and KCl, model abundances for NaCl and AlO, and lines of 13CO, SO and SO2 that fall near the AlOH lines in the spectra.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 10 m, 1 mm (ALMA Band 6 receiver)",
+    "spectral_coverage": "AlOH J = 9→8 (283,253.9 MHz), J = 7→6 (220,330.9 MHz); J = 8→7 at 251.8 GHz",
+    "sensitivity": "1σ rms noise levels ranging from 0.4 mK to 0.7 mK",
+    "beam": "27\" (283 GHz), 34\" (220 GHz)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The temperatures of the lines are on the order of a few mK, with 1σ rms noise levels ranging from 0.4 mK to 0.7 mK in the spectra."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m Kitt Peak, 2 mm",
+    "spectral_coverage": "AlOH J = 5→4 (157,391.0 MHz)",
+    "sensitivity": "1σ rms noise levels ranging from 0.4 mK to 0.7 mK",
+    "beam": "40\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| J = 5→4      |         157,391.0 |  0.72 |          40 | 19 ± 3.8          | 1.5 ± 0.5   | 23 ± 8             | 0.02 ± 0.005                     |                         0.013 |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 9→8",
+     "J = 7→6",
+     "J = 5→4",
+     "J = 8→7"
+    ],
+    "region": "inner spherical outflow, dust acceleration zone (source size ~0.26\")",
+    "facility": "ARO SMT; ARO 12 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer model (Bieging & Tafalla 1993), source size 0.26\"",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "From a radiative transfer analysis, the abundance of AlOH relative to H2 was found to be ∼1 × 10 -7 for a source size of 0.26 ′′ or 22 R∗."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "17",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to AlO",
+      "method": "same radiative transfer model, data for AlO from Tenenbaum & Ziurys (2009)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "The AlOH/AlO abundance ratio found in VY CMa is ∼17."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Three rotational transitions of AlOH were detected toward the shell of VY CMa: two at 1 mm (J = 9 → 8 and J = 7 → 6 lines at 283 and 220 GHz) and one at 2 mm (J = 5 → 4 transition near 157 GHz)."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "5e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "The observed upper limit to AlCl in VY CMa is f ⩽ 5 × 10 -8 , comparable to its maximum predicted concentration."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In contrast, AlCl was not detected with f ⩽ 5 × 10 -8 ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NaOH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-9",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.2",
+     "quote": "To test the model, we have also carried out searches toward VY CMa for both NaOH and KOH, whose rest frequencies are well known (Pearson & Trueblood 1973a, 1973b). Neither species was detected."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "KOH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-9",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.2",
+     "quote": "To test the model, we have also carried out searches toward VY CMa for both NaOH and KOH, whose rest frequencies are well known (Pearson & Trueblood 1973a, 1973b). Neither species was detected."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "KCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-10",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.2",
+     "quote": "Furthermore, our data indicate that KCl is not present with an upper limit of f ⩽ 4 × 10 -10 ."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 19 → 18"
+    ],
+    "region": "inner outflow (narrow lines)",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| NaCl      | 4 × 10 -9              | 1 × 10 -7                 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 1 caption",
+     "quote": "but are similar to those of NaCl (see the inset of NaCl: J = 19 → 18 transition at 247 GHz)"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\", data from Tenenbaum & Ziurys (2009)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| AlO       | 6 × 10 -9              | 3 × 10 -10                |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4.1",
+     "quote": "Adopting a similar distribution for aluminum monoxide and using the data from Tenenbaum & Ziurys (2009), the abundance ratio of AlOH/AlO is ∼17."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Adjacent to the J = 7 → 6 transition of AlOH is the J = 2 → 1 line of 13 CO (see Figure 1)."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "NJ = 65 → 54"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "this transition is completely obscured by the NJ = 65 → 54 feature of SO, which has TA ∗ ∼ 0.8 K."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc = 160,16 → 151,15"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "In addition, emission lines from the JKa,Kc = 160,16 → 151,15 transitions of both 32 SO2 and 34 SO2 fall near the J = 9→8 feature."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "34SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc = 160,16 → 151,15"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "In addition, emission lines from the JKa,Kc = 160,16 → 151,15 transitions of both 32 SO2 and 34 SO2 fall near the J = 9→8 feature."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00026,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Monnier et al. 2000",
+    "note": "spherical flow; adjusted for updated distance"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Ziurys et al. 2007",
+    "note": "terminal expansion velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M4-M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "VLSR of the central spherical outflow component"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2010ApJ...712L..93T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ARO observations of AlOH and searches for other metal-bearing molecules in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"A new interstellar molecule, AlOH, has been detected toward the envelope of VY Canis Majoris (VY CMa), an oxygen-rich red supergiant.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper uses the ARO SMT (1 mm) and the ARO 12 m (2 mm) to detect AlOH in VY CMa and derives its abundance with a non-LTE model. It reports upper limits for NaOH, KOH, AlCl and KCl, model abundances for NaCl and AlO, and lines of 13CO, SO and SO2 that fall near the AlOH lines in the spectra.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ARO SMT 10 m, 1 mm (ALMA Band 6 receiver)\",\"spectral_coverage\":\"AlOH J = 9→8 (283,253.9 MHz), J = 7→6 (220,330.9 MHz); J = 8→7 at 251.8 GHz\",\"sensitivity\":\"1σ rms noise levels ranging from 0.4 mK to 0.7 mK\",\"beam\":\"27\\\" (283 GHz), 34\\\" (220 GHz)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"The temperatures of the lines are on the order of a few mK, with 1σ rms noise levels ranging from 0.4 mK to 0.7 mK in the spectra.\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ARO 12 m Kitt Peak, 2 mm\",\"spectral_coverage\":\"AlOH J = 5→4 (157,391.0 MHz)\",\"sensitivity\":\"1σ rms noise levels ranging from 0.4 mK to 0.7 mK\",\"beam\":\"40\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| J = 5→4      |         157,391.0 |  0.72 |          40 | 19 ± 3.8          | 1.5 ± 0.5   | 23 ± 8             | 0.02 ± 0.005                     |                         0.013 |\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"AlOH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 9→8\",\"J = 7→6\",\"J = 5→4\",\"J = 8→7\"],\"region\":\"inner spherical outflow, dust acceleration zone (source size ~0.26\\\")\",\"facility\":\"ARO SMT; ARO 12 m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer model (Bieging & Tafalla 1993), source size 0.26\\\"\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"From a radiative transfer analysis, the abundance of AlOH relative to H2 was found to be ∼1 × 10 -7 for a source size of 0.26 ′′ or 22 R∗.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"17\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to AlO\",\"method\":\"same radiative transfer model, data for AlO from Tenenbaum & Ziurys (2009)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The AlOH/AlO abundance ratio found in VY CMa is ∼17.\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Three rotational transitions of AlOH were detected toward the shell of VY CMa: two at 1 mm (J = 9 → 8 and J = 7 → 6 lines at 283 and 220 GHz) and one at 2 mm (J = 5 → 4 transition near 157 GHz).\"}},{\"target\":\"VY CMa\",\"species\":\"AlCl\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"ARO\",\"observations\":[],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"5e-8\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"radiative transfer model, source size 0.26\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.2\",\"quote\":\"The observed upper limit to AlCl in VY CMa is f ⩽ 5 × 10 -8 , comparable to its maximum predicted concentration.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In contrast, AlCl was not detected with f ⩽ 5 × 10 -8 .\"}},{\"target\":\"VY CMa\",\"species\":\"NaOH\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"ARO\",\"observations\":[],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3e-9\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"radiative transfer model, source size 0.26\\\"\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4.2\",\"quote\":\"To test the model, we have also carried out searches toward VY CMa for both NaOH and KOH, whose rest frequencies are well known (Pearson & Trueblood 1973a, 1973b). Neither species was detected.\"}},{\"target\":\"VY CMa\",\"species\":\"KOH\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"ARO\",\"observations\":[],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1e-9\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"radiative transfer model, source size 0.26\\\"\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4.2\",\"quote\":\"To test the model, we have also carried out searches toward VY CMa for both NaOH and KOH, whose rest frequencies are well known (Pearson & Trueblood 1973a, 1973b). Neither species was detected.\"}},{\"target\":\"VY CMa\",\"species\":\"KCl\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"ARO\",\"observations\":[],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4e-10\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"radiative transfer model, source size 0.26\\\"\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4.2\",\"quote\":\"Furthermore, our data indicate that KCl is not present with an upper limit of f ⩽ 4 × 10 -10 .\"}},{\"target\":\"VY CMa\",\"species\":\"NaCl\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 19 → 18\"],\"region\":\"inner outflow (narrow lines)\",\"facility\":\"ARO\",\"observations\":[],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"radiative transfer model, source size 0.26\\\"\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| NaCl      | 4 × 10 -9              | 1 × 10 -7                 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Fig. 1 caption\",\"quote\":\"but are similar to those of NaCl (see the inset of NaCl: J = 19 → 18 transition at 247 GHz)\"}},{\"target\":\"VY CMa\",\"species\":\"AlO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"ARO\",\"observations\":[],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"radiative transfer model, source size 0.26\\\", data from Tenenbaum & Ziurys (2009)\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| AlO       | 6 × 10 -9              | 3 × 10 -10                |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"Adopting a similar distribution for aluminum monoxide and using the data from Tenenbaum & Ziurys (2009), the abundance ratio of AlOH/AlO is ∼17.\"}},{\"target\":\"VY CMa\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 → 1\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Adjacent to the J = 7 → 6 transition of AlOH is the J = 2 → 1 line of 13 CO (see Figure 1).\"}},{\"target\":\"VY CMa\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"NJ = 65 → 54\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"this transition is completely obscured by the NJ = 65 → 54 feature of SO, which has TA ∗ ∼ 0.8 K.\"}},{\"target\":\"VY CMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JKa,Kc = 160,16 → 151,15\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"In addition, emission lines from the JKa,Kc = 160,16 → 151,15 transitions of both 32 SO2 and 34 SO2 fall near the J = 9→8 feature.\"}},{\"target\":\"VY CMa\",\"species\":\"34SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JKa,Kc = 160,16 → 151,15\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"In addition, emission lines from the JKa,Kc = 160,16 → 151,15 transitions of both 32 SO2 and 34 SO2 fall near the J = 9→8 feature.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.14\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.14,\"origin\":\"adopted\",\"cited\":\"Choi et al. 2008\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2.6e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00026,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2005; Monnier et al. 2000\",\"note\":\"spherical flow; adjusted for updated distance\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"30\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":30,\"origin\":\"adopted\",\"cited\":\"Ziurys et al. 2007\",\"note\":\"terminal expansion velocity\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M4-M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2005\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"20\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":20,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"VLSR of the central spherical outflow component\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2010ApJ...712L..93T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ARO observations of AlOH and searches for other metal-bearing molecules in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "A new interstellar molecule, AlOH, has been detected toward the envelope of VY Canis Majoris (VY CMa), an oxygen-rich red supergiant."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper uses the ARO SMT (1 mm) and the ARO 12 m (2 mm) to detect AlOH in VY CMa and derives its abundance with a non-LTE model. It reports upper limits for NaOH, KOH, AlCl and KCl, model abundances for NaCl and AlO, and lines of 13CO, SO and SO2 that fall near the AlOH lines in the spectra.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 10 m, 1 mm (ALMA Band 6 receiver)",
+    "spectral_coverage": "AlOH J = 9→8 (283,253.9 MHz), J = 7→6 (220,330.9 MHz); J = 8→7 at 251.8 GHz",
+    "sensitivity": "1σ rms noise levels ranging from 0.4 mK to 0.7 mK",
+    "beam": "27\" (283 GHz), 34\" (220 GHz)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "The temperatures of the lines are on the order of a few mK, with 1σ rms noise levels ranging from 0.4 mK to 0.7 mK in the spectra."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m Kitt Peak, 2 mm",
+    "spectral_coverage": "AlOH J = 5→4 (157,391.0 MHz)",
+    "sensitivity": "1σ rms noise levels ranging from 0.4 mK to 0.7 mK",
+    "beam": "40\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| J = 5→4      |         157,391.0 |  0.72 |          40 | 19 ± 3.8          | 1.5 ± 0.5   | 23 ± 8             | 0.02 ± 0.005                     |                         0.013 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 9→8",
+     "J = 7→6",
+     "J = 5→4",
+     "J = 8→7"
+    ],
+    "region": "inner spherical outflow, dust acceleration zone (source size ~0.26\")",
+    "facility": "ARO SMT; ARO 12 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer model (Bieging & Tafalla 1993), source size 0.26\"",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "From a radiative transfer analysis, the abundance of AlOH relative to H2 was found to be ∼1 × 10 -7 for a source size of 0.26 ′′ or 22 R∗."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "17",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to AlO",
+      "method": "same radiative transfer model, data for AlO from Tenenbaum & Ziurys (2009)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "The AlOH/AlO abundance ratio found in VY CMa is ∼17."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| AlOH      | 1 × 10 -7              | 2 × 10 -6                 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "600",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "estimated gas temperature at r ~ 11 R* (AlOH region)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "At r ∼ 11 R∗, the temperature is estimated to be T ∼ 600 K, and the density n(H2) ∼ 10 8 cm -3 , nearly LTE conditions."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "10 - 15",
+      "error": "",
+      "limit": "range",
+      "unit": "km s-1 (expansion velocity of AlOH)",
+      "method": "from FWHM and FWZP line widths",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "FWHM and FWZP line widths of the AlOH features indicate an expansion velocity for this species between 10 km s -1 and 15 km s -1 ."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Three rotational transitions of AlOH were detected toward the shell of VY CMa: two at 1 mm (J = 9 → 8 and J = 7 → 6 lines at 283 and 220 GHz) and one at 2 mm (J = 5 → 4 transition near 157 GHz)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1e-7",
+       "tokens": [
+        "10-7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": false
+      },
+      {
+       "value": "17",
+       "tokens": [
+        "17"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2e-6",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "600",
+       "tokens": [
+        "600"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10 - 15",
+       "tokens": [
+        "10",
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "5e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "The observed upper limit to AlCl in VY CMa is f ⩽ 5 × 10 -8 , comparable to its maximum predicted concentration."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| AlCl      | ⩽ 5 × 10 -8            | 4 × 10 -8                 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In contrast, AlCl was not detected with f ⩽ 5 × 10 -8 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "5e-8",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-8",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NaOH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3e-9",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.2",
+     "quote": "To test the model, we have also carried out searches toward VY CMa for both NaOH and KOH, whose rest frequencies are well known (Pearson & Trueblood 1973a, 1973b). Neither species was detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3e-9",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-7",
+       "tokens": [
+        "10-7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "KOH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-9",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "8e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.2",
+     "quote": "To test the model, we have also carried out searches toward VY CMa for both NaOH and KOH, whose rest frequencies are well known (Pearson & Trueblood 1973a, 1973b). Neither species was detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "1e-9",
+       "tokens": [
+        "10-9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": false
+      },
+      {
+       "value": "8e-9",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "KCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-10",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "6e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.2",
+     "quote": "Furthermore, our data indicate that KCl is not present with an upper limit of f ⩽ 4 × 10 -10 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "4e-10",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6e-8",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NaCl",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 19 → 18"
+    ],
+    "region": "inner outflow (narrow lines)",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\"",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| NaCl      | 4 × 10 -9              | 1 × 10 -7                 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| NaCl      | 4 × 10 -9              | 1 × 10 -7                 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 1 caption",
+     "quote": "but are similar to those of NaCl (see the inset of NaCl: J = 19 → 18 transition at 247 GHz)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "4e-9",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-7",
+       "tokens": [
+        "10-7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "radiative transfer model, source size 0.26\", data from Tenenbaum & Ziurys (2009)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| AlO       | 6 × 10 -9              | 3 × 10 -10                |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3e-10",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| AlO       | 6 × 10 -9              | 3 × 10 -10                |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4.1",
+     "quote": "Adopting a similar distribution for aluminum monoxide and using the data from Tenenbaum & Ziurys (2009), the abundance ratio of AlOH/AlO is ∼17."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "6e-9",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-10",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Adjacent to the J = 7 → 6 transition of AlOH is the J = 2 → 1 line of 13 CO (see Figure 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "NJ = 65 → 54"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "this transition is completely obscured by the NJ = 65 → 54 feature of SO, which has TA ∗ ∼ 0.8 K."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc = 160,16 → 151,15"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "In addition, emission lines from the JKa,Kc = 160,16 → 151,15 transitions of both 32 SO2 and 34 SO2 fall near the J = 9→8 feature."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "34SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc = 160,16 → 151,15"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "In addition, emission lines from the JKa,Kc = 160,16 → 151,15 transitions of both 32 SO2 and 34 SO2 fall near the J = 9→8 feature."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.14"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00026,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Monnier et al. 2000",
+    "note": "spherical flow; adjusted for updated distance",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Ziurys et al. 2007",
+    "note": "terminal expansion velocity",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M4-M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "VLSR of the central spherical outflow component",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2010,
+ "audit_summary": {
+  "exact": 11
+ }
+}

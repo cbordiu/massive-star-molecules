@@ -1,0 +1,360 @@
+{
+ "bibcode": "2010ApJ...721..267A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "874e159c75feb900c602400dc7e2277270b034945bcd966159c25211a7726c8b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 60851,
+    "sha256": "adf15798b5abab240ca2f6875dab3de34e212e31b1418bbcff94cace71444f28"
+   }
+  },
+  "source_sha256": "adf15798b5abab240ca2f6875dab3de34e212e31b1418bbcff94cace71444f28",
+  "started": "2026-10-13T18:01:59+00:00",
+  "finished": "2026-10-13T18:02:25+00:00",
+  "conversation_id": "97f322b2-1373-40f4-b701-827d74dec281",
+  "usage": {
+   "input_tokens": 33141,
+   "output_tokens": 1686,
+   "thinking_tokens": 507,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 28352,
+   "total_tokens": 34827,
+   "cost_usd": 0.2615014
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:02:14+00:00",
+    "seconds": 15.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "97f322b2-1373-40f4-b701-827d74dec281",
+    "usage": {
+     "input_tokens": 33141,
+     "output_tokens": 1686,
+     "thinking_tokens": 507,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 28352,
+     "total_tokens": 34827,
+     "cost_usd": 0.2615014
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "1b7f67fcc5fdc077a067c5b825755ff61b76ce78da9e28cec6d691ea4636949e",
+   "notes": "Added the H2O maser shell radius (~60 mas), Marvel's 1996 statistical-parallax distance (2.3 ± 0.5 kpc) and the upper age limit (<50 Myr) as stellar parameters; no molecular records are missing because SiO and OH masers are only cited from other work.",
+   "added": [
+    "parameter S Per shell_size=60",
+    "parameter S Per distance=2.3 ± 0.5",
+    "parameter S Per age=50"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T18:02:25+00:00",
+     "seconds": 10.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "e8460104-f23c-4022-9fd1-ef30c27523e2",
+     "usage": {
+      "input_tokens": 57328,
+      "output_tokens": 1014,
+      "thinking_tokens": 281,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 54019,
+      "total_tokens": 58342,
+      "cost_usd": 0.4531014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2010ApJ...721..267A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own VLBA monitoring of the circumstellar 22 GHz H2O masers of the red supergiant S Per.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4.2",
+    "quote": "Figure 5 shows the spatial distribution of the H2O maser emission of S Per for all the epochs. The maser emission is spread within a roughly circular structure with a radius of about 60 mas."
+   }
+  },
+  "targets": [
+   "S Per"
+  ],
+  "paper_notes": "The paper reports VLBA phase-referenced astrometry of the 22 GHz H2O masers around the red supergiant S Per over eight epochs, giving a parallax distance of 2.42 kpc and the star's proper motion. Only one maser species (H2O) is recorded; it has no physical quantities because these are maser lines.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "VLBA 22 GHz (K band)",
+    "spectral_coverage": "22.2 GHz H2O 6(16)-5(23) maser line; 16-MHz IF band; images at -23 to -61 km/s LSR",
+    "sensitivity": "6-σ contour 90–168 mJy depending on epoch; 0.2107 km/s channels",
+    "beam": "",
+    "evidence": {
+     "page": 16,
+     "location": "Fig. 5 caption",
+     "quote": "The outlines of maser features represent a 6-σ noise-level contour (90, 138, 156, 150, 168, 150, 162, and 138 mJy at epoch A, B, C, D, E, F, G, and H, respectively)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(16)-5(23)"
+    ],
+    "region": "circumstellar envelope, roughly circular maser distribution of radius ~60 mas (77 features, 478 spots)",
+    "facility": "VLBA 22 GHz",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "Figure 5 shows the spatial distribution of the H2O maser emission of S Per for all the epochs. The maser emission is spread within a roughly circular structure with a radius of about 60 mas."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.42+0.11 -0.09",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.42,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "trigonometric parallax 0.413±0.017 mas"
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "traditional LSR"
+   },
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2010ApJ...721..267A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own VLBA monitoring of the circumstellar 22 GHz H2O masers of the red supergiant S Per.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"Figure 5 shows the spatial distribution of the H2O maser emission of S Per for all the epochs. The maser emission is spread within a roughly circular structure with a radius of about 60 mas.\"}},\"targets\":[\"S Per\"],\"paper_notes\":\"The paper reports VLBA phase-referenced astrometry of the 22 GHz H2O masers around the red supergiant S Per over eight epochs, giving a parallax distance of 2.42 kpc and the star's proper motion. Only one maser species (H2O) is recorded; it has no physical quantities because these are maser lines.\",\"observations\":[{\"targets\":[\"S Per\"],\"facility\":\"VLBA 22 GHz (K band)\",\"spectral_coverage\":\"22.2 GHz H2O 6(16)-5(23) maser line; 16-MHz IF band; images at -23 to -61 km/s LSR\",\"sensitivity\":\"6-σ contour 90–168 mJy depending on epoch; 0.2107 km/s channels\",\"beam\":\"\",\"evidence\":{\"page\":16,\"location\":\"Fig. 5 caption\",\"quote\":\"The outlines of maser features represent a 6-σ noise-level contour (90, 138, 156, 150, 168, 150, 162, and 138 mJy at epoch A, B, C, D, E, F, G, and H, respectively).\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(16)-5(23)\"],\"region\":\"circumstellar envelope, roughly circular maser distribution of radius ~60 mas (77 features, 478 spots)\",\"facility\":\"VLBA 22 GHz\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"Figure 5 shows the spatial distribution of the H2O maser emission of S Per for all the epochs. The maser emission is spread within a roughly circular structure with a radius of about 60 mas.\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2.42+0.11 -0.09\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.42,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"trigonometric parallax 0.413±0.017 mas\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"-38.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-38.5,\"origin\":\"adopted\",\"cited\":\"Diamond et al. 1987\",\"note\":\"traditional LSR\"},{\"target\":\"S Per\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2010ApJ...721..267A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own VLBA monitoring of the circumstellar 22 GHz H2O masers of the red supergiant S Per.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4.2",
+    "quote": "Figure 5 shows the spatial distribution of the H2O maser emission of S Per for all the epochs. The maser emission is spread within a roughly circular structure with a radius of about 60 mas."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "S Per"
+  ],
+  "paper_notes": "The paper reports VLBA phase-referenced astrometry of the 22 GHz H2O masers around the red supergiant S Per over eight epochs, giving a parallax distance of 2.42 kpc and the star's proper motion. Only one maser species (H2O) is recorded; it has no physical quantities because these are maser lines.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "VLBA 22 GHz (K band)",
+    "spectral_coverage": "22.2 GHz H2O 6(16)-5(23) maser line; 16-MHz IF band; images at -23 to -61 km/s LSR",
+    "sensitivity": "6-σ contour 90–168 mJy depending on epoch; 0.2107 km/s channels",
+    "beam": "",
+    "evidence": {
+     "page": 16,
+     "location": "Fig. 5 caption",
+     "quote": "The outlines of maser features represent a 6-σ noise-level contour (90, 138, 156, 150, 168, 150, 162, and 138 mJy at epoch A, B, C, D, E, F, G, and H, respectively)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 16
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(16)-5(23)"
+    ],
+    "region": "circumstellar envelope, roughly circular maser distribution of radius ~60 mas (77 features, 478 spots)",
+    "facility": "VLBA 22 GHz",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "Figure 5 shows the spatial distribution of the H2O maser emission of S Per for all the epochs. The maser emission is spread within a roughly circular structure with a radius of about 60 mas."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.42+0.11 -0.09",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.42,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "trigonometric parallax 0.413±0.017 mas",
+    "audit": {
+     "tokens": [
+      "2.42",
+      "0.11",
+      "0.09"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "traditional LSR",
+    "audit": {
+     "tokens": [
+      "38.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "60",
+    "unit": "mas",
+    "limit": "approx",
+    "numeric": 60,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the roughly circular H2O maser distribution",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Marvel (1996)",
+    "note": "statistical parallax distance of H2O maser spots, quoted for comparison",
+    "audit": {
+     "tokens": [
+      "2.3",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "age",
+    "value": "50",
+    "unit": "Myr",
+    "limit": "upper",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Baba et al. (2009)",
+    "note": "S Per and Per OB1 stated to be younger than 50 Myr",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2010,
+ "audit_summary": {
+  "exact": 1
+ }
+}

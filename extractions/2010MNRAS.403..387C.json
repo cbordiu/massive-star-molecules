@@ -1,0 +1,675 @@
+{
+ "bibcode": "2010MNRAS.403..387C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "ddcfc22d0c0064c52d2618092c58b54882641376da19c967c18760ebb2e07177",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 52045,
+    "sha256": "ea937becb320008125d1e22f4504472fb6a87b224c51438eefb4245962de5c82"
+   }
+  },
+  "source_sha256": "ea937becb320008125d1e22f4504472fb6a87b224c51438eefb4245962de5c82",
+  "started": "2026-10-13T18:03:16+00:00",
+  "finished": "2026-10-13T18:03:52+00:00",
+  "conversation_id": "f19d8c21-4918-4ae0-b818-a5daf6d38d08",
+  "usage": {
+   "input_tokens": 30790,
+   "output_tokens": 2399,
+   "thinking_tokens": 393,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 26001,
+   "total_tokens": 33189,
+   "cost_usd": 0.2569534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:03:37+00:00",
+    "seconds": 20.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f19d8c21-4918-4ae0-b818-a5daf6d38d08",
+    "usage": {
+     "input_tokens": 30790,
+     "output_tokens": 2399,
+     "thinking_tokens": 393,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 26001,
+     "total_tokens": 33189,
+     "cost_usd": 0.2569534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "0547c48e0c7539874e00ec37594740706f2c1fa0fe69fb875566e1c6e6fe2c1b",
+   "notes": "I added six stellar parameters: the terminal and adopted wind velocities, the 4.2 kpc spectrophotometric distance, the inner and outer ring radii, and the ionized mass. No molecular species or quantities were missing.",
+   "added": [
+    "parameter HD211564 expansion_velocity=1800-2100",
+    "parameter HD211564 expansion_velocity=2000",
+    "parameter HD211564 distance=4.2",
+    "parameter HD211564 shell_size=8.3",
+    "parameter HD211564 shell_size=15.4",
+    "parameter HD211564 shell_mass=450-700"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T18:03:52+00:00",
+     "seconds": 15.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "a10d2c10-3e8c-49d7-b238-919485d889c6",
+     "usage": {
+      "input_tokens": 53716,
+      "output_tokens": 1692,
+      "thinking_tokens": 464,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 50407,
+      "total_tokens": 55408,
+      "cost_usd": 0.43776539999999997
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2010MNRAS.403..387C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper analyses FCRAO 12CO(1-0) data and finds four molecular clumps that it links to the ring nebula of the WR star HD211564 (WR152).",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.3",
+    "quote": "Molecular gas having velocities v < -47 km s-1 is probably linked to the ring nebula."
+   }
+  },
+  "targets": [
+   "HD211564"
+  ],
+  "paper_notes": "The paper studies the ring nebula around the WN3(h) star HD211564 using radio continuum, HI, FCRAO 12CO(1-0) and IR data. Four small CO clumps are linked to the nebula, so one 12CO record was extracted, with H2 column densities and masses derived from an X-factor.",
+  "observations": [
+   {
+    "targets": [
+     "HD211564"
+    ],
+    "facility": "FCRAO 14m (CGPS CO survey, Brunt & Heyer 2009)",
+    "spectral_coverage": "12CO(1-0) at 115 GHz",
+    "sensitivity": "rms 0.7 K (main beam brightness temperature), 1.0 km s-1 velocity resolution",
+    "beam": "45''",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The 12CO(1-0) line data at 115 GHz were obtained from Brunt & Heyer (2009). The angular resolution is 45′′ , the velocity resolution 1.0 km s-1 , and the rms noise, 0.7 K (main beam brightness temperature)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD211564",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "four small molecular clumps (A-D) at velocities between -56.5 and -46.4 km s-1; three of them coincide with the optical rings, and clump B is associated with an IR shell-like source",
+    "facility": "FCRAO",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "790",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (total molecular mass)",
+      "method": "X-factor N(H2) = 1.06e20 W_CO, distance 3.5 kpc",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Only four small clumps were detected, with a total molecular mass of 790 M⊙."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7.0e20 - 10.5e20",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2 (H2 column density)",
+      "method": "X-factor N(H2) = (1.06±0.14) x W_CO x 1e20 (Digel et al. 1995)",
+      "components": "4 clumps (A-D), Table 3",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| C       |            6.6 | 7.0±0.9         |        2.7 |           40 |"
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| A       |            9.9 | 10.5±1.4        |       14.2 |          310 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "Only four molecular clumps are detected, and three of them coincide with the optical rings"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD211564",
+    "param": "spectral_type",
+    "value": "WN3(h)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Smith et al. 1996",
+    "note": ""
+   },
+   {
+    "target": "HD211564",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance, ±1.0 kpc"
+   },
+   {
+    "target": "HD211564",
+    "param": "distance",
+    "value": "2.75",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.75,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "Cep OB1 association"
+   },
+   {
+    "target": "HD211564",
+    "param": "mass_loss_rate",
+    "value": "5e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 5e-06,
+    "origin": "adopted",
+    "cited": "Crowther 2007",
+    "note": "mean value for WN-w stars"
+   },
+   {
+    "target": "HD211564",
+    "param": "systemic_velocity",
+    "value": "-47",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -47,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±2 km s-1; systemic velocity of the neutral features"
+   },
+   {
+    "target": "HD211564",
+    "param": "shell_size",
+    "value": "16.3",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "bubble radius (outer ring), ±4.6 pc"
+   },
+   {
+    "target": "HD211564",
+    "param": "shell_mass",
+    "value": "5900",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 5900,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "neutral atomic gas mass of the ring nebula"
+   },
+   {
+    "target": "HD211564",
+    "param": "expansion_velocity",
+    "value": "9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity of the bubble, adopted from the HI velocity range"
+   },
+   {
+    "target": "HD211564",
+    "param": "age",
+    "value": "1e6",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of the bubble"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2010MNRAS.403..387C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper analyses FCRAO 12CO(1-0) data and finds four molecular clumps that it links to the ring nebula of the WR star HD211564 (WR152).\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"Molecular gas having velocities v < -47 km s-1 is probably linked to the ring nebula.\"}},\"targets\":[\"HD211564\"],\"paper_notes\":\"The paper studies the ring nebula around the WN3(h) star HD211564 using radio continuum, HI, FCRAO 12CO(1-0) and IR data. Four small CO clumps are linked to the nebula, so one 12CO record was extracted, with H2 column densities and masses derived from an X-factor.\",\"observations\":[{\"targets\":[\"HD211564\"],\"facility\":\"FCRAO 14m (CGPS CO survey, Brunt & Heyer 2009)\",\"spectral_coverage\":\"12CO(1-0) at 115 GHz\",\"sensitivity\":\"rms 0.7 K (main beam brightness temperature), 1.0 km s-1 velocity resolution\",\"beam\":\"45''\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"The 12CO(1-0) line data at 115 GHz were obtained from Brunt & Heyer (2009). The angular resolution is 45′′ , the velocity resolution 1.0 km s-1 , and the rms noise, 0.7 K (main beam brightness temperature).\"}}],\"records\":[{\"target\":\"HD211564\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"four small molecular clumps (A-D) at velocities between -56.5 and -46.4 km s-1; three of them coincide with the optical rings, and clump B is associated with an IR shell-like source\",\"facility\":\"FCRAO\",\"observations\":[0],\"quantities\":[{\"kind\":\"mass\",\"value\":\"790\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (total molecular mass)\",\"method\":\"X-factor N(H2) = 1.06e20 W_CO, distance 3.5 kpc\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Only four small clumps were detected, with a total molecular mass of 790 M⊙.\"}},{\"kind\":\"other\",\"value\":\"7.0e20 - 10.5e20\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2 (H2 column density)\",\"method\":\"X-factor N(H2) = (1.06±0.14) x W_CO x 1e20 (Digel et al. 1995)\",\"components\":\"4 clumps (A-D), Table 3\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| C       |            6.6 | 7.0±0.9         |        2.7 |           40 |\"},\"evidence_max\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| A       |            9.9 | 10.5±1.4        |       14.2 |          310 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.3\",\"quote\":\"Only four molecular clumps are detected, and three of them coincide with the optical rings\"}}],\"stellar_parameters\":[{\"target\":\"HD211564\",\"param\":\"spectral_type\",\"value\":\"WN3(h)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Smith et al. 1996\",\"note\":\"\"},{\"target\":\"HD211564\",\"param\":\"distance\",\"value\":\"3.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic distance, ±1.0 kpc\"},{\"target\":\"HD211564\",\"param\":\"distance\",\"value\":\"2.75\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.75,\"origin\":\"adopted\",\"cited\":\"van der Hucht 2001\",\"note\":\"Cep OB1 association\"},{\"target\":\"HD211564\",\"param\":\"mass_loss_rate\",\"value\":\"5e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.000005,\"origin\":\"adopted\",\"cited\":\"Crowther 2007\",\"note\":\"mean value for WN-w stars\"},{\"target\":\"HD211564\",\"param\":\"systemic_velocity\",\"value\":\"-47\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-47,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±2 km s-1; systemic velocity of the neutral features\"},{\"target\":\"HD211564\",\"param\":\"shell_size\",\"value\":\"16.3\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"bubble radius (outer ring), ±4.6 pc\"},{\"target\":\"HD211564\",\"param\":\"shell_mass\",\"value\":\"5900\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":5900,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"neutral atomic gas mass of the ring nebula\"},{\"target\":\"HD211564\",\"param\":\"expansion_velocity\",\"value\":\"9\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"expansion velocity of the bubble, adopted from the HI velocity range\"},{\"target\":\"HD211564\",\"param\":\"age\",\"value\":\"1e6\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"dynamical age of the bubble\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2010MNRAS.403..387C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper analyses FCRAO 12CO(1-0) data and finds four molecular clumps that it links to the ring nebula of the WR star HD211564 (WR152).",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.3",
+    "quote": "Molecular gas having velocities v < -47 km s-1 is probably linked to the ring nebula."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "HD211564"
+  ],
+  "paper_notes": "The paper studies the ring nebula around the WN3(h) star HD211564 using radio continuum, HI, FCRAO 12CO(1-0) and IR data. Four small CO clumps are linked to the nebula, so one 12CO record was extracted, with H2 column densities and masses derived from an X-factor.",
+  "observations": [
+   {
+    "targets": [
+     "HD211564"
+    ],
+    "facility": "FCRAO 14m (CGPS CO survey, Brunt & Heyer 2009)",
+    "spectral_coverage": "12CO(1-0) at 115 GHz",
+    "sensitivity": "rms 0.7 K (main beam brightness temperature), 1.0 km s-1 velocity resolution",
+    "beam": "45''",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The 12CO(1-0) line data at 115 GHz were obtained from Brunt & Heyer (2009). The angular resolution is 45′′ , the velocity resolution 1.0 km s-1 , and the rms noise, 0.7 K (main beam brightness temperature)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD211564",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "four small molecular clumps (A-D) at velocities between -56.5 and -46.4 km s-1; three of them coincide with the optical rings, and clump B is associated with an IR shell-like source",
+    "facility": "FCRAO",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "790",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (total molecular mass)",
+      "method": "X-factor N(H2) = 1.06e20 W_CO, distance 3.5 kpc",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Only four small clumps were detected, with a total molecular mass of 790 M⊙."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7.0e20 - 10.5e20",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2 (H2 column density)",
+      "method": "X-factor N(H2) = (1.06±0.14) x W_CO x 1e20 (Digel et al. 1995)",
+      "components": "4 clumps (A-D), Table 3",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| C       |            6.6 | 7.0±0.9         |        2.7 |           40 |"
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| A       |            9.9 | 10.5±1.4        |       14.2 |          310 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.3",
+     "quote": "Only four molecular clumps are detected, and three of them coincide with the optical rings"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "790",
+       "tokens": [
+        "790"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.0e20 - 10.5e20",
+       "tokens": [
+        "7.0",
+        "10.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 7
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD211564",
+    "param": "spectral_type",
+    "value": "WN3(h)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Smith et al. 1996",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "distance",
+    "value": "3.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance, ±1.0 kpc",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "distance",
+    "value": "2.75",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.75,
+    "origin": "adopted",
+    "cited": "van der Hucht 2001",
+    "note": "Cep OB1 association",
+    "audit": {
+     "tokens": [
+      "2.75"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "mass_loss_rate",
+    "value": "5e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 5e-06,
+    "origin": "adopted",
+    "cited": "Crowther 2007",
+    "note": "mean value for WN-w stars",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "systemic_velocity",
+    "value": "-47",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -47,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±2 km s-1; systemic velocity of the neutral features",
+    "audit": {
+     "tokens": [
+      "47"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "shell_size",
+    "value": "16.3",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "bubble radius (outer ring), ±4.6 pc",
+    "audit": {
+     "tokens": [
+      "16.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "shell_mass",
+    "value": "5900",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 5900,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "neutral atomic gas mass of the ring nebula",
+    "audit": {
+     "tokens": [
+      "5900"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "expansion_velocity",
+    "value": "9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity of the bubble, adopted from the HI velocity range",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "age",
+    "value": "1e6",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of the bubble",
+    "audit": {
+     "tokens": [
+      "106"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "expansion_velocity",
+    "value": "1800-2100",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 1950,
+    "origin": "adopted",
+    "cited": "Rochowicz & Niedzielski 1995; Hamann & Koesterke 1998; Niedzielski & Skorzynski 2002",
+    "note": "terminal wind velocity",
+    "audit": {
+     "tokens": [
+      "1800",
+      "2100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "expansion_velocity",
+    "value": "2000",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "wind velocity Vw adopted for WR-phase wind energy estimate",
+    "audit": {
+     "tokens": [
+      "2000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "distance",
+    "value": "4.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.2,
+    "origin": "this_paper",
+    "cited": "van der Hucht 2001",
+    "note": "spectrophotometric distance from mean Mv for WN3 stars",
+    "audit": {
+     "tokens": [
+      "4.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "shell_size",
+    "value": "8.3",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner ionized ring linear radius, ±2.4 pc, at 3.5 kpc",
+    "audit": {
+     "tokens": [
+      "8.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "shell_size",
+    "value": "15.4",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer ionized ring linear radius, ±4.4 pc, at 3.5 kpc",
+    "audit": {
+     "tokens": [
+      "15.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD211564",
+    "param": "shell_mass",
+    "value": "450-700",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 575,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ionized mass for filling factor 0.05-0.12",
+    "audit": {
+     "tokens": [
+      "450",
+      "700"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2010,
+ "audit_summary": {
+  "exact": 1
+ }
+}

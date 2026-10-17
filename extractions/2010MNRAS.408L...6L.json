@@ -1,0 +1,1187 @@
+{
+ "bibcode": "2010MNRAS.408L...6L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "681ed31ef7ddd18a31e54133bb5f04e6c142265aba449d81eb8c5ae096252323",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 23709,
+    "sha256": "56326421cf5ee62f399c35eac2b98de2c2be840298beaaa433b7a2d12f61b057"
+   }
+  },
+  "source_sha256": "56326421cf5ee62f399c35eac2b98de2c2be840298beaaa433b7a2d12f61b057",
+  "started": "2026-10-13T18:04:14+00:00",
+  "finished": "2026-10-13T18:05:11+00:00",
+  "conversation_id": "d44174a0-3809-4e20-be75-c9b09534eb8d",
+  "usage": {
+   "input_tokens": 18985,
+   "output_tokens": 4549,
+   "thinking_tokens": 933,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 14196,
+   "total_tokens": 23534,
+   "cost_usd": 0.2055134
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:04:49+00:00",
+    "seconds": 34.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d44174a0-3809-4e20-be75-c9b09534eb8d",
+    "usage": {
+     "input_tokens": 18985,
+     "output_tokens": 4549,
+     "thinking_tokens": 933,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 14196,
+     "total_tokens": 23534,
+     "cost_usd": 0.2055134
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8f0005205f09df1d571fb400d2b04b4959bc22a286122b293957532f1409470d",
+   "notes": "Added the projected CO emitting area (ACO cos i, Table 2) as an 'other' quantity to the 12CO and 13CO records of both stars, and the CO-ring size estimates (sublimation-radius outer edges and S73 inner edge Rin ≳ 10 R∗, plus S12's '(much) larger' inner edge) as shell_size stellar parameters.",
+   "added": [
+    "quantity LHA120-S12 12CO other=2.58",
+    "quantity LHA120-S73 12CO other=21.0",
+    "quantity LHA120-S12 13CO other=2.58",
+    "quantity LHA120-S73 13CO other=21.0",
+    "parameter LHA120-S73 shell_size=24",
+    "parameter LHA120-S12 shell_size=86",
+    "parameter LHA120-S73 shell_size=10",
+    "parameter LHA120-S12 shell_size=(much) larger than 10"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T18:05:11+00:00",
+     "seconds": 22.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "018079fb-9477-45e8-9499-6b08c19121dc",
+     "usage": {
+      "input_tokens": 32163,
+      "output_tokens": 2645,
+      "thinking_tokens": 413,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 28854,
+      "total_tokens": 34808,
+      "cost_usd": 0.2844014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2010MNRAS.408L...6L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLT/SINFONI K-band spectra of two LMC B[e] supergiants showing 12CO and 13CO first-overtone band emission from their circumstellar disks/rings.",
+   "evidence": {
+    "page": 1,
+    "quote": "Both stars clearly show the 13CO band emission, whose strength implies a strong enhancement of 13C, in agreement with theoretical predictions.",
+    "location": "Abstract"
+   }
+  },
+  "targets": [
+   "LHA120-S12",
+   "LHA120-S73"
+  ],
+  "paper_notes": "The paper reports VLT/SINFONI K-band spectra of the LMC B[e] supergiants LHA120-S12 and LHA120-S73, which show 12CO and 13CO first-overtone band-head emission. LTE ring models give the CO temperature, column density and 12C/13C ratio for each star (Table 2).",
+  "observations": [
+   {
+    "targets": [
+     "LHA120-S12",
+     "LHA120-S73"
+    ],
+    "facility": "VLT SINFONI K-band",
+    "spectral_coverage": "1.95 - 2.45µm",
+    "sensitivity": "S/N ∼ 500",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "quote": "Between October and November 2009, we have obtained highquality K-band spectra (1.95 - 2.45µm) of the two LMC B[e]SG stars LHA120-S12 and LHA120-S73",
+     "location": "Sect. 2"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "LHA120-S12",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (first four)"
+    ],
+    "region": "circumstellar disk / detached ring close to the star",
+    "facility": "VLT SINFONI",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "±500",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE CO band model, ring of constant temperature",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.5e21",
+      "error": "± 0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE CO band model (total CO)",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "20",
+      "error": "±2",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "Visual inspection of the spectra (Fig. 1) reveals that the 12CO band heads are prominent in both stars",
+     "location": "Sect. 3"
+    }
+   },
+   {
+    "target": "LHA120-S12",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (first two)"
+    ],
+    "region": "circumstellar disk / detached ring close to the star",
+    "facility": "VLT SINFONI",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "±500",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "quote": "Our analysis has shown that the spectra of the B[e]SGs S73 and S 12 display emission from the 13CO band heads (see Fig. 3)",
+     "location": "Sect. 4"
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (first four)"
+    ],
+    "region": "circumstellar disk / detached ring close to the star",
+    "facility": "VLT SINFONI",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "±500",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE CO band model, ring of constant temperature",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3.5e21",
+      "error": "± 0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE CO band model (total CO)",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "9",
+      "error": "± 1",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "Visual inspection of the spectra (Fig. 1) reveals that the 12CO band heads are prominent in both stars",
+     "location": "Sect. 3"
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (first two)"
+    ],
+    "region": "circumstellar disk / detached ring close to the star",
+    "facility": "VLT SINFONI",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "±500",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "quote": "while 13CO is clearly visible in S73 (top panel), its presence in S12 is slightly less obvious",
+     "location": "Sect. 3"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "LHA120-S12",
+    "param": "spectral_type",
+    "value": "B1 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "teff",
+    "value": "23",
+    "unit": "10^3 K",
+    "limit": "none",
+    "numeric": 23000,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "luminosity",
+    "value": "2.2",
+    "unit": "10^5 L_sun",
+    "limit": "none",
+    "numeric": 5.34,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "radius",
+    "value": "30",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "initial_mass",
+    "value": "∼ 25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "systemic_velocity",
+    "value": "285 ±10",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 285,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "spectral_type",
+    "value": "B8 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "teff",
+    "value": "12",
+    "unit": "10^3 K",
+    "limit": "none",
+    "numeric": 12000,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "luminosity",
+    "value": "3.0",
+    "unit": "10^5 L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "radius",
+    "value": "125",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 125,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "initial_mass",
+    "value": "25-30",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 27.5,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "systemic_velocity",
+    "value": "264± 3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 264,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2010MNRAS.408L...6L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLT/SINFONI K-band spectra of two LMC B[e] supergiants showing 12CO and 13CO first-overtone band emission from their circumstellar disks/rings.\",\"evidence\":{\"page\":1,\"quote\":\"Both stars clearly show the 13CO band emission, whose strength implies a strong enhancement of 13C, in agreement with theoretical predictions.\",\"location\":\"Abstract\"}},\"targets\":[\"LHA120-S12\",\"LHA120-S73\"],\"paper_notes\":\"The paper reports VLT/SINFONI K-band spectra of the LMC B[e] supergiants LHA120-S12 and LHA120-S73, which show 12CO and 13CO first-overtone band-head emission. LTE ring models give the CO temperature, column density and 12C/13C ratio for each star (Table 2).\",\"observations\":[{\"targets\":[\"LHA120-S12\",\"LHA120-S73\"],\"facility\":\"VLT SINFONI K-band\",\"spectral_coverage\":\"1.95 - 2.45µm\",\"sensitivity\":\"S/N ∼ 500\",\"beam\":\"\",\"evidence\":{\"page\":2,\"quote\":\"Between October and November 2009, we have obtained highquality K-band spectra (1.95 - 2.45µm) of the two LMC B[e]SG stars LHA120-S12 and LHA120-S73\",\"location\":\"Sect. 2\"}}],\"records\":[{\"target\":\"LHA120-S12\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (first four)\"],\"region\":\"circumstellar disk / detached ring close to the star\",\"facility\":\"VLT SINFONI\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2800\",\"error\":\"±500\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE CO band model, ring of constant temperature\",\"evidence\":{\"page\":4,\"quote\":\"| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |\",\"location\":\"Table 2\"}},{\"kind\":\"column_density\",\"value\":\"2.5e21\",\"error\":\"± 0.5e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE CO band model (total CO)\",\"evidence\":{\"page\":4,\"quote\":\"| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |\",\"location\":\"Table 2\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"20\",\"error\":\"±2\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"LTE CO band model\",\"evidence\":{\"page\":4,\"quote\":\"| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |\",\"location\":\"Table 2\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"quote\":\"Visual inspection of the spectra (Fig. 1) reveals that the 12CO band heads are prominent in both stars\",\"location\":\"Sect. 3\"}},{\"target\":\"LHA120-S12\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (first two)\"],\"region\":\"circumstellar disk / detached ring close to the star\",\"facility\":\"VLT SINFONI\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2800\",\"error\":\"±500\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE CO band model\",\"evidence\":{\"page\":4,\"quote\":\"| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |\",\"location\":\"Table 2\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"quote\":\"Our analysis has shown that the spectra of the B[e]SGs S73 and S 12 display emission from the 13CO band heads (see Fig. 3)\",\"location\":\"Sect. 4\"}},{\"target\":\"LHA120-S73\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (first four)\"],\"region\":\"circumstellar disk / detached ring close to the star\",\"facility\":\"VLT SINFONI\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2800\",\"error\":\"±500\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE CO band model, ring of constant temperature\",\"evidence\":{\"page\":4,\"quote\":\"| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |\",\"location\":\"Table 2\"}},{\"kind\":\"column_density\",\"value\":\"3.5e21\",\"error\":\"± 0.5e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE CO band model (total CO)\",\"evidence\":{\"page\":4,\"quote\":\"| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |\",\"location\":\"Table 2\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"9\",\"error\":\"± 1\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"LTE CO band model\",\"evidence\":{\"page\":4,\"quote\":\"| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |\",\"location\":\"Table 2\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"quote\":\"Visual inspection of the spectra (Fig. 1) reveals that the 12CO band heads are prominent in both stars\",\"location\":\"Sect. 3\"}},{\"target\":\"LHA120-S73\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (first two)\"],\"region\":\"circumstellar disk / detached ring close to the star\",\"facility\":\"VLT SINFONI\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2800\",\"error\":\"±500\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE CO band model\",\"evidence\":{\"page\":4,\"quote\":\"| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |\",\"location\":\"Table 2\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"quote\":\"while 13CO is clearly visible in S73 (top panel), its presence in S12 is slightly less obvious\",\"location\":\"Sect. 3\"}}],\"stellar_parameters\":[{\"target\":\"LHA120-S12\",\"param\":\"spectral_type\",\"value\":\"B1 I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S12\",\"param\":\"teff\",\"value\":\"23\",\"unit\":\"10^3 K\",\"limit\":\"none\",\"numeric\":23000,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S12\",\"param\":\"luminosity\",\"value\":\"2.2\",\"unit\":\"10^5 L_sun\",\"limit\":\"none\",\"numeric\":5.34,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S12\",\"param\":\"radius\",\"value\":\"30\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":30,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S12\",\"param\":\"initial_mass\",\"value\":\"∼ 25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S12\",\"param\":\"systemic_velocity\",\"value\":\"285 ±10\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":285,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S73\",\"param\":\"spectral_type\",\"value\":\"B8 I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S73\",\"param\":\"teff\",\"value\":\"12\",\"unit\":\"10^3 K\",\"limit\":\"none\",\"numeric\":12000,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S73\",\"param\":\"luminosity\",\"value\":\"3.0\",\"unit\":\"10^5 L_sun\",\"limit\":\"none\",\"numeric\":5.48,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S73\",\"param\":\"radius\",\"value\":\"125\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":125,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S73\",\"param\":\"initial_mass\",\"value\":\"25-30\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":27.5,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"},{\"target\":\"LHA120-S73\",\"param\":\"systemic_velocity\",\"value\":\"264± 3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":264,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986); Stahl et al. (1983)\",\"note\":\"Table 1\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2010MNRAS.408L...6L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLT/SINFONI K-band spectra of two LMC B[e] supergiants showing 12CO and 13CO first-overtone band emission from their circumstellar disks/rings.",
+   "evidence": {
+    "page": 1,
+    "quote": "Both stars clearly show the 13CO band emission, whose strength implies a strong enhancement of 13C, in agreement with theoretical predictions.",
+    "location": "Abstract"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "LHA120-S12",
+   "LHA120-S73"
+  ],
+  "paper_notes": "The paper reports VLT/SINFONI K-band spectra of the LMC B[e] supergiants LHA120-S12 and LHA120-S73, which show 12CO and 13CO first-overtone band-head emission. LTE ring models give the CO temperature, column density and 12C/13C ratio for each star (Table 2).",
+  "observations": [
+   {
+    "targets": [
+     "LHA120-S12",
+     "LHA120-S73"
+    ],
+    "facility": "VLT SINFONI K-band",
+    "spectral_coverage": "1.95 - 2.45µm",
+    "sensitivity": "S/N ∼ 500",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "quote": "Between October and November 2009, we have obtained highquality K-band spectra (1.95 - 2.45µm) of the two LMC B[e]SG stars LHA120-S12 and LHA120-S73",
+     "location": "Sect. 2"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "LHA120-S12",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (first four)"
+    ],
+    "region": "circumstellar disk / detached ring close to the star",
+    "facility": "VLT SINFONI",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "±500",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE CO band model, ring of constant temperature",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.5e21",
+      "error": "± 0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE CO band model (total CO)",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "20",
+      "error": "±2",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.58",
+      "error": "±0.15",
+      "limit": "none",
+      "unit": "AU2 (projected CO emitting area ACO cos i)",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "Visual inspection of the spectra (Fig. 1) reveals that the 12CO band heads are prominent in both stars",
+     "location": "Sect. 3"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2800",
+       "tokens": [
+        "2800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.5e21",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.58",
+       "tokens": [
+        "2.58"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "LHA120-S12",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (first two)"
+    ],
+    "region": "circumstellar disk / detached ring close to the star",
+    "facility": "VLT SINFONI",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "±500",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.58",
+      "error": "±0.15",
+      "limit": "none",
+      "unit": "AU2 (projected CO emitting area ACO cos i)",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 12     | 2800 ±500 | 2.5 ± 0.5          | 20 ±2       | 2.58±0.15          |",
+       "location": "Table 2"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "quote": "Our analysis has shown that the spectra of the B[e]SGs S73 and S 12 display emission from the 13CO band heads (see Fig. 3)",
+     "location": "Sect. 4"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2800",
+       "tokens": [
+        "2800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.58",
+       "tokens": [
+        "2.58"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (first four)"
+    ],
+    "region": "circumstellar disk / detached ring close to the star",
+    "facility": "VLT SINFONI",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "±500",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE CO band model, ring of constant temperature",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3.5e21",
+      "error": "± 0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE CO band model (total CO)",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "9",
+      "error": "± 1",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "21.0",
+      "error": "± 0.3",
+      "limit": "none",
+      "unit": "AU2 (projected CO emitting area ACO cos i)",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "Visual inspection of the spectra (Fig. 1) reveals that the 12CO band heads are prominent in both stars",
+     "location": "Sect. 3"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2800",
+       "tokens": [
+        "2800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.5e21",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9",
+       "tokens": [
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "21.0",
+       "tokens": [
+        "21.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (first two)"
+    ],
+    "region": "circumstellar disk / detached ring close to the star",
+    "facility": "VLT SINFONI",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "±500",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "21.0",
+      "error": "± 0.3",
+      "limit": "none",
+      "unit": "AU2 (projected CO emitting area ACO cos i)",
+      "method": "LTE CO band model",
+      "evidence": {
+       "page": 4,
+       "quote": "| 120-S 73     | 2800 ±500 | 3.5 ± 0.5          | 9 ± 1       | 21.0 ± 0.3         |",
+       "location": "Table 2"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "quote": "while 13CO is clearly visible in S73 (top panel), its presence in S12 is slightly less obvious",
+     "location": "Sect. 3"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2800",
+       "tokens": [
+        "2800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "21.0",
+       "tokens": [
+        "21.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "LHA120-S12",
+    "param": "spectral_type",
+    "value": "B1 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "teff",
+    "value": "23",
+    "unit": "10^3 K",
+    "limit": "none",
+    "numeric": 23000,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "23"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "luminosity",
+    "value": "2.2",
+    "unit": "10^5 L_sun",
+    "limit": "none",
+    "numeric": 5.34,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "2.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "radius",
+    "value": "30",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "initial_mass",
+    "value": "∼ 25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "systemic_velocity",
+    "value": "285 ±10",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 285,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "285",
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "spectral_type",
+    "value": "B8 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "teff",
+    "value": "12",
+    "unit": "10^3 K",
+    "limit": "none",
+    "numeric": 12000,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "12"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "luminosity",
+    "value": "3.0",
+    "unit": "10^5 L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "radius",
+    "value": "125",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 125,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "125"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "initial_mass",
+    "value": "25-30",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 27.5,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "25",
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "systemic_velocity",
+    "value": "264± 3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 264,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986); Stahl et al. (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "264",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "shell_size",
+    "value": "24",
+    "unit": "R∗",
+    "limit": "upper",
+    "numeric": 24,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Dust sublimation radius Rsub ≃ 24 R∗ = maximum outer edge of the CO ring",
+    "audit": {
+     "tokens": [
+      "24"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "shell_size",
+    "value": "86",
+    "unit": "R∗",
+    "limit": "upper",
+    "numeric": 86,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Dust sublimation radius Rsub ≃ 86 R∗ = maximum outer edge of the CO ring",
+    "audit": {
+     "tokens": [
+      "86"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S73",
+    "param": "shell_size",
+    "value": "10",
+    "unit": "R∗",
+    "limit": "lower",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Inner edge of the CO ring Rin ≳ 10R∗",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA120-S12",
+    "param": "shell_size",
+    "value": "(much) larger than 10",
+    "unit": "R∗",
+    "limit": "lower",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Inner edge of CO ring stated to be (much) larger than for S73 (Rin ≳ 10R∗)",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2010,
+ "audit_summary": {
+  "exact": 4
+ }
+}
