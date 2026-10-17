@@ -1,5 +1,495 @@
 [
  {
+  "bibcode": "1997MNRAS.287..663H",
+  "title": "High-frequency SiO masers in long-period variable stars",
+  "year": 1997,
+  "first_author": "Humphreys, E. M. L.",
+  "second_author": "Gray, M. D.",
+  "n_authors": 4,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "287",
+  "page": "663",
+  "doi": "10.1093/mnras/287.3.663",
+  "arxiv": null,
+  "citations": 20,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 1997,
+  "control": false
+ },
+ {
+  "bibcode": "1998A&A...337..141V",
+  "title": "Discovery of H_2O maser emission from the red supergiant IRAS04553-6825 in the Large Magellanic Cloud",
+  "year": 1998,
+  "first_author": "van Loon, Jacco Th.",
+  "second_author": "Hekkert, Peter Te Lintel",
+  "n_authors": 5,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "337",
+  "page": "141",
+  "doi": "10.48550/arXiv.astro-ph/9806203",
+  "arxiv": "astro-ph/9806203",
+  "citations": 26,
+  "stars": [
+   "woh-g-64"
+  ],
+  "target_ids": {
+   "IRAS04553-6825": "woh-g-64"
+  },
+  "search_year": 1998,
+  "control": false
+ },
+ {
+  "bibcode": "1998AJ....115.2475S",
+  "title": "Molecular Hydrogen Emission in the Wolf-Rayet Nebula NGC 2359",
+  "year": 1998,
+  "first_author": "St-Louis, Nicole",
+  "second_author": "Doyon, René",
+  "n_authors": 4,
+  "journal": "The Astronomical Journal",
+  "volume": "115",
+  "page": "2475",
+  "doi": "10.1086/300351",
+  "arxiv": null,
+  "citations": 20,
+  "stars": [
+   "hd-56925"
+  ],
+  "target_ids": {
+   "HD 56925": "hd-56925"
+  },
+  "search_year": 1998,
+  "control": false
+ },
+ {
+  "bibcode": "1999ApJ...518..769M",
+  "title": "Molecular Gas Associated with the Ejecta Ring Nebula around the Wolf-Rayet Star WR 16",
+  "year": 1999,
+  "first_author": "Marston, A. P.",
+  "second_author": "Welzmiller, J.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal",
+  "volume": "518",
+  "page": "769",
+  "doi": "10.1086/307304",
+  "arxiv": null,
+  "citations": 29,
+  "stars": [
+   "hd-86161"
+  ],
+  "target_ids": {
+   "WR 16": "hd-86161"
+  },
+  "search_year": 1999,
+  "control": false
+ },
+ {
+  "bibcode": "1999MNRAS.306..954R",
+  "title": "Maser mapping of small-scale structure in the circumstellar envelope of S Persei",
+  "year": 1999,
+  "first_author": "Richards, A. M. S.",
+  "second_author": "Yates, J. A.",
+  "n_authors": 3,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "306",
+  "page": "954",
+  "doi": "10.1046/j.1365-8711.1999.02606.x",
+  "arxiv": null,
+  "citations": 65,
+  "stars": [
+   "s-per"
+  ],
+  "target_ids": {
+   "S Per": "s-per"
+  },
+  "search_year": 1999,
+  "control": false
+ },
+ {
+  "bibcode": "2000ApJ...538..801T",
+  "title": "Water on the Early M Supergiant Stars α Orionis and μ Cephei",
+  "year": 2000,
+  "first_author": "Tsuji, T.",
+  "second_author": null,
+  "n_authors": 1,
+  "journal": "The Astrophysical Journal",
+  "volume": "538",
+  "page": "801",
+  "doi": "10.1086/309185",
+  "arxiv": null,
+  "citations": 82,
+  "stars": [
+   "a-ori",
+   "k-cep"
+  ],
+  "target_ids": {
+   "a Ori": "a-ori",
+   "k Cep": "k-cep"
+  },
+  "search_year": 2000,
+  "control": false
+ },
+ {
+  "bibcode": "2000ApJ...543..868M",
+  "title": "Mid-Infrared Interferometry on Spectral Lines. III. Ammonia and Silane around IRC +10216 and VY Canis Majoris",
+  "year": 2000,
+  "first_author": "Monnier, J. D.",
+  "second_author": "Danchi, W. C.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal",
+  "volume": "543",
+  "page": "868",
+  "doi": "10.1086/317127",
+  "arxiv": "astro-ph/0007418",
+  "citations": 62,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2000,
+  "control": false
+ },
+ {
+  "bibcode": "2001A&A...366..146R",
+  "title": "On the history of the interplay between HD 56925 and NGC 2359",
+  "year": 2001,
+  "first_author": "Rizzo, J. R.",
+  "second_author": "Martín-Pintado, J.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "366",
+  "page": "146",
+  "doi": "10.1051/0004-6361:20000095",
+  "arxiv": "astro-ph/0011163",
+  "citations": 15,
+  "stars": [
+   "hd-56925"
+  ],
+  "target_ids": {
+   "HD56925": "hd-56925"
+  },
+  "search_year": 2001,
+  "control": false
+ },
+ {
+  "bibcode": "2001A&A...368..950V",
+  "title": "Circumstellar masers in the Magellanic Clouds",
+  "year": 2001,
+  "first_author": "van Loon, J. Th.",
+  "second_author": "Zijlstra, A. A.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "368",
+  "page": "950",
+  "doi": "10.1051/0004-6361:20010052",
+  "arxiv": "astro-ph/0101125",
+  "citations": 56,
+  "stars": [
+   "woh-g-64",
+   "oh-279-6-32-6",
+   "hd-269404",
+   "iras-04530-6916",
+   "woh-s-71",
+   "sv-hv-2255",
+   "iras-05346-6949"
+  ],
+  "target_ids": {
+   "IRAS04553-6825": "woh-g-64",
+   "IRAS05280-6910": "oh-279-6-32-6",
+   "IRAS05216-6753": "hd-269404",
+   "IRAS04530-6916": "iras-04530-6916",
+   "IRAS04553-6933": "woh-s-71",
+   "IRAS04581-7013": "sv-hv-2255",
+   "IRAS05346-6949": "iras-05346-6949"
+  },
+  "search_year": 2001,
+  "control": false
+ },
+ {
+  "bibcode": "2001A&A...377..868B",
+  "title": "Mass, linear momentum and kinetic energy of bipolar flows in protoplanetary nebulae",
+  "year": 2001,
+  "first_author": "Bujarrabal, V.",
+  "second_author": "Castro-Carrizo, A.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "377",
+  "page": "868",
+  "doi": "10.1051/0004-6361:20011090",
+  "arxiv": null,
+  "citations": 290,
+  "stars": [
+   "hd-179821",
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "AFGL 2343": "hd-179821",
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 2001,
+  "control": false
+ },
+ {
+  "bibcode": "2001AJ....121.2664C",
+  "title": "CO Observations of NGC 2359: The Molecular Clouds Revisited",
+  "year": 2001,
+  "first_author": "Cappa, C. E.",
+  "second_author": "Rubio, M.",
+  "n_authors": 3,
+  "journal": "The Astronomical Journal",
+  "volume": "121",
+  "page": "2664",
+  "doi": "10.1086/320406",
+  "arxiv": null,
+  "citations": 19,
+  "stars": [
+   "hd-56925"
+  ],
+  "target_ids": {
+   "HD 56925": "hd-56925"
+  },
+  "search_year": 2001,
+  "control": false
+ },
+ {
+  "bibcode": "2001ApJ...553L.181R",
+  "title": "Shocked Ammonia in the Wolf-Rayet Nebula NGC 2359",
+  "year": 2001,
+  "first_author": "Rizzo, J. R.",
+  "second_author": "Martín-Pintado, J.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "553",
+  "page": "L181",
+  "doi": "10.1086/320695",
+  "arxiv": "astro-ph/0104330",
+  "citations": 19,
+  "stars": [
+   "hd-56925"
+  ],
+  "target_ids": {
+   "HD56925": "hd-56925"
+  },
+  "search_year": 2001,
+  "control": false
+ },
+ {
+  "bibcode": "2001ApJ...556..408J",
+  "title": "What Next for the Likely Presupernova HD 179821?",
+  "year": 2001,
+  "first_author": "Jura, M.",
+  "second_author": "Velusamy, T.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "556",
+  "page": "408",
+  "doi": "10.1086/321553",
+  "arxiv": "astro-ph/0103282",
+  "citations": 22,
+  "stars": [
+   "hd-179821"
+  ],
+  "target_ids": {
+   "HD 179821": "hd-179821"
+  },
+  "search_year": 2001,
+  "control": false
+ },
+ {
+  "bibcode": "2001ApJ...563..875M",
+  "title": "First Detections of Molecular Gas Associated with the Wolf-Rayet Ring Nebula NGC 3199",
+  "year": 2001,
+  "first_author": "Marston, A. P.",
+  "second_author": null,
+  "n_authors": 1,
+  "journal": "The Astrophysical Journal",
+  "volume": "563",
+  "page": "875",
+  "doi": "10.1086/323950",
+  "arxiv": null,
+  "citations": 18,
+  "stars": [
+   "hd-89358"
+  ],
+  "target_ids": {
+   "WR 18": "hd-89358"
+  },
+  "search_year": 2001,
+  "control": false
+ },
+ {
+  "bibcode": "2001MNRAS.328..301G",
+  "title": "OH maser mapping of the evolved star HD 179821: evidence for interacting outflows",
+  "year": 2001,
+  "first_author": "Gledhill, T. M.",
+  "second_author": "Yates, J. A.",
+  "n_authors": 3,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "328",
+  "page": "301",
+  "doi": "10.1046/j.1365-8711.2001.04886.x",
+  "arxiv": null,
+  "citations": 13,
+  "stars": [
+   "hd-179821"
+  ],
+  "target_ids": {
+   "HD 179821": "hd-179821"
+  },
+  "search_year": 2001,
+  "control": false
+ },
+ {
+  "bibcode": "2002AJ....124.2920N",
+  "title": "Detection of <SUP>12</SUP>CO J=1--&gt;0 and J=2--&gt;1 Emission from the Luminous Blue Variable AG Carinae: Circumstellar Envelope or Disk?",
+  "year": 2002,
+  "first_author": "Nota, A.",
+  "second_author": "Pasquali, A.",
+  "n_authors": 6,
+  "journal": "The Astronomical Journal",
+  "volume": "124",
+  "page": "2920",
+  "doi": "10.1086/343770",
+  "arxiv": "astro-ph/0208040",
+  "citations": 21,
+  "stars": [
+   "ag-car"
+  ],
+  "target_ids": {
+   "AG Carinae": "ag-car"
+  },
+  "search_year": 2002,
+  "control": false
+ },
+ {
+  "bibcode": "2003A&A...407..609K",
+  "title": "Mass loss and rotational CO emission from Asymptotic Giant Branch stars",
+  "year": 2003,
+  "first_author": "Kemper, F.",
+  "second_author": "Stark, R.",
+  "n_authors": 8,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "407",
+  "page": "609",
+  "doi": "10.1051/0004-6361:20030701",
+  "arxiv": "astro-ph/0305207",
+  "citations": 77,
+  "stars": [
+   "alf-ori",
+   "vy-cma",
+   "alf-sco",
+   "vx-sgr",
+   "irc-+10420",
+   "nml-cyg",
+   "mu-cep"
+  ],
+  "target_ids": {
+   "α Ori": "alf-ori",
+   "VY CMa": "vy-cma",
+   "α Sco": "alf-sco",
+   "VX Sgr": "vx-sgr",
+   "IRC+10420": "irc-+10420",
+   "NML Cyg": "nml-cyg",
+   "µ Cep": "mu-cep"
+  },
+  "search_year": 2003,
+  "control": false
+ },
+ {
+  "bibcode": "2003A&A...411..465R",
+  "title": "Shocked gas layers surrounding the WR nebula NGC 2359",
+  "year": 2003,
+  "first_author": "Rizzo, J. R.",
+  "second_author": "Martín-Pintado, J.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "411",
+  "page": "465",
+  "doi": "10.1051/0004-6361:20031330",
+  "arxiv": "astro-ph/0308527",
+  "citations": 15,
+  "stars": [
+   "hd-56925"
+  ],
+  "target_ids": {
+   "HD56925": "hd-56925"
+  },
+  "search_year": 2003,
+  "control": false
+ },
+ {
+  "bibcode": "2003ApJ...583..923L",
+  "title": "High-Resolution Spectroscopy of the Yellow Hypergiant ρ Cassiopeiae from 1993 through the Outburst of 2000-2001",
+  "year": 2003,
+  "first_author": "Lobel, A.",
+  "second_author": "Dupree, A. K.",
+  "n_authors": 10,
+  "journal": "The Astrophysical Journal",
+  "volume": "583",
+  "page": "923",
+  "doi": "10.1086/345503",
+  "arxiv": "astro-ph/0301238",
+  "citations": 95,
+  "stars": [
+   "rho-cas"
+  ],
+  "target_ids": {
+   "ρ Cas": "rho-cas"
+  },
+  "search_year": 2003,
+  "control": false
+ },
+ {
+  "bibcode": "2003MNRAS.344....1M",
+  "title": "The radially expanding molecular outflow of VX Sagittarii",
+  "year": 2003,
+  "first_author": "Murakawa, K.",
+  "second_author": "Yates, J. A.",
+  "n_authors": 4,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "344",
+  "page": "1",
+  "doi": "10.1046/j.1365-8711.2003.06626.x",
+  "arxiv": null,
+  "citations": 36,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2003,
+  "control": false
+ },
+ {
+  "bibcode": "2004ApJ...616L..47S",
+  "title": "Interferometric Observation of the Highly Polarized SiO Maser Emission from the v = 1, J = 5-4 Transition Associated with VY Canis Majoris",
+  "year": 2004,
+  "first_author": "Shinnaga, Hiroko",
+  "second_author": "Moran, James M.",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "616",
+  "page": "L47",
+  "doi": "10.1086/425133",
+  "arxiv": "astro-ph/0408298",
+  "citations": 27,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2004,
+  "control": false
+ },
+ {
   "bibcode": "2005A&A...436..155C",
   "title": "H I bubbles surrounding southern optical ring nebulae: Anon (WR 23) and RCW 52",
   "year": 2005,
@@ -559,7 +1049,7 @@
   "page": "1055",
   "doi": "10.1051/0004-6361:200810036",
   "arxiv": "0806.3557",
-  "citations": 109,
+  "citations": 111,
   "stars": [
    "pmmr-41",
    "sv-hv-2084",
@@ -887,6 +1377,318 @@
    "WR157": "hd-219460b"
   },
   "search_year": 2009,
+  "control": false
+ },
+ {
+  "bibcode": "2010A&A...511A..51C",
+  "title": "VLTI/AMBER spectro-interferometric imaging of VX Sagittarii's inhomogenous outer atmosphere",
+  "year": 2010,
+  "first_author": "Chiavassa, A.",
+  "second_author": "Lacour, S.",
+  "n_authors": 11,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "511",
+  "page": "A51",
+  "doi": "10.1051/0004-6361/200913288",
+  "arxiv": "0911.4422",
+  "citations": 69,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010A&A...518L.145R",
+  "title": "PACS and SPIRE spectroscopy of the red supergiant VY CMa",
+  "year": 2010,
+  "first_author": "Royer, P.",
+  "second_author": "Decin, L.",
+  "n_authors": 37,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "518",
+  "page": "L145",
+  "doi": "10.1051/0004-6361/201014641",
+  "arxiv": "1005.2952",
+  "citations": 34,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010A&A...523A..18D",
+  "title": "Probing the mass-loss history of AGB and red supergiant stars from CO rotational line profiles. II. CO line survey of evolved stars: derivation of mass-loss rate formulae",
+  "year": 2010,
+  "first_author": "De Beck, E.",
+  "second_author": "Decin, L.",
+  "n_authors": 7,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "523",
+  "page": "A18",
+  "doi": "10.1051/0004-6361/200913771",
+  "arxiv": "1008.1083",
+  "citations": 237,
+  "stars": [
+   "nml-cyg",
+   "alf-ori",
+   "vy-cma",
+   "vx-sgr",
+   "mu-cep",
+   "irc-+10420",
+   "hd-179821",
+   "alf-sco"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg",
+   "Alpha Ori": "alf-ori",
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr",
+   "Mu Cep": "mu-cep",
+   "IRC +10420": "irc-+10420",
+   "AFGL 2343": "hd-179821",
+   "Alpha Sco": "alf-sco"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010AJ....139.1553V",
+  "title": "A Spitzer Space Telescope Far-infrared Spectral Atlas of Compact Sources in the Magellanic Clouds. II. The Small Magellanic Cloud",
+  "year": 2010,
+  "first_author": "van Loon, Jacco Th.",
+  "second_author": "Oliveira, Joana M.",
+  "n_authors": 5,
+  "journal": "The Astronomical Journal",
+  "volume": "139",
+  "page": "1553",
+  "doi": "10.1088/0004-6256/139/4/1553",
+  "arxiv": "1001.4487",
+  "citations": 58,
+  "stars": [
+   "gm103"
+  ],
+  "target_ids": {
+   "GM103": "gm103"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010ApJ...712L..93T",
+  "title": "Exotic Metal Molecules in Oxygen-rich Envelopes: Detection of AlOH (X<SUP>1</SUP>Σ<SUP>+</SUP>) in VY Canis Majoris",
+  "year": 2010,
+  "first_author": "Tenenbaum, E. D.",
+  "second_author": "Ziurys, L. M.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "712",
+  "page": "L93",
+  "doi": "10.1088/2041-8205/712/1/L93",
+  "arxiv": null,
+  "citations": 93,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010ApJ...713..429J",
+  "title": "Multiple Shells Around G79.29+0.46 Revealed from Near-IR to Millimeter Data",
+  "year": 2010,
+  "first_author": "Jiménez-Esteban, F. M.",
+  "second_author": "Rizzo, J. R.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "713",
+  "page": "429",
+  "doi": "10.1088/0004-637X/713/1/429",
+  "arxiv": "1003.4455",
+  "citations": 25,
+  "stars": [
+   "g79-29+0-46"
+  ],
+  "target_ids": {
+   "G79.29+0.46": "g79-29+0-46"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010ApJ...721..267A",
+  "title": "Distance and Proper Motion Measurement of the Red Supergiant, S Persei, with VLBI H<SUB>2</SUB>O Maser Astrometry",
+  "year": 2010,
+  "first_author": "Asaki, Y.",
+  "second_author": "Deguchi, S.",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "721",
+  "page": "267",
+  "doi": "10.1088/0004-637X/721/1/267",
+  "arxiv": "1007.4874",
+  "citations": 52,
+  "stars": [
+   "s-per"
+  ],
+  "target_ids": {
+   "S Per": "s-per"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010BAAA...53..123M",
+  "title": "Unveiling the evolutionary phase of B[e] supergiants",
+  "year": 2010,
+  "first_author": "Muratore, M. F.",
+  "second_author": "Kraus, M.",
+  "n_authors": 6,
+  "journal": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+  "volume": "53",
+  "page": "123",
+  "doi": null,
+  "arxiv": null,
+  "citations": 8,
+  "stars": [
+   "lha-120-s-12",
+   "hd-268835",
+   "hd-269953"
+  ],
+  "target_ids": {
+   "LHA120-S12": "lha-120-s-12",
+   "LHA120-S73": "hd-268835",
+   "HD 269953": "hd-269953"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010MNRAS.403..387C",
+  "title": "The radio and infrared counterparts of the ring nebula around HD211564",
+  "year": 2010,
+  "first_author": "Cappa, C. E.",
+  "second_author": "Vasquez, J.",
+  "n_authors": 4,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "403",
+  "page": "387",
+  "doi": "10.1111/j.1365-2966.2009.16122.x",
+  "arxiv": "0912.0925",
+  "citations": 6,
+  "stars": [
+   "hd-211564"
+  ],
+  "target_ids": {
+   "HD211564": "hd-211564"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010MNRAS.405.1976V",
+  "title": "Ionized gas, molecules and dust in Sh2-132",
+  "year": 2010,
+  "first_author": "Vasquez, J.",
+  "second_author": "Cappa, C. E.",
+  "n_authors": 4,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "405",
+  "page": "1976",
+  "doi": "10.1111/j.1365-2966.2010.16590.x",
+  "arxiv": "1002.4612",
+  "citations": 8,
+  "stars": [
+   "hd-211853"
+  ],
+  "target_ids": {
+   "WR153ab": "hd-211853"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010MNRAS.408L...6L",
+  "title": "The <SUP>13</SUP>Carbon footprint of B[e] supergiants",
+  "year": 2010,
+  "first_author": "Liermann, A.",
+  "second_author": "Kraus, M.",
+  "n_authors": 4,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "408",
+  "page": "L6",
+  "doi": "10.1111/j.1745-3933.2010.00915.x",
+  "arxiv": "1007.1360",
+  "citations": 44,
+  "stars": [
+   "lha-120-s-12",
+   "hd-268835"
+  ],
+  "target_ids": {
+   "LHA120-S12": "lha-120-s-12",
+   "LHA120-S73": "hd-268835"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010PASJ...62..391D",
+  "title": "SiO and H<SUB>2</SUB>O Maser Observations of Red Supergiants in Star Clusters Embedded in the Galactic Disk",
+  "year": 2010,
+  "first_author": "Deguchi, Shuji",
+  "second_author": "Nakashima, Jun-Ichi",
+  "n_authors": 6,
+  "journal": "Publications of the Astronomical Society of Japan",
+  "volume": "62",
+  "page": "391",
+  "doi": "10.1093/pasj/62.2.391",
+  "arxiv": "1002.2492",
+  "citations": 10,
+  "stars": [
+   "st2-01",
+   "st2-02",
+   "st2-03",
+   "st2-04",
+   "st2-05",
+   "st2-08",
+   "st2-11",
+   "st2-14",
+   "st2-15",
+   "st2-18",
+   "st2-26",
+   "mc8-03",
+   "mc8-05",
+   "mc13-5",
+   "mc13-6"
+  ],
+  "target_ids": {
+   "St2-01": "st2-01",
+   "St2-02": "st2-02",
+   "St2-03": "st2-03",
+   "St2-04": "st2-04",
+   "St2-05": "st2-05",
+   "St2-08": "st2-08",
+   "St2-11": "st2-11",
+   "St2-14": "st2-14",
+   "St2-15": "st2-15",
+   "St2-18": "st2-18",
+   "St2-26": "st2-26",
+   "Mc8-03": "mc8-03",
+   "Mc8-05": "mc8-05",
+   "Mc13-5": "mc13-5",
+   "Mc13-6": "mc13-6"
+  },
+  "search_year": 2010,
   "control": false
  },
  {
@@ -1378,6 +2180,28 @@
   "control": false
  },
  {
+  "bibcode": "2012ApJ...754...47S",
+  "title": "High-resolution VLBA Observations of Three 7 mm SiO Masers toward VX Sgr at Five Epochs",
+  "year": 2012,
+  "first_author": "Su, J. B.",
+  "second_author": "Shen, Z.-Q.",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "754",
+  "page": "47",
+  "doi": "10.1088/0004-637X/754/1/47",
+  "arxiv": null,
+  "citations": 16,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
   "bibcode": "2012ApJ...760...65F",
   "title": "Maser Observations of Westerlund 1 and Comprehensive Considerations on Maser Properties of Red Supergiants Associated with Massive Clusters",
   "year": 2012,
@@ -1505,7 +2329,7 @@
   "page": "A113",
   "doi": "10.1051/0004-6361/201220290",
   "arxiv": "1301.4344",
-  "citations": 75,
+  "citations": 76,
   "stars": [
    "vy-cma"
   ],
@@ -1755,7 +2579,7 @@
   "page": "A47",
   "doi": "10.1051/0004-6361/201321581",
   "arxiv": "1310.7972",
-  "citations": 17,
+  "citations": 18,
   "stars": [
    "vy-cma",
    "vx-sgr",
@@ -1941,7 +2765,7 @@
   "page": "843",
   "doi": "10.1093/mnras/stt1943",
   "arxiv": "1310.2245",
-  "citations": 52,
+  "citations": 53,
   "stars": [
    "irc-10414"
   ],
@@ -2013,7 +2837,7 @@
   "page": "A50",
   "doi": "10.1051/0004-6361/201425212",
   "arxiv": "1501.01560",
-  "citations": 86,
+  "citations": 87,
   "stars": [
    "v602-car",
    "hd-95687"
@@ -2492,6 +3316,28 @@
   "control": false
  },
  {
+  "bibcode": "2017PASJ...69L..10S",
+  "title": "Strong magnetic field generated by the extreme oxygen-rich red supergiant VY Canis Majoris",
+  "year": 2017,
+  "first_author": "Shinnaga, Hiroko",
+  "second_author": "Claussen, Mark J.",
+  "n_authors": 4,
+  "journal": "Publications of the Astronomical Society of Japan",
+  "volume": "69",
+  "page": "L10",
+  "doi": "10.1093/pasj/psx110",
+  "arxiv": null,
+  "citations": 10,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
   "bibcode": "2018A&A...609A..67K",
   "title": "The close circumstellar environment of Betelgeuse. V. Rotation velocity and molecular envelope properties from ALMA",
   "year": 2018,
@@ -2631,7 +3477,7 @@
   "page": "3706",
   "doi": "10.1093/mnras/sty2087",
   "arxiv": "1808.00008",
-  "citations": 19,
+  "citations": 20,
   "stars": [
    "lggs-j013248-26+303950-4",
    "d33-j013333-2+303344-5",
@@ -3445,7 +4291,7 @@
   "page": "A50",
   "doi": "10.1051/0004-6361/202347632",
   "arxiv": "2312.03467",
-  "citations": 22,
+  "citations": 23,
   "stars": [
    "kw-sgr",
    "ah-sco",
@@ -3471,7 +4317,7 @@
   "page": "A19",
   "doi": "10.1051/0004-6361/202348047",
   "arxiv": "2312.12521",
-  "citations": 8,
+  "citations": 9,
   "stars": [
    "ah-sco",
    "kw-sgr",
@@ -3699,7 +4545,7 @@
   "page": "L28",
   "doi": "10.1093/mnrasl/slaf028",
   "arxiv": "2503.19961",
-  "citations": 4,
+  "citations": 5,
   "stars": [
    "hd-144812"
   ],

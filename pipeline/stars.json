@@ -624,6 +624,23 @@
   "ascii": "6 Cas"
  },
  {
+  "id": "a-ori",
+  "status": "queued",
+  "names_seen": [
+   "a Ori"
+  ],
+  "found_in": [
+   "2000ApJ...538..801T"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "a Ori",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "a Ori"
+ },
+ {
   "id": "ad-per",
   "status": "queued",
   "names_seen": [
@@ -666,9 +683,11 @@
   "id": "ag-car",
   "status": "queued",
   "names_seen": [
-   "AG Car"
+   "AG Car",
+   "AG Carinae"
   ],
   "found_in": [
+   "2002AJ....124.2920N",
    "2021MNRAS.500.5500B"
   ],
   "summary": "",
@@ -787,17 +806,20 @@
   "id": "alf-ori",
   "status": "queued",
   "names_seen": [
+   "Alpha Ori",
    "Betelgeuse",
    "α Ori",
    "α Orionis"
   ],
   "found_in": [
+   "2003A&A...407..609K",
    "2006A&A...447..311V",
    "2006ApJ...645.1448T",
    "2007A&A...474..599P",
    "2009A&A...503..183O",
    "2009A&A...504..115K",
    "2009AJ....137.3558S",
+   "2010A&A...523A..18D",
    "2011A&A...529A.163O",
    "2012A&A...545A..99T",
    "2014A&A...572A..17M",
@@ -840,10 +862,13 @@
   "id": "alf-sco",
   "status": "queued",
   "names_seen": [
+   "Alpha Sco",
    "Antares",
    "α Sco"
   ],
   "found_in": [
+   "2003A&A...407..609K",
+   "2010A&A...523A..18D",
    "2013A&A...555A..24O",
    "2017Natur.548..310O",
    "2019MNRAS.489.2595H"
@@ -2315,6 +2340,7 @@
   ],
   "found_in": [
    "2008ApJ...681..355R",
+   "2010ApJ...713..429J",
    "2014A&A...564A..21R",
    "2014ApJ...784L..21P"
   ],
@@ -2475,6 +2501,23 @@
   "type": "Evolved massive star",
   "aliases": [],
   "ascii": "GGCar"
+ },
+ {
+  "id": "gm103",
+  "status": "queued",
+  "names_seen": [
+   "GM103"
+  ],
+  "found_in": [
+   "2010AJ....139.1553V"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "GM103",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "GM103"
  },
  {
   "id": "gp-cas",
@@ -2685,9 +2728,13 @@
    "HD 179821"
   ],
   "found_in": [
+   "2001A&A...377..868B",
+   "2001ApJ...556..408J",
+   "2001MNRAS.328..301G",
    "2007A&A...465..457C",
    "2007A&A...471..551Q",
    "2008A&A...488..203Q",
+   "2010A&A...523A..18D",
    "2012A&A...545A..99T",
    "2023Galax..11...76K"
   ],
@@ -2722,12 +2769,53 @@
   "ascii": "HD 179821"
  },
  {
+  "id": "hd-211564",
+  "status": "queued",
+  "names_seen": [
+   "HD211564"
+  ],
+  "found_in": [
+   "2010MNRAS.403..387C"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD 211564",
+  "resolved_by": "HD211564",
+  "name": "HD 211564",
+  "otype": "WR*",
+  "type": "Wolf-Rayet star",
+  "ra": "22 16 24.03",
+  "dec": "+55 37 36.7",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20211564",
+  "aliases": [
+   "2MASS J22162403+5537367",
+   "ALS 12252",
+   "CSI+55-22146",
+   "CSI+55-22147",
+   "CDS 1318",
+   "GSC 03986-02068",
+   "Gaia DR1 2006109679851181696",
+   "Gaia DR2 2006109684163831296",
+   "Gaia DR3 2006109684151966720",
+   "HBHA 5704-12",
+   "HD 211564",
+   "JP11 3472",
+   "LF 4 +55 83",
+   "LS III +55 30",
+   "MR 115"
+  ],
+  "ascii": "HD 211564"
+ },
+ {
   "id": "hd-211853",
   "status": "queued",
   "names_seen": [
-   "HD 211853"
+   "HD 211853",
+   "WR153ab"
   ],
   "found_in": [
+   "2010MNRAS.405.1976V",
    "2012ApJ...751...68L"
   ],
   "summary": "",
@@ -2797,9 +2885,12 @@
   "id": "hd-268835",
   "status": "queued",
   "names_seen": [
-   "LHA 120-S 73"
+   "LHA 120-S 73",
+   "LHA120-S73"
   ],
   "found_in": [
+   "2010BAAA...53..123M",
+   "2010MNRAS.408L...6L",
    "2013A&A...558A..17O",
    "2016A&A...593A.112K"
   ],
@@ -2910,6 +3001,45 @@
    "JP11 3736"
   ],
   "ascii": "HD 269217"
+ },
+ {
+  "id": "hd-269404",
+  "status": "queued",
+  "names_seen": [
+   "IRAS05216-6753"
+  ],
+  "found_in": [
+   "2001A&A...368..950V"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD 269404",
+  "resolved_by": "IRAS05216-6753",
+  "name": "HD 269404",
+  "otype": "PN",
+  "type": "Evolved massive star",
+  "ra": "05 21 29.71",
+  "dec": "-67 51 06.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20269404",
+  "aliases": [
+   "2MASS J05212969-6751068",
+   "EMU ES J052129.5-675107",
+   "GCRV 2074 E",
+   "Gaia DR2 4658744325824358272",
+   "Gaia DR3 4658744330153413760",
+   "HD 269404",
+   "IRAS 05216-6753",
+   "LHA 120-N 44A",
+   "LI-LMC 861",
+   "LM 1-35",
+   "MSX LMC 500",
+   "SSTISAGE1C J052129.68-675106.6",
+   "TIC 179444649",
+   "TRM 11",
+   "WEB 4850"
+  ],
+  "ascii": "HD 269404"
  },
  {
   "id": "hd-269662",
@@ -3035,6 +3165,7 @@
    "HD 269953"
   ],
   "found_in": [
+   "2010BAAA...53..123M",
    "2013A&A...558A..17O",
    "2022BAAA...63...65K"
   ],
@@ -3266,6 +3397,50 @@
   "ascii": "HD 38489"
  },
  {
+  "id": "hd-56925",
+  "status": "queued",
+  "names_seen": [
+   "HD 56925",
+   "HD56925"
+  ],
+  "found_in": [
+   "1998AJ....115.2475S",
+   "2001A&A...366..146R",
+   "2001AJ....121.2664C",
+   "2001ApJ...553L.181R",
+   "2003A&A...411..465R"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD  56925",
+  "resolved_by": "HD56925",
+  "name": "HD 56925",
+  "otype": "WR*",
+  "type": "Wolf-Rayet star",
+  "ra": "07 18 29.13",
+  "dec": "-13 13 01.5",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20%2056925",
+  "aliases": [
+   "2MASS J07182912-1313015",
+   "ALS 299",
+   "CSI-13-07162 1",
+   "CSI-13-07162 2",
+   "CDS 677",
+   "GEN# +1.00056925",
+   "Gaia DR1 3032940840257683840",
+   "Gaia DR2 3032940844556081408",
+   "Gaia DR3 3032940844556081408",
+   "HD 56925",
+   "HIC 35378",
+   "HIP 35378",
+   "LS 299",
+   "MFJ SH 2-298 0",
+   "MR 7"
+  ],
+  "ascii": "HD 56925"
+ },
+ {
   "id": "hd-6884",
   "status": "queued",
   "names_seen": [
@@ -3312,6 +3487,7 @@
    "WR16"
   ],
   "found_in": [
+   "1999ApJ...518..769M",
    "2009BAAA...52..139D",
    "2013A&A...551A..71D",
    "2020MNRAS.495..417C"
@@ -3384,6 +3560,45 @@
    "Hen 3-365"
   ],
   "ascii": "HD 87643"
+ },
+ {
+  "id": "hd-89358",
+  "status": "queued",
+  "names_seen": [
+   "WR 18"
+  ],
+  "found_in": [
+   "2001ApJ...563..875M"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD  89358",
+  "resolved_by": "WR 18",
+  "name": "HD 89358",
+  "otype": "WR*",
+  "type": "Wolf-Rayet star",
+  "ra": "10 17 02.27",
+  "dec": "-57 54 46.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20%2089358",
+  "aliases": [
+   "2MASS J10170228-5754469",
+   "AAVSO 1013-57",
+   "ALS 1481",
+   "CD-57 3121",
+   "CPD-57 2913",
+   "GEN# +1.00089358",
+   "GSC 08608-01016",
+   "Gaia DR1 5258583925150971008",
+   "Gaia DR2 5258583929449601920",
+   "Gaia DR3 5258583929469166720",
+   "HD 89358",
+   "HIC 50368",
+   "HIP 50368",
+   "Hen 3-396",
+   "LLNS 708"
+  ],
+  "ascii": "HD 89358"
  },
  {
   "id": "hd-92809",
@@ -3615,6 +3830,42 @@
   "ascii": "IRAS 00483-7347"
  },
  {
+  "id": "iras-04530-6916",
+  "status": "queued",
+  "names_seen": [
+   "IRAS04530-6916"
+  ],
+  "found_in": [
+   "2001A&A...368..950V"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "IRAS 04530-6916",
+  "resolved_by": "IRAS04530-6916",
+  "name": "IRAS 04530-6916",
+  "otype": "LP*",
+  "type": "Evolved massive star",
+  "ra": "04 52 45.66",
+  "dec": "-69 11 49.4",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2004530-6916",
+  "aliases": [
+   "2MASS J04524566-6911494",
+   "2MASSI J0452456-691149",
+   "2MASX J04524556-6911490",
+   "AKARI-IRC-V1 J0452454-691147",
+   "EROS2-star lm012-1k-23307",
+   "IRAS 04530-6916",
+   "IRAS F04530-6916",
+   "LI-LMC 121",
+   "MSX LMC 1184",
+   "TIC 30030817",
+   "[GC2009] J045245.62-691149.5",
+   "[VOG2010] 3"
+  ],
+  "ascii": "IRAS 04530-6916"
+ },
+ {
   "id": "iras-05280-6910",
   "status": "queued",
   "names_seen": [
@@ -3630,6 +3881,40 @@
   "type": "Evolved massive star",
   "aliases": [],
   "ascii": "IRAS 05280−6910"
+ },
+ {
+  "id": "iras-05346-6949",
+  "status": "queued",
+  "names_seen": [
+   "IRAS05346-6949"
+  ],
+  "found_in": [
+   "2001A&A...368..950V"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "IRAS 05346-6949",
+  "resolved_by": "IRAS05346-6949",
+  "name": "IRAS 05346-6949",
+  "otype": "LP*",
+  "type": "Evolved massive star",
+  "ra": "05 34 14.48",
+  "dec": "-69 47 20.5",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2005346-6949",
+  "aliases": [
+   "AKARI-IRC-V1 J0534143-694720",
+   "Gaia DR3 4657273076257799040",
+   "IRAS 05346-6949",
+   "LI-LMC 1341",
+   "MSX LMC 763",
+   "SSTISAGE1C J053414.31-694720.5",
+   "SSTISAGE1C J053414.34-694720.3",
+   "WISE J053414.31-694720.6",
+   "[GC2009] J053414.31-694720.7",
+   "[WSI2008] 856"
+  ],
+  "ascii": "IRAS 05346-6949"
  },
  {
   "id": "iras-18104-1755",
@@ -3788,9 +4073,12 @@
    "IRC+10420"
   ],
   "found_in": [
+   "2001A&A...377..868B",
+   "2003A&A...407..609K",
    "2007A&A...465..457C",
    "2007A&A...471..551Q",
    "2009ApJ...697..409D",
+   "2010A&A...523A..18D",
    "2012A&A...545A..99T",
    "2013A&A...560L...2Q",
    "2016A&A...589A..74D",
@@ -3867,6 +4155,23 @@
    "[LBR81] B182027.88-134422.5"
   ],
   "ascii": "IRC -10414"
+ },
+ {
+  "id": "k-cep",
+  "status": "queued",
+  "names_seen": [
+   "k Cep"
+  ],
+  "found_in": [
+   "2000ApJ...538..801T"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "k Cep",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "k Cep"
  },
  {
   "id": "kw-sgr",
@@ -4143,9 +4448,12 @@
   "id": "lha-120-s-12",
   "status": "queued",
   "names_seen": [
-   "LHA 120-S 12"
+   "LHA 120-S 12",
+   "LHA120-S12"
   ],
   "found_in": [
+   "2010BAAA...53..123M",
+   "2010MNRAS.408L...6L",
    "2013A&A...558A..17O",
    "2023Galax..11...76K"
   ],
@@ -4375,6 +4683,74 @@
   "ascii": "LS 3982"
  },
  {
+  "id": "mc13-5",
+  "status": "queued",
+  "names_seen": [
+   "Mc13-5"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "Mc13-5",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "Mc13-5"
+ },
+ {
+  "id": "mc13-6",
+  "status": "queued",
+  "names_seen": [
+   "Mc13-6"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "Mc13-6",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "Mc13-6"
+ },
+ {
+  "id": "mc8-03",
+  "status": "queued",
+  "names_seen": [
+   "Mc8-03"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "Mc8-03",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "Mc8-03"
+ },
+ {
+  "id": "mc8-05",
+  "status": "queued",
+  "names_seen": [
+   "Mc8-05"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "Mc8-05",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "Mc8-05"
+ },
+ {
   "id": "mfd2010-5",
   "status": "queued",
   "names_seen": [
@@ -4563,11 +4939,14 @@
   "id": "mu-cep",
   "status": "queued",
   "names_seen": [
+   "Mu Cep",
    "µ Cep",
    "µ Cephei"
   ],
   "found_in": [
+   "2003A&A...407..609K",
    "2006ApJ...645.1448T",
+   "2010A&A...523A..18D",
    "2019MNRAS.485.2417M",
    "2024A&A...681A..17D",
    "2024A&A...688A.143M"
@@ -4829,8 +5208,10 @@
    "NML Cyg"
   ],
   "found_in": [
+   "2003A&A...407..609K",
    "2008PASJ...60.1069N",
    "2009ApJ...695.1604Z",
+   "2010A&A...523A..18D",
    "2012A&A...544A..42Z",
    "2012A&A...545A..99T",
    "2016A&A...589A..74D",
@@ -4911,6 +5292,40 @@
    }
   },
   "ascii": "OH 025.284-00.156"
+ },
+ {
+  "id": "oh-279-6-32-6",
+  "status": "queued",
+  "names_seen": [
+   "IRAS05280-6910"
+  ],
+  "found_in": [
+   "2001A&A...368..950V"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "OH 279.6-32.6",
+  "resolved_by": "IRAS05280-6910",
+  "name": "OH 279.6-32.6",
+  "otype": "OH*",
+  "type": "Evolved massive star",
+  "ra": "05 27 40.78",
+  "dec": "-69 08 05.7",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=OH%20279.6-32.6",
+  "aliases": [
+   "NGC 1984 IR 1",
+   "IRAS 05280-6910",
+   "LI-LMC 1100",
+   "MSX LMC 582",
+   "MSX6C G279.6638-32.6398",
+   "OH 279.6-32.6",
+   "SSTISAGE1C J052740.82-690805.6",
+   "[GC2009] J052740.78-690805.7",
+   "[VOG2010] 26",
+   "[WSI2008] 726"
+  ],
+  "ascii": "OH 279.6-32.6"
  },
  {
   "id": "pmmr-41",
@@ -5031,6 +5446,7 @@
    "ρ Cas"
   ],
   "found_in": [
+   "2003ApJ...583..923L",
    "2006ApJ...651.1130G",
    "2024ApJ...974..113A"
   ],
@@ -5166,6 +5582,8 @@
    "S Per"
   ],
   "found_in": [
+   "1999MNRAS.306..954R",
+   "2010ApJ...721..267A",
    "2011A&A...525A..56R",
    "2012A&A...541A..36V",
    "2012A&A...546A..16R",
@@ -5200,6 +5618,193 @@
    "HIC 11093"
   ],
   "ascii": "S Per"
+ },
+ {
+  "id": "st2-01",
+  "status": "queued",
+  "names_seen": [
+   "St2-01"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-01",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-01"
+ },
+ {
+  "id": "st2-02",
+  "status": "queued",
+  "names_seen": [
+   "St2-02"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-02",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-02"
+ },
+ {
+  "id": "st2-03",
+  "status": "queued",
+  "names_seen": [
+   "St2-03"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-03",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-03"
+ },
+ {
+  "id": "st2-04",
+  "status": "queued",
+  "names_seen": [
+   "St2-04"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-04",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-04"
+ },
+ {
+  "id": "st2-05",
+  "status": "queued",
+  "names_seen": [
+   "St2-05"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-05",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-05"
+ },
+ {
+  "id": "st2-08",
+  "status": "queued",
+  "names_seen": [
+   "St2-08"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-08",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-08"
+ },
+ {
+  "id": "st2-11",
+  "status": "queued",
+  "names_seen": [
+   "St2-11"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-11",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-11"
+ },
+ {
+  "id": "st2-14",
+  "status": "queued",
+  "names_seen": [
+   "St2-14"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-14",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-14"
+ },
+ {
+  "id": "st2-15",
+  "status": "queued",
+  "names_seen": [
+   "St2-15"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-15",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-15"
+ },
+ {
+  "id": "st2-18",
+  "status": "queued",
+  "names_seen": [
+   "St2-18"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-18",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-18"
+ },
+ {
+  "id": "st2-26",
+  "status": "queued",
+  "names_seen": [
+   "St2-26"
+  ],
+  "found_in": [
+   "2010PASJ...62..391D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "St2-26",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "ascii": "St2-26"
  },
  {
   "id": "stephenson-2-dfk-1",
@@ -5811,6 +6416,45 @@
   "ascii": "SV* HV 2084"
  },
  {
+  "id": "sv-hv-2255",
+  "status": "queued",
+  "names_seen": [
+   "IRAS04581-7013"
+  ],
+  "found_in": [
+   "2001A&A...368..950V"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "SV* HV  2255",
+  "resolved_by": "IRAS04581-7013",
+  "name": "SV* HV 2255",
+  "otype": "LP*",
+  "type": "Evolved massive star",
+  "ra": "04 57 43.30",
+  "dec": "-70 08 50.4",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=SV%2A%20HV%20%202255",
+  "aliases": [
+   "2MASS J04574331-7008503",
+   "2MASSI J0457433-700850",
+   "AP J04574331-7008503",
+   "DCMC J045743.29-700850.6",
+   "Gaia DR2 4655117762852823296",
+   "Gaia DR3 4655117762852823296",
+   "IRAS 04581-7013",
+   "LI-LMC 253",
+   "MSX LMC 1328",
+   "OGLE BRIGHT-LMC-MISC-136",
+   "RM 1-87",
+   "SSTISAGEMC J045743.29-700850.4",
+   "SV* HV 2255",
+   "TIC 30323112",
+   "UCAC2 1554200"
+  ],
+  "ascii": "SV* HV 2255"
+ },
+ {
   "id": "t-per",
   "status": "queued",
   "names_seen": [
@@ -6226,9 +6870,14 @@
    "VX Sgr"
   ],
   "found_in": [
+   "2003A&A...407..609K",
+   "2003MNRAS.344....1M",
    "2006A&AT...25..399P",
    "2007ChJAA...7..531C",
+   "2010A&A...511A..51C",
+   "2010A&A...523A..18D",
    "2012A&A...546A..16R",
+   "2012ApJ...754...47S",
    "2014A&A...561A..47O",
    "2016A&A...589A..74D",
    "2017A&A...603A..77H",
@@ -6279,6 +6928,10 @@
    "VYCMa"
   ],
   "found_in": [
+   "1997MNRAS.287..663H",
+   "2000ApJ...543..868M",
+   "2003A&A...407..609K",
+   "2004ApJ...616L..47S",
    "2006A&A...454L.107M",
    "2006A&A...456..549D",
    "2007ApJ...656.1109M",
@@ -6287,6 +6940,9 @@
    "2008PASJ...60.1007C",
    "2009AJ....137.3558S",
    "2009ApJ...695.1604Z",
+   "2010A&A...518L.145R",
+   "2010A&A...523A..18D",
+   "2010ApJ...712L..93T",
    "2012A&A...540L..12W",
    "2012ApJ...744...23Z",
    "2012ApJ...746...42F",
@@ -6302,6 +6958,7 @@
    "2016A&A...592A..76D",
    "2017A&A...603A..77H",
    "2017A&A...603A..92V",
+   "2017PASJ...69L..10S",
    "2018A&A...618A.143N",
    "2019A&A...627A.114K",
    "2019ApJ...874L..26H",
@@ -6519,9 +7176,12 @@
   "id": "woh-g-64",
   "status": "queued",
   "names_seen": [
+   "IRAS04553-6825",
    "WOH G64"
   ],
   "found_in": [
+   "1998A&A...337..141V",
+   "2001A&A...368..950V",
    "2008A&A...484..371O",
    "2016MNRAS.462.2995M"
   ],
@@ -6554,6 +7214,45 @@
    "[YBJ2018] 77"
   ],
   "ascii": "WOH G 64"
+ },
+ {
+  "id": "woh-s-71",
+  "status": "queued",
+  "names_seen": [
+   "IRAS04553-6933"
+  ],
+  "found_in": [
+   "2001A&A...368..950V"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "WOH S  71",
+  "resolved_by": "IRAS04553-6933",
+  "name": "WOH S 71",
+  "otype": "LP*",
+  "type": "Evolved massive star",
+  "ra": "04 55 03.08",
+  "dec": "-69 29 12.6",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WOH%20S%20%2071",
+  "aliases": [
+   "2MASS J04550307-6929127",
+   "2MASSI J0455030-692912",
+   "AKARI-IRC-V1 J0455028-692911",
+   "AP J04550307-6929127",
+   "DCMC J045503.06-692912.8",
+   "Gaia DR2 4655361094183816064",
+   "Gaia DR3 4655361094183816064",
+   "IRAS 04553-6933",
+   "LI-LMC 183",
+   "MSX LMC 1189",
+   "OGLE BRIGHT-LMC-LPV-110",
+   "SSTISAGEMC J045503.04-692912.7",
+   "TIC 30190247",
+   "UCAC2 1796202",
+   "UCAC4 103-005769"
+  ],
+  "ascii": "WOH S 71"
  },
  {
   "id": "wr-102c",
