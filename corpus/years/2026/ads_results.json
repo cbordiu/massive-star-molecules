@@ -1,0 +1,1142 @@
+{
+ "year": 2026,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-16T16:56:34+00:00",
+ "counts": {
+  "Q1": 54
+ },
+ "hits": [
+  {
+   "bibcode": "2026A&A...705A.183P",
+   "title": "Dark-matter-powered Population III evolution: Lifetimes, rotation, and quasi-homogeneity in massive stars",
+   "year": 2026,
+   "authors": [
+    "Pauchet, Anaïs",
+    "Nandal, Devesh"
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "705",
+   "page": "A183",
+   "doi": "10.1051/0004-6361/202557209",
+   "doctype": "article",
+   "arxiv": "2511.03540",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...705L..15H",
+   "title": "Intermediate-mass black hole incubators: Gas accretion onto stellar black hole clusters in galactic central molecular zones",
+   "year": 2026,
+   "authors": [
+    "Haas, Jaroslav",
+    "Kroupa, Pavel",
+    "Mazurenko, Sergij"
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "705",
+   "page": "L15",
+   "doi": "10.1051/0004-6361/202557595",
+   "doctype": "article",
+   "arxiv": "2601.07905",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...706A..97S",
+   "title": "Hydrodynamical mass-loss rates for very massive stars: I. Investigating the wind kink",
+   "year": 2026,
+   "authors": [
+    "Sabhahit, Gautham N.",
+    "Vink, Jorick S.",
+    "Sander, Andreas A. C."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "706",
+   "page": "A97",
+   "doi": "10.1051/0004-6361/202557298",
+   "doctype": "article",
+   "arxiv": "2512.13782",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...706A.200C",
+   "title": "Photometric and spectroscopic variability of the blue supergiant ρ Leo",
+   "year": 2026,
+   "authors": [
+    "Checha, V. A.",
+    "Aret, A.",
+    "Kolka, I."
+   ],
+   "n_authors": 15,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "706",
+   "page": "A200",
+   "doi": "10.1051/0004-6361/202556042",
+   "doctype": "article",
+   "arxiv": "2512.15345",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...706A.223G",
+   "title": "Revisiting the evolutionary status of massive stars in the central parsec of the Milky Way",
+   "year": 2026,
+   "authors": [
+    "Gormaz-Matamala, A. C.",
+    "Cuadra, J.",
+    "Kubátová, B."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "706",
+   "page": "A223",
+   "doi": "10.1051/0004-6361/202556877",
+   "doctype": "article",
+   "arxiv": "2512.07432",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...706A.296K",
+   "title": "Comfort zones of stars: A limit on orbital tightening via stable mass transfer shapes the properties of binary black hole mergers",
+   "year": 2026,
+   "authors": [
+    "Klencki, Jakub",
+    "Podsiadlowski, Philipp",
+    "Langer, Norbert"
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "706",
+   "page": "A296",
+   "doi": "10.1051/0004-6361/202555500",
+   "doctype": "article",
+   "arxiv": "2505.08860",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...706A.309C",
+   "title": "New constraints on the binary system HD 327083 and its gaseous and dusty environments",
+   "year": 2026,
+   "authors": [
+    "Cidale, L.",
+    "Marchiano, P.",
+    "Kraus, M."
+   ],
+   "n_authors": 14,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "706",
+   "page": "A309",
+   "doi": "10.1051/0004-6361/202451636",
+   "doctype": "article",
+   "arxiv": "2608.11959",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...707A.253A",
+   "title": "X-Shooting ULLYSES: Massive stars at low metallicity: XIV. Properties of SMC late-O and B supergiants reveal the metallicity dependence of winds in the Magellanic Clouds",
+   "year": 2026,
+   "authors": [
+    "Alkousa, T.",
+    "Crowther, P. A.",
+    "Bestenlehner, J. M."
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "707",
+   "page": "A253",
+   "doi": "10.1051/0004-6361/202557856",
+   "doctype": "article",
+   "arxiv": "2602.20239",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...707A.390L",
+   "title": "Formation of black holes from He stars",
+   "year": 2026,
+   "authors": [
+    "Long, Gang",
+    "Wang, Bo",
+    "Podsiadlowski, Philipp"
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "707",
+   "page": "A390",
+   "doi": "10.1051/0004-6361/202558335",
+   "doctype": "article",
+   "arxiv": "2603.22019",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...708A..98B",
+   "title": "The OWN Survey. A high-resolution spectroscopic survey of southern Galactic O and WN-type stars: I. Project description and single-lined spectroscopic orbits",
+   "year": 2026,
+   "authors": [
+    "Barbá, R. H.",
+    "Gamen, R.",
+    "Morrell, N. I."
+   ],
+   "n_authors": 14,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "708",
+   "page": "A98",
+   "doi": "10.1051/0004-6361/202558665",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...708A.251X",
+   "title": "Linear filament and nested cluster evolution tomography (LANCET): I. Capture the evolution of dense gas in 14-parsec filament G316.8",
+   "year": 2026,
+   "authors": [
+    "Xu, Fengwei",
+    "Wang, Ke",
+    "Schneider, Nicola"
+   ],
+   "n_authors": 15,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "708",
+   "page": "A251",
+   "doi": "10.1051/0004-6361/202557480",
+   "doctype": "article",
+   "arxiv": "2602.18320",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...708A.263M",
+   "title": "Classical, large-scale 3D magneto-hydrodynamic simulations of interacting pulsar wind nebulae",
+   "year": 2026,
+   "authors": [
+    "Meyer, D. M.-A.",
+    "Torres, D. F."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "708",
+   "page": "A263",
+   "doi": "10.1051/0004-6361/202556117",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...709A..83K",
+   "title": "Spatial and spectral constraints on resolved mass loss of the massive post-red supergiant star IRAS 17163─3907 and its Fried Egg Nebula",
+   "year": 2026,
+   "authors": [
+    "Koumpia, E.",
+    "Cikota, A.",
+    "de Wit, W.-J."
+   ],
+   "n_authors": 15,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "709",
+   "page": "A83",
+   "doi": "10.1051/0004-6361/202659501",
+   "doctype": "article",
+   "arxiv": "2603.12526",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...710A..18C",
+   "title": "MARTA: The connection between chemical enrichment, feedback, and dust in a Wolf-Rayet galaxy at z ∼ 2",
+   "year": 2026,
+   "authors": [
+    "Curti, Mirko",
+    "Cataldi, Elisa",
+    "Belfiore, Francesco"
+   ],
+   "n_authors": 20,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "710",
+   "page": "A18",
+   "doi": "10.1051/0004-6361/202558145",
+   "doctype": "article",
+   "arxiv": "2509.06622",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...710A.239E",
+   "title": "Nitrogen enhancement of GN-z11 by metal pollution from supermassive stars",
+   "year": 2026,
+   "authors": [
+    "Ebihara, S.",
+    "Fujii, M.",
+    "Saitoh, T."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "710",
+   "page": "A239",
+   "doi": "10.1051/0004-6361/202558704",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...710A.261V",
+   "title": "Wolf-Rayet stellar evolution models with improved treatment of the atmosphere",
+   "year": 2026,
+   "authors": [
+    "Voje, Thomas",
+    "Palacios, Ana",
+    "Martins, Fabrice"
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "710",
+   "page": "A261",
+   "doi": "10.1051/0004-6361/202660078",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...710A.271T",
+   "title": "Revealing the complexity of the dwarf merging system NGC 1487: Low-level star formation in its tidal tails",
+   "year": 2026,
+   "authors": [
+    "Torres-Flores, Sergio",
+    "Olave-Rojas, Daniela E.",
+    "Damke, Guillermo"
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "710",
+   "page": "A271",
+   "doi": "10.1051/0004-6361/202558497",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...711A.206O",
+   "title": "Physical characterization of the local system NGC 1313: A flattening in its chemical abundance by past interactions",
+   "year": 2026,
+   "authors": [
+    "Ojeda-Díaz, Belén",
+    "Torres-Flores, Sergio",
+    "Olave-Rojas, Daniela E."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "711",
+   "page": "A206",
+   "doi": "10.1051/0004-6361/202558122",
+   "doctype": "article",
+   "arxiv": "2606.14860",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...711A.259J",
+   "title": "VLTI-GRAVITY measurements of cool evolved stars: II. Pulsation properties and mass-loss process of the Mira star R Car and the red supergiant VX Sgr",
+   "year": 2026,
+   "authors": [
+    "Jadlovský, Daniel",
+    "Wittkowski, Markus",
+    "Chiavassa, Andrea"
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "711",
+   "page": "A259",
+   "doi": "10.1051/0004-6361/202659237",
+   "doctype": "article",
+   "arxiv": "2604.21621",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...711A.305W",
+   "title": "Analysis of far-infrared fine-structure emissions from the red supergiant µ Cephei",
+   "year": 2026,
+   "authors": [
+    "Wiesemeyer, H.",
+    "Marinho, L.",
+    "Harper, G. M."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "711",
+   "page": "A305",
+   "doi": "10.1051/0004-6361/202660113",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...712A..23P",
+   "title": "The effects of yields from binary massive stars as functions of metallicity",
+   "year": 2026,
+   "authors": [
+    "Pepe, E.",
+    "Spitoni, E.",
+    "Matteucci, F."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "712",
+   "page": "A23",
+   "doi": "10.1051/0004-6361/202660144",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...713A.167D",
+   "title": "The dynamical environment of the high-mass star-forming region G28.288-0.364",
+   "year": 2026,
+   "authors": [
+    "Dey, Jyotirmoy",
+    "Ojha, Devendra K.",
+    "Pandian, Jagadheep D."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "713",
+   "page": "A167",
+   "doi": "10.1051/0004-6361/202661242",
+   "doctype": "article",
+   "arxiv": "2607.13942",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026AJ....172..130N",
+   "title": "Overview of the SDSS-V Magellanic Genesis Survey",
+   "year": 2026,
+   "authors": [
+    "Nidever, David L.",
+    "Horta, Danny",
+    "Majewski, Steven R."
+   ],
+   "n_authors": 18,
+   "pub": "The Astronomical Journal",
+   "volume": "172",
+   "page": "130",
+   "doi": "10.3847/1538-3881/ae7c76",
+   "doctype": "article",
+   "arxiv": "2602.02693",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ...998....5Z",
+   "title": "The Nature of Nitrogen-enhanced High-redshift Galaxies",
+   "year": 2026,
+   "authors": [
+    "Zhu, Peixin",
+    "Trussler, James",
+    "Kewley, Lisa J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "998",
+   "page": "5",
+   "doi": "10.3847/1538-4357/ae28d4",
+   "doctype": "article",
+   "arxiv": "2512.04043",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ...998..141Z",
+   "title": "Potential Nitrogen Enrichment via Direct-collapse Wolf─Rayet Stars in a z = 4.7 Star-forming Galaxy",
+   "year": 2026,
+   "authors": [
+    "Zhang, Yechi",
+    "Morishita, Takahiro",
+    "Stiavelli, Massimo"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "998",
+   "page": "141",
+   "doi": "10.3847/1538-4357/ae3825",
+   "doctype": "article",
+   "arxiv": "2502.04817",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ...999L..14T",
+   "title": "Upper Limit on HF(1─0) Absorption in a Dusty Star-forming Galaxy at z = 6: Constraints on Early Fluorine Enrichment",
+   "year": 2026,
+   "authors": [
+    "Tsujita, Akiyoshi",
+    "Kobayashi, Chiaki",
+    "Yoshimura, Yuki"
+   ],
+   "n_authors": 13,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "999",
+   "page": "L14",
+   "doi": "10.3847/2041-8213/ae36a2",
+   "doctype": "article",
+   "arxiv": "2602.12885",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ...999L..25D",
+   "title": "Fading into Darkness: A Weak Mass Ejection and Low-efficiency Fallback Accompanying Black Hole Formation in M31-2014-DS1",
+   "year": 2026,
+   "authors": [
+    "De, Kishalay",
+    "MacLeod, Morgan",
+    "Jencson, Jacob E."
+   ],
+   "n_authors": 13,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "999",
+   "page": "L25",
+   "doi": "10.3847/2041-8213/ae468d",
+   "doctype": "article",
+   "arxiv": "2601.05774",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1000...70S",
+   "title": "Where Do Stars Explode in the ISM?—The Distribution of Dense Gas around Evolved Massive Stars in M33",
+   "year": 2026,
+   "authors": [
+    "Sarbadhicary, Sumit K.",
+    "Wagner, Jordan",
+    "Koch, Eric W."
+   ],
+   "n_authors": 30,
+   "pub": "The Astrophysical Journal",
+   "volume": "1000",
+   "page": "70",
+   "doi": "10.3847/1538-4357/ae3f33",
+   "doctype": "article",
+   "arxiv": "2310.17694",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1000L..49A",
+   "title": "High-resolution Near-Infrared Spectroscopy of the B[e] Supergiant LHA 115-S 18: Discovery of Hot Water Vapor Emission",
+   "year": 2026,
+   "authors": [
+    "Arias, María Laura",
+    "Torres, Andrea Fabiana",
+    "Kraus, Michaela"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "1000",
+   "page": "L49",
+   "doi": "10.3847/2041-8213/ae524a",
+   "doctype": "article",
+   "arxiv": "2603.22334",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1001..218P",
+   "title": "When Stars Mimic Monsters: Spectral Evidence for an η Carinae−like Giant Eruption in SBS 0335−052 E",
+   "year": 2026,
+   "authors": [
+    "Peng, Zixuan",
+    "Martin, Crystal L.",
+    "Huang, Jiamu"
+   ],
+   "n_authors": 10,
+   "pub": "The Astrophysical Journal",
+   "volume": "1001",
+   "page": "218",
+   "doi": "10.3847/1538-4357/ae589b",
+   "doctype": "article",
+   "arxiv": "2508.03912",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1002...78B",
+   "title": "Evolution of Massive Main-sequence Stars in Rapid Population Synthesis. I. Framework and Implementation",
+   "year": 2026,
+   "authors": [
+    "Brček, Adam",
+    "Hirai, Ryosuke",
+    "Mandel, Ilya"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "1002",
+   "page": "78",
+   "doi": "10.3847/1538-4357/ae5b76",
+   "doctype": "article",
+   "arxiv": "2512.13838",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1002...80H",
+   "title": "HST-STIS Spectra of Antares (α Scorpii: M1.5 Iab)—Type II Supernova Progenitor and Betelgeuse's Chromospheric Twin",
+   "year": 2026,
+   "authors": [
+    "Harper, Graham M.",
+    "Ayres, Thomas R.",
+    "Ohnaka, Keiichi"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "1002",
+   "page": "80",
+   "doi": "10.3847/1538-4357/ae581b",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1002...82J",
+   "title": "CLASSY. XIV. The Nitrogen Exception—Multiphase Enrichment and Feedback in High-z Analogs",
+   "year": 2026,
+   "authors": [
+    "James, Bethan L.",
+    "Abril-Melgarejo, Valentina",
+    "Arellano-Córdova, Karla Z."
+   ],
+   "n_authors": 16,
+   "pub": "The Astrophysical Journal",
+   "volume": "1002",
+   "page": "82",
+   "doi": "10.3847/1538-4357/ae5056",
+   "doctype": "article",
+   "arxiv": "2512.06271",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1003..112B",
+   "title": "A Fleeting GLIMPSE of N/O Enrichment at Cosmic Dawn: Evidence for Wolf Rayet N Stars in a z = 6.1 Galaxy",
+   "year": 2026,
+   "authors": [
+    "Berg, Danielle A.",
+    "Naidu, Rohan P.",
+    "Chisholm, John"
+   ],
+   "n_authors": 22,
+   "pub": "The Astrophysical Journal",
+   "volume": "1003",
+   "page": "112",
+   "doi": "10.3847/1538-4357/ae5e4c",
+   "doctype": "article",
+   "arxiv": "2511.13591",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1005L..34B",
+   "title": "Discovery of Sulfur Oxides in the Ejecta of a B[e] Supergiant",
+   "year": 2026,
+   "authors": [
+    "Bordiu, Cristobal",
+    "Rizzo, J. Ricardo",
+    "Navarro-Almaida, David"
+   ],
+   "n_authors": 15,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "1005",
+   "page": "L34",
+   "doi": "10.3847/2041-8213/ae7b2b",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1007..125O",
+   "title": "Constraints on the Metallicity-dependent Explodability of Massive Stars from Galactic Chemical Evolution: Toward Alleviating the Red Supergiant Problem",
+   "year": 2026,
+   "authors": [
+    "Ono, Sojun",
+    "Maeda, Keiichi",
+    "Suzuki, Akihiro"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "1007",
+   "page": "125",
+   "doi": "10.3847/1538-4357/ae89b1",
+   "doctype": "article",
+   "arxiv": "2605.15462",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1008..188W",
+   "title": "Chemical Abundance Ratios of Nitrogen-rich Galaxies Identified at z ~ 6-12: Observational Demographics and Models",
+   "year": 2026,
+   "authors": [
+    "Watanabe, Kuria",
+    "Ouchi, Masami",
+    "Nakajima, Kimihiko"
+   ],
+   "n_authors": 16,
+   "pub": "The Astrophysical Journal",
+   "volume": "1008",
+   "page": "188",
+   "doi": "10.3847/1538-4357/ae91d9",
+   "doctype": "article",
+   "arxiv": "2603.21570",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1009..237C",
+   "title": "On the Importance of the Intergalactic and Circumgalactic Medium Enrichment in Determining Chemical Abundances during the First 600 Myr",
+   "year": 2026,
+   "authors": [
+    "Citro, Annalisa",
+    "Qian, Yong-Zhong",
+    "Scarlata, Claudia M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "1009",
+   "page": "237",
+   "doi": "10.3847/1538-4357/ae9cb0",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1010...22G",
+   "title": "The Isotopic and Elemental Abundances of Planet-host-star TRAPPIST-1",
+   "year": 2026,
+   "authors": [
+    "González Picos, Darío",
+    "Crossfield, Ian J. M.",
+    "Coria, David"
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "1010",
+   "page": "22",
+   "doi": "10.3847/1538-4357/ae9bbc",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJS..284....3H",
+   "title": "The Hidden Life of Stars: Embedded Beginnings to Asymptotic Giant Branch Endings in the PHANGS─JWST Sample. I. Catalog of Mid-infrared Sources",
+   "year": 2026,
+   "authors": [
+    "Hassani, Hamid",
+    "Rosolowsky, Erik",
+    "Leroy, Adam K."
+   ],
+   "n_authors": 31,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "284",
+   "page": "3",
+   "doi": "10.3847/1538-4365/ae4aa5",
+   "doctype": "article",
+   "arxiv": "2509.16459",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026ApJS..284...14L",
+   "title": "Physics-guided Deep Learning for the Classification of Wolf─Rayet Stars in DESI",
+   "year": 2026,
+   "authors": [
+    "Liu, Haoran",
+    "Li, Hongtai",
+    "Li, Ruijie"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "284",
+   "page": "14",
+   "doi": "10.3847/1538-4365/ae562a",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026BSRSL..95...24G",
+   "title": "A Detailed Spectroscopic Study of the WN6ha + O5 Colliding-wind Binary WR 25",
+   "year": 2026,
+   "authors": [
+    "Gosset, Eric",
+    "Gamen, Roberto",
+    "Mahy, Laurent"
+   ],
+   "n_authors": 6,
+   "pub": "Bulletin de la Societe Royale des Sciences de Liege",
+   "volume": "95",
+   "page": "24",
+   "doi": "10.25518/0037-9565.12630",
+   "doctype": "article",
+   "arxiv": "2607.24390",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026Galax..14...11C",
+   "title": "IFU Spectroscopic Study of the Planetary Nebula Abell 30: Mapping the Ionisation and Kinematic Structure of the Inner Complex",
+   "year": 2026,
+   "authors": [
+    "Chan, Kam Ling",
+    "Ritter, Andreas",
+    "Parker, Quentin Andrew"
+   ],
+   "n_authors": 4,
+   "pub": "Galaxies",
+   "volume": "14",
+   "page": "11",
+   "doi": "10.3390/galaxies14010011",
+   "doctype": "article",
+   "arxiv": "2602.05277",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026Galax..14...65R",
+   "title": "A 3D Geometrical Model of Molecular Line Emission from Planetary Nebulae: Formulation and Applications",
+   "year": 2026,
+   "authors": [
+    "Ryder, Diana",
+    "Kastner, Joel",
+    "Moraga Baez, Paula"
+   ],
+   "n_authors": 3,
+   "pub": "Galaxies",
+   "volume": "14",
+   "page": "65",
+   "doi": "10.3390/galaxies14040065",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026MNRAS.546ag012V",
+   "title": "A phoenix rises from the ashes: WOH G64 is still a red supergiant, for now",
+   "year": 2026,
+   "authors": [
+    "van Loon, Jacco Th",
+    "Ohnaka, Keiichi"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "546",
+   "page": "stag012",
+   "doi": "10.1093/mnras/stag012",
+   "doctype": "article",
+   "arxiv": "2601.02057",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026MNRAS.546f2139W",
+   "title": "WEAVE imaging spectroscopy of NGC 6720: an iron bar in the Ring",
+   "year": 2026,
+   "authors": [
+    "Wesson, R.",
+    "Drew, J. E.",
+    "Barlow, M. J."
+   ],
+   "n_authors": 26,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "546",
+   "page": "staf2139",
+   "doi": "10.1093/mnras/staf2139",
+   "doctype": "article",
+   "arxiv": "2601.10635",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026MNRAS.546f2286H",
+   "title": "A near-infrared and optical study of NGC 5822: an open cluster hosting barium-stars and lithium-enriched giant stars",
+   "year": 2026,
+   "authors": [
+    "Holanda, N.",
+    "Loaiza-Tacuri, V.",
+    "Sonally, A."
+   ],
+   "n_authors": 10,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "546",
+   "page": "staf2286",
+   "doi": "10.1093/mnras/staf2286",
+   "doctype": "article",
+   "arxiv": "2512.21289",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026MNRAS.547ag123I",
+   "title": "JADES: the chemical enrichment pattern of distant galaxies ─ α enhancement, silicon depletion, and iron enhancement",
+   "year": 2026,
+   "authors": [
+    "Isobe, Yuki",
+    "Maiolino, Roberto",
+    "Ji, Xihan"
+   ],
+   "n_authors": 29,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "547",
+   "page": "stag123",
+   "doi": "10.1093/mnras/stag123",
+   "doctype": "article",
+   "arxiv": "2509.18055",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026MNRAS.548ag669M",
+   "title": "Magnetic-field-induced inspiral of binaries with circumbinary disc: black hole and protostellar systems",
+   "year": 2026,
+   "authors": [
+    "Matsumoto, Tomoaki",
+    "Hotokezaka, Kenta",
+    "Inayoshi, Kohei"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "548",
+   "page": "stag669",
+   "doi": "10.1093/mnras/stag669",
+   "doctype": "article",
+   "arxiv": "2604.06904",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026MNRAS.549ag794P",
+   "title": "Nitrogen enrichment through stellar chemical feedback at parsec scale in NGC 5253 as seen with MUSE─NFM",
+   "year": 2026,
+   "authors": [
+    "Pruijt, Brigitte G. A.",
+    "Monreal-Ibero, Ana",
+    "Weilbacher, Peter M."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "549",
+   "page": "stag794",
+   "doi": "10.1093/mnras/stag794",
+   "doctype": "article",
+   "arxiv": "2509.07810",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026MNRAS.550g1077B",
+   "title": "JWST spectroscopy of SN 2010da/NGC 300 ULX-1: a surviving star hidden by dust",
+   "year": 2026,
+   "authors": [
+    "Beasor, Emma R.",
+    "Lau, Ryan",
+    "Smith, Nathan"
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "550",
+   "page": "stag1077",
+   "doi": "10.1093/mnras/stag1077",
+   "doctype": "article",
+   "arxiv": "2604.13711",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026MNRAS.tmp.1597R",
+   "title": "Diverse Histories and Common Origins of Nitrogen-enhanced JWST Galaxies",
+   "year": 2026,
+   "authors": [
+    "Rusakov, Vadim",
+    "Conselice, Christopher J.",
+    "Harvey, Thomas"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": null,
+   "page": null,
+   "doi": "10.1093/mnras/stag1728",
+   "doctype": "article",
+   "arxiv": "2606.18334",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026NatAs..10..290S",
+   "title": "Discovery of a transitional type of evolved massive star with a hard ionizing flux",
+   "year": 2026,
+   "authors": [
+    "Sander, Andreas A. C.",
+    "Lefever, Roel R.",
+    "Josiek, Joris"
+   ],
+   "n_authors": 15,
+   "pub": "Nature Astronomy",
+   "volume": "10",
+   "page": "290",
+   "doi": "10.1038/s41550-025-02719-z",
+   "doctype": "article",
+   "arxiv": "2508.18410",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "2026PASJ...78L...1M",
+   "title": "Peculiar SN Ic 2022esa: An explosion of a massive Wolf─Rayet star in a binary as a precursor to a BH─BH binary?",
+   "year": 2026,
+   "authors": [
+    "Maeda, Keiichi",
+    "Kuncarayakti, Hanindyo",
+    "Nagao, Takashi"
+   ],
+   "n_authors": 7,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "78",
+   "page": "L1",
+   "doi": "10.1093/pasj/psaf140",
+   "doctype": "article",
+   "arxiv": "2512.02680",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
