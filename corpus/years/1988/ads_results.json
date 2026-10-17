@@ -1,0 +1,393 @@
+{
+ "year": 1988,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-16T16:49:54+00:00",
+ "counts": {
+  "Q1": 19
+ },
+ "hits": [
+  {
+   "bibcode": "1988A&A...202...27G",
+   "title": "Star-forming knots in MK 178.",
+   "year": 1988,
+   "authors": [
+    "Gonzalez-Riestra, R.",
+    "Rego, M.",
+    "Zamorano, J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "202",
+   "page": "27",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988A&A...205....9D",
+   "title": "Markarian 52 : a gas-rich starburst galaxy.",
+   "year": 1988,
+   "authors": [
+    "Durret, F.",
+    "Tarrab, I."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "205",
+   "page": "9",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988A&A...205L...1F",
+   "title": "Structure at the 0.02 PC scale in molecular gas of low H2 column density",
+   "year": 1988,
+   "authors": [
+    "Falgarone, E.",
+    "Perault, M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "205",
+   "page": "L1",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988A&AS...72..259D",
+   "title": "Mass loss rates in the Hertzsprung-Russell diagram.",
+   "year": 1988,
+   "authors": [
+    "de Jager, C.",
+    "Nieuwenhuijzen, H.",
+    "van der Hucht, K. A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "72",
+   "page": "259",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988Ap&SS.144..615H",
+   "title": "Mass Pick-Up in Astronomical Flows",
+   "year": 1988,
+   "authors": [
+    "Hartquist, T. W.",
+    "Dyson, J. E."
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "144",
+   "page": "615",
+   "doi": "10.1007/BF00793207",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988ApJ...324..501Z",
+   "title": "Molecular Hydrogen Maps of Extended Planetary Nebulae: The Dumbell, the Ring, and NGC 2346",
+   "year": 1988,
+   "authors": [
+    "Zuckerman, B.",
+    "Gatley, Ian"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "324",
+   "page": "501",
+   "doi": "10.1086/165910",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988ApJ...324..899T",
+   "title": "Radiatively Driven Winds in Wolf-Rayet Stars: A Unified Core-Atmosphere Model",
+   "year": 1988,
+   "authors": [
+    "Turolla, Roberto",
+    "Nobili, Luciano",
+    "Calvani, Massimo"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "324",
+   "page": "899",
+   "doi": "10.1086/165947",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988ApJ...324.1071M",
+   "title": "Atomic and Molecular Line Emission from Early-Type High-Luminosity Stars",
+   "year": 1988,
+   "authors": [
+    "McGregor, P. J.",
+    "Hyland, A. R.",
+    "Hillier, D. J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "324",
+   "page": "1071",
+   "doi": "10.1086/165964",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988ApJ...325..604G",
+   "title": "H 2 and H i Emission-Line Imaging of the Ring Nebula (NGC 6720)",
+   "year": 1988,
+   "authors": [
+    "Greenhouse, Matthew A.",
+    "Hayward, Thomas L.",
+    "Thronson, Harley A., Jr."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "325",
+   "page": "604",
+   "doi": "10.1086/166031",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988ApJ...327..822H",
+   "title": "The Formation of Nitrogen and Carbon Emission Lines in HD 50896 (WN5)",
+   "year": 1988,
+   "authors": [
+    "Hillier, D. J."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "327",
+   "page": "822",
+   "doi": "10.1086/166240",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988ApJ...334..639M",
+   "title": "CO Overtone Emission from Magellanic Cloud Supergiants",
+   "year": 1988,
+   "authors": [
+    "McGregor, Peter J.",
+    "Hillier, D. J.",
+    "Hyland, A. R."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "334",
+   "page": "639",
+   "doi": "10.1086/166867",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988JRASC..82..179V",
+   "title": "Supernovae and their remnants.",
+   "year": 1988,
+   "authors": [
+    "van den Bergh, Sidney"
+   ],
+   "n_authors": 1,
+   "pub": "Journal of the Royal Astronomical Society of Canada",
+   "volume": "82",
+   "page": "179",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988MNRAS.231..191C",
+   "title": "Echelle observations of gas motions in NGC 604.",
+   "year": 1988,
+   "authors": [
+    "Clayton, C. A."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "231",
+   "page": "191",
+   "doi": "10.1093/mnras/231.2.191",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988MNRAS.231.1139S",
+   "title": "Recombination line intensities for hydrogenic ions. II. Case B calculations for C VI, N VII and O VIII.",
+   "year": 1988,
+   "authors": [
+    "Storey, P. J.",
+    "Hummer, D. G."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "231",
+   "page": "1139",
+   "doi": "10.1093/mnras/231.4.1139",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988MNRAS.234..115G",
+   "title": "IRAS sources near the Galactic Centre.",
+   "year": 1988,
+   "authors": [
+    "Glass, I. S."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "234",
+   "page": "115",
+   "doi": "10.1093/mnras/234.1.115",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988MNRAS.234..583M",
+   "title": "An optical spectrophotometric survey of abundances in Magellanic Cloud Planetary Nebulae",
+   "year": 1988,
+   "authors": [
+    "Monk, D. J.",
+    "Barlow, M. J.",
+    "Clegg, R. E. S."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "234",
+   "page": "583",
+   "doi": "10.1093/mnras/234.3.583",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988PAZh...14..240L",
+   "title": "The hierarchical system of the wind-blown shells around the CYG OB1 association.",
+   "year": 1988,
+   "authors": [
+    "Lozinskaya, T. A.",
+    "Sitnik, T. G."
+   ],
+   "n_authors": 2,
+   "pub": "Pisma v Astronomicheskii Zhurnal",
+   "volume": "14",
+   "page": "240",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988PAZh...14.1023D",
+   "title": "Sodium synthesis and its abundance in yellow supergiants",
+   "year": 1988,
+   "authors": [
+    "Denisenkov, P. A."
+   ],
+   "n_authors": 1,
+   "pub": "Pisma v Astronomicheskii Zhurnal",
+   "volume": "14",
+   "page": "1023",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1988PhR...163...79W",
+   "title": "Presupernova models: sensitivity to convective algorithm and Coulomb corrections.",
+   "year": 1988,
+   "authors": [
+    "Woosley, S. E.",
+    "Weaver, T. A."
+   ],
+   "n_authors": 2,
+   "pub": "Physics Reports",
+   "volume": "163",
+   "page": "79",
+   "doi": "10.1016/0370-1573(88)90037-3",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

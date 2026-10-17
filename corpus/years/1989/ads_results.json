@@ -1,0 +1,314 @@
+{
+ "year": 1989,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-16T16:46:02+00:00",
+ "counts": {
+  "Q1": 15
+ },
+ "hits": [
+  {
+   "bibcode": "1989A&A...210...93L",
+   "title": "Standard models of Wolf-Rayet stars.",
+   "year": 1989,
+   "authors": [
+    "Langer, N."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "210",
+   "page": "93",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989A&A...213..127B",
+   "title": "The homogeneous evolution of massive stars",
+   "year": 1989,
+   "authors": [
+    "Beech, M.",
+    "Mitalas, R."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "213",
+   "page": "127",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989A&A...215..128W",
+   "title": "The (C-13)/(C-12) ratio in cosmic ray sources",
+   "year": 1989,
+   "authors": [
+    "Webber, W. R.",
+    "Soutoul, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "215",
+   "page": "128",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989A&A...218..252B",
+   "title": "Carbon monoxide emission from the ring nebula in Lyra.",
+   "year": 1989,
+   "authors": [
+    "Bachiller, R.",
+    "Bujarrabal, V.",
+    "Martin-Pintado, J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "218",
+   "page": "252",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989A&A...218..267M",
+   "title": "IRAS 16455-3455 and IRAS 15154-5258 : two new southern planetary nebulae.",
+   "year": 1989,
+   "authors": [
+    "Manchado, A.",
+    "Garcia-Lario, P.",
+    "Pottasch, S. R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "218",
+   "page": "267",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989A&A...224L..17L",
+   "title": "Blue supergiant supernova progenitors.",
+   "year": 1989,
+   "authors": [
+    "Langer, N.",
+    "El Eid, M. F.",
+    "Baraffe, I."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "224",
+   "page": "L17",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989A&A...225..351R",
+   "title": "Chemical evolution in the Magellanic clouds. IV. Metal abundance of astar in the young globular cluster NGC 1818 in the Large Magellanic Cloud.",
+   "year": 1989,
+   "authors": [
+    "Richtler, T.",
+    "Spite, M.",
+    "Spite, F."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "225",
+   "page": "351",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989A&AS...80..317O",
+   "title": "Spectral evolutionary synthesis models of metal-poor star forming regions.",
+   "year": 1989,
+   "authors": [
+    "Olofsson, K."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "80",
+   "page": "317",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989AdSpR...9l.149S",
+   "title": "The origin of cosmic rays as viewed from their source composition",
+   "year": 1989,
+   "authors": [
+    "Sakurai, Kunitomo"
+   ],
+   "n_authors": 1,
+   "pub": "Advances in Space Research",
+   "volume": "9",
+   "page": "149",
+   "doi": "10.1016/0273-1177(89)90323-2",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989Ap&SS.157....3E",
+   "title": "Chemical abundances of the WR-ring nebulae NGC 2359 and RCW 78",
+   "year": 1989,
+   "authors": [
+    "Esteban, C.",
+    "Vilchez, J. M.",
+    "Manchado, A."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "157",
+   "page": "3",
+   "doi": "10.1007/BF00637303",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989ApJ...336..822K",
+   "title": "CO Emission from Evolved Stars and Proto--Planetary Nebulae",
+   "year": 1989,
+   "authors": [
+    "Knapp, G. R.",
+    "Sutin, B. M.",
+    "Phillips, T. G."
+   ],
+   "n_authors": 10,
+   "pub": "The Astrophysical Journal",
+   "volume": "336",
+   "page": "822",
+   "doi": "10.1086/167052",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989ApJ...344L..13C",
+   "title": "Mid-Infrared Spectra of WC 9 Stars: The Composition of Circumstellar and Interstellar Dust",
+   "year": 1989,
+   "authors": [
+    "Cohen, M.",
+    "Tielens, A. G. G. M.",
+    "Bregman, J. D."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "344",
+   "page": "L13",
+   "doi": "10.1086/185519",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989GeCoA..53.3273Z",
+   "title": "Interstellar SiC in the Murchison and Murray meteorites: Isotopic composition of Ne, Xe, Si, C, and N",
+   "year": 1989,
+   "authors": [
+    "Zinner, Ernst",
+    "Tang, Ming",
+    "Anders, Edward"
+   ],
+   "n_authors": 3,
+   "pub": "Geochimica et Cosmochimica Acta",
+   "volume": "53",
+   "page": "3273",
+   "doi": "10.1016/0016-7037(89)90107-5",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989KFNT....5...15M",
+   "title": "Space clustering of chemically peculiar stars and its connection with Wolf-Rayet stars.",
+   "year": 1989,
+   "authors": [
+    "Marchenko, S. V."
+   ],
+   "n_authors": 1,
+   "pub": "Kinematika i Fizika Nebesnykh Tel",
+   "volume": "5",
+   "page": "15",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1989KFNT....53..15M",
+   "title": "Space clustering of the chemically peculiar stars and its connection with the Wolf-Rayet stars.",
+   "year": 1989,
+   "authors": [
+    "Marchenko, S. V."
+   ],
+   "n_authors": 1,
+   "pub": "Kinematika i Fizika Nebesnykh Tel",
+   "volume": "5",
+   "page": "115",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

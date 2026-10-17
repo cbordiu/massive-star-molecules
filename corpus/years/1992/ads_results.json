@@ -1,0 +1,335 @@
+{
+ "year": 1992,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-15T18:25:44+00:00",
+ "counts": {
+  "Q1": 16
+ },
+ "hits": [
+  {
+   "bibcode": "1992A&A...253..213L",
+   "title": "N 120 in the LMC : a sample of nebulae of different types.",
+   "year": 1992,
+   "authors": [
+    "Laval, A.",
+    "Rosado, M.",
+    "Boulesteix, J."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "253",
+   "page": "213",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992A&A...259..629E",
+   "title": "Spatially resolved spectroscopy of WR ring nebulae. III. Newresults and chemical properties of the sample.",
+   "year": 1992,
+   "authors": [
+    "Esteban, C.",
+    "Vilchez, J. M.",
+    "Smith, L. J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "259",
+   "page": "629",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992A&A...262..483B",
+   "title": "Mass-luminosity relation for Wolf-Rayet stars",
+   "year": 1992,
+   "authors": [
+    "Beech, M.",
+    "Mitalas, R."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "262",
+   "page": "483",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992A&A...264..105M",
+   "title": "Stellar yields as a function of initial metallicity and mass limit for black hole formation",
+   "year": 1992,
+   "authors": [
+    "Maeder, Andre"
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "264",
+   "page": "105",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992A&A...265..168J",
+   "title": "Radiative force on molecules and its possible role for mass loss in evolved AGB stars.",
+   "year": 1992,
+   "authors": [
+    "Jorgensen, Uffe G.",
+    "Johnson, Hollis R."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "265",
+   "page": "168",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992A&AS...94..453D",
+   "title": "Evolutionary sequences for binary stars in the mass range 9 to 40 solar masses",
+   "year": 1992,
+   "authors": [
+    "De Loore, C.",
+    "De Greve, J. P."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "94",
+   "page": "453",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992AJ....103..916F",
+   "title": "Memberships of the WR Binary System V444 Cygni in the Young Open Cluster Berkeley 86",
+   "year": 1992,
+   "authors": [
+    "Forbes, D.",
+    "English, D.",
+    "De Robertis, M. M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "103",
+   "page": "916",
+   "doi": "10.1086/116112",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992ApJ...390..536E",
+   "title": "On the Chemodynamics of Wolf-Rayet Ring Nebulae: NGC 6888",
+   "year": 1992,
+   "authors": [
+    "Esteban, Cesar",
+    "Vilchez, Jose M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "390",
+   "page": "536",
+   "doi": "10.1086/171303",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992ApJ...390L..33S",
+   "title": "Criterion for Convection in an Inhomogeneous Star",
+   "year": 1992,
+   "authors": [
+    "Stothers, Richard B.",
+    "Chin, Chao-Wen"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "390",
+   "page": "L33",
+   "doi": "10.1086/186365",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992ApJ...392..706S",
+   "title": "Upper Limit to the Mass of Pulsationally Stable Stars with Uniform Chemical Composition",
+   "year": 1992,
+   "authors": [
+    "Stothers, Richard B."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "392",
+   "page": "706",
+   "doi": "10.1086/171472",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992ApJ...394..320S",
+   "title": "SO and SO 2 in Mass-Loss Envelopes of Red Giants: Probes of Nonequilibrium Circumstellar Chemistry and Mass-Loss Rates",
+   "year": 1992,
+   "authors": [
+    "Sahai, Raghvendra",
+    "Wannier, Peter G."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "394",
+   "page": "320",
+   "doi": "10.1086/171585",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992ChA&A..16..284H",
+   "title": "A study on the CNO burning rates",
+   "year": 1992,
+   "authors": [
+    "He, Jian-Hua",
+    "Yang, Jin-Qing",
+    "Peng, Qiu-He"
+   ],
+   "n_authors": 3,
+   "pub": "Chinese Astronomy and Astrophysics",
+   "volume": "16",
+   "page": "284",
+   "doi": "10.1016/0275-1062(92)90068-M",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992ChA&A..16..293W",
+   "title": "NV Aurigae: An optically thick Mira star",
+   "year": 1992,
+   "authors": [
+    "Wang, Jun-Jie",
+    "Hu, Jing-Yao"
+   ],
+   "n_authors": 2,
+   "pub": "Chinese Astronomy and Astrophysics",
+   "volume": "16",
+   "page": "293",
+   "doi": "10.1016/0275-1062(92)90069-N",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992GeCoA..56.1715V",
+   "title": "Isotopic, optical, and trace element properties of large single SiC grains from the Murchison meteorite",
+   "year": 1992,
+   "authors": [
+    "Virag, Alois",
+    "Wopenka, Brigitte",
+    "Amari, Sachiko"
+   ],
+   "n_authors": 6,
+   "pub": "Geochimica et Cosmochimica Acta",
+   "volume": "56",
+   "page": "1715",
+   "doi": "10.1016/0016-7037(92)90237-D",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992MNRAS.254..369D",
+   "title": "Stokes parameters of radiation propagating through an aligned gaseous-dust medium",
+   "year": 1992,
+   "authors": [
+    "Dolginov, A. Z.",
+    "Siklitskii, V. I."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "254",
+   "page": "369",
+   "doi": "10.1093/mnras/254.3.369",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1992Metic..27Q.197A",
+   "title": "Trace Elements in Interstellar SiC: Evidence for an AGB Star Origin",
+   "year": 1992,
+   "authors": [
+    "Amari, S.",
+    "Hoppe, P.",
+    "Zinner, E."
+   ],
+   "n_authors": 4,
+   "pub": "Meteoritics",
+   "volume": "27",
+   "page": "197",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

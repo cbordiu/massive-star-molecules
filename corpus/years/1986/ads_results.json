@@ -1,0 +1,233 @@
+{
+ "year": 1986,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-16T16:55:18+00:00",
+ "counts": {
+  "Q1": 11
+ },
+ "hits": [
+  {
+   "bibcode": "1986A&A...154..336G",
+   "title": "Interstellar molecular carbon in distant supergiants.",
+   "year": 1986,
+   "authors": [
+    "Gredel, R.",
+    "Muench, G."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "154",
+   "page": "336",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986A&AS...63..417W",
+   "title": "An atlas of high resolution IUE ultraviolet spectra of 14 Wolf-Rayet stars.",
+   "year": 1986,
+   "authors": [
+    "Willis, A. J.",
+    "van der Hucht, K. A.",
+    "Conti, P. S."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "63",
+   "page": "417",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986AJ.....91..808H",
+   "title": "The luminosities of M supergiants and the distances to M 101, NGC 2403, and M 81.",
+   "year": 1986,
+   "authors": [
+    "Humphreys, R. M.",
+    "Aaronson, M.",
+    "Lebofsky, M."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "91",
+   "page": "808",
+   "doi": "10.1086/114061",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986ARA&A..24.....B",
+   "title": "Annual review of astronomy and astrophysics. Volume 24",
+   "year": 1986,
+   "authors": [
+    "Burbidge, Geoffrey",
+    "Layzer, David",
+    "Phillips, John G."
+   ],
+   "n_authors": 3,
+   "pub": "Annual Review of Astronomy and Astrophysics",
+   "volume": "24",
+   "page": null,
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986Ap&SS.121..357L",
+   "title": "Nebular Complex in the Region of CASSIOPEIA-OB2 Association - Ring Nebula SH157",
+   "year": 1986,
+   "authors": [
+    "Lozinskaia, T. A.",
+    "Sitnik, T. G.",
+    "Lomovskii, A. I."
+   ],
+   "n_authors": 3,
+   "pub": "Astrophysics and Space Science",
+   "volume": "121",
+   "page": "357",
+   "doi": "10.1007/BF00653708",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986ApJ...304..695P",
+   "title": "Nucleosynthesis and Evolution of Massive Stars with Mass Loss and Overshooting",
+   "year": 1986,
+   "authors": [
+    "Prantzos, N.",
+    "Doom, C.",
+    "Arnould, M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "304",
+   "page": "695",
+   "doi": "10.1086/164208",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986JRASC..80..268U",
+   "title": "The implications of the composition and physical state of Wolf-Rayet atmospheres.",
+   "year": 1986,
+   "authors": [
+    "Underhill, A. B."
+   ],
+   "n_authors": 1,
+   "pub": "Journal of the Royal Astronomical Society of Canada",
+   "volume": "80",
+   "page": "268",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986KFNT....2...18M",
+   "title": "Fast variations in the eclipsing binary V444 Cygni spectra.",
+   "year": 1986,
+   "authors": [
+    "Marchenko, S. V.",
+    "Zhiliaev, B. E."
+   ],
+   "n_authors": 2,
+   "pub": "Kinematika i Fizika Nebesnykh Tel",
+   "volume": "2",
+   "page": "18",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986MNRAS.219..895C",
+   "title": "The velocity structure of the core of the giant HII region NGC 3603.",
+   "year": 1986,
+   "authors": [
+    "Clayton, C. A."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "219",
+   "page": "895",
+   "doi": "10.1093/mnras/219.4.895",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986MNRAS.220P..33H",
+   "title": "CO in the planetary nebulae NGC 2346 and 6720.",
+   "year": 1986,
+   "authors": [
+    "Huggins, P. J.",
+    "Healy, A. P."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "220",
+   "page": "33P",
+   "doi": "10.1093/mnras/220.1.33P",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1986PASP...98...33S",
+   "title": "Connection between nonradial pulsations and stellar winds in massive stars. II - Nonradial pulsations in massive stars, observations and oddities",
+   "year": 1986,
+   "authors": [
+    "Smith, M. A."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "98",
+   "page": "33",
+   "doi": "10.1086/131714",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

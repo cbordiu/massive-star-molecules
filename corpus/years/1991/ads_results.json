@@ -1,0 +1,372 @@
+{
+ "year": 1991,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-15T18:27:21+00:00",
+ "counts": {
+  "Q1": 18
+ },
+ "hits": [
+  {
+   "bibcode": "1991A&A...242...93M",
+   "title": "The relative numbers of Wolf-Rayet stars in galaxies with active with active star formation : the metallicity effect.",
+   "year": 1991,
+   "authors": [
+    "Maeder, A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "242",
+   "page": "93",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991A&A...243L...9Z",
+   "title": "IRAS 07027-7934 : the link between OH/IR stars and carbon-rich planetary nebulae.",
+   "year": 1991,
+   "authors": [
+    "Zijlstra, A. A.",
+    "Gaylard, M. J.",
+    "te Lintel Hekkert, P."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "243",
+   "page": "L9",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991A&A...245..548B",
+   "title": "Evolution of massive stars with variable initial compositions",
+   "year": 1991,
+   "authors": [
+    "Baraffe, I.",
+    "El Eid, M. F."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "245",
+   "page": "548",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991A&A...248..531L",
+   "title": "Wolf-Rayet stars of type WN/WC and mixing processes during core helium burning of massive stars?",
+   "year": 1991,
+   "authors": [
+    "Langer, N."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "248",
+   "page": "531",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991A&A...252..590P",
+   "title": "Evidence of an interacting stellar wind and possible high energy emissionin the open cluster Berkeley 87.",
+   "year": 1991,
+   "authors": [
+    "Polcaro, V. F.",
+    "Giovannelli, F.",
+    "Manchanda, R. K."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "252",
+   "page": "590",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991A&A...252..669L",
+   "title": "Evolution of massive stars in the Large Magellanic Cloud : models with semiconvection.",
+   "year": 1991,
+   "authors": [
+    "Langer, N."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "252",
+   "page": "669",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991A&AS...91..273N",
+   "title": "Chemical composition of Wolf-Rayet stars. I. Line intensities in 7 galactic WR stars.",
+   "year": 1991,
+   "authors": [
+    "Niedzielski, A.",
+    "Nugis, T."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "91",
+   "page": "273",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991AJ....101.1663W",
+   "title": "OB Associations in the Inner Two Kiloparsecs of M33",
+   "year": 1991,
+   "authors": [
+    "Wilson, Christine D."
+   ],
+   "n_authors": 1,
+   "pub": "The Astronomical Journal",
+   "volume": "101",
+   "page": "1663",
+   "doi": "10.1086/115796",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991Ap&SS.176....9G",
+   "title": "Planetary Nebula with a Peculiar Spectrum in the Ultraviolet - CN:3-1",
+   "year": 1991,
+   "authors": [
+    "Gurzadian, G. A.",
+    "Egikian, A. G.",
+    "Terzian, Yervant"
+   ],
+   "n_authors": 3,
+   "pub": "Astrophysics and Space Science",
+   "volume": "176",
+   "page": "9",
+   "doi": "10.1007/BF00643073",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991ApJ...366..198A",
+   "title": "On the O/Fe versus Fe/H Relationship and the Progenitors of Type I Supernovae",
+   "year": 1991,
+   "authors": [
+    "Abia, C.",
+    "Canal, R.",
+    "Isern, J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "366",
+   "page": "198",
+   "doi": "10.1086/169552",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991ApJ...371..621F",
+   "title": "New Clues to the Cassiopeia A Supernova Progenitor",
+   "year": 1991,
+   "authors": [
+    "Fesen, Robert A.",
+    "Becker, Robert H."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "371",
+   "page": "621",
+   "doi": "10.1086/169926",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991ApJ...372...67E",
+   "title": "The Molecular Interstellar Medium and the Near-Infrared Continuum of the Barred LINER NGC 6764",
+   "year": 1991,
+   "authors": [
+    "Eckart, A.",
+    "Cameron, M.",
+    "Jackson, J. M."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "372",
+   "page": "67",
+   "doi": "10.1086/169955",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991ApJ...374..516T",
+   "title": "Infrared Fluorescence of H 2 in NGC 6240: A Starburst Origin for the H 2 Luminosity",
+   "year": 1991,
+   "authors": [
+    "Tanaka, Masuo",
+    "Hasegawa, Tetsuo",
+    "Gatley, Ian"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "374",
+   "page": "516",
+   "doi": "10.1086/170140",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991ApJ...379..596B",
+   "title": "IUE Observations of NGC 1068: The Extremely Luminous Starburst Knots",
+   "year": 1991,
+   "authors": [
+    "Bruhweiler, F. C.",
+    "Truong, K. Q.",
+    "Altner, B."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "379",
+   "page": "596",
+   "doi": "10.1086/170532",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991ApJ...380..167B",
+   "title": "High-Mass Stars with Degenerate Neutron Cores",
+   "year": 1991,
+   "authors": [
+    "Biehle, Garrett T."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "380",
+   "page": "167",
+   "doi": "10.1086/170572",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991IrAJ...20...60R",
+   "title": "The Chemical Composition of the Magellanic Clouds from Stellar Studies",
+   "year": 1991,
+   "authors": [
+    "Rolleston, W. R. J."
+   ],
+   "n_authors": 1,
+   "pub": "Irish Astronomical Journal",
+   "volume": "20",
+   "page": "60",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991QJRAS..32..217M",
+   "title": "Massive stars in galaxies.",
+   "year": 1991,
+   "authors": [
+    "Maeder, Andre"
+   ],
+   "n_authors": 1,
+   "pub": "Quarterly Journal of the Royal Astronomical Society",
+   "volume": "32",
+   "page": "217",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1991RMxAA..22..197G",
+   "title": "The nuclear ring of the barred galaxy NGC 1326.",
+   "year": 1991,
+   "authors": [
+    "Garcia-Barreto, J. A.",
+    "Dettmar, R.-J.",
+    "Combes, F."
+   ],
+   "n_authors": 5,
+   "pub": "Revista Mexicana de Astronomia y Astrofisica",
+   "volume": "22",
+   "page": "197",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

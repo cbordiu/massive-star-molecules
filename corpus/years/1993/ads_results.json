@@ -1,0 +1,615 @@
+{
+ "year": 1993,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-15T18:23:10+00:00",
+ "counts": {
+  "Q1": 30
+ },
+ "hits": [
+  {
+   "bibcode": "1993A&A...267..177B",
+   "title": "The spatio-kinematic structure of the CO envelopes of evolved planetary nebulae.",
+   "year": 1993,
+   "authors": [
+    "Bachiller, R.",
+    "Huggins, P. J.",
+    "Cox, P."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "267",
+   "page": "177",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993A&A...270..345D",
+   "title": "Effect of chemical abundance on a Wolf-Rayet stellar wind driven by radiation pressure and Alfven waves",
+   "year": 1993,
+   "authors": [
+    "Dos Santos, L. C.",
+    "Jatenco-Pereira, V.",
+    "Opher, R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "270",
+   "page": "345",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993A&A...276..432V",
+   "title": "AG Carinae. III. The 1990 hot phase of the star and the physical structure of the circumstellar environment.",
+   "year": 1993,
+   "authors": [
+    "Viotti, R.",
+    "Polcaro, V. F.",
+    "Rossi, C."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "276",
+   "page": "432",
+   "doi": "10.48550/arXiv.astro-ph/9305023",
+   "doctype": "article",
+   "arxiv": "astro-ph/9305023",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993A&A...278..406M",
+   "title": "Isotopic anomalies in cosmic rays and the metallicity gradient in the galaxy.",
+   "year": 1993,
+   "authors": [
+    "Maeder, A.",
+    "Meynet, G."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "278",
+   "page": "406",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993A&AT....3..303D",
+   "title": "The luminosities of red supergiants from Wing's eight-color narrow-band infrared photometry",
+   "year": 1993,
+   "authors": [
+    "Dambis, A. K."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomical and Astrophysical Transactions",
+   "volume": "3",
+   "page": "303",
+   "doi": "10.1080/10556799308230568",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993AJ....105..499R",
+   "title": "OB Associations and Spiral Structure in the Southern Arm of M33",
+   "year": 1993,
+   "authors": [
+    "Regan, Michael W.",
+    "Wilson, Christine D."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "105",
+   "page": "499",
+   "doi": "10.1086/116448",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993AZh....70...24L",
+   "title": "The hierarchical system of the wind-blown shells around the CYG OB1-Cyg OB3 associations. The nature and kinematics of ring nebula around WR 134 (MR 100).",
+   "year": 1993,
+   "authors": [
+    "Lozinskaya, T. A.",
+    "Pravdikova, V. V.",
+    "Sitnik, T. G."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomicheskii Zhurnal",
+   "volume": "70",
+   "page": "24",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993AcA....43..329L",
+   "title": "Analyses of PNNi with [WC] Spectral Type",
+   "year": 1993,
+   "authors": [
+    "Leuenhagen, U.",
+    "Koesterke, L.",
+    "Hamann, W.-R."
+   ],
+   "n_authors": 3,
+   "pub": "Acta Astronomica",
+   "volume": "43",
+   "page": "329",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993Ap&SS.205...29E",
+   "title": "The starburst in the Wolf-Rayet nucleus of the Liner NGC 6764",
+   "year": 1993,
+   "authors": [
+    "Eckart, A.",
+    "Cameron, M.",
+    "Genzel, R."
+   ],
+   "n_authors": 5,
+   "pub": "Astrophysics and Space Science",
+   "volume": "205",
+   "page": "29",
+   "doi": "10.1007/BF00657953",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993Ap&SS.205..123P",
+   "title": "Nitrogen and Helium Pollution in HII Galaxies and AGNS / Active Galactic Nuclei",
+   "year": 1993,
+   "authors": [
+    "Pagel, B. E. J."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "205",
+   "page": "123",
+   "doi": "10.1007/BF00657966",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993ApJ...403...65M",
+   "title": "Chemical Evolution of Irregular Galaxies and the Primordial 4He Abundance",
+   "year": 1993,
+   "authors": [
+    "Mathews, G. J.",
+    "Boyd, R. N.",
+    "Fuller, G. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "403",
+   "page": "65",
+   "doi": "10.1086/172183",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993ApJ...403..581K",
+   "title": "NGC 4945: A Postburst Infrared Galaxy",
+   "year": 1993,
+   "authors": [
+    "Koornneef, Jan"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "403",
+   "page": "581",
+   "doi": "10.1086/172229",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993ApJ...415..820T",
+   "title": "Evidence for Hydrated Silicates toward SN 1987A",
+   "year": 1993,
+   "authors": [
+    "Timmermann, Ralf",
+    "Larson, Harold P."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "415",
+   "page": "820",
+   "doi": "10.1086/173204",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993ApJ...416..372M",
+   "title": "The Spectrum of EZ Canis Majoris (HD 50896) to the Lyman Limit with the Hopkins Ultraviolet Telescope",
+   "year": 1993,
+   "authors": [
+    "McCandliss, Stephan R.",
+    "Buss, Richard H., Jr.",
+    "Blair, William P."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "416",
+   "page": "372",
+   "doi": "10.1086/173241",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993ApJ...418..123R",
+   "title": "Tracing the Stellar Mass in M51",
+   "year": 1993,
+   "authors": [
+    "Rix, Hans-Walter",
+    "Rieke, Marcia J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "418",
+   "page": "123",
+   "doi": "10.1086/173376",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993ApJ...418..749R",
+   "title": "Synthetic UV Lines of Si IV, C IV, and He II from a Population of Massive Stars in Starburst Galaxies",
+   "year": 1993,
+   "authors": [
+    "Robert, Carmelle",
+    "Leitherer, Claus",
+    "Heckman, Timothy M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "418",
+   "page": "749",
+   "doi": "10.1086/173432",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993JASS...10...25S",
+   "title": "Infrared Model Spectra for Evolving Red Supergiants",
+   "year": 1993,
+   "authors": [
+    "Suh, Kyung-Woo"
+   ],
+   "n_authors": 1,
+   "pub": "Journal of Astronomy and Space Sciences",
+   "volume": "10",
+   "page": "25",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993MNRAS.260..221M",
+   "title": "Modelling of X-ray emission from WR+0 binary systems.",
+   "year": 1993,
+   "authors": [
+    "Myasnikov, A. V.",
+    "Zhekov, S. A."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "260",
+   "page": "221",
+   "doi": "10.1093/mnras/260.1.221",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993MNRAS.264...50K",
+   "title": "The stability of massive stars and its dependence on metallicity and opacity.",
+   "year": 1993,
+   "authors": [
+    "Kiriakidis, M.",
+    "Fricke, K. J.",
+    "Glatzel, W."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "264",
+   "page": "50",
+   "doi": "10.1093/mnras/264.1.50",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993Metic..28..490A",
+   "title": "Interstellar Grains in Primitive Meteorites: Diamond, Silicon Carbide, and Graphite",
+   "year": 1993,
+   "authors": [
+    "Anders, Edward",
+    "Zinner, Ernst"
+   ],
+   "n_authors": 2,
+   "pub": "Meteoritics",
+   "volume": "28",
+   "page": "490",
+   "doi": "10.1111/j.1945-5100.1993.tb00274.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993PASP..105..320E",
+   "title": "Chemical Abundances in Wolf-Rayet Ring Nebulae: Implications for Nucleosynthesis and Stellar Evolution",
+   "year": 1993,
+   "authors": [
+    "Esteban, Cesar"
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "105",
+   "page": "320",
+   "doi": "10.1086/133151",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993PASP..105..999R",
+   "title": "Mapping the Stellar Backbones of Spiral Galaxies",
+   "year": 1993,
+   "authors": [
+    "Rix, Hans-Walter"
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "105",
+   "page": "999",
+   "doi": "10.1086/133272",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993SSRv...66...85C",
+   "title": "Observations of the atmospheres and winds of O-stars, LBV's and Wolf-Rayet stars",
+   "year": 1993,
+   "authors": [
+    "Crowther, Paul A.",
+    "Willis, Allan J."
+   ],
+   "n_authors": 2,
+   "pub": "Space Science Reviews",
+   "volume": "66",
+   "page": "85",
+   "doi": "10.1007/BF00771051",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993SSRv...66..127L",
+   "title": "The chemical composition of B-supergiant atmospheres",
+   "year": 1993,
+   "authors": [
+    "Lennon, D. J."
+   ],
+   "n_authors": 1,
+   "pub": "Space Science Reviews",
+   "volume": "66",
+   "page": "127",
+   "doi": "10.1007/BF00771053",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993SSRv...66..207L",
+   "title": "The atmospheric composition, extinction and luminosity of the LBV star R71",
+   "year": 1993,
+   "authors": [
+    "Lennon, D. J.",
+    "Wobig, D.",
+    "Kudritzki, R.-P."
+   ],
+   "n_authors": 4,
+   "pub": "Space Science Reviews",
+   "volume": "66",
+   "page": "207",
+   "doi": "10.1007/BF00771067",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993SSRv...66..237H",
+   "title": "Spectral analyses of Wolf-Rayet stars: Theory, results, conclusions",
+   "year": 1993,
+   "authors": [
+    "Hamann, Wolf-Rainer"
+   ],
+   "n_authors": 1,
+   "pub": "Space Science Reviews",
+   "volume": "66",
+   "page": "237",
+   "doi": "10.1007/BF00771073",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993SSRv...66..271C",
+   "title": "Tailored analyses of 24 Galactic WN stars",
+   "year": 1993,
+   "authors": [
+    "Crowther, Paul A.",
+    "Smith, Linda J.",
+    "Hillier, D. John"
+   ],
+   "n_authors": 3,
+   "pub": "Space Science Reviews",
+   "volume": "66",
+   "page": "271",
+   "doi": "10.1007/BF00771076",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993SSRv...66..277K",
+   "title": "Oxygen and carbon abundances for the WO stars",
+   "year": 1993,
+   "authors": [
+    "Kingsburgh, Robin L.",
+    "Barlow, M. J.",
+    "Storey, P. J."
+   ],
+   "n_authors": 3,
+   "pub": "Space Science Reviews",
+   "volume": "66",
+   "page": "277",
+   "doi": "10.1007/BF00771077",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993SSRv...66..349M",
+   "title": "Massive single star evolution: A comparison with observations",
+   "year": 1993,
+   "authors": [
+    "Maeder, A."
+   ],
+   "n_authors": 1,
+   "pub": "Space Science Reviews",
+   "volume": "66",
+   "page": "349",
+   "doi": "10.1007/BF00771084",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1993SSRv...66..425W",
+   "title": "The evolution of massive stars to explosion",
+   "year": 1993,
+   "authors": [
+    "Wheeler, J. C.",
+    "Swartz, D. A."
+   ],
+   "n_authors": 2,
+   "pub": "Space Science Reviews",
+   "volume": "66",
+   "page": "425",
+   "doi": "10.1007/BF00771096",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

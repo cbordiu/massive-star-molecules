@@ -1,0 +1,729 @@
+{
+ "year": 1994,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-14T16:54:21+00:00",
+ "counts": {
+  "Q1": 35
+ },
+ "hits": [
+  {
+   "bibcode": "1994A&A...281..184H",
+   "title": "Non-LTE spectral analyses of Wolf-Rayer stars : the nitrogen spectrum of the WN6 prototype HD 192163 (WR 136).",
+   "year": 1994,
+   "authors": [
+    "Hamann, W.-R.",
+    "Wessolowski, U.",
+    "Koesterke, L."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "281",
+   "page": "184",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994A&A...281L..93B",
+   "title": "Detection of the lambda 609 mu.m line of neutral atomic carbon in the Ring nebula.",
+   "year": 1994,
+   "authors": [
+    "Bachiller, R.",
+    "Huggins, P. J.",
+    "Cox, P."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "281",
+   "page": "L93",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994A&A...285..247B",
+   "title": "Molecular observations of O- and C-rich circumstellar envelopes",
+   "year": 1994,
+   "authors": [
+    "Bujarrabal, V.",
+    "Fuente, A.",
+    "Omont, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "285",
+   "page": "247",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994A&A...287..113D",
+   "title": "Turbulent diffusive mixing in early B-type main sequence stars.",
+   "year": 1994,
+   "authors": [
+    "Denissenkov, P. A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "287",
+   "page": "113",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994A&A...291..261C",
+   "title": "The occurrence of H_2_O masers in HII regions.",
+   "year": 1994,
+   "authors": [
+    "Codella, C.",
+    "Felli, M.",
+    "Natale, V."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "291",
+   "page": "261",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994A&A...292..463D",
+   "title": "Massive close binary evolution in the Galaxy and in the Magellanic Clouds.",
+   "year": 1994,
+   "authors": [
+    "De Loore, C.",
+    "Vanbeveren, D."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "292",
+   "page": "463",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994AJ....107..747G",
+   "title": "Search for CO Absorption Bands in IUE Far-Ultraviolet Spectra of Cool Stars",
+   "year": 1994,
+   "authors": [
+    "Gessner, S. E.",
+    "Carpenter, K. G.",
+    "Robinson, R. D."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "107",
+   "page": "747",
+   "doi": "10.1086/116894",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994Ap&SS.216...55M",
+   "title": "First wavelet analysis of emission line variations in Wolf-Rayet stars: Turbulence in Hot-Star Outflows",
+   "year": 1994,
+   "authors": [
+    "Moffat, A. F. J.",
+    "Lepine, S.",
+    "Henriksen, R. N."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "216",
+   "page": "55",
+   "doi": "10.1007/BF00982468",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994Ap&SS.216..281M",
+   "title": "An Evolutionary Model for the Wolf Rayet Nebula NGC 2539",
+   "year": 1994,
+   "authors": [
+    "Meaburn, J.",
+    "Dyson, J. E.",
+    "Goudis, C. D."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "216",
+   "page": "281",
+   "doi": "10.1007/BF00982505",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994Ap&SS.221..137R",
+   "title": "Optical Spectroscopy of Inhomogeneities in the Winds of Wolf-Rayet Stars",
+   "year": 1994,
+   "authors": [
+    "Robert, Carmelle"
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "221",
+   "page": "137",
+   "doi": "10.1007/BF01091148",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...421..101D",
+   "title": "A Near-Infrared Spectroscopic Study of the Luminous Merger NGC 3256. I. Constraints on the Initial Mass Function of the Starburst",
+   "year": 1994,
+   "authors": [
+    "Doyon, Rene",
+    "Joseph, R. D.",
+    "Wright, G. S."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "421",
+   "page": "101",
+   "doi": "10.1086/173629",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...421..310M",
+   "title": "Clumping and Mass Loss in Hot Star Winds",
+   "year": 1994,
+   "authors": [
+    "Moffat, Anthony F. J.",
+    "Robert, Carmelle"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "421",
+   "page": "310",
+   "doi": "10.1086/173648",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...421..600K",
+   "title": "The Bipolar Symmetry of Ring-like Planetary Nebulae: Molecular Hydrogen Emission from Halos",
+   "year": 1994,
+   "authors": [
+    "Kastner, Joel H.",
+    "Gatley, Ian",
+    "Merrill, K. M."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "421",
+   "page": "600",
+   "doi": "10.1086/173675",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...424..181C",
+   "title": "Chemical Evolution of the Solar Neighborhood with Yields Dependent on Metallicity",
+   "year": 1994,
+   "authors": [
+    "Carigi, Leticia"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "424",
+   "page": "181",
+   "doi": "10.1086/173881",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...425...72K",
+   "title": "Near-Infrared Spectral Imaging of NGC 1808: Probing the Starburst",
+   "year": 1994,
+   "authors": [
+    "Krabbe, A.",
+    "Sternberg, A.",
+    "Genzel, R."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "425",
+   "page": "72",
+   "doi": "10.1086/173964",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...425..687Z",
+   "title": "High-Resolution Far-Infrared Observations of the Ring Nebula",
+   "year": 1994,
+   "authors": [
+    "Zhang, C. Y.",
+    "Harvey, P. M.",
+    "Smith, Beverly J."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "425",
+   "page": "687",
+   "doi": "10.1086/174014",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...426..366L",
+   "title": "Cosmic-Ray Isotopic Composition of C, N, O, Ne, Mg, SI Nuclei in the Energy Range 50--200 MeV per Nucleon Measured by the Voyager Spacecraft during the Solar Minimum Period",
+   "year": 1994,
+   "authors": [
+    "Lukasiak, A.",
+    "Ferrando, P.",
+    "McDonald, F. B."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "426",
+   "page": "366",
+   "doi": "10.1086/174072",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...427..232F",
+   "title": "Composition of Interstellar Clouds in the Disk and Halo. II. gamma 2 Velorum",
+   "year": 1994,
+   "authors": [
+    "Fitzpatrick, Edward L.",
+    "Spitzer, Lyman, Jr."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "427",
+   "page": "232",
+   "doi": "10.1086/174136",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...428..329C",
+   "title": "GHRS Observations of Cool, Low-Gravity Stars. I. The Far-Ultraviolet Spectrum of alpha Orionis (M2 Iab)",
+   "year": 1994,
+   "authors": [
+    "Carpenter, Kenneth G.",
+    "Robinson, Richard D.",
+    "Wahlgren, Glenn M."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "428",
+   "page": "329",
+   "doi": "10.1086/174244",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...429..710B",
+   "title": "On the X-Ray Spectrum of Kepler's Supernova Remnant",
+   "year": 1994,
+   "authors": [
+    "Borkowski, Kazimierz J.",
+    "Sarazin, Craig L.",
+    "Blondin, John M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "429",
+   "page": "710",
+   "doi": "10.1086/174355",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...430..667B",
+   "title": "The Cosmic Abundance of 3He. III. Improved Line Parameters for Selected Sources",
+   "year": 1994,
+   "authors": [
+    "Balser, Dana S.",
+    "Bania, T. M.",
+    "Brockway, Charles J."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "430",
+   "page": "667",
+   "doi": "10.1086/174439",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...430..870H",
+   "title": "Carbon, Nitrogen, Magnesium, Silicon, and Titanium Isotopic Compositions of Single Interstellar Silicon Carbide Grains from the Murchison Carbonaceous Chondrite",
+   "year": 1994,
+   "authors": [
+    "Hoppe, Peter",
+    "Amari, Sachiko",
+    "Zinner, Ernst"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "430",
+   "page": "870",
+   "doi": "10.1086/174458",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...431L..13L",
+   "title": "Stellar Kinematics in the Nucleus of NGC 6240: A Massive Galaxy Revealed",
+   "year": 1994,
+   "authors": [
+    "Lester, Dan F.",
+    "Gaffney, Niall I."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "431",
+   "page": "L13",
+   "doi": "10.1086/187461",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...437..239G",
+   "title": "Violent Star Formation in NGC 2363",
+   "year": 1994,
+   "authors": [
+    "Gonzalez-Delgado, Rosa M.",
+    "Perez, Enrique",
+    "Tenorio-Tagle, Guillermo"
+   ],
+   "n_authors": 13,
+   "pub": "The Astrophysical Journal",
+   "volume": "437",
+   "page": "239",
+   "doi": "10.1086/174992",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994ApJS...95..517B",
+   "title": "Formation and Evolution of Massive Stars",
+   "year": 1994,
+   "authors": [
+    "Beech, Martin",
+    "Mitalas, R."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "95",
+   "page": "517",
+   "doi": "10.1086/192109",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994Icar..112..303A",
+   "title": "Kupier Prize Lecture: Sources of Solar-System Carbon",
+   "year": 1994,
+   "authors": [
+    "Anders, Edward",
+    "Zinner, Ernst"
+   ],
+   "n_authors": 2,
+   "pub": "Icarus",
+   "volume": "112",
+   "page": "303",
+   "doi": "10.1006/icar.1994.1185",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994MNRAS.268..821L",
+   "title": "Infrared spectroscopy of Wolf-Rayet galaxies.",
+   "year": 1994,
+   "authors": [
+    "Lumsden, S. L.",
+    "Puxley, P. J.",
+    "Doherty, R. M."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "268",
+   "page": "821",
+   "doi": "10.1093/mnras/268.3.821",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994MNRAS.270..121H",
+   "title": "A possible criterion for envelope ejection in asymptotic giant branch or first giant branch stars.",
+   "year": 1994,
+   "authors": [
+    "Han, Z.",
+    "Podsiadlowski, P.",
+    "Eggleton, P. P."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "270",
+   "page": "121",
+   "doi": "10.1093/mnras/270.1.121",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994MNRAS.270..958Y",
+   "title": "Circumstellar envelope structure of late-type stars as revealed by MERLIN observations of 22-GHz water masers.",
+   "year": 1994,
+   "authors": [
+    "Yates, J. A.",
+    "Cohen, R. J."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "270",
+   "page": "958",
+   "doi": "10.1093/mnras/270.4.958",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994Metic..29Q.512N",
+   "title": "Dust from Oxygen-rich Stars",
+   "year": 1994,
+   "authors": [
+    "Nittler, L.",
+    "Alexander, C.",
+    "Gao, X."
+   ],
+   "n_authors": 5,
+   "pub": "Meteoritics",
+   "volume": "29",
+   "page": "512",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994Metic..29R.437A",
+   "title": "Isotopic Studies of High-Density Interstellar Graphite from the Murchison Meteorite",
+   "year": 1994,
+   "authors": [
+    "Allegre, C. J."
+   ],
+   "n_authors": 1,
+   "pub": "Meteoritics",
+   "volume": "29",
+   "page": "437",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994Metic..29R.510N",
+   "title": "On the Origin of Surface Morphologies of Saturn's Icy Moons",
+   "year": 1994,
+   "authors": [
+    "Nichols, R. H., Jr.",
+    "Kehm, K.",
+    "Brazzle, R."
+   ],
+   "n_authors": 6,
+   "pub": "Meteoritics",
+   "volume": "29",
+   "page": "510",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994OAP.....7..147K",
+   "title": "Abundances of Helium and Other Elements in Atmospheres of Classical Cepheids",
+   "year": 1994,
+   "authors": [
+    "Kovtyukh, V. V.",
+    "Komarov, N. S.",
+    "Depenchuk, E. A."
+   ],
+   "n_authors": 3,
+   "pub": "Odessa Astronomical Publications",
+   "volume": "7",
+   "page": "147",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994PASP..106...25G",
+   "title": "OB Associations: Massive Stars in Context",
+   "year": 1994,
+   "authors": [
+    "Garmany, Catharine D."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "106",
+   "page": "25",
+   "doi": "10.1086/133338",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1994RMxAA..28...27P",
+   "title": "LM1-64: a high excitation planetary nebula with WR nucleus in the LMC.",
+   "year": 1994,
+   "authors": [
+    "Peña, M.",
+    "Olguín, L.",
+    "Ruiz, M. T."
+   ],
+   "n_authors": 4,
+   "pub": "Revista Mexicana de Astronomia y Astrofisica",
+   "volume": "28",
+   "page": "27",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

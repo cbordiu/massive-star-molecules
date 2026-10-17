@@ -1,0 +1,396 @@
+{
+ "year": 1990,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-16T16:41:22+00:00",
+ "counts": {
+  "Q1": 19
+ },
+ "hits": [
+  {
+   "bibcode": "1990A&A...227..515E",
+   "title": "Spatially resolved spectroscopy of WR ring nebulae. I. NGC 2359 and RCW 78.",
+   "year": 1990,
+   "authors": [
+    "Esteban, C.",
+    "Vilchez, J. M.",
+    "Manchado, A."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "227",
+   "page": "515",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990A&A...233..427R",
+   "title": "The iron abundance in the galaxy.",
+   "year": 1990,
+   "authors": [
+    "Rocca-Volmerange, B.",
+    "Schaeffer, R."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "233",
+   "page": "427",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990A&A...234...99H",
+   "title": "Star formation in the irregular galaxy IC 4662.",
+   "year": 1990,
+   "authors": [
+    "Heydari-Malayeri, M.",
+    "Melnick, J.",
+    "Martin, J.-M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "234",
+   "page": "99",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990A&A...234L..15S",
+   "title": "Galactic production of Al-26 - Wolf-Rayet stars against type-II supernovae",
+   "year": 1990,
+   "authors": [
+    "Signore, M.",
+    "Dupraz, C."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "234",
+   "page": "L15",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990A&A...235..103B",
+   "title": "Blue Magellanic clusters : near-infrared spectral evolution.",
+   "year": 1990,
+   "authors": [
+    "Bica, E.",
+    "Alloin, D.",
+    "Santos, J. F. C., Jr."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "235",
+   "page": "103",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990A&A...236L..21H",
+   "title": "A peculiar high density HII blob ejected by a WC9 star in the Large Magellanic Cloud.",
+   "year": 1990,
+   "authors": [
+    "Heydari-Malayeri, M.",
+    "Melnick, J.",
+    "van Drom, E."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "236",
+   "page": "L21",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990AJ.....99.1953P",
+   "title": "Spectrophotometry of Several Yellow Supergiants",
+   "year": 1990,
+   "authors": [
+    "Patterson, Robert S."
+   ],
+   "n_authors": 1,
+   "pub": "The Astronomical Journal",
+   "volume": "99",
+   "page": "1953",
+   "doi": "10.1086/115477",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990AJ....100..431C",
+   "title": "The Distribution of Massive Stars in the Galaxy. I. The Wolf-Rayet Stars",
+   "year": 1990,
+   "authors": [
+    "Conti, Peter S.",
+    "Vacca, William D."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "100",
+   "page": "431",
+   "doi": "10.1086/115528",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990AJ....100..511H",
+   "title": "The Molecular Envelopes of Evolved Planetary Nebulae",
+   "year": 1990,
+   "authors": [
+    "Healy, A. P.",
+    "Huggins, P. J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "100",
+   "page": "511",
+   "doi": "10.1086/115532",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990AZh....67.1152L",
+   "title": "Infrared shell in the Cyg X-Cyg OB 1 region",
+   "year": 1990,
+   "authors": [
+    "Lozinskaya, T. A.",
+    "Repin, S. V."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomicheskii Zhurnal",
+   "volume": "67",
+   "page": "1152",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990Ap&SS.170..361A",
+   "title": "The Early Nucleosynthesis of O and FE",
+   "year": 1990,
+   "authors": [
+    "Abia, C.",
+    "Canal, R.",
+    "Isern, J."
+   ],
+   "n_authors": 3,
+   "pub": "Astrophysics and Space Science",
+   "volume": "170",
+   "page": "361",
+   "doi": "10.1007/BF00652693",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990Ap&SS.171..195B",
+   "title": "Molecular Gas in Young Planetary Nebulae",
+   "year": 1990,
+   "authors": [
+    "Bachiller, R.",
+    "Bujarrabal, V.",
+    "Martin-Pintado, J."
+   ],
+   "n_authors": 5,
+   "pub": "Astrophysics and Space Science",
+   "volume": "171",
+   "page": "195",
+   "doi": "10.1007/BF00646845",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990ApJ...352..544L",
+   "title": "A Near-Infrared Spectroscopic Study of the Starburst Core of M82",
+   "year": 1990,
+   "authors": [
+    "Lester, D. F.",
+    "Carr, J. S.",
+    "Joy, M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "352",
+   "page": "544",
+   "doi": "10.1086/168557",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990ApJ...356L..59Z",
+   "title": "Molecules in NGC 6781 and Other Ringlike Planetary Nebulae",
+   "year": 1990,
+   "authors": [
+    "Zuckerman, B.",
+    "Kastner, J. H.",
+    "Balick, Bruce"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "356",
+   "page": "L59",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990ApJ...362..652S",
+   "title": "A New Self-consistent Model of Circumstellar CO Emission for Deriving Mass-Loss Rates in Red Giants. I. The Carbon-rich Star U Camelopardalis",
+   "year": 1990,
+   "authors": [
+    "Sahai, R."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "362",
+   "page": "652",
+   "doi": "10.1086/169303",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990ApJ...363..119F",
+   "title": "The H-R Diagram of the Large Magellanic Cloud and Implications for Stellar Evolution",
+   "year": 1990,
+   "authors": [
+    "Fitzpatrick, Edward L.",
+    "Garmany, Catharine D."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "363",
+   "page": "119",
+   "doi": "10.1086/169322",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990FCPh...14..321H",
+   "title": "Formation and Early Evolution of Massive Stars",
+   "year": 1990,
+   "authors": [
+    "Henning, Th."
+   ],
+   "n_authors": 1,
+   "pub": "Fundamentals of Cosmic Physics",
+   "volume": "14",
+   "page": "321",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990Natur.343..238I",
+   "title": "Unusually low heavy-element abundance found in the blue compact dwarf galaxy SBS0335-052",
+   "year": 1990,
+   "authors": [
+    "Izotov, Iu. I.",
+    "Guseva, N. G.",
+    "Lipovetskii, V. A."
+   ],
+   "n_authors": 5,
+   "pub": "Nature",
+   "volume": "343",
+   "page": "238",
+   "doi": "10.1038/343238a0",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1990RMxAA..20...85K",
+   "title": "The IUE spectrum of the Wolf-Rayet system HD 193077.",
+   "year": 1990,
+   "authors": [
+    "Koenigsberger, G."
+   ],
+   "n_authors": 1,
+   "pub": "Revista Mexicana de Astronomia y Astrofisica",
+   "volume": "20",
+   "page": "85",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

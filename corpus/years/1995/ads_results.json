@@ -1,0 +1,686 @@
+{
+ "year": 1995,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-14T16:51:09+00:00",
+ "counts": {
+  "Q1": 33
+ },
+ "hits": [
+  {
+   "bibcode": "1995A&A...293..172C",
+   "title": "Fundamental parameters of Wolf-Rayet stars. I. Ofpe/WN9 stars.",
+   "year": 1995,
+   "authors": [
+    "Crowther, P. A.",
+    "Hillier, D. J.",
+    "Smith, L. J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "293",
+   "page": "172",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...294..529H",
+   "title": "The distance to the Wolf-Rayet star HD 50896.",
+   "year": 1995,
+   "authors": [
+    "Howarth, Ian D.",
+    "Schmutz, Werner"
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "294",
+   "page": "529",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...295...75K",
+   "title": "Properties of the WO Wolf-Rayet stars.",
+   "year": 1995,
+   "authors": [
+    "Kingsburgh, R. L.",
+    "Barlow, M. J.",
+    "Storey, P. J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "295",
+   "page": "75",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...298..445D",
+   "title": "COMPTEL observations of Galactic ^26^Al emission.",
+   "year": 1995,
+   "authors": [
+    "Diehl, R.",
+    "Dupraz, C.",
+    "Bennett, K."
+   ],
+   "n_authors": 15,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "298",
+   "page": "445",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...299..503K",
+   "title": "Spectral analyses of 25 Galactic Wolf-Rayet stars of the carbon sequence.",
+   "year": 1995,
+   "authors": [
+    "Koesterke, L.",
+    "Hamann, W.-R."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "299",
+   "page": "503",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...300...78E",
+   "title": "The chemical enrichment by massive stars in Wolf-Rayet galaxies.",
+   "year": 1995,
+   "authors": [
+    "Esteban, C.",
+    "Peimbert, M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "300",
+   "page": "78",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...300..237N",
+   "title": "Chemical composition of Wolf-Rayet stars. II. Hydrogen-to-helium ratio.",
+   "year": 1995,
+   "authors": [
+    "Nugis, T.",
+    "Niedzielski, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "300",
+   "page": "237",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...301...55O",
+   "title": "Red supergiants as starburst tracers in galactic nuclei.",
+   "year": 1995,
+   "authors": [
+    "Oliva, E.",
+    "Origlia, L.",
+    "Kotilainen, J. K."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "301",
+   "page": "55",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...302..457C",
+   "title": "Fundamental parameters of Wolf-Rayet stars. IV. Weak-lined WNE stars.",
+   "year": 1995,
+   "authors": [
+    "Crowther, P. A.",
+    "Smith, L. J.",
+    "Hillier, D. J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "302",
+   "page": "457",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...302..830S",
+   "title": "A detailed study of a very late WN star in M 33.",
+   "year": 1995,
+   "authors": [
+    "Smith, L. J.",
+    "Crowther, P. A.",
+    "Willis, A. J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "302",
+   "page": "830",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...303..893G",
+   "title": "On the status of planetary nebulae with WR-type nuclei.",
+   "year": 1995,
+   "authors": [
+    "Gorny, S. K.",
+    "Stasińska, G."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "303",
+   "page": "893",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...304..269C",
+   "title": "Fundamental parameters of Wolf-Rayet stars. V. The nature of the WN/C star WR 8.",
+   "year": 1995,
+   "authors": [
+    "Crowther, P. A.",
+    "Smith, L. J.",
+    "Willis, A. J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "304",
+   "page": "269",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995AJ....110..116K",
+   "title": "Aperture Synthesis Observations of Molecular and Atomic Gas in the Wolf- Rayet Starburst Galaxy",
+   "year": 1995,
+   "authors": [
+    "Kobulnicky, Henry A.",
+    "Dickey, John M.",
+    "Sargent, Anneila I."
+   ],
+   "n_authors": 5,
+   "pub": "The Astronomical Journal",
+   "volume": "110",
+   "page": "116",
+   "doi": "10.1086/117500",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995AJ....110.2610A",
+   "title": "Near-Infrared Spectra of ARP 220: Spatially Resolved CO Absorption in the Inner Kiloparsec",
+   "year": 1995,
+   "authors": [
+    "Armus, L.",
+    "Neugebauer, G.",
+    "Soifer, B. T."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "110",
+   "page": "2610",
+   "doi": "10.1086/117718",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995AdSpR..15f..59S",
+   "title": "Ultra heavy nuclei in the source composition of cosmic rays",
+   "year": 1995,
+   "authors": [
+    "Sakurai, K."
+   ],
+   "n_authors": 1,
+   "pub": "Advances in Space Research",
+   "volume": "15",
+   "page": "59",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995Ap&SS.224..271S",
+   "title": "Detection of H<SUB>2</SUB> emission towards the wolf-rayet nebula NGC 2359",
+   "year": 1995,
+   "authors": [
+    "St-Louis, N.",
+    "Doyon, R.",
+    "Chagnon, F."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "224",
+   "page": "271",
+   "doi": "10.1007/BF00667857",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...438..950C",
+   "title": "On the Wind-powered Nebula NGC 2359 and the WN Star HD 56925",
+   "year": 1995,
+   "authors": [
+    "Chen, Yang",
+    "Wang, Zhen-Ru",
+    "Qu, Qin-Yue"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "438",
+   "page": "950",
+   "doi": "10.1086/175136",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...439..604G",
+   "title": "The Starburst Galaxy NGC 7714",
+   "year": 1995,
+   "authors": [
+    "Gonzalez-Delgado, Rosa M.",
+    "Perez, Enrique",
+    "Diaz, Angeles I."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "439",
+   "page": "604",
+   "doi": "10.1086/175201",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...440L..57C",
+   "title": "Understanding COMPTEL 26Al 1.8 MeV Map Features",
+   "year": 1995,
+   "authors": [
+    "Chen, Wan",
+    "Gehrels, Neil",
+    "Diehl, Roland"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "440",
+   "page": "L57",
+   "doi": "10.1086/187760",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...441..343P",
+   "title": "Time-dependent Behavior and Physical Conditions of the LMC Planetary Nebula N66",
+   "year": 1995,
+   "authors": [
+    "Pena, M.",
+    "Peimbert, M.",
+    "Torres-Peimbert, S."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "441",
+   "page": "343",
+   "doi": "10.1086/175359",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...448..416M",
+   "title": "Detection of Ammonia Emission toward Oxygen-rich Evolved Stars",
+   "year": 1995,
+   "authors": [
+    "Menten, Karl M.",
+    "Alcolea, Javier"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "448",
+   "page": "416",
+   "doi": "10.1086/175971",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...448..426S",
+   "title": "High-Velocity Gas Associated with the Massive, Evolved Star G25.5+0.2",
+   "year": 1995,
+   "authors": [
+    "Shepherd, D. S.",
+    "Churchwell, E.",
+    "Goss, W. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "448",
+   "page": "426",
+   "doi": "10.1086/175972",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...450..111D",
+   "title": "Near-Infrared Imaging and Spectroscopy of the Bright IRAS Galaxy VV 114",
+   "year": 1995,
+   "authors": [
+    "Doyon, Rene",
+    "Nadeau, Daniel",
+    "Joseph, R. D."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "450",
+   "page": "111",
+   "doi": "10.1086/176123",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...450L..67M",
+   "title": "Discovery of Strong Vibrationally Excited Water Masers at 658 GHz Toward Evolved Stars",
+   "year": 1995,
+   "authors": [
+    "Menten, Karl M.",
+    "Young, Ken"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "450",
+   "page": "L67",
+   "doi": "10.1086/316776",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...453..685A",
+   "title": "Determination of the Galactic 26Al Source Distribution with a Novel Imaging Telescope",
+   "year": 1995,
+   "authors": [
+    "Aprile, E.",
+    "Chupp, E. L.",
+    "Bolotnikov, A."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "453",
+   "page": "685",
+   "doi": "10.1086/176430",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...454..623K",
+   "title": "The Central Region in M100: Observations and Modeling",
+   "year": 1995,
+   "authors": [
+    "Knapen, J. H.",
+    "Beckman, J. E.",
+    "Heller, C. H."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "454",
+   "page": "623",
+   "doi": "10.1086/176516",
+   "doctype": "article",
+   "arxiv": "astro-ph/9506098",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...455..125W",
+   "title": "The Star Formation Histories and Efficiencies of Two Giant H II Regions in M33",
+   "year": 1995,
+   "authors": [
+    "Wilson, Christine D.",
+    "Matthews, Brenda C."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "455",
+   "page": "125",
+   "doi": "10.1086/176561",
+   "doctype": "article",
+   "arxiv": "astro-ph/9506104",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995ApJS...99..659V",
+   "title": "Atmospheric Parameters and LTE Abundances for 22 Galactic, A-Type Supergiants",
+   "year": 1995,
+   "authors": [
+    "Venn, Kim A."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "99",
+   "page": "659",
+   "doi": "10.1086/192201",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995MNRAS.273..973H",
+   "title": "The optical spectrum of NGC 7009 - II. A high-excitation bright ring region on the minor axis",
+   "year": 1995,
+   "authors": [
+    "Hyung, Siek",
+    "Aller, Lawrence H."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "273",
+   "page": "973",
+   "doi": "10.1093/mnras/273.4.973",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995MNRAS.276.1101A",
+   "title": "The nebular spectrum of BD+303639, 0.36-1.05 mum",
+   "year": 1995,
+   "authors": [
+    "Aller, Lawrence H.",
+    "Hyung, Siek"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "276",
+   "page": "1101",
+   "doi": "10.1093/mnras/276.4.1101",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995Metic..30..209Z",
+   "title": "Interstellar graphite in meteorites: Isotopic compositions and structural properties of single graphite grains from Murchison",
+   "year": 1995,
+   "authors": [
+    "Zinner, E.",
+    "Amari, S.",
+    "Wopenka, B."
+   ],
+   "n_authors": 4,
+   "pub": "Meteoritics",
+   "volume": "30",
+   "page": "209",
+   "doi": "10.1111/j.1945-5100.1995.tb01115.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995PASP..107.1130G",
+   "title": "On the Relationship between Star Formation and Activity in Galaxies",
+   "year": 1995,
+   "authors": [
+    "Gonzalez Delgado, Rosa M."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "107",
+   "page": "1130",
+   "doi": "10.1086/133669",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1995PThPh..94..663H",
+   "title": "Supernova Nucleosynthesis in Massive Stars",
+   "year": 1995,
+   "authors": [
+    "Hashimoto, M."
+   ],
+   "n_authors": 1,
+   "pub": "Progress of Theoretical Physics",
+   "volume": "94",
+   "page": "663",
+   "doi": "10.1143/PTP.94.663",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "year": 1987,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 7 (2026-10-02)",
+ "run": "2026-10-16T16:53:49+00:00",
+ "counts": {
+  "Q1": 11
+ },
+ "hits": [
+  {
+   "bibcode": "1987A&A...171L...1L",
+   "title": "The origin of the different Wolf-Rayet subtypes.",
+   "year": 1987,
+   "authors": [
+    "Langer, N."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "171",
+   "page": "L1",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987A&A...173..247M",
+   "title": "Changes of surface chemistry for standard massive star evolution : cartography in the HR diagram.",
+   "year": 1987,
+   "authors": [
+    "Maeder, A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "173",
+   "page": "247",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987A&A...182..243M",
+   "title": "Grids of evolutionary models of massive stars with mass loss and overshooting - Properties of Wolf-Rayet stars sensitive to overshooting.",
+   "year": 1987,
+   "authors": [
+    "Maeder, A.",
+    "Meynet, G."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "182",
+   "page": "243",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987AJ.....93.1137W",
+   "title": "High-Resolution CCD Spectra of Stars in Globular Clusters. III. M4, M13, and M22",
+   "year": 1987,
+   "authors": [
+    "Wallerstein, George",
+    "Leep, E. Myckky",
+    "Oke, J. B."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "93",
+   "page": "1137",
+   "doi": "10.1086/114396",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987AJ.....94.1538M",
+   "title": "The Spectra of Extra-Galactic Wolf-Rayet Stars",
+   "year": 1987,
+   "authors": [
+    "Massey, Philip",
+    "Conti, Peter S.",
+    "Armandroff, Taft E."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "94",
+   "page": "1538",
+   "doi": "10.1086/114586",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987ARA&A..25.....B",
+   "title": "Annual Review of Astronomy and Astrophysics, Volume 25, 1987.",
+   "year": 1987,
+   "authors": [
+    "Burbidge, Geoffrey",
+    "Layzer, David",
+    "Phillips, John G."
+   ],
+   "n_authors": 3,
+   "pub": "Annual Review of Astronomy and Astrophysics",
+   "volume": "25",
+   "page": null,
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987ARA&A..25..113A",
+   "title": "Wolf-rayet stars.",
+   "year": 1987,
+   "authors": [
+    "Abbott, David C.",
+    "Conti, Peter S."
+   ],
+   "n_authors": 2,
+   "pub": "Annual Review of Astronomy and Astrophysics",
+   "volume": "25",
+   "page": "113",
+   "doi": "10.1146/annurev.aa.25.090187.000553",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987Ap&SS.139..149B",
+   "title": "The Wolf-Rayet Mass Luminosity Relation",
+   "year": 1987,
+   "authors": [
+    "Beech, Martin"
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "139",
+   "page": "149",
+   "doi": "10.1007/BF00643820",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987ApJ...317..163R",
+   "title": "On the Chemical Homogeneity of the 30 Doradus H II Region and a Local Enrichment by Wolf-Rayet Stars",
+   "year": 1987,
+   "authors": [
+    "Rosa, Michael",
+    "Mathis, John S."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "317",
+   "page": "163",
+   "doi": "10.1086/165264",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987ApJ...321L.151C",
+   "title": "Optical Spectroscopy of IRAS Sources with Infrared Emission Bands: IRAS 21282+5050 and the Diffuse Interstellar Bands",
+   "year": 1987,
+   "authors": [
+    "Cohen, Martin",
+    "Jones, B. F."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "321",
+   "page": "L151",
+   "doi": "10.1086/185023",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1987QJRAS..28..217W",
+   "title": "Wolf-Rayet stars : current status and major questions.",
+   "year": 1987,
+   "authors": [
+    "Willis, Allan J."
+   ],
+   "n_authors": 1,
+   "pub": "Quarterly Journal of the Royal Astronomical Society",
+   "volume": "28",
+   "page": "217",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
