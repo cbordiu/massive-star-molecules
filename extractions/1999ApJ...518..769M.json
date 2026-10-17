@@ -1,0 +1,689 @@
+{
+ "bibcode": "1999ApJ...518..769M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "086ea0d9751898e263217b97e6d0f971baa4eb03b1ce6c2377eb7acc199f4c14",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 41103,
+    "sha256": "fd5c96b2791b433a713804f93d07122240742a005e717f85c506da36f1cfee1a"
+   }
+  },
+  "source_sha256": "fd5c96b2791b433a713804f93d07122240742a005e717f85c506da36f1cfee1a",
+  "started": "2026-10-15T10:56:53+00:00",
+  "finished": "2026-10-15T10:57:41+00:00",
+  "conversation_id": "90dfd783-8a26-4f2c-ad29-a9c6d453258f",
+  "usage": {
+   "input_tokens": 25855,
+   "output_tokens": 2789,
+   "thinking_tokens": 749,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 21066,
+   "total_tokens": 28644,
+   "cost_usd": 0.2252734
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-15T10:57:17+00:00",
+    "seconds": 23.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "90dfd783-8a26-4f2c-ad29-a9c6d453258f",
+    "usage": {
+     "input_tokens": 25855,
+     "output_tokens": 2789,
+     "thinking_tokens": 749,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 21066,
+     "total_tokens": 28644,
+     "cost_usd": 0.2252734
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "4ba8a93f4c8552d500cabdcbeb63183e377feda0792e9269d2e48bc8e327c396",
+   "notes": "Added the adopted CO/H2 abundance range (1e-4 to 9e-4) and the assumed Tx range (5–25 K) to the main 12CO record, plus shell-mass values of 45 M_sun (upper limit at 2.0 kpc) and 5.1 M_sun and the ~6 pc ring size.",
+   "added": [
+    "quantity WR 16 12CO abundance=1e-4 - 9e-4",
+    "quantity WR 16 12CO excitation_temperature=5 - 25",
+    "parameter WR 16 shell_mass=45",
+    "parameter WR 16 shell_mass=5.1",
+    "parameter WR 16 shell_size=6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-15T10:57:41+00:00",
+     "seconds": 23.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "727ded1b-066f-4832-8959-454ca1e49dfb",
+     "usage": {
+      "input_tokens": 43884,
+      "output_tokens": 1880,
+      "thinking_tokens": 551,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 43882,
+      "total_tokens": 45764,
+      "cost_usd": 0.388664
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1999ApJ...518..769M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper maps new SEST 12CO J=1-0 emission and attributes the molecular cocoon around the WN 8 star WR 16 to stellar ejecta.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In this paper we show the WN 8 star WR 16 to be almost completely surrounded by a cocoon of molecular gas."
+   }
+  },
+  "targets": [
+   "WR 16"
+  ],
+  "paper_notes": "The paper reports a SEST 12CO J=1-0 map of the ejecta ring nebula around the WN 8 star WR 16, plus optical spectra of the ionized gas. CO is detected in a clumpy cocoon that the authors attribute to RSG ejecta. A fast component blueshifted by about 50 km/s, possibly from an LBV eruption, is kept as a separate record because the paper treats it as a possible separate ejection phase.",
+  "observations": [
+   {
+    "targets": [
+     "WR 16"
+    ],
+    "facility": "SEST 15 m, 3 mm receiver + High Resolution Spectrometer",
+    "spectral_coverage": "12CO J=1-0 (115.271 GHz), 86 MHz bandwidth",
+    "sensitivity": "",
+    "beam": "45\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "which provided 2000 channels covering an 86 MHz bandwidth at the rest frequency of the 12CO J\\1]0 line (115.271"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 16",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "clumpy molecular cocoon between the inner optical ring nebula and the outer filaments (slowly expanding ejecta, likely from the RSG phase)",
+    "facility": "SEST 3 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.5e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm^-2",
+      "method": "weighted average over 227 beams; LTE approximation, I_CO ~ 4 K km/s",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 7",
+       "quote": "yields cm~2. Thus we -nd a total mass SNCOT B 6.5 ] 1015"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "5 - 78",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "from CO column density; depends on the adopted CO abundance and distance",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "The total molecular gas mass is estimated to be in the range 5¨78"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Emission appears to follow the edge of the optically observed nebula and surrounds the star like a cocoon."
+    }
+   },
+   {
+    "target": "WR 16",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "fast component outside the SW edge of the nebula, blueshifted by about 50 km/s and seen in six adjacent beams; possible LBV eruption, though its association with the nebula is tentative",
+    "facility": "SEST 3 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A second CO velocity component is also noted outside the southwestern edge of the nebula, blueshifted by approximately [50 km s~1. This component was observed in six adjacent beam positions."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 16",
+    "param": "spectral_type",
+    "value": "WN 8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.6,
+    "origin": "adopted",
+    "cited": "Conti & Vacca 1990",
+    "note": ""
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±0.3; from nebular Balmer-decrement extinction A_V=2.40"
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±0.4; Nugis et al. 1998 estimate of 3.42 kpc corrected for the higher extinction"
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "3.42",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.42,
+    "origin": "adopted",
+    "cited": "Nugis, Crowther, & Willis (1998)",
+    "note": "before extinction correction"
+   },
+   {
+    "target": "WR 16",
+    "param": "systemic_velocity",
+    "value": "-5",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO systemic velocity outside the optical nebula"
+   },
+   {
+    "target": "WR 16",
+    "param": "shell_mass",
+    "value": "5-78",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular gas mass"
+   },
+   {
+    "target": "WR 16",
+    "param": "shell_size",
+    "value": "8",
+    "unit": "arcmin",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Hα ring diameter (~6 pc at 2.6 kpc); outer filaments ~30 arcmin across"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1999ApJ...518..769M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper maps new SEST 12CO J=1-0 emission and attributes the molecular cocoon around the WN 8 star WR 16 to stellar ejecta.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In this paper we show the WN 8 star WR 16 to be almost completely surrounded by a cocoon of molecular gas.\"}},\"targets\":[\"WR 16\"],\"paper_notes\":\"The paper reports a SEST 12CO J=1-0 map of the ejecta ring nebula around the WN 8 star WR 16, plus optical spectra of the ionized gas. CO is detected in a clumpy cocoon that the authors attribute to RSG ejecta. A fast component blueshifted by about 50 km/s, possibly from an LBV eruption, is kept as a separate record because the paper treats it as a possible separate ejection phase.\",\"observations\":[{\"targets\":[\"WR 16\"],\"facility\":\"SEST 15 m, 3 mm receiver + High Resolution Spectrometer\",\"spectral_coverage\":\"12CO J=1-0 (115.271 GHz), 86 MHz bandwidth\",\"sensitivity\":\"\",\"beam\":\"45\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"which provided 2000 channels covering an 86 MHz bandwidth at the rest frequency of the 12CO J\\\\1]0 line (115.271\"}}],\"records\":[{\"target\":\"WR 16\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"clumpy molecular cocoon between the inner optical ring nebula and the outer filaments (slowly expanding ejecta, likely from the RSG phase)\",\"facility\":\"SEST 3 mm\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.5e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm^-2\",\"method\":\"weighted average over 227 beams; LTE approximation, I_CO ~ 4 K km/s\",\"evidence\":{\"page\":8,\"location\":\"Sect. 7\",\"quote\":\"yields cm~2. Thus we -nd a total mass SNCOT B 6.5 ] 1015\"}},{\"kind\":\"mass\",\"value\":\"5 - 78\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"from CO column density; depends on the adopted CO abundance and distance\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The total molecular gas mass is estimated to be in the range 5¨78\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Emission appears to follow the edge of the optically observed nebula and surrounds the star like a cocoon.\"}},{\"target\":\"WR 16\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"fast component outside the SW edge of the nebula, blueshifted by about 50 km/s and seen in six adjacent beams; possible LBV eruption, though its association with the nebula is tentative\",\"facility\":\"SEST 3 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"A second CO velocity component is also noted outside the southwestern edge of the nebula, blueshifted by approximately [50 km s~1. This component was observed in six adjacent beam positions.\"}}],\"stellar_parameters\":[{\"target\":\"WR 16\",\"param\":\"spectral_type\",\"value\":\"WN 8\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"WR 16\",\"param\":\"distance\",\"value\":\"2.6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.6,\"origin\":\"adopted\",\"cited\":\"Conti & Vacca 1990\",\"note\":\"\"},{\"target\":\"WR 16\",\"param\":\"distance\",\"value\":\"2.0\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±0.3; from nebular Balmer-decrement extinction A_V=2.40\"},{\"target\":\"WR 16\",\"param\":\"distance\",\"value\":\"2.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±0.4; Nugis et al. 1998 estimate of 3.42 kpc corrected for the higher extinction\"},{\"target\":\"WR 16\",\"param\":\"distance\",\"value\":\"3.42\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.42,\"origin\":\"adopted\",\"cited\":\"Nugis, Crowther, & Willis (1998)\",\"note\":\"before extinction correction\"},{\"target\":\"WR 16\",\"param\":\"systemic_velocity\",\"value\":\"-5\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":-5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO systemic velocity outside the optical nebula\"},{\"target\":\"WR 16\",\"param\":\"shell_mass\",\"value\":\"5-78\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"molecular gas mass\"},{\"target\":\"WR 16\",\"param\":\"shell_size\",\"value\":\"8\",\"unit\":\"arcmin\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Hα ring diameter (~6 pc at 2.6 kpc); outer filaments ~30 arcmin across\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1999ApJ...518..769M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper maps new SEST 12CO J=1-0 emission and attributes the molecular cocoon around the WN 8 star WR 16 to stellar ejecta.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In this paper we show the WN 8 star WR 16 to be almost completely surrounded by a cocoon of molecular gas."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "WR 16"
+  ],
+  "paper_notes": "The paper reports a SEST 12CO J=1-0 map of the ejecta ring nebula around the WN 8 star WR 16, plus optical spectra of the ionized gas. CO is detected in a clumpy cocoon that the authors attribute to RSG ejecta. A fast component blueshifted by about 50 km/s, possibly from an LBV eruption, is kept as a separate record because the paper treats it as a possible separate ejection phase.",
+  "observations": [
+   {
+    "targets": [
+     "WR 16"
+    ],
+    "facility": "SEST 15 m, 3 mm receiver + High Resolution Spectrometer",
+    "spectral_coverage": "12CO J=1-0 (115.271 GHz), 86 MHz bandwidth",
+    "sensitivity": "",
+    "beam": "45\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "which provided 2000 channels covering an 86 MHz bandwidth at the rest frequency of the 12CO J\\1]0 line (115.271"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WR 16",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "clumpy molecular cocoon between the inner optical ring nebula and the outer filaments (slowly expanding ejecta, likely from the RSG phase)",
+    "facility": "SEST 3 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.5e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm^-2",
+      "method": "weighted average over 227 beams; LTE approximation, I_CO ~ 4 K km/s",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 7",
+       "quote": "yields cm~2. Thus we -nd a total mass SNCOT B 6.5 ] 1015"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "5 - 78",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "from CO column density; depends on the adopted CO abundance and distance",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "The total molecular gas mass is estimated to be in the range 5¨78"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Emission appears to follow the edge of the optically observed nebula and surrounds the star like a cocoon."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "6.5e15",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5 - 78",
+       "tokens": [
+        "5",
+        "78"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "WR 16",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "fast component outside the SW edge of the nebula, blueshifted by about 50 km/s and seen in six adjacent beams; possible LBV eruption, though its association with the nebula is tentative",
+    "facility": "SEST 3 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-4 - 9e-4",
+      "error": "",
+      "limit": "range",
+      "unit": "CO/H2",
+      "method": "adopted f_CO values for the molecular mass estimate (interstellar steady-state value to the IRC +10420 RSG-ejecta value)",
+      "components": "two adopted values: steady-state interstellar 1e-4 and IRC +10420 ejecta 9e-4",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 7",
+       "quote": "closer to a steady state interstellar value Even fCO B 10~4."
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Sect. 7",
+       "quote": "fCO \\9]10~4 adopted for the red supergiant ejecta of IRC ]10420"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "5 - 25",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "range of uniform Tx (LTE approximation) over which the N_CO–I_CO relation applies",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 7",
+       "quote": "line widths 0.6¨4 km s~1 and K. As shown in Tx \\ 5¨25"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "A second CO velocity component is also noted outside the southwestern edge of the nebula, blueshifted by approximately [50 km s~1. This component was observed in six adjacent beam positions."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "1e-4 - 9e-4",
+       "tokens": [
+        "10-4",
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
+      },
+      {
+       "value": "5 - 25",
+       "tokens": [
+        "5",
+        "25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WR 16",
+    "param": "spectral_type",
+    "value": "WN 8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.6,
+    "origin": "adopted",
+    "cited": "Conti & Vacca 1990",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±0.3; from nebular Balmer-decrement extinction A_V=2.40",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "2.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±0.4; Nugis et al. 1998 estimate of 3.42 kpc corrected for the higher extinction",
+    "audit": {
+     "tokens": [
+      "2.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "distance",
+    "value": "3.42",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.42,
+    "origin": "adopted",
+    "cited": "Nugis, Crowther, & Willis (1998)",
+    "note": "before extinction correction",
+    "audit": {
+     "tokens": [
+      "3.42"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "systemic_velocity",
+    "value": "-5",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO systemic velocity outside the optical nebula",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "shell_mass",
+    "value": "5-78",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular gas mass",
+    "audit": {
+     "tokens": [
+      "5",
+      "78"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "shell_size",
+    "value": "8",
+    "unit": "arcmin",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Hα ring diameter (~6 pc at 2.6 kpc); outer filaments ~30 arcmin across",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "shell_mass",
+    "value": "45",
+    "unit": "M_sun",
+    "limit": "upper",
+    "numeric": 45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular gas mass upper limit for D = 2.0 kpc",
+    "audit": {
+     "tokens": [
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "shell_mass",
+    "value": "5.1",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular mass for D = 2.0 kpc and f_CO = 9e-4",
+    "audit": {
+     "tokens": [
+      "5.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 16",
+    "param": "shell_size",
+    "value": "6",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Hα ring diameter (8 arcmin) at 2.6 kpc",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1999,
+ "audit_summary": {
+  "exact": 2
+ }
+}

@@ -1,0 +1,829 @@
+{
+ "bibcode": "1999MNRAS.306..954R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "ce2d33c05562a7a0fefb0f9f81f40fb429a2263ee0e1aebaf0ed0b038331a7cd",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 140160,
+    "sha256": "c4b60f294564d454e2de46584e6a004c0ac0c0903d5b5e4d887c7d6b2cf9c84e"
+   }
+  },
+  "source_sha256": "c4b60f294564d454e2de46584e6a004c0ac0c0903d5b5e4d887c7d6b2cf9c84e",
+  "started": "2026-10-15T10:59:05+00:00",
+  "finished": "2026-10-15T10:59:56+00:00",
+  "conversation_id": "10cdad9d-d1ac-48ff-bb83-bf3552e983d4",
+  "usage": {
+   "input_tokens": 62110,
+   "output_tokens": 3600,
+   "thinking_tokens": 819,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 57321,
+   "total_tokens": 65710,
+   "cost_usd": 0.5315333999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-15T10:59:36+00:00",
+    "seconds": 31.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "10cdad9d-d1ac-48ff-bb83-bf3552e983d4",
+    "usage": {
+     "input_tokens": 62110,
+     "output_tokens": 3600,
+     "thinking_tokens": 819,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 57321,
+     "total_tokens": 65710,
+     "cost_usd": 0.5315333999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "55a3d7847d11947375259329670fd8a77e4afc4b9d035c1a9ea176f1d7d17199",
+   "notes": "Added seven missing stellar parameters for S Per: the adopted radius, two mass-loss rates (2.8e-3 from maser quenching and 1e-5 from model comparison), the H2O maser shell mass and size, and expansion velocities of 9 km/s (inner H2O shell) and 25 km/s (outer OH shell); no molecular records or quantities were missing.",
+   "added": [
+    "parameter S Per radius=5",
+    "parameter S Per mass_loss_rate=2.8e-3",
+    "parameter S Per mass_loss_rate=1e-5",
+    "parameter S Per shell_mass=2.5e-3",
+    "parameter S Per shell_size=8-26e12",
+    "parameter S Per expansion_velocity=9",
+    "parameter S Per expansion_velocity=25"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-15T10:59:56+00:00",
+     "seconds": 19.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "3a5d0570-f0b3-4285-b423-df46f84e9355",
+     "usage": {
+      "input_tokens": 116926,
+      "output_tokens": 1890,
+      "thinking_tokens": 451,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 113617,
+      "total_tokens": 118816,
+      "cost_usd": 0.9474054
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1999MNRAS.306..954R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of H2O and OH maser emission from the circumstellar envelope of the red supergiant S Per.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Water and hydroxyl maser emission from the typical red supergiant star S Persei has been mapped using MERLIN."
+   }
+  },
+  "targets": [
+   "S Per"
+  ],
+  "paper_notes": "MERLIN maps of 22-GHz H2O masers (1994), OH 1665/1667-MHz mainline masers (1993) and OH 1612-MHz masers (1986) in S Per. Two maser-only records (H2O, OH) were extracted with no quantities; CO and SiO appear only as cited results.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 22 GHz",
+    "spectral_coverage": "22.235 GHz H2O 6(16)-5(23)",
+    "sensitivity": "3σ rms 50-60 mJy per 0.21 km/s channel",
+    "beam": "10 mas",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The 3jrms noise level in emission-free regions of each channel map is 50±60mJy, close to the predicted instrumental thermal noise."
+    }
+   },
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH mainline)",
+    "spectral_coverage": "1665 and 1667 MHz",
+    "sensitivity": "3σ rms 15 to 20 mJy/beam at 1.4 km/s resolution",
+    "beam": "150 mas",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "The 3jrms was 15 to 20mJy beam"
+    }
+   },
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH 1612 MHz)",
+    "spectral_coverage": "1612 MHz, 312.5 kHz bandwidth",
+    "sensitivity": "3σ rms <180 mJy/beam",
+    "beam": "300 mas",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "The observational bandwidth of 312.5kHz corresponds to a velocity range of 58 km s"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(16)-5(23) 22 GHz"
+    ],
+    "region": "accelerating maser shell of clumpy clouds, 8-26 x 10^12 m from star",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Water and hydroxyl maser emission from the typical red supergiant star S Persei has been mapped using MERLIN."
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz",
+     "1612 MHz"
+    ],
+    "region": "mainline shell ~55 mas radius overlapping H2O shell; 1612-MHz shell ~270 mas radius",
+    "facility": "MERLIN 1.6 GHz",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "In 1993 the OH mainline maser emission from S Per had irregular twin-peaked velocity pro®les"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "M3-6Ia",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kukarin et al. 1970",
+    "note": "varies with phase"
+   },
+   {
+    "target": "S Per",
+    "param": "teff",
+    "value": "2900",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2900,
+    "origin": "adopted",
+    "cited": "Gahm & Hultqvist 1976",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "luminosity",
+    "value": "2e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Gezari, Schmidt & Mead 1987",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Humphreys 1975",
+    "note": "Per OB1 membership"
+   },
+   {
+    "target": "S Per",
+    "param": "age",
+    "value": "1e7",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Schild 1967",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Gahm & Hultqvist 1976",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "midpoint of OH 1612-MHz profile, LSR"
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "18e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00018,
+    "origin": "adopted",
+    "cited": "Knapp & Morris 1985",
+    "note": "from CO"
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "0.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 7e-06,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1990",
+    "note": "from IR"
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from H2O maser shell mass and crossing time"
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "14.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 14.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH mainline shell"
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "17.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH 1612-MHz shell"
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "16",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer edge of H2O maser shell"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1999MNRAS.306..954R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new MERLIN maps of H2O and OH maser emission from the circumstellar envelope of the red supergiant S Per.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Water and hydroxyl maser emission from the typical red supergiant star S Persei has been mapped using MERLIN.\"}},\"targets\":[\"S Per\"],\"paper_notes\":\"MERLIN maps of 22-GHz H2O masers (1994), OH 1665/1667-MHz mainline masers (1993) and OH 1612-MHz masers (1986) in S Per. Two maser-only records (H2O, OH) were extracted with no quantities; CO and SiO appear only as cited results.\",\"observations\":[{\"targets\":[\"S Per\"],\"facility\":\"MERLIN 22 GHz\",\"spectral_coverage\":\"22.235 GHz H2O 6(16)-5(23)\",\"sensitivity\":\"3σ rms 50-60 mJy per 0.21 km/s channel\",\"beam\":\"10 mas\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1\",\"quote\":\"The 3jrms noise level in emission-free regions of each channel map is 50±60mJy, close to the predicted instrumental thermal noise.\"}},{\"targets\":[\"S Per\"],\"facility\":\"MERLIN 1.6 GHz (OH mainline)\",\"spectral_coverage\":\"1665 and 1667 MHz\",\"sensitivity\":\"3σ rms 15 to 20 mJy/beam at 1.4 km/s resolution\",\"beam\":\"150 mas\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"The 3jrms was 15 to 20mJy beam\"}},{\"targets\":[\"S Per\"],\"facility\":\"MERLIN 1.6 GHz (OH 1612 MHz)\",\"spectral_coverage\":\"1612 MHz, 312.5 kHz bandwidth\",\"sensitivity\":\"3σ rms <180 mJy/beam\",\"beam\":\"300 mas\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"The observational bandwidth of 312.5kHz corresponds to a velocity range of 58 km s\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(16)-5(23) 22 GHz\"],\"region\":\"accelerating maser shell of clumpy clouds, 8-26 x 10^12 m from star\",\"facility\":\"MERLIN 22 GHz\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Water and hydroxyl maser emission from the typical red supergiant star S Persei has been mapped using MERLIN.\"}},{\"target\":\"S Per\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1665 MHz\",\"1667 MHz\",\"1612 MHz\"],\"region\":\"mainline shell ~55 mas radius overlapping H2O shell; 1612-MHz shell ~270 mas radius\",\"facility\":\"MERLIN 1.6 GHz\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.2\",\"quote\":\"In 1993 the OH mainline maser emission from S Per had irregular twin-peaked velocity pro®les\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"spectral_type\",\"value\":\"M3-6Ia\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kukarin et al. 1970\",\"note\":\"varies with phase\"},{\"target\":\"S Per\",\"param\":\"teff\",\"value\":\"2900\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2900,\"origin\":\"adopted\",\"cited\":\"Gahm & Hultqvist 1976\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"luminosity\",\"value\":\"2e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Gezari, Schmidt & Mead 1987\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Humphreys 1975\",\"note\":\"Per OB1 membership\"},{\"target\":\"S Per\",\"param\":\"age\",\"value\":\"1e7\",\"unit\":\"yr\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Schild 1967\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Gahm & Hultqvist 1976\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"-38.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-38.5,\"origin\":\"adopted\",\"cited\":\"Diamond et al. 1987\",\"note\":\"midpoint of OH 1612-MHz profile, LSR\"},{\"target\":\"S Per\",\"param\":\"mass_loss_rate\",\"value\":\"18e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00018,\"origin\":\"adopted\",\"cited\":\"Knapp & Morris 1985\",\"note\":\"from CO\"},{\"target\":\"S Per\",\"param\":\"mass_loss_rate\",\"value\":\"0.7e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000007,\"origin\":\"adopted\",\"cited\":\"Jura & Kleinmann 1990\",\"note\":\"from IR\"},{\"target\":\"S Per\",\"param\":\"mass_loss_rate\",\"value\":\"5e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00005,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from H2O maser shell mass and crossing time\"},{\"target\":\"S Per\",\"param\":\"expansion_velocity\",\"value\":\"14.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":14.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"OH mainline shell\"},{\"target\":\"S Per\",\"param\":\"expansion_velocity\",\"value\":\"17.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"OH 1612-MHz shell\"},{\"target\":\"S Per\",\"param\":\"expansion_velocity\",\"value\":\"16\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":16,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer edge of H2O maser shell\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1999MNRAS.306..954R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of H2O and OH maser emission from the circumstellar envelope of the red supergiant S Per.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Water and hydroxyl maser emission from the typical red supergiant star S Persei has been mapped using MERLIN."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Per"
+  ],
+  "paper_notes": "MERLIN maps of 22-GHz H2O masers (1994), OH 1665/1667-MHz mainline masers (1993) and OH 1612-MHz masers (1986) in S Per. Two maser-only records (H2O, OH) were extracted with no quantities; CO and SiO appear only as cited results.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 22 GHz",
+    "spectral_coverage": "22.235 GHz H2O 6(16)-5(23)",
+    "sensitivity": "3σ rms 50-60 mJy per 0.21 km/s channel",
+    "beam": "10 mas",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The 3jrms noise level in emission-free regions of each channel map is 50±60mJy, close to the predicted instrumental thermal noise."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH mainline)",
+    "spectral_coverage": "1665 and 1667 MHz",
+    "sensitivity": "3σ rms 15 to 20 mJy/beam at 1.4 km/s resolution",
+    "beam": "150 mas",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "The 3jrms was 15 to 20mJy beam"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH 1612 MHz)",
+    "spectral_coverage": "1612 MHz, 312.5 kHz bandwidth",
+    "sensitivity": "3σ rms <180 mJy/beam",
+    "beam": "300 mas",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "The observational bandwidth of 312.5kHz corresponds to a velocity range of 58 km s"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(16)-5(23) 22 GHz"
+    ],
+    "region": "accelerating maser shell of clumpy clouds, 8-26 x 10^12 m from star",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Water and hydroxyl maser emission from the typical red supergiant star S Persei has been mapped using MERLIN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz",
+     "1612 MHz"
+    ],
+    "region": "mainline shell ~55 mas radius overlapping H2O shell; 1612-MHz shell ~270 mas radius",
+    "facility": "MERLIN 1.6 GHz",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "In 1993 the OH mainline maser emission from S Per had irregular twin-peaked velocity pro®les"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "M3-6Ia",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kukarin et al. 1970",
+    "note": "varies with phase",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "teff",
+    "value": "2900",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2900,
+    "origin": "adopted",
+    "cited": "Gahm & Hultqvist 1976",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2900"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "luminosity",
+    "value": "2e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Gezari, Schmidt & Mead 1987",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Humphreys 1975",
+    "note": "Per OB1 membership",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "age",
+    "value": "1e7",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Schild 1967",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "107"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Gahm & Hultqvist 1976",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "midpoint of OH 1612-MHz profile, LSR",
+    "audit": {
+     "tokens": [
+      "38.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "18e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00018,
+    "origin": "adopted",
+    "cited": "Knapp & Morris 1985",
+    "note": "from CO",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "0.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 7e-06,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1990",
+    "note": "from IR",
+    "audit": {
+     "tokens": [
+      "0.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from H2O maser shell mass and crossing time",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "14.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 14.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH mainline shell",
+    "audit": {
+     "tokens": [
+      "14.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "17.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH 1612-MHz shell",
+    "audit": {
+     "tokens": [
+      "17.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "16",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer edge of H2O maser shell",
+    "audit": {
+     "tokens": [
+      "16"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "radius",
+    "value": "5",
+    "unit": "mas",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Scargle & Strecker 1979; Skinner & Whitmore 1988",
+    "note": "angular stellar radius from mm observations",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "2.8e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0028,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "implied by H2O maser quenching density at inner shell radius; tens to hundreds of times other estimates",
+    "audit": {
+     "tokens": [
+      "2.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "observed 22-GHz maser output resembles Cooke & Elitzur (1985) model predictions for this rate",
+    "audit": {
+     "tokens": [
+      "10-5"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_mass",
+    "value": "2.5e-3",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.0025,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mass of whole shell containing H2O masers",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "8-26e12",
+    "unit": "m",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner and outer limits of H2O maser shell (ri = 24 mas, ro = 75 mas)",
+    "audit": {
+     "tokens": [
+      "8",
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner edge of H2O maser shell",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer OH mainline shell at 150 mas radius, fitted by eye",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1999,
+ "audit_summary": {
+  "exact": 2
+ }
+}

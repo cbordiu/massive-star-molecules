@@ -1,0 +1,82 @@
+{
+ "bibcode": "1999A&A...350..163M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2ff1ac54187ca6eacd851a3eaf74f9b05cb07a3c6180e9c3f87415e7e6cf0bcc",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 106196,
+    "sha256": "5a7f03784d66d6a6cc93f3e2df74baeeb84bf3092ac396de1f1f7d9bb708d4c2"
+   }
+  },
+  "source_sha256": "5a7f03784d66d6a6cc93f3e2df74baeeb84bf3092ac396de1f1f7d9bb708d4c2",
+  "started": "2026-10-14T18:12:56+00:00",
+  "finished": "2026-10-14T18:13:04+00:00",
+  "conversation_id": "c83e7a7b-f2a0-45dc-b488-7768b455ba39",
+  "usage": {
+   "input_tokens": 47853,
+   "output_tokens": 779,
+   "thinking_tokens": 216,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 47851,
+   "total_tokens": 48632,
+   "cost_usd": 0.398396
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-14T18:13:04+00:00",
+    "seconds": 8.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c83e7a7b-f2a0-45dc-b488-7768b455ba39",
+    "usage": {
+     "input_tokens": 47853,
+     "output_tokens": 779,
+     "thinking_tokens": 216,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 47851,
+     "total_tokens": 48632,
+     "cost_usd": 0.398396
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1999A&A...350..163M\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-PHOT\",\"reason\":\"The only gas-phase molecular bands (CO, SiO, H2O, OH in the 2.4-5 µm ISO-SWS spectrum) are attributed to the photosphere of the cool companion, not to circumstellar gas; the circumstellar H2O is solid-state ice (dust).\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"This high temperature together with the required column density cannot be caused by circumstellar gas in a detached (dusty) envelope.\"}},\"targets\":[],\"paper_notes\":\"The paper presents ISO SWS/LWS spectroscopy and TIMMI 10 µm imaging of the post-red-supergiant binary AFGL 4106, focusing on circumstellar dust (amorphous and crystalline silicates, oxides, crystalline H2O ice). No records were extracted because the ro-vibrational CO, SiO, H2O and OH absorption bands are attributed to the cool star's photosphere, and the circumstellar H2O is detected only as solid ice, which counts as dust.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1999A&A...350..163M",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-PHOT",
+   "reason": "The only gas-phase molecular bands (CO, SiO, H2O, OH in the 2.4-5 µm ISO-SWS spectrum) are attributed to the photosphere of the cool companion, not to circumstellar gas; the circumstellar H2O is solid-state ice (dust).",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3",
+    "quote": "This high temperature together with the required column density cannot be caused by circumstellar gas in a detached (dusty) envelope."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents ISO SWS/LWS spectroscopy and TIMMI 10 µm imaging of the post-red-supergiant binary AFGL 4106, focusing on circumstellar dust (amorphous and crystalline silicates, oxides, crystalline H2O ice). No records were extracted because the ro-vibrational CO, SiO, H2O and OH absorption bands are attributed to the cool star's photosphere, and the circumstellar H2O is detected only as solid ice, which counts as dust.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1999,
+ "audit_summary": {}
+}

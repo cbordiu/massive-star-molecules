@@ -1,0 +1,82 @@
+{
+ "bibcode": "1999A&A...346..843T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "173146610e6db9a8ed9447cad473b6dc1ddcc9e3aedcaaa528d5a290676ad450",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 123796,
+    "sha256": "a5ae8c5fe3d52135333ee28c727cfcaf65bea6b01898d1a946de0601ab45be05"
+   }
+  },
+  "source_sha256": "a5ae8c5fe3d52135333ee28c727cfcaf65bea6b01898d1a946de0601ab45be05",
+  "started": "2026-10-14T18:14:55+00:00",
+  "finished": "2026-10-14T18:15:05+00:00",
+  "conversation_id": "b6937b05-f359-4f8b-be88-400616c5f4dc",
+  "usage": {
+   "input_tokens": 57073,
+   "output_tokens": 929,
+   "thinking_tokens": 379,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 52284,
+   "total_tokens": 58002,
+   "cost_usd": 0.43781739999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-14T18:15:05+00:00",
+    "seconds": 9.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "b6937b05-f359-4f8b-be88-400616c5f4dc",
+    "usage": {
+     "input_tokens": 57073,
+     "output_tokens": 929,
+     "thinking_tokens": 379,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 52284,
+     "total_tokens": 58002,
+     "cost_usd": 0.43781739999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1999A&A...346..843T\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-CITED\",\"reason\":\"For the red supergiants in the sample (e.g. WOH G64, HV888, HV996), the paper presents only ISO photometry and dust-feature spectra; it cites their OH, SiO and H2O masers from other work, and its own HCN/C2H2 absorption detections are in carbon-rich AGB stars, not massive stars.\",\"evidence\":{\"page\":13,\"location\":\"Table 5 caption\",\"quote\":\"At radio wavelengths, OH, SiO and/or H2O maser emission is detected from some oxygen-rich sources.\"}},\"targets\":[],\"paper_notes\":\"The paper presents ISO photometry and PHOT-S/CAM-CVF spectra of obscured AGB stars and a few red supergiants in the LMC, used to classify their dust chemistry. No records were extracted: its only molecular detections (HCN/C2H2 absorption at 3.1 µm) are in carbon-rich AGB stars, not evolved massive stars, and the red-supergiant masers are only cited from other work.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1999A&A...346..843T",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-CITED",
+   "reason": "For the red supergiants in the sample (e.g. WOH G64, HV888, HV996), the paper presents only ISO photometry and dust-feature spectra; it cites their OH, SiO and H2O masers from other work, and its own HCN/C2H2 absorption detections are in carbon-rich AGB stars, not massive stars.",
+   "evidence": {
+    "page": 13,
+    "location": "Table 5 caption",
+    "quote": "At radio wavelengths, OH, SiO and/or H2O maser emission is detected from some oxygen-rich sources."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 13
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents ISO photometry and PHOT-S/CAM-CVF spectra of obscured AGB stars and a few red supergiants in the LMC, used to classify their dust chemistry. No records were extracted: its only molecular detections (HCN/C2H2 absorption at 3.1 µm) are in carbon-rich AGB stars, not evolved massive stars, and the red-supergiant masers are only cited from other work.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1999,
+ "audit_summary": {}
+}
