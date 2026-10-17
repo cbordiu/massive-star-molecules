@@ -39,5 +39,6 @@ serve: site    ## serve the static site on http://localhost:8765
 test:          ## offline tests of the pipeline (no network, no model calls) and a syntax check of the site
 	$(PY) -m unittest discover -s tests -t tests
 	node --check site/app.js
+	node --check site/chemistry.js
 
 .PHONY: corpus year extract-year audit site serve test

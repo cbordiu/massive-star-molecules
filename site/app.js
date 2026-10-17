@@ -5,6 +5,7 @@
   "use strict";
 
   const A = window.ATLAS;
+  const chemistry = window.AtlasChemistry;
   const app = document.getElementById("app");
   const tooltip = document.getElementById("tooltip");
 
@@ -111,15 +112,19 @@
 
   // ---------- search ----------
   const norm = (s) => String(s).toLowerCase().normalize("NFKD").replace(/[₀-₉]/g, (c) => "0123456789"[c.charCodeAt(0) - 0x2080]).replace(/[\s\-_.^{}$]/g, "").replace("η", "eta");
+  const speciesOptions = (selected, prefix = "") => Object.values(A.species).sort((a, b) => a.key.localeCompare(b.key, undefined, { numeric: true }))
+    .map((m) => `<option value="${esc(prefix + m.key)}"${m.key === selected ? " selected" : ""}>${esc(m.key)}${m.name ? ` — ${esc(m.name)}` : ""}</option>`).join("");
+  const emissionOptions = (selected) => [["any", "Either"], ["thermal", "Thermal"], ["maser", "Maser"]]
+    .map(([k, label]) => `<option value="${k}"${k === selected ? " selected" : ""}>${label}</option>`).join("");
   const index = [
     ...A.stars.map((s) => ({ kind: "Star", label: esc(s.name), sub: esc(s.type) + (s.status === "curated" ? "" : " · in curation queue"), href: `#/star/${s.id}`, disabled: s.status !== "curated", terms: [s.name, s.ascii, ...(s.aliases || [])].map(norm) })),
     ...Object.values(A.species).map((m) => ({ kind: "Molecule", label: m.html, sub: esc(m.name || (m.isotopologue ? `isotopologue of ${m.parent}` : "")), href: `#/molecule/${encodeURIComponent(m.key)}`, terms: [m.key, m.parent, m.name].filter(Boolean).map(norm) })),
   ];
-  function searchBox(id, placeholder) {
+  function searchBox(id, placeholder, filter = false) {
     return `<div class="search" role="search">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-      <input id="${id}" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(placeholder)}" aria-label="Search stars and molecules" aria-controls="${id}-results">
-      <ul class="search-results" id="${id}-results" hidden></ul>
+      <input id="${id}" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(placeholder)}" aria-label="${filter ? esc(placeholder) : "Search stars and molecules"}"${filter ? "" : ` aria-controls="${id}-results"`}>
+      ${filter ? "" : `<ul class="search-results" id="${id}-results" hidden></ul>`}
     </div>`;
   }
   function wireSearch(id) {
@@ -656,7 +661,8 @@
       const recs = A.records.filter((r) => r.star === s.id);
       const det = aggregate(recs).filter((a) => a.status === "detected");
       return {
-        s, n: det.length, papers: new Set(recs.map((r) => r.bibcode)).size,
+        s, recs, n: det.length, papers: new Set(recs.map((r) => r.bibcode)).size,
+        terms: [s.name, s.ascii, s.id, s.type, ...(s.aliases || [])].filter(Boolean).map(norm),
         te: firstParam(s, "teff"), lu: firstParam(s, "luminosity"), di: firstParam(s, "distance"),
         masses: (s.params || []).filter((p) => (p.param === "initial_mass" || p.param === "current_mass") && typeof p.numeric === "number"),
         maser: recs.some((r) => emissionOf(r) !== "thermal"), search: searched.has(s.id),
@@ -664,10 +670,11 @@
       };
     });
     const P = route.params || new URLSearchParams();
+    const inventory = chemistry.readQuery(P, A.species);
     const f = {
-      cls: P.get("class") || "", sp: P.get("sp") || "", fam: P.get("family") || "",
+      q: P.get("q") || "", cls: P.get("class") || "", sp: P.get("sp") || "", fam: P.get("family") || "",
       mmin: P.get("mmin") || "", mmax: P.get("mmax") || "", nomass: P.get("nomass") === "1",
-      det: P.get("det") === "1", maser: P.get("maser") === "1", search: P.get("search") === "1",
+      det: P.get("det") !== "0", maser: P.get("maser") === "1", search: P.get("search") === "1",
     };
     const massActive = () => f.mmin !== "" || f.mmax !== "";
     const massMatches = (r) => {
@@ -675,9 +682,11 @@
       return r.masses.filter((p) => { const [a, b] = massInterval(p); return b >= lo && a <= hi; });
     };
     const keep = (r) => (!f.cls || r.s.type === f.cls)
+      && (!norm(f.q) || r.terms.some((t) => t.includes(norm(f.q))))
       && (!f.sp || (f.sp === "none" ? !r.s.sp_class : r.s.sp_class === f.sp))
       && (!f.fam || r.fams.has(f.fam))
       && (!f.det || r.n > 0) && (!f.maser || r.maser) && (!f.search || r.search)
+      && chemistry.matchesInventory(r.recs, inventory.rules, inventory.emission)
       && (!massActive() || massMatches(r).length > 0 || (f.nomass && !r.masses.length));
     const fmt = { te: (p) => `${Math.round(p.numeric).toLocaleString("en-US").replace(/,/g, " ")} K`, lu: (p) => p.numeric.toFixed(2), di: (p) => `${+p.numeric.toPrecision(2)} kpc` };
     const PK = { te: "teff", lu: "luminosity", di: "distance" };
@@ -685,12 +694,17 @@
       const list = massActive() ? massMatches(r) : r.masses.slice(0, 1);
       return list.map((p) => `${esc(p.value)} M☉ <span class="muted">(${esc(p.param === "initial_mass" ? "initial" : "current")}, ${esc(paperOf[p.bibcode]?.label || p.bibcode)})</span>`).join("; ");
     };
+    const matchingRecords = (r) => inventory.rules.map((rule) => `<a class="inventory-match" href="#/star/${encodeURIComponent(r.s.id)}?species=${encodeURIComponent(rule.species)}" title="${esc(STATUS_SHORT[rule.status])}; open the source records">${glyph(rule.status)}${sp(rule.species).html} <span class="muted">${STATUS_SHORT[rule.status]}</span></a>`).join("");
     const card = (r) => {
       const { s, n, te, lu, di } = r;
       const facts = [te && `T<sub>eff</sub> ${fmt.te(te)}`, lu && `log L ${fmt.lu(lu)}`, di && fmt.di(di)].filter(Boolean);
-      const body = `<div class="star-card-head">${starIcon(s, 44)}<div><div class="eyebrow">${esc(s.type)}</div><h3 style="margin:4px 0 2px">${esc(s.name)}</h3></div></div>
+      const title = s.status === "curated" && inventory.rules.length ? `<a href="#/star/${s.id}">${esc(s.name)}</a>` : esc(s.name);
+      const body = `<div class="star-card-head">${starIcon(s, 44)}<div><div class="eyebrow">${esc(s.type)}</div><h3 style="margin:4px 0 2px">${title}</h3></div></div>
         <div class="small muted" style="margin-top:10px">${s.status === "curated" ? `${n} species detected${facts.length ? " · " + facts.join(" · ") : ""}` : "In curation queue"}</div>
-        ${massActive() ? `<div class="small" style="margin-top:6px">${r.masses.length ? `Mass ${massText(r)}` : `<span class="muted">No mass reported</span>`}</div>` : ""}`;
+        ${massActive() ? `<div class="small" style="margin-top:6px">${r.masses.length ? `Mass ${massText(r)}` : `<span class="muted">No mass reported</span>`}</div>` : ""}
+        ${inventory.rules.length ? `<div class="inventory-matches small">${matchingRecords(r)}</div>` : ""}`;
+      // Cards with record links use a separate title link to avoid nesting anchors.
+      if (s.status === "curated" && inventory.rules.length) return `<div class="card pad star-card">${body}</div>`;
       return s.status === "curated" ? `<a class="card pad star-card" href="#/star/${s.id}">${body}</a>` : `<div class="card pad" style="opacity:.65">${body}</div>`;
     };
     const COLS = [
@@ -704,7 +718,6 @@
       { k: "ra", label: "RA", num: true, hidden: true, val: (r) => r.ra },
       { k: "dec", label: "Dec", num: true, hidden: true, val: (r) => r.dec },
     ];
-    const ORDERS = [["name", "Name"], ["ra", "RA"], ["dec", "Dec"], ["n", "Species detected"], ["papers", "Papers"], ["te", "T_eff"]];
     const sort = { k: COLS.some((c) => c.k === P.get("order")) ? P.get("order") : "name", dir: 1 };
     sort.dir = COLS.find((c) => c.k === sort.k).desc ? -1 : 1;
     const sorted = (list) => {
@@ -723,7 +736,7 @@
       return `<td class="num" title="${esc(src)}">${fmt[k](p)}${more > 0 ? `<span class="muted small"> +${more}</span>` : ""}</td>`;
     };
     const listHTML = (list) => `<div class="card"><div class="table-wrap"><table class="star-list">
-        <thead><tr>${COLS.filter((c) => !c.hidden).map((c) => `<th class="${c.num ? "num" : ""}" aria-sort="${sort.k === c.k ? (sort.dir > 0 ? "ascending" : "descending") : "none"}"><button class="sort" data-sort="${c.k}">${c.label}${sort.k === c.k ? (sort.dir > 0 ? " ▲" : " ▼") : ""}</button></th>`).join("")}${massActive() ? "<th>Mass (matching values)</th>" : ""}</tr></thead>
+        <thead><tr>${COLS.filter((c) => !c.hidden).map((c) => `<th class="${c.num ? "num" : ""}" aria-sort="${sort.k === c.k ? (sort.dir > 0 ? "ascending" : "descending") : "none"}"><button class="sort" data-sort="${c.k}">${c.label}${sort.k === c.k ? (sort.dir > 0 ? " ▲" : " ▼") : ""}</button></th>`).join("")}${massActive() ? "<th>Mass (matching values)</th>" : ""}${inventory.rules.length ? "<th>Matching records</th>" : ""}</tr></thead>
         <tbody>${sorted(list).map((r) => `<tr${r.s.status === "curated" ? ` data-href="#/star/${r.s.id}"` : ""}>
           <td>${r.s.status === "curated" ? `<a class="star-list-name" href="#/star/${r.s.id}">${starIcon(r.s, 24)}<span>${esc(r.s.name)}</span></a>` : `<span class="star-list-name">${starIcon(r.s, 24)}<span>${esc(r.s.name)}</span></span>`}</td>
           <td class="small muted">${esc(r.s.type)}</td>
@@ -731,6 +744,7 @@
           <td class="num">${r.papers}</td>
           ${paramCell(r, "te")}${paramCell(r, "lu")}${paramCell(r, "di")}
           ${massActive() ? `<td class="small">${r.masses.length ? massText(r) : `<span class="muted">none reported</span>`}</td>` : ""}
+          ${inventory.rules.length ? `<td class="small"><div class="inventory-matches">${matchingRecords(r)}</div></td>` : ""}
         </tr>`).join("")}</tbody></table></div></div>`;
     const count = (pred) => rows.filter(pred).length;
     const opt = (v, label, cur) => `<option value="${esc(v)}"${v === cur ? " selected" : ""}>${label}</option>`;
@@ -740,6 +754,7 @@
       <div class="crumbs"><a href="#/">Atlas</a> / Stars</div>
       <div class="toolbar"><h1 style="margin:0">Stars</h1>${layoutSeg()}</div>
       <p class="lede" style="margin:10px 0 18px">Curated stars and the curation queue. Stellar parameters come from the curated papers, each with its source quote. A star with several reported values shows the first here and all of them, with their papers, on its page.</p>
+      <div style="max-width:520px;margin-bottom:26px">${searchBox("sq", "Filter stars…", true)}</div>
       <div class="filters card pad" id="star-filters">
         <label>Class <select id="f-class">${opt("", `All (${rows.length})`, f.cls)}${classes.map((c) => opt(c, `${esc(c)} (${count((r) => r.s.type === c)})`, f.cls)).join("")}</select></label>
         <label>Spectral class <select id="f-sp">${opt("", "Any", f.sp)}${spClasses.map((c) => opt(c, `${c} (${count((r) => r.s.sp_class === c)})`, f.sp)).join("")}${opt("none", `No spectral type (${count((r) => !r.s.sp_class)})`, f.sp)}</select></label>
@@ -749,21 +764,35 @@
         <label class="check"><input id="f-det" type="checkbox"${f.det ? " checked" : ""}> with detections</label>
         <label class="check"><input id="f-maser" type="checkbox"${f.maser ? " checked" : ""}> with masers</label>
         <label class="check"><input id="f-search" type="checkbox"${f.search ? " checked" : ""}> with a recorded search</label>
-        <label>Order <select id="f-order">${ORDERS.map(([k, l]) => opt(k, l, sort.k)).join("")}</select></label>
         <span class="filters-end"><span id="f-count" class="small"></span> <button id="f-clear" class="link-button small">Clear</button></span>
       </div>
       <p class="small muted" style="margin:6px 0 18px">Mass: a star matches if any paper reports a value in the range (an upper or lower limit, or a range, counts if it overlaps); the matching values are shown with their papers. Values are not combined across papers.</p>
+      <details class="card pad inventory-search" id="inventory-search"${inventory.rules.length ? " open" : ""}>
+        <summary>Search by molecular inventory</summary>
+        <p class="small muted">All conditions must match, together with the filters above. Status is the best reported status across papers for the selected emission: a detection takes precedence over a tentative result or a non-detection. “Not detected” requires an explicit non-detection record. Isotopologues are selected individually.</p>
+        <div class="cx-controls inventory-actions">
+          <label class="small">Emission <select id="inventory-emission" class="cx-input cx-small">${emissionOptions(inventory.emission)}</select></label>
+          <button class="link-button small" id="inventory-example-both">Try SiO + H₂O detections</button>
+          <button class="link-button small" id="inventory-example-limit">Try CO detected + HCN not detected</button>
+        </div>
+        <div id="inventory-rules"></div>
+        <div class="cx-controls inventory-actions"><button class="cx-pick" id="inventory-add">+ Add condition</button><button class="link-button small" id="inventory-clear">Clear molecular conditions</button></div>
+      </details>
       <div id="stars-curated"></div>
       <div id="stars-queued-wrap"></div>`;
     let layout = "cards";
     const urlState = () => {
       const q = new URLSearchParams();
+      if (f.q) q.set("q", f.q);
       if (f.cls) q.set("class", f.cls);
       if (f.sp) q.set("sp", f.sp);
       if (f.fam) q.set("family", f.fam);
       if (f.mmin !== "") q.set("mmin", f.mmin);
       if (f.mmax !== "") q.set("mmax", f.mmax);
-      for (const k of ["nomass", "det", "maser", "search"]) if (f[k]) q.set(k, "1");
+      for (const k of ["nomass", "maser", "search"]) if (f[k]) q.set(k, "1");
+      if (!f.det) q.set("det", "0");
+      if (inventory.rules.length) q.set("inventory", JSON.stringify(inventory.rules));
+      if (inventory.emission !== "any") q.set("emission", inventory.emission);
       if (sort.k !== "name") q.set("order", sort.k);
       const qs = q.toString();
       history.replaceState(null, "", `#/stars${qs ? "?" + qs : ""}`);
@@ -788,8 +817,6 @@
         const col = COLS.find((c) => c.k === b.dataset.sort);
         sort.dir = sort.k === col.k ? -sort.dir : col.desc ? -1 : 1;
         sort.k = col.k;
-        const o = document.getElementById("f-order");
-        if ([...o.options].some((x) => x.value === sort.k)) o.value = sort.k;
         pages.curated.page = pages.queued.page = 0;
         urlState(); render();
       }));
@@ -801,15 +828,66 @@
       const v = (id) => document.getElementById(id);
       Object.assign(f, { cls: v("f-class").value, sp: v("f-sp").value, fam: v("f-family").value, mmin: v("f-mmin").value, mmax: v("f-mmax").value,
         nomass: v("f-nomass").checked, det: v("f-det").checked, maser: v("f-maser").checked, search: v("f-search").checked });
-      const k = v("f-order").value;
-      if (k !== sort.k) { sort.k = k; sort.dir = COLS.find((c) => c.k === k).desc ? -1 : 1; }
       pages.curated.page = pages.queued.page = 0;
       urlState(); render();
     };
     app.querySelectorAll("#star-filters select, #star-filters input").forEach((el) => el.addEventListener(el.type === "number" ? "input" : "change", read));
+    const input = document.getElementById("sq");
+    input.value = f.q;
+    input.addEventListener("input", () => {
+      f.q = input.value;
+      pages.curated.page = pages.queued.page = 0;
+      urlState(); render();
+    });
+    const updateInventory = () => {
+      pages.curated.page = pages.queued.page = 0;
+      urlState(); render();
+    };
+    const renderRules = () => {
+      const box = document.getElementById("inventory-rules");
+      box.innerHTML = inventory.rules.length ? inventory.rules.map((rule, i) => `<div class="inventory-rule">
+        <span class="small muted">${i ? "and" : "Find stars with"}</span>
+        <label class="sr-only" for="inventory-species-${i}">Molecule for condition ${i + 1}</label>
+        <select class="cx-input inventory-species" id="inventory-species-${i}" data-rule="${i}">${speciesOptions(rule.species)}</select>
+        <label class="sr-only" for="inventory-status-${i}">Status for condition ${i + 1}</label>
+        <select class="cx-input cx-small inventory-status" id="inventory-status-${i}" data-rule="${i}">${Object.keys(STATUS_SHORT).map((st) => `<option value="${st}"${st === rule.status ? " selected" : ""}>${STATUS_SHORT[st]}</option>`).join("")}</select>
+        <button class="link-button small" data-remove-rule="${i}" aria-label="Remove condition ${i + 1}">Remove</button>
+      </div>`).join("") : `<p class="small muted">Add a molecule and its reported status, or choose an example above.</p>`;
+      box.querySelectorAll("select").forEach((el) => el.addEventListener("change", () => {
+        inventory.rules[+el.dataset.rule][el.classList.contains("inventory-species") ? "species" : "status"] = el.value;
+        updateInventory();
+      }));
+      box.querySelectorAll("[data-remove-rule]").forEach((b) => b.addEventListener("click", () => {
+        inventory.rules.splice(+b.dataset.removeRule, 1); renderRules(); updateInventory();
+      }));
+    };
+    document.getElementById("inventory-add").addEventListener("click", () => {
+      const key = A.species.CO ? "CO" : Object.keys(A.species)[0];
+      if (!key) return;
+      inventory.rules.push({ species: key, status: "detected" });
+      renderRules(); updateInventory();
+      document.getElementById(`inventory-species-${inventory.rules.length - 1}`).focus();
+    });
+    document.getElementById("inventory-emission").addEventListener("change", (e) => { inventory.emission = e.target.value; updateInventory(); });
+    const resetInventory = () => {
+      inventory.rules = []; inventory.emission = "any";
+      document.getElementById("inventory-emission").value = "any"; renderRules();
+    };
+    document.getElementById("inventory-clear").addEventListener("click", () => { resetInventory(); updateInventory(); });
+    const example = (rules) => {
+      inventory.rules = rules.filter((rule) => A.species[rule.species]);
+      inventory.emission = "any";
+      document.getElementById("inventory-emission").value = "any";
+      renderRules(); updateInventory();
+    };
+    document.getElementById("inventory-example-both").addEventListener("click", () => example([{ species: "SiO", status: "detected" }, { species: "H2O", status: "detected" }]));
+    document.getElementById("inventory-example-limit").addEventListener("click", () => example([{ species: "CO", status: "detected" }, { species: "HCN", status: "not_detected" }]));
+    renderRules();
     document.getElementById("f-clear").addEventListener("click", () => {
-      Object.assign(f, { cls: "", sp: "", fam: "", mmin: "", mmax: "", nomass: false, det: false, maser: false, search: false });
-      app.querySelectorAll("#star-filters select").forEach((el) => { el.value = el.id === "f-order" ? sort.k : ""; });
+      Object.assign(f, { q: "", cls: "", sp: "", fam: "", mmin: "", mmax: "", nomass: false, det: false, maser: false, search: false });
+      input.value = "";
+      resetInventory();
+      app.querySelectorAll("#star-filters select").forEach((el) => { el.value = ""; });
       app.querySelectorAll("#star-filters input").forEach((el) => { if (el.type === "checkbox") el.checked = false; else el.value = ""; });
       pages.curated.page = pages.queued.page = 0;
       urlState(); render();
@@ -1825,6 +1903,97 @@
     return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Species detected against papers, one dot per star">${g}${dots}${labels}</svg>`;
   }
 
+  // Positions use cited stellar parameters; chemistry is presence/status only.
+  function chemistryHrSVG(rows, overlay, labels) {
+    if (!rows.length) return `<div class="empty">No stars in this class have both plotted parameters.</div>`;
+    const W = 920, H = 480, L = 62, R = 28, T = 26, B = 48;
+    const temperatures = rows.map((r) => Math.log10(r.params.te.numeric));
+    const luminosities = rows.map((r) => r.params.lu.numeric);
+    const tlo = Math.floor((Math.min(...temperatures) - 0.08) * 10) / 10;
+    const thi = Math.ceil((Math.max(...temperatures) + 0.08) * 10) / 10;
+    const llo = Math.floor((Math.min(...luminosities) - 0.2) * 2) / 2;
+    const lhi = Math.ceil((Math.max(...luminosities) + 0.2) * 2) / 2;
+    const x = (v) => L + (thi - v) / (thi - tlo) * (W - L - R);
+    const y = (v) => T + (lhi - v) / (lhi - llo) * (H - T - B);
+    const xt = [2000, 3000, 4000, 6000, 10000, 20000, 40000, 60000, 100000].filter((v) => Math.log10(v) >= tlo && Math.log10(v) <= thi);
+    const yt = Array.from({ length: Math.round((lhi - llo) * 2) + 1 }, (_, i) => llo + i / 2);
+    let g = xt.map((v) => `<line class="gridline" x1="${x(Math.log10(v))}" x2="${x(Math.log10(v))}" y1="${T}" y2="${H - B}"/><text class="axis-label" x="${x(Math.log10(v))}" y="${H - B + 20}" text-anchor="middle">${v.toLocaleString("en-US")}</text>`).join("");
+    g += yt.map((v) => `<line class="gridline" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text class="axis-label" x="${L - 10}" y="${y(v) + 4}" text-anchor="end">${v.toFixed(1)}</text>`).join("");
+    g += `<text class="axis-title" x="${(L + W - R) / 2}" y="${H - 4}" text-anchor="middle">Effective temperature (K) · hotter → cooler</text><text class="axis-title" transform="translate(16,${(T + H - B) / 2}) rotate(-90)" text-anchor="middle">log L/L☉</text>`;
+    const sourceText = (p) => `${paperOf[p.bibcode]?.label || p.bibcode || "Source not recorded"}${p.cited ? `, citing ${p.cited}` : ""}`;
+    const labelBoxes = [];
+    const points = rows.map((r) => [x(Math.log10(r.params.te.numeric)), y(r.params.lu.numeric)]);
+    const nameLabel = (s, cx, cy) => {
+      if (!labels) return "";
+      const width = s.name.length * 6.4;
+      const sides = cx > (L + W - R) / 2 ? [-1, 1] : [1, -1];
+      for (let step = 0; step < 12; step++) for (const side of sides) for (const sign of [-1, 1]) {
+        const ly = cy + sign * (12 + step * 16), lx = cx + side * 10;
+        const box = [side < 0 ? lx - width : lx, ly - 11, side < 0 ? lx : lx + width, ly + 3];
+        if (box[0] < L || box[2] > W - R || box[1] < T || box[3] > H - B) continue;
+        if (labelBoxes.some((b) => box[0] < b[2] + 4 && box[2] + 4 > b[0] && box[1] < b[3] + 4 && box[3] + 4 > b[1])) continue;
+        if (points.some(([px, py]) => px > box[0] - 5 && px < box[2] + 5 && py > box[1] - 5 && py < box[3] + 5)) continue;
+        labelBoxes.push(box);
+        return `${step ? `<line class="hr-label-lead" x1="${cx}" y1="${cy}" x2="${lx}" y2="${ly - 4}"/>` : ""}<text class="hr-atlas-label" x="${lx}" y="${ly}" text-anchor="${side < 0 ? "end" : "start"}">${esc(s.name)}</text>`;
+      }
+      return "";
+    };
+    // Missing records are drawn first so reported statuses remain selectable in crowded regions.
+    const ordered = [...rows].sort((a, b) => (a.status !== null) - (b.status !== null));
+    g += ordered.map(({ s, params, status }) => {
+      const cx = x(Math.log10(params.te.numeric)), cy = y(params.lu.numeric);
+      const label = overlay ? (status ? STATUS_SHORT[status] : "No record") : s.type;
+      const tip = `<b>${esc(s.name)}</b> · ${esc(label)}<br>T<sub>eff</sub>: ${params.te.numeric.toLocaleString("en-US")} K · ${esc(sourceText(params.te))}<br>log L/L☉: ${params.lu.numeric.toFixed(2)} · ${esc(sourceText(params.lu))}`;
+      const mark = overlay && status === "not_detected"
+        ? `<path class="hr-status not_detected" d="M${cx - 5},${cy - 5}l10,10m-10,0l10,-10"/>`
+        : `<circle class="hr-status ${overlay ? status || "no-record" : "stellar"}" cx="${cx}" cy="${cy}" r="5.5"${overlay ? "" : ` style="fill:${tempColor(params.te.numeric)}"`}/>`;
+      return `<a href="#/star/${encodeURIComponent(s.id)}" data-star="${esc(s.id)}" data-status="${status || "no_record"}" data-tip="${esc(tip)}" aria-label="${esc(`${s.name}: ${label}. Open inventory.`)}"><title>${esc(`${s.name} · ${label}\nT_eff ${params.te.numeric} K · ${sourceText(params.te)}\nlog L/L☉ ${params.lu.numeric} · ${sourceText(params.lu)}`)}</title>${mark}${nameLabel(s, cx, cy)}</a>`;
+    }).join("");
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="HR diagram of stars with cited parameters and molecular status"><title>Stellar luminosity versus effective temperature. Select a star to open its inventory.</title>${g}</svg>`;
+  }
+
+  function wireChemistryHr(stars) {
+    const P = route.params;
+    const overlays = ["", ...Object.keys(A.species).map((k) => `species:${k}`), ...FAMILIES.map((f) => `family:${f}`)];
+    const state = {
+      overlay: overlays.includes(P.get("hr")) ? P.get("hr") : "",
+      emission: ["any", "thermal", "maser"].includes(P.get("hr-emission")) ? P.get("hr-emission") : "any",
+      cls: stars.some((s) => s.type === P.get("hr-class")) ? P.get("hr-class") : "",
+      labels: P.get("hr-labels") === "1",
+    };
+    const sourceHTML = (p) => `<a href="https://ui.adsabs.harvard.edu/abs/${encodeURIComponent(p.bibcode)}" target="_blank" rel="noopener">${esc(paperOf[p.bibcode]?.label || p.bibcode)} ↗</a>${p.cited ? `<span class="muted"> · citing ${esc(p.cited)}</span>` : ""}${paramOk(p) ? "" : ` <span class="badge warn">Check number</span>`}`;
+    const records = new Map(stars.map((s) => [s.id, A.records.filter((r) => r.star === s.id)]));
+    const render = () => {
+      document.getElementById("hr-overlay").value = state.overlay;
+      document.getElementById("hr-emission").value = state.emission;
+      document.getElementById("hr-emission").disabled = !state.overlay;
+      document.getElementById("hr-class").value = state.cls;
+      document.getElementById("hr-labels").checked = state.labels;
+      const selected = stars.filter((s) => !state.cls || s.type === state.cls);
+      const keys = state.overlay.startsWith("species:") ? [state.overlay.slice(8)] : Object.values(A.species).filter((m) => `family:${m.family}` === state.overlay).map((m) => m.key);
+      const rows = selected.map((s) => ({ s, params: chemistry.hrParameters(s), status: chemistry.bestStatus(records.get(s.id), keys, state.emission) }));
+      const placed = rows.filter((r) => r.params), missing = rows.filter((r) => !r.params);
+      const chart = document.getElementById("vz-hr");
+      chart.innerHTML = chemistryHrSVG(placed, state.overlay, state.labels);
+      wireTooltips(chart);
+      document.getElementById("hr-count").textContent = `${placed.length} of ${selected.length} stars plotted`;
+      document.getElementById("hr-legend").innerHTML = state.overlay ? ["detected", "tentative", "not_detected"].map((st) => `<span>${glyph(st)}${STATUS_SHORT[st]} (${placed.filter((r) => r.status === st).length})</span>`).join("") + `<span><span class="glyph observed"></span>No record (${placed.filter((r) => r.status === null).length})</span>` : `<span>Colour follows effective temperature. Each point is one star.</span>`;
+      document.getElementById("hr-sources").innerHTML = `<details><summary>Parameter sources (${placed.length} stars)</summary><div class="table-wrap"><table><thead><tr><th>Star</th><th>T<sub>eff</sub> (K) · source</th><th>log L/L☉ · source</th>${state.overlay ? "<th>Molecular status</th>" : ""}</tr></thead><tbody>${placed.map(({ s, params, status }) => `<tr><td><a href="#/star/${encodeURIComponent(s.id)}">${esc(s.name)}</a></td><td><b>${params.te.numeric.toLocaleString("en-US")}</b><div class="small">${sourceHTML(params.te)}</div><div class="small muted">As reported: ${esc(params.te.value)} ${esc(params.te.unit)}</div></td><td><b>${params.lu.numeric.toFixed(2)}</b><div class="small">${sourceHTML(params.lu)}</div><div class="small muted">As reported: ${esc(params.lu.value)} ${esc(params.lu.unit)}</div></td>${state.overlay ? `<td>${status ? `${glyph(status)} ${STATUS_SHORT[status]}` : "No record"}</td>` : ""}</tr>`).join("")}</tbody></table></div></details>${missing.length ? `<details style="margin-top:10px"><summary>${missing.length} stars without both plotted parameters</summary><p class="small muted">A position needs a positive temperature and a finite luminosity; upper and lower limits are not plotted as point estimates.</p><div class="hr-missing small">${missing.map(({ s }) => `<a href="#/star/${encodeURIComponent(s.id)}">${esc(s.name)}</a>`).join(" · ")}</div></details>` : ""}`;
+    };
+    const update = () => {
+      const q = new URLSearchParams(route.params);
+      for (const [k, v] of [["hr", state.overlay], ["hr-emission", state.emission === "any" ? "" : state.emission], ["hr-class", state.cls], ["hr-labels", state.labels ? "1" : ""]]) {
+        if (v) q.set(k, v); else q.delete(k);
+      }
+      route.params = q;
+      history.replaceState(null, "", `#/visualizations${q.size ? "?" + q : ""}`);
+      render();
+    };
+    for (const [id, key] of [["hr-overlay", "overlay"], ["hr-emission", "emission"], ["hr-class", "cls"]]) document.getElementById(id).addEventListener("change", (e) => { state[key] = e.target.value; update(); });
+    document.getElementById("hr-labels").addEventListener("change", (e) => { state.labels = e.target.checked; update(); });
+    render();
+  }
+
   function viewViz() {
     const curated = A.stars.filter((s) => s.status === "curated");
     const types = [...new Set(curated.map((s) => s.type))].sort();
@@ -1839,6 +2008,20 @@
           <label class="small">Class <select id="vz-type" class="cx-input cx-small"><option value="">All (${curated.length})</option>${types.map((t) => `<option value="${esc(t)}">${esc(t)} (${curated.filter((s) => s.type === t).length})</option>`).join("")}</select></label></div>
         <div class="card pad sky-card"><div class="chart sky" id="vz-map"></div>
           <p class="small muted" id="vz-map-note" style="margin:6px 0 0"></p></div>
+      </section>
+
+      <section id="chemistry-hr">
+        <div class="toolbar"><h2 style="margin:0">Chemistry across the HR diagram</h2><span class="small muted" id="hr-count" aria-live="polite"></span></div>
+        <p class="small muted">Choose a molecule or family to see its best reported status for each star. Select a point to open its inventory. “No record” means there is no record for that selection and emission type; it does not imply a non-detection.</p>
+        <div class="cx-controls hr-controls">
+          <label class="small">Highlight <select class="cx-input" id="hr-overlay"><option value="">Stellar temperature</option><optgroup label="Molecules">${speciesOptions("", "species:")}</optgroup><optgroup label="Families">${FAMILIES.map((f) => `<option value="family:${esc(f)}">${esc(f)}</option>`).join("")}</optgroup></select></label>
+          <label class="small">Emission <select class="cx-input cx-small" id="hr-emission">${emissionOptions("any")}</select></label>
+          <label class="small">Class <select class="cx-input cx-small" id="hr-class"><option value="">All</option>${types.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join("")}</select></label>
+          <label class="cx-toggle"><input type="checkbox" id="hr-labels"> Show names where space allows</label>
+        </div>
+        <div class="card pad"><div class="chart hr-atlas" id="vz-hr"></div><div class="cx-legend small" id="hr-legend"></div></div>
+        <p class="small muted">Each position uses one cited numeric value per stellar parameter, from the same paper where available. Values from different papers are not averaged. Molecular quantities are not plotted. A family takes the best status of any of its species, including isotopologues.</p>
+        <div id="hr-sources" class="hr-sources"></div>
       </section>
 
       <section>
@@ -1888,6 +2071,7 @@
     document.getElementById("vz-type").addEventListener("change", (e) => { state.type = e.target.value; renderMap(); });
     document.getElementById("vz-iso").addEventListener("change", (e) => { state.iso = e.target.checked; renderMols(); });
     renderMap(); renderMols();
+    wireChemistryHr(curated);
     wireTooltips(document.getElementById("vz-elements"));
     wireTooltips(document.getElementById("vz-att"));
     wireTooltips(document.getElementById("vz-ppy"));
@@ -1983,7 +2167,8 @@
       const summary = !per.length ? "" : nRec ? `<span class="badge ${nOk === nRec ? "ok" : "warn"}">${nOk}/${nRec} verbatim</span>` : done.length ? `<span class="badge neutral">No records</span>` : badges[0];
       const starPill = (sid) => byId[sid]?.status === "curated" ? `<a class="pill" href="#/star/${sid}">${esc(starName(sid))}</a>` : `<span class="pill">${esc(starName(sid))}</span>`;
       const stars = p.stars || [];
-      return `<tr class="paper" tabindex="0" aria-expanded="false">
+      const terms = [p.label, p.title, p.bibcode, p.doi, p.year, p.journal, ...stars.flatMap((sid) => [starName(sid), byId[sid]?.ascii, ...(byId[sid]?.aliases || [])])].filter(Boolean).map(norm);
+      return { terms, html: `<tr class="paper" tabindex="0" aria-expanded="false">
         <td style="white-space:nowrap"><b>${esc(p.label)}</b>${p.control ? ` <span class="pill pill-sm">control</span>` : ""}${scanTag(p) ? ` ${scanTag(p)}` : ""}<div class="small muted journal">${esc(p.journal || "")} ${esc(p.volume || "")}${p.page ? `, ${esc(p.page)}` : ""}</div></td>
         <td class="paper-title"><div class="t">${esc(p.title)}</div><div class="when-open">${notes}
           <div class="small" style="margin-top:4px;display:flex;gap:12px;flex-wrap:wrap">
@@ -1993,16 +2178,21 @@
             ${extractor ? `<span class="muted">extracted by ${esc(extractor)}</span>` : ""}</div></div></td>
         <td><span class="when-closed">${stars.length ? starPill(stars[0]) : ""}${stars.length > 1 ? ` <span class="pill">+${stars.length - 1}</span>` : ""}</span><span class="when-open">${stars.map(starPill).join(" ")}</span></td>
         <td class="num">${p.n_records ?? "—"}</td>
-        <td><span class="when-closed">${summary}</span><span class="when-open">${badges.join(" ")}</span></td></tr>`;
+        <td><span class="when-closed">${summary}</span><span class="when-open">${badges.join(" ")}</span></td></tr>` };
     });
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Papers</div>
       <h1>Papers</h1>
       <p class="lede" style="margin:10px 0 24px">The screened corpus, 2006–2026, including papers that yielded no records and deliberate negative controls. The extraction note explains each outcome.</p>
+      <div style="max-width:520px;margin-bottom:26px">${searchBox("pq", "Filter papers…", true)}</div>
       <div id="papers-list"></div>`;
     const root = document.getElementById("papers-list"), state = { page: 0 };
+    const input = document.getElementById("pq");
+    input.value = route.params.get("q") || "";
     const render = () => {
-      root.innerHTML = `<div class="card"><div class="table-wrap"><table><thead><tr><th>Paper</th><th>Title · extraction note</th><th>Stars</th><th>Records</th><th>Audit</th></tr></thead><tbody>${pageOf(rows, state).join("")}</tbody></table></div></div>${pagerHTML(state, rows.length, "papers")}`;
+      const q = norm(input.value);
+      const shown = rows.filter((r) => !q || r.terms.some((t) => t.includes(q)));
+      root.innerHTML = shown.length ? `<div class="card"><div class="table-wrap"><table><thead><tr><th>Paper</th><th>Title · extraction note</th><th>Stars</th><th>Records</th><th>Audit</th></tr></thead><tbody>${pageOf(shown, state).map((r) => r.html).join("")}</tbody></table></div></div>${pagerHTML(state, shown.length, "papers")}` : `<div class="empty">No paper matches this filter.</div>`;
       root.querySelectorAll("tr.paper").forEach((tr) => {
         const toggle = () => {
           tr.classList.toggle("open");
@@ -2013,6 +2203,13 @@
       });
       wirePager(root, state, render);
     };
+    input.addEventListener("input", () => {
+      state.page = 0;
+      const q = new URLSearchParams();
+      if (input.value) q.set("q", input.value);
+      history.replaceState(null, "", `#/papers${q.size ? "?" + q.toString() : ""}`);
+      render();
+    });
     render();
   }
 

@@ -696,3 +696,36 @@ table.el-grid tbody th[scope=row] a { color: var(--ink); }
 .ppy-table th, .ppy-table td { padding: 3px 14px 3px 0; text-align: left; border-bottom: 1px solid var(--grid); }
 .ppy-table .num { text-align: right; }
 @media (max-width: 720px) { .ppy { grid-template-columns: 1fr; } }
+
+/* ---------- inventory queries and atlas HR diagram ---------- */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.inventory-search { margin-bottom: 22px; }
+.inventory-search summary, .hr-sources summary { cursor: pointer; color: var(--accent-ink); }
+.inventory-search summary { font-weight: 500; }
+.inventory-actions { margin: 12px 0; }
+.inventory-rule { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 12px 0; }
+.inventory-rule > span { min-width: 90px; }
+.inventory-species { max-width: 100%; }
+.inventory-matches { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 10px; }
+.inventory-match { display: inline-flex; align-items: center; gap: 5px; }
+.hr-controls { margin: 16px 0; }
+.hr-controls label, .inventory-actions label { display: inline-flex; align-items: center; gap: 6px; }
+.hr-atlas svg { width: 100%; min-width: 620px; }
+.hr-status { stroke: var(--accent); stroke-width: 1.6; }
+.hr-status.detected { fill: var(--accent); }
+.hr-status.tentative { fill: var(--surface); }
+.hr-status.not_detected { fill: none; stroke-width: 2; }
+.hr-status.no-record { fill: var(--surface); stroke: var(--muted); stroke-dasharray: 2 2; opacity: .6; }
+.hr-status.stellar { stroke: var(--ink-2); }
+.hr-atlas a:hover .hr-status, .hr-atlas a:focus-visible .hr-status { stroke: var(--ink); stroke-width: 3; opacity: 1; }
+.hr-atlas a:focus-visible { outline: none; }
+.hr-atlas-label { fill: var(--ink-2); font: 11px var(--sans); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; pointer-events: none; }
+.hr-label-lead { stroke: var(--axis); stroke-width: 1; pointer-events: none; }
+.hr-sources { margin-top: 14px; }
+.hr-sources table { margin-top: 10px; }
+.hr-missing { margin-top: 10px; }
+@media (max-width: 560px) {
+  .inventory-rule > span { width: 100%; }
+  .inventory-species, .hr-controls .cx-input { min-width: 0; max-width: 100%; }
+  .hr-controls label { max-width: 100%; }
+}
