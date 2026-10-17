@@ -1,0 +1,1118 @@
+{
+ "bibcode": "2003A&A...411..465R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "40876f3aa01d688da3f88c9b143976593e1b4a0b26ecbaecfe21e61b662f8afc",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 54895,
+    "sha256": "de4c7ca10d3f8a5cb788578fde1e9985bc838bfd7d458adf23b8831a29599ee3"
+   }
+  },
+  "source_sha256": "de4c7ca10d3f8a5cb788578fde1e9985bc838bfd7d458adf23b8831a29599ee3",
+  "started": "2026-10-13T18:21:43+00:00",
+  "finished": "2026-10-13T18:22:49+00:00",
+  "conversation_id": "66c29fc3-8ac3-468f-bd75-89ebd0d68c91",
+  "usage": {
+   "input_tokens": 28920,
+   "output_tokens": 5871,
+   "thinking_tokens": 2110,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 24131,
+   "total_tokens": 34791,
+   "cost_usd": 0.31143339999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:22:31+00:00",
+    "seconds": 47.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "66c29fc3-8ac3-468f-bd75-89ebd0d68c91",
+    "usage": {
+     "input_tokens": 28920,
+     "output_tokens": 5871,
+     "thinking_tokens": 2110,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 24131,
+     "total_tokens": 34791,
+     "cost_usd": 0.31143339999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "6bb4fa295302cdf518f55d537c30b783c903acb92d28967f8a272b05b7a6b3bc",
+   "notes": "Added stellar parameters: ivc/hvc expansion velocities, projected radii and dynamical ages of the three layers, the Hipparcos-based nebula age, and the MS bubble size; no molecular records were missing.",
+   "added": [
+    "parameter HD56925 expansion_velocity=17",
+    "parameter HD56925 expansion_velocity=23",
+    "parameter HD56925 shell_size=6.5",
+    "parameter HD56925 shell_size=5.8",
+    "parameter HD56925 shell_size=5.1",
+    "parameter HD56925 age=3.0e5",
+    "parameter HD56925 age=1.9e5",
+    "parameter HD56925 age=1.2e5",
+    "parameter HD56925 age=1.3-2.2e4",
+    "parameter HD56925 shell_size=35-40"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T18:22:49+00:00",
+     "seconds": 18.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "56d09968-a0d0-4cfb-b608-4a4b8daddffe",
+     "usage": {
+      "input_tokens": 51624,
+      "output_tokens": 1965,
+      "thinking_tokens": 628,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 48315,
+      "total_tokens": 53589,
+      "cost_usd": 0.42648939999999996
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2003A&A...411..465R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New IRAM 30-m CO, 13CO and C18O observations of shocked molecular layers around WR 7 (HD56925), attributed to the star's LBV and/or W-R winds.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "we suggest that the multiple layers of shocked molecular gas are likely to be produced during the earlier LBV phase and/or the actual W-R stage of HD56925."
+   }
+  },
+  "targets": [
+   "HD56925"
+  ],
+  "paper_notes": "The paper maps CO and 13CO and takes deeper spectra of CO, 13CO and C18O toward the molecular gas bounding the W-R nebula NGC 2359 around HD56925. It finds three stratified velocity components (lvc, ivc, hvc) and derives densities and column densities with an LVG model. There is one record per species; the components are described under region.",
+  "observations": [
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "IRAM 30m on-the-fly maps (3 mm and 1.3 mm)",
+    "spectral_coverage": "CO and 13CO J=1-0, CO J=2-1",
+    "sensitivity": "Typical rms 0.3 K (T*A)",
+    "beam": "22\" (CO 1-0), 11\" (CO 2-1), 24\" (13CO 1-0)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Typical rms was 0.3K for all the observed lines."
+    }
+   },
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "IRAM 30m single positions (position switching)",
+    "spectral_coverage": "CO and 13CO J=1-0 and J=2-1, C18O J=1-0",
+    "sensitivity": "rms better than 50 mK",
+    "beam": "22\" (CO 1-0), 11\" (CO 2-1), 24\" (13CO 1-0), 12\" (13CO 2-1)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The achieved rms was better than 50 mK in all cases."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD56925",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "shocked molecular layers bounding the southern nebula: low (lvc), intermediate (ivc) and high (hvc) velocity components",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.2e16 - 24.4e16",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG, TK=30 K, 13CO column with CO/13CO=60",
+      "components": "positions A-E and components lvc/ivc/hvc, Table 2",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| E      | ivc     | 1.7                |                 0.2 |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| B      | lvc     | 4.9                |                24.4 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed in LVG",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.3",
+       "quote": "The Table 2 shows the results of applying the LVG method to each component at each position, by assuming a TK of 30K."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/13CO",
+      "method": "assumed (Wilson & Matteucci 1992)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.3",
+       "quote": "The CO column density was estimated by assuming a constant isotopic ratio of 60 between CO and 13 CO"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "The CO and 13 CO emission are confined to layers which are less than 70 ′′ wide."
+    }
+   },
+   {
+    "target": "HD56925",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "shocked molecular layers (lvc, ivc); not detected in hvc",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.8e14 - 40.7e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG, TK=30 K",
+      "components": "positions A-E, lvc/ivc, Table 2; E ivc and E hvc upper limits only",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| E      | lvc     | 1.4                |                 1.7 | 2.8                     |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| B      | lvc     | 4.9                |                24.4 | 40.7                    |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed in LVG",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.3",
+       "quote": "The Table 2 shows the results of applying the LVG method to each component at each position, by assuming a TK of 30K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "14.8 - 18.2",
+      "error": "",
+      "limit": "range",
+      "unit": "13CO/C18O",
+      "method": "LVG",
+      "components": "positions B and C (lvc), Table 2; other positions lower limits",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| C      | lvc     | 3.0                |                17.3 | 28.8                    | 1.9                     | 14.8           |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| B      | lvc     | 4.9                |                24.4 | 40.7                    | 2.2                     | 18.2           |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e3 - 1e5",
+      "error": "",
+      "limit": "range",
+      "unit": "n(H2) cm-3",
+      "method": "LVG from 13CO 2-1/1-0 ratio",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 7",
+       "quote": "The density increases in the sense lvc-ivchvc from 10 3 cm -3 to at least 10 5 cm -3"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "The CO and 13 CO emission are confined to layers which are less than 70 ′′ wide."
+    }
+   },
+   {
+    "target": "HD56925",
+    "species": "C18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "lvc at positions B and C",
+    "facility": "IRAM 30m",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.9e14 - 2.2e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG, TK=30 K",
+      "components": "positions B and C (lvc), Table 2; others upper limits",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| C      | lvc     | 3.0                |                17.3 | 28.8                    | 1.9                     |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| B      | lvc     | 4.9                |                24.4 | 40.7                    | 2.2                     |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed in LVG",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.3",
+       "quote": "The Table 2 shows the results of applying the LVG method to each component at each position, by assuming a TK of 30K."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.2",
+     "quote": "The 13 CO J =2 → 1 and C 18 O J =1 → 0 lines were detected for the first time in a W-R environment."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD56925",
+    "param": "spectral_type",
+    "value": "WN4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht (2001)",
+    "note": "WR7"
+   },
+   {
+    "target": "HD56925",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Goudis et al. 1994",
+    "note": ""
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_mass",
+    "value": "130",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 130,
+    "origin": "this_paper",
+    "note": "lvc molecular layer",
+    "cited": ""
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "this_paper",
+    "note": "ivc molecular layer",
+    "cited": ""
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_mass",
+    "value": "8",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "this_paper",
+    "note": "hvc molecular layer",
+    "cited": ""
+   },
+   {
+    "target": "HD56925",
+    "param": "expansion_velocity",
+    "value": "12",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "note": "lvc layer; 17 (ivc), 23 (hvc)",
+    "cited": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2003A&A...411..465R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New IRAM 30-m CO, 13CO and C18O observations of shocked molecular layers around WR 7 (HD56925), attributed to the star's LBV and/or W-R winds.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"we suggest that the multiple layers of shocked molecular gas are likely to be produced during the earlier LBV phase and/or the actual W-R stage of HD56925.\"}},\"targets\":[\"HD56925\"],\"paper_notes\":\"The paper maps CO and 13CO and takes deeper spectra of CO, 13CO and C18O toward the molecular gas bounding the W-R nebula NGC 2359 around HD56925. It finds three stratified velocity components (lvc, ivc, hvc) and derives densities and column densities with an LVG model. There is one record per species; the components are described under region.\",\"observations\":[{\"targets\":[\"HD56925\"],\"facility\":\"IRAM 30m on-the-fly maps (3 mm and 1.3 mm)\",\"spectral_coverage\":\"CO and 13CO J=1-0, CO J=2-1\",\"sensitivity\":\"Typical rms 0.3 K (T*A)\",\"beam\":\"22\\\" (CO 1-0), 11\\\" (CO 2-1), 24\\\" (13CO 1-0)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Typical rms was 0.3K for all the observed lines.\"}},{\"targets\":[\"HD56925\"],\"facility\":\"IRAM 30m single positions (position switching)\",\"spectral_coverage\":\"CO and 13CO J=1-0 and J=2-1, C18O J=1-0\",\"sensitivity\":\"rms better than 50 mK\",\"beam\":\"22\\\" (CO 1-0), 11\\\" (CO 2-1), 24\\\" (13CO 1-0), 12\\\" (13CO 2-1)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The achieved rms was better than 50 mK in all cases.\"}}],\"records\":[{\"target\":\"HD56925\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"shocked molecular layers bounding the southern nebula: low (lvc), intermediate (ivc) and high (hvc) velocity components\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.2e16 - 24.4e16\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LVG, TK=30 K, 13CO column with CO/13CO=60\",\"components\":\"positions A-E and components lvc/ivc/hvc, Table 2\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| E      | ivc     | 1.7                |                 0.2 |\"},\"evidence_max\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| B      | lvc     | 4.9                |                24.4 |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"30\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed in LVG\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.3\",\"quote\":\"The Table 2 shows the results of applying the LVG method to each component at each position, by assuming a TK of 30K.\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"60\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"CO/13CO\",\"method\":\"assumed (Wilson & Matteucci 1992)\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.3\",\"quote\":\"The CO column density was estimated by assuming a constant isotopic ratio of 60 between CO and 13 CO\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"The CO and 13 CO emission are confined to layers which are less than 70 ′′ wide.\"}},{\"target\":\"HD56925\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"shocked molecular layers (lvc, ivc); not detected in hvc\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.8e14 - 40.7e14\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LVG, TK=30 K\",\"components\":\"positions A-E, lvc/ivc, Table 2; E ivc and E hvc upper limits only\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| E      | lvc     | 1.4                |                 1.7 | 2.8                     |\"},\"evidence_max\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| B      | lvc     | 4.9                |                24.4 | 40.7                    |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"30\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed in LVG\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.3\",\"quote\":\"The Table 2 shows the results of applying the LVG method to each component at each position, by assuming a TK of 30K.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"14.8 - 18.2\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"13CO/C18O\",\"method\":\"LVG\",\"components\":\"positions B and C (lvc), Table 2; other positions lower limits\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| C      | lvc     | 3.0                |                17.3 | 28.8                    | 1.9                     | 14.8           |\"},\"evidence_max\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| B      | lvc     | 4.9                |                24.4 | 40.7                    | 2.2                     | 18.2           |\"}},{\"kind\":\"other\",\"value\":\"1e3 - 1e5\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"n(H2) cm-3\",\"method\":\"LVG from 13CO 2-1/1-0 ratio\",\"evidence\":{\"page\":6,\"location\":\"Sect. 7\",\"quote\":\"The density increases in the sense lvc-ivchvc from 10 3 cm -3 to at least 10 5 cm -3\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"The CO and 13 CO emission are confined to layers which are less than 70 ′′ wide.\"}},{\"target\":\"HD56925\",\"species\":\"C18O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"lvc at positions B and C\",\"facility\":\"IRAM 30m\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.9e14 - 2.2e14\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LVG, TK=30 K\",\"components\":\"positions B and C (lvc), Table 2; others upper limits\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| C      | lvc     | 3.0                |                17.3 | 28.8                    | 1.9                     |\"},\"evidence_max\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| B      | lvc     | 4.9                |                24.4 | 40.7                    | 2.2                     |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"30\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed in LVG\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.3\",\"quote\":\"The Table 2 shows the results of applying the LVG method to each component at each position, by assuming a TK of 30K.\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"The 13 CO J =2 → 1 and C 18 O J =1 → 0 lines were detected for the first time in a W-R environment.\"}}],\"stellar_parameters\":[{\"target\":\"HD56925\",\"param\":\"spectral_type\",\"value\":\"WN4\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van der Hucht (2001)\",\"note\":\"WR7\"},{\"target\":\"HD56925\",\"param\":\"distance\",\"value\":\"5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Goudis et al. 1994\",\"note\":\"\"},{\"target\":\"HD56925\",\"param\":\"shell_mass\",\"value\":\"130\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":130,\"origin\":\"this_paper\",\"note\":\"lvc molecular layer\",\"cited\":\"\"},{\"target\":\"HD56925\",\"param\":\"shell_mass\",\"value\":\"30\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":30,\"origin\":\"this_paper\",\"note\":\"ivc molecular layer\",\"cited\":\"\"},{\"target\":\"HD56925\",\"param\":\"shell_mass\",\"value\":\"8\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":8,\"origin\":\"this_paper\",\"note\":\"hvc molecular layer\",\"cited\":\"\"},{\"target\":\"HD56925\",\"param\":\"expansion_velocity\",\"value\":\"12\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":12,\"origin\":\"this_paper\",\"note\":\"lvc layer; 17 (ivc), 23 (hvc)\",\"cited\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2003A&A...411..465R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New IRAM 30-m CO, 13CO and C18O observations of shocked molecular layers around WR 7 (HD56925), attributed to the star's LBV and/or W-R winds.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "we suggest that the multiple layers of shocked molecular gas are likely to be produced during the earlier LBV phase and/or the actual W-R stage of HD56925."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "HD56925"
+  ],
+  "paper_notes": "The paper maps CO and 13CO and takes deeper spectra of CO, 13CO and C18O toward the molecular gas bounding the W-R nebula NGC 2359 around HD56925. It finds three stratified velocity components (lvc, ivc, hvc) and derives densities and column densities with an LVG model. There is one record per species; the components are described under region.",
+  "observations": [
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "IRAM 30m on-the-fly maps (3 mm and 1.3 mm)",
+    "spectral_coverage": "CO and 13CO J=1-0, CO J=2-1",
+    "sensitivity": "Typical rms 0.3 K (T*A)",
+    "beam": "22\" (CO 1-0), 11\" (CO 2-1), 24\" (13CO 1-0)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Typical rms was 0.3K for all the observed lines."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "IRAM 30m single positions (position switching)",
+    "spectral_coverage": "CO and 13CO J=1-0 and J=2-1, C18O J=1-0",
+    "sensitivity": "rms better than 50 mK",
+    "beam": "22\" (CO 1-0), 11\" (CO 2-1), 24\" (13CO 1-0), 12\" (13CO 2-1)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The achieved rms was better than 50 mK in all cases."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD56925",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "shocked molecular layers bounding the southern nebula: low (lvc), intermediate (ivc) and high (hvc) velocity components",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.2e16 - 24.4e16",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG, TK=30 K, 13CO column with CO/13CO=60",
+      "components": "positions A-E and components lvc/ivc/hvc, Table 2",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| E      | ivc     | 1.7                |                 0.2 |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| B      | lvc     | 4.9                |                24.4 |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed in LVG",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.3",
+       "quote": "The Table 2 shows the results of applying the LVG method to each component at each position, by assuming a TK of 30K."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/13CO",
+      "method": "assumed (Wilson & Matteucci 1992)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.3",
+       "quote": "The CO column density was estimated by assuming a constant isotopic ratio of 60 between CO and 13 CO"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "The CO and 13 CO emission are confined to layers which are less than 70 ′′ wide."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.2e16 - 24.4e16",
+       "tokens": [
+        "0.2",
+        "24.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 9
+       }
+      },
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD56925",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "shocked molecular layers (lvc, ivc); not detected in hvc",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.8e14 - 40.7e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG, TK=30 K",
+      "components": "positions A-E, lvc/ivc, Table 2; E ivc and E hvc upper limits only",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| E      | lvc     | 1.4                |                 1.7 | 2.8                     |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| B      | lvc     | 4.9                |                24.4 | 40.7                    |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed in LVG",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.3",
+       "quote": "The Table 2 shows the results of applying the LVG method to each component at each position, by assuming a TK of 30K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "14.8 - 18.2",
+      "error": "",
+      "limit": "range",
+      "unit": "13CO/C18O",
+      "method": "LVG",
+      "components": "positions B and C (lvc), Table 2; other positions lower limits",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| C      | lvc     | 3.0                |                17.3 | 28.8                    | 1.9                     | 14.8           |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| B      | lvc     | 4.9                |                24.4 | 40.7                    | 2.2                     | 18.2           |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e3 - 1e5",
+      "error": "",
+      "limit": "range",
+      "unit": "n(H2) cm-3",
+      "method": "LVG from 13CO 2-1/1-0 ratio",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 7",
+       "quote": "The density increases in the sense lvc-ivchvc from 10 3 cm -3 to at least 10 5 cm -3"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "The CO and 13 CO emission are confined to layers which are less than 70 ′′ wide."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2.8e14 - 40.7e14",
+       "tokens": [
+        "2.8",
+        "40.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 9
+       }
+      },
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14.8 - 18.2",
+       "tokens": [
+        "14.8",
+        "18.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 9
+       }
+      },
+      {
+       "value": "1e3 - 1e5",
+       "tokens": [
+        "103",
+        "105"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD56925",
+    "species": "C18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "lvc at positions B and C",
+    "facility": "IRAM 30m",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.9e14 - 2.2e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG, TK=30 K",
+      "components": "positions B and C (lvc), Table 2; others upper limits",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| C      | lvc     | 3.0                |                17.3 | 28.8                    | 1.9                     |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| B      | lvc     | 4.9                |                24.4 | 40.7                    | 2.2                     |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed in LVG",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.3",
+       "quote": "The Table 2 shows the results of applying the LVG method to each component at each position, by assuming a TK of 30K."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.2",
+     "quote": "The 13 CO J =2 → 1 and C 18 O J =1 → 0 lines were detected for the first time in a W-R environment."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.9e14 - 2.2e14",
+       "tokens": [
+        "1.9",
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 9
+       }
+      },
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD56925",
+    "param": "spectral_type",
+    "value": "WN4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hucht (2001)",
+    "note": "WR7",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Goudis et al. 1994",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_mass",
+    "value": "130",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 130,
+    "origin": "this_paper",
+    "note": "lvc molecular layer",
+    "cited": "",
+    "audit": {
+     "tokens": [
+      "130"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "this_paper",
+    "note": "ivc molecular layer",
+    "cited": "",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_mass",
+    "value": "8",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "this_paper",
+    "note": "hvc molecular layer",
+    "cited": "",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "expansion_velocity",
+    "value": "12",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "note": "lvc layer; 17 (ivc), 23 (hvc)",
+    "cited": "",
+    "audit": {
+     "tokens": [
+      "12"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "expansion_velocity",
+    "value": "17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ivc molecular layer, Table 3",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "expansion_velocity",
+    "value": "23",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 23,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "hvc molecular layer, Table 3",
+    "audit": {
+     "tokens": [
+      "23"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_size",
+    "value": "6.5",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "projected radius of lvc layer, Table 3, d=5 kpc",
+    "audit": {
+     "tokens": [
+      "6.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_size",
+    "value": "5.8",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 5.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "projected radius of ivc layer, Table 3",
+    "audit": {
+     "tokens": [
+      "5.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_size",
+    "value": "5.1",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 5.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "projected radius of hvc layer, Table 3",
+    "audit": {
+     "tokens": [
+      "5.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "age",
+    "value": "3.0e5",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 300000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical time of lvc layer, Table 3",
+    "audit": {
+     "tokens": [
+      "3.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "age",
+    "value": "1.9e5",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 190000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical time of ivc layer, Table 3",
+    "audit": {
+     "tokens": [
+      "1.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "age",
+    "value": "1.2e5",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 120000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical time of hvc layer, Table 3",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "age",
+    "value": "1.3-2.2e4",
+    "unit": "yr",
+    "limit": "range",
+    "numeric": 17500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of NGC 2359 from Hipparcos proper motion of HD56925",
+    "audit": {
+     "tokens": [
+      "1.3",
+      "2.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_size",
+    "value": "35-40",
+    "unit": "pc",
+    "limit": "range",
+    "numeric": 37.5,
+    "origin": "adopted",
+    "cited": "Paper I",
+    "note": "main-sequence HI bubble linear size",
+    "audit": {
+     "tokens": [
+      "35",
+      "40"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2003,
+ "audit_summary": {
+  "exact": 3
+ }
+}

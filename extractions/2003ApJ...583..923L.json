@@ -1,0 +1,918 @@
+{
+ "bibcode": "2003ApJ...583..923L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c1d7e1c5162cb516a8233dcea9590f9db95f7ce30db03116ee4a31cb73fcf551",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 181446,
+    "sha256": "109ec90146c84bde2ea109a994d0b13e9afe5098adc94bc706494069f807f93a"
+   }
+  },
+  "source_sha256": "109ec90146c84bde2ea109a994d0b13e9afe5098adc94bc706494069f807f93a",
+  "started": "2026-10-13T18:26:06+00:00",
+  "finished": "2026-10-13T18:27:07+00:00",
+  "conversation_id": "f3165d9a-01f9-4a2b-aff0-8444fc893c0a",
+  "usage": {
+   "input_tokens": 76146,
+   "output_tokens": 5189,
+   "thinking_tokens": 1721,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 71357,
+   "total_tokens": 81335,
+   "cost_usd": 0.6756014
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:26:48+00:00",
+    "seconds": 42.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f3165d9a-01f9-4a2b-aff0-8444fc893c0a",
+    "usage": {
+     "input_tokens": 76146,
+     "output_tokens": 5189,
+     "thinking_tokens": 1721,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 71357,
+     "total_tokens": 81335,
+     "cost_usd": 0.6756014
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "5996542032b4b398500b814ac451fb0c05a9b8d1157bbf9b20d51d81a7e9dd58",
+   "notes": "Added the TiO-derived gas-shell mass (3e-2 M_sun) and six missing stellar parameters for ρ Cas: three more Teff values (TiO-fit 3750 K, pre-outburst ~8000 K, post-outburst 5750 K), shell size, quiescent mass-loss upper limit and photospheric expansion velocity.",
+   "added": [
+    "quantity ρ Cas TiO mass=3e-2",
+    "parameter ρ Cas teff=3750",
+    "parameter ρ Cas teff=8000",
+    "parameter ρ Cas teff=5750",
+    "parameter ρ Cas shell_size=2.5",
+    "parameter ρ Cas mass_loss_rate=1e-5",
+    "parameter ρ Cas expansion_velocity=18"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T18:27:07+00:00",
+     "seconds": 19.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "83dbc724-b920-4b73-8262-48af1e827dbd",
+     "usage": {
+      "input_tokens": 145600,
+      "output_tokens": 1928,
+      "thinking_tokens": 514,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 142291,
+      "total_tokens": 147528,
+      "cost_usd": 1.1775574
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2003ApJ...583..923L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own high-resolution optical/near-IR detection of TiO bands formed in the expanding outer atmosphere / circumstellar gas shell of the yellow hypergiant rho Cas during its 2000 outburst.",
+   "evidence": {
+    "page": 21,
+    "location": "Sect. 7.5",
+    "quote": "We observe that TiO absorption bands develop in the outburst spectra of ρ Cas in 2000 July, August, and September."
+   }
+  },
+  "targets": [
+   "ρ Cas"
+  ],
+  "paper_notes": "Long-term high-resolution optical spectroscopic monitoring of the yellow hypergiant rho Cas (1993-2002), including detection of TiO absorption bands formed in the supersonically expanding outer atmosphere/gas shell during the 2000-01 outburst, modelled to derive temperature, density and mass-loss rate. AlO, seen in earlier outbursts, was not observed in 2000-01 and is recorded as not detected.",
+  "observations": [
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "WHT-UES echelle (E31)",
+    "spectral_coverage": "4050-8800 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 80,
+     "location": "Table 1",
+     "quote": "|    64 | WHT-UES             |  2000 | Jul 19 |                51744 | 02:10       |        1.37 | 4050-8800         | E31                 | 50,000 | 150              |"
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "Ritter Observatory 1 m fiber-fed echelle",
+    "spectral_coverage": "5339-6596 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 80,
+     "location": "Table 1",
+     "quote": "|    66 | Ritter              |  2000 | Sep 17 |                51804 | 06:38       |        1.13 | 5339-6596         | CCD1                | 26,000 | 3000             |"
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "NOT-Sofin echelle",
+    "spectral_coverage": "3758-11225 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 80,
+     "location": "Table 1",
+     "quote": "|    74 | NOT-Sofin           |  2002 | Jan 29 |                52303 | 19:53       |         1.4 | 3758-11225        | Cam2                | 80,000 | b                |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "ρ Cas",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(C -X) α-bands of R(11) 0-1",
+     "(A-X) γ-band R(16) 0-0"
+    ],
+    "region": "expanding outer atmosphere / TiO envelope (circumstellar gas shell) during the 2000 outburst",
+    "facility": "WHT-UES; Ritter echelle; NOT-Sofin",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "3000 - 4000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "spectral synthesis with Kurucz model atmosphere (TiO line contribution functions)",
+      "evidence": {
+       "page": 42,
+       "location": "Sect. 13, item 4",
+       "quote": "Detailed spectral synthesis calculations show that the bands form over atmospheric regions with 3000 K ≤ T ≤ 4000 K and -9.8 ≤ log ρ ≤ -8.5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "-9.8 - -8.5",
+      "error": "",
+      "limit": "range",
+      "unit": "log gas density (g cm-3) in TiO formation region",
+      "method": "spectral synthesis with Kurucz model atmosphere",
+      "evidence": {
+       "page": 42,
+       "location": "Sect. 13, item 4",
+       "quote": "Detailed spectral synthesis calculations show that the bands form over atmospheric regions with 3000 K ≤ T ≤ 4000 K and -9.8 ≤ log ρ ≤ -8.5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5.4e-2",
+      "error": "",
+      "limit": "lower",
+      "unit": "mass-loss rate (M_sun yr-1) of TiO envelope",
+      "method": "spherical expansion with rho_min=1e-10 g cm-3, R*=400 R_sun, TiO expansion velocity 35 km/s over 200 d",
+      "evidence": {
+       "page": 24,
+       "location": "Sect. 8.2",
+       "quote": "We thus compute a mass-loss rate of ˙M=5.4×10-2 M⊙ yr-1 during the eruption."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. 7.5",
+     "quote": "We observe that TiO absorption bands develop in the outburst spectra of ρ Cas in 2000 July, August, and September."
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "AlO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "outer atmosphere during 2000-01 outburst",
+    "facility": "WHT-UES",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 29,
+     "location": "Sect. 10.2",
+     "quote": "Note further that we do not observe AlO in the outburst spectra of 2000-01."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "ρ Cas",
+    "param": "spectral_type",
+    "value": "F-type hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "ρ Cas",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "adopted",
+    "cited": "Zsoldos & Percy 1991",
+    "note": "±0.5 kpc"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "radius",
+    "value": "400",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 400,
+    "origin": "adopted",
+    "cited": "",
+    "note": "±100 R_sun"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "7250-6500",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 6875,
+    "origin": "adopted",
+    "cited": "Lobel et al. 1998",
+    "note": "quiescent 1993-95"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "4250",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 4250,
+    "origin": "this_paper",
+    "note": "outburst spectrum 2000 July 19, atomic-line synthesis",
+    "cited": ""
+   },
+   {
+    "target": "ρ Cas",
+    "param": "systemic_velocity",
+    "value": "-47",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -47,
+    "origin": "adopted",
+    "cited": "Lobel 1997",
+    "note": "from [Ca II] 7323 emission; ±2 km/s"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "TiO envelope during outburst"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "5.4e-2",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 0.054,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "2000-01 outburst"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "9.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 9.2e-05,
+    "origin": "adopted",
+    "cited": "Lobel et al. (1998)",
+    "note": "pulsation phase 1993 December"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "shell_mass",
+    "value": "3e-2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.03,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "gas mass lifted during 200 d outburst"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "upper",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "",
+    "note": "from evolutionary calculations"
+   },
+   {
+    "target": "ρ Cas",
+    "param": "binarity",
+    "value": "no indications for a companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2003ApJ...583..923L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own high-resolution optical/near-IR detection of TiO bands formed in the expanding outer atmosphere / circumstellar gas shell of the yellow hypergiant rho Cas during its 2000 outburst.\",\"evidence\":{\"page\":21,\"location\":\"Sect. 7.5\",\"quote\":\"We observe that TiO absorption bands develop in the outburst spectra of ρ Cas in 2000 July, August, and September.\"}},\"targets\":[\"ρ Cas\"],\"paper_notes\":\"Long-term high-resolution optical spectroscopic monitoring of the yellow hypergiant rho Cas (1993-2002), including detection of TiO absorption bands formed in the supersonically expanding outer atmosphere/gas shell during the 2000-01 outburst, modelled to derive temperature, density and mass-loss rate. AlO, seen in earlier outbursts, was not observed in 2000-01 and is recorded as not detected.\",\"observations\":[{\"targets\":[\"ρ Cas\"],\"facility\":\"WHT-UES echelle (E31)\",\"spectral_coverage\":\"4050-8800 Å\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":80,\"location\":\"Table 1\",\"quote\":\"|    64 | WHT-UES             |  2000 | Jul 19 |                51744 | 02:10       |        1.37 | 4050-8800         | E31                 | 50,000 | 150              |\"}},{\"targets\":[\"ρ Cas\"],\"facility\":\"Ritter Observatory 1 m fiber-fed echelle\",\"spectral_coverage\":\"5339-6596 Å\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":80,\"location\":\"Table 1\",\"quote\":\"|    66 | Ritter              |  2000 | Sep 17 |                51804 | 06:38       |        1.13 | 5339-6596         | CCD1                | 26,000 | 3000             |\"}},{\"targets\":[\"ρ Cas\"],\"facility\":\"NOT-Sofin echelle\",\"spectral_coverage\":\"3758-11225 Å\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":80,\"location\":\"Table 1\",\"quote\":\"|    74 | NOT-Sofin           |  2002 | Jan 29 |                52303 | 19:53       |         1.4 | 3758-11225        | Cam2                | 80,000 | b                |\"}}],\"records\":[{\"target\":\"ρ Cas\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(C -X) α-bands of R(11) 0-1\",\"(A-X) γ-band R(16) 0-0\"],\"region\":\"expanding outer atmosphere / TiO envelope (circumstellar gas shell) during the 2000 outburst\",\"facility\":\"WHT-UES; Ritter echelle; NOT-Sofin\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"kinetic_temperature\",\"value\":\"3000 - 4000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"spectral synthesis with Kurucz model atmosphere (TiO line contribution functions)\",\"evidence\":{\"page\":42,\"location\":\"Sect. 13, item 4\",\"quote\":\"Detailed spectral synthesis calculations show that the bands form over atmospheric regions with 3000 K ≤ T ≤ 4000 K and -9.8 ≤ log ρ ≤ -8.5\"}},{\"kind\":\"other\",\"value\":\"-9.8 - -8.5\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"log gas density (g cm-3) in TiO formation region\",\"method\":\"spectral synthesis with Kurucz model atmosphere\",\"evidence\":{\"page\":42,\"location\":\"Sect. 13, item 4\",\"quote\":\"Detailed spectral synthesis calculations show that the bands form over atmospheric regions with 3000 K ≤ T ≤ 4000 K and -9.8 ≤ log ρ ≤ -8.5\"}},{\"kind\":\"other\",\"value\":\"5.4e-2\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"mass-loss rate (M_sun yr-1) of TiO envelope\",\"method\":\"spherical expansion with rho_min=1e-10 g cm-3, R*=400 R_sun, TiO expansion velocity 35 km/s over 200 d\",\"evidence\":{\"page\":24,\"location\":\"Sect. 8.2\",\"quote\":\"We thus compute a mass-loss rate of ˙M=5.4×10-2 M⊙ yr-1 during the eruption.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":21,\"location\":\"Sect. 7.5\",\"quote\":\"We observe that TiO absorption bands develop in the outburst spectra of ρ Cas in 2000 July, August, and September.\"}},{\"target\":\"ρ Cas\",\"species\":\"AlO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"outer atmosphere during 2000-01 outburst\",\"facility\":\"WHT-UES\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":29,\"location\":\"Sect. 10.2\",\"quote\":\"Note further that we do not observe AlO in the outburst spectra of 2000-01.\"}}],\"stellar_parameters\":[{\"target\":\"ρ Cas\",\"param\":\"spectral_type\",\"value\":\"F-type hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"ρ Cas\",\"param\":\"distance\",\"value\":\"3.1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.1,\"origin\":\"adopted\",\"cited\":\"Zsoldos & Percy 1991\",\"note\":\"±0.5 kpc\"},{\"target\":\"ρ Cas\",\"param\":\"radius\",\"value\":\"400\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":400,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"±100 R_sun\"},{\"target\":\"ρ Cas\",\"param\":\"teff\",\"value\":\"7250-6500\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":6875,\"origin\":\"adopted\",\"cited\":\"Lobel et al. 1998\",\"note\":\"quiescent 1993-95\"},{\"target\":\"ρ Cas\",\"param\":\"teff\",\"value\":\"4250\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":4250,\"origin\":\"this_paper\",\"note\":\"outburst spectrum 2000 July 19, atomic-line synthesis\",\"cited\":\"\"},{\"target\":\"ρ Cas\",\"param\":\"systemic_velocity\",\"value\":\"-47\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-47,\"origin\":\"adopted\",\"cited\":\"Lobel 1997\",\"note\":\"from [Ca II] 7323 emission; ±2 km/s\"},{\"target\":\"ρ Cas\",\"param\":\"expansion_velocity\",\"value\":\"35\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":35,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"TiO envelope during outburst\"},{\"target\":\"ρ Cas\",\"param\":\"mass_loss_rate\",\"value\":\"5.4e-2\",\"unit\":\"M_sun yr-1\",\"limit\":\"lower\",\"numeric\":0.054,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"2000-01 outburst\"},{\"target\":\"ρ Cas\",\"param\":\"mass_loss_rate\",\"value\":\"9.2e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000092,\"origin\":\"adopted\",\"cited\":\"Lobel et al. (1998)\",\"note\":\"pulsation phase 1993 December\"},{\"target\":\"ρ Cas\",\"param\":\"shell_mass\",\"value\":\"3e-2\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.03,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"gas mass lifted during 200 d outburst\"},{\"target\":\"ρ Cas\",\"param\":\"current_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"upper\",\"numeric\":40,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"from evolutionary calculations\"},{\"target\":\"ρ Cas\",\"param\":\"binarity\",\"value\":\"no indications for a companion\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2003ApJ...583..923L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own high-resolution optical/near-IR detection of TiO bands formed in the expanding outer atmosphere / circumstellar gas shell of the yellow hypergiant rho Cas during its 2000 outburst.",
+   "evidence": {
+    "page": 21,
+    "location": "Sect. 7.5",
+    "quote": "We observe that TiO absorption bands develop in the outburst spectra of ρ Cas in 2000 July, August, and September."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 21
+   }
+  },
+  "targets": [
+   "ρ Cas"
+  ],
+  "paper_notes": "Long-term high-resolution optical spectroscopic monitoring of the yellow hypergiant rho Cas (1993-2002), including detection of TiO absorption bands formed in the supersonically expanding outer atmosphere/gas shell during the 2000-01 outburst, modelled to derive temperature, density and mass-loss rate. AlO, seen in earlier outbursts, was not observed in 2000-01 and is recorded as not detected.",
+  "observations": [
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "WHT-UES echelle (E31)",
+    "spectral_coverage": "4050-8800 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 80,
+     "location": "Table 1",
+     "quote": "|    64 | WHT-UES             |  2000 | Jul 19 |                51744 | 02:10       |        1.37 | 4050-8800         | E31                 | 50,000 | 150              |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 80
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "Ritter Observatory 1 m fiber-fed echelle",
+    "spectral_coverage": "5339-6596 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 80,
+     "location": "Table 1",
+     "quote": "|    66 | Ritter              |  2000 | Sep 17 |                51804 | 06:38       |        1.13 | 5339-6596         | CCD1                | 26,000 | 3000             |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 80
+    }
+   },
+   {
+    "targets": [
+     "ρ Cas"
+    ],
+    "facility": "NOT-Sofin echelle",
+    "spectral_coverage": "3758-11225 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 80,
+     "location": "Table 1",
+     "quote": "|    74 | NOT-Sofin           |  2002 | Jan 29 |                52303 | 19:53       |         1.4 | 3758-11225        | Cam2                | 80,000 | b                |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 80
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "ρ Cas",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(C -X) α-bands of R(11) 0-1",
+     "(A-X) γ-band R(16) 0-0"
+    ],
+    "region": "expanding outer atmosphere / TiO envelope (circumstellar gas shell) during the 2000 outburst",
+    "facility": "WHT-UES; Ritter echelle; NOT-Sofin",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "3000 - 4000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "spectral synthesis with Kurucz model atmosphere (TiO line contribution functions)",
+      "evidence": {
+       "page": 42,
+       "location": "Sect. 13, item 4",
+       "quote": "Detailed spectral synthesis calculations show that the bands form over atmospheric regions with 3000 K ≤ T ≤ 4000 K and -9.8 ≤ log ρ ≤ -8.5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "-9.8 - -8.5",
+      "error": "",
+      "limit": "range",
+      "unit": "log gas density (g cm-3) in TiO formation region",
+      "method": "spectral synthesis with Kurucz model atmosphere",
+      "evidence": {
+       "page": 42,
+       "location": "Sect. 13, item 4",
+       "quote": "Detailed spectral synthesis calculations show that the bands form over atmospheric regions with 3000 K ≤ T ≤ 4000 K and -9.8 ≤ log ρ ≤ -8.5"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5.4e-2",
+      "error": "",
+      "limit": "lower",
+      "unit": "mass-loss rate (M_sun yr-1) of TiO envelope",
+      "method": "spherical expansion with rho_min=1e-10 g cm-3, R*=400 R_sun, TiO expansion velocity 35 km/s over 200 d",
+      "evidence": {
+       "page": 24,
+       "location": "Sect. 8.2",
+       "quote": "We thus compute a mass-loss rate of ˙M=5.4×10-2 M⊙ yr-1 during the eruption."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "3e-2",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "4 π R*^2 ds ρmin with ρmin=1e-10 g cm-3 from TiO band modelling, over 200 d",
+      "evidence": {
+       "page": 24,
+       "location": "Sect. 8.2",
+       "quote": "This corresponds to a total gas mass lifted above R∗ of Ms=3×10-2 M⊙ (= 4 π R2 ∗ ds ρmin) during 200 d."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. 7.5",
+     "quote": "We observe that TiO absorption bands develop in the outburst spectra of ρ Cas in 2000 July, August, and September."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": [
+      {
+       "value": "3000 - 4000",
+       "tokens": [
+        "3000",
+        "4000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 42
+       },
+       "in_quote": true
+      },
+      {
+       "value": "-9.8 - -8.5",
+       "tokens": [
+        "9.8",
+        "8.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 42
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.4e-2",
+       "tokens": [
+        "5.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 24
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-2",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 24
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "species": "AlO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "outer atmosphere during 2000-01 outburst",
+    "facility": "WHT-UES",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 29,
+     "location": "Sect. 10.2",
+     "quote": "Note further that we do not observe AlO in the outburst spectra of 2000-01."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 29
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "ρ Cas",
+    "param": "spectral_type",
+    "value": "F-type hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "adopted",
+    "cited": "Zsoldos & Percy 1991",
+    "note": "±0.5 kpc",
+    "audit": {
+     "tokens": [
+      "3.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "radius",
+    "value": "400",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 400,
+    "origin": "adopted",
+    "cited": "",
+    "note": "±100 R_sun",
+    "audit": {
+     "tokens": [
+      "400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "7250-6500",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 6875,
+    "origin": "adopted",
+    "cited": "Lobel et al. 1998",
+    "note": "quiescent 1993-95",
+    "audit": {
+     "tokens": [
+      "7250",
+      "6500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "4250",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 4250,
+    "origin": "this_paper",
+    "note": "outburst spectrum 2000 July 19, atomic-line synthesis",
+    "cited": "",
+    "audit": {
+     "tokens": [
+      "4250"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "systemic_velocity",
+    "value": "-47",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -47,
+    "origin": "adopted",
+    "cited": "Lobel 1997",
+    "note": "from [Ca II] 7323 emission; ±2 km/s",
+    "audit": {
+     "tokens": [
+      "47"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "TiO envelope during outburst",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "5.4e-2",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 0.054,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "2000-01 outburst",
+    "audit": {
+     "tokens": [
+      "5.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "9.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 9.2e-05,
+    "origin": "adopted",
+    "cited": "Lobel et al. (1998)",
+    "note": "pulsation phase 1993 December",
+    "audit": {
+     "tokens": [
+      "9.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "shell_mass",
+    "value": "3e-2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.03,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "gas mass lifted during 200 d outburst",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "upper",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "",
+    "note": "from evolutionary calculations",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "binarity",
+    "value": "no indications for a companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "3750",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3750,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fit model atmosphere to TiO bands, 2000 July outburst",
+    "audit": {
+     "tokens": [
+      "3750"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "8000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 8000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "pre-outburst maximum, 2000 April (from V-Teff correlation)",
+    "audit": {
+     "tokens": [
+      "8000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "teff",
+    "value": "5750",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 5750,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "1999 May and 2001 February (post-outburst) spectral synthesis",
+    "audit": {
+     "tokens": [
+      "5750"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "shell_size",
+    "value": "2.5",
+    "unit": "R*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cool gas shell expansion during ~200 d outburst; ds=869 R_sun (~2 R*) travel distance of TiO envelope",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "mass_loss_rate",
+    "value": "1e-5",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "quiescent pulsation mass loss",
+    "audit": {
+     "tokens": [
+      "10-5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ρ Cas",
+    "param": "expansion_velocity",
+    "value": "18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photospheric expansion velocity summer 2000 relative to stellar rest frame",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2003,
+ "audit_summary": {
+  "exact": 2
+ }
+}
