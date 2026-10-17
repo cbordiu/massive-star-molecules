@@ -1,0 +1,82 @@
+{
+ "bibcode": "2017AstL...43..265U",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "91b700e7cb75f5aaa1f175c4fc3895c7f88af010200a64a6014665e4a9305ef7",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 92626,
+    "sha256": "56fada37779ce128fe2a9f7a0446703e8c7cc009c02930cb59f2625fbd9af4b0"
+   }
+  },
+  "source_sha256": "56fada37779ce128fe2a9f7a0446703e8c7cc009c02930cb59f2625fbd9af4b0",
+  "started": "2026-10-15T13:32:01+00:00",
+  "finished": "2026-10-15T13:32:11+00:00",
+  "conversation_id": "d834988c-d420-49fd-8e45-ccdfac424ad2",
+  "usage": {
+   "input_tokens": 44401,
+   "output_tokens": 786,
+   "thinking_tokens": 236,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 39612,
+   "total_tokens": 45187,
+   "cost_usd": 0.33358140000000003
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-15T13:32:11+00:00",
+    "seconds": 10.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d834988c-d420-49fd-8e45-ccdfac424ad2",
+    "usage": {
+     "input_tokens": 44401,
+     "output_tokens": 786,
+     "thinking_tokens": 236,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 39612,
+     "total_tokens": 45187,
+     "cost_usd": 0.33358140000000003
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2017AstL...43..265U\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-NOMOL\",\"reason\":\"The paper analyses only optical atomic absorption lines (atmospheric parameters, elemental abundances, Hα and Na I D profiles) and reports no molecular observations.\",\"evidence\":{\"page\":12,\"location\":\"Possible spectroscopic manifestations of circumstellar envelopes\",\"quote\":\"For comparison, Figs. 5 and 6 present the profiles of the Na I D 5889.966 ˚A and 5895.932 ˚A resonance lines. As can be seen from these figures, the overwhelming majority of line profiles have a dual structure.\"}},\"targets\":[],\"paper_notes\":\"The paper presents optical echelle spectra of nine nonvariable yellow supergiants (mostly 3.4–7.3 M⊙) in the Cepheid instability strip. It derives atmospheric parameters and elemental abundances, and uses Hα and Na I D atomic line profiles as signs of a circumstellar envelope. It contains no molecular detections or upper limits, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2017AstL...43..265U",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-NOMOL",
+   "reason": "The paper analyses only optical atomic absorption lines (atmospheric parameters, elemental abundances, Hα and Na I D profiles) and reports no molecular observations.",
+   "evidence": {
+    "page": 12,
+    "location": "Possible spectroscopic manifestations of circumstellar envelopes",
+    "quote": "For comparison, Figs. 5 and 6 present the profiles of the Na I D 5889.966 ˚A and 5895.932 ˚A resonance lines. As can be seen from these figures, the overwhelming majority of line profiles have a dual structure."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 12
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents optical echelle spectra of nine nonvariable yellow supergiants (mostly 3.4–7.3 M⊙) in the Cepheid instability strip. It derives atmospheric parameters and elemental abundances, and uses Hα and Na I D atomic line profiles as signs of a circumstellar envelope. It contains no molecular detections or upper limits, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2017,
+ "audit_summary": {}
+}
