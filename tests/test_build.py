@@ -160,6 +160,36 @@ class Parsing(unittest.TestCase):
         self.assertEqual(c("230 345 GHz"), [[345.0, 345.0]])  # not merged into 230345 (space-separated numbers are unrelated)
         self.assertEqual(c("0-5 GHz"), [])  # a zero end is dropped, not divided by
         self.assertEqual(c("±90 kms-1 centred on the CO J = 2 - 1 line at 230.538 GHz"), [[230.538, 230.538]])
+        self.assertEqual(c("22.243 GHz to 22.227 GHz"), [[22.227, 22.243]])  # unit on both ends, joined by 'to'
+        self.assertEqual(c("556.55-560.69 (LSB) and 568.54-572.68 (USB) GHz"), [[556.55, 560.69], [568.54, 572.68]])
+        self.assertEqual(c("22-GHz H2O maser line"), [[22.0, 22.0]])
+        self.assertEqual(c("22.2 GHz H2O maser; 16-MHz IF band"), [[22.2, 22.2]])  # a hyphenated MHz is a width
+        self.assertAlmostEqual(c("H2O line at λ = 1.35 cm")[0][0], 22.207, places=2)
+        self.assertEqual(c("2000-2200 cm-1"), [])  # a wavenumber, not a wavelength
+        self.assertEqual(len(c("[194-313] [303-671] µm")), 2)
+        self.assertEqual(c("SiO v=1, J=2-1 at 86.24335 GHz (240 MHz VESPA band)"), [[86.243, 86.243]])  # a width, not a line
+        self.assertEqual(c("AlOH J = 9→8 (283,253.9 MHz)"), [[283.254, 283.254]])  # thousands written with a comma
+        self.assertEqual(c("spw centres 330.65, 345.80 GHz (widths 0.94, 1.88 GHz)"), [[330.65, 330.65], [345.8, 345.8]])
+
+    def test_lines_ghz(self):
+        f = lambda t: [a for a, _ in build_site.lines_ghz(t)]
+        self.assertEqual(f("CO J=2-1"), [230.544])
+        self.assertEqual(f("12CO J=2-1, 3-2, 4-3"), [230.544, 345.816, 461.088])
+        self.assertEqual(f("CO and 13CO J=1-0"), [110.202, 115.272])  # a transition belongs to every species before it
+        self.assertEqual(f("J = (1→0) 12CO"), [115.272])  # ... or to the next one, when it comes first
+        self.assertEqual(f("SiO v=1, J=2-1"), [86.848])  # 'v=1' is not a transition
+        self.assertEqual(f("SO JK=22-11"), [])  # not a ΔJ = 1 line of a listed molecule
+        self.assertEqual(f("velocity coverage -5 to 135 km s-1"), [])
+        self.assertEqual(f("NH3 (3,3)"), [23.87])
+
+    def test_search_coverage_says_how_it_was_read(self):
+        s = build_site.search_coverage
+        self.assertEqual(s("230.538 GHz", "SMA")[1], "text")
+        self.assertEqual(s("CO J=2-1", "APEX")[1], "lines")
+        self.assertEqual(s("", "SEST 15 m, 115 GHz")[1], "facility")
+        self.assertEqual(s("K-band", "SOFI")[1], "band")
+        self.assertEqual(s("tunings e, f", "ALMA Band 6")[0], [[211.0, 275.0]])
+        self.assertEqual(s("Band 6", "SMA"), ([], ""))  # a band number means an ALMA band only with ALMA named
 
     def test_species_canonical(self):
         self.assertEqual(build_site.canonical("12CO")[0], "CO")

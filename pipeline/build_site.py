@@ -242,9 +242,10 @@ C_UM_GHZ = 299792.458  # c in µm·GHz: nu[GHz] = C_UM_GHZ / lambda[µm]
 _TO_GHZ = {"thz": lambda v: v * 1e3, "ghz": lambda v: v, "mhz": lambda v: v / 1e3,
            "µm": lambda v: C_UM_GHZ / v, "um": lambda v: C_UM_GHZ / v, "μm": lambda v: C_UM_GHZ / v,
            "micron": lambda v: C_UM_GHZ / v, "mm": lambda v: C_UM_GHZ / (v * 1e3),
-           "nm": lambda v: C_UM_GHZ / (v / 1e3), "å": lambda v: C_UM_GHZ / (v / 1e4)}
+           "nm": lambda v: C_UM_GHZ / (v / 1e3), "å": lambda v: C_UM_GHZ / (v / 1e4),
+           "cm": lambda v: C_UM_GHZ / (v * 1e4)}
 _NUM = r"\d+(?:\.\d+)?"
-_UNIT = r"thz|ghz|mhz|µm|μm|um|microns?|mm|nm|å"
+_UNIT = r"thz|ghz|mhz|µm|μm|um|microns?|mm|cm|nm|å"
 
 
 def coverage_ghz(text: str) -> list[list[float]]:
@@ -257,16 +258,20 @@ def coverage_ghz(text: str) -> list[list[float]]:
     either. Unparsable text gives [] and the search is left out of the band
     comparison."""
     text = (text or "").replace("\U0001D707", "µ").replace("Å", "å")  # mathematical italic mu (𝜇), ångström sign
-    # '2.2 µm - 2.4 µm': the unit written on both ends of a range
-    text = re.sub(rf"({_NUM})\s*({_UNIT})\s*([-–—−]|to)\s*({_NUM})\s*\2", r"\1\3\4 \2", text, flags=re.I)
+    text = re.sub(r"\s*\([LUD]SB\)", "", text)  # '556.55-560.69 (LSB) and 568.54-572.68 (USB) GHz'
+    text = re.sub(r"\(\s*widths?\b[^)]*\)", "", text, flags=re.I)  # '(widths 0.94, 1.88 GHz)' are spw widths
+    text = re.sub(r"(?<![\d.,])(\d{1,3}),(\d{3}(?:\.\d+)?)(?=\s*[mg]hz)", r"\1\2", text, flags=re.I)  # '283,253.9 MHz'
+    text = re.sub(r"(\d)-(?=ghz\b)", r"\1 ", text, flags=re.I)  # '22-GHz H2O maser'
+    # '2.2 µm - 2.4 µm', '22.243 GHz to 22.227 GHz': the unit written on both ends of a range
+    text = re.sub(rf"({_NUM})\s*({_UNIT})\s*([-–—−]|to)\s*({_NUM})\s*\2", r"\1 \3 \4 \2", text, flags=re.I)
     text = re.sub(rf"({_NUM})\s*<\s*[λν]\s*<\s*({_NUM})", r"\1-\2", text)  # '1.8 < λ < 2.4µm'
     text = re.sub(r"(?<![\d.])(\d{1,2}) (\d{3})(?![\d.])", r"\1\2", text)  # thousands written with a space: '12 500 Å'
     text = re.sub(rf"\bbetween\s+({_NUM})\s+and\s+({_NUM})", r"\1-\2", text, flags=re.I)  # 'between 12500 and 23000 Å'
     end = rf"(?!\d)(?!(?!(?:{_UNIT})(?![a-z]))[A-Za-z])"  # a number may touch its unit ('240.0GHz'), no other letter
     num = rf"(?<![A-Za-z\d.=])({_NUM}){end}"  # not part of a name ('G750M', '12CO') or a quantum number ('J=2-1')
-    unit = rf"(?<![A-Za-z])({_UNIT})(?![a-z])"
+    unit = rf"(?<![A-Za-z])({_UNIT})(?![a-z])(?!\s*(?:\^|⁻|[-−]\s*\d))"  # not 'cm-1' (a wavenumber) or 'cm-2'
     token = re.compile(rf"{num}\s*(?:\.\.|[-–—−\ufffd]|to)\s*({_NUM}){end}|{num}|{unit}", re.I)
-    separator = re.compile(r"[\s,;/&]*(?:(?:and|or)[\s,;/&]*)?", re.I)
+    separator = re.compile(r"[\s,;/&\[\]]*(?:(?:and|or)[\s,;/&\[\]]*)?", re.I)  # '[54-73] [102-220] µm'
     width = re.compile(r"\s*(?:(?:line\s+)?spws?|wide|band\s*width|bandwidth|width|resolution|channels?)\b", re.I)
     out, pending, pos = [], [], 0
     for m in token.finditer(text):
@@ -280,13 +285,88 @@ def coverage_ghz(text: str) -> list[list[float]]:
             if not width.match(text, pos):
                 for lo, hi in (p for p in pending if p[0] > 0 and p[1] > 0):  # a zero is never a frequency or wavelength
                     a, b = sorted((conv(lo), conv(hi)))
-                    out.append([round(a, 3), round(b, 3)])
+                    # no line in the atlas lies below OH at 1.6 GHz: a smaller number is a bandwidth, channel or window
+                    if a >= 1:
+                        out.append([round(a, 3), round(b, 3)])
             pending = []
         elif m.group(1):
             pending.append((float(m.group(1)), float(m.group(2))))
         else:
             pending.append((float(m.group(3)), float(m.group(3))))
     return out
+
+
+# Rotational constants B (GHz) of linear molecules: a J -> J-1 line sits near 2 B J, close enough to place it in a
+# band (CO J=16-15: 1844 vs 1841 GHz). Rest frequencies of the few non-linear lines that are named without one.
+_ROTOR_B = {"CO": 57.636, "12CO": 57.636, "13CO": 55.101, "C18O": 54.891, "C17O": 56.180,
+            "SiO": 21.712, "28SiO": 21.712, "29SiO": 21.449, "30SiO": 21.213, "HCN": 44.316, "H13CN": 43.170,
+            "HNC": 45.332, "HCO+": 44.594, "CS": 24.496, "SiS": 9.077, "HC3N": 4.549, "N2H+": 46.587,
+            "CN": 56.694, "PN": 23.495}
+_FIXED_LINES = [(r"NH3\s*\(\s*1\s*,\s*1\s*\)", 23.694), (r"NH3\s*\(\s*2\s*,\s*2\s*\)", 23.723),
+                (r"NH3\s*\(\s*3\s*,\s*3\s*\)", 23.870),
+                (r"H2O\s*(?:6\s*\(?\s*1\s*,?\s*6\s*\)?\s*[-–→]\s*5\s*\(?\s*2\s*,?\s*3\s*\)?|616\s*[-–→]\s*523)", 22.235)]
+# photometric bands (µm), and ALMA receiver bands (GHz)
+_LETTER_UM = {"J": (1.1, 1.4), "H": (1.5, 1.8), "K": (1.95, 2.45), "L": (3.4, 4.1), "M": (4.5, 5.0),
+              "N": (8.0, 13.0), "Q": (17.0, 25.0)}
+_ALMA_GHZ = {3: (84, 116), 4: (125, 163), 5: (163, 211), 6: (211, 275), 7: (275, 373), 8: (385, 500),
+             9: (602, 720), 10: (787, 950)}
+
+
+def lines_ghz(text: str) -> list[list[float]]:
+    """Frequencies of rotational lines named without a frequency: 'CO J=2-1', '12CO and 13CO J = 1-0',
+    'CO (2-1), (3-2)', 'SiO 2 → 1 (v = 1)', 'J = (1→0) 12CO', 'NH3 (3,3)'. A transition belongs to the species
+    named since the previous transition (or the next one, when it comes first); only ΔJ = 1 counts, so 'JK=22-11'
+    and velocity ranges are not lines."""
+    text = text or ""
+    out = {f for pat, f in _FIXED_LINES if re.search(pat, text)}
+    names = "|".join(re.escape(k) for k in sorted(_ROTOR_B, key=len, reverse=True))
+    token = re.compile(rf"(?<![A-Za-z0-9+])({names})(?![A-Za-z0-9+])|(?<![\d.(,])(?<!v\s=\s)(?<!v=)(\d{{1,2}})\s*(?:-|–|→|->)\s*(\d{{1,2}})(?![\d.])"
+                       rf"|\(\s*(\d{{1,2}})\s*(?:-|–|→|->)\s*(\d{{1,2}})\s*\)")
+    group, pending, waiting = [], [], []
+    for m in token.finditer(text):
+        if m.group(1):
+            pending.append(m.group(1))
+            for u in waiting:  # 'J = (1→0) 12CO'
+                out.add(round(2 * _ROTOR_B[m.group(1)] * u, 3))
+            waiting = []
+            continue
+        u, l = (int(m.group(2)), int(m.group(3))) if m.group(2) else (int(m.group(4)), int(m.group(5)))
+        if u != l + 1:
+            continue
+        if pending:
+            group, pending = pending, []
+        if group:
+            out.update(round(2 * _ROTOR_B[s] * u, 3) for s in group)
+        else:
+            waiting.append(u)
+    return [[f, f] for f in sorted(out)]
+
+
+def letter_bands_ghz(text: str) -> list[list[float]]:
+    """'K band', 'K-band', 'N-band', 'band K', and 'ALMA Band 6' (only with ALMA named)."""
+    text = text or ""
+    out = []
+    for m in re.finditer(r"(?<![A-Za-z])([JHKLMNQ])[-\s]?band\b|\bband\s+([JHKLMNQ])\b", text):
+        lo, hi = _LETTER_UM[m.group(1) or m.group(2)]
+        out.append([round(C_UM_GHZ / hi, 3), round(C_UM_GHZ / lo, 3)])
+    if "ALMA" in text:
+        for m in re.finditer(r"\bband\s*(\d{1,2})\b", text, re.I):
+            if int(m.group(1)) in _ALMA_GHZ:
+                out.append(list(map(float, _ALMA_GHZ[int(m.group(1))])))
+    return out
+
+
+def search_coverage(coverage: str, facility: str) -> tuple[list[list[float]], str]:
+    """Where a search was made, in GHz, and how that was read: 'text' (frequencies or wavelengths written in the
+    coverage), 'lines' (named lines), 'facility' (a frequency, wavelength or line in the facility name, e.g.
+    'IRAM 30m SIS 3 mm'), 'band' (a band letter or ALMA band), or '' when nothing could be read."""
+    for source, fn, text in (("text", coverage_ghz, coverage), ("lines", lines_ghz, coverage),
+                             ("facility", coverage_ghz, facility), ("facility", lines_ghz, facility),
+                             ("band", letter_bands_ghz, coverage), ("band", letter_bands_ghz, facility)):
+        ghz = fn(text)
+        if ghz:
+            return ghz, source
+    return [], ""
 
 
 def species_entry(key: str, parent: str) -> dict:
@@ -454,7 +534,8 @@ def main() -> None:
             if skipped:
                 print(f"  {p['bibcode']} ({star}): not a species, left out: {', '.join(skipped)}")
             # the searches behind the records; absent from extractions made before 2026-09-30
-            observations = [{**o, "ghz": coverage_ghz(o.get("spectral_coverage", ""))} for o in obs_all]
+            observations = [{**o, **dict(zip(("ghz", "ghz_from"), search_coverage(o.get("spectral_coverage", ""), o.get("facility", ""))))}
+                            for o in obs_all]
             summary = {}
             for r in recs:
                 v = (r.get("audit") or {}).get("quote", {}).get("verdict")
