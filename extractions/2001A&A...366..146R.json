@@ -1,0 +1,937 @@
+{
+ "bibcode": "2001A&A...366..146R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "f534f7e782ff8273bae0836832905fb301e99eaa88ac75a9913260734bf1fd8e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 45741,
+    "sha256": "28b5beb895ae24ec70857d28e6ada2f19fc0833a89d63ad40b76d7557fd58a49"
+   }
+  },
+  "source_sha256": "28b5beb895ae24ec70857d28e6ada2f19fc0833a89d63ad40b76d7557fd58a49",
+  "started": "2026-10-14T16:57:03+00:00",
+  "finished": "2026-10-14T16:58:31+00:00",
+  "conversation_id": "484ed68d-19fd-4d06-9ac3-1e4f4e2d11d1",
+  "usage": {
+   "input_tokens": 58442,
+   "output_tokens": 7884,
+   "thinking_tokens": 1290,
+   "cache_read_tokens": 26836,
+   "cache_write_tokens": 31602,
+   "total_tokens": 66326,
+   "cost_usd": 0.4158792
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-14T16:58:02+00:00",
+    "seconds": 59.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "484ed68d-19fd-4d06-9ac3-1e4f4e2d11d1",
+    "usage": {
+     "input_tokens": 58442,
+     "output_tokens": 7884,
+     "thinking_tokens": 1290,
+     "cache_read_tokens": 26836,
+     "cache_write_tokens": 31602,
+     "total_tokens": 66326,
+     "cost_usd": 0.4158792
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "3e559a5577e66642ab25377d21787302602c709aa39815b3be5678b2280526a6",
+   "notes": "Added to the CO record: the adopted 12CO/13CO isotopic ratio (60), the adopted CO abundance (1e-4) and the observed 12CO/13CO line ratio. Added to the 13CO record: Tex and optical depth from Table 2. Added four stellar parameters from the HI bubble: systemic velocity, size and mass, plus the O-progenitor's adopted mass-loss rate.",
+   "added": [
+    "quantity HD56925 CO isotopic_ratio=60",
+    "quantity HD56925 CO abundance=1e-4",
+    "quantity HD56925 CO other=6 - >30",
+    "quantity HD56925 13CO excitation_temperature=10",
+    "quantity HD56925 13CO other=0.1",
+    "parameter HD56925 systemic_velocity=64",
+    "parameter HD56925 shell_size=70×37",
+    "parameter HD56925 shell_mass=700-2400",
+    "parameter HD56925 mass_loss_rate=1e-6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-14T16:58:31+00:00",
+     "seconds": 29.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "2596a040-28ab-407e-93fe-8e8b26d28e51",
+     "usage": {
+      "input_tokens": 47169,
+      "output_tokens": 3350,
+      "thinking_tokens": 1069,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 47167,
+      "total_tokens": 50519,
+      "cost_usd": 0.444344
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2001A&A...366..146R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper maps new CO and 13CO observations of the molecular gas in NGC 2359, the ring nebula around the WR star HD56925, and argues that component B interacts with the nebula and may be material ejected in a previous RSG/LBV phase.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 4.3",
+    "quote": "We think that the component B is the only component which undoubtely interacts with NGC2359, because of its morphology, the large width of the lines, the higher temperature and the striking kinematics."
+   }
+  },
+  "targets": [
+   "HD56925"
+  ],
+  "paper_notes": "The paper maps CO J=1-0 and J=2-1 with the NRAO 12m and takes pointed 13CO/C18O J=1-0 spectra toward NGC 2359, the ring nebula of WR star HD56925. Records cover only component B, which is associated with the nebula. Ambient components A1 and A2 are judged undisturbed by the star and were not extracted. C18O was observed, but no result is reported for it, so it has no record.",
+  "observations": [
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "NRAO 12m Kitt Peak, CO J=1-0 OTF map (MAC correlator)",
+    "spectral_coverage": "CO J = 1 → 0 (115.271 GHz)",
+    "sensitivity": "Typical final rms per grid point was 120 mK (T*R)",
+    "beam": "54\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "Typical final rms per grid point was 120 mK and 80 mK in the J = 1 → 0 and J = 2 → 1 lines, respectively."
+    }
+   },
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "NRAO 12m Kitt Peak, CO J=2-1 OTF map (500 kHz filterbank)",
+    "spectral_coverage": "J = 2 → 1 (230.538 GHz)",
+    "sensitivity": "80 mK (T*R) per grid point",
+    "beam": "27\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "Typical final rms per grid point was 120 mK and 80 mK in the J = 1 → 0 and J = 2 → 1 lines, respectively."
+    }
+   },
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "NRAO 12m Kitt Peak, 13CO and C18O J=1-0 pointed observations",
+    "spectral_coverage": "13CO J = 1 → 0 (110.201 GHz) and C18O J = 1 → 0",
+    "sensitivity": "rms noise of 30 mK",
+    "beam": "54\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "We have also observed the J = 1 → 0 line of 13CO and C18O at seven individual positions, with 7-10 minutes of integration time achieving a rms noise of 30 mK."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD56925",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 1 → 0",
+     "J = 2 → 1"
+    ],
+    "region": "Component B (50-58 km/s), bounding the eastern and southern edges of NGC 2359, including emission projected onto the southern HII region (BHII) and the CO peak (Bblue max, Bred max)",
+    "facility": "NRAO 12m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "8 - 80",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LVG",
+      "components": "Component B regions Ball, Bblue max, Bred max and BHII (Table 2); BHII is a lower limit (>~80)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Ball        |       0.8 | -            | 8       | 1.8              |               0.5 | 0.3   | 0.4   | -         | 160        |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| BHII        |       2.0 | >∼ 30        | >∼ 80   | < 1.6            |               0.1 | <0.1  | 0.2   | ≤ 0.1     | <∼ 8       |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "80",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG; 'about 80K' for BHII. TK = 10 K was assumed for the other regions",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.2",
+       "quote": "The most likely TK is about 80K and we present in Table 2 the results derived for this TK."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "0.1e16 - 21e16",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG (Bred max from optical depth and beam filling factor)",
+      "components": "Component B regions Ball, Bblue max, Bred max and BHII (Table 2)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| BHII        |       2.0 | >∼ 30        | >∼ 80   | < 1.6            |               0.1 | <0.1  | 0.2   | ≤ 0.1     | <∼ 8       |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Bred max    |       1.0 | 5            | 10      | 58               |               21. | 12    | -     | ∼ 0.1     | 120        |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "10 - 160",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun (H2)",
+      "method": "LVG; distance 5 kpc",
+      "components": "Component B regions Ball, Bblue max and Bred max (Table 2); BHII is an upper limit (<~8)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Bblue max   |       1.0 | 30           | 10      | 5.0              |               1.6 | 0.6   | 0.8   | < 0.1     | 10         |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Ball        |       0.8 | -            | 8       | 1.8              |               0.5 | 0.3   | 0.4   | -         | 160        |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.8 - 58",
+      "error": "",
+      "limit": "range",
+      "unit": "n(H2), 10^3 cm-3",
+      "method": "LVG (Bred max assumes CO abundance 1e-4 and filling factor 0.15)",
+      "components": "Component B regions Ball, Bblue max and Bred max (Table 2); BHII is an upper limit (<1.6)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Ball        |       0.8 | -            | 8       | 1.8              |               0.5 | 0.3   | 0.4   | -         | 160        |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Bred max    |       1.0 | 5            | 10      | 58               |               21. | 12    | -     | ∼ 0.1     | 120        |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "In contrast, the broad component B is observed in clear correlation with the eastern and the southern edges of NGC 2359, and with broader profiles, varying from 4 to 5.5 km s-1 wide."
+    }
+   },
+   {
+    "target": "HD56925",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 1 → 0"
+    ],
+    "region": "Component B, near the CO emission peak in the southern part of NGC 2359",
+    "facility": "NRAO 12m",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.3",
+     "quote": "We have only detected this molecule near the peak of the CO emission."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD56925",
+    "param": "spectral_type",
+    "value": "WN4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hutch et al. (1988)",
+    "note": "WR7"
+   },
+   {
+    "target": "HD56925",
+    "param": "distance",
+    "value": "3.5 to 6.9",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 5.2,
+    "origin": "adopted",
+    "cited": "Goudis et al. 1994",
+    "note": "range from the literature"
+   },
+   {
+    "target": "HD56925",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "distance assumed for the calculations"
+   },
+   {
+    "target": "HD56925",
+    "param": "mass_loss_rate",
+    "value": "< 7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-05,
+    "origin": "adopted",
+    "cited": "Schneps et al. (1981)",
+    "note": ""
+   },
+   {
+    "target": "HD56925",
+    "param": "expansion_velocity",
+    "value": "1545",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 1545,
+    "origin": "adopted",
+    "cited": "Rochowicz & Niedzielski (1995)",
+    "note": "terminal wind velocity"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2001A&A...366..146R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper maps new CO and 13CO observations of the molecular gas in NGC 2359, the ring nebula around the WR star HD56925, and argues that component B interacts with the nebula and may be material ejected in a previous RSG/LBV phase.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 4.3\",\"quote\":\"We think that the component B is the only component which undoubtely interacts with NGC2359, because of its morphology, the large width of the lines, the higher temperature and the striking kinematics.\"}},\"targets\":[\"HD56925\"],\"paper_notes\":\"The paper maps CO J=1-0 and J=2-1 with the NRAO 12m and takes pointed 13CO/C18O J=1-0 spectra toward NGC 2359, the ring nebula of WR star HD56925. Records cover only component B, which is associated with the nebula. Ambient components A1 and A2 are judged undisturbed by the star and were not extracted. C18O was observed, but no result is reported for it, so it has no record.\",\"observations\":[{\"targets\":[\"HD56925\"],\"facility\":\"NRAO 12m Kitt Peak, CO J=1-0 OTF map (MAC correlator)\",\"spectral_coverage\":\"CO J = 1 → 0 (115.271 GHz)\",\"sensitivity\":\"Typical final rms per grid point was 120 mK (T*R)\",\"beam\":\"54\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"Typical final rms per grid point was 120 mK and 80 mK in the J = 1 → 0 and J = 2 → 1 lines, respectively.\"}},{\"targets\":[\"HD56925\"],\"facility\":\"NRAO 12m Kitt Peak, CO J=2-1 OTF map (500 kHz filterbank)\",\"spectral_coverage\":\"J = 2 → 1 (230.538 GHz)\",\"sensitivity\":\"80 mK (T*R) per grid point\",\"beam\":\"27\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"Typical final rms per grid point was 120 mK and 80 mK in the J = 1 → 0 and J = 2 → 1 lines, respectively.\"}},{\"targets\":[\"HD56925\"],\"facility\":\"NRAO 12m Kitt Peak, 13CO and C18O J=1-0 pointed observations\",\"spectral_coverage\":\"13CO J = 1 → 0 (110.201 GHz) and C18O J = 1 → 0\",\"sensitivity\":\"rms noise of 30 mK\",\"beam\":\"54\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"We have also observed the J = 1 → 0 line of 13CO and C18O at seven individual positions, with 7-10 minutes of integration time achieving a rms noise of 30 mK.\"}}],\"records\":[{\"target\":\"HD56925\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 1 → 0\",\"J = 2 → 1\"],\"region\":\"Component B (50-58 km/s), bounding the eastern and southern edges of NGC 2359, including emission projected onto the southern HII region (BHII) and the CO peak (Bblue max, Bred max)\",\"facility\":\"NRAO 12m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"8 - 80\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"LVG\",\"components\":\"Component B regions Ball, Bblue max, Bred max and BHII (Table 2); BHII is a lower limit (>~80)\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| Ball        |       0.8 | -            | 8       | 1.8              |               0.5 | 0.3   | 0.4   | -         | 160        |\"},\"evidence_max\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| BHII        |       2.0 | >∼ 30        | >∼ 80   | < 1.6            |               0.1 | <0.1  | 0.2   | ≤ 0.1     | <∼ 8       |\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"80\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LVG; 'about 80K' for BHII. TK = 10 K was assumed for the other regions\",\"evidence\":{\"page\":5,\"location\":\"Sect. 4.2\",\"quote\":\"The most likely TK is about 80K and we present in Table 2 the results derived for this TK.\"}},{\"kind\":\"column_density\",\"value\":\"0.1e16 - 21e16\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LVG (Bred max from optical depth and beam filling factor)\",\"components\":\"Component B regions Ball, Bblue max, Bred max and BHII (Table 2)\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| BHII        |       2.0 | >∼ 30        | >∼ 80   | < 1.6            |               0.1 | <0.1  | 0.2   | ≤ 0.1     | <∼ 8       |\"},\"evidence_max\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| Bred max    |       1.0 | 5            | 10      | 58               |               21. | 12    | -     | ∼ 0.1     | 120        |\"}},{\"kind\":\"mass\",\"value\":\"10 - 160\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun (H2)\",\"method\":\"LVG; distance 5 kpc\",\"components\":\"Component B regions Ball, Bblue max and Bred max (Table 2); BHII is an upper limit (<~8)\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| Bblue max   |       1.0 | 30           | 10      | 5.0              |               1.6 | 0.6   | 0.8   | < 0.1     | 10         |\"},\"evidence_max\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| Ball        |       0.8 | -            | 8       | 1.8              |               0.5 | 0.3   | 0.4   | -         | 160        |\"}},{\"kind\":\"other\",\"value\":\"1.8 - 58\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"n(H2), 10^3 cm-3\",\"method\":\"LVG (Bred max assumes CO abundance 1e-4 and filling factor 0.15)\",\"components\":\"Component B regions Ball, Bblue max and Bred max (Table 2); BHII is an upper limit (<1.6)\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| Ball        |       0.8 | -            | 8       | 1.8              |               0.5 | 0.3   | 0.4   | -         | 160        |\"},\"evidence_max\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"| Bred max    |       1.0 | 5            | 10      | 58               |               21. | 12    | -     | ∼ 0.1     | 120        |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2.1\",\"quote\":\"In contrast, the broad component B is observed in clear correlation with the eastern and the southern edges of NGC 2359, and with broader profiles, varying from 4 to 5.5 km s-1 wide.\"}},{\"target\":\"HD56925\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 1 → 0\"],\"region\":\"Component B, near the CO emission peak in the southern part of NGC 2359\",\"facility\":\"NRAO 12m\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.3\",\"quote\":\"We have only detected this molecule near the peak of the CO emission.\"}}],\"stellar_parameters\":[{\"target\":\"HD56925\",\"param\":\"spectral_type\",\"value\":\"WN4\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van der Hutch et al. (1988)\",\"note\":\"WR7\"},{\"target\":\"HD56925\",\"param\":\"distance\",\"value\":\"3.5 to 6.9\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":5.2,\"origin\":\"adopted\",\"cited\":\"Goudis et al. 1994\",\"note\":\"range from the literature\"},{\"target\":\"HD56925\",\"param\":\"distance\",\"value\":\"5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"distance assumed for the calculations\"},{\"target\":\"HD56925\",\"param\":\"mass_loss_rate\",\"value\":\"< 7e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":0.00007,\"origin\":\"adopted\",\"cited\":\"Schneps et al. (1981)\",\"note\":\"\"},{\"target\":\"HD56925\",\"param\":\"expansion_velocity\",\"value\":\"1545\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":1545,\"origin\":\"adopted\",\"cited\":\"Rochowicz & Niedzielski (1995)\",\"note\":\"terminal wind velocity\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2001A&A...366..146R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper maps new CO and 13CO observations of the molecular gas in NGC 2359, the ring nebula around the WR star HD56925, and argues that component B interacts with the nebula and may be material ejected in a previous RSG/LBV phase.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 4.3",
+    "quote": "We think that the component B is the only component which undoubtely interacts with NGC2359, because of its morphology, the large width of the lines, the higher temperature and the striking kinematics."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [
+   "HD56925"
+  ],
+  "paper_notes": "The paper maps CO J=1-0 and J=2-1 with the NRAO 12m and takes pointed 13CO/C18O J=1-0 spectra toward NGC 2359, the ring nebula of WR star HD56925. Records cover only component B, which is associated with the nebula. Ambient components A1 and A2 are judged undisturbed by the star and were not extracted. C18O was observed, but no result is reported for it, so it has no record.",
+  "observations": [
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "NRAO 12m Kitt Peak, CO J=1-0 OTF map (MAC correlator)",
+    "spectral_coverage": "CO J = 1 → 0 (115.271 GHz)",
+    "sensitivity": "Typical final rms per grid point was 120 mK (T*R)",
+    "beam": "54\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "Typical final rms per grid point was 120 mK and 80 mK in the J = 1 → 0 and J = 2 → 1 lines, respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "NRAO 12m Kitt Peak, CO J=2-1 OTF map (500 kHz filterbank)",
+    "spectral_coverage": "J = 2 → 1 (230.538 GHz)",
+    "sensitivity": "80 mK (T*R) per grid point",
+    "beam": "27\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "Typical final rms per grid point was 120 mK and 80 mK in the J = 1 → 0 and J = 2 → 1 lines, respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "NRAO 12m Kitt Peak, 13CO and C18O J=1-0 pointed observations",
+    "spectral_coverage": "13CO J = 1 → 0 (110.201 GHz) and C18O J = 1 → 0",
+    "sensitivity": "rms noise of 30 mK",
+    "beam": "54\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "We have also observed the J = 1 → 0 line of 13CO and C18O at seven individual positions, with 7-10 minutes of integration time achieving a rms noise of 30 mK."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD56925",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 1 → 0",
+     "J = 2 → 1"
+    ],
+    "region": "Component B (50-58 km/s), bounding the eastern and southern edges of NGC 2359, including emission projected onto the southern HII region (BHII) and the CO peak (Bblue max, Bred max)",
+    "facility": "NRAO 12m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "8 - 80",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "LVG",
+      "components": "Component B regions Ball, Bblue max, Bred max and BHII (Table 2); BHII is a lower limit (>~80)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Ball        |       0.8 | -            | 8       | 1.8              |               0.5 | 0.3   | 0.4   | -         | 160        |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| BHII        |       2.0 | >∼ 30        | >∼ 80   | < 1.6            |               0.1 | <0.1  | 0.2   | ≤ 0.1     | <∼ 8       |"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "80",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG; 'about 80K' for BHII. TK = 10 K was assumed for the other regions",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.2",
+       "quote": "The most likely TK is about 80K and we present in Table 2 the results derived for this TK."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "0.1e16 - 21e16",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LVG (Bred max from optical depth and beam filling factor)",
+      "components": "Component B regions Ball, Bblue max, Bred max and BHII (Table 2)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| BHII        |       2.0 | >∼ 30        | >∼ 80   | < 1.6            |               0.1 | <0.1  | 0.2   | ≤ 0.1     | <∼ 8       |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Bred max    |       1.0 | 5            | 10      | 58               |               21. | 12    | -     | ∼ 0.1     | 120        |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "10 - 160",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun (H2)",
+      "method": "LVG; distance 5 kpc",
+      "components": "Component B regions Ball, Bblue max and Bred max (Table 2); BHII is an upper limit (<~8)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Bblue max   |       1.0 | 30           | 10      | 5.0              |               1.6 | 0.6   | 0.8   | < 0.1     | 10         |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Ball        |       0.8 | -            | 8       | 1.8              |               0.5 | 0.3   | 0.4   | -         | 160        |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1.8 - 58",
+      "error": "",
+      "limit": "range",
+      "unit": "n(H2), 10^3 cm-3",
+      "method": "LVG (Bred max assumes CO abundance 1e-4 and filling factor 0.15)",
+      "components": "Component B regions Ball, Bblue max and Bred max (Table 2); BHII is an upper limit (<1.6)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Ball        |       0.8 | -            | 8       | 1.8              |               0.5 | 0.3   | 0.4   | -         | 160        |"
+      },
+      "evidence_max": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Bred max    |       1.0 | 5            | 10      | 58               |               21. | 12    | -     | ∼ 0.1     | 120        |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "60",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "adopted (Wilson & Matteucci 1992) for Bred max optical depth estimate",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.2",
+       "quote": "For a 12CO/13CO isotopic ratio of 60 (Wilson & Matteucci 1992), we derive an optical depth of 12 for the J = 1 → 0 line of 12CO."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted fractional abundance used to estimate n(H2) in Bred max",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4.2",
+       "quote": "Adopting a beam filling factor of 0.15 and a fractional abundance for CO of 10-4 we have also estimated n(H2)."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "6 - >30",
+      "error": "",
+      "limit": "range",
+      "unit": "12CO/13CO J=1-0 line intensity ratio",
+      "method": "observed line ratio; ~6 at CO emission peak, >30 elsewhere",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.2.2",
+       "quote": "This ratio is ∼ 6 for the CO emission peak (Fig. 5b) and increases to values > 30 elsewhere."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2.1",
+     "quote": "In contrast, the broad component B is observed in clear correlation with the eastern and the southern edges of NGC 2359, and with broader profiles, varying from 4 to 5.5 km s-1 wide."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "8 - 80",
+       "tokens": [
+        "8",
+        "80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 9
+       }
+      },
+      {
+       "value": "80",
+       "tokens": [
+        "80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.1e16 - 21e16",
+       "tokens": [
+        "0.1",
+        "21"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 9
+       }
+      },
+      {
+       "value": "10 - 160",
+       "tokens": [
+        "10",
+        "160"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 9
+       }
+      },
+      {
+       "value": "1.8 - 58",
+       "tokens": [
+        "1.8",
+        "58"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 9
+       }
+      },
+      {
+       "value": "60",
+       "tokens": [
+        "60"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6 - >30",
+       "tokens": [
+        "6",
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD56925",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 1 → 0"
+    ],
+    "region": "Component B, near the CO emission peak in the southern part of NGC 2359",
+    "facility": "NRAO 12m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "10",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LVG including 13CO intensities; Bblue max (Table 2)",
+      "components": "Bblue max only; Tex from Table 2 LVG fit using 13CO data",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Bblue max   |       1.0 | 30           | 10      | 5.0              |               1.6 | 0.6   | 0.8   | < 0.1     | 10         |"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.1",
+      "error": "",
+      "limit": "none",
+      "unit": "optical depth tau(13CO) J=1-0",
+      "method": "Bred max, assumed optically thin 13CO",
+      "components": "Bred max (∼ 0.1); other regions are upper limits",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "| Bred max    |       1.0 | 5            | 10      | 58               |               21. | 12    | -     | ∼ 0.1     | 120        |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.3",
+     "quote": "We have only detected this molecule near the peak of the CO emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "10",
+       "tokens": [
+        "10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.1",
+       "tokens": [
+        "0.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD56925",
+    "param": "spectral_type",
+    "value": "WN4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van der Hutch et al. (1988)",
+    "note": "WR7",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "distance",
+    "value": "3.5 to 6.9",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 5.2,
+    "origin": "adopted",
+    "cited": "Goudis et al. 1994",
+    "note": "range from the literature",
+    "audit": {
+     "tokens": [
+      "3.5",
+      "6.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "distance assumed for the calculations",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "mass_loss_rate",
+    "value": "< 7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-05,
+    "origin": "adopted",
+    "cited": "Schneps et al. (1981)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "expansion_velocity",
+    "value": "1545",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 1545,
+    "origin": "adopted",
+    "cited": "Rochowicz & Niedzielski (1995)",
+    "note": "terminal wind velocity",
+    "audit": {
+     "tokens": [
+      "1545"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "systemic_velocity",
+    "value": "64",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 64,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "systemic velocity of the HI bubble (approx. rest velocity of the gas)",
+    "audit": {
+     "tokens": [
+      "64"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_size",
+    "value": "70×37",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 70,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "HI bubble from main-sequence phase, assuming 5 kpc",
+    "audit": {
+     "tokens": [
+      "70",
+      "37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "shell_mass",
+    "value": "700-2400",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 1550,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "HI mass of the expanding bubble, lower and upper limits",
+    "audit": {
+     "tokens": [
+      "700",
+      "2400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD56925",
+    "param": "mass_loss_rate",
+    "value": "1e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 1e-06,
+    "origin": "adopted",
+    "cited": "",
+    "note": "typical value adopted for the O-progenitor",
+    "audit": {
+     "tokens": [
+      "10-6"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2001,
+ "audit_summary": {
+  "exact": 2
+ }
+}

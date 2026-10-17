@@ -1,0 +1,870 @@
+{
+ "bibcode": "2001AJ....121.2664C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "59fe0a047d01316732915fa620e2f7e2983343cde5dcdf3c93cbfa128f6bc6e6",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 55994,
+    "sha256": "faeec5348f2ba578e9042c2e5bad0f2cd12082637dc2ee6bb98b62d2550802a1"
+   }
+  },
+  "source_sha256": "faeec5348f2ba578e9042c2e5bad0f2cd12082637dc2ee6bb98b62d2550802a1",
+  "started": "2026-10-14T17:08:55+00:00",
+  "finished": "2026-10-14T17:10:12+00:00",
+  "conversation_id": "af18efba-5873-47a4-bb6b-9f04f6393093",
+  "usage": {
+   "input_tokens": 72575,
+   "output_tokens": 7909,
+   "thinking_tokens": 2191,
+   "cache_read_tokens": 38382,
+   "cache_write_tokens": 34189,
+   "total_tokens": 80484,
+   "cost_usd": 0.4393844
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-14T17:09:54+00:00",
+    "seconds": 58.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "af18efba-5873-47a4-bb6b-9f04f6393093",
+    "usage": {
+     "input_tokens": 72575,
+     "output_tokens": 7909,
+     "thinking_tokens": 2191,
+     "cache_read_tokens": 38382,
+     "cache_write_tokens": 34189,
+     "total_tokens": 80484,
+     "cost_usd": 0.4393844
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "1155f918a623233737253589dce7e83d3163df3592d1e370e351b145cc02c6b9",
+   "notes": "Added the H2 volume density (about 10^3 cm^-3) for the bar to 12CO, plus the kinematic and lower-limit distances, the bubble masses, the bubble size and the 6 km/s expansion velocity of the complex.",
+   "added": [
+    "quantity HD 56925 12CO other=1e3",
+    "parameter HD 56925 distance=5.9",
+    "parameter HD 56925 distance=6",
+    "parameter HD 56925 distance=2.8",
+    "parameter HD 56925 shell_mass=140",
+    "parameter HD 56925 shell_mass=240",
+    "parameter HD 56925 shell_size=4.5",
+    "parameter HD 56925 expansion_velocity=6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-14T17:10:12+00:00",
+     "seconds": 18.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6a5c7448-d166-47a7-8a61-277da75a1b12",
+     "usage": {
+      "input_tokens": 60296,
+      "output_tokens": 2031,
+      "thinking_tokens": 556,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 56987,
+      "total_tokens": 62327,
+      "cost_usd": 0.4971854
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2001AJ....121.2664C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New SEST CO observations map molecular gas that the paper finds interacting with and associated with the Wolf-Rayet ring nebula NGC 2359 around HD 56925.",
+   "evidence": {
+    "page": 1,
+    "quote": "Based on CO (2¨1) observations obtained with the Swedish-ESO Submillimeter Telescope, the distribution of molecular material associated with the Wolf-Rayet ring nebula NGC 2359 has been determined.",
+    "location": "Abstract"
+   }
+  },
+  "targets": [
+   "HD 56925"
+  ],
+  "paper_notes": "The paper reports SEST 12CO and 13CO J=1-0 and J=2-1 maps of the WR ring nebula NGC 2359 (WR 7). The records cover the 54 km/s gas associated with the bar and the bubble, plus the 37 km/s cloud, whose association is uncertain. The 67 km/s cloud is judged unconnected to the nebula and was not extracted. The H2 1-0 S(1) emission is only cited from St-Louis et al. (1998), so it was not extracted either.",
+  "observations": [
+   {
+    "targets": [
+     "HD 56925"
+    ],
+    "facility": "SEST 15 m, 115 GHz (CO/13CO J=1-0)",
+    "spectral_coverage": "12CO (J=1-0) and 13CO (1-0)",
+    "sensitivity": "rms 0.22 K (Tmb) at 0.43 km/s for 12CO; 0.10 K for 13CO (1-0)",
+    "beam": "HPBW 44\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the typical rms noise temperature was 0.15 K at 230 GHz and 0.22 K at 115 (Tmb) GHz, after an integration time of 2 minutes"
+    }
+   },
+   {
+    "targets": [
+     "HD 56925"
+    ],
+    "facility": "SEST 15 m, 230 GHz (CO/13CO J=2-1)",
+    "spectral_coverage": "12CO (J=2-1) and 13CO (2-1)",
+    "sensitivity": "rms 0.15 K (Tmb) at 0.33 km/s for 12CO; 0.20 K for 13CO (2-1)",
+    "beam": "HPBW 22\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The rms noise temperature of the 13CO (2¨1) spectra was 0.20 K and 0.10 K for 13CO (1¨0), after an integration time of 6 minutes."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 56925",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "Swept-up molecular gas around the ring nebula: 54 km/s component (cloud A at the southern bar, with E and W clumps; clouds B-E around the filamentary windblown bubble); 37 km/s cloud of uncertain association",
+    "facility": "SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "1200",
+      "error": "500",
+      "limit": "none",
+      "unit": "M_sun (H2, d=5 kpc)",
+      "method": "N(H2)/W(CO) conversion factor",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "an mass of about 1200^500 appears to be related to the southern part of the nebula"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "14",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, optically thick 12CO (2-1)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "as derived from (2¨1) lines, Texcˇs are about 14 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "8e20 - 26e20",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2 (mean H2 column)",
+      "method": "N(H2)=2.5e20 W(CO) conversion",
+      "components": "5 clouds A-E at 54 km/s, Table 1",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1",
+       "quote": "| 26^10    | 11 ^ 4  | 10 ^ 4  | 8^4     | 10 ^ 4    |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "8 - 11",
+      "error": "",
+      "limit": "range",
+      "unit": "W(12CO)/W(13CO) integrated intensity ratio",
+      "method": "three positions in the E clump",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "the three observed points is in the range 8¨11 for both the (2¨1) and the (1¨0) lines."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7 - 9",
+      "error": "",
+      "limit": "range",
+      "unit": "peak optical depth tau(12CO 2-1)",
+      "method": "from 13CO, assuming 12CO/13CO=70",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "Here q(13CO)^0.2 and q(12CO)^7¨9 were estimated for the (2¨1) lines"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1.1",
+     "quote": "Most of the CO emission appears concentrated in a structure that encircles the southern and eastern portions of the bar, named cloud A (Fig. 2)."
+    }
+   },
+   {
+    "target": "HD 56925",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "Four positions at the strongest CO peaks (E clump of cloud A; one position in the 37 km/s cloud)",
+    "facility": "SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.2",
+      "error": "",
+      "limit": "none",
+      "unit": "peak optical depth tau(13CO 2-1), approximate",
+      "method": "LTE, Tex from 12CO",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "Here q(13CO)^0.2 and q(12CO)^7¨9 were estimated for the (2¨1) lines"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "14",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted from the 12CO (2-1) lines",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "as derived from (2¨1) lines, Texcˇs are about 14 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The 13CO (2¨1) and 13CO (1¨0) observations were carried out at four positions within the observed area, at the strongest CO peaks."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 56925",
+    "param": "spectral_type",
+    "value": "WN 4b",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Smith et al. 1996",
+    "note": ""
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "3.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.7,
+    "origin": "adopted",
+    "cited": "Van der Hucht (2001)",
+    "note": "spectrophotometric distance"
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "5.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean of photometric and kinematic distances, ±1.3 kpc"
+   },
+   {
+    "target": "HD 56925",
+    "param": "systemic_velocity",
+    "value": "54",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 54,
+    "origin": "adopted",
+    "cited": "CGNO",
+    "note": "LSR systemic velocity of NGC 2359"
+   },
+   {
+    "target": "HD 56925",
+    "param": "expansion_velocity",
+    "value": "15-30",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 22.5,
+    "origin": "adopted",
+    "cited": "CGNO",
+    "note": "expansion velocity of the filamentary windblown bubble"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2001AJ....121.2664C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New SEST CO observations map molecular gas that the paper finds interacting with and associated with the Wolf-Rayet ring nebula NGC 2359 around HD 56925.\",\"evidence\":{\"page\":1,\"quote\":\"Based on CO (2¨1) observations obtained with the Swedish-ESO Submillimeter Telescope, the distribution of molecular material associated with the Wolf-Rayet ring nebula NGC 2359 has been determined.\",\"location\":\"Abstract\"}},\"targets\":[\"HD 56925\"],\"paper_notes\":\"The paper reports SEST 12CO and 13CO J=1-0 and J=2-1 maps of the WR ring nebula NGC 2359 (WR 7). The records cover the 54 km/s gas associated with the bar and the bubble, plus the 37 km/s cloud, whose association is uncertain. The 67 km/s cloud is judged unconnected to the nebula and was not extracted. The H2 1-0 S(1) emission is only cited from St-Louis et al. (1998), so it was not extracted either.\",\"observations\":[{\"targets\":[\"HD 56925\"],\"facility\":\"SEST 15 m, 115 GHz (CO/13CO J=1-0)\",\"spectral_coverage\":\"12CO (J=1-0) and 13CO (1-0)\",\"sensitivity\":\"rms 0.22 K (Tmb) at 0.43 km/s for 12CO; 0.10 K for 13CO (1-0)\",\"beam\":\"HPBW 44\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"the typical rms noise temperature was 0.15 K at 230 GHz and 0.22 K at 115 (Tmb) GHz, after an integration time of 2 minutes\"}},{\"targets\":[\"HD 56925\"],\"facility\":\"SEST 15 m, 230 GHz (CO/13CO J=2-1)\",\"spectral_coverage\":\"12CO (J=2-1) and 13CO (2-1)\",\"sensitivity\":\"rms 0.15 K (Tmb) at 0.33 km/s for 12CO; 0.20 K for 13CO (2-1)\",\"beam\":\"HPBW 22\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The rms noise temperature of the 13CO (2¨1) spectra was 0.20 K and 0.10 K for 13CO (1¨0), after an integration time of 6 minutes.\"}}],\"records\":[{\"target\":\"HD 56925\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"Swept-up molecular gas around the ring nebula: 54 km/s component (cloud A at the southern bar, with E and W clumps; clouds B-E around the filamentary windblown bubble); 37 km/s cloud of uncertain association\",\"facility\":\"SEST\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"mass\",\"value\":\"1200\",\"error\":\"500\",\"limit\":\"none\",\"unit\":\"M_sun (H2, d=5 kpc)\",\"method\":\"N(H2)/W(CO) conversion factor\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"an mass of about 1200^500 appears to be related to the southern part of the nebula\"}},{\"kind\":\"excitation_temperature\",\"value\":\"14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE, optically thick 12CO (2-1)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1.1\",\"quote\":\"as derived from (2¨1) lines, Texcˇs are about 14 K\"}},{\"kind\":\"column_density\",\"value\":\"8e20 - 26e20\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2 (mean H2 column)\",\"method\":\"N(H2)=2.5e20 W(CO) conversion\",\"components\":\"5 clouds A-E at 54 km/s, Table 1\",\"evidence\":{\"page\":5,\"location\":\"Table 1\",\"quote\":\"| 26^10    | 11 ^ 4  | 10 ^ 4  | 8^4     | 10 ^ 4    |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"8 - 11\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"W(12CO)/W(13CO) integrated intensity ratio\",\"method\":\"three positions in the E clump\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1.1\",\"quote\":\"the three observed points is in the range 8¨11 for both the (2¨1) and the (1¨0) lines.\"}},{\"kind\":\"other\",\"value\":\"7 - 9\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"peak optical depth tau(12CO 2-1)\",\"method\":\"from 13CO, assuming 12CO/13CO=70\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1.1\",\"quote\":\"Here q(13CO)^0.2 and q(12CO)^7¨9 were estimated for the (2¨1) lines\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1.1\",\"quote\":\"Most of the CO emission appears concentrated in a structure that encircles the southern and eastern portions of the bar, named cloud A (Fig. 2).\"}},{\"target\":\"HD 56925\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"Four positions at the strongest CO peaks (E clump of cloud A; one position in the 37 km/s cloud)\",\"facility\":\"SEST\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.2\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"peak optical depth tau(13CO 2-1), approximate\",\"method\":\"LTE, Tex from 12CO\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1.1\",\"quote\":\"Here q(13CO)^0.2 and q(12CO)^7¨9 were estimated for the (2¨1) lines\"}},{\"kind\":\"excitation_temperature\",\"value\":\"14\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted from the 12CO (2-1) lines\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1.1\",\"quote\":\"as derived from (2¨1) lines, Texcˇs are about 14 K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The 13CO (2¨1) and 13CO (1¨0) observations were carried out at four positions within the observed area, at the strongest CO peaks.\"}}],\"stellar_parameters\":[{\"target\":\"HD 56925\",\"param\":\"spectral_type\",\"value\":\"WN 4b\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Smith et al. 1996\",\"note\":\"\"},{\"target\":\"HD 56925\",\"param\":\"distance\",\"value\":\"3.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.7,\"origin\":\"adopted\",\"cited\":\"Van der Hucht (2001)\",\"note\":\"spectrophotometric distance\"},{\"target\":\"HD 56925\",\"param\":\"distance\",\"value\":\"5.0\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"mean of photometric and kinematic distances, ±1.3 kpc\"},{\"target\":\"HD 56925\",\"param\":\"systemic_velocity\",\"value\":\"54\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":54,\"origin\":\"adopted\",\"cited\":\"CGNO\",\"note\":\"LSR systemic velocity of NGC 2359\"},{\"target\":\"HD 56925\",\"param\":\"expansion_velocity\",\"value\":\"15-30\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":22.5,\"origin\":\"adopted\",\"cited\":\"CGNO\",\"note\":\"expansion velocity of the filamentary windblown bubble\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2001AJ....121.2664C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New SEST CO observations map molecular gas that the paper finds interacting with and associated with the Wolf-Rayet ring nebula NGC 2359 around HD 56925.",
+   "evidence": {
+    "page": 1,
+    "quote": "Based on CO (2¨1) observations obtained with the Swedish-ESO Submillimeter Telescope, the distribution of molecular material associated with the Wolf-Rayet ring nebula NGC 2359 has been determined.",
+    "location": "Abstract"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "HD 56925"
+  ],
+  "paper_notes": "The paper reports SEST 12CO and 13CO J=1-0 and J=2-1 maps of the WR ring nebula NGC 2359 (WR 7). The records cover the 54 km/s gas associated with the bar and the bubble, plus the 37 km/s cloud, whose association is uncertain. The 67 km/s cloud is judged unconnected to the nebula and was not extracted. The H2 1-0 S(1) emission is only cited from St-Louis et al. (1998), so it was not extracted either.",
+  "observations": [
+   {
+    "targets": [
+     "HD 56925"
+    ],
+    "facility": "SEST 15 m, 115 GHz (CO/13CO J=1-0)",
+    "spectral_coverage": "12CO (J=1-0) and 13CO (1-0)",
+    "sensitivity": "rms 0.22 K (Tmb) at 0.43 km/s for 12CO; 0.10 K for 13CO (1-0)",
+    "beam": "HPBW 44\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the typical rms noise temperature was 0.15 K at 230 GHz and 0.22 K at 115 (Tmb) GHz, after an integration time of 2 minutes"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "HD 56925"
+    ],
+    "facility": "SEST 15 m, 230 GHz (CO/13CO J=2-1)",
+    "spectral_coverage": "12CO (J=2-1) and 13CO (2-1)",
+    "sensitivity": "rms 0.15 K (Tmb) at 0.33 km/s for 12CO; 0.20 K for 13CO (2-1)",
+    "beam": "HPBW 22\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The rms noise temperature of the 13CO (2¨1) spectra was 0.20 K and 0.10 K for 13CO (1¨0), after an integration time of 6 minutes."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 56925",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "Swept-up molecular gas around the ring nebula: 54 km/s component (cloud A at the southern bar, with E and W clumps; clouds B-E around the filamentary windblown bubble); 37 km/s cloud of uncertain association",
+    "facility": "SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "1200",
+      "error": "500",
+      "limit": "none",
+      "unit": "M_sun (H2, d=5 kpc)",
+      "method": "N(H2)/W(CO) conversion factor",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "an mass of about 1200^500 appears to be related to the southern part of the nebula"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "14",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE, optically thick 12CO (2-1)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "as derived from (2¨1) lines, Texcˇs are about 14 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "8e20 - 26e20",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2 (mean H2 column)",
+      "method": "N(H2)=2.5e20 W(CO) conversion",
+      "components": "5 clouds A-E at 54 km/s, Table 1",
+      "evidence": {
+       "page": 5,
+       "location": "Table 1",
+       "quote": "| 26^10    | 11 ^ 4  | 10 ^ 4  | 8^4     | 10 ^ 4    |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "8 - 11",
+      "error": "",
+      "limit": "range",
+      "unit": "W(12CO)/W(13CO) integrated intensity ratio",
+      "method": "three positions in the E clump",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "the three observed points is in the range 8¨11 for both the (2¨1) and the (1¨0) lines."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7 - 9",
+      "error": "",
+      "limit": "range",
+      "unit": "peak optical depth tau(12CO 2-1)",
+      "method": "from 13CO, assuming 12CO/13CO=70",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "Here q(13CO)^0.2 and q(12CO)^7¨9 were estimated for the (2¨1) lines"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e3",
+      "error": "",
+      "limit": "lower",
+      "unit": "H2 volume density (molecules cm-3), southern bar (cloud A)",
+      "method": "from H2 column densities and assumed clump geometry",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "The volume density of the molecu-M\\_ lar gas related to the southern bar is \"103 molecules cm~3"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1.1",
+     "quote": "Most of the CO emission appears concentrated in a structure that encircles the southern and eastern portions of the bar, named cloud A (Fig. 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1200",
+       "tokens": [
+        "1200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14",
+       "tokens": [
+        "14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8e20 - 26e20",
+       "tokens": [
+        "8",
+        "26"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8 - 11",
+       "tokens": [
+        "8",
+        "11"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7 - 9",
+       "tokens": [
+        "7",
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e3",
+       "tokens": [
+        "103"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 56925",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "Four positions at the strongest CO peaks (E clump of cloud A; one position in the 37 km/s cloud)",
+    "facility": "SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.2",
+      "error": "",
+      "limit": "none",
+      "unit": "peak optical depth tau(13CO 2-1), approximate",
+      "method": "LTE, Tex from 12CO",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "Here q(13CO)^0.2 and q(12CO)^7¨9 were estimated for the (2¨1) lines"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "14",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted from the 12CO (2-1) lines",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.1.1",
+       "quote": "as derived from (2¨1) lines, Texcˇs are about 14 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The 13CO (2¨1) and 13CO (1¨0) observations were carried out at four positions within the observed area, at the strongest CO peaks."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.2",
+       "tokens": [
+        "0.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "14",
+       "tokens": [
+        "14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 56925",
+    "param": "spectral_type",
+    "value": "WN 4b",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Smith et al. 1996",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "3.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.7,
+    "origin": "adopted",
+    "cited": "Van der Hucht (2001)",
+    "note": "spectrophotometric distance",
+    "audit": {
+     "tokens": [
+      "3.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "5.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean of photometric and kinematic distances, ±1.3 kpc",
+    "audit": {
+     "tokens": [
+      "5.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "systemic_velocity",
+    "value": "54",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 54,
+    "origin": "adopted",
+    "cited": "CGNO",
+    "note": "LSR systemic velocity of NGC 2359",
+    "audit": {
+     "tokens": [
+      "54"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "expansion_velocity",
+    "value": "15-30",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 22.5,
+    "origin": "adopted",
+    "cited": "CGNO",
+    "note": "expansion velocity of the filamentary windblown bubble",
+    "audit": {
+     "tokens": [
+      "15",
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "5.9",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.9,
+    "origin": "this_paper",
+    "cited": "Brand & Blitz (1993)",
+    "note": "kinematical distance ±1.0 kpc from flat rotation curve fit",
+    "audit": {
+     "tokens": [
+      "5.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "6",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 6,
+    "origin": "this_paper",
+    "cited": "Brand & Blitz (1993)",
+    "note": "kinematic distance including noncircular motions",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "2.8",
+    "unit": "kpc",
+    "limit": "lower",
+    "numeric": 2.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "lower limit to photometric distance",
+    "audit": {
+     "tokens": [
+      "2.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "shell_mass",
+    "value": "140",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 140,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular mass associated with filamentary windblown bubble, ±50, d=5 kpc",
+    "audit": {
+     "tokens": [
+      "140"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "shell_mass",
+    "value": "240",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 240,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ionized+neutral+molecular mass related to filamentary WBB, d=5 kpc",
+    "audit": {
+     "tokens": [
+      "240"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "shell_size",
+    "value": "4.5",
+    "unit": "arcmin",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "CGNO",
+    "note": "filamentary shell size",
+    "audit": {
+     "tokens": [
+      "4.5"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "expansion_velocity",
+    "value": "6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "CGNO",
+    "note": "expansion of bar and streamers material (whole complex)",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2001,
+ "audit_summary": {
+  "exact": 2
+ }
+}

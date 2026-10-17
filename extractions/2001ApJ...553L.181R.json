@@ -1,0 +1,277 @@
+{
+ "bibcode": "2001ApJ...553L.181R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "560cab880fa229fa597bfccd1b234201d15057d8da5755a7886b54539563779a",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 18507,
+    "sha256": "6aed12108d576fb46c00c8ddb46058d361129ce1071d839f82081567a200e38d"
+   }
+  },
+  "source_sha256": "6aed12108d576fb46c00c8ddb46058d361129ce1071d839f82081567a200e38d",
+  "started": "2026-10-14T16:59:01+00:00",
+  "finished": "2026-10-14T16:59:25+00:00",
+  "conversation_id": "c6c700e1-c9f3-4896-83a7-64a170cf646f",
+  "usage": {
+   "input_tokens": 17203,
+   "output_tokens": 2015,
+   "thinking_tokens": 561,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 12414,
+   "total_tokens": 19218,
+   "cost_usd": 0.1405774
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-14T16:59:19+00:00",
+    "seconds": 17.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c6c700e1-c9f3-4896-83a7-64a170cf646f",
+    "usage": {
+     "input_tokens": 17203,
+     "output_tokens": 2015,
+     "thinking_tokens": 561,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 12414,
+     "total_tokens": 19218,
+     "cost_usd": 0.1405774
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "bca61aca3f44a3f8e7fb941df42601359822bece492d710cc0dfcaac8981e667",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-10-14T16:59:25+00:00",
+     "seconds": 6.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6d48b2b2-ae80-4132-bf1d-e4656bb5920b",
+     "usage": {
+      "input_tokens": 25806,
+      "output_tokens": 429,
+      "thinking_tokens": 287,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 22497,
+      "total_tokens": 26235,
+      "cost_usd": 0.1892254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2001ApJ...553L.181R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new Effelsberg detections of NH3 in the molecular gas shocked by the wind-blown bubble of the WR star HD56925 (NGC 2359).\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection of the (1,1) and (2,2) metastable lines of ammonia (NH3) in the molecular cloud associated with the Wolf-Rayet (WR) nebula NGC2359.\"}},\"targets\":[\"HD56925\"],\"paper_notes\":\"The paper uses Effelsberg 100-m observations to detect NH3 (1,1) and (2,2) in the broad 54 km/s CO component, which the WR wind shocked, around NGC 2359 / HD56925. It derives Trot, column density and abundance. The CO and 13CO data and N(CO) come from Paper I (cited), so they are not extracted.\",\"observations\":[{\"targets\":[\"HD56925\"],\"facility\":\"Effelsberg 100-m K-band HEMT receiver\",\"spectral_coverage\":\"NH3 (1,1) and (2,2) metastable lines, 23.7 GHz\",\"sensitivity\":\"\",\"beam\":\"40′′\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The half power beam width of the telescope at the rest frequency of the NH3 lines, 23.7 GHz, was 40′′ .\"}}],\"records\":[{\"target\":\"HD56925\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(1,1)\",\"(2,2)\"],\"region\":\"shocked molecular gas (broad 54 km/s component) at the CO peak in the southeastern clump of the WR nebula NGC 2359\",\"facility\":\"Effelsberg 100-m\",\"observations\":[0],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Both ammonia lines are weak but clearly detected at a 7-8 σ levels.\"},\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"30\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"(1,1)/(2,2) column density ratio, optically thin\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"From the ratio of the (1,1) and (2,2) column densities we estimate a rotational temperature of 30K.\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"30\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"rotational temperature taken as lower limit to Tkin\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Using a kinetic temperature of 30K and considering only the five lowest metastable (J = K) levels for the partition function\"}},{\"kind\":\"column_density\",\"value\":\"7e12\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"cm-2\",\"method\":\"optically thin, Tkin=30 K, five lowest metastable levels in partition function\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"we derive a lower limit to the total ammonia column density of 7 × 1012 cm-2\"}},{\"kind\":\"abundance\",\"value\":\"1e-8\",\"error\":\"0.4e-8\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"N(CO)=0.7e17 cm-2 from Paper I and assumed CO abundance 1e-4\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"we derive a NH3 abundance of 1 ± 0.4 × 10-8\"}}]}],\"stellar_parameters\":[{\"target\":\"HD56925\",\"param\":\"spectral_type\",\"value\":\"WN4\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"WR 7 in van der Hucht (2001)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2001ApJ...553L.181R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Effelsberg detections of NH3 in the molecular gas shocked by the wind-blown bubble of the WR star HD56925 (NGC 2359).",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the detection of the (1,1) and (2,2) metastable lines of ammonia (NH3) in the molecular cloud associated with the Wolf-Rayet (WR) nebula NGC2359."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "HD56925"
+  ],
+  "paper_notes": "The paper uses Effelsberg 100-m observations to detect NH3 (1,1) and (2,2) in the broad 54 km/s CO component, which the WR wind shocked, around NGC 2359 / HD56925. It derives Trot, column density and abundance. The CO and 13CO data and N(CO) come from Paper I (cited), so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "HD56925"
+    ],
+    "facility": "Effelsberg 100-m K-band HEMT receiver",
+    "spectral_coverage": "NH3 (1,1) and (2,2) metastable lines, 23.7 GHz",
+    "sensitivity": "",
+    "beam": "40′′",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The half power beam width of the telescope at the rest frequency of the NH3 lines, 23.7 GHz, was 40′′ ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD56925",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "shocked molecular gas (broad 54 km/s component) at the CO peak in the southeastern clump of the WR nebula NGC 2359",
+    "facility": "Effelsberg 100-m",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Both ammonia lines are weak but clearly detected at a 7-8 σ levels."
+    },
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "(1,1)/(2,2) column density ratio, optically thin",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 2",
+       "quote": "From the ratio of the (1,1) and (2,2) column densities we estimate a rotational temperature of 30K."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "30",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "rotational temperature taken as lower limit to Tkin",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 2",
+       "quote": "Using a kinetic temperature of 30K and considering only the five lowest metastable (J = K) levels for the partition function"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "7e12",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "optically thin, Tkin=30 K, five lowest metastable levels in partition function",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 2",
+       "quote": "we derive a lower limit to the total ammonia column density of 7 × 1012 cm-2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-8",
+      "error": "0.4e-8",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "N(CO)=0.7e17 cm-2 from Paper I and assumed CO abundance 1e-4",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 2",
+       "quote": "we derive a NH3 abundance of 1 ± 0.4 × 10-8"
+      }
+     }
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7e12",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-8",
+       "tokens": [
+        "10-8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD56925",
+    "param": "spectral_type",
+    "value": "WN4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "WR 7 in van der Hucht (2001)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2001,
+ "audit_summary": {
+  "exact": 1
+ }
+}
