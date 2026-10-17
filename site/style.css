@@ -659,6 +659,8 @@ table.el-grid tbody th[scope=row] a { color: var(--ink); }
 .mb-seg.detected, .mb-key.detected { background: var(--accent); }
 .mb-seg.tentative, .mb-key.tentative { background: color-mix(in srgb, var(--accent) 35%, var(--surface)); border: 1.5px solid var(--accent); }
 .mb-seg.not_detected, .mb-key.not_detected { background: var(--surface); border: 1.5px solid var(--axis); }
+.mb-seg.cov-none, .mb-key.cov-none { background: repeating-linear-gradient(135deg, transparent 0 3px, color-mix(in srgb, var(--axis) 45%, transparent) 3px 4px); min-width: 0; }
+.cov-track { gap: 1px; }
 .mb-key { display: inline-block; width: 12px; height: 10px; border-radius: 2px; vertical-align: -1px; box-sizing: border-box; }
 .mb-n { font-size: 13px; font-variant-numeric: tabular-nums; text-align: right; }
 .chart.at svg { min-width: 0; max-width: 920px; margin: 0 auto; }
@@ -729,3 +731,25 @@ table.el-grid tbody th[scope=row] a { color: var(--ink); }
   .inventory-species, .hr-controls .cx-input { min-width: 0; max-width: 100%; }
   .hr-controls label { max-width: 100%; }
 }
+
+/* Where the stars have been searched */
+table.sg-grid thead th { min-width: 52px; text-align: center; font-size: 13px; }
+table.sg-grid thead th:first-child { min-width: 0; }
+table.sg-grid tbody th[scope=row] { white-space: nowrap; font-weight: 500; }
+table.sg-grid td.mx.sg { padding: 4px 6px; font-variant-numeric: tabular-nums; font-size: 13px; }
+table.sg-grid td.mx.sg a { padding: 0 6px; color: inherit; background: none; }
+table.sg-grid td.sg-n { font-variant-numeric: tabular-nums; font-size: 13px; white-space: nowrap; }
+.sg-details { margin-top: 12px; }
+.sg-details summary { cursor: pointer; color: var(--accent-ink); }
+/* First records over time */
+.chart.fr svg { min-width: 640px; width: 100%; height: auto; }
+.chart .fr-open { fill: color-mix(in srgb, var(--ink) 5%, transparent); }
+.chart .fr-row { stroke: var(--grid); stroke-width: 1; }
+.chart .fr-name { fill: var(--ink); font: 13px var(--sans); }
+.chart .fr-dot { fill: var(--accent); fill-opacity: .85; stroke: var(--surface); stroke-width: 1; }
+.chart .fr-dot.tentative { fill: var(--surface); stroke: var(--accent); stroke-width: 1.5; }
+.chart .fr-claim { fill: none; stroke: color-mix(in srgb, var(--ink) 60%, transparent); stroke-width: 1; }
+.chart g[data-tip]:hover .fr-dot { stroke: var(--ink); stroke-width: 2; }
+.fr-key { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); vertical-align: -1px; box-sizing: border-box; }
+.fr-key.tentative { background: var(--surface); border: 1.5px solid var(--accent); }
+.fr-key.claim { background: none; border: 1.2px solid var(--ink); width: 12px; height: 12px; }

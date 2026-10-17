@@ -315,6 +315,7 @@
     { id: "fir", label: "far-IR", long: "30–300 µm (1–10 THz)", lo: 1000, hi: 10000 },
     { id: "mir", label: "mid-IR", long: "3–30 µm", lo: 10000, hi: 100000 },
     { id: "nir", label: "near-IR", long: "0.9–3 µm", lo: 100000, hi: 333000 },
+    { id: "opt", label: "optical", long: "0.3–0.9 µm", lo: 333000, hi: 1000000 },
   ];
   const inBand = (o, band) => (o.ghz || []).some(([a, b]) => b >= band.lo && a <= band.hi);
 
@@ -1839,31 +1840,148 @@
       <tbody>${body}</tbody></table></div></div>`;
   }
 
-  function moleculeBarsHTML(iso, all) {
-    const bestByStar = new Map();
+  // Stars per species within a selection: every star is counted, so "no record" is drawn, not dropped.
+  // Status is the best any paper reports for the star; a non-detection in another paper is kept for the tooltip.
+  function coverageBarsHTML(stars, iso, sort, all) {
+    const ids = new Set(stars.map((s) => s.id)), N = stars.length;
+    const by = new Map();
     for (const r of A.records) {
-      if (!iso && sp(r.species).isotopologue) continue;
-      const m = bestByStar.get(r.species) || new Map();
-      const cur = m.get(r.star);
-      if (!cur || RANK[r.status] < RANK[cur]) m.set(r.star, r.status);
-      bestByStar.set(r.species, m);
+      if (!ids.has(r.star) || (!iso && sp(r.species).isotopologue)) continue;
+      const m = by.get(r.species) || new Map();
+      const e = m.get(r.star) || { best: r.status, nd: false };
+      if (RANK[r.status] < RANK[e.best]) e.best = r.status;
+      if (r.status === "not_detected") e.nd = true;
+      m.set(r.star, e);
+      by.set(r.species, m);
     }
-    const items = [...bestByStar.entries()].map(([k, m]) => {
+    const items = [...by.entries()].map(([k, m]) => {
       const n = { detected: 0, tentative: 0, not_detected: 0 };
-      for (const st of m.values()) n[st]++;
-      return { k, n, total: m.size };
-    }).sort((a, b) => b.n.detected - a.n.detected || b.n.tentative - a.n.tentative || b.total - a.total || a.k.localeCompare(b.k));
+      let conflict = 0;
+      for (const e of m.values()) { n[e.best]++; if (e.best !== "not_detected" && e.nd) conflict++; }
+      return { k, n, recorded: m.size, conflict };
+    });
+    const cmp = sort === "recorded"
+      ? (a, b) => b.recorded - a.recorded || b.n.detected - a.n.detected
+      : (a, b) => b.n.detected - a.n.detected || b.n.tentative - a.n.tentative || b.recorded - a.recorded;
+    items.sort((a, b) => cmp(a, b) || a.k.localeCompare(b.k));
     const shown = all ? items : items.slice(0, 20);
-    const max = Math.max(...items.map((i) => i.total));
-    const rows = shown.map(({ k, n, total }) => {
-      const seg = (st) => n[st] ? `<span class="mb-seg ${st}" style="width:${(n[st] / max * 100).toFixed(2)}%"></span>` : "";
-      const tip = `<b>${sp(k).html}</b><br>${["detected", "tentative", "not_detected"].filter((st) => n[st]).map((st) => `${STATUS_SHORT[st]}: ${plural(n[st], "star")}`).join("<br>")}`;
+    const w = (x) => `${(x / N * 100).toFixed(2)}%`;
+    const rows = shown.map(({ k, n, recorded, conflict }) => {
+      const seg = (st) => n[st] ? `<span class="mb-seg ${st}" style="width:${w(n[st])}"></span>` : "";
+      const none = N - recorded;
+      const tip = `<b>${sp(k).html}</b> · ${plural(N, "star")} in the selection<br>`
+        + ["detected", "tentative", "not_detected"].filter((st) => n[st]).map((st) => `${STATUS_SHORT[st]}: ${plural(n[st], "star")}`).join("<br>")
+        + `<br>No record: ${plural(none, "star")}`
+        + (conflict ? `<br><span class="muted">${plural(conflict, "star")} also with a non-detection in another paper</span>` : "");
       return `<a class="mb-row" href="#/molecule/${encodeURIComponent(k)}" data-tip="${esc(tip)}">
         <span class="mb-name">${sp(k).html}</span>
-        <span class="mb-track">${seg("detected")}${seg("tentative")}${seg("not_detected")}</span>
-        <span class="mb-n">${n.detected}${total > n.detected ? `<span class="muted"> / ${total}</span>` : ""}</span></a>`;
+        <span class="mb-track cov-track">${seg("detected")}${seg("tentative")}${seg("not_detected")}${none ? `<span class="mb-seg cov-none" style="width:${w(none)}"></span>` : ""}</span>
+        <span class="mb-n">${n.detected}<span class="muted"> / ${recorded}</span></span></a>`;
     }).join("");
     return { html: `<div class="mb">${rows}</div>`, more: items.length - shown.length, total: items.length };
+  }
+
+  // The searches each star has in the atlas: { obs: [{ p, o }], uncovered: papers extracted before searches were recorded }.
+  const SEARCHES = (() => {
+    const m = new Map();
+    for (const p of A.papers) for (const [sid, b] of Object.entries(p.by_star || {})) {
+      if (b.status !== "done") continue;
+      const e = m.get(sid) || { obs: [], uncovered: 0 };
+      if (b.has_coverage) for (const o of b.observations || []) e.obs.push({ p, o });
+      else e.uncovered++;
+      m.set(sid, e);
+    }
+    return m;
+  })();
+  const GHZ_FROM = { lines: "band read from the line names", facility: "band read from the facility name", band: "band read from the band name" };
+
+  // Bands where each star has a recorded search, per class and per star. A search counts in a band when its coverage,
+  // read into GHz by build_site.py, falls in it. Searches only: what was looked at, not what was found.
+  function searchGridHTML(stars) {
+    const searched = (s, band) => (SEARCHES.get(s.id)?.obs || []).filter(({ o }) => inBand(o, band));
+    const hasAny = (s) => (SEARCHES.get(s.id)?.obs || []).some(({ o }) => (o.ghz || []).length);
+    const shade = (f) => f ? `style="background:color-mix(in srgb, var(--accent) ${Math.round(12 + f * 63)}%, transparent)${f > 0.55 ? ";color:#fff" : ""}"` : "";
+    const types = [...new Set(stars.map((s) => s.type))].sort((a, b) => stars.filter((s) => s.type === b).length - stars.filter((s) => s.type === a).length || a.localeCompare(b));
+    const summaryRow = (label, list) => {
+      const withS = list.filter(hasAny);
+      const cells = BANDS.map((band) => {
+        const n = list.filter((s) => searched(s, band).length).length;
+        const tip = `<b>${esc(label)}</b> · ${esc(band.label)} (${esc(band.long)})<br>${n} of ${plural(withS.length, "star")} with a located search`;
+        return `<td class="mx sg" ${shade(withS.length ? n / withS.length : 0)} data-tip="${esc(tip)}">${n || `<span class="dash">·</span>`}</td>`;
+      }).join("");
+      return `<tr><th scope="row">${esc(label)}</th><td class="mx sg-n">${withS.length}<span class="muted"> / ${list.length}</span></td>${cells}</tr>`;
+    };
+    const head = `<thead><tr><th></th><th title="Stars with at least one search whose band could be read, out of stars in the class">Stars searched</th>${BANDS.map((b) => `<th title="${esc(b.long)}">${esc(b.label)}</th>`).join("")}</tr></thead>`;
+    const summary = `<table class="matrix sg-grid">${head}<tbody>${summaryRow("All classes", stars)}${types.map((t) => summaryRow(t, stars.filter((s) => s.type === t))).join("")}</tbody></table>`;
+
+    const starRow = (s) => {
+      const e = SEARCHES.get(s.id) || { obs: [], uncovered: 0 };
+      const cells = BANDS.map((band) => {
+        const hits = searched(s, band);
+        if (!hits.length) return `<td class="mx sg"><span class="dash" aria-label="no search">·</span></td>`;
+        const papers = [...new Set(hits.map(({ p }) => p.bibcode))];
+        const lines = hits.slice(0, 8).map(({ p, o }) => `${esc(p.label || p.bibcode)} · ${esc(o.facility)}${o.spectral_coverage ? `: ${esc(o.spectral_coverage)}` : ""}${GHZ_FROM[o.ghz_from] ? ` <span class="muted">(${GHZ_FROM[o.ghz_from]})</span>` : ""}`);
+        const tip = `<b>${esc(s.name)}</b> · ${esc(band.label)}<br>${lines.join("<br>")}${hits.length > 8 ? `<br><span class="muted">and ${hits.length - 8} more</span>` : ""}`;
+        return `<td class="mx sg" ${shade(Math.min(papers.length, 4) / 4)} data-tip="${esc(tip)}"><a href="#/star/${encodeURIComponent(s.id)}" aria-label="${esc(`${band.label}: ${plural(papers.length, "paper")}`)}">${papers.length}</a></td>`;
+      }).join("");
+      const note = e.uncovered ? ` <span class="muted small" title="Papers extracted before searches were recorded (2026-09-30)">+${e.uncovered} unrecorded</span>` : "";
+      return `<tr><th scope="row"><a href="#/star/${encodeURIComponent(s.id)}">${esc(s.name)}</a>${note}</th><td class="mx sg-n">${e.obs.length}</td>${cells}</tr>`;
+    };
+    const rows = types.map((t) => {
+      const list = stars.filter((s) => s.type === t && SEARCHES.has(s.id))
+        .sort((a, b) => BANDS.filter((band) => searched(b, band).length).length - BANDS.filter((band) => searched(a, band).length).length || a.name.localeCompare(b.name));
+      return list.length ? `<tr class="fam-head"><th colspan="${BANDS.length + 2}">${esc(t)} <span class="muted">· ${list.length}</span></th></tr>${list.map(starRow).join("")}` : "";
+    }).join("");
+    const perStar = `<table class="matrix sg-grid"><thead><tr><th></th><th title="Searches recorded for the star">Searches</th>${BANDS.map((b) => `<th title="${esc(b.long)}">${esc(b.label)}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table>`;
+    return { summary, perStar };
+  }
+
+  // First record of each species toward each star, by publication year: the year a paper in the atlas first reports it
+  // (detected or tentative). Years still open in the atlas are shaded; "first in the atlas" is not "first ever".
+  function firstRecordsSVG(stars, iso) {
+    const ids = new Set(stars.map((s) => s.id));
+    const first = new Map();  // species -> star -> { year, recs }
+    for (const r of A.records) {
+      if (!ids.has(r.star) || r.status === "not_detected" || (!iso && sp(r.species).isotopologue)) continue;
+      const m = first.get(r.species) || new Map();
+      const e = m.get(r.star);
+      if (!e || r.year < e.year) m.set(r.star, { year: r.year, recs: [r] });
+      else if (r.year === e.year) e.recs.push(r);
+      first.set(r.species, m);
+    }
+    const species = [...first.entries()].map(([k, m]) => ({ k, m, n: m.size }))
+      .sort((a, b) => b.n - a.n || a.k.localeCompare(b.k)).slice(0, 18);
+    const years = papersPerYearData();
+    if (!species.length || !years.length) return `<p class="muted small">No detections in this selection.</p>`;
+    const y0 = years[0].year, y1 = years[years.length - 1].year;
+    const rowH = 26, L = 78, R = 14, T = 8, B = 30, W = 920, H = T + species.length * rowH + B;
+    const x = (yr) => L + (yr - y0 + 0.5) / (y1 - y0 + 1) * (W - L - R);
+    const colW = (W - L - R) / (y1 - y0 + 1);
+    const svgText = (html) => html.replace(/<sup>(.*?)<\/sup>/g, '<tspan baseline-shift="super" font-size="9">$1</tspan>')
+      .replace(/<sub>(.*?)<\/sub>/g, '<tspan baseline-shift="sub" font-size="9">$1</tspan>').replace(/<i>(.*?)<\/i>/g, "$1");
+    let g = "";
+    for (const yr of years) if (yr.open) g += `<rect class="fr-open" x="${x(yr.year) - colW / 2}" y="${T}" width="${colW}" height="${species.length * rowH}"><title>${yr.year}: ${esc(yr.open)}</title></rect>`;
+    for (let yr = Math.ceil(y0 / 5) * 5; yr <= y1; yr += 5) g += `<line class="gridline" x1="${x(yr)}" x2="${x(yr)}" y1="${T}" y2="${T + species.length * rowH}"/><text class="axis-label" x="${x(yr)}" y="${H - B + 18}" text-anchor="middle">${yr}</text>`;
+    const maxN = Math.max(...species.flatMap(({ m }) => { const c = new Map(); for (const e of m.values()) c.set(e.year, (c.get(e.year) || 0) + 1); return [...c.values()]; }));
+    species.forEach(({ k, m, n }, i) => {
+      const cy = T + i * rowH + rowH / 2;
+      g += `<line class="fr-row" x1="${L}" x2="${W - R}" y1="${cy}" y2="${cy}"/>`;
+      g += `<a href="#/molecule/${encodeURIComponent(k)}"><text class="fr-name" x="${L - 10}" y="${cy + 4}" text-anchor="end">${svgText(sp(k).html)}</text></a>`;
+      const byYear = new Map();
+      for (const [sid, e] of m) { const l = byYear.get(e.year) || []; l.push({ s: byId[sid], e }); byYear.set(e.year, l); }
+      for (const [yr, list] of [...byYear].sort((a, b) => a[0] - b[0])) {
+        const det = list.filter(({ e }) => e.recs.some((r) => r.status === "detected")).length;
+        const claim = list.some(({ e }) => e.recs.some((r) => r.first_detection_claim));
+        const r = 3 + 7 * Math.sqrt(list.length / maxN);
+        const tip = `<b>${sp(k).html}</b> · ${yr}<br>${list.slice(0, 10).map(({ s, e }) => {
+          const st = e.recs.some((r) => r.status === "detected") ? "" : " <span class=\"muted\">(tentative)</span>";
+          const cl = e.recs.some((r) => r.first_detection_claim) ? " · <b>claimed first detection</b>" : "";
+          return `${esc(s?.name || "?")}${st} <span class="muted">· ${esc([...new Set(e.recs.map((r) => paperOf[r.bibcode]?.label || r.bibcode))].join(", "))}</span>${cl}`;
+        }).join("<br>")}${list.length > 10 ? `<br><span class="muted">and ${list.length - 10} more</span>` : ""}`;
+        g += `<g data-tip="${esc(tip)}">${claim ? `<circle class="fr-claim" cx="${x(yr)}" cy="${cy}" r="${r + 3}"/>` : ""}<circle class="fr-dot${det ? "" : " tentative"}" cx="${x(yr)}" cy="${cy}" r="${r}"/></g>`;
+      }
+    });
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Year of the first record of each species toward each star">${g}</svg>`;
   }
 
   function attentionSVG(stars) {
@@ -1997,7 +2115,9 @@
   function viewViz() {
     const curated = A.stars.filter((s) => s.status === "curated");
     const types = [...new Set(curated.map((s) => s.type))].sort();
-    const state = { type: "", iso: false, all: false };
+    const state = { type: "", iso: false, all: false, molType: "", molSort: "detected", frType: "", frIso: false };
+    const classOptions = `<option value="">All (${curated.length})</option>${types.map((t) => `<option value="${esc(t)}">${esc(t)} (${curated.filter((s) => s.type === t).length})</option>`).join("")}`;
+    const ofType = (t) => curated.filter((s) => !t || s.type === t);
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Visualizations</div>
       <h1>Visualizations</h1>
@@ -2032,10 +2152,28 @@
       </section>
 
       <section>
-        <div class="toolbar"><h2 style="margin:0">Most-detected molecules</h2>
+        <div class="toolbar"><h2 style="margin:0">Detected, not detected, no record</h2>
+          <label class="small">Class <select id="vz-mol-type" class="cx-input cx-small">${classOptions}</select></label>
+          <label class="small">Order <select id="vz-mol-sort" class="cx-input cx-small"><option value="detected">Most detected</option><option value="recorded">Most records</option></select></label>
           <label class="cx-toggle small"><input type="checkbox" id="vz-iso"> Isotopologues</label></div>
-        <p class="small muted" style="margin:-4px 0 12px">Stars per species, by the best status any paper reports for the star: <span class="mb-key detected"></span> detected, <span class="mb-key tentative"></span> tentative only, <span class="mb-key not_detected"></span> non-detections only. The number is stars with a detection, out of stars with any record.</p>
+        <p class="small muted" style="margin:-4px 0 12px">Each bar is every star in the selection, by the best status any paper reports for it: <span class="mb-key detected"></span> detected, <span class="mb-key tentative"></span> tentative only, <span class="mb-key not_detected"></span> non-detections only, <span class="mb-key cov-none"></span> no record (not searched, or searched and not reported). The number is stars with a detection, out of stars with any record. Papers seldom report non-detections of rare species, so a full bar of records is not a detection rate.</p>
         <div class="card pad" id="vz-mols"></div>
+      </section>
+
+      <section>
+        <div class="toolbar"><h2 style="margin:0">Where the stars have been searched</h2></div>
+        <p class="small muted" style="margin:-4px 0 12px">Searches, not results: each paper lists where it looked (facility and spectral coverage), and a search counts in every band its coverage falls in. Per class, stars with a search in the band; the second column is stars with any search whose band could be read, out of stars in the class. Papers extracted before searches were recorded (2026-09-30) add none. Where the coverage names lines but no frequency, the band is read from the line names, and failing that from the facility or band name; the tooltips say so.</p>
+        <div class="card"><div class="table-wrap" id="vz-sg-summary"></div></div>
+        <details class="sg-details"><summary class="small">Per star: papers with a search in each band</summary>
+          <div class="card" style="margin-top:10px"><div class="table-wrap" id="vz-sg-stars"></div></div></details>
+      </section>
+
+      <section>
+        <div class="toolbar"><h2 style="margin:0">First records over time</h2>
+          <label class="small">Class <select id="vz-fr-type" class="cx-input cx-small">${classOptions}</select></label>
+          <label class="cx-toggle small"><input type="checkbox" id="vz-fr-iso"> Isotopologues</label></div>
+        <p class="small muted" style="margin:-4px 0 12px">For each species, the publication year of the first paper in the atlas that reports it toward each star (detected or tentative); dot area grows with the number of stars. <span class="fr-key"></span> detected, <span class="fr-key tentative"></span> tentative only, <span class="fr-key claim"></span> the paper claims the first detection of the species in that object. Shaded years are still open in the atlas, so an earlier report may be missing: a first record here is the first in the atlas, not necessarily the first ever. The 18 species seen toward most stars are shown.</p>
+        <div class="card pad"><div class="chart fr" id="vz-fr"></div></div>
       </section>
 
       <section>
@@ -2063,14 +2201,28 @@
         + (missing.length ? ` ${missing.length} ${missing.length === 1 ? "star has" : "stars have"} no coordinates yet (not resolved in SIMBAD): ${missing.map((r) => esc(r.s.name)).join(", ")}.` : "");
     };
     const renderMols = () => {
-      const box = document.getElementById("vz-mols"), m = moleculeBarsHTML(state.iso, state.all);
+      const box = document.getElementById("vz-mols"), m = coverageBarsHTML(ofType(state.molType), state.iso, state.molSort, state.all);
       box.innerHTML = m.html + (m.more || state.all ? `<button class="link-button small" id="vz-more" style="margin-top:10px">${state.all ? "Show the top 20" : `Show all ${m.total}`}</button>` : "");
       wireTooltips(box);
       document.getElementById("vz-more")?.addEventListener("click", () => { state.all = !state.all; renderMols(); });
     };
     document.getElementById("vz-type").addEventListener("change", (e) => { state.type = e.target.value; renderMap(); });
+    const renderFr = () => {
+      const box = document.getElementById("vz-fr");
+      box.innerHTML = firstRecordsSVG(ofType(state.frType), state.frIso);
+      wireTooltips(box);
+    };
     document.getElementById("vz-iso").addEventListener("change", (e) => { state.iso = e.target.checked; renderMols(); });
-    renderMap(); renderMols();
+    document.getElementById("vz-mol-type").addEventListener("change", (e) => { state.molType = e.target.value; renderMols(); });
+    document.getElementById("vz-mol-sort").addEventListener("change", (e) => { state.molSort = e.target.value; renderMols(); });
+    document.getElementById("vz-fr-type").addEventListener("change", (e) => { state.frType = e.target.value; renderFr(); });
+    document.getElementById("vz-fr-iso").addEventListener("change", (e) => { state.frIso = e.target.checked; renderFr(); });
+    const sg = searchGridHTML(curated);
+    document.getElementById("vz-sg-summary").innerHTML = sg.summary;
+    document.getElementById("vz-sg-stars").innerHTML = sg.perStar;
+    wireTooltips(document.getElementById("vz-sg-summary"));
+    wireTooltips(document.getElementById("vz-sg-stars"));
+    renderMap(); renderMols(); renderFr();
     wireChemistryHr(curated);
     wireTooltips(document.getElementById("vz-elements"));
     wireTooltips(document.getElementById("vz-att"));
