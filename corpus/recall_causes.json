@@ -1,4 +1,8 @@
 {
+ "2012ApJ...749L...4L": {
+  "missed_in": 4,
+  "cause": "the abstract names no stellar class, only η Carinae; left to phase 2, a name query"
+ },
  "2017ApJ...842...79M": {
   "missed_in": 3,
   "fixed_in": 4,
