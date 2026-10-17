@@ -1,0 +1,844 @@
+{
+ "bibcode": "2002AJ....124.2920N",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "4a0111365f756b5f7ffa94b571f8909857bbfcfd7686c9f33294171760c9cd84",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 50448,
+    "sha256": "89c5fa9be0db1f4277889369e61ca9db0114378bbdf8816db83fe91fbf86e86f"
+   }
+  },
+  "source_sha256": "89c5fa9be0db1f4277889369e61ca9db0114378bbdf8816db83fe91fbf86e86f",
+  "started": "2026-10-13T18:28:34+00:00",
+  "finished": "2026-10-13T18:29:31+00:00",
+  "conversation_id": "996ed811-8395-4e7b-81d8-ddf2503004d8",
+  "usage": {
+   "input_tokens": 28680,
+   "output_tokens": 2778,
+   "thinking_tokens": 612,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 23891,
+   "total_tokens": 31458,
+   "cost_usd": 0.2476534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:28:56+00:00",
+    "seconds": 21.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "996ed811-8395-4e7b-81d8-ddf2503004d8",
+    "usage": {
+     "input_tokens": 28680,
+     "output_tokens": 2778,
+     "thinking_tokens": 612,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 23891,
+     "total_tokens": 31458,
+     "cost_usd": 0.2476534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "822f0756b3887d8245d6ed067b26da67170d6968faafbc64a05e17a5594e0c3f",
+   "notes": "Added four 12CO quantities as 'other' (CO mass fraction, total number of CO molecules, optical depth, H2-to-CO ratio) and six AG Carinae stellar parameters (Teff 14000-20000 K, molecular and ionized gas masses, CO-region and nebula sizes, systemic velocity from the broad component).",
+   "added": [
+    "quantity AG Carinae 12CO other=2.3e-3",
+    "quantity AG Carinae 12CO other=2.3e53",
+    "quantity AG Carinae 12CO other=8",
+    "quantity AG Carinae 12CO other=6e3",
+    "parameter AG Carinae teff=14000-20000",
+    "parameter AG Carinae shell_mass=2.8",
+    "parameter AG Carinae shell_mass=4.2",
+    "parameter AG Carinae shell_size=< 30″ or 0.9 pc",
+    "parameter AG Carinae shell_size=35",
+    "parameter AG Carinae systemic_velocity=26.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-13T18:29:31+00:00",
+     "seconds": 35.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "ad316211-d306-476b-8ffe-36d207ef5faf",
+     "usage": {
+      "input_tokens": 102652,
+      "output_tokens": 4487,
+      "thinking_tokens": 918,
+      "cache_read_tokens": 53028,
+      "cache_write_tokens": 49620,
+      "total_tokens": 107139,
+      "cost_usd": 0.4973216
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2002AJ....124.2920N",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SEST observations of 12CO J=1-0 and J=2-1 emission and attributes the broad component to the close circumstellar environment of the LBV AG Carinae.",
+   "evidence": {
+    "page": 3,
+    "location": "Abstract",
+    "quote": "We present the first detection of 12CO J=2→1 and 12CO J=1→0 emission from the LBV AG Carinae."
+   }
+  },
+  "targets": [
+   "AG Carinae"
+  ],
+  "paper_notes": "The paper presents SEST maps of 12CO J=1-0 and J=2-1 around the LBV AG Carinae. It separates a broad (FWHM ≃ 15 km/s) circumstellar component from narrow interstellar components; only the circumstellar component is recorded, with its derived CO mass, excitation temperature and total molecular mass.",
+  "observations": [
+   {
+    "targets": [
+     "AG Carinae"
+    ],
+    "facility": "SEST 3 mm receiver + HRS",
+    "spectral_coverage": "12CO J=1 → 0 (115.271GHz)",
+    "sensitivity": "",
+    "beam": "45″",
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 2",
+     "quote": "In February 1997 observations were made with the 3 mm receiver and High Resolution Spectrometer (HRS) covering the 12CO J=1 → 0 (115.271GHz) emission line."
+    }
+   },
+   {
+    "targets": [
+     "AG Carinae"
+    ],
+    "facility": "SEST 230 GHz receiver + HRS",
+    "spectral_coverage": "12CO J=2 → 1 (230.537GHz)",
+    "sensitivity": "",
+    "beam": "23″",
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 2",
+     "quote": "Observations were made of the southwest quadrant of AG Carinae nebula in March 1998 using the 230GHz receiver with HRS centered on the 12CO J=2 → 1 (230.537GHz) emission line."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "AG Carinae",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1→0",
+     "J=2→1"
+    ],
+    "region": "broad component (FWHM ≃ 15 km/s), spatially unresolved, close circumstellar environment (possibly outer regions of a circumstellar disk); narrow components attributed to interstellar gas",
+    "facility": "SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "6.5e-3",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun (CO mass)",
+      "method": "optically thin approximation",
+      "evidence": {
+       "page": 3,
+       "location": "Abstract",
+       "quote": "we derive a lower limit to the CO-mass of 6.5 × 10-3 M⊙"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "3.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from L2→1/L1→0 = 1.7",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 4",
+       "quote": "NJ=2/NJ=1 = 0.090 which corresponds to an excitation temperature between these two levels of 3.8 K"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.8",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun (total molecular gas mass)",
+      "method": "CO mass fraction 2.3e-3",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. 5",
+       "quote": "We estimate a lower limit to the mass of the molecular region of 2.8 M⊙."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5e2",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-3 (H2 density)",
+      "method": "from CO column density with n(H2)/n(CO) ≃ 6e3",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. 4",
+       "quote": "is at least 5 × 102 mol cm-3"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. 4",
+     "quote": "Our detection of a broad emission in the submillimeter 12CO J=2→1 and 12CO J=1→0 lines is, therefore, the first to date."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AG Carinae",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AG Carinae",
+    "param": "distance",
+    "value": "6 ± 1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Humpreys et al. 1989",
+    "note": ""
+   },
+   {
+    "target": "AG Carinae",
+    "param": "luminosity",
+    "value": "1.7e6",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 6.23,
+    "origin": "adopted",
+    "cited": "Humpreys et al. 1989",
+    "note": ""
+   },
+   {
+    "target": "AG Carinae",
+    "param": "teff",
+    "value": "9000-25000",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 17000,
+    "origin": "adopted",
+    "cited": "Lamers 1986; Voors et al. 2000",
+    "note": "variable"
+   },
+   {
+    "target": "AG Carinae",
+    "param": "radius",
+    "value": "70-500",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lamers 1986; Voors et al. 2000",
+    "note": "varies with Teff"
+   },
+   {
+    "target": "AG Carinae",
+    "param": "expansion_velocity",
+    "value": "7",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO outflow velocity"
+   },
+   {
+    "target": "AG Carinae",
+    "param": "expansion_velocity",
+    "value": "70",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 70,
+    "origin": "adopted",
+    "cited": "Smith 1991",
+    "note": "optical nebula expansion"
+   },
+   {
+    "target": "AG Carinae",
+    "param": "shell_size",
+    "value": "30 x 40",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Hα nebula"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2002AJ....124.2920N\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new SEST observations of 12CO J=1-0 and J=2-1 emission and attributes the broad component to the close circumstellar environment of the LBV AG Carinae.\",\"evidence\":{\"page\":3,\"location\":\"Abstract\",\"quote\":\"We present the first detection of 12CO J=2→1 and 12CO J=1→0 emission from the LBV AG Carinae.\"}},\"targets\":[\"AG Carinae\"],\"paper_notes\":\"The paper presents SEST maps of 12CO J=1-0 and J=2-1 around the LBV AG Carinae. It separates a broad (FWHM ≃ 15 km/s) circumstellar component from narrow interstellar components; only the circumstellar component is recorded, with its derived CO mass, excitation temperature and total molecular mass.\",\"observations\":[{\"targets\":[\"AG Carinae\"],\"facility\":\"SEST 3 mm receiver + HRS\",\"spectral_coverage\":\"12CO J=1 → 0 (115.271GHz)\",\"sensitivity\":\"\",\"beam\":\"45″\",\"evidence\":{\"page\":7,\"location\":\"Sect. 2\",\"quote\":\"In February 1997 observations were made with the 3 mm receiver and High Resolution Spectrometer (HRS) covering the 12CO J=1 → 0 (115.271GHz) emission line.\"}},{\"targets\":[\"AG Carinae\"],\"facility\":\"SEST 230 GHz receiver + HRS\",\"spectral_coverage\":\"12CO J=2 → 1 (230.537GHz)\",\"sensitivity\":\"\",\"beam\":\"23″\",\"evidence\":{\"page\":8,\"location\":\"Sect. 2\",\"quote\":\"Observations were made of the southwest quadrant of AG Carinae nebula in March 1998 using the 230GHz receiver with HRS centered on the 12CO J=2 → 1 (230.537GHz) emission line.\"}}],\"records\":[{\"target\":\"AG Carinae\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1→0\",\"J=2→1\"],\"region\":\"broad component (FWHM ≃ 15 km/s), spatially unresolved, close circumstellar environment (possibly outer regions of a circumstellar disk); narrow components attributed to interstellar gas\",\"facility\":\"SEST\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"mass\",\"value\":\"6.5e-3\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"M_sun (CO mass)\",\"method\":\"optically thin approximation\",\"evidence\":{\"page\":3,\"location\":\"Abstract\",\"quote\":\"we derive a lower limit to the CO-mass of 6.5 × 10-3 M⊙\"}},{\"kind\":\"excitation_temperature\",\"value\":\"3.8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"from L2→1/L1→0 = 1.7\",\"evidence\":{\"page\":17,\"location\":\"Sect. 4\",\"quote\":\"NJ=2/NJ=1 = 0.090 which corresponds to an excitation temperature between these two levels of 3.8 K\"}},{\"kind\":\"other\",\"value\":\"2.8\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"M_sun (total molecular gas mass)\",\"method\":\"CO mass fraction 2.3e-3\",\"evidence\":{\"page\":23,\"location\":\"Sect. 5\",\"quote\":\"We estimate a lower limit to the mass of the molecular region of 2.8 M⊙.\"}},{\"kind\":\"other\",\"value\":\"5e2\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"cm-3 (H2 density)\",\"method\":\"from CO column density with n(H2)/n(CO) ≃ 6e3\",\"evidence\":{\"page\":18,\"location\":\"Sect. 4\",\"quote\":\"is at least 5 × 102 mol cm-3\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":14,\"location\":\"Sect. 4\",\"quote\":\"Our detection of a broad emission in the submillimeter 12CO J=2→1 and 12CO J=1→0 lines is, therefore, the first to date.\"}}],\"stellar_parameters\":[{\"target\":\"AG Carinae\",\"param\":\"spectral_type\",\"value\":\"LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AG Carinae\",\"param\":\"distance\",\"value\":\"6 ± 1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":6,\"origin\":\"adopted\",\"cited\":\"Humpreys et al. 1989\",\"note\":\"\"},{\"target\":\"AG Carinae\",\"param\":\"luminosity\",\"value\":\"1.7e6\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":6.23,\"origin\":\"adopted\",\"cited\":\"Humpreys et al. 1989\",\"note\":\"\"},{\"target\":\"AG Carinae\",\"param\":\"teff\",\"value\":\"9000-25000\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":17000,\"origin\":\"adopted\",\"cited\":\"Lamers 1986; Voors et al. 2000\",\"note\":\"variable\"},{\"target\":\"AG Carinae\",\"param\":\"radius\",\"value\":\"70-500\",\"unit\":\"R_sun\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Lamers 1986; Voors et al. 2000\",\"note\":\"varies with Teff\"},{\"target\":\"AG Carinae\",\"param\":\"expansion_velocity\",\"value\":\"7\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO outflow velocity\"},{\"target\":\"AG Carinae\",\"param\":\"expansion_velocity\",\"value\":\"70\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":70,\"origin\":\"adopted\",\"cited\":\"Smith 1991\",\"note\":\"optical nebula expansion\"},{\"target\":\"AG Carinae\",\"param\":\"shell_size\",\"value\":\"30 x 40\",\"unit\":\"arcsec\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Hα nebula\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2002AJ....124.2920N",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SEST observations of 12CO J=1-0 and J=2-1 emission and attributes the broad component to the close circumstellar environment of the LBV AG Carinae.",
+   "evidence": {
+    "page": 3,
+    "location": "Abstract",
+    "quote": "We present the first detection of 12CO J=2→1 and 12CO J=1→0 emission from the LBV AG Carinae."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "AG Carinae"
+  ],
+  "paper_notes": "The paper presents SEST maps of 12CO J=1-0 and J=2-1 around the LBV AG Carinae. It separates a broad (FWHM ≃ 15 km/s) circumstellar component from narrow interstellar components; only the circumstellar component is recorded, with its derived CO mass, excitation temperature and total molecular mass.",
+  "observations": [
+   {
+    "targets": [
+     "AG Carinae"
+    ],
+    "facility": "SEST 3 mm receiver + HRS",
+    "spectral_coverage": "12CO J=1 → 0 (115.271GHz)",
+    "sensitivity": "",
+    "beam": "45″",
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 2",
+     "quote": "In February 1997 observations were made with the 3 mm receiver and High Resolution Spectrometer (HRS) covering the 12CO J=1 → 0 (115.271GHz) emission line."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 7
+    }
+   },
+   {
+    "targets": [
+     "AG Carinae"
+    ],
+    "facility": "SEST 230 GHz receiver + HRS",
+    "spectral_coverage": "12CO J=2 → 1 (230.537GHz)",
+    "sensitivity": "",
+    "beam": "23″",
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 2",
+     "quote": "Observations were made of the southwest quadrant of AG Carinae nebula in March 1998 using the 230GHz receiver with HRS centered on the 12CO J=2 → 1 (230.537GHz) emission line."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 8
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "AG Carinae",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1→0",
+     "J=2→1"
+    ],
+    "region": "broad component (FWHM ≃ 15 km/s), spatially unresolved, close circumstellar environment (possibly outer regions of a circumstellar disk); narrow components attributed to interstellar gas",
+    "facility": "SEST",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "6.5e-3",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun (CO mass)",
+      "method": "optically thin approximation",
+      "evidence": {
+       "page": 3,
+       "location": "Abstract",
+       "quote": "we derive a lower limit to the CO-mass of 6.5 × 10-3 M⊙"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "3.8",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from L2→1/L1→0 = 1.7",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 4",
+       "quote": "NJ=2/NJ=1 = 0.090 which corresponds to an excitation temperature between these two levels of 3.8 K"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.8",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun (total molecular gas mass)",
+      "method": "CO mass fraction 2.3e-3",
+      "evidence": {
+       "page": 23,
+       "location": "Sect. 5",
+       "quote": "We estimate a lower limit to the mass of the molecular region of 2.8 M⊙."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5e2",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-3 (H2 density)",
+      "method": "from CO column density with n(H2)/n(CO) ≃ 6e3",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. 4",
+       "quote": "is at least 5 × 102 mol cm-3"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.3e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "CO mass fraction of total molecular gas mass",
+      "method": "assuming C depleted by factor 5 and all C locked in CO",
+      "evidence": {
+       "page": 3,
+       "location": "Abstract",
+       "quote": "We also estimate that the CO fraction is ≃ 2.3 × 10-3 of the total mass of molecular gas"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.3e53",
+      "error": "",
+      "limit": "none",
+      "unit": "total number of CO molecules",
+      "method": "optically thin approximation, Tex = 3.8 K",
+      "evidence": {
+       "page": 17,
+       "location": "Sect. 4",
+       "quote": "the total number of CO molecules required to produce these line strenghts is 2.3 × 1053"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "8",
+      "error": "",
+      "limit": "none",
+      "unit": "optical depth of CO J=1→0 (τJ=2→1 ≃ 4)",
+      "method": "from minimum mass and region diameter ~30″",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. 4",
+       "quote": "the optical depth of the CO lines is τJ=1→0 ≃ 8 and τJ=2→1 ≃ 4"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "6e3",
+      "error": "",
+      "limit": "none",
+      "unit": "n(H2)/n(CO) ratio adopted",
+      "method": "adopted to derive H2 density",
+      "evidence": {
+       "page": 18,
+       "location": "Sect. 4",
+       "quote": "the ratio n(H2)/n(CO)≃ 6 × 103"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. 4",
+     "quote": "Our detection of a broad emission in the submillimeter 12CO J=2→1 and 12CO J=1→0 lines is, therefore, the first to date."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": [
+      {
+       "value": "6.5e-3",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.8",
+       "tokens": [
+        "3.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.8",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 23
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e2",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.3e-3",
+       "tokens": [
+        "2.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.3e53",
+       "tokens": [
+        "2.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 17
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6e3",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 18
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AG Carinae",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "distance",
+    "value": "6 ± 1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Humpreys et al. 1989",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6",
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "luminosity",
+    "value": "1.7e6",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 6.23,
+    "origin": "adopted",
+    "cited": "Humpreys et al. 1989",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "teff",
+    "value": "9000-25000",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 17000,
+    "origin": "adopted",
+    "cited": "Lamers 1986; Voors et al. 2000",
+    "note": "variable",
+    "audit": {
+     "tokens": [
+      "9000",
+      "25000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "radius",
+    "value": "70-500",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lamers 1986; Voors et al. 2000",
+    "note": "varies with Teff",
+    "audit": {
+     "tokens": [
+      "70",
+      "500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "expansion_velocity",
+    "value": "7",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO outflow velocity",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "expansion_velocity",
+    "value": "70",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 70,
+    "origin": "adopted",
+    "cited": "Smith 1991",
+    "note": "optical nebula expansion",
+    "audit": {
+     "tokens": [
+      "70"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "shell_size",
+    "value": "30 x 40",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Hα nebula",
+    "audit": {
+     "tokens": [
+      "30",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "teff",
+    "value": "14000-20000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 17000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "stated in abstract without citation",
+    "audit": {
+     "tokens": [
+      "14000",
+      "20000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "shell_mass",
+    "value": "2.8",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 2.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "molecular gas mass",
+    "audit": {
+     "tokens": [
+      "2.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "shell_mass",
+    "value": "4.2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 4.2,
+    "origin": "adopted",
+    "cited": "",
+    "note": "ionized gas mass in circumstellar environment",
+    "audit": {
+     "tokens": [
+      "4.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "shell_size",
+    "value": "< 30″ or 0.9 pc",
+    "unit": "arcsec (diameter)",
+    "limit": "upper",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "unresolved CO-emitting region",
+    "audit": {
+     "tokens": [
+      "30",
+      "0.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "shell_size",
+    "value": "35",
+    "unit": "arcsec (diameter)",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "optical nebula diameter",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Carinae",
+    "param": "systemic_velocity",
+    "value": "26.5",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 26.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "peak Vlsr of broad 12CO J=2-1 component (24.5 km/s from J=1-0)",
+    "audit": {
+     "tokens": [
+      "26.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2002,
+ "audit_summary": {
+  "exact": 1
+ }
+}

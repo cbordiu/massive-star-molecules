@@ -1,0 +1,82 @@
+{
+ "bibcode": "2002AJ....124.1625P",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "66ed930c67597aae956c3c52f9fe453175bdf1f460394aa423bc6635ce1ffd82",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 48504,
+    "sha256": "60be59c7e57ba22fb628567660f491d5a13f09ce58e94c3e8d04db66964a9cad"
+   }
+  },
+  "source_sha256": "60be59c7e57ba22fb628567660f491d5a13f09ce58e94c3e8d04db66964a9cad",
+  "started": "2026-10-13T18:28:33+00:00",
+  "finished": "2026-10-13T18:28:43+00:00",
+  "conversation_id": "5bb1af9c-9d64-476a-b750-b3a32a9ff6e7",
+  "usage": {
+   "input_tokens": 28790,
+   "output_tokens": 811,
+   "thinking_tokens": 232,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 24001,
+   "total_tokens": 29601,
+   "cost_usd": 0.2091934
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-13T18:28:43+00:00",
+    "seconds": 9.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "5bb1af9c-9d64-476a-b750-b3a32a9ff6e7",
+    "usage": {
+     "input_tokens": 28790,
+     "output_tokens": 811,
+     "thinking_tokens": 232,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 24001,
+     "total_tokens": 29601,
+     "cost_usd": 0.2091934
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2002AJ....124.1625P\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-NOMOL\",\"reason\":\"The paper presents Hα/continuum imaging, broadband ISOCAM mid-IR imaging and optical echelle spectroscopy of atomic lines; PAH emission is only inferred from broadband filter photometry, and no molecular lines or molecular upper limits are measured.\",\"evidence\":{\"page\":19,\"location\":\"Sect. 9\",\"quote\":\"Aperture photometry of the infrared images suggests that the eastern and western lobes of the shell are dominated by dust and PAH molecules, in agreement with the findings of Skinner (1997) and Robberto & Herbst (1998) who resolved the lobes up to 20 µm.\"}},\"targets\":[],\"paper_notes\":\"The paper studies the nebula around the LBV candidate HD 168625 using HST Hα and continuum imaging, ISOCAM SW5/LW8 broadband imaging and AAT echelle spectroscopy of Hα and [NII]. It reports no molecular line detections or limits. PAH and CO are mentioned only as an interpretation of broadband photometry and in the discussion, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2002AJ....124.1625P",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-NOMOL",
+   "reason": "The paper presents Hα/continuum imaging, broadband ISOCAM mid-IR imaging and optical echelle spectroscopy of atomic lines; PAH emission is only inferred from broadband filter photometry, and no molecular lines or molecular upper limits are measured.",
+   "evidence": {
+    "page": 19,
+    "location": "Sect. 9",
+    "quote": "Aperture photometry of the infrared images suggests that the eastern and western lobes of the shell are dominated by dust and PAH molecules, in agreement with the findings of Skinner (1997) and Robberto & Herbst (1998) who resolved the lobes up to 20 µm."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 19
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper studies the nebula around the LBV candidate HD 168625 using HST Hα and continuum imaging, ISOCAM SW5/LW8 broadband imaging and AAT echelle spectroscopy of Hα and [NII]. It reports no molecular line detections or limits. PAH and CO are mentioned only as an interpretation of broadband photometry and in the discussion, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2002,
+ "audit_summary": {}
+}
