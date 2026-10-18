@@ -5,12 +5,12 @@ environments of evolved massive stars (RSGs, YHGs, LBVs, B[e] supergiants, WRs).
 You can explore and compare the chemical inventory of each star, and every
 number traces back to a verbatim quote and a page in the refereed paper it came from.
 
-**Status (2026-10-17):** being rebuilt by a systematic literature search
-(`docs/protocol.md`, version 7; query version 4). 1997–2025 are screened by
+**Status (2026-10-18):** being rebuilt by a systematic literature search
+(`docs/protocol.md`, version 8; query version 4). 1997–2025 are screened by
 both screeners, checked and extracted: 187 included papers, 239 stars,
 99 species, 1,221 records. 1996 is extracted but open (one scanned paper
 without a text layer); 1986–1995 and 2026 are screened and await the human
-check. Three scanned papers were read from their OCR text and are flagged
+check; 1975–1985 are still to be searched (protocol v8). Three scanned papers were read from their OCR text and are flagged
 (`text_source.py`).
 The hand-selected prototype (η Car, 15 papers, 2006–2026) is archived in
 `archive/prototype-2026-09-30/` as a recall test.

@@ -1,10 +1,27 @@
 # Literature search and screening protocol
 
-Version 7, 2026-10-02. Any change to this document is dated and versioned
+Version 8, 2026-10-18. Any change to this document is dated and versioned
 here; each year's records name the protocol and query version they were made
 under.
 
 Changes:
+- **v8 (2026-10-18):** the stop year of phase 1 is 1975 (it was 1986).
+  Query version 4 is unchanged. Reason: an ADS probe of Q1 for 1968–1996
+  (2026-10-18, counts only, nothing screened) found that before 1975 Q1
+  returns 0–3 hits a year and ADS has abstracts for only 31–57% of refereed
+  papers, against 64–76% for 1975–1985, where Q1 returns 2–12 hits a year
+  (84 in all). The circumstellar radio lines begin around 1968 (OH masers in
+  NML Cyg and VY CMa), but Q1 does not reach them: the early papers name the
+  star or call it an "infrared star", "OH/IR object" or "M supergiant", not
+  by the class terms of Q1. The discovery of OH in NML Cyg
+  (1968AJS....73R.209W, with a 2,014-character abstract) and the first stellar
+  SiO masers (1974ApJ...192L..97B, 1975ApJ...197..329S) are not Q1 hits. 1975 is where Q1 still returns hits
+  and most papers have abstracts; papers before it, and those Q1 misses after
+  it, are left to phase 2 (name queries and reference lists). In the same
+  probe, of refereed papers naming one of 13 well-known stars in the title
+  and a molecule in the abstract, Q1 returned 4 of 66 for 1968–1985, 1 of 43
+  for 1986–1996 and 24 of 73 for 1997–2007 (an unscreened control set, some
+  of it off topic).
 - **v7 (2026-10-02):** query version 4. The molecule terms of Q1 and Q2
   add `12CO` and `13CO`. Reason: the recall check of 2017 missed
   2017ApJ...842...79M (η Car, Homunculus), whose abstract names its class
@@ -332,7 +349,7 @@ where it serves as the known-item recall test.
 ## Order of work
 
 1. 2025, then 2024, and so on backwards. The stop year is set by the user
-   (initially 2006, the start of the current corpus).
+   (initially 2006, the start of the current corpus; 1986, then 1975 from v8).
 2. 2026 last, marked incomplete with its run date, and re-run once the year is over.
 
 ## Open points
@@ -343,6 +360,10 @@ where it serves as the known-item recall test.
   keeps the query simple and its recall auditable.
 - `ring nebula` also matches planetary nebulae. These are screened out as
   `EX-TARGET` rather than excluded in the query.
+- The year range of phase 2 is not yet fixed. Q1 misses most papers on
+  well-known stars before about 2000 (v8), and the first circumstellar
+  detections predate 1975, so phase 2 may need to reach back further than
+  phase 1 does.
 - Resolving names in phase 2 (SIMBAD, and names SIMBAD does not know, such as
   M31 catalogue designations) is specified before phase 2 starts.
 - The two screeners share a prompt, so a flaw in how the criteria are worded
