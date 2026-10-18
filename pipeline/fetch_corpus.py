@@ -2,8 +2,8 @@
 
 Reads the bibcode list in corpus/bibcodes.txt, writes corpus/papers.json and
 downloads each paper to corpus/pdf/ (arXiv version when there is one, else the
-publisher PDF through the ADS link gateway). PDFs and derived text are not
-committed; this script rebuilds them.
+publisher PDF through the ADS link gateway, else the ADS scan). PDFs and
+derived text are not committed; this script rebuilds them.
 
 Requires an ADS API token in ~/.ads/dev_key or $ADS_DEV_KEY.
 """
@@ -56,22 +56,35 @@ def complete_pdf(path: Path) -> bool:
     return data.startswith(b"%PDF") and b"%%EOF" in data[-2048:]
 
 
+def sources(paper: dict) -> list[str]:
+    """Where to look, in order: arXiv when there is a version there, else the publisher PDF, then the ADS scan.
+    The publisher link can fail outright: for 1995ApJ...448..416M the ADS gateway answers with a relative
+    redirect that loops until curl gives up (exit 47, 2026-10-18), while the scan downloads fine."""
+    if paper["arxiv"]:
+        return [f"https://arxiv.org/pdf/{paper['arxiv']}"]
+    gateway = f"https://ui.adsabs.harvard.edu/link_gateway/{paper['bibcode']}"
+    return [f"{gateway}/PUB_PDF", f"{gateway}/ADS_PDF"]
+
+
 def download(paper: dict) -> None:
+    """Try each source until one gives a complete PDF; a failed source is logged, never raised, so one
+    bad link marks that paper as having no full text instead of stopping a whole run."""
     dest = CORPUS / "pdf" / f"{paper['bibcode']}.pdf"
     if complete_pdf(dest):
         return
     if dest.exists():
         log("fetch", f"{paper['bibcode']}: incomplete PDF, downloading again")
         dest.unlink()
-    url = (f"https://arxiv.org/pdf/{paper['arxiv']}" if paper["arxiv"]
-           else f"https://ui.adsabs.harvard.edu/link_gateway/{paper['bibcode']}/PUB_PDF")
-    subprocess.run(["curl", "-sL", "-A", "Mozilla/5.0", "-o", str(dest), url], check=True)
-    if not complete_pdf(dest):  # publishers often return an HTML page instead; a download can be cut off
-        dest.unlink()
-        log("fetch", f"{paper['bibcode']}: NOT A COMPLETE PDF from {url} (add it to corpus/pdf/ by hand)")
-        return
-    log("fetch", f"{paper['bibcode']}: {url}")
-    time.sleep(3)  # be polite to arXiv
+    for url in sources(paper):
+        result = subprocess.run(["curl", "-sL", "--max-redirs", "10", "-A", "Mozilla/5.0", "-o", str(dest), url])
+        if result.returncode == 0 and complete_pdf(dest):
+            log("fetch", f"{paper['bibcode']}: {url}")
+            time.sleep(3)  # be polite to arXiv
+            return
+        dest.unlink(missing_ok=True)  # publishers often return an HTML page instead; a download can be cut off
+        why = f"curl exit {result.returncode}" if result.returncode else "not a complete PDF"
+        log("fetch", f"{paper['bibcode']}: {why} from {url}")
+    log("fetch", f"{paper['bibcode']}: NO PDF from any source (add it to corpus/pdf/ by hand)")
 
 
 def read_bibcodes() -> dict[str, dict]:
