@@ -17,6 +17,11 @@ Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios
 #8 (IRAS 18576+0341 N2H+), #9 (disagreements between papers), #10 (contested detections),
 #11 (known-answer set).
 
+- [ ] **1994AJ....107..747G:** the targets carry Greek letters garbled by the PDF text layer:
+  `o 1 CMa`, `ePeg`, `rj Per`, `A Vel`, `<rCMa` (probably ο¹ CMa, ε Peg, η Per, λ Vel, σ CMa;
+  check against the paper). Give each a `simbad_query` in `pipeline/star_overrides.json` before
+  `promote.py` runs, or it makes unresolved stars with ids from the garbled names.
+
 ## Later
 
 - [ ] Phase 2 (`docs/protocol.md`): name queries for every discovered star and reference lists of
