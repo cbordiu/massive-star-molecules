@@ -1,6 +1,6 @@
 window.ATLAS = {
- "generated": "2026-10-17T12:11:45+00:00",
- "corpus_query": "Query version 4 (docs/protocol.md, version 7 (2026-10-02)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
+ "generated": "2026-10-26T14:53:13+00:00",
+ "corpus_query": "Query version 4 (docs/protocol.md, version 8 (2026-10-18)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
    "id": "2mass-j18075072-2004092",
@@ -61526,7 +61526,10 @@ window.ATLAS = {
          299.704
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -61551,7 +61554,10 @@ window.ATLAS = {
          258.707
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -61632,7 +61638,10 @@ window.ATLAS = {
          22.21
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       }
      ],
      "has_coverage": true,
@@ -61709,7 +61718,10 @@ window.ATLAS = {
          141278.255
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "CFHT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -61786,7 +61798,10 @@ window.ATLAS = {
          115.271
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -61863,7 +61878,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "MERLIN"
+       ]
       },
       {
        "targets": [
@@ -61892,7 +61910,10 @@ window.ATLAS = {
          1.667
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "MERLIN"
+       ]
       },
       {
        "targets": [
@@ -61917,7 +61938,10 @@ window.ATLAS = {
          1.612
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "MERLIN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -62009,7 +62033,10 @@ window.ATLAS = {
          157785.504
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Stratoscope II"
+       ]
       }
      ],
      "has_coverage": true,
@@ -62069,7 +62096,10 @@ window.ATLAS = {
          157785.504
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Stratoscope II"
+       ]
       }
      ],
      "has_coverage": true,
@@ -62146,7 +62176,10 @@ window.ATLAS = {
          27918.836
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISI"
+       ]
       },
       {
        "targets": [
@@ -62171,7 +62204,10 @@ window.ATLAS = {
          26619.824
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISI"
+       ]
       },
       {
        "targets": [
@@ -62196,7 +62232,10 @@ window.ATLAS = {
          27799.746
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -62273,7 +62312,10 @@ window.ATLAS = {
          115.271
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -62298,7 +62340,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -62323,7 +62368,10 @@ window.ATLAS = {
          110.201
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -62416,7 +62464,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       },
       {
        "targets": [
@@ -62449,7 +62500,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       },
       {
        "targets": [
@@ -62481,7 +62535,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Mopra"
+       ]
       },
       {
        "targets": [
@@ -62511,7 +62568,10 @@ window.ATLAS = {
          43.122
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       },
       {
        "targets": [
@@ -62537,7 +62597,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Mopra"
+       ]
       },
       {
        "targets": [
@@ -62564,7 +62627,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -62591,7 +62657,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -62617,7 +62686,10 @@ window.ATLAS = {
          129.363
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -62672,7 +62744,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       },
       {
        "targets": [
@@ -62704,7 +62779,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Mopra"
+       ]
       },
       {
        "targets": [
@@ -62734,7 +62812,10 @@ window.ATLAS = {
          43.122
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       },
       {
        "targets": [
@@ -62760,7 +62841,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Mopra"
+       ]
       },
       {
        "targets": [
@@ -62787,7 +62871,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -62814,7 +62901,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -62840,7 +62930,10 @@ window.ATLAS = {
          129.363
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -62895,7 +62988,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       },
       {
        "targets": [
@@ -62925,7 +63021,10 @@ window.ATLAS = {
          43.122
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       },
       {
        "targets": [
@@ -62952,7 +63051,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -62979,7 +63081,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63034,7 +63139,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       },
       {
        "targets": [
@@ -63066,7 +63174,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Mopra"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63118,7 +63229,10 @@ window.ATLAS = {
          43.122
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63170,7 +63284,10 @@ window.ATLAS = {
          43.122
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63225,7 +63342,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       },
       {
        "targets": [
@@ -63257,7 +63377,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Mopra"
+       ]
       },
       {
        "targets": [
@@ -63287,7 +63410,10 @@ window.ATLAS = {
          43.122
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63371,7 +63497,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -63401,7 +63530,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63453,7 +63585,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -63483,7 +63618,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63564,7 +63702,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -63593,7 +63734,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "SEST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63670,7 +63814,10 @@ window.ATLAS = {
          23.7
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Effelsberg"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63747,7 +63894,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "OVRO"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63824,7 +63974,10 @@ window.ATLAS = {
          115.271
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -63861,7 +64014,10 @@ window.ATLAS = {
          90.66
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -63942,7 +64098,10 @@ window.ATLAS = {
          1.667
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "MERLIN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64019,7 +64178,10 @@ window.ATLAS = {
          115.271
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -64044,7 +64206,10 @@ window.ATLAS = {
          230.537
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64139,7 +64304,10 @@ window.ATLAS = {
          373.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64190,7 +64358,10 @@ window.ATLAS = {
          275.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64221,7 +64392,10 @@ window.ATLAS = {
          373.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64247,7 +64421,10 @@ window.ATLAS = {
          710.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64272,7 +64449,10 @@ window.ATLAS = {
          840.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64325,7 +64505,10 @@ window.ATLAS = {
          373.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64376,7 +64559,10 @@ window.ATLAS = {
          275.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64407,7 +64593,10 @@ window.ATLAS = {
          373.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64434,7 +64623,10 @@ window.ATLAS = {
          510.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64485,7 +64677,10 @@ window.ATLAS = {
          275.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64516,7 +64711,10 @@ window.ATLAS = {
          373.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64543,7 +64741,10 @@ window.ATLAS = {
          510.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64594,7 +64795,10 @@ window.ATLAS = {
          275.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64625,7 +64829,10 @@ window.ATLAS = {
          373.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64652,7 +64859,10 @@ window.ATLAS = {
          510.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64678,7 +64888,10 @@ window.ATLAS = {
          710.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64729,7 +64942,10 @@ window.ATLAS = {
          275.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -64760,7 +64976,10 @@ window.ATLAS = {
          373.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64845,7 +65064,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -64886,7 +65108,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -64963,7 +65188,10 @@ window.ATLAS = {
          740228.291
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "WHT"
+       ]
       },
       {
        "targets": [
@@ -64988,7 +65216,10 @@ window.ATLAS = {
          561514.25
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Ritter 1 m"
+       ]
       },
       {
        "targets": [
@@ -65013,7 +65244,10 @@ window.ATLAS = {
          797744.699
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65090,7 +65324,10 @@ window.ATLAS = {
          22.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "MERLIN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65167,7 +65404,10 @@ window.ATLAS = {
          215.596
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65244,7 +65484,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "CfA 1.2 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65321,7 +65564,10 @@ window.ATLAS = {
          2606890.939
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "HST"
+       ]
       },
       {
        "targets": [
@@ -65346,7 +65592,10 @@ window.ATLAS = {
          1038781.906
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "HST"
+       ]
       },
       {
        "targets": [
@@ -65371,7 +65620,10 @@ window.ATLAS = {
          1260691.581
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "HST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65454,7 +65706,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65503,7 +65758,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65552,7 +65810,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65629,7 +65890,10 @@ window.ATLAS = {
          115.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "CfA 1.2 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65713,7 +65977,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -65738,7 +66005,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65790,7 +66060,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65867,7 +66140,10 @@ window.ATLAS = {
          125963.218
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       },
       {
        "targets": [
@@ -65892,7 +66168,10 @@ window.ATLAS = {
          37474.057
         ]
        ],
-       "ghz_from": "band"
+       "ghz_from": "band",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -65969,7 +66248,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -66058,7 +66340,10 @@ window.ATLAS = {
          806.904
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -66083,7 +66368,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "SEST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -66163,7 +66451,10 @@ window.ATLAS = {
          22.207
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Pushchino RT-22"
+       ]
       }
      ],
      "has_coverage": true,
@@ -66211,7 +66502,10 @@ window.ATLAS = {
          22.207
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Pushchino RT-22"
+       ]
       }
      ],
      "has_coverage": true,
@@ -66295,7 +66589,10 @@ window.ATLAS = {
          157785.504
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Stratoscope II"
+       ]
       },
       {
        "targets": [
@@ -66325,7 +66622,10 @@ window.ATLAS = {
          37474.057
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       },
       {
        "targets": [
@@ -66362,7 +66662,8 @@ window.ATLAS = {
          125436.175
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": []
       }
      ],
      "has_coverage": true,
@@ -66414,7 +66715,10 @@ window.ATLAS = {
          157785.504
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Stratoscope II"
+       ]
       },
       {
        "targets": [
@@ -66444,7 +66748,10 @@ window.ATLAS = {
          37474.057
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       },
       {
        "targets": [
@@ -66469,7 +66776,8 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "band"
+       "ghz_from": "band",
+       "telescopes": []
       }
      ],
      "has_coverage": true,
@@ -66550,7 +66858,10 @@ window.ATLAS = {
          23.87
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -66667,7 +66978,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -66693,7 +67007,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -66756,7 +67073,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -66782,7 +67102,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -66845,7 +67168,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -66873,7 +67199,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -66936,7 +67265,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -66964,7 +67296,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67027,7 +67362,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67090,7 +67428,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67153,7 +67494,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67216,7 +67560,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67279,7 +67626,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -67307,7 +67657,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67370,7 +67723,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67433,7 +67789,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67496,7 +67855,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -67524,7 +67886,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67587,7 +67952,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67666,7 +68034,10 @@ window.ATLAS = {
          164721.131
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "UKIRT"
+       ]
       },
       {
        "targets": [
@@ -67691,7 +68062,10 @@ window.ATLAS = {
          136766.632
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "UKIRT"
+       ]
       },
       {
        "targets": [
@@ -67717,7 +68091,10 @@ window.ATLAS = {
          461219.166
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VATT"
+       ]
       },
       {
        "targets": [
@@ -67742,7 +68119,10 @@ window.ATLAS = {
          372412.991
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRTF"
+       ]
       },
       {
        "targets": [
@@ -67767,7 +68147,10 @@ window.ATLAS = {
          156959.402
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRTF"
+       ]
       },
       {
        "targets": [
@@ -67792,7 +68175,10 @@ window.ATLAS = {
          160316.822
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "UKIRT"
+       ]
       },
       {
        "targets": [
@@ -67817,7 +68203,10 @@ window.ATLAS = {
          130913.737
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "UKIRT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67865,7 +68254,10 @@ window.ATLAS = {
          461219.166
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VATT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -67945,7 +68337,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -67971,7 +68366,10 @@ window.ATLAS = {
          115.271
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -68000,7 +68398,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -68048,7 +68449,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -68074,7 +68478,10 @@ window.ATLAS = {
          115.271
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -68194,7 +68601,10 @@ window.ATLAS = {
          113.388
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -68224,7 +68634,10 @@ window.ATLAS = {
          146.976
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -68282,7 +68695,10 @@ window.ATLAS = {
          272.31
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -68370,7 +68786,10 @@ window.ATLAS = {
          113.388
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -68400,7 +68819,10 @@ window.ATLAS = {
          146.976
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -68458,7 +68880,10 @@ window.ATLAS = {
          272.31
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -68539,7 +68964,10 @@ window.ATLAS = {
          22206.849
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -68616,7 +69044,10 @@ window.ATLAS = {
          2.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -68693,7 +69124,10 @@ window.ATLAS = {
          43.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLBA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -68782,7 +69216,10 @@ window.ATLAS = {
          75270.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -68854,7 +69291,10 @@ window.ATLAS = {
         "page": 2
        },
        "ghz": [],
-       "ghz_from": ""
+       "ghz_from": "",
+       "telescopes": [
+        "NAOJ 1.5 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -68931,7 +69371,10 @@ window.ATLAS = {
          22.2
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Effelsberg"
+       ]
       },
       {
        "targets": [
@@ -68976,7 +69419,10 @@ window.ATLAS = {
          475.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -69009,7 +69455,10 @@ window.ATLAS = {
          355.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69086,7 +69535,10 @@ window.ATLAS = {
          111034.244
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       },
       {
        "targets": [
@@ -69115,7 +69567,10 @@ window.ATLAS = {
          49965.41
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       },
       {
        "targets": [
@@ -69140,7 +69595,10 @@ window.ATLAS = {
          57652.396
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Spitzer"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69220,7 +69678,10 @@ window.ATLAS = {
          30282.066
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Spitzer"
+       ]
       },
       {
        "targets": [
@@ -69245,7 +69706,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "band"
+       "ghz_from": "band",
+       "telescopes": [
+        "NTT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69293,7 +69757,10 @@ window.ATLAS = {
          30282.066
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Spitzer"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69379,7 +69846,10 @@ window.ATLAS = {
          103376.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69429,7 +69899,10 @@ window.ATLAS = {
          103376.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69479,7 +69952,10 @@ window.ATLAS = {
          103376.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69529,7 +70005,10 @@ window.ATLAS = {
          103376.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69610,7 +70089,10 @@ window.ATLAS = {
          88.632
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -69647,7 +70129,8 @@ window.ATLAS = {
          265.896
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": []
       },
       {
        "targets": [
@@ -69676,7 +70159,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69756,7 +70242,10 @@ window.ATLAS = {
          1.612
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69804,7 +70293,10 @@ window.ATLAS = {
          1.612
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -69881,7 +70373,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -69906,7 +70401,10 @@ window.ATLAS = {
          220.399
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -69931,7 +70429,10 @@ window.ATLAS = {
          345.796
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70008,7 +70509,10 @@ window.ATLAS = {
          115.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -70033,7 +70537,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70110,7 +70617,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VERA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70187,7 +70697,10 @@ window.ATLAS = {
          22.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JVN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70264,7 +70777,10 @@ window.ATLAS = {
          131487.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70341,7 +70857,10 @@ window.ATLAS = {
          288261.979
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70418,7 +70937,10 @@ window.ATLAS = {
          115.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -70443,7 +70965,10 @@ window.ATLAS = {
          230.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -70468,7 +70993,10 @@ window.ATLAS = {
          110.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -70493,7 +71021,10 @@ window.ATLAS = {
          220.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -70518,7 +71049,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70610,7 +71144,10 @@ window.ATLAS = {
          65172.273
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70670,7 +71207,10 @@ window.ATLAS = {
          65172.273
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70766,7 +71306,10 @@ window.ATLAS = {
          115.271
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -70795,7 +71338,10 @@ window.ATLAS = {
          178.375
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -70845,7 +71391,10 @@ window.ATLAS = {
          267.558
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -70870,7 +71419,10 @@ window.ATLAS = {
          360.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -70934,7 +71486,10 @@ window.ATLAS = {
          115.271
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -70984,7 +71539,10 @@ window.ATLAS = {
          267.558
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -71009,7 +71567,10 @@ window.ATLAS = {
          710.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -71094,7 +71655,10 @@ window.ATLAS = {
          219.949
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SMA"
+       ]
       },
       {
        "targets": [
@@ -71119,7 +71683,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -71196,7 +71763,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -71273,7 +71843,10 @@ window.ATLAS = {
          115.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "FCRAO 14 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -71350,7 +71923,10 @@ window.ATLAS = {
          206753.419
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -71439,7 +72015,10 @@ window.ATLAS = {
          2237.257
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -71468,7 +72047,10 @@ window.ATLAS = {
          989.414
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -71564,7 +72146,10 @@ window.ATLAS = {
          279.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71594,7 +72179,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71624,7 +72212,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71654,7 +72245,10 @@ window.ATLAS = {
          510.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71681,7 +72275,10 @@ window.ATLAS = {
          710.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -71733,7 +72330,10 @@ window.ATLAS = {
          279.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71763,7 +72363,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71793,7 +72396,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71823,7 +72429,10 @@ window.ATLAS = {
          510.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -71875,7 +72484,10 @@ window.ATLAS = {
          279.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71905,7 +72517,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71935,7 +72550,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71965,7 +72583,10 @@ window.ATLAS = {
          510.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -71992,7 +72613,10 @@ window.ATLAS = {
          710.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72017,7 +72641,10 @@ window.ATLAS = {
          840.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -72069,7 +72696,10 @@ window.ATLAS = {
          279.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72099,7 +72729,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72129,7 +72762,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72159,7 +72795,10 @@ window.ATLAS = {
          510.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -72211,7 +72850,10 @@ window.ATLAS = {
          279.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72241,7 +72883,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72271,7 +72916,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72301,7 +72949,10 @@ window.ATLAS = {
          510.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -72353,7 +73004,10 @@ window.ATLAS = {
          279.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72383,7 +73037,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72413,7 +73070,10 @@ window.ATLAS = {
          375.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72443,7 +73103,10 @@ window.ATLAS = {
          510.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -72470,7 +73133,10 @@ window.ATLAS = {
          710.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -72518,7 +73184,10 @@ window.ATLAS = {
          381.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -72566,7 +73235,10 @@ window.ATLAS = {
          381.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -72591,7 +73263,10 @@ window.ATLAS = {
          492.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -72616,7 +73291,10 @@ window.ATLAS = {
          887.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -72693,7 +73371,10 @@ window.ATLAS = {
          5765.24
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Spitzer"
+       ]
       }
      ],
      "has_coverage": true,
@@ -72778,7 +73459,10 @@ window.ATLAS = {
          251.8
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -72803,7 +73487,10 @@ window.ATLAS = {
          157.391
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -72880,7 +73567,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -72905,7 +73595,10 @@ window.ATLAS = {
          461.088
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       },
       {
        "targets": [
@@ -72930,7 +73623,10 @@ window.ATLAS = {
          32586.137
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Spitzer"
+       ]
       },
       {
        "targets": [
@@ -72955,7 +73651,10 @@ window.ATLAS = {
          57652.396
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Spitzer"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73032,7 +73731,10 @@ window.ATLAS = {
          22.2
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLBA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73115,7 +73817,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73164,7 +73869,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73213,7 +73921,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73290,7 +74001,10 @@ window.ATLAS = {
          115.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "FCRAO 14 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73367,7 +74081,10 @@ window.ATLAS = {
          115.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "FCRAO 14 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73447,7 +74164,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73495,7 +74215,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73618,7 +74341,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -73657,7 +74383,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73722,7 +74451,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -73761,7 +74493,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73826,7 +74561,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -73865,7 +74603,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -73930,7 +74671,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -73969,7 +74713,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74034,7 +74781,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -74073,7 +74823,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74138,7 +74891,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -74177,7 +74933,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74242,7 +75001,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -74281,7 +75043,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74346,7 +75111,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -74385,7 +75153,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74450,7 +75221,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -74489,7 +75263,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74554,7 +75331,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -74593,7 +75373,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74658,7 +75441,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -74697,7 +75483,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74762,7 +75551,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -74801,7 +75593,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74866,7 +75661,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -74905,7 +75703,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -74970,7 +75771,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -75009,7 +75813,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -75074,7 +75881,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -75113,7 +75923,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -75190,7 +76003,10 @@ window.ATLAS = {
          22.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "MERLIN"
+       ]
       },
       {
        "targets": [
@@ -75215,7 +76031,10 @@ window.ATLAS = {
          22.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "MERLIN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -75292,7 +76111,10 @@ window.ATLAS = {
          131487.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -75369,7 +76191,10 @@ window.ATLAS = {
          110.202
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "FCRAO 14 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -75446,7 +76271,10 @@ window.ATLAS = {
          115.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -75518,7 +76346,10 @@ window.ATLAS = {
         "page": 2
        },
        "ghz": [],
-       "ghz_from": ""
+       "ghz_from": "",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -75543,7 +76374,10 @@ window.ATLAS = {
          156141.905
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -75568,7 +76402,10 @@ window.ATLAS = {
          141411.537
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -75903,7 +76740,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -76036,7 +76876,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -76169,7 +77012,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -76302,7 +77148,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -76435,7 +77284,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -76568,7 +77420,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -76701,7 +77556,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -76834,7 +77692,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -76967,7 +77828,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -77100,7 +77964,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -77233,7 +78100,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -77366,7 +78236,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -77499,7 +78372,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -77632,7 +78508,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -77765,7 +78644,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -77898,7 +78780,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -78031,7 +78916,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -78164,7 +79052,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -78297,7 +79188,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -78430,7 +79324,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -78563,7 +79460,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -78696,7 +79596,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -78829,7 +79732,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -78962,7 +79868,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -79095,7 +80004,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -79228,7 +80140,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -79361,7 +80276,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -79494,7 +80412,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -79627,7 +80548,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -79760,7 +80684,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -79893,7 +80820,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -80026,7 +80956,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -80159,7 +81092,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -80292,7 +81228,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -80425,7 +81364,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -80558,7 +81500,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -80691,7 +81636,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -80824,7 +81772,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -80957,7 +81908,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -81090,7 +82044,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -81223,7 +82180,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -81356,7 +82316,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -81489,7 +82452,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -81622,7 +82588,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -81755,7 +82724,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -81888,7 +82860,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -82021,7 +82996,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -82154,7 +83132,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -82287,7 +83268,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -82420,7 +83404,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -82553,7 +83540,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -82686,7 +83676,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -82819,7 +83812,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -82952,7 +83948,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -83085,7 +84084,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -83218,7 +84220,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -83351,7 +84356,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -83484,7 +84492,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -83617,7 +84628,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -83750,7 +84764,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -83883,7 +84900,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -84016,7 +85036,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -84149,7 +85172,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -84282,7 +85308,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -84415,7 +85444,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -84548,7 +85580,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -84681,7 +85716,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -84814,7 +85852,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -84947,7 +85988,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -85080,7 +86124,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -85213,7 +86260,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -85346,7 +86396,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -85479,7 +86532,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -85612,7 +86668,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -85745,7 +86804,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -85878,7 +86940,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -86011,7 +87076,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -86144,7 +87212,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -86277,7 +87348,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -86410,7 +87484,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -86543,7 +87620,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -86676,7 +87756,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -86809,7 +87892,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -86942,7 +88028,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -87075,7 +88164,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -87208,7 +88300,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -87341,7 +88436,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -87418,7 +88516,10 @@ window.ATLAS = {
          110.202
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "FCRAO 14 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -87495,7 +88596,10 @@ window.ATLAS = {
          22.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLBA"
+       ]
       },
       {
        "targets": [
@@ -87520,7 +88624,10 @@ window.ATLAS = {
          43.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLBA"
+       ]
       },
       {
        "targets": [
@@ -87545,7 +88652,10 @@ window.ATLAS = {
          43.122
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLA"
+       ]
       },
       {
        "targets": [
@@ -87570,7 +88680,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -87647,7 +88760,10 @@ window.ATLAS = {
          115.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -87672,7 +88788,10 @@ window.ATLAS = {
          230.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -87697,7 +88816,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -87787,7 +88909,10 @@ window.ATLAS = {
          4.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -87815,7 +88940,10 @@ window.ATLAS = {
          653.55
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -87843,7 +88971,10 @@ window.ATLAS = {
          686.42
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -87871,7 +89002,10 @@ window.ATLAS = {
          1106.9
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -87899,7 +89033,10 @@ window.ATLAS = {
          1157.67
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -87925,7 +89062,10 @@ window.ATLAS = {
          1200.9
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -87953,7 +89093,10 @@ window.ATLAS = {
          1757.68
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -87981,7 +89124,10 @@ window.ATLAS = {
          1838.31
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -88035,7 +89181,10 @@ window.ATLAS = {
          4.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88063,7 +89212,10 @@ window.ATLAS = {
          653.55
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88091,7 +89243,10 @@ window.ATLAS = {
          686.42
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88119,7 +89274,10 @@ window.ATLAS = {
          1106.9
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88147,7 +89305,10 @@ window.ATLAS = {
          1157.67
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88175,7 +89336,10 @@ window.ATLAS = {
          1757.68
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88203,7 +89367,10 @@ window.ATLAS = {
          1838.31
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -88257,7 +89424,10 @@ window.ATLAS = {
          4.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88285,7 +89455,10 @@ window.ATLAS = {
          653.55
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88313,7 +89486,10 @@ window.ATLAS = {
          686.42
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88341,7 +89517,10 @@ window.ATLAS = {
          1106.9
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88369,7 +89548,10 @@ window.ATLAS = {
          1157.67
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88395,7 +89577,10 @@ window.ATLAS = {
          1200.9
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88423,7 +89608,10 @@ window.ATLAS = {
          1757.68
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88451,7 +89639,10 @@ window.ATLAS = {
          1838.31
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -88505,7 +89696,10 @@ window.ATLAS = {
          4.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88533,7 +89727,10 @@ window.ATLAS = {
          653.55
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88561,7 +89758,10 @@ window.ATLAS = {
          686.42
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88589,7 +89789,10 @@ window.ATLAS = {
          1106.9
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88617,7 +89820,10 @@ window.ATLAS = {
          1157.67
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88645,7 +89851,10 @@ window.ATLAS = {
          1757.68
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -88673,7 +89882,10 @@ window.ATLAS = {
          1838.31
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -88753,7 +89965,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "MERLIN"
+       ]
       },
       {
        "targets": [
@@ -88779,7 +89994,10 @@ window.ATLAS = {
          22.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Pushchino RT-22"
+       ]
       }
      ],
      "has_coverage": true,
@@ -88827,7 +90045,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "MERLIN"
+       ]
       },
       {
        "targets": [
@@ -88853,7 +90074,10 @@ window.ATLAS = {
          22.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Pushchino RT-22"
+       ]
       }
      ],
      "has_coverage": true,
@@ -88930,7 +90154,10 @@ window.ATLAS = {
          43.122
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLBA"
+       ]
       },
       {
        "targets": [
@@ -88955,7 +90182,10 @@ window.ATLAS = {
          43.122
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89036,7 +90266,10 @@ window.ATLAS = {
          246.34
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89121,7 +90354,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "PMO 13.7 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89206,7 +90442,10 @@ window.ATLAS = {
          42.88
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLBA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89292,7 +90531,10 @@ window.ATLAS = {
          43.148
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       },
       {
        "targets": [
@@ -89320,7 +90562,10 @@ window.ATLAS = {
          22.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89370,7 +90615,10 @@ window.ATLAS = {
          43.148
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       },
       {
        "targets": [
@@ -89398,7 +90646,10 @@ window.ATLAS = {
          22.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89448,7 +90699,10 @@ window.ATLAS = {
          43.148
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       },
       {
        "targets": [
@@ -89476,7 +90730,10 @@ window.ATLAS = {
          22.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89526,7 +90783,10 @@ window.ATLAS = {
          43.148
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       },
       {
        "targets": [
@@ -89554,7 +90814,10 @@ window.ATLAS = {
          22.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89631,7 +90894,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       },
       {
        "targets": [
@@ -89656,7 +90922,10 @@ window.ATLAS = {
          131921.874
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89741,7 +91010,10 @@ window.ATLAS = {
          355625.692
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89818,7 +91090,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       },
       {
        "targets": [
@@ -89843,7 +91118,10 @@ window.ATLAS = {
          131719.006
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -89920,7 +91198,10 @@ window.ATLAS = {
          115.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NANTEN"
+       ]
       },
       {
        "targets": [
@@ -89945,7 +91226,10 @@ window.ATLAS = {
          110.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90022,7 +91306,10 @@ window.ATLAS = {
          355.1
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SMA"
+       ]
       },
       {
        "targets": [
@@ -90047,7 +91334,10 @@ window.ATLAS = {
          224.25
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90133,7 +91423,10 @@ window.ATLAS = {
          156141.905
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -90160,7 +91453,10 @@ window.ATLAS = {
          141411.537
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90209,7 +91505,10 @@ window.ATLAS = {
          156141.905
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -90236,7 +91535,10 @@ window.ATLAS = {
          141411.537
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90285,7 +91587,10 @@ window.ATLAS = {
          156141.905
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -90312,7 +91617,10 @@ window.ATLAS = {
          141411.537
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90389,7 +91697,10 @@ window.ATLAS = {
          131487.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90538,7 +91849,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90609,7 +91923,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90680,7 +91997,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90751,7 +92071,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90822,7 +92145,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90893,7 +92219,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -90964,7 +92293,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91035,7 +92367,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91106,7 +92441,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91177,7 +92515,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91248,7 +92589,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91319,7 +92663,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91390,7 +92737,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91461,7 +92811,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91532,7 +92885,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91603,7 +92959,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91674,7 +93033,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91745,7 +93107,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91816,7 +93181,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91887,7 +93255,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -91958,7 +93329,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -92029,7 +93403,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -92100,7 +93477,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -92171,7 +93551,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -92242,7 +93625,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -92323,7 +93709,10 @@ window.ATLAS = {
          572.68
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92352,7 +93741,10 @@ window.ATLAS = {
          622.98
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92381,7 +93773,10 @@ window.ATLAS = {
          661.68
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92410,7 +93805,10 @@ window.ATLAS = {
          694.55
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92439,7 +93837,10 @@ window.ATLAS = {
          767.03
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92468,7 +93869,10 @@ window.ATLAS = {
          983.4
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92497,7 +93901,10 @@ window.ATLAS = {
          1003.8
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92526,7 +93933,10 @@ window.ATLAS = {
          1111.1
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92555,7 +93965,10 @@ window.ATLAS = {
          1115.08
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92584,7 +93997,10 @@ window.ATLAS = {
          1165.84
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92613,7 +94029,10 @@ window.ATLAS = {
          1209.07
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92642,7 +94061,10 @@ window.ATLAS = {
          1718.97
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92671,7 +94093,10 @@ window.ATLAS = {
          1762.77
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92700,7 +94125,10 @@ window.ATLAS = {
          1772.04
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92729,7 +94157,10 @@ window.ATLAS = {
          1843.41
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -92758,7 +94189,10 @@ window.ATLAS = {
          1869.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -92843,7 +94277,10 @@ window.ATLAS = {
          254.217
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -92872,7 +94309,10 @@ window.ATLAS = {
          1099.711
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -92949,7 +94389,10 @@ window.ATLAS = {
          99.931
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -92974,7 +94417,10 @@ window.ATLAS = {
          299.792
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93051,7 +94497,10 @@ window.ATLAS = {
          22.242
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VERA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93128,7 +94577,10 @@ window.ATLAS = {
          355.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93211,7 +94663,10 @@ window.ATLAS = {
          37066.328
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93260,7 +94715,10 @@ window.ATLAS = {
          37066.328
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93309,7 +94767,10 @@ window.ATLAS = {
          37066.328
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93386,7 +94847,10 @@ window.ATLAS = {
          23.709
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Effelsberg"
+       ]
       },
       {
        "targets": [
@@ -93411,7 +94875,10 @@ window.ATLAS = {
          23.87
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "Effelsberg"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93488,7 +94955,10 @@ window.ATLAS = {
          133537.843
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -93513,7 +94983,10 @@ window.ATLAS = {
          199861.639
         ]
        ],
-       "ghz_from": "band"
+       "ghz_from": "band",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93606,7 +95079,10 @@ window.ATLAS = {
          321.226
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -93639,7 +95115,10 @@ window.ATLAS = {
          325.153
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -93668,7 +95147,10 @@ window.ATLAS = {
          658.007
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93745,7 +95227,10 @@ window.ATLAS = {
          345.79
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93831,7 +95316,10 @@ window.ATLAS = {
          134436.08
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93881,7 +95369,10 @@ window.ATLAS = {
          134436.08
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93931,7 +95422,10 @@ window.ATLAS = {
          134436.08
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -93981,7 +95475,10 @@ window.ATLAS = {
          134436.08
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94062,7 +95559,11 @@ window.ATLAS = {
          23.723
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Effelsberg",
+        "VLA"
+       ]
       },
       {
        "targets": [
@@ -94087,7 +95588,10 @@ window.ATLAS = {
          18.343
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94168,7 +95672,10 @@ window.ATLAS = {
          989.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -94197,7 +95704,10 @@ window.ATLAS = {
          1577.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -94222,7 +95732,10 @@ window.ATLAS = {
          5450.772
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94303,7 +95816,10 @@ window.ATLAS = {
          215.596
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -94336,7 +95852,10 @@ window.ATLAS = {
          304.078
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -94361,7 +95880,10 @@ window.ATLAS = {
          22.2
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Effelsberg"
+       ]
       },
       {
        "targets": [
@@ -94402,7 +95924,10 @@ window.ATLAS = {
          1.72
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Effelsberg"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94488,7 +96013,10 @@ window.ATLAS = {
          155332.88
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "LBT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94538,7 +96066,10 @@ window.ATLAS = {
          155332.88
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "LBT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94588,7 +96119,10 @@ window.ATLAS = {
          155332.88
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "LBT"
+       ]
       },
       {
        "targets": [
@@ -94613,7 +96147,10 @@ window.ATLAS = {
          131487.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94663,7 +96200,10 @@ window.ATLAS = {
          155332.88
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "LBT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94740,7 +96280,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -94765,7 +96308,10 @@ window.ATLAS = {
          345.816
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94845,7 +96391,10 @@ window.ATLAS = {
          142758.313
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -94871,7 +96420,10 @@ window.ATLAS = {
          130344.547
         ]
        ],
-       "ghz_from": "facility"
+       "ghz_from": "facility",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -94919,7 +96471,10 @@ window.ATLAS = {
          142758.313
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -94945,7 +96500,10 @@ window.ATLAS = {
          130344.547
         ]
        ],
-       "ghz_from": "facility"
+       "ghz_from": "facility",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95022,7 +96580,10 @@ window.ATLAS = {
          131487.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       },
       {
        "targets": [
@@ -95047,7 +96608,10 @@ window.ATLAS = {
          131487.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95133,7 +96697,10 @@ window.ATLAS = {
          75173.635
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95183,7 +96750,10 @@ window.ATLAS = {
          75173.635
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95233,7 +96803,10 @@ window.ATLAS = {
          75173.635
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95283,7 +96856,10 @@ window.ATLAS = {
          75173.635
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95360,7 +96936,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "FCRAO 14 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95449,7 +97028,10 @@ window.ATLAS = {
          43.424
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Yebes 40 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95500,7 +97082,10 @@ window.ATLAS = {
          43.424
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Yebes 40 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95551,7 +97136,10 @@ window.ATLAS = {
          43.424
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Yebes 40 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95602,7 +97190,10 @@ window.ATLAS = {
          43.424
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Yebes 40 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95653,7 +97244,10 @@ window.ATLAS = {
          43.424
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Yebes 40 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95730,7 +97324,10 @@ window.ATLAS = {
          99.931
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -95755,7 +97352,10 @@ window.ATLAS = {
          299.792
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95844,7 +97444,10 @@ window.ATLAS = {
          325.069
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -95873,7 +97476,10 @@ window.ATLAS = {
          658.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -95950,7 +97556,10 @@ window.ATLAS = {
          130913.737
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       },
       {
        "targets": [
@@ -95975,7 +97584,10 @@ window.ATLAS = {
          129276.61
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       },
       {
        "targets": [
@@ -96000,7 +97612,10 @@ window.ATLAS = {
          832756.828
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ESO 2.2 m (FEROS)"
+       ]
       },
       {
        "targets": [
@@ -96025,7 +97640,10 @@ window.ATLAS = {
          861472.58
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "du Pont 2.5 m"
+       ]
       },
       {
        "targets": [
@@ -96054,7 +97672,10 @@ window.ATLAS = {
          518672.073
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "CASLEO"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96131,7 +97752,10 @@ window.ATLAS = {
          115.271
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -96156,7 +97780,10 @@ window.ATLAS = {
          110.201
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -96181,7 +97808,10 @@ window.ATLAS = {
          109.782
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
       },
       {
        "targets": [
@@ -96206,7 +97836,10 @@ window.ATLAS = {
          110.202
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "FCRAO 14 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96283,7 +97916,10 @@ window.ATLAS = {
          110.202
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "FCRAO 14 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96364,7 +98000,10 @@ window.ATLAS = {
          2.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96443,7 +98082,10 @@ window.ATLAS = {
          1540.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -96477,7 +98119,10 @@ window.ATLAS = {
          3258.614
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96533,7 +98178,10 @@ window.ATLAS = {
          3258.614
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96610,7 +98258,10 @@ window.ATLAS = {
          142758.313
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -96635,7 +98286,10 @@ window.ATLAS = {
          130344.547
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96720,7 +98374,10 @@ window.ATLAS = {
          217.047
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -96745,7 +98402,10 @@ window.ATLAS = {
          220.4
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96829,7 +98489,10 @@ window.ATLAS = {
          173.9
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96881,7 +98544,10 @@ window.ATLAS = {
          173.9
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -96962,7 +98628,10 @@ window.ATLAS = {
          173.668
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -96987,7 +98656,10 @@ window.ATLAS = {
          170.999
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97064,7 +98736,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       },
       {
        "targets": [
@@ -97089,7 +98764,10 @@ window.ATLAS = {
          2997924.58
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97166,7 +98844,10 @@ window.ATLAS = {
          1036.91
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97243,7 +98924,10 @@ window.ATLAS = {
          43.424
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLA"
+       ]
       },
       {
        "targets": [
@@ -97268,7 +98952,10 @@ window.ATLAS = {
          86.848
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -97301,7 +98988,10 @@ window.ATLAS = {
          217.12
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97390,7 +99080,10 @@ window.ATLAS = {
          99930.819
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       },
       {
        "targets": [
@@ -97416,7 +99109,10 @@ window.ATLAS = {
          39972.328
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97467,7 +99163,10 @@ window.ATLAS = {
          99930.819
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97518,7 +99217,10 @@ window.ATLAS = {
          99930.819
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97569,7 +99271,10 @@ window.ATLAS = {
          99930.819
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       },
       {
        "targets": [
@@ -97595,7 +99300,10 @@ window.ATLAS = {
          39972.328
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97646,7 +99354,10 @@ window.ATLAS = {
          99930.819
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97723,7 +99434,10 @@ window.ATLAS = {
          131487.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97800,7 +99514,10 @@ window.ATLAS = {
          43.424
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97893,7 +99610,10 @@ window.ATLAS = {
          345.8
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -97970,7 +99690,10 @@ window.ATLAS = {
          239833.966
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       },
       {
        "targets": [
@@ -97999,7 +99722,10 @@ window.ATLAS = {
          130344.547
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SOAR"
+       ]
       },
       {
        "targets": [
@@ -98024,7 +99750,10 @@ window.ATLAS = {
          130344.547
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       },
       {
        "targets": [
@@ -98049,7 +99778,10 @@ window.ATLAS = {
          832756.828
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "du Pont 2.5 m"
+       ]
       },
       {
        "targets": [
@@ -98074,7 +99806,10 @@ window.ATLAS = {
          832756.828
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ESO 2.2 m (FEROS)"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98161,7 +99896,10 @@ window.ATLAS = {
          2939.142
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -98196,7 +99934,10 @@ window.ATLAS = {
          1019.702
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98249,7 +99990,10 @@ window.ATLAS = {
          2939.142
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -98284,7 +100028,10 @@ window.ATLAS = {
          1019.702
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98337,7 +100084,10 @@ window.ATLAS = {
          2939.142
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -98372,7 +100122,10 @@ window.ATLAS = {
          1019.702
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98449,7 +100202,10 @@ window.ATLAS = {
          22.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLBA"
+       ]
       },
       {
        "targets": [
@@ -98474,7 +100230,10 @@ window.ATLAS = {
          43.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLBA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98572,7 +100331,10 @@ window.ATLAS = {
          131661.159
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98626,7 +100388,10 @@ window.ATLAS = {
          131661.159
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98680,7 +100445,10 @@ window.ATLAS = {
          131661.159
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98734,7 +100502,10 @@ window.ATLAS = {
          131661.159
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       },
       {
        "targets": [
@@ -98759,7 +100530,10 @@ window.ATLAS = {
          131487.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98813,7 +100587,10 @@ window.ATLAS = {
          131661.159
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98867,7 +100644,10 @@ window.ATLAS = {
          131661.159
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98921,7 +100701,10 @@ window.ATLAS = {
          131661.159
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -98975,7 +100758,10 @@ window.ATLAS = {
          131661.159
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99064,7 +100850,10 @@ window.ATLAS = {
          135041.648
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99115,7 +100904,10 @@ window.ATLAS = {
          135041.648
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99166,7 +100958,10 @@ window.ATLAS = {
          135041.648
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99217,7 +101012,10 @@ window.ATLAS = {
          135041.648
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99268,7 +101066,10 @@ window.ATLAS = {
          135041.648
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99353,7 +101154,10 @@ window.ATLAS = {
          240.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -99390,7 +101194,10 @@ window.ATLAS = {
          359.2
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99467,7 +101274,10 @@ window.ATLAS = {
          384595.841
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "HST"
+       ]
       },
       {
        "targets": [
@@ -99492,7 +101302,10 @@ window.ATLAS = {
          350183.925
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "HST"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99571,7 +101384,11 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m",
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -99596,7 +101413,11 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m",
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -99626,7 +101447,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99673,7 +101497,11 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m",
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -99698,7 +101526,11 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m",
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -99728,7 +101560,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99809,7 +101644,10 @@ window.ATLAS = {
          110.2
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -99838,7 +101676,10 @@ window.ATLAS = {
          220.4
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99915,7 +101756,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -99996,7 +101840,10 @@ window.ATLAS = {
          129780.285
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -100081,7 +101928,10 @@ window.ATLAS = {
          439.151
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -100122,7 +101972,10 @@ window.ATLAS = {
          474.185
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -100199,7 +102052,10 @@ window.ATLAS = {
          231.28
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -100224,7 +102080,10 @@ window.ATLAS = {
          593.2
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -100249,7 +102108,10 @@ window.ATLAS = {
          1050.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -100269,7 +102131,10 @@ window.ATLAS = {
         "page": 7
        },
        "ghz": [],
-       "ghz_from": ""
+       "ghz_from": "",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -100350,7 +102215,10 @@ window.ATLAS = {
          638.22
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SOFIA"
+       ]
       },
       {
        "targets": [
@@ -100379,7 +102247,10 @@ window.ATLAS = {
          1057.62
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SOFIA"
+       ]
       },
       {
        "targets": [
@@ -100408,7 +102279,10 @@ window.ATLAS = {
          1327.825
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SOFIA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -100485,7 +102359,10 @@ window.ATLAS = {
          355.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "SMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -100562,7 +102439,10 @@ window.ATLAS = {
          131487.92
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       },
       {
        "targets": [
@@ -100591,7 +102471,10 @@ window.ATLAS = {
          127030.703
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       },
       {
        "targets": [
@@ -100616,7 +102499,10 @@ window.ATLAS = {
          74022.829
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -100693,7 +102579,10 @@ window.ATLAS = {
          345.796
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ASTE"
+       ]
       },
       {
        "targets": [
@@ -100718,7 +102607,10 @@ window.ATLAS = {
          230.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "SEST"
+       ]
       },
       {
        "targets": [
@@ -100743,7 +102635,10 @@ window.ATLAS = {
          115.272
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "NANTEN"
+       ]
       }
      ],
      "has_coverage": true,
@@ -100824,7 +102719,10 @@ window.ATLAS = {
          5454.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -100853,7 +102751,10 @@ window.ATLAS = {
          1550.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Herschel"
+       ]
       },
       {
        "targets": [
@@ -100878,7 +102779,10 @@ window.ATLAS = {
          124913.524
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
       }
      ],
      "has_coverage": true,
@@ -100955,7 +102859,10 @@ window.ATLAS = {
          146240.223
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101044,7 +102951,10 @@ window.ATLAS = {
          233.94
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101121,7 +103031,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Effelsberg"
+       ]
       },
       {
        "targets": [
@@ -101150,7 +103063,10 @@ window.ATLAS = {
          171.275
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -101195,7 +103111,10 @@ window.ATLAS = {
          475.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101273,7 +103192,10 @@ window.ATLAS = {
          285.5
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101350,7 +103272,10 @@ window.ATLAS = {
          345.796
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
+       ]
       },
       {
        "targets": [
@@ -101379,7 +103304,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101462,7 +103390,10 @@ window.ATLAS = {
          269.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -101489,7 +103420,10 @@ window.ATLAS = {
          269.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101538,7 +103472,10 @@ window.ATLAS = {
          269.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -101565,7 +103502,10 @@ window.ATLAS = {
          269.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101614,7 +103554,10 @@ window.ATLAS = {
          269.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -101641,7 +103584,10 @@ window.ATLAS = {
          269.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -101674,7 +103620,10 @@ window.ATLAS = {
          260.544
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101746,7 +103695,10 @@ window.ATLAS = {
         "page": 2
        },
        "ghz": [],
-       "ghz_from": ""
+       "ghz_from": "",
+       "telescopes": [
+        "CFHT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101823,7 +103775,10 @@ window.ATLAS = {
          285.5
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101904,7 +103859,10 @@ window.ATLAS = {
          220.95
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -101981,7 +103939,10 @@ window.ATLAS = {
          153739.722
         ]
        ],
-       "ghz_from": "band"
+       "ghz_from": "band",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102061,7 +104022,10 @@ window.ATLAS = {
          116.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "OSO 20 m"
+       ]
       },
       {
        "targets": [
@@ -102102,7 +104066,10 @@ window.ATLAS = {
          691.632
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "JCMT"
+       ]
       },
       {
        "targets": [
@@ -102135,7 +104102,10 @@ window.ATLAS = {
          1844.352
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "Herschel"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102183,7 +104153,10 @@ window.ATLAS = {
          116.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "OSO 20 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102276,7 +104249,10 @@ window.ATLAS = {
          234.516
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102360,7 +104336,10 @@ window.ATLAS = {
          130344.547
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102412,7 +104391,10 @@ window.ATLAS = {
          130344.547
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102489,7 +104471,10 @@ window.ATLAS = {
          666205.462
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOT"
+       ]
       },
       {
        "targets": [
@@ -102514,7 +104499,10 @@ window.ATLAS = {
          473605.779
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102597,7 +104585,10 @@ window.ATLAS = {
          269.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102646,7 +104637,10 @@ window.ATLAS = {
          269.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102695,7 +104689,10 @@ window.ATLAS = {
          269.71
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102776,7 +104773,10 @@ window.ATLAS = {
          115.27
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       },
       {
        "targets": [
@@ -102801,7 +104801,10 @@ window.ATLAS = {
          230.54
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102878,7 +104881,11 @@ window.ATLAS = {
          270.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA",
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -102955,7 +104962,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
       },
       {
        "targets": [
@@ -102984,7 +104994,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
       },
       {
        "targets": [
@@ -103009,7 +105022,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
       },
       {
        "targets": [
@@ -103034,7 +105050,10 @@ window.ATLAS = {
          129.363
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103122,7 +105141,10 @@ window.ATLAS = {
          130856.595
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       },
       {
        "targets": [
@@ -103148,7 +105170,10 @@ window.ATLAS = {
          129276.61
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103196,7 +105221,10 @@ window.ATLAS = {
          130856.595
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       },
       {
        "targets": [
@@ -103222,7 +105250,10 @@ window.ATLAS = {
          129276.61
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103269,7 +105300,10 @@ window.ATLAS = {
          132827.85
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103316,7 +105350,10 @@ window.ATLAS = {
          146526.128
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103363,7 +105400,10 @@ window.ATLAS = {
          134315.617
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103410,7 +105450,10 @@ window.ATLAS = {
          134255.467
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103535,7 +105578,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -103578,7 +105624,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103639,7 +105688,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -103682,7 +105734,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103743,7 +105798,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -103786,7 +105844,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103847,7 +105908,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -103890,7 +105954,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -103951,7 +106018,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -103994,7 +106064,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104055,7 +106128,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -104098,7 +106174,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104159,7 +106238,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -104202,7 +106284,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104263,7 +106348,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -104306,7 +106394,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104367,7 +106458,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -104410,7 +106504,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104471,7 +106568,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -104514,7 +106614,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104575,7 +106678,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -104618,7 +106724,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104679,7 +106788,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -104722,7 +106834,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104783,7 +106898,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -104826,7 +106944,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104887,7 +107008,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -104930,7 +107054,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -104991,7 +107118,10 @@ window.ATLAS = {
          230.538
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -105034,7 +107164,10 @@ window.ATLAS = {
          213.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105091,7 +107224,10 @@ window.ATLAS = {
          461.088
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105148,7 +107284,10 @@ window.ATLAS = {
          461.088
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105205,7 +107344,10 @@ window.ATLAS = {
          461.088
         ]
        ],
-       "ghz_from": "lines"
+       "ghz_from": "lines",
+       "telescopes": [
+        "JCMT"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105288,7 +107430,10 @@ window.ATLAS = {
          270.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105337,7 +107482,10 @@ window.ATLAS = {
          270.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105386,7 +107534,10 @@ window.ATLAS = {
          270.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105474,7 +107625,10 @@ window.ATLAS = {
          166551.366
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105503,7 +107657,10 @@ window.ATLAS = {
          107068.735
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105532,7 +107689,10 @@ window.ATLAS = {
          37474.057
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105583,7 +107743,10 @@ window.ATLAS = {
          107068.735
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105612,7 +107775,10 @@ window.ATLAS = {
          37474.057
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105641,7 +107807,10 @@ window.ATLAS = {
          130344.547
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105691,7 +107860,10 @@ window.ATLAS = {
          166551.366
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105720,7 +107892,10 @@ window.ATLAS = {
          107068.735
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105749,7 +107924,10 @@ window.ATLAS = {
          37474.057
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105799,7 +107977,10 @@ window.ATLAS = {
          166551.366
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105828,7 +108009,10 @@ window.ATLAS = {
          107068.735
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105857,7 +108041,10 @@ window.ATLAS = {
          37474.057
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -105907,7 +108094,10 @@ window.ATLAS = {
          166551.366
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105936,7 +108126,10 @@ window.ATLAS = {
          107068.735
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       },
       {
        "targets": [
@@ -105965,7 +108158,10 @@ window.ATLAS = {
          37474.057
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106042,7 +108238,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106119,7 +108318,10 @@ window.ATLAS = {
          230.513
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -106144,7 +108346,10 @@ window.ATLAS = {
          220.379
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106221,7 +108426,10 @@ window.ATLAS = {
          22.235
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
       },
       {
        "targets": [
@@ -106250,7 +108458,10 @@ window.ATLAS = {
          42.821
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
       },
       {
        "targets": [
@@ -106275,7 +108486,10 @@ window.ATLAS = {
          86.243
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
       },
       {
        "targets": [
@@ -106300,7 +108514,10 @@ window.ATLAS = {
          129.363
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
       },
       {
        "targets": [
@@ -106329,7 +108546,11 @@ window.ATLAS = {
          42.8
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "KVN / KaVA",
+        "VERA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106406,7 +108627,11 @@ window.ATLAS = {
          269.3
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA",
+        "ARO SMT / 12 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106483,7 +108708,10 @@ window.ATLAS = {
          149896.229
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "CHARA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106560,7 +108788,10 @@ window.ATLAS = {
          75324.738
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "VLTI"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106637,7 +108868,10 @@ window.ATLAS = {
          222.6
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -106662,7 +108896,10 @@ window.ATLAS = {
          237.8
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "NOEMA / PdBI"
+       ]
       },
       {
        "targets": [
@@ -106682,7 +108919,10 @@ window.ATLAS = {
         "page": 2
        },
        "ghz": [],
-       "ghz_from": ""
+       "ghz_from": "",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106759,7 +108999,10 @@ window.ATLAS = {
          233.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       },
       {
        "targets": [
@@ -106788,7 +109031,10 @@ window.ATLAS = {
          220.399
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106865,7 +109111,10 @@ window.ATLAS = {
          270.0
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -106942,7 +109191,10 @@ window.ATLAS = {
          206753.419
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -107028,7 +109280,10 @@ window.ATLAS = {
          136269.299
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -107078,7 +109333,10 @@ window.ATLAS = {
          136269.299
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -107128,7 +109386,10 @@ window.ATLAS = {
          136269.299
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -107178,7 +109439,10 @@ window.ATLAS = {
          136269.299
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Gemini"
+       ]
       }
      ],
      "has_coverage": true,
@@ -107255,7 +109519,10 @@ window.ATLAS = {
          38434.931
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Spitzer"
+       ]
       }
      ],
      "has_coverage": true,
@@ -107348,7 +109615,11 @@ window.ATLAS = {
          42.88
         ]
        ],
-       "ghz_from": "text"
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m",
+        "VERA"
+       ]
       }
      ],
      "has_coverage": true,
@@ -107401,6 +109672,9 @@ window.ATLAS = {
     "quote": "Fig. 1(a) is the first\n\ndetection of a circumstellar emission line in the v = l,\n\nJ=8-7 transition of SiO at 344.917 GHz."
    },
    "emission": "maser",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1
@@ -107437,6 +109711,9 @@ window.ATLAS = {
     "quote": "We detected a single peak of H2O maser emission with a peak flux density of 68 mJy (with 20% calibration accuracy), corresponding to a 12 σ detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "Parkes"
+   ],
    "observations": [
     0
    ],
@@ -107472,6 +109749,9 @@ window.ATLAS = {
     "quote": "We report the Ðrst direct detection of molecular hydrogen emission in the interstellar medium in the vicinity of a Wolf-Rayet (W-R) star."
    },
    "emission": "thermal",
+   "telescopes": [
+    "CFHT"
+   ],
    "observations": [
     0
    ],
@@ -107534,6 +109814,9 @@ window.ATLAS = {
     "quote": "Emission appears to follow the edge of the optically observed nebula and surrounds the star like a cocoon."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     0
    ],
@@ -107626,6 +109909,9 @@ window.ATLAS = {
     "quote": "A second CO velocity component is also noted outside the southwestern edge of the nebula, blueshifted by approximately [50 km s~1. This component was observed in six adjacent beam positions."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     0
    ],
@@ -107690,6 +109976,9 @@ window.ATLAS = {
     "quote": "Water and hydroxyl maser emission from the typical red supergiant star S Persei has been mapped using MERLIN."
    },
    "emission": "maser",
+   "telescopes": [
+    "MERLIN"
+   ],
    "observations": [
     0
    ],
@@ -107727,6 +110016,9 @@ window.ATLAS = {
     "quote": "In 1993 the OH mainline maser emission from S Per had irregular twin-peaked velocity pro®les"
    },
    "emission": "maser",
+   "telescopes": [
+    "MERLIN"
+   ],
    "observations": [
     1,
     2
@@ -107791,6 +110083,9 @@ window.ATLAS = {
     "quote": "The observed features at 1.4 and 1.9"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Stratoscope II"
+   ],
    "observations": [
     0
    ],
@@ -107877,6 +110172,9 @@ window.ATLAS = {
     "quote": "The agreement with the observed spectrum is signi-cantly improved by our predicted spectrum based on the H2O extinction model."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Stratoscope II"
+   ],
    "observations": [
     0
    ],
@@ -107951,6 +110249,9 @@ window.ATLAS = {
     "quote": "Table 5 shows the visibility ratios observed on and off of a number of NH3 absorption features in Fall 1998."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISI"
+   ],
    "observations": [
     0,
     1,
@@ -108130,6 +110431,9 @@ window.ATLAS = {
     "quote": "In contrast, the broad component B is observed in clear correlation with the eastern and the southern edges of NGC 2359, and with broader profiles, varying from 4 to 5.5 km s-1 wide."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     1
@@ -108305,6 +110609,9 @@ window.ATLAS = {
     "quote": "We have only detected this molecule near the peak of the CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     2
    ],
@@ -108363,6 +110670,10 @@ window.ATLAS = {
     "quote": "H2O maser emission was detected in the red supergiants IRAS04553-6825 and IRAS05280-6910"
    },
    "emission": "maser",
+   "telescopes": [
+    "Mopra",
+    "Parkes"
+   ],
    "observations": [
     0,
     1,
@@ -108402,6 +110713,11 @@ window.ATLAS = {
     "quote": "SiOv=1(J = 2 → 1) maser emission was detected in IRAS04553-6825."
    },
    "emission": "maser",
+   "telescopes": [
+    "SEST",
+    "Mopra",
+    "Parkes"
+   ],
    "observations": [
     3,
     4,
@@ -108441,6 +110757,10 @@ window.ATLAS = {
     "quote": "The first detection of 22 GHz H2O maser emission from the cluster supergiant IRAS05280-6910."
    },
    "emission": "maser",
+   "telescopes": [
+    "Mopra",
+    "Parkes"
+   ],
    "observations": [
     0,
     1
@@ -108493,6 +110813,11 @@ window.ATLAS = {
     "quote": "The SiO detection is rather uncertain, though, and might still be (strong) noise."
    },
    "emission": "maser",
+   "telescopes": [
+    "SEST",
+    "Mopra",
+    "Parkes"
+   ],
    "observations": [
     2,
     3,
@@ -108544,6 +110869,9 @@ window.ATLAS = {
     "quote": "IRAS05216-6753: Spectrum of the tentative detection of 22 GHz H2O maser emission (indicated by the arrow)."
    },
    "emission": "maser",
+   "telescopes": [
+    "Parkes"
+   ],
    "observations": [
     0
    ],
@@ -108594,6 +110922,10 @@ window.ATLAS = {
     "quote": "The tentative detection of 22 GHz H2O maser emission from IRAS05216-6753, probably a massive star inside an H ii region. No other masers have been detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "SEST",
+    "Parkes"
+   ],
    "observations": [
     1,
     2,
@@ -108657,6 +110989,10 @@ window.ATLAS = {
     "quote": "A possible H2O maser peak at vhel ∼ 200 km s-1 in the Mopra spectrum could not be confirmed at Parkes despite the much lower noise levels."
    },
    "emission": "maser",
+   "telescopes": [
+    "Mopra",
+    "Parkes"
+   ],
    "observations": [
     0,
     1
@@ -108719,6 +111055,9 @@ window.ATLAS = {
     "quote": "| 04553-6933                        |                   |             |         2.0 |"
    },
    "emission": "maser",
+   "telescopes": [
+    "Parkes"
+   ],
    "observations": [
     0
    ],
@@ -108780,6 +111119,9 @@ window.ATLAS = {
     "quote": "| 04581-7013                        |                   |             |         2.0 |"
    },
    "emission": "maser",
+   "telescopes": [
+    "Parkes"
+   ],
    "observations": [
     0
    ],
@@ -108841,6 +111183,10 @@ window.ATLAS = {
     "quote": "However, some quite bright mid-IR objects could not be detected in any maser transition - e.g. IRAS05346-6949."
    },
    "emission": "maser",
+   "telescopes": [
+    "Mopra",
+    "Parkes"
+   ],
    "observations": [
     0,
     1
@@ -108903,6 +111249,9 @@ window.ATLAS = {
     "quote": "However, some quite bright mid-IR objects could not be detected in any maser transition - e.g. IRAS05346-6949."
    },
    "emission": "maser",
+   "telescopes": [
+    "Parkes"
+   ],
    "observations": [
     2
    ],
@@ -108965,6 +111314,9 @@ window.ATLAS = {
     "quote": "Note the variations in the profile from line to line, suggesting opacity effects in, certainly, the 12CO J = 2-1 transition and also, probably, in the J = 1-0 one."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -109054,6 +111406,9 @@ window.ATLAS = {
     "quote": "We have performed observations of the J = 1-0 and J = 2-1 transitions of 12CO and 13CO in a sample of 16 protoplanetary nebulae (PPNe) and related objects"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -109139,6 +111494,9 @@ window.ATLAS = {
     "quote": "Note the variations in the profile from line to line, suggesting opacity effects in, certainly, the 12CO J = 2-1 transition and also, probably, in the J = 1-0 one."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -109228,6 +111586,9 @@ window.ATLAS = {
     "quote": "We have performed observations of the J = 1-0 and J = 2-1 transitions of 12CO and 13CO in a sample of 16 protoplanetary nebulae (PPNe) and related objects"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -109379,6 +111740,9 @@ window.ATLAS = {
     "quote": "Most of the CO emission appears concentrated in a structure that encircles the southern and eastern portions of the bar, named cloud A (Fig. 2)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     0,
     1
@@ -109513,6 +111877,9 @@ window.ATLAS = {
     "quote": "The 13CO (2¨1) and 13CO (1¨0) observations were carried out at four positions within the observed area, at the strongest CO peaks."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     0,
     1
@@ -109626,6 +111993,9 @@ window.ATLAS = {
     "quote": "Both ammonia lines are weak but clearly detected at a 7-8 σ levels."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Effelsberg"
+   ],
    "observations": [
     0
    ],
@@ -109759,6 +112129,9 @@ window.ATLAS = {
     "quote": "As can be seen from Figure 4, the peak of the CO emission is seen to have an angular diameter of 3. ′′95, slightly larger than the 3. ′′ 5 diameter found in the 11.7 µm image (Jura & Werner 1999)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "OVRO"
+   ],
    "observations": [
     0
    ],
@@ -109892,6 +112265,9 @@ window.ATLAS = {
     "quote": "Observations of strips across NGC 3199 show the 12CO J\\1]0 emission strength to be highly variable from position to position, suggesting signi-cant clumping of molecular material in the nebula (see Fig. 1b)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     0
    ],
@@ -109986,6 +112362,9 @@ window.ATLAS = {
     "quote": "HCN was observed toward WR 18. These observations illustrate the existence of the dense ([104 cm~3) molecular gas needed to excite the HCN J\\1]0 line."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     1
    ],
@@ -110060,6 +112439,9 @@ window.ATLAS = {
     "quote": "The molecules CN and HNC plus the radical HCO' were also found toward the star WR 18."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     1
    ],
@@ -110145,6 +112527,9 @@ window.ATLAS = {
     "quote": "The molecules CN and HNC plus the radical HCO' were also found toward the star WR 18."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     1
    ],
@@ -110230,6 +112615,9 @@ window.ATLAS = {
     "quote": "The molecules CN and HNC plus the radical HCO' were also found toward the star WR 18."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     1
    ],
@@ -110289,6 +112677,9 @@ window.ATLAS = {
     "quote": "OH maser emission was detected at 1612 and 1667MHz and the total power spectra, formed by summing the flux in each velocity channel, are shown in Fig. 1."
    },
    "emission": "maser",
+   "telescopes": [
+    "MERLIN"
+   ],
    "observations": [
     0
    ],
@@ -110430,6 +112821,9 @@ window.ATLAS = {
     "quote": "Our detection of a broad emission in the submillimeter 12CO J=2→1 and 12CO J=1→0 lines is, therefore, the first to date."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     0,
     1
@@ -110555,6 +112949,9 @@ window.ATLAS = {
     "quote": "| α Ori           | CO(3-2)      | complex   |        0.043 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0
    ],
@@ -110593,6 +112990,9 @@ window.ATLAS = {
     "quote": "The most illustrative example is VY CMa, in which the CO(2-1) and CO(3-2) transitions clearly show a double-peaked profile, although the peak around the central velocity indicates a more complex outflow structure (Fig. A.9)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -110631,6 +113031,9 @@ window.ATLAS = {
     "quote": "Emission lines were detected in almost all observations, except for α Sco CO(3-2) and OH 104.9+2.4 CO(6-5) and (7-6), for which we only obtained upper limits on the main beam temperatures."
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0
    ],
@@ -110668,6 +113071,9 @@ window.ATLAS = {
     "quote": "| VX Sgr          | CO(2-1)      | complex   |        0.048 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -110707,6 +113113,9 @@ window.ATLAS = {
     "quote": "| IRC+10420       | CO(2-1)      | 1.65      |        0.034 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -110747,6 +113156,9 @@ window.ATLAS = {
     "quote": "| NML Cyg         | CO(2-1)      | complex   |        0.039 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -110786,6 +113198,9 @@ window.ATLAS = {
     "quote": "| µ Cep           | CO(3-2)      | complex   |        0.066 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1
@@ -110869,6 +113284,9 @@ window.ATLAS = {
     "quote": "The CO and 13 CO emission are confined to layers which are less than 70 ′′ wide."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -111010,6 +113428,9 @@ window.ATLAS = {
     "quote": "The CO and 13 CO emission are confined to layers which are less than 70 ′′ wide."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -111135,6 +113556,9 @@ window.ATLAS = {
     "quote": "The 13 CO J =2 → 1 and C 18 O J =1 → 0 lines were detected for the first time in a W-R environment."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     1
    ],
@@ -111252,6 +113676,11 @@ window.ATLAS = {
     "quote": "We observe that TiO absorption bands develop in the outburst spectra of ρ Cas in 2000 July, August, and September."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOT",
+    "WHT",
+    "Ritter 1 m"
+   ],
    "observations": [
     0,
     1,
@@ -111334,6 +113763,9 @@ window.ATLAS = {
     "quote": "Note further that we do not observe AlO in the outburst spectra of 2000-01."
    },
    "emission": "thermal",
+   "telescopes": [
+    "WHT"
+   ],
    "observations": [
     0
    ],
@@ -111369,6 +113801,9 @@ window.ATLAS = {
     "quote": "emission was detected over a range of 40 km s 1 , between -16 and"
    },
    "emission": "maser",
+   "telescopes": [
+    "MERLIN"
+   ],
    "observations": [
     0
    ],
@@ -111404,6 +113839,9 @@ window.ATLAS = {
     "quote": "We identified seven maser components and measured their relative positions and linear polarization properties."
    },
    "emission": "maser",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -111439,6 +113877,9 @@ window.ATLAS = {
     "quote": "Figure 4 reveals a region lacking molecular material almost coincident with both the H voids linked to WR23 and the one centered at higher galactic latitudes"
    },
    "emission": "thermal",
+   "telescopes": [
+    "CfA 1.2 m"
+   ],
    "observations": [
     0
    ],
@@ -111511,6 +113952,9 @@ window.ATLAS = {
     "quote": "The molecule CH is definitely present in the circumstellar environment of η Car."
    },
    "emission": "thermal",
+   "telescopes": [
+    "HST"
+   ],
    "observations": [
     1,
     2
@@ -111585,6 +114029,9 @@ window.ATLAS = {
     "quote": "Given the weakness of these two lines, even though there is a good velocity correlation, we consider OH a probable detection in the circumstellar gas in the line-of-sight to η Car."
    },
    "emission": "thermal",
+   "telescopes": [
+    "HST"
+   ],
    "observations": [
     1,
     2
@@ -111649,6 +114096,9 @@ window.ATLAS = {
     "quote": "In all cases, we have equivalent width upper limits of Wλ ≤ 3m˚A for the R(0) lines of the (0-0) and (1-0) bands. Likewise, features from other, weaker bands yielded non-detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "HST"
+   ],
    "observations": [
     0
    ],
@@ -111723,6 +114173,9 @@ window.ATLAS = {
     "quote": "As stated earlier, over 800 features arising from the Lyman bands have been identified."
    },
    "emission": "thermal",
+   "telescopes": [
+    "HST"
+   ],
    "observations": [
     0
    ],
@@ -111781,6 +114234,9 @@ window.ATLAS = {
     "quote": "En la Figura 1, se muestran las estructuras moleculares que podr´ıan estar relacionadas con WR 32 y WR 33 as´ı como los rangos de velocidades de las mismas."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NANTEN"
+   ],
    "observations": [
     0
    ],
@@ -111816,6 +114272,9 @@ window.ATLAS = {
     "quote": "En la Figura 1, se muestran las estructuras moleculares que podr´ıan estar relacionadas con WR 32 y WR 33 as´ı como los rangos de velocidades de las mismas."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NANTEN"
+   ],
    "observations": [
     0
    ],
@@ -111851,6 +114310,9 @@ window.ATLAS = {
     "quote": "concluimos que la distribuci´ on observada en el rango -40 a -33.5 km/seg (Figura 2) es la que posee mayores probabilidades de estar vinculada a la estrella."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NANTEN"
+   ],
    "observations": [
     0
    ],
@@ -111900,6 +114362,9 @@ window.ATLAS = {
     "quote": "Note that the CO maxima are external to the Hi shell, suggesting that some stratification in the gas density is present."
    },
    "emission": "thermal",
+   "telescopes": [
+    "CfA 1.2 m"
+   ],
    "observations": [
     0
    ],
@@ -111949,6 +114414,9 @@ window.ATLAS = {
     "quote": "We detected SiO maser emission in both J = 1-0 v = 1 and 2 transitions at VLSR ∼ 54 km s-1 in V838 Mon in about 11 minutes on-source integration time."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0,
     1
@@ -111986,6 +114454,9 @@ window.ATLAS = {
     "quote": "No maser was detected in this star."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -112046,6 +114517,9 @@ window.ATLAS = {
     "quote": "We conclude that we see clear extra absorption by H2O which cannot be predicted by the hydrostatic marcs model with reasonable input parameters."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
    "observations": [
     0,
     1
@@ -112130,6 +114604,9 @@ window.ATLAS = {
     "quote": "We found evidence for an optically thin molecular layer containing H2O and maybe also CO and OH about 0.45 R⋆ above the photosphere."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
    "observations": [
     0
    ],
@@ -112213,6 +114690,9 @@ window.ATLAS = {
     "quote": "We found evidence for an optically thin molecular layer containing H2O and maybe also CO and OH about 0.45 R⋆ above the photosphere."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
    "observations": [
     0
    ],
@@ -112269,6 +114749,9 @@ window.ATLAS = {
     "quote": "This is not compatible with the lack of an extra-photospheric SiO signature around 8 µm in the ISO-SWS spectrum."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
    "observations": [
     0
    ],
@@ -112373,6 +114856,9 @@ window.ATLAS = {
     "quote": "We detect the two ortho-H2O lines (523 - 616 and 661 - 752), but not the latter line's para H2O-equivalent (660 - 753)."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -112465,6 +114951,9 @@ window.ATLAS = {
     "quote": "The very narrow width of v=3 29 SiO line (∼ 8km s -1 ) indicates maser action."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -112500,6 +114989,9 @@ window.ATLAS = {
     "quote": "The 30 SiO, v=1 line clearly shows maser action expressed in multiple emission spikes"
    },
    "emission": "maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -112580,6 +115072,10 @@ window.ATLAS = {
     "quote": "For the first time, we could pinpoint the mass-loss history of this supergiant from the analysis of the CO(1-0), (21), (3-2), (6-5), and (7-6) line profiles"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT",
+    "SEST"
+   ],
    "observations": [
     0,
     1
@@ -112650,6 +115146,9 @@ window.ATLAS = {
     "quote": "A sample profile of the H2O line in VX Sgr is given in figure 1."
    },
    "emission": "maser",
+   "telescopes": [
+    "Pushchino RT-22"
+   ],
    "observations": [
     0
    ],
@@ -112685,6 +115184,9 @@ window.ATLAS = {
     "quote": "Figure 3. H2O line profiles of the star IRC-10414 measured in September and November 2004."
    },
    "emission": "maser",
+   "telescopes": [
+    "Pushchino RT-22"
+   ],
    "observations": [
     0
    ],
@@ -112762,6 +115264,10 @@ window.ATLAS = {
     "quote": "The tendency that the H2Oν2 bands appear in emission can be well reproduced with our Model A, but the predicted emission is still not strong enough to explain the observed spectrum in the region around 6.8µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO",
+    "Stratoscope II"
+   ],
    "observations": [
     0,
     1,
@@ -112861,6 +115367,9 @@ window.ATLAS = {
     "quote": "This is clearly seen in the CO first overtone bands around 2.5µm, whose excess absorption was too large in the previous analysis"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Stratoscope II"
+   ],
    "observations": [
     0,
     2
@@ -112949,6 +115458,10 @@ window.ATLAS = {
     "quote": "we believe that the column density of H2O can be well fixed from the strengths of the 1.4 and 1.9µm bands to be Ncol ≈ 1020 cm-2"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO",
+    "Stratoscope II"
+   ],
    "observations": [
     0,
     1,
@@ -113036,6 +115549,9 @@ window.ATLAS = {
     "quote": "we may conclude that the molsphere of Betelgeuse is characterized by the rather compact size (Rin ≈ 1.3R∗ ), rather high temperature (Tex ≈ 2250K) and modest column density (Ncol ≈ 1020 cm-2 )"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Stratoscope II"
+   ],
    "observations": [
     0,
     2
@@ -113155,6 +115671,9 @@ window.ATLAS = {
     "quote": "Observations of the NH3 (J,K)=(3,3) inversion transition made with the Australia Telescope Compact Array reveal emission at locations where infrared H2 emission had been detected previously, near the strongest dust emission in the core of the Homunculus."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     0
    ],
@@ -113245,6 +115764,9 @@ window.ATLAS = {
     "quote": "| F01  | . . . . . .                   | J18375629-0652322       | 0.316                   | 115.0 "
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0,
     1
@@ -113283,6 +115805,9 @@ window.ATLAS = {
     "quote": "| F02  | . . . . . .                   | J18375528-0652484       | 0.394                   | 120.0 "
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0,
     1
@@ -113319,6 +115844,9 @@ window.ATLAS = {
     "quote": "Similar but weak H 2 O emission was detected at positions F05 and F06 but not detected at positions F03, F04, and F10."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -113355,6 +115883,9 @@ window.ATLAS = {
     "quote": "| F03  | . . . . . . J18375973-0653494 | …                       | …                       | … "
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113391,6 +115922,9 @@ window.ATLAS = {
     "quote": "In summary, we detected SiO maser emission from five objects: stars F01, F02, F04, F13, and X18."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113426,6 +115960,9 @@ window.ATLAS = {
     "quote": "Similar but weak H 2 O emission was detected at positions F05 and F06 but not detected at positions F03, F04, and F10."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -113462,6 +115999,9 @@ window.ATLAS = {
     "quote": "F05 and F07 were also detected in p1 only, at v about half the intensity of F01 and F02, consistent with emission contaminated by the Gaussian tails of the F01 and F02 masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113498,6 +116038,9 @@ window.ATLAS = {
     "quote": "| F06  | . . . . . . J18375745-0653253 | …                       | …                       | … "
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113534,6 +116077,9 @@ window.ATLAS = {
     "quote": "F05 and F07 were also detected in p1 only, at v about half the intensity of F01 and F02, consistent with emission contaminated by the Gaussian tails of the F01 and F02 masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113570,6 +116116,9 @@ window.ATLAS = {
     "quote": "- b This is likely a contamination from F13."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113605,6 +116154,9 @@ window.ATLAS = {
     "quote": "Similar but weak H 2 O emission was detected at positions F05 and F06 but not detected at positions F03, F04, and F10."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -113641,6 +116193,9 @@ window.ATLAS = {
     "quote": "| F10  | . . . . . . J18375952-0653319 | …                       | …                       | … "
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113677,6 +116232,9 @@ window.ATLAS = {
     "quote": "| F11  | . . . . . . J18375172-0651499 | …                       | …                       | … "
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113713,6 +116271,9 @@ window.ATLAS = {
     "quote": "| F12  | . . . . . . J18380330-0652451 | …                       | …                       | … "
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113749,6 +116310,9 @@ window.ATLAS = {
     "quote": "| F13  | . . . . . . J18375890-0652321 | 0.493                   | 116.5                   | 3.242 "
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113784,6 +116348,9 @@ window.ATLAS = {
     "quote": "The large width of the H 2 O emission is most similar to the broad line width in the SiO Jp1-0, p1 emission v from star F13, suggesting that both masers are associated with F13."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -113820,6 +116387,9 @@ window.ATLAS = {
     "quote": "| F14  | . . . . . . J18374764-0653023 | …                       | …                       | … "
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -113901,6 +116471,11 @@ window.ATLAS = {
     "quote": "Even more astonishing is the presence of strong CO band emission in 1998 October (CGS4 archival spectrum) when the optical spectra of Lobel et al. (2003) reveal atomic emission lines."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRTF",
+    "UKIRT",
+    "VATT"
+   ],
    "observations": [
     0,
     1,
@@ -113974,6 +116549,9 @@ window.ATLAS = {
     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRTF"
+   ],
    "observations": [
     4
    ],
@@ -114007,6 +116585,9 @@ window.ATLAS = {
     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRTF"
+   ],
    "observations": [
     4
    ],
@@ -114040,6 +116621,9 @@ window.ATLAS = {
     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRTF"
+   ],
    "observations": [
     4
    ],
@@ -114073,6 +116657,9 @@ window.ATLAS = {
     "quote": "These lines cannot be identified with molecular features observed in cool giants, such as SiO, HCl, OH, or HCS"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRTF"
+   ],
    "observations": [
     4
    ],
@@ -114106,6 +116693,9 @@ window.ATLAS = {
     "quote": "and possibly also a CN band but which is in the noisy region of telluric absorption"
    },
    "emission": "thermal",
+   "telescopes": [
+    "UKIRT"
+   ],
    "observations": [
     1
    ],
@@ -114141,6 +116731,9 @@ window.ATLAS = {
     "quote": "We observe no trace of NIR CO in our CorMASS spectra of 2003 November and 2004 October (Fig. 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VATT"
+   ],
    "observations": [
     0
    ],
@@ -114237,6 +116830,10 @@ window.ATLAS = {
     "quote": "Combined PdBI + 30m-telescope channel maps of the 12 CO J=2�1 emission in IRC+10420"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m",
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1,
@@ -114384,6 +116981,10 @@ window.ATLAS = {
     "quote": "PdBI (+ zero-spacing) maps of the 12 CO J=2�1 emission in AFGL 2343"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m",
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -114511,6 +117112,9 @@ window.ATLAS = {
     "quote": "| 13 CO J=2-1   |                                    | 1.0 ± 0.04 50.3        | 0.47 ± 0.024 26.2   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [],
    "audit": {
     "quote": {
@@ -114606,6 +117210,9 @@ window.ATLAS = {
     "quote": "| C 18 O J=2-1  |                                    | 0.08 ± 0.008 3.8       | <0.29               |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -114667,6 +117274,9 @@ window.ATLAS = {
     "quote": "| SiO J=5-4     |                                    | 0.59 ± 0.014 17.5      | 2.8 ± 0.02 139      |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1,
@@ -114705,6 +117315,9 @@ window.ATLAS = {
     "quote": "| 29 SiOJ=2-1   |                                    | 0.016 ± 0.005 0.95     | 0.145 ± 0.006 8.4   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -114742,6 +117355,9 @@ window.ATLAS = {
     "quote": "| HCN J=3-2     |                                    | 0.13 ± 0.01 3.3        | 1.3 ± 0.02 65.4     |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -114792,6 +117408,9 @@ window.ATLAS = {
     "quote": "| HC3N J=10-9   |                                    | <0.23                  | <0.26               |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -114841,6 +117460,9 @@ window.ATLAS = {
     "quote": "| CS J=2-1      |                                    | 0.023 ± 0.004 0.72     | 0.023 ± 0.004 1.2   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1,
@@ -114893,6 +117515,9 @@ window.ATLAS = {
     "quote": "| SiS J=5-4     |                                    | <0.23                  | 0.011 ± 0.003* 0.37 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -114956,6 +117581,9 @@ window.ATLAS = {
     "quote": "| CN J=2-1      |                                    | ∼0.012 ± 0.004** ∼0.67 | 0.05 ± 0.009 4.6    |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -115005,6 +117633,9 @@ window.ATLAS = {
     "quote": "| HNC J=1-0     |                                    | 0.008 ± 0.003 0.31     | 0.026 ± 0.004 1.7   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -115042,6 +117673,9 @@ window.ATLAS = {
     "quote": "| HCO + J=1-0   |                                    | 0.008 ± 0.002 0.4      | 0.007 ± 0.002* 0.48 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -115119,6 +117753,9 @@ window.ATLAS = {
     "quote": "| 13 CO J=2-1   |                                    | 1.0 ± 0.04 50.3        | 0.47 ± 0.024 26.2   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [],
    "audit": {
     "quote": {
@@ -115214,6 +117851,9 @@ window.ATLAS = {
     "quote": "| C 18 O J=2-1  |                                    | 0.08 ± 0.008 3.8       | <0.29               |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -115301,6 +117941,9 @@ window.ATLAS = {
     "quote": "| CN J=2-1      |                                    | ∼0.012 ± 0.004** ∼0.67 | 0.05 ± 0.009 4.6    |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -115389,6 +118032,9 @@ window.ATLAS = {
     "quote": "| CS J=2-1      |                                    | 0.023 ± 0.004 0.72     | 0.023 ± 0.004 1.2   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1,
@@ -115476,6 +118122,9 @@ window.ATLAS = {
     "quote": "| H 13 CN J=1-0 |                                    |                        | 0.047 ± 0.004 3.04  |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -115548,6 +118197,9 @@ window.ATLAS = {
     "quote": "| HC3N J=10-9   |                                    | <0.23                  | <0.26               |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -115622,6 +118274,9 @@ window.ATLAS = {
     "quote": "| HCN J=3-2     |                                    | 0.13 ± 0.01 3.3        | 1.3 ± 0.02 65.4     |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     2
    ],
@@ -115708,6 +118363,9 @@ window.ATLAS = {
     "quote": "| HNC J=1-0     |                                    | 0.008 ± 0.003 0.31     | 0.026 ± 0.004 1.7   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -115795,6 +118453,9 @@ window.ATLAS = {
     "quote": "| HCO + J=1-0   |                                    | 0.008 ± 0.002 0.4      | 0.007 ± 0.002* 0.48 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -115883,6 +118544,9 @@ window.ATLAS = {
     "quote": "| SiO J=5-4     |                                    | 0.59 ± 0.014 17.5      | 2.8 ± 0.02 139      |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1,
@@ -115971,6 +118635,9 @@ window.ATLAS = {
     "quote": "| SiS J=5-4     |                                    | <0.23                  | 0.011 ± 0.003* 0.37 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -116057,6 +118724,9 @@ window.ATLAS = {
     "quote": "| SO J=22-11    |                                    |                        | 0.012 ± 0.002* 0.63 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -116143,6 +118813,9 @@ window.ATLAS = {
     "quote": "| 29 SiOJ=2-1   |                                    | 0.016 ± 0.005 0.95     | 0.145 ± 0.006 8.4   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     2
@@ -116253,6 +118926,9 @@ window.ATLAS = {
     "quote": "Beyond 9.56µm, the increase of opacity with wavelength is compatible with the presence of both H2O and alumina."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -116374,6 +119050,9 @@ window.ATLAS = {
     "quote": "We see that the high opacities below 9.18µm suggest the presence of a significant column of SiO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -116512,6 +119191,9 @@ window.ATLAS = {
     "quote": "The 12CO(2-1) emission (Fig.2) extends to ∼ 7′′ around the central star and is detected over a (LSR) velocity range -25 to 70 km s-1 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -116630,6 +119312,9 @@ window.ATLAS = {
     "quote": "The two peaks are well detected at velocities ∼ -5 and +50 km s-1 , and separated by ∼ 2′′ ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -116728,6 +119413,9 @@ window.ATLAS = {
     "quote": "The channel maps of the SO(65-54) emission (Fig.4) also show the same features as that of the 12CO(2-1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -116797,6 +119485,9 @@ window.ATLAS = {
     "quote": "We report on 43GHz v=1, J=1-0 SiO maser proper motions in the circumstellar envelope of the M-type semi-regular variable star VX Sgr"
    },
    "emission": "maser",
+   "telescopes": [
+    "VLBA"
+   ],
    "observations": [
     0
    ],
@@ -116845,6 +119536,9 @@ window.ATLAS = {
     "quote": "| CN          |                                         6 |                                      8.5 | 2 3 10 28                                   | 3 3 10 28                                     | 1 3 10 28                                      |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -116905,6 +119599,9 @@ window.ATLAS = {
     "quote": "SiS (d) and CO (e) are found in all three regions."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -116965,6 +119662,9 @@ window.ATLAS = {
     "quote": "seven molecules new to this source were discovered (NaCl, HCO 1 , PN, CS, NS, HNC and SiS)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117026,6 +119726,9 @@ window.ATLAS = {
     "quote": "| H2S         |                                         6 |                                      8.5 | 7 3 10 28                                   | 2 3 10 27                                     | 1 3 10 27                                      |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117088,6 +119791,9 @@ window.ATLAS = {
     "quote": "HNC shows only the red- and blue-shifted flows, whereas HCN has a contribution from the spherical wind as well."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117148,6 +119854,9 @@ window.ATLAS = {
     "quote": "seven molecules new to this source were discovered (NaCl, HCO 1 , PN, CS, NS, HNC and SiS)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117223,6 +119932,9 @@ window.ATLAS = {
     "quote": "seven molecules new to this source were discovered (NaCl, HCO 1 , PN, CS, NS, HNC and SiS)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117293,6 +120005,9 @@ window.ATLAS = {
     "quote": "seven molecules new to this source were discovered (NaCl, HCO 1 , PN, CS, NS, HNC and SiS)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117353,6 +120068,9 @@ window.ATLAS = {
     "quote": "seven molecules new to this source were discovered (NaCl, HCO 1 , PN, CS, NS, HNC and SiS)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117413,6 +120131,9 @@ window.ATLAS = {
     "quote": "seven molecules new to this source were discovered (NaCl, HCO 1 , PN, CS, NS, HNC and SiS)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117472,6 +120193,9 @@ window.ATLAS = {
     "quote": "SiO and PN were found to have roughly triangular line shapes (Fig. 2), tracing a spherical wind concentrated in the plane of the sky"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117531,6 +120255,9 @@ window.ATLAS = {
     "quote": "seven molecules new to this source were discovered (NaCl, HCO 1 , PN, CS, NS, HNC and SiS)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117591,6 +120318,9 @@ window.ATLAS = {
     "quote": "| SO          |                                           |                                      8.5 |                                             | 5 3 10 28                                     | 4 3 10 28                                      |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117667,6 +120397,9 @@ window.ATLAS = {
     "quote": "the two directed outflows are prominent in SO2 (f)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -117819,6 +120552,9 @@ window.ATLAS = {
     "quote": "(2) The appearance of the strong emission features on 2003 January 30 indicates a hot gas envelope including CO. (3) The features changed to absorption on 2003 October 29."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NAOJ 1.5 m"
+   ],
    "observations": [
     0
    ],
@@ -117940,6 +120676,10 @@ window.ATLAS = {
     "quote": "The 533 - 440 transition near 475 GHz was clearly detected toward VY CMa and W Hya. Many other H2O lines were detected toward all three target stars."
    },
    "emission": "maser",
+   "telescopes": [
+    "APEX",
+    "Effelsberg"
+   ],
    "observations": [
     0,
     1,
@@ -117977,6 +120717,9 @@ window.ATLAS = {
     "quote": "The bottom panels shows the 345.8 GHz J = 3 - 2 line of CO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     2
    ],
@@ -118013,6 +120756,10 @@ window.ATLAS = {
     "quote": "Since the flux is dominated by the dust thermal emission at these wavelengths, the 6 µm absorption feature is mostly caused by the H2O gas present in the circumstellar envelope, and the H2O absorption is seen with the hot dust thermal emission as the background."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO",
+    "Spitzer"
+   ],
    "observations": [
     0,
     1,
@@ -118104,6 +120851,9 @@ window.ATLAS = {
     "quote": "To our knowledge, this is the first detection of purerotational transitions of molecular hydrogen in massive star nebulae."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Spitzer"
+   ],
    "observations": [
     0,
     1
@@ -118239,6 +120989,9 @@ window.ATLAS = {
     "quote": "To our knowledge, this is the first detection of purerotational transitions of molecular hydrogen in massive star nebulae."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Spitzer"
+   ],
    "observations": [
     0
    ],
@@ -118319,6 +121072,9 @@ window.ATLAS = {
     "quote": "RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118355,6 +121111,9 @@ window.ATLAS = {
     "quote": "| PMMR 41                |  -0.15 |  3.67 | E     | M0 Iab |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118390,6 +121149,9 @@ window.ATLAS = {
     "quote": "RSGs do seem to show the first overtone SiO band at 4 µm more often in emission. The best examples of the latter are also the most luminous in the sample, viz. PMMR41 and HV2084."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118425,6 +121187,9 @@ window.ATLAS = {
     "quote": "There is also a hint of narrow SiO lines appearing in emission (Fig. 17)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118460,6 +121225,9 @@ window.ATLAS = {
     "quote": "It shows very strong absorption around 2.9 µm (Fig. 6), which may be attributed to the 2.7-µm water vapour band (Merrill & Stein 1976)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118497,6 +121265,9 @@ window.ATLAS = {
     "quote": "There is also a broad depression running from about 3.4 until 3.75 µm - possibly due to OH (Wallace & Hinkle 2002)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118532,6 +121303,9 @@ window.ATLAS = {
     "quote": "The depression between 3.4 and 3.7 µm may be due to OH, or TiO (Schwenke 1998)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118567,6 +121341,9 @@ window.ATLAS = {
     "quote": "| IRAS 00483-7347        |   0.22 |  2.77 | A?    | M8     |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118603,6 +121380,9 @@ window.ATLAS = {
     "quote": "| IRAS 00483-7347        |   0.22 |  2.77 | A?    | M8     |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118636,6 +121416,9 @@ window.ATLAS = {
     "quote": "Indeed, all SMC stars with spectral types later than M2 show the molecular signature in their spectra (see Table 6)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -118712,6 +121495,9 @@ window.ATLAS = {
     "quote": "The maps presented in the previous section (Figs. 1-3) show that the emission of HCN and 29 SiO is mainly spherical, presenting a central hole similar to that of the CO maps (CC07)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -118829,6 +121615,9 @@ window.ATLAS = {
     "quote": "The maps presented in the previous section (Figs. 1-3) show that the emission of HCN and 29 SiO is mainly spherical, presenting a central hole similar to that of the CO maps (CC07)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -118904,6 +121693,9 @@ window.ATLAS = {
     "quote": "In the case of SO JK = 22 - 11 the signal-to-noise ratio is low, leading to maps where only the dominant emission peaks are detected (see Fig. 3)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0
    ],
@@ -118986,6 +121778,9 @@ window.ATLAS = {
     "quote": "New properties of the CSE around AFGL2343 derived by fitting the maps of CO, 29 SiO and HCN and the profiles shown by QL07."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     2
    ],
@@ -119091,6 +121886,7 @@ window.ATLAS = {
     "quote": "We have calculated the new abundance values for 13 CO, C 18 O, HNC and SiO (see Table 2)."
    },
    "emission": "thermal",
+   "telescopes": [],
    "observations": [
     1
    ],
@@ -119185,6 +121981,7 @@ window.ATLAS = {
     "quote": "We have calculated the new abundance values for 13 CO, C 18 O, HNC and SiO (see Table 2)."
    },
    "emission": "thermal",
+   "telescopes": [],
    "observations": [
     1
    ],
@@ -119279,6 +122076,7 @@ window.ATLAS = {
     "quote": "We have calculated the new abundance values for 13 CO, C 18 O, HNC and SiO (see Table 2)."
    },
    "emission": "thermal",
+   "telescopes": [],
    "observations": [
     1
    ],
@@ -119371,6 +122169,7 @@ window.ATLAS = {
     "quote": "We have calculated the new abundance values for 13 CO, C 18 O, HNC and SiO (see Table 2)."
    },
    "emission": "thermal",
+   "telescopes": [],
    "observations": [
     1
    ],
@@ -119429,6 +122228,9 @@ window.ATLAS = {
     "quote": "Our new observation of the OH maser source is shown in velocity-space in Fig. 1. Here it can be seen that we clearly detect the second peak."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLA"
+   ],
    "observations": [
     0
    ],
@@ -119464,6 +122266,9 @@ window.ATLAS = {
     "quote": "Finally, we note that the YHG F15 is not observed to have maser emission, unlike the prototype post-RSG IRC +10420."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLA"
+   ],
    "observations": [
     0
    ],
@@ -119611,6 +122416,9 @@ window.ATLAS = {
     "quote": "We report for the first time the detection of a mid-J CO emission line from the surroundings of a LBV nebula."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     2
@@ -119756,6 +122564,9 @@ window.ATLAS = {
     "quote": "Strikingly, at negative velocities (Figs. 4d to 4f), the emission of the three lines closely match the infrared nebula, especially in the western half of the ring."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     1
    ],
@@ -119818,6 +122629,10 @@ window.ATLAS = {
     "quote": "The SEST observations allow to detect CO emission having velocities in the range [-56,-33] km s-1 encircling the brightest section of the nebula (Fig.1, upper left panel)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST",
+    "NANTEN"
+   ],
    "observations": [
     0,
     1
@@ -119866,6 +122681,9 @@ window.ATLAS = {
     "quote": "We detected 55 maser features that have signal-to-noise ratio larger than 7 in two adjacent channels."
    },
    "emission": "maser",
+   "telescopes": [
+    "VERA"
+   ],
    "observations": [
     0
    ],
@@ -119901,6 +122719,9 @@ window.ATLAS = {
     "quote": "The H2O maser emission spreads in an LSR velocity range from NUL25 to 17kms NUL1 ."
    },
    "emission": "maser",
+   "telescopes": [
+    "JVN"
+   ],
    "observations": [
     0
    ],
@@ -119978,6 +122799,9 @@ window.ATLAS = {
     "quote": "Figure 1 reveals salient signatures of the CO first overtone lines in the visibilities, DPs, and CPs longward of 2.293 µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -120075,6 +122899,9 @@ window.ATLAS = {
     "quote": "As a consequence, as we do not observe the expected emission feature around 1.9 µm, we cannot confirm our idenfication of CN, but cannot propose a viable alternative either."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -120213,6 +123040,10 @@ window.ATLAS = {
     "quote": "The CO emission distribution in the whole velocity range and its comparison with the ionized gas indicates that the molecular material detected from -57 to -33 km s -1 is very probably associated with the nebula."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST",
+    "NANTEN"
+   ],
    "observations": [
     0,
     1,
@@ -120335,6 +123166,9 @@ window.ATLAS = {
     "quote": "| 13 CO(1-0) |      1.4 |            -38.0 |             1.0 |                1.4 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST"
+   ],
    "observations": [
     2,
     3
@@ -120426,6 +123260,9 @@ window.ATLAS = {
     "quote": "Our 4.6 µm spectra of Betelgeuse reveal extended resonantly scattered CO emission about 0. ′′5-3′′ from the star (see the details of 1-0 R2 emission in Fig. 4)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -120496,6 +123333,9 @@ window.ATLAS = {
     "quote": "Possible detections of 13CO 1-0 R17 and R16 are also marked."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -120573,6 +123413,9 @@ window.ATLAS = {
     "quote": "they are the first detection of extended emission in the IR vibration-rotation lines of CO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -120643,6 +123486,9 @@ window.ATLAS = {
     "quote": "Our spectroscopy of VY CMa's nebula also provides clear detections of faint lines of 13CO emission (see Fig. 7c)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -120713,6 +123559,9 @@ window.ATLAS = {
     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     2,
@@ -120833,6 +123682,9 @@ window.ATLAS = {
     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     2
@@ -120945,6 +123797,9 @@ window.ATLAS = {
     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     2
@@ -121033,6 +123888,9 @@ window.ATLAS = {
     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     1,
     2
@@ -121135,6 +123993,9 @@ window.ATLAS = {
     "quote": "Six carbon-bearing molecules were observed in VY CMa: CO, CS, HCN, HNC, CN, and HCO + ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     2
@@ -121249,6 +124110,9 @@ window.ATLAS = {
     "quote": "Four transitions were observed for HCO + in VY CMa, the first definitive identification of this ion in a circumstellar envelope."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     1,
@@ -121324,6 +124188,9 @@ window.ATLAS = {
     "quote": "The other two transitions are contaminated by the JKa,Kc = 133,11-132,12 and 104,6-103,7 lines of SO2 near 267537 and 356755 MHz, respectively."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     2,
     3
@@ -121358,6 +124225,9 @@ window.ATLAS = {
     "quote": "Features due to Na 37 Cl and an unidentified molecule, labeled \"U,\" are present in the J = 3 → 2 spectrum."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     2
    ],
@@ -121422,6 +124292,9 @@ window.ATLAS = {
     "quote": "CO and HCN were also observed toward the O-rich shells of NML Cyg, TX Cam, IK Tau, and W Hya."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     1,
@@ -121523,6 +124396,9 @@ window.ATLAS = {
     "quote": "CO and HCN were also observed toward the O-rich shells of NML Cyg, TX Cam, IK Tau, and W Hya."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     1
@@ -121624,6 +124500,9 @@ window.ATLAS = {
     "quote": "In the higher resolution 12CO J=2-1 map, we find that the envelope has two components: (1) an inner shell (shell I) located between radius of about 1\"-2\"; (2) an outer shell (shell II) located between 3\" to 6\" in radius."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0,
     1
@@ -121727,6 +124606,9 @@ window.ATLAS = {
     "quote": "the 12CO J=2-1 emission consists of a central prominent hollow shell structure of ∼1′′ to 2′′ in radius and a more clumpy arc or shell located between radii of 3′′ to 6′′ , which is more prominent in the South West quadrant of the envelope."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0,
     1
@@ -121838,6 +124720,9 @@ window.ATLAS = {
     "quote": "The emission in the 13CO J=2-1 line appears fainter and more compact then seen in the main isotope 12CO J=2-1 line."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -121907,6 +124792,9 @@ window.ATLAS = {
     "quote": "In addition, the SO 65-54 emission in velocity channels centered around the systemic velocity is clearly elongated to the South-West."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -121969,6 +124857,9 @@ window.ATLAS = {
     "quote": "En la Figura 2 se muestra la distribuci´on del CO de las dos estructuras encontradas alrededor de WR 16."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NANTEN"
+   ],
    "observations": [
     0
    ],
@@ -122054,6 +124945,9 @@ window.ATLAS = {
     "quote": "La otra estructura es visible en un rango muy peque˜no de velocidades (∼ -9,61 a -9,5 km/seg) y parece estar ´ıntimamente asociada a la regi´ on m´ as brillante del anillo Hα interno."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NANTEN"
+   ],
    "observations": [
     0
    ],
@@ -122139,6 +125033,9 @@ window.ATLAS = {
     "quote": "The fragmentary molecular emission delineates a roughly circular structure surrounding the optical ring nebula, as would be expected where an ionized region is surrounded by neutral gas."
    },
    "emission": "thermal",
+   "telescopes": [
+    "FCRAO 14 m"
+   ],
    "observations": [
     0
    ],
@@ -122198,6 +125095,9 @@ window.ATLAS = {
     "quote": "The H2Omolecule seems to be the dominant absorber in the molecular layers."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -122260,6 +125160,9 @@ window.ATLAS = {
     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122317,6 +125220,9 @@ window.ATLAS = {
     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122351,6 +125257,9 @@ window.ATLAS = {
     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122385,6 +125294,9 @@ window.ATLAS = {
     "quote": "the identified species and their isotopologues are 12 CO, 13 CO, C 17 O, C 18 O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122452,6 +125364,9 @@ window.ATLAS = {
     "quote": "More than 400 of these lines originate from water vapour"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122511,6 +125426,9 @@ window.ATLAS = {
     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122548,6 +125466,9 @@ window.ATLAS = {
     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122582,6 +125503,9 @@ window.ATLAS = {
     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122616,6 +125540,9 @@ window.ATLAS = {
     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122650,6 +125577,9 @@ window.ATLAS = {
     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122684,6 +125614,9 @@ window.ATLAS = {
     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122718,6 +125651,9 @@ window.ATLAS = {
     "quote": "o-H 17 2 O, o-H 18 2 O, p-H 18 2 O, CN, CS, SO, NH3, OH"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -122765,6 +125701,9 @@ window.ATLAS = {
     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122811,6 +125750,9 @@ window.ATLAS = {
     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122845,6 +125787,9 @@ window.ATLAS = {
     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122879,6 +125824,9 @@ window.ATLAS = {
     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122927,6 +125875,9 @@ window.ATLAS = {
     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -122973,6 +125924,9 @@ window.ATLAS = {
     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -123007,6 +125961,9 @@ window.ATLAS = {
     "quote": "28 SiO, 29 SiO, 30 SiO, SiS, HCN, SO2, H2S"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -123041,6 +125998,9 @@ window.ATLAS = {
     "quote": "H3O + is possibly present as well, as reported by Phillips et al. (1992) and Polehampton et al. (2010), but due to the high density of lines, detailed modeling is needed to give a definitive answer"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -123120,6 +126080,9 @@ window.ATLAS = {
     "quote": "NMLCyg and αOri both have spiked line profiles, somewhat similar to those of VYCMa. In the case of NML Cyg, the lines could be contaminated with interstellar CO detection."
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -123193,6 +126156,9 @@ window.ATLAS = {
     "quote": "| NMLCyg         | 10.0"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0
    ],
@@ -123270,6 +126236,9 @@ window.ATLAS = {
     "quote": "NMLCyg and αOri both have spiked line profiles, somewhat similar to those of VYCMa."
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -123342,6 +126311,9 @@ window.ATLAS = {
     "quote": "| α Ori          | 6.5"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0
    ],
@@ -123422,6 +126394,9 @@ window.ATLAS = {
     "quote": "The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -123497,6 +126472,9 @@ window.ATLAS = {
     "quote": "The triply peaked low-J transition profiles in both 12 CO and 13 CO towards the supergiant VYCMa - see Fig. 2 - are most probably a superposition of an optically thin component (redwing and blue-wing peaks) and an optically thick one (middle peak)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -123576,6 +126554,9 @@ window.ATLAS = {
     "quote": "| VX Sgr              | 6.1×10 -5    | 0.19"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -123648,6 +126629,9 @@ window.ATLAS = {
     "quote": "| VX Sgr         | -                                 | 22.0"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     1,
     2
@@ -123713,6 +126697,9 @@ window.ATLAS = {
     "quote": "The line profiles of IRC+10420 and µ Cep exhibit asymmetries, with a blue-wing feature superimposed on a more or less parabolic profile."
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -123818,6 +126805,9 @@ window.ATLAS = {
     "quote": "The line profiles of IRC+10420 and µ Cep exhibit asymmetries, with a blue-wing feature superimposed on a more or less parabolic profile."
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -123892,6 +126882,9 @@ window.ATLAS = {
     "quote": "| IRC+10420      | 9.0"
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0,
     1,
@@ -123969,6 +126962,9 @@ window.ATLAS = {
     "quote": "For AFGL2343, the second hypergiant in our sample, we only used the J = 3 - 2 line of 12 CO to estimate the mass-loss rate"
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -124038,6 +127034,9 @@ window.ATLAS = {
     "quote": "| AFGL 2343      | -                                 | 3.8"
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -124075,6 +127074,9 @@ window.ATLAS = {
     "quote": "Some of the observed lines towards AGB or RSG stars in the sample were not detected, e.g. 12 CO (3 - 2) for αSco (=IRAS16262-2619)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0,
     1,
@@ -124112,6 +127114,9 @@ window.ATLAS = {
     "quote": "Then, it was suggested that it may be due to a blend of the cluster of relatively strong transitions of water vapour and OH emission lines around that wavelength (cf. Lerate et al. 2006). The detection in the spectrum of GM103 is of rather low significance."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Spitzer"
+   ],
    "observations": [
     0
    ],
@@ -124147,6 +127152,9 @@ window.ATLAS = {
     "quote": "The presence of a bow-shock might also explain the possible detection of water vapour and/or OH emission in the spectrum of one of the RSGs, GM103."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Spitzer"
+   ],
    "observations": [
     0
    ],
@@ -124251,6 +127259,9 @@ window.ATLAS = {
     "quote": "Three rotational transitions of AlOH were detected toward the shell of VY CMa: two at 1 mm (J = 9 → 8 and J = 7 → 6 lines at 283 and 220 GHz) and one at 2 mm (J = 5 → 4 transition near 157 GHz)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     1
@@ -124369,6 +127380,9 @@ window.ATLAS = {
     "quote": "In contrast, AlCl was not detected with f ⩽ 5 × 10 -8 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [],
    "audit": {
     "quote": {
@@ -124450,6 +127464,9 @@ window.ATLAS = {
     "quote": "To test the model, we have also carried out searches toward VY CMa for both NaOH and KOH, whose rest frequencies are well known (Pearson & Trueblood 1973a, 1973b). Neither species was detected."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [],
    "audit": {
     "quote": {
@@ -124531,6 +127548,9 @@ window.ATLAS = {
     "quote": "To test the model, we have also carried out searches toward VY CMa for both NaOH and KOH, whose rest frequencies are well known (Pearson & Trueblood 1973a, 1973b). Neither species was detected."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [],
    "audit": {
     "quote": {
@@ -124612,6 +127632,9 @@ window.ATLAS = {
     "quote": "Furthermore, our data indicate that KCl is not present with an upper limit of f ⩽ 4 × 10 -10 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [],
    "audit": {
     "quote": {
@@ -124695,6 +127718,9 @@ window.ATLAS = {
     "quote": "but are similar to those of NaCl (see the inset of NaCl: J = 19 → 18 transition at 247 GHz)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [],
    "audit": {
     "quote": {
@@ -124776,6 +127802,9 @@ window.ATLAS = {
     "quote": "Adopting a similar distribution for aluminum monoxide and using the data from Tenenbaum & Ziurys (2009), the abundance ratio of AlOH/AlO is ∼17."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [],
    "audit": {
     "quote": {
@@ -124832,6 +127861,9 @@ window.ATLAS = {
     "quote": "Adjacent to the J = 7 → 6 transition of AlOH is the J = 2 → 1 line of 13 CO (see Figure 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -124867,6 +127899,9 @@ window.ATLAS = {
     "quote": "this transition is completely obscured by the NJ = 65 → 54 feature of SO, which has TA ∗ ∼ 0.8 K."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -124902,6 +127937,9 @@ window.ATLAS = {
     "quote": "In addition, emission lines from the JKa,Kc = 160,16 → 151,15 transitions of both 32 SO2 and 34 SO2 fall near the J = 9→8 feature."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -124937,6 +127975,9 @@ window.ATLAS = {
     "quote": "In addition, emission lines from the JKa,Kc = 160,16 → 151,15 transitions of both 32 SO2 and 34 SO2 fall near the J = 9→8 feature."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -124973,6 +128014,10 @@ window.ATLAS = {
     "quote": "Summarizing, at the southwestern part of the field, we see two CO concentric slabs, which fill the space between the two shells detected at 24µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m",
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0,
     1
@@ -125011,6 +128056,9 @@ window.ATLAS = {
     "quote": "We have also detected pure rotational lines of H2 arising from optically thin quadrupole transitions in two regions of G79.29+0.46, the central object and the shell, which is the first detection of H2 in the spectrum of a LBV star."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Spitzer"
+   ],
    "observations": [
     2,
     3
@@ -125047,6 +128095,9 @@ window.ATLAS = {
     "quote": "Figure 5 shows the spatial distribution of the H2O maser emission of S Per for all the epochs. The maser emission is spread within a roughly circular structure with a radius of about 60 mas."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLBA"
+   ],
    "observations": [
     0
    ],
@@ -125135,6 +128186,9 @@ window.ATLAS = {
     "quote": "K-band spectra of the two LMC B[e]SG stars and the YHG star with identifications for the Brγ line and prominent CO band heads"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -125229,6 +128283,9 @@ window.ATLAS = {
     "quote": "All three stars clearly show the 13CO band emission, whose strength implies"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -125329,6 +128386,9 @@ window.ATLAS = {
     "quote": "K-band spectra of the two LMC B[e]SG stars and the YHG star with identifications for the Brγ line and prominent CO band heads"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -125423,6 +128483,9 @@ window.ATLAS = {
     "quote": "All three stars clearly show the 13CO band emission, whose strength implies"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -125523,6 +128586,9 @@ window.ATLAS = {
     "quote": "K-band spectra of the two LMC B[e]SG stars and the YHG star with identifications for the Brγ line and prominent CO band heads"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -125617,6 +128683,9 @@ window.ATLAS = {
     "quote": "All three stars clearly show the 13CO band emission, whose strength implies"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -125697,6 +128766,9 @@ window.ATLAS = {
     "quote": "Only four molecular clumps are detected, and three of them coincide with the optical rings"
    },
    "emission": "thermal",
+   "telescopes": [
+    "FCRAO 14 m"
+   ],
    "observations": [
     0
    ],
@@ -125793,6 +128865,9 @@ window.ATLAS = {
     "quote": "The analysis of the 12CO(1-0) emission distribution leads to the detection of two structures with velocities in the ranges from -53.4 to 46.0 km s-1 , and from -46.0 to -38.6 km s-1 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "FCRAO 14 m"
+   ],
    "observations": [
     0
    ],
@@ -125909,6 +128984,9 @@ window.ATLAS = {
     "location": "Sect. 3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -126016,6 +129094,9 @@ window.ATLAS = {
     "location": "Sect. 4"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -126127,6 +129208,9 @@ window.ATLAS = {
     "location": "Sect. 3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -126234,6 +129318,9 @@ window.ATLAS = {
     "location": "Sect. 3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -126293,6 +129380,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126328,6 +129418,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -126364,6 +129457,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126399,6 +129495,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -126435,6 +129534,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126470,6 +129572,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -126506,6 +129611,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126541,6 +129649,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -126577,6 +129688,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126612,6 +129726,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -126648,6 +129765,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126683,6 +129803,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -126719,6 +129842,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126754,6 +129880,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -126790,6 +129919,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126825,6 +129957,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -126861,6 +129996,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126896,6 +130034,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -126932,6 +130073,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -126967,6 +130111,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -127003,6 +130150,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -127038,6 +130188,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -127074,6 +130227,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -127109,6 +130265,9 @@ window.ATLAS = {
     "location": "Sect. 2.3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -127145,6 +130304,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -127180,6 +130342,9 @@ window.ATLAS = {
     "location": "Sect. 2.3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -127216,6 +130381,9 @@ window.ATLAS = {
     "location": "Sect. 2.4"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -127251,6 +130419,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -127287,6 +130458,9 @@ window.ATLAS = {
     "location": "Table 2"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -127322,6 +130496,9 @@ window.ATLAS = {
     "location": "Table 3"
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     1
    ],
@@ -127357,6 +130534,9 @@ window.ATLAS = {
     "quote": "Each symbol represents an H2O maser component in a single channel observed towards S Per in 1994 (◦) or 1999 (△)."
    },
    "emission": "maser",
+   "telescopes": [
+    "MERLIN"
+   ],
    "observations": [
     0,
     1
@@ -127437,6 +130617,9 @@ window.ATLAS = {
     "quote": "These one-dimensional projection images represent the imaging of the photosphere and MOLsphere of an RSG, for the first time, in the individual CO first overtone lines."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -127562,6 +130745,9 @@ window.ATLAS = {
     "quote": "We have discovered a fragmented molecular shell in the velocity range between +39 km s -1 and +44 km s -1 , which delineates the infrared bipolar outer shell of G24."
    },
    "emission": "thermal",
+   "telescopes": [
+    "FCRAO 14 m"
+   ],
    "observations": [
     0
    ],
@@ -127713,6 +130899,9 @@ window.ATLAS = {
     "quote": "In the velocity range from -58 to -46 km s -1 (upper left panel of Fig. 3) the molecular gas displays a very clumpy ringlike structure which has an excellent morphologic correlation with the Hα nebula"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NANTEN"
+   ],
    "observations": [
     0
    ],
@@ -127808,6 +130997,9 @@ window.ATLAS = {
     "quote": "The uniform disk diameter in the water band around 2.0µm is increased by ∼20% compared to the nearcontinuum bandpass at 2.20-2.25 µm"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     1
@@ -127844,6 +131036,9 @@ window.ATLAS = {
     "quote": "in the CO band at 2.3-2.5 µm it is increased by up to ∼50%"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     2
@@ -127880,6 +131075,9 @@ window.ATLAS = {
     "quote": "C16O\nC16O\nC16O13C16O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     2
    ],
@@ -127915,6 +131113,9 @@ window.ATLAS = {
     "quote": "We detected the v = 1, J = 2 - 1 transitions toward those objects found masing in the J = 1 - 0 lines by Nakashima & Deguchi (2006), except for FMR2006 2, which we did not observe (see Table 2)."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -127950,6 +131151,9 @@ window.ATLAS = {
     "quote": "In addition, we made an additional detection, toward FMR2006 3."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -127985,6 +131189,9 @@ window.ATLAS = {
     "quote": "We detected the v = 1, J = 2 - 1 transitions toward those objects found masing in the J = 1 - 0 lines by Nakashima & Deguchi (2006), except for FMR2006 2, which we did not observe (see Table 2)."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128020,6 +131227,9 @@ window.ATLAS = {
     "quote": "We detected the v = 1, J = 2 - 1 transitions toward those objects found masing in the J = 1 - 0 lines by Nakashima & Deguchi (2006), except for FMR2006 2, which we did not observe (see Table 2)."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128055,6 +131265,9 @@ window.ATLAS = {
     "quote": "We detected three of the objects toward which Deguchi et al. (2010) found maser emission in the 43 GHz J = 1 - 0 lines: Stephenson 2 DFK 1, DFK 2 and DFK 49."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128090,6 +131303,9 @@ window.ATLAS = {
     "quote": "We detected three of the objects toward which Deguchi et al. (2010) found maser emission in the 43 GHz J = 1 - 0 lines: Stephenson 2 DFK 1, DFK 2 and DFK 49."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128125,6 +131341,9 @@ window.ATLAS = {
     "quote": "We detected three of the objects toward which Deguchi et al. (2010) found maser emission in the 43 GHz J = 1 - 0 lines: Stephenson 2 DFK 1, DFK 2 and DFK 49."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128160,6 +131379,9 @@ window.ATLAS = {
     "quote": "We detected SiO maser emission toward two RSGs in the Per OB1 association, W Per and S Per."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128195,6 +131417,9 @@ window.ATLAS = {
     "quote": "We detected SiO maser emission toward two RSGs in the Per OB1 association, W Per and S Per."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128230,6 +131455,9 @@ window.ATLAS = {
     "quote": "We only found maser emission at 86 GHz toward the brightest member of the NGC7419 cluster, the M7.5 star MY Cep."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128265,6 +131493,9 @@ window.ATLAS = {
     "quote": "We detected SiO maser emission in the v = 1, J = 2-1 line in the RSG candidate GLIMPSE13 1."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128300,6 +131531,9 @@ window.ATLAS = {
     "quote": "We detected SiO maser emission at 86 GHz toward the binary RSG in Trumpler 27."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128349,6 +131583,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128411,6 +131648,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128473,6 +131713,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128535,6 +131778,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128597,6 +131843,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128659,6 +131908,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128721,6 +131973,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128783,6 +132038,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128845,6 +132103,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128907,6 +132168,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -128969,6 +132233,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129031,6 +132298,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129093,6 +132363,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129155,6 +132428,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129217,6 +132493,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129279,6 +132558,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129341,6 +132623,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129403,6 +132688,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129465,6 +132753,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129527,6 +132818,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129589,6 +132883,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129651,6 +132948,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129713,6 +133013,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129775,6 +133078,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129837,6 +133143,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129899,6 +133208,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -129961,6 +133273,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130022,6 +133337,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130083,6 +133401,9 @@ window.ATLAS = {
     "quote": "The 8 spectroscopically confirmed RSGs and one of the candidate RSG were unsuccessfully searched for SiO masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130145,6 +133466,9 @@ window.ATLAS = {
     "quote": "The 8 spectroscopically confirmed RSGs and one of the candidate RSG were unsuccessfully searched for SiO masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130207,6 +133531,9 @@ window.ATLAS = {
     "quote": "The 8 spectroscopically confirmed RSGs and one of the candidate RSG were unsuccessfully searched for SiO masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130269,6 +133596,9 @@ window.ATLAS = {
     "quote": "The 8 spectroscopically confirmed RSGs and one of the candidate RSG were unsuccessfully searched for SiO masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130331,6 +133661,9 @@ window.ATLAS = {
     "quote": "The 8 spectroscopically confirmed RSGs and one of the candidate RSG were unsuccessfully searched for SiO masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130379,6 +133712,9 @@ window.ATLAS = {
     "quote": "The 8 spectroscopically confirmed RSGs and one of the candidate RSG were unsuccessfully searched for SiO masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130428,6 +133764,9 @@ window.ATLAS = {
     "quote": "The 8 spectroscopically confirmed RSGs and one of the candidate RSG were unsuccessfully searched for SiO masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130476,6 +133815,9 @@ window.ATLAS = {
     "quote": "The 8 spectroscopically confirmed RSGs and one of the candidate RSG were unsuccessfully searched for SiO masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130525,6 +133867,9 @@ window.ATLAS = {
     "quote": "The 8 spectroscopically confirmed RSGs and one of the candidate RSG were unsuccessfully searched for SiO masers."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130586,6 +133931,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130647,6 +133995,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130709,6 +134060,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130771,6 +134125,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130833,6 +134190,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130895,6 +134255,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -130957,6 +134320,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131019,6 +134385,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131081,6 +134450,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131143,6 +134515,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131205,6 +134580,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131267,6 +134645,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131329,6 +134710,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131391,6 +134775,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131453,6 +134840,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131514,6 +134904,9 @@ window.ATLAS = {
     "quote": "Table 3. Red Supergiants without SiO v = 1; J = 2 - 1 detection."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131561,6 +134954,9 @@ window.ATLAS = {
     "quote": "We included in our target list all 4 late-type stars detected in the direction of the GLIMPSE9 cluster (3 RSGs and 1 giant). Maser lines were not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131596,6 +134992,9 @@ window.ATLAS = {
     "quote": "We included in our target list all 4 late-type stars detected in the direction of the GLIMPSE9 cluster (3 RSGs and 1 giant). Maser lines were not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131631,6 +135030,9 @@ window.ATLAS = {
     "quote": "We included in our target list all 4 late-type stars detected in the direction of the GLIMPSE9 cluster (3 RSGs and 1 giant). Maser lines were not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131680,6 +135082,9 @@ window.ATLAS = {
     "quote": "Therefore only a single pointing was needed with the IRAM 30m telescope. Maser lines were not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131742,6 +135147,9 @@ window.ATLAS = {
     "quote": "Therefore only a single pointing was needed with the IRAM 30m telescope. Maser lines were not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131804,6 +135212,9 @@ window.ATLAS = {
     "quote": "We did not detect SiO maser emission toward this cluster member."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131866,6 +135277,9 @@ window.ATLAS = {
     "quote": "We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131928,6 +135342,9 @@ window.ATLAS = {
     "quote": "We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -131990,6 +135407,9 @@ window.ATLAS = {
     "quote": "We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132052,6 +135472,9 @@ window.ATLAS = {
     "quote": "it is not surprising that we did not obtain a detection given our noise level (0.22 Jy; see Table 3)."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132114,6 +135537,9 @@ window.ATLAS = {
     "quote": "We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132176,6 +135602,9 @@ window.ATLAS = {
     "quote": "We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132238,6 +135667,9 @@ window.ATLAS = {
     "quote": "We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132300,6 +135732,9 @@ window.ATLAS = {
     "quote": "We observed nine of these RSGs, but maser emission was not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132362,6 +135797,9 @@ window.ATLAS = {
     "quote": "We observed nine of these RSGs, but maser emission was not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132424,6 +135862,9 @@ window.ATLAS = {
     "quote": "We observed nine of these RSGs, but maser emission was not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132486,6 +135927,9 @@ window.ATLAS = {
     "quote": "We observed nine of these RSGs, but maser emission was not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132548,6 +135992,9 @@ window.ATLAS = {
     "quote": "We observed nine of these RSGs, but maser emission was not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132610,6 +136057,9 @@ window.ATLAS = {
     "quote": "We observed nine of these RSGs, but maser emission was not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132672,6 +136122,9 @@ window.ATLAS = {
     "quote": "We observed nine of these RSGs, but maser emission was not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132734,6 +136187,9 @@ window.ATLAS = {
     "quote": "We observed nine of these RSGs, but maser emission was not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132796,6 +136252,9 @@ window.ATLAS = {
     "quote": "We observed nine of these RSGs, but maser emission was not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -132910,6 +136369,9 @@ window.ATLAS = {
     "quote": "In our search for molecular gas associated with G26, we analyzed the whole 13 CO J=1-0 data cube and found some interesting molecular structures likely related to G26 between 75 and 80 km s -1"
    },
    "emission": "thermal",
+   "telescopes": [
+    "FCRAO 14 m"
+   ],
    "observations": [
     0
    ],
@@ -133001,6 +136463,10 @@ window.ATLAS = {
     "quote": "The H2O maser emission spans a VLSR range from about -25 to 17 km s -1 , which is consistent with previous observations (Richards et al., 1996; Nagayama et al., 2008)."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLBA",
+    "VLA"
+   ],
    "observations": [
     0,
     3
@@ -133037,6 +136503,10 @@ window.ATLAS = {
     "quote": "The brightest SiO maser features detected in our observations are at VLSR about -5.70 and 11.03 km s -1 ."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLBA",
+    "VLA"
+   ],
    "observations": [
     1,
     2
@@ -133114,6 +136584,10 @@ window.ATLAS = {
     "quote": "The SEST data allowed us to identify a molecular component (Cloud 3) having velocities in the interval from ∼ +30 to +36 km s -1 which is most probably linked to the nebula."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST",
+    "NANTEN"
+   ],
    "observations": [
     0,
     1,
@@ -133187,6 +136661,9 @@ window.ATLAS = {
     "quote": "In NMLCyg, this kind of transition is particularly pronounced when looking at the evolution between the J=6-5, J=10-9, and J=16-15 transitions of 12 CO and 13 CO, respectively (see Fig. 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2,
     4,
@@ -133226,6 +136703,9 @@ window.ATLAS = {
     "quote": "In NMLCyg, this kind of transition is particularly pronounced when looking at the evolution between the J=6-5, J=10-9, and J=16-15 transitions of 12 CO and 13 CO, respectively (see Fig. 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1,
     3,
@@ -133270,6 +136750,9 @@ window.ATLAS = {
     "quote": "One noticeable detection is that of the H2O maser line at 658 GHz."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -133310,6 +136793,9 @@ window.ATLAS = {
     "quote": "The same behaviour is observed for increasingly higher energy levels of the p-H2O and p-H 18 2 O transitions (see Fig. 2)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3
    ],
@@ -133347,6 +136833,9 @@ window.ATLAS = {
     "quote": "The detection of high-J transitions of SiO confirms the presence of warm and dense gas at the centre of the envelope."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -133385,6 +136874,9 @@ window.ATLAS = {
     "quote": "NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     3
@@ -133421,6 +136913,9 @@ window.ATLAS = {
     "quote": "NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3
    ],
@@ -133459,6 +136954,9 @@ window.ATLAS = {
     "quote": "NMLCyg also displays a uniquely rich spectrum of SO, rotational transitions from the ground, and vibrationally excited states of SiO, as well as isotopes of the SiO"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -133495,6 +136993,9 @@ window.ATLAS = {
     "quote": "the only RSG together with VYCMa to exhibit detectable emission from other hydrides such as HCN and H2S."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     5
    ],
@@ -133530,6 +137031,9 @@ window.ATLAS = {
     "quote": "the only RSG together with VYCMa to exhibit detectable emission from other hydrides such as HCN and H2S."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     4
    ],
@@ -133579,6 +137083,9 @@ window.ATLAS = {
     "quote": "| H 13 CN    | J=8-7             |           147 |            690.552 | <18 (1,6)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2
    ],
@@ -133626,6 +137133,9 @@ window.ATLAS = {
     "quote": "NH3 is only detected in two sources (NML Cyg and IRC+10420)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -133661,6 +137171,9 @@ window.ATLAS = {
     "quote": "In contrast, OH is detected in all sources and does not seem to correlate with the water line intensities."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     7
    ],
@@ -133698,6 +137211,9 @@ window.ATLAS = {
     "quote": "Betelgeuse appears as a source that is particularly strong in 12 CO and 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2,
     4,
@@ -133737,6 +137253,9 @@ window.ATLAS = {
     "quote": "Betelgeuse appears as a source that is particularly strong in 12 CO and 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1,
     3,
@@ -133776,6 +137295,9 @@ window.ATLAS = {
     "quote": "In contrast, it exhibits faint H2O and OH lines"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     3,
@@ -133813,6 +137335,9 @@ window.ATLAS = {
     "quote": "In contrast, it exhibits faint H2O and OH lines"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     6
    ],
@@ -133848,6 +137373,9 @@ window.ATLAS = {
     "quote": "The tick displayed for NH3 illustrates the expected position of this line, despite its non-detection."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -133938,6 +137466,9 @@ window.ATLAS = {
     "quote": "The result of the fitting of the HIFI 12 CO and 13 CO lines up to J=16-15 from IRC+10420 is shown in Fig.7."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2,
     4,
@@ -134037,6 +137568,9 @@ window.ATLAS = {
     "quote": "The result of the fitting of the HIFI 12 CO and 13 CO lines up to J=16-15 from IRC+10420 is shown in Fig.7."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1,
     3,
@@ -134093,6 +137627,9 @@ window.ATLAS = {
     "quote": "Only a handful of water lines are detected on top of the fundamental levels of o-H2O and p-H2O (see Table 3)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -134147,6 +137684,9 @@ window.ATLAS = {
     "quote": "| p-H 18 2 O | JKa,Kc =11,1-00,0 |            53 |           1101.698 | 185(18) (4)     | 5.05                                   | [-24; 37]                       | <60 (1,4)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3
    ],
@@ -134210,6 +137750,9 @@ window.ATLAS = {
     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -134274,6 +137817,9 @@ window.ATLAS = {
     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     3
@@ -134336,6 +137882,9 @@ window.ATLAS = {
     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3
    ],
@@ -134400,6 +137949,9 @@ window.ATLAS = {
     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -134462,6 +138014,9 @@ window.ATLAS = {
     "quote": "| H2S        | JKa,Kc =31,2-22,1 |           137 |            1196.012 | 149(33) (4)     | 3.83                                   | [-13; 22]                       | <144 (1,4)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     5
    ],
@@ -134523,6 +138078,9 @@ window.ATLAS = {
     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     4
    ],
@@ -134584,6 +138142,9 @@ window.ATLAS = {
     "quote": "although it features none of the SO, SiO, or C-bearing molecules detected there (other than CO and 13 CO)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2
    ],
@@ -134631,6 +138192,9 @@ window.ATLAS = {
     "quote": "Noticeably, strong lines of NH3 and OH are observed, where hydroxil is the brightest of all detected lines in this source."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -134666,6 +138230,9 @@ window.ATLAS = {
     "quote": "Noticeably, strong lines of NH3 and OH are observed, where hydroxil is the brightest of all detected lines in this source."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     7
    ],
@@ -134703,6 +138270,9 @@ window.ATLAS = {
     "quote": "given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2,
     4,
@@ -134742,6 +138312,9 @@ window.ATLAS = {
     "quote": "| 13 CO     | J=6-5             |           111 |            661.067 | 136(7) (3)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1,
     3,
@@ -134781,6 +138354,9 @@ window.ATLAS = {
     "quote": "given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     3,
@@ -134818,6 +138394,9 @@ window.ATLAS = {
     "quote": "given the detection of several transitions with energy levels near ∼300K (e.g. 12 CO J=10-9, o-H2O 32,1-31,2 or OH)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     6
    ],
@@ -134853,6 +138432,9 @@ window.ATLAS = {
     "quote": "The ticks displayed for NH3 , 13 CO J=10-9, 12 CO J=16-15 and 13 CO J=16-15 illustrate the expected position of these lines, despite their non-detection."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -134888,6 +138470,10 @@ window.ATLAS = {
     "quote": "Fig. 4. 22-GHz H2O maser components around VX Sgr imaged in 1994 and 1999."
    },
    "emission": "maser",
+   "telescopes": [
+    "Pushchino RT-22",
+    "MERLIN"
+   ],
    "observations": [
     0,
     1
@@ -134924,6 +138510,10 @@ window.ATLAS = {
     "quote": "Fig. 5. 22-GHz H2O maser components around S Per imaged in 1994 and 1999."
    },
    "emission": "maser",
+   "telescopes": [
+    "Pushchino RT-22",
+    "MERLIN"
+   ],
    "observations": [
     0,
     1
@@ -134960,6 +138550,10 @@ window.ATLAS = {
     "quote": "Figure 1 shows the interferometer spectra of SiO maser emission observed with a long VLBA baseline at all four epochs. The SiO maser emission spans a VLSR range of about 6-42 km s -1 ."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLBA",
+    "VLA"
+   ],
    "observations": [
     0,
     1
@@ -135096,6 +138690,9 @@ window.ATLAS = {
     "quote": "Our interferometric observations reveal the spatial distribution of the SO2 emission for the first time."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -135214,6 +138811,9 @@ window.ATLAS = {
     "quote": "In Figure 1 we present the spectra and maps of the SiS J=13-12 and the PN J=5-4 lines. These lines are representative of a relatively compact emission that is centered on the peak of the continuum emission"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -135249,6 +138849,9 @@ window.ATLAS = {
     "quote": "In Figure 1 we present the spectra and maps of the SiS J=13-12 and the PN J=5-4 lines. These lines are representative of a relatively compact emission that is centered on the peak of the continuum emission"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -135282,6 +138885,9 @@ window.ATLAS = {
     "quote": "we detected a total of 14 lines, which show emissions from CS, H2O, PN, SiS and SO2."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -135315,6 +138921,9 @@ window.ATLAS = {
     "quote": "we detected a total of 14 lines, which show emissions from CS, H2O, PN, SiS and SO2."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -135416,6 +139025,9 @@ window.ATLAS = {
     "quote": "12 CO (1-0) emission was detected in almost the whole region even at the position of the Wolf-Rayet star HD 211853."
    },
    "emission": "thermal",
+   "telescopes": [
+    "PMO 13.7 m"
+   ],
    "observations": [
     0
    ],
@@ -135579,6 +139191,9 @@ window.ATLAS = {
     "quote": "13 CO (1-0) emission was only detected in the ring-like region, but not within it."
    },
    "emission": "thermal",
+   "telescopes": [
+    "PMO 13.7 m"
+   ],
    "observations": [
     0
    ],
@@ -135691,6 +139306,9 @@ window.ATLAS = {
     "quote": "However we did not detect any C 18 O (1-0) emission in this region above 3σ (0.3 K), which indicates low column density in this region."
    },
    "emission": "thermal",
+   "telescopes": [
+    "PMO 13.7 m"
+   ],
    "observations": [
     0
    ],
@@ -135739,6 +139357,9 @@ window.ATLAS = {
     "quote": "We used the Very Long Baseline Array to map the J = 1→0 (v = 1, 2) 28 SiO masers and confirmed a ring-like structure."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLBA"
+   ],
    "observations": [
     0
    ],
@@ -135774,6 +139395,9 @@ window.ATLAS = {
     "quote": "(1) 29 SiO J = 1→0 (v = 0) masers are detected, but they are too weak to produce the VLBI map."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLBA"
+   ],
    "observations": [
     0
    ],
@@ -135809,6 +139433,9 @@ window.ATLAS = {
     "quote": "we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1"
    },
    "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     0
    ],
@@ -135844,6 +139471,9 @@ window.ATLAS = {
     "quote": "and also detected the H2O 616-523 line toward the same two RSGs."
    },
    "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     1
    ],
@@ -135879,6 +139509,9 @@ window.ATLAS = {
     "quote": "we finally detected the SiO v = 1, J = 1-0 line toward 2 of 4 known RSGs (W 26 and W 237) in Wd1"
    },
    "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     0
    ],
@@ -135914,6 +139547,9 @@ window.ATLAS = {
     "quote": "and also detected the H2O 616-523 line toward the same two RSGs."
    },
    "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     1
    ],
@@ -135963,6 +139599,9 @@ window.ATLAS = {
     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
    },
    "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     0
    ],
@@ -136024,6 +139663,9 @@ window.ATLAS = {
     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
    },
    "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     1
    ],
@@ -136085,6 +139727,9 @@ window.ATLAS = {
     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
    },
    "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     0
    ],
@@ -136146,6 +139791,9 @@ window.ATLAS = {
     "quote": "In Table 4 we present rms noise levels toward two known RSGs with no maser emission."
    },
    "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     1
    ],
@@ -136221,6 +139869,9 @@ window.ATLAS = {
     "quote": "The discovery of CO band emission in S 65 is quite surprising, considering the previous non-detection by McGregor et al. (1989), further augmented by a new high resolution (R=50000) Phoenix spectrum of the star (top portion of Fig. 2) displaying absolutely no evidence of the 2-0 first overtone band head of CO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0,
     1
@@ -136281,6 +139932,9 @@ window.ATLAS = {
     "quote": "13CO emission is present in the spectrum, however proper modeling of the spectrum is necessary to determine the 12CO/13CO ratio."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -136392,6 +140046,9 @@ window.ATLAS = {
     "quote": "We have identified these features as belonging to the B 2 Σ + -X 2 Σ + (blue-green) system of AlO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -136484,6 +140141,9 @@ window.ATLAS = {
     "quote": "The UVES spectrum contains strong and numerous emission bands of TiO and at least one band of VO (at 7867 Å) which all appear unchanged"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -136519,6 +140179,9 @@ window.ATLAS = {
     "quote": "The UVES spectrum contains strong and numerous emission bands of TiO and at least one band of VO (at 7867 Å) which all appear unchanged"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -136552,6 +140215,9 @@ window.ATLAS = {
     "quote": "Unfortunately, our spectrum does not cover the strongest bands of ScO and YO, which were present in the spectrum of Wallerstein &Gonzalez (2001), and there is no evidence for emission of these molecules within our coverage."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -136585,6 +140251,9 @@ window.ATLAS = {
     "quote": "Unfortunately, our spectrum does not cover the strongest bands of ScO and YO, which were present in the spectrum of Wallerstein &Gonzalez (2001), and there is no evidence for emission of these molecules within our coverage."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -136661,6 +140330,9 @@ window.ATLAS = {
     "quote": "In addition to the emission from both the 12 CO and 13 CO bands, the SINFONI spectrum (Fig. 1) clearly shows emission lines from the hydrogen Pfund series."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0,
     1
@@ -136747,6 +140419,9 @@ window.ATLAS = {
     "quote": "In addition, the SINFONI spectrum covers the band heads from the isotopic molecule 13 CO"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -136848,6 +140523,9 @@ window.ATLAS = {
     "quote": "We report two molecular features at -5 km s -1 and -8.5 km s -1 (component 1 and component 2, respectively) having a good morphological resemblance with the Hα emission of the ring nebula."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NANTEN"
+   ],
    "observations": [
     0
    ],
@@ -136984,6 +140662,9 @@ window.ATLAS = {
     "quote": "It is worth to point out that the physical parameters quoted in Table 1 are only derived for component 1, since is the only one entirely detected at 13 CO emission and morphologically defined without ambiguity."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NANTEN"
+   ],
    "observations": [
     1
    ],
@@ -137128,6 +140809,10 @@ window.ATLAS = {
     "quote": "Six lines of TiO were detected above the 3σ level in the SMA survey."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI",
+    "SMA"
+   ],
    "observations": [
     0,
     1
@@ -137291,6 +140976,10 @@ window.ATLAS = {
     "quote": "The four detected lines are included in Table 2, and the unblended ones are shown in Fig. 3."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI",
+    "SMA"
+   ],
    "observations": [
     0,
     1
@@ -137391,6 +141080,10 @@ window.ATLAS = {
     "quote": "Approximately 30 lines of SO2 were observed in the survey, and from these a rotational temperature of 85±10K was derived."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI",
+    "SMA"
+   ],
    "observations": [
     0,
     1
@@ -137455,6 +141148,9 @@ window.ATLAS = {
     "quote": "| 34 SO2       | 132,12 →131,13       |       221.736 |       93 |    4.887 | 19.4                |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -137504,6 +141200,10 @@ window.ATLAS = {
     "quote": "| NaCl         | J=17→16              |       221.260 |       96 |   14.200 | 21.7                |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI",
+    "SMA"
+   ],
    "observations": [
     0,
     1
@@ -137541,6 +141241,9 @@ window.ATLAS = {
     "quote": "Among these, KCl had not been reported in VYCMa before"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     1
    ],
@@ -137576,6 +141279,9 @@ window.ATLAS = {
     "quote": "and that of NaCl J=26→25 and H2O v12 = 2 JKa,Kc =52,3 →61,6, which are both expected to be compact sources"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -137609,6 +141315,9 @@ window.ATLAS = {
     "quote": "including NaCl and SiS for which many lines (>15) are observed, all at higher S/N."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -137644,6 +141353,9 @@ window.ATLAS = {
     "quote": "These results prove there are extended molecular layers of H2O and CO in AH Sco, UY Sct, and KW Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -137679,6 +141391,9 @@ window.ATLAS = {
     "quote": "These results prove there are extended molecular layers of H2O and CO in AH Sco, UY Sct, and KW Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1
    ],
@@ -137714,6 +141429,9 @@ window.ATLAS = {
     "quote": "These results prove there are extended molecular layers of H2O and CO in AH Sco, UY Sct, and KW Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -137749,6 +141467,9 @@ window.ATLAS = {
     "quote": "These results prove there are extended molecular layers of H2O and CO in AH Sco, UY Sct, and KW Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1
    ],
@@ -137784,6 +141505,9 @@ window.ATLAS = {
     "quote": "These results prove there are extended molecular layers of H2O and CO in AH Sco, UY Sct, and KW Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -137819,6 +141543,9 @@ window.ATLAS = {
     "quote": "These results prove there are extended molecular layers of H2O and CO in AH Sco, UY Sct, and KW Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1
    ],
@@ -137894,6 +141621,9 @@ window.ATLAS = {
     "quote": "The resolved extended component is present off the limb of the star (i.e., outside the stellar disk) particularly on the western side of the line center image and also-albeit weaker-in the red wing image. This represents the second imaging of the MOLsphere in RSGs within individual CO lines"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -138004,6 +141734,9 @@ window.ATLAS = {
     "quote": "Out of the 25 sample stars, we detected CO band head emission in a total of 13 objects, of which 10 are classified as B[e]SGs, 2 as YHGs, and 1 as a Peculiar Oe star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138087,6 +141820,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138135,6 +141871,9 @@ window.ATLAS = {
     "quote": "| H2 λ2.034            | 0.30     | ...      |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138210,6 +141949,9 @@ window.ATLAS = {
     "quote": "Out of the 25 sample stars, we detected CO band head emission in a total of 13 objects, of which 10 are classified as B[e]SGs, 2 as YHGs, and 1 as a Peculiar Oe star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138293,6 +142035,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138340,6 +142085,9 @@ window.ATLAS = {
     "quote": "We find that none of the LBVs show evidence of CO molecular emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138415,6 +142163,9 @@ window.ATLAS = {
     "quote": "CO emission features are found in 13 of our targets, with first time detections for MWC 137, LHA 120-S 35, and LHA 115-S 65."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138498,6 +142249,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138546,6 +142300,9 @@ window.ATLAS = {
     "quote": "| ?H2 λ2.225         | ...  | ...   | 0.71  | ...   | 0.57  |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138581,6 +142338,9 @@ window.ATLAS = {
     "quote": "We do not include the model parameters for HD 269723 in this table, as the parameters could not be determined accurately. One possible reason for this difficulty may be that, as a YHG, the star might be surrounded by a cool molecular shell, rather than a disk."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138616,6 +142376,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138651,6 +142414,9 @@ window.ATLAS = {
     "quote": "| ?[Fe ii]/TiO λ2.179 | 0.18A    | ...      | 0.47   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138726,6 +142492,9 @@ window.ATLAS = {
     "quote": "Out of the 25 sample stars, we detected CO band head emission in a total of 13 objects, of which 10 are classified as B[e]SGs, 2 as YHGs, and 1 as a Peculiar Oe star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138809,6 +142578,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138896,6 +142668,9 @@ window.ATLAS = {
     "quote": "Out of the 25 sample stars, we detected CO band head emission in a total of 13 objects, of which 10 are classified as B[e]SGs, 2 as YHGs, and 1 as a Peculiar Oe star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -138979,6 +142754,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139028,6 +142806,9 @@ window.ATLAS = {
     "quote": "| H2 λ2.154            |          | ...      | ...      | SL     |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139063,6 +142844,9 @@ window.ATLAS = {
     "quote": "But, this limit does not explain the absence of CO emission in the higher luminosity stars LHA 120-S 127, LHA 120-S 89, and LHA 120-S 22."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139099,6 +142883,9 @@ window.ATLAS = {
     "quote": "| ?H2 λ2.225         | ...  | ...   | 0.71  | ...   | 0.57  |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139174,6 +142961,9 @@ window.ATLAS = {
     "quote": "CO emission features are found in 13 of our targets, with first time detections for MWC 137, LHA 120-S 35, and LHA 115-S 65."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139257,6 +143047,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139304,6 +143097,9 @@ window.ATLAS = {
     "quote": "The spectrum of LHA 120-S 59 shows evidence for weak CO emission, although the contamination of strong Pfund emission makes this determination unclear."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139379,6 +143175,9 @@ window.ATLAS = {
     "quote": "Out of the 25 sample stars, we detected CO band head emission in a total of 13 objects, of which 10 are classified as B[e]SGs, 2 as YHGs, and 1 as a Peculiar Oe star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139462,6 +143261,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139509,6 +143311,9 @@ window.ATLAS = {
     "quote": "But, this limit does not explain the absence of CO emission in the higher luminosity stars LHA 120-S 127, LHA 120-S 89, and LHA 120-S 22."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139544,6 +143349,9 @@ window.ATLAS = {
     "quote": "| ?H2 λ2.225         | ...  | ...   | 0.71  | ...   | 0.57  | ...   | ...   | ...   | 0.18  |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139579,6 +143387,9 @@ window.ATLAS = {
     "quote": "three of which are below this \"luminosity limit\" (LHA 120-S 59, LHA 120-S 93, and LHA 120-137)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139614,6 +143425,9 @@ window.ATLAS = {
     "quote": "We find that none of the LBVs show evidence of CO molecular emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139652,6 +143466,9 @@ window.ATLAS = {
     "quote": "| H2 λ2.034                    | ...   | 0.17  |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139687,6 +143504,9 @@ window.ATLAS = {
     "quote": "We find that none of the LBVs show evidence of CO molecular emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139762,6 +143582,9 @@ window.ATLAS = {
     "quote": "Out of the 25 sample stars, we detected CO band head emission in a total of 13 objects, of which 10 are classified as B[e]SGs, 2 as YHGs, and 1 as a Peculiar Oe star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139845,6 +143668,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139892,6 +143718,9 @@ window.ATLAS = {
     "quote": "| ?[Fe ii]/TiO λ2.179 | 0.18A    | ...      | 0.47   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139927,6 +143756,9 @@ window.ATLAS = {
     "quote": "But, this limit does not explain the absence of CO emission in the higher luminosity stars LHA 120-S 127, LHA 120-S 89, and LHA 120-S 22."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139962,6 +143794,9 @@ window.ATLAS = {
     "quote": "We find that none of the LBVs show evidence of CO molecular emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -139998,6 +143833,9 @@ window.ATLAS = {
     "quote": "| ?H2 λ2.225                   | ...   | 0.60  | ...    | 0.62   | ...    | ...       |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140073,6 +143911,9 @@ window.ATLAS = {
     "quote": "Out of the 25 sample stars, we detected CO band head emission in a total of 13 objects, of which 10 are classified as B[e]SGs, 2 as YHGs, and 1 as a Peculiar Oe star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140156,6 +143997,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140203,6 +144047,9 @@ window.ATLAS = {
     "quote": "three of which are below this \"luminosity limit\" (LHA 120-S 59, LHA 120-S 93, and LHA 120-137)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140238,6 +144085,9 @@ window.ATLAS = {
     "quote": "We find that none of the LBVs show evidence of CO molecular emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140313,6 +144163,9 @@ window.ATLAS = {
     "quote": "CO emission features are found in 13 of our targets, with first time detections for MWC 137, LHA 120-S 35, and LHA 115-S 65."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140396,6 +144249,9 @@ window.ATLAS = {
     "quote": "The star MWC 137 has no visible companion (Marston &McCollum 2008), and yet shows detectable 12 CO and 13 CO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140483,6 +144339,9 @@ window.ATLAS = {
     "quote": "Out of the 25 sample stars, we detected CO band head emission in a total of 13 objects, of which 10 are classified as B[e]SGs, 2 as YHGs, and 1 as a Peculiar Oe star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140566,6 +144425,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140653,6 +144515,9 @@ window.ATLAS = {
     "quote": "Out of the 25 sample stars, we detected CO band head emission in a total of 13 objects, of which 10 are classified as B[e]SGs, 2 as YHGs, and 1 as a Peculiar Oe star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140736,6 +144601,9 @@ window.ATLAS = {
     "quote": "Notably, one of the most engaging results from this study is that each of the targets with detectable 12 CO band head emission also shows clear signs of 13 CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140783,6 +144651,9 @@ window.ATLAS = {
     "quote": "| ?H2 λ2.225         | ...  | ...   | 0.71  | ...   | 0.57  | ...   | ...   | ...   | 0.18  | ...   | ...    | ...    | ...    | ...       | 0.26        | ...      |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140818,6 +144689,9 @@ window.ATLAS = {
     "quote": "We find that none of the LBVs show evidence of CO molecular emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -140871,6 +144745,9 @@ window.ATLAS = {
     "quote": "We detected all the v=0 lines that we observed: the 12 CO J=6-5, J=10-9, and J=16-15, and the 13 CO J=6-5, J=9-8, J=10-9, and J=16-15."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3,
     9,
@@ -140926,6 +144803,9 @@ window.ATLAS = {
     "quote": "We detected all the v=0 lines that we observed: the 12 CO J=6-5, J=10-9, and J=16-15, and the 13 CO J=6-5, J=9-8, J=10-9, and J=16-15."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2,
     6,
@@ -140978,6 +144858,9 @@ window.ATLAS = {
     "quote": "We did not detect the J=6-5 line of C 18 O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2
    ],
@@ -141088,6 +144971,9 @@ window.ATLAS = {
     "quote": "In total we have detected 27 water lines."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -141187,6 +145073,9 @@ window.ATLAS = {
     "quote": "For the rare oxygen isotopic substitutions of water, H 17 2 O and H 18 2 O, we only detected lines from their ground-vibrational levels with Eupp/k below 250K."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     7,
     8
@@ -141253,6 +145142,9 @@ window.ATLAS = {
     "quote": "For the rare oxygen isotopic substitutions of water, H 17 2 O and H 18 2 O, we only detected lines from their ground-vibrational levels with Eupp/k below 250K."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     6,
     7,
@@ -141316,6 +145208,9 @@ window.ATLAS = {
     "quote": "Frequencies of several HDO transitions were also within the observed bands but, as expected, no HDO line was detected."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     4
    ],
@@ -141394,6 +145289,9 @@ window.ATLAS = {
     "quote": "Our fitting shows that both the JK=3 + 0 -2 - 0 and 3 + 2 -2 - 2 lines are well detected"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     13
@@ -141482,6 +145380,9 @@ window.ATLAS = {
     "quote": "We detected three lines of H2S: the JKa,Kc =31,2-22,1 of orthoH2S, and the 31,3-20,2 and 52,4-51,3 of para-H2S."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     6,
     10,
@@ -141542,6 +145443,9 @@ window.ATLAS = {
     "quote": "We detected the 2 Π1/2 J=3/2-1/2 transition of OH at 1834.747GHz (see Fig. 8)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     14
    ],
@@ -141614,6 +145518,9 @@ window.ATLAS = {
     "quote": "For the main isotopic substitution, 28 SiO, we detected the only two lines from the ground-vibrational state, v=0, that we observed, the J=14-13 and 16-15 transitions"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -141685,6 +145592,9 @@ window.ATLAS = {
     "quote": "We detected all the observed rotational lines of 29 SiO and 30 SiO from the ground v=0 vibrational state."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     8,
@@ -141725,6 +145635,9 @@ window.ATLAS = {
     "quote": "We detected all the observed rotational lines of 29 SiO and 30 SiO from the ground v=0 vibrational state."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     8,
     13
@@ -141804,6 +145717,9 @@ window.ATLAS = {
     "quote": "We detected three rotational JN-(J-1)(N-1) triplets (N=J, J-1 and J+1) of SO, the J=13-12, 15-14 (only one component), and 23-22"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -141885,6 +145801,9 @@ window.ATLAS = {
     "quote": "We tentatively detected 33 SO2 lines in our spectra, see TableA.2."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -141957,6 +145876,9 @@ window.ATLAS = {
     "quote": "We detected several lines of PO, both from the 2 Π1/2 and 2 Π3/2 electronic states."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3,
     4,
@@ -142025,6 +145947,9 @@ window.ATLAS = {
     "quote": "We also detected two lines of AlO: the N=20-19 and 29-28 transitions with Eupp/k of 386 and 798K."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     4,
     7
@@ -142078,6 +146003,9 @@ window.ATLAS = {
     "quote": "We detected only one v=0 rotational line of SiS, the J=61-60 at 1102.029 GHz."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     6,
     7,
@@ -142152,6 +146080,9 @@ window.ATLAS = {
     "quote": "We detected all the observed rotational transitions of HCN from the ground vibrational state: the J=7-6, 13-12, and 20-19 lines"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1,
     5,
@@ -142232,6 +146163,9 @@ window.ATLAS = {
     "quote": "We detected the v=0 J=8-7 and (tentatively) the J=14-13 lines, with Eupp/k of 145 and 435, respectively."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3,
     10
@@ -142297,6 +146231,9 @@ window.ATLAS = {
     "quote": "We detected the only two (ground-vibrational state) rotational lines covered by our observations"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -142348,6 +146285,9 @@ window.ATLAS = {
     "quote": "For the two in settings13 and 14, 29 SiS is a good candidate."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -142384,6 +146324,9 @@ window.ATLAS = {
     "quote": "For the other U-line in setting11, the most likely candidate is 33 SO (JN=1818-1717 at 766.263GHz)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     4
    ],
@@ -142419,6 +146362,9 @@ window.ATLAS = {
     "quote": "Left: APEX ground-vibrational 28 SiO (black), 29 SiO (red), and 30 SiO (blue) J=6-5 spectra toward VY CMa, o Ceti, and W Hya."
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -142469,6 +146415,10 @@ window.ATLAS = {
     "quote": "Fitting two Gaussian profiles to the 29 SiO line and the partially blended 13 CO J=10-9 line in the HIFI VY CMa spectra, we obtained a 29 SiO/ 30 SiO J=26-25 intensity ratio of 1.4±0.1, also consistent with the lowJ APEX data."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "APEX"
+   ],
    "observations": [
     0,
     1
@@ -142518,6 +146468,10 @@ window.ATLAS = {
     "quote": "Right: Herschel/HIFI groundvibrational 29 SiO (red) and 30 SiO (blue) J=26-25 spectra at around 1.1 THz toward the same sources."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "APEX"
+   ],
    "observations": [
     0,
     1
@@ -142554,6 +146508,9 @@ window.ATLAS = {
     "quote": "The 29 SiO emission of VY CMa is blended by the 13 CO J=10-9 line from the other sideband."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -142669,6 +146626,9 @@ window.ATLAS = {
     "quote": "A first result of the line survey described above is the first detection of NO around an evolved star (see Fig. 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     1
    ],
@@ -142769,6 +146729,9 @@ window.ATLAS = {
     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -142803,6 +146766,9 @@ window.ATLAS = {
     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -142837,6 +146803,9 @@ window.ATLAS = {
     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -142885,6 +146854,9 @@ window.ATLAS = {
     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -142945,6 +146917,9 @@ window.ATLAS = {
     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -142991,6 +146966,9 @@ window.ATLAS = {
     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -143025,6 +147003,9 @@ window.ATLAS = {
     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -143059,6 +147040,9 @@ window.ATLAS = {
     "quote": "As a summary, all the N-rich species found in this object are NO, NS, PN, N2H + , NH3, HCN, HNC, H 13 CN, and CN (see Figs. 3 and 4 for the lines detected in the line survey mentioned above)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -143095,6 +147079,9 @@ window.ATLAS = {
     "quote": "We identified 52 maser spots that are assembled into 16 maser features. Those maser features were arranged in 11 maser groups, which are labeled a to k, as shown in Figure 5."
    },
    "emission": "maser",
+   "telescopes": [
+    "VERA"
+   ],
    "observations": [
     0
    ],
@@ -143188,6 +147175,9 @@ window.ATLAS = {
     "quote": "In the SMA survey, SO2 is the molecule with the highest number of observed transitions (50), which constitute nearly a quarter of all observed features."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -143304,6 +147294,9 @@ window.ATLAS = {
     "quote": "Only the line of 34 SO2 at 344.6GHz was analyzed."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -143453,6 +147446,9 @@ window.ATLAS = {
     "quote": "Among 17 identified lines of sulfur monoxide, five lines in the ground vibrational level (v = 0) are very prominent and observed at a very high S/N (≲ 150)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -143592,6 +147588,9 @@ window.ATLAS = {
     "quote": "Six lines in v = 1 and nine lines of 34SO in v = 0 were also observed."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -143747,6 +147746,9 @@ window.ATLAS = {
     "quote": "All nine transitions in the main isotopic species (28 Si32S) were observed"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -143881,6 +147883,9 @@ window.ATLAS = {
     "quote": "Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -143970,6 +147975,9 @@ window.ATLAS = {
     "quote": "Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144031,6 +148039,9 @@ window.ATLAS = {
     "quote": "Also present in the survey are several lines of the rare isotopic species in v = 0: five of Si34S, three of 29SiS, and four in 30 SiS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144093,6 +148104,9 @@ window.ATLAS = {
     "quote": "The spectra of H2S and CS are very sparse, with only one intense line of H2S and two of CS observed in the survey, all in v = 0."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144204,6 +148218,9 @@ window.ATLAS = {
     "quote": "The spectra of H2S and CS are very sparse, with only one intense line of H2S and two of CS observed in the survey, all in v = 0."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144310,6 +148327,9 @@ window.ATLAS = {
     "quote": "In addition to the main isotopic species, one line of C34 S was also observed in the central region."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144401,6 +148421,9 @@ window.ATLAS = {
     "quote": "Two rotational transitions of the phosphorous monoxide radical in the X 2Π electronic ground state (J =6.5-5.5 and 7.5-6.5) were observed with a S/N of 30-40."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144487,6 +148510,9 @@ window.ATLAS = {
     "quote": "Only two lines of PN (J = 6-5 and 7-6, both with good S/N) were observed in the survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144618,6 +148644,9 @@ window.ATLAS = {
     "quote": "Lines of NaCl are fairly intense with a S/N of about 9."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144747,6 +148776,9 @@ window.ATLAS = {
     "quote": "Similarly, lines of the less abundant isotopic species Na37Cl were observed in the ground and first excited vibrational level."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144833,6 +148865,9 @@ window.ATLAS = {
     "quote": "Three aluminum-bearing molecules (AlO, AlOH, and AlCl) were observed in the survey, all in a compact unresolved region."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -144919,6 +148954,9 @@ window.ATLAS = {
     "quote": "Three aluminum-bearing molecules (AlO, AlOH, and AlCl) were observed in the survey, all in a compact unresolved region."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145008,6 +149046,9 @@ window.ATLAS = {
     "quote": "including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145072,6 +149113,9 @@ window.ATLAS = {
     "quote": "including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145116,6 +149160,9 @@ window.ATLAS = {
     "quote": "including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2 (see Kami´nski et al. 2013a), and AlCl for the first time in VYCMa."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145152,6 +149199,9 @@ window.ATLAS = {
     "quote": "| 50 TiO2   |              1 | 147"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145192,6 +149242,9 @@ window.ATLAS = {
     "quote": "Six transitions of water were observed in this survey: two in the ground state"
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145236,6 +149289,9 @@ window.ATLAS = {
     "quote": "For the main isotopic species, the J = 7-6 transition was observed in the ground and excited vibrational levels at least up to v = 3, and the J = 8-7 transition was observed in vibrational levels as high as v = 5."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145277,6 +149333,9 @@ window.ATLAS = {
     "quote": "For the silicon-29 and silicon-30 species5 , the J = 7 - 6 transition in v = 0, 1, 2, and J = 8 - 7 transition in v = 0,. . .,3 were observed."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145318,6 +149377,9 @@ window.ATLAS = {
     "quote": "For the silicon-29 and silicon-30 species5 , the J = 7 - 6 transition in v = 0, 1, 2, and J = 8 - 7 transition in v = 0,. . .,3 were observed."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145354,6 +149416,9 @@ window.ATLAS = {
     "quote": "Another surprising result is our detection of the J = 7 - 6 transition in the v = 1 level of Si18O, because emission in Si18O is rare in astronomical sources (e.g., Cho et al. 2005), and this is the first observation of this rare molecule in VYCMa."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145389,6 +149454,9 @@ window.ATLAS = {
     "quote": "The only useful line of NS (2Π1/2 J = 15/2 - 13/2, f at 346.2 GHz) is partially blended with an emission feature of AlOH (see Fig. 6)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145425,6 +149493,9 @@ window.ATLAS = {
     "quote": "Two rotational lines of the CN (X 2Σ) radical were observed, i.e. the J = 5/2 - 3/2 and 7/2 - 5/2 spin-rotation components in N = 3-2 near 340.0 and 340.2GHz."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145474,6 +149545,9 @@ window.ATLAS = {
     "quote": "The emission of the J =3-2 transition of both CO and 13CO is extended (Fig. 9), with CO having the highest extent among all features in the survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145521,6 +149595,9 @@ window.ATLAS = {
     "quote": "The emission of the J =3-2 transition of both CO and 13CO is extended (Fig. 9), with CO having the highest extent among all features in the survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145584,6 +149661,9 @@ window.ATLAS = {
     "quote": "The rotational transition of HCN in the ground vibrational state (J = 4-3 at 354.5GHz) is one of the strongest features in the survey (Fig. 2)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145644,6 +149724,9 @@ window.ATLAS = {
     "quote": "The J = 4-3 transition of H13CN in the ground vibrational state (at 345.34GHz), and two features in the ν2 = 1 level (l-type doublets e and f at 345.24 and 346.96GHz) are present in the spectrum of VYCMa."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145679,6 +149762,9 @@ window.ATLAS = {
     "quote": "We did not cover HNC in the ground vibrational level, but there is possible evidence for the J = 4-3 line of the rarer species HN13C."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145714,6 +149800,9 @@ window.ATLAS = {
     "quote": "The J =4-3 line of HC15N at 344.2GHz is at least ∼200 times less intense than that"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145763,6 +149852,9 @@ window.ATLAS = {
     "quote": "However, the J = 4 - 3 transition of H13CO+ was covered (at 347.0GHz), but was not detected at an rms of 0.4Jykms-1 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145808,6 +149900,9 @@ window.ATLAS = {
     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145841,6 +149936,9 @@ window.ATLAS = {
     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145874,6 +149972,9 @@ window.ATLAS = {
     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145907,6 +150008,9 @@ window.ATLAS = {
     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145940,6 +150044,9 @@ window.ATLAS = {
     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -145973,6 +150080,9 @@ window.ATLAS = {
     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -146006,6 +150116,9 @@ window.ATLAS = {
     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -146039,6 +150152,9 @@ window.ATLAS = {
     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -146072,6 +150188,9 @@ window.ATLAS = {
     "quote": "We were unable to identify any of the positive molecular ions referred to here in our survey"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -146135,6 +150254,9 @@ window.ATLAS = {
     "quote": "The observed VISIR spectra reveal the 28 SiO line at 8.0952 µm (1 - 0 R(3)) with the P-Cyg profile."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -146221,6 +150343,9 @@ window.ATLAS = {
     "quote": "On the other hand, the SiO line with the P-Cyg profile has been detected for the first time toward VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -146304,6 +150429,9 @@ window.ATLAS = {
     "quote": "As in the case of L2 Pup and θ Aps discussed above, this disagreement may be attributed to the emission from the extended MOLsphere."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -146418,6 +150546,9 @@ window.ATLAS = {
     "quote": "This is the first NH3 structure associated with an evolved massive star known so far."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Effelsberg"
+   ],
    "observations": [
     0,
     1
@@ -146542,6 +150673,9 @@ window.ATLAS = {
     "quote": "The strong peaks are caused by CO as they clearly match the absorption lines in the spectrum."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -146651,6 +150785,9 @@ window.ATLAS = {
     "quote": "We spatially resolved Betelgeuse in water vapor and carbon monoxide in the K band, using the medium spectral resolution of VLTI/AMBER."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -146722,6 +150859,9 @@ window.ATLAS = {
     "quote": "The 658, 321, and 325 GHz masers lie in irregular, thick shells at increasing distances from the centre of expansion."
    },
    "emission": "maser",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1,
@@ -146773,6 +150913,9 @@ window.ATLAS = {
     "quote": "Despite the low S/N and resolution, in general, the 12 CO(3 → 2) distribution follows the MIPS 24 μm structure."
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -146860,6 +151003,9 @@ window.ATLAS = {
     "quote": "The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -146943,6 +151089,9 @@ window.ATLAS = {
     "quote": "The spectra also contain emission from the molecular isotope 13CO, and we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -147030,6 +151179,9 @@ window.ATLAS = {
     "quote": "The spectra of J00441709+4119273 and J00452257+4150346 clearly display CO band emission and emission from the hydrogen Pfund series."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -147113,6 +151265,9 @@ window.ATLAS = {
     "quote": "The spectra also contain emission from the molecular isotope 13CO, and we determine a value of 7 ± 2 for the 12CO/13CO ratio in both stars."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -147160,6 +151315,9 @@ window.ATLAS = {
     "quote": "Its near-infrared spectrum clearly displays emission from the hydrogen Pfund series, but no indication for CO band emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -147195,6 +151353,9 @@ window.ATLAS = {
     "quote": "The spectrum of J00433308+4112103 is rather noisy, but there is no evidence for either CO band or Pfund line features."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -147259,6 +151420,10 @@ window.ATLAS = {
     "quote": "Thus, NH3 emission at the same velocity as the IRDC is clearly found associated with the LBV shell."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Effelsberg",
+    "VLA"
+   ],
    "observations": [
     0
    ],
@@ -147319,6 +151484,9 @@ window.ATLAS = {
     "quote": "the c-C3H2 emission is present towards the western side of G79A where no NH3 is found"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLA"
+   ],
    "observations": [
     1
    ],
@@ -147454,6 +151622,9 @@ window.ATLAS = {
     "quote": "The measured SPIRE, PACS and ISO/LWS 12 CO line fluxes approximately follow an LTE distribution that can be fitted with an excitation temperature of 350±90 K, see Fig. 3."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -147606,6 +151777,9 @@ window.ATLAS = {
     "quote": "Our LTE fits to the 12 CO and 13 CO spectral line energy distributions (Fig. 3 and Fig. 4) yielded an excitation temperature of 350±90 K and a 12 C/ 13 C ratio of 6.2±2.0."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -147737,6 +151911,9 @@ window.ATLAS = {
     "quote": "nearly one-third are attributed to H2O, with the strongest lines in the spectrum being pure rotational (ν1, ν2, ν3=0) transitions of water."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -147803,6 +151980,9 @@ window.ATLAS = {
     "quote": "Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -147840,6 +152020,9 @@ window.ATLAS = {
     "quote": "1197.61         | 250.33        | p-H 17 O    | 422-413"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -147962,6 +152145,9 @@ window.ATLAS = {
     "quote": "More than twenty SiO lines were detected in the SPIRE spectra."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148047,6 +152233,9 @@ window.ATLAS = {
     "quote": "Ground-based APEX observations have detected 29 SiO and 30 SiO pure rotational lines in the submm spectra of VY CMa (Menten et al. 2006). Transitions from these species are also detected in the SPIRE FTS spectra."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148094,6 +152283,9 @@ window.ATLAS = {
     "quote": "Ground-based APEX observations have detected 29 SiO and 30 SiO pure rotational lines in the submm spectra of VY CMa (Menten et al. 2006). Transitions from these species are also detected in the SPIRE FTS spectra."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148168,6 +152360,9 @@ window.ATLAS = {
     "quote": "Over ten HCN lines have been detected in our Herschel FTS spectra of VY CMa, where this molecule is responsible for lines of intermediate strength."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148228,6 +152423,9 @@ window.ATLAS = {
     "quote": "Menten et al. (2010) reported the detection of the 10-00 transition of ortho-NH3 at 572.4981 GHz (19.096 cm -1 ) from VY CMa. This transition was detected as a relatively strong line in the SPIRE spectra."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148277,6 +152475,9 @@ window.ATLAS = {
     "quote": "SO and SO2 contribute weaker lines; these molecules have numerous transitions in this wavelength range"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148322,6 +152523,9 @@ window.ATLAS = {
     "quote": "SO and SO2 contribute weaker lines; these molecules have numerous transitions in this wavelength range"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148373,6 +152577,9 @@ window.ATLAS = {
     "quote": "Other detected species include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148419,6 +152626,9 @@ window.ATLAS = {
     "quote": "Other identified molecules include CO, 13 CO, H 18 2 O, SiO, HCN, SO, SO2, CS, H2S, and NH3."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148460,6 +152670,9 @@ window.ATLAS = {
     "quote": "489.71        | 612.18        | SiS?        | 27-26"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148498,6 +152711,9 @@ window.ATLAS = {
     "quote": "498.49        | 601.40        | 29 SiS?     | 28-27"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148536,6 +152752,9 @@ window.ATLAS = {
     "quote": "524.73        | 571.34        | 30 SiS?     | 30-29"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148574,6 +152793,9 @@ window.ATLAS = {
     "quote": "482.82        | 620.94        | Si 33 S?    | 27-26"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148612,6 +152834,9 @@ window.ATLAS = {
     "quote": "1418.26         | 211.38        | Si 34 S?        | 81-80"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -148651,6 +152876,9 @@ window.ATLAS = {
     "quote": "1250.64         | 239.71        | C 34 S?     | 26-25"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148690,6 +152918,9 @@ window.ATLAS = {
     "quote": "1299.27         | 230.74        | C 33 S?       | 27-26"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148727,6 +152958,9 @@ window.ATLAS = {
     "quote": "963.05        | 311.30        | 13 CS?      | v=1, 21-20"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148764,6 +152998,9 @@ window.ATLAS = {
     "quote": "1133.28         | 264.54        | CN?"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148800,6 +153037,9 @@ window.ATLAS = {
     "quote": "625.91        | 478.96        | HCl?        | 1-0"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -148835,6 +153075,9 @@ window.ATLAS = {
     "quote": "835.07               | 359.00               | CH + ?            | 1-0"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -148871,6 +153114,9 @@ window.ATLAS = {
     "quote": "1461.34         | 205.15        | OH              | X 1/2 0- X 3/2 0"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148905,6 +153151,9 @@ window.ATLAS = {
     "quote": "1551.46 | 193.23    | H3O + ?"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -148941,6 +153190,9 @@ window.ATLAS = {
     "quote": "877.91        | 341.48        | C 18 O?     | 8-7"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -148980,6 +153232,9 @@ window.ATLAS = {
     "quote": "We detected maser emission from OH, H2O and SiO, as well as thermally excited emission from the latter and from SO."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0,
     1
@@ -149017,6 +153272,9 @@ window.ATLAS = {
     "quote": "In the bands covering the SiO J = 7 - 6 lines, we also detect weak emission from two SO lines."
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     1
    ],
@@ -149052,6 +153310,9 @@ window.ATLAS = {
     "quote": "The H2O maser's flux density exceeds 100 Jy, as during all its previous measurements"
    },
    "emission": "maser",
+   "telescopes": [
+    "Effelsberg"
+   ],
    "observations": [
     2
    ],
@@ -149090,6 +153351,9 @@ window.ATLAS = {
     "quote": "The 1720 MHz satellite line was, as is expected for evolved stars, not detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "Effelsberg"
+   ],
    "observations": [
     3
    ],
@@ -149128,6 +153392,9 @@ window.ATLAS = {
     "quote": "a closer look at our spectrum shows prominent CO bandheads in emission, both of 12CO and 13CO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "LBT"
+   ],
    "observations": [
     0
    ],
@@ -149161,6 +153428,9 @@ window.ATLAS = {
     "quote": "MWC137 displays 13CO in emission which shows that the star is evolved, i.e. possibly a B[e]SG."
    },
    "emission": "thermal",
+   "telescopes": [
+    "LBT"
+   ],
    "observations": [
     0
    ],
@@ -149194,6 +153464,9 @@ window.ATLAS = {
     "quote": "Also, no molecular CO bands, neither in emission nor in absorption, are present in the spectrum."
    },
    "emission": "thermal",
+   "telescopes": [
+    "LBT"
+   ],
    "observations": [
     0
    ],
@@ -149230,6 +153503,10 @@ window.ATLAS = {
     "quote": "Our spectra (see Fig. 4) do not show any indication of Pfund lines or CO emission or absorption, neither in 2010 (LBT-Luci I) nor in 2011 or 2013 (both Gemini-GNIRS)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini",
+    "LBT"
+   ],
    "observations": [
     0,
     1
@@ -149264,6 +153541,9 @@ window.ATLAS = {
     "quote": "Our spectrum shows a clear infrared excess that we attribute to the circumstellar/circumbinary dust, but we do not detect CO emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "LBT"
+   ],
    "observations": [
     0
    ],
@@ -149314,6 +153594,9 @@ window.ATLAS = {
     "quote": "In contrast to the widespread CO features in the velocity range -40 to 0 kms-1 , this component is confined to within ∼20′′ of IRAS 17163 (Fig. 3, 4) and is clearly associated with the circumstellar envelope."
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0,
     1
@@ -149377,6 +153660,9 @@ window.ATLAS = {
     "location": "Sect. 3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1
    ],
@@ -149424,6 +153710,9 @@ window.ATLAS = {
     "location": "Sect. 3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     1
@@ -149475,6 +153764,9 @@ window.ATLAS = {
     "location": "Sect. 3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1
    ],
@@ -149522,6 +153814,9 @@ window.ATLAS = {
     "location": "Sect. 3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     1
@@ -149598,6 +153893,9 @@ window.ATLAS = {
     "quote": "Fig. 1 shows the normalized, continuumsubtracted GNIRS spectra from 2011 (bottom panel) and 2014 (top panel), which clearly display the CO first overtone bands in emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0,
     1
@@ -149682,6 +153980,9 @@ window.ATLAS = {
     "quote": "Comparison between both fits clearly shows that the isotope 13CO contributes to the K-band emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     1
    ],
@@ -149769,6 +154070,9 @@ window.ATLAS = {
     "quote": "We clearly detect emission from the first three band heads of the SiO first-overtone bands in CPD-529243 (Fig. 1)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -149852,6 +154156,9 @@ window.ATLAS = {
     "quote": "and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -149913,6 +154220,9 @@ window.ATLAS = {
     "quote": "and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -149974,6 +154284,9 @@ window.ATLAS = {
     "quote": "and from the first band head in the spectra of the other three stars, CPD-57 2874, HD327083, and HD62623 (Fig. 2)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -150054,6 +154367,9 @@ window.ATLAS = {
     "quote": "As can be seen in Fig. 1 several molecular clouds are present in the area of WR130. In particular, at -4.65 kms -1 the star lies, in projection, inside a well defined molecular shell."
    },
    "emission": "thermal",
+   "telescopes": [
+    "FCRAO 14 m"
+   ],
    "observations": [
     0
    ],
@@ -150117,6 +154433,9 @@ window.ATLAS = {
     "quote": "In the O-rich red supergiant VY CMa (Fig. A.18), we find a very intense and complex line profile, with many spikes occupying a very wide spectral region similar to the v>0 masers."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Yebes 40 m"
+   ],
    "observations": [
     0
    ],
@@ -150152,6 +154471,9 @@ window.ATLAS = {
     "quote": "The observed SiO v=0 J=1-0 profiles of the O-rich red supergiants NML Cyg and VX Sgr (Figs. 7 and A.20 respectively) show properties that are very similar to those of most O-rich Mira-type variables"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Yebes 40 m"
+   ],
    "observations": [
     0
    ],
@@ -150187,6 +154509,9 @@ window.ATLAS = {
     "quote": "Finally, the red supergiant S Per (Fig. A.19) shows a complex and spiky profile, which is similar to that of VY CMa, but the line is less intense and narrower."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Yebes 40 m"
+   ],
    "observations": [
     0
    ],
@@ -150222,6 +154547,9 @@ window.ATLAS = {
     "quote": "The observed SiO v=0 J=1-0 profiles of the O-rich red supergiants NML Cyg and VX Sgr (Figs. 7 and A.20 respectively) show properties that are very similar to those of most O-rich Mira-type variables"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Yebes 40 m"
+   ],
    "observations": [
     0
    ],
@@ -150257,6 +154585,9 @@ window.ATLAS = {
     "quote": "The profiles observed in the yellow hypergiant IRC+10420 (Fig. 8) are wide and featureless, and very similar to those observed in other molecules (Quintana-Lacaci et al. 2007)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Yebes 40 m"
+   ],
    "observations": [
     0
    ],
@@ -150346,6 +154677,9 @@ window.ATLAS = {
     "quote": "230.538000 CO 2-1 2.511 10 3 ± 3.2 159"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -150468,6 +154802,9 @@ window.ATLAS = {
     "quote": "220.398684 13 CO 2-1 315 ±3 19.4"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -150619,6 +154956,9 @@ window.ATLAS = {
     "quote": "260.518020 SiO 6-5 959 ±2.2 47.9"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -150764,6 +155104,9 @@ window.ATLAS = {
     "quote": "257.255216 29 SiO 6-5 179.4 ±2.6 8.59"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -150876,6 +155219,9 @@ window.ATLAS = {
     "quote": "211.853474 30 SiO 5-4 169.7 ±4.1 8.71"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -150986,6 +155332,9 @@ window.ATLAS = {
     "quote": "201.751489 | Si 18 O    | 5-4"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     1
    ],
@@ -151096,6 +155445,9 @@ window.ATLAS = {
     "quote": "265.886180 HCN 3-2 529.3 ±4.1 24.1"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -151207,6 +155559,9 @@ window.ATLAS = {
     "quote": "259.011821 H 13 CN 3-2 80.0 ±3.3 4.11"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -151331,6 +155686,9 @@ window.ATLAS = {
     "quote": "271.981142 HNC 3-2 167.6 ±4.6 8.24"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -151452,6 +155810,9 @@ window.ATLAS = {
     "quote": "261.259318 HN 13 C 3-2 15.7 ±4.8 0.78"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     1
    ],
@@ -151592,6 +155953,9 @@ window.ATLAS = {
     "quote": "226.616571 CN 23/2,1/2-11/2,3/2 37.2 ±2.8 3.29 H"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -151714,6 +156078,9 @@ window.ATLAS = {
     "quote": "244.935557 CS 5-4 13.5 ±3.5 0.72"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -151838,6 +156205,9 @@ window.ATLAS = {
     "quote": "234.935695 PN 6-5 13.6 ±2.9 0.45"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -151931,6 +156301,9 @@ window.ATLAS = {
     "quote": "We found an upper limit for the integrated intensity W < 4 × 10 -3 Kkm s -1 , which results in a column density of N < 4 × 10 13 cm -2 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -152026,6 +156399,9 @@ window.ATLAS = {
     "quote": "250.436848 NO Π + 5/27/2-3/25/2 22.8 ±2.4 1.49 H"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     1
    ],
@@ -152151,6 +156527,9 @@ window.ATLAS = {
     "quote": "253.968393 NS Π - 11/213/2-9/211/2 38.3 ±2.7 1.39 H"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -152265,6 +156644,9 @@ window.ATLAS = {
     "quote": "235.961363 SiS 13-12 13.5 ±3.5 0.43"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -152383,6 +156765,9 @@ window.ATLAS = {
     "quote": "219.949442 SO 56-45 138.6 ±3.1 5.70"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -152493,6 +156878,9 @@ window.ATLAS = {
     "quote": "97.715317 | 34 SO      | 23-12"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -152616,6 +157004,9 @@ window.ATLAS = {
     "quote": "235.151720 SO2 42,2-31,3 59.1 ±2.1 2.58"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -152727,6 +157118,9 @@ window.ATLAS = {
     "quote": "In the particular case of HCO + , although only one line was detected, we could estimate a lower limit to the column density and an upper limit to the rotational temperature thanks to an upper limit to the intensity of the J = 3-2 transition"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -152850,6 +157244,9 @@ window.ATLAS = {
     "quote": "93.173392 | N2H +      | 1-0"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -152971,6 +157368,9 @@ window.ATLAS = {
     "quote": "We have identified two lines of CH3OH."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -153045,6 +157445,9 @@ window.ATLAS = {
     "quote": "Four NaCl lines in the ground or first vibrational state are covered in the ALMA band 7 data 1 . All of them are detected, albeit only two are unblended (see Table 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -153083,6 +157486,9 @@ window.ATLAS = {
     "quote": "The 325.153GHz water maser (with a ∼500 Jy peak) has a very broad profile, with a red-shifted wing >70km s-1 and contributes roughly 0.2 Jy to the low-velocity wing of the 325.069 GHz NaCl line."
    },
    "emission": "maser",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -153119,6 +157525,9 @@ window.ATLAS = {
     "quote": "while the NaCl v=0 J=25-24 lines is blended with the 325.153 GHz H2O maser line (Richards et al. 2014) and the SiS v=1 J=18-17 line at 325.059GHz (see Sect. 3.1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -153154,6 +157563,9 @@ window.ATLAS = {
     "quote": "The NaCl v=1 J=2524 is slightly blended with the TiO2(338,26 - 337,27) line at 322.613 GHz (De Beck et al. 2015)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -153187,6 +157599,9 @@ window.ATLAS = {
     "quote": "several thermal lines identified with various rotational transitions of NaCl, TiO2, SO2, and SiO were also present in the spectral setting in addition to the continuum data"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -153221,6 +157636,9 @@ window.ATLAS = {
     "quote": "several thermal lines identified with various rotational transitions of NaCl, TiO2, SO2, and SiO were also present in the spectral setting in addition to the continuum data"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -153285,6 +157703,9 @@ window.ATLAS = {
     "quote": "The high resolution of the near-infrared spectra unveils that the CO band head structures display kinematical broadening."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0,
     1
@@ -153344,6 +157765,10 @@ window.ATLAS = {
     "quote": "LHA 120-S 73 is hence the fourth object with clear signatures of TiO band emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ESO 2.2 m (FEROS)",
+    "du Pont 2.5 m"
+   ],
    "observations": [
     2,
     3
@@ -153407,6 +157832,9 @@ window.ATLAS = {
     "quote": "The 12CO J = 1-0 line does not show the intensity peak at ∼ 35 km s-1 , which is the systemic velocity of the central maser source of I19312."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     0
    ],
@@ -153524,6 +157952,10 @@ window.ATLAS = {
     "quote": "The intensity peak velocity of the 13CO J = 1-0 of I19312 (at ∼ 35 km s-1 ) is consistent with the intensity peak velocity of other molecular lines"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Nobeyama 45 m",
+    "FCRAO 14 m"
+   ],
    "observations": [
     1,
     3
@@ -153612,6 +158044,9 @@ window.ATLAS = {
     "quote": "The intensity peak of the C18O J = 1-0 line also seems to be consistent with the velocity of other molecular lines, though it is slightly shifted (∼ 1 km s-1 ) due presumably to the low signalto-noise ratio."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
    "observations": [
     2
    ],
@@ -153647,6 +158082,9 @@ window.ATLAS = {
     "quote": "Our position-velocity analysis indicates the presence of an expanding shell with an expansion velocity of the gas to be ∼3 km s-1 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "FCRAO 14 m"
+   ],
    "observations": [
     0
    ],
@@ -153682,6 +158120,9 @@ window.ATLAS = {
     "quote": "The emission is concentrated in the central few arcseconds around η Carinae and shows a clear 150 km s-1 velocity gradient running from west-north-west (blue) to eastsouth-east (red)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ATCA"
+   ],
    "observations": [
     0
    ],
@@ -153753,6 +158194,9 @@ window.ATLAS = {
     "quote": "This is the first time CO rotational lines have been detected from evolved stars in the LMC."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -153827,6 +158271,9 @@ window.ATLAS = {
     "quote": "Multiple rotational CO emission lines (J=6-5 to 15-14) and 15 H2O lines were detected from IRAS05280�6910"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -153864,6 +158311,9 @@ window.ATLAS = {
     "quote": "showing all three lines from IRAS05280�6910 while only CO J=15-14 was detected from WOHG64"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -153899,6 +158349,9 @@ window.ATLAS = {
     "quote": "showing all three lines from IRAS05280�6910 while only CO J=15-14 was detected from WOHG64"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -153935,6 +158388,9 @@ window.ATLAS = {
     "quote": "However, the visibility spectra of V766 Cen (middle panels of Fig. 1) show large visibility drops in the CO bandheads (2.3-2.5µm) and in the Na i doublet (2.205µm), which are not reproduced by the PHOENIX model."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1
    ],
@@ -153970,6 +158426,9 @@ window.ATLAS = {
     "quote": "C16O 12C16O\nC16O 12C16O\nC16O13C16O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1
    ],
@@ -154045,6 +158504,9 @@ window.ATLAS = {
     "quote": "Finally, clearly detected with the ACA, is a faint (∼0.1 K in the ACA beam) plateau"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -154141,6 +158603,9 @@ window.ATLAS = {
     "quote": "In addition to the central unresolved emission from the stellar wind, the CO channel maps show a series of clumps whose overall distribution reproduces the cool"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -154241,6 +158706,9 @@ window.ATLAS = {
     "quote": "there is a bright elongated CO feature we call the spur, extending radially from IRAS17163 towards the south-east"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -154337,6 +158805,9 @@ window.ATLAS = {
     "quote": "Between +90 and +110 km s−1 there is a western arc feature,"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -154395,6 +158866,9 @@ window.ATLAS = {
     "quote": "The 13 CO spectrum shows peaks coincident with the 12 CO peaks, but it is very faint with a peak brightness of 0.02 K, corresponding to a signal-to-noise ratio of 4."
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     1
    ],
@@ -154430,6 +158904,9 @@ window.ATLAS = {
     "quote": "217.047 GHz (lower side band, covering the SiO 5-4 transition, which was not detected)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -154465,6 +158942,9 @@ window.ATLAS = {
     "quote": "The 183 GHz line in VY CMa is a new detection, whereas GA98 detected the 183 GHz line towards the other four targets in our sample at more than one epoch."
    },
    "emission": "maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -154503,6 +158983,9 @@ window.ATLAS = {
     "quote": "For emission from the v=1,2,3 28 SiO and the v=1 29 SiO then lineshapes are characteristic of maser emission, and the total velocity extent of the lines is narrower than those from the v = 0 states."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -154539,6 +159022,9 @@ window.ATLAS = {
     "quote": "Towards VY CMa, the highest mass-loss rate object, this results in a narrow maser feature superposed on a broad emission plateau."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -154574,6 +159060,9 @@ window.ATLAS = {
     "quote": "Towards all stars the 183 GHz H2O maser is detected and displays narrow peaks indicating maser action."
    },
    "emission": "maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -154612,6 +159101,9 @@ window.ATLAS = {
     "quote": "The 28 SiO v=0 line appears to be dominated by thermal emission for each target, whereas the 29 SiO v=0 looks to be a mixture of both thermal and maser action."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -154648,6 +159140,9 @@ window.ATLAS = {
     "quote": "The 28 SiO v=0 line appears to be dominated by thermal emission for each target, whereas the 29 SiO v=0 looks to be a mixture of both thermal and maser action."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0
    ],
@@ -154685,6 +159180,9 @@ window.ATLAS = {
     "quote": "The observational setup included several lines of SiO and its 29 SiO isotope. They display maser emission in the vibrationally excited states and predominantly thermal emission in the v = 0 state."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -154722,6 +159220,9 @@ window.ATLAS = {
     "quote": "The strongest linear polarization, with a fraction up to � 30%, is detected for the 29 SiO v = 1 transition"
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -154758,6 +159259,9 @@ window.ATLAS = {
     "quote": "It displays numerous emission features and prominent CO band emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -154793,6 +159297,9 @@ window.ATLAS = {
     "quote": "Wavelengths of CS and SiO bandhead positions are marked but not clearly detected."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     1
    ],
@@ -154828,6 +159335,9 @@ window.ATLAS = {
     "quote": "Wavelengths of CS and SiO bandhead positions are marked but not clearly detected."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     1
    ],
@@ -154863,6 +159373,9 @@ window.ATLAS = {
     "quote": "The absence of shocked molecular gas is supplemented by the non-detection of H2 emission lines in the K-band spectrum"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -154968,6 +159481,9 @@ window.ATLAS = {
     "quote": "We also present an analysis of 12 CO and 13 CO J = 5-4 through 9-8 lines, showing that the abundances are consistent with expectations for CNO-processed material."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -155093,6 +159609,9 @@ window.ATLAS = {
     "quote": "| 13 CO 5 - 4             |     79.3 |     550.93 |             38.6 |    0.75 | 4.1 ± 1.1           |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -155183,6 +159702,9 @@ window.ATLAS = {
     "quote": "The 28SiO (J = 1-0) emission spans a velocity range between 38 kms-1 and 120 kms-1 , corresponding to an expansion velocity of about 41 kms-1 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLA"
+   ],
    "observations": [
     0,
     1,
@@ -155263,6 +159785,10 @@ window.ATLAS = {
     "quote": "We also detect a strong ∼10.0 µm emission in the spectra of WR48a and WR112, that we tentatively link to ionized PAHs."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO",
+    "Gemini"
+   ],
    "observations": [
     0,
     1
@@ -155327,6 +159853,9 @@ window.ATLAS = {
     "quote": "The broad emission complexes around ∼6.5, 8.0 and 8.8 µm could arise from ionized, small polycyclic aromatic hydrocarbon (PAH) clusters and/or amorphous carbonaceous grains."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
    "observations": [
     0
    ],
@@ -155390,6 +159919,9 @@ window.ATLAS = {
     "quote": "The broad emission complexes around ∼6.5, 8.0 and 8.8 µm could arise from ionized, small polycyclic aromatic hydrocarbon (PAH) clusters and/or amorphous carbonaceous grains."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
    "observations": [
     0
    ],
@@ -155456,6 +159988,10 @@ window.ATLAS = {
     "quote": "We also detect a strong ∼10.0 µm emission in the spectra of WR48a and WR112, that we tentatively link to ionized PAHs."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO",
+    "Gemini"
+   ],
    "observations": [
     0,
     1
@@ -155520,6 +160056,9 @@ window.ATLAS = {
     "quote": "The broad emission complexes around ∼6.5, 8.0 and 8.8 µm could arise from ionized, small polycyclic aromatic hydrocarbon (PAH) clusters and/or amorphous carbonaceous grains."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
    "observations": [
     0
    ],
@@ -155567,6 +160106,9 @@ window.ATLAS = {
     "quote": "the spatially resolved spectra in the atmosphere (positions B and C) show the CO lines in prominent emission (Figs. 2d and 2f)-exactly as expected from the Kirchhoff's law."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -155644,6 +160186,9 @@ window.ATLAS = {
     "quote": "The strongest SiO v = 0, J = 1-0 emission was detected towards Clump 1."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "VLA"
+   ],
    "observations": [
     0
    ],
@@ -155718,6 +160263,9 @@ window.ATLAS = {
     "quote": "The velocity structure of the circumstellar emission of Betelgeuse is visible in the 28 SiO(3=2, J=8-7) line channel map represented in Fig. 2."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -155753,6 +160301,9 @@ window.ATLAS = {
     "quote": "| 29 SiO     | 3 = 0                       | 8 � 7                      | 342:98085          | 40.05                           |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -155788,6 +160339,9 @@ window.ATLAS = {
     "quote": "| 30 SiO     | 3 = 3                       | 8 � 7                      | 331:95548          | 3648.27                         |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -155823,6 +160377,9 @@ window.ATLAS = {
     "quote": "| 28 Si 17 O | 3 = 1                       | 8 � 7                      | 332:02199          | 1245:27                         |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -155859,6 +160416,9 @@ window.ATLAS = {
     "quote": "The angular radius of the 12 CO(3=0, J=3-2) emission line layer is Rshell = 39:5 � 2:9mas (Table 3), that is, 1:3� the radius of the ALMA continuum."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -155894,6 +160454,9 @@ window.ATLAS = {
     "quote": "| 13 CO      | 3 = 0                       | 3 � 2                      | 330:58797          | 11.03                           |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -155972,6 +160535,10 @@ window.ATLAS = {
     "quote": "Additionally, weak CO first overtone band emission is detected where the following 12 CO band heads can be identified: 2-0 (2.294 µm), 3-1 (2.323 µm), 4-2 (2.352 µm), 5-3 (2.383 µm)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT",
+    "Gemini"
+   ],
    "observations": [
     0,
     1,
@@ -156055,6 +160622,9 @@ window.ATLAS = {
     "quote": "We computed both the 12 CO and 13 CO emission spectra."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     2
    ],
@@ -156102,6 +160672,10 @@ window.ATLAS = {
     "quote": "Fig. 12. Detection of a weak TiO band emission in the high-resolution optical spectra of LHA120-S35."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ESO 2.2 m (FEROS)",
+    "du Pont 2.5 m"
+   ],
    "observations": [
     3,
     4
@@ -156164,6 +160738,9 @@ window.ATLAS = {
     "quote": "| α Ori           | 96 (8)                      | 681 (41)                   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -156250,6 +160827,9 @@ window.ATLAS = {
     "quote": "| VY CMa          | 119 (7)                     | 471 (32)                   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -156336,6 +160916,9 @@ window.ATLAS = {
     "quote": "| NML Cyg         | 100 (10)                    | 528 (36)                   |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -156396,6 +160979,9 @@ window.ATLAS = {
     "quote": "Figure 6 shows the interferometer spectra of H2O maser emission observed with one VLBA baseline at all four epochs. The H2O maser emission spans a VLSR range from about -15 to 25 km s-1 ."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLBA"
+   ],
    "observations": [
     0
    ],
@@ -156431,6 +161017,9 @@ window.ATLAS = {
     "quote": "The 43 GHz SiO maser emission toward VX Sgr was weak, and phase referencing with the maser succeeded only for limited times for a few antennas."
    },
    "emission": "maser",
+   "telescopes": [
+    "VLBA"
+   ],
    "observations": [
     1
    ],
@@ -156466,6 +161055,9 @@ window.ATLAS = {
     "quote": "the CO emission originates from a detached rotating ring at 36 kms-1 (Fig. 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -156501,6 +161093,9 @@ window.ATLAS = {
     "quote": "Using the first CO bandhead we find a de-projected rotational velocity of 130 kms-1 (see Fig. 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -156536,6 +161131,9 @@ window.ATLAS = {
     "quote": "From our CRIRES spectra in June 2010 we obtain a de-projected rotational velocity of 86 ± 1 kms-1 (Fig. 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -156598,6 +161196,10 @@ window.ATLAS = {
     "quote": "Despite the time difference of 29 months between the individual observations, we obtained from both spectra the same rotational velocity of 53 kms-1 , indicating that the molecular ring is stable."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT",
+    "Gemini"
+   ],
    "observations": [
     0,
     1
@@ -156657,6 +161259,9 @@ window.ATLAS = {
     "quote": "who identified a detached rotating ring at 91.5 kms-1 (see in Fig. 1 this model on top the CRIRES spectrum)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -156692,6 +161297,9 @@ window.ATLAS = {
     "quote": "In Fig. 1 we present the, rather noisy, CRIRES spectrum of MWC 137 with a model for the CO originating from a rotating ring at 84 kms-1 (Muratore et al. 2015)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -156727,6 +161335,9 @@ window.ATLAS = {
     "quote": "In the current work we report for the first time the unequivocal detection of CO band emission, modeled with a rotating ring at 11±1 kms-1 (Fig. 1)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -156762,6 +161373,9 @@ window.ATLAS = {
     "quote": "From our CRIRES data (2009-12-02) we model the CO emission from a rotating ring at 19 ± 1 km s-1 (Fig. 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLT"
+   ],
    "observations": [
     0
    ],
@@ -156797,6 +161411,9 @@ window.ATLAS = {
     "quote": "We report two stars, J013248.26+303950.4 and J013442.14+303216.0, showing absence of the CO molecule."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -156846,6 +161463,9 @@ window.ATLAS = {
     "quote": "The infrared spectrum of J013333.22+303343.4 is one of the few of the candidate B[e]SGs showing the CO band heads in absorption."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -156893,6 +161513,9 @@ window.ATLAS = {
     "quote": "The carbon isotope 13C is present, however, due to the low S/N ratio we can not resolve a 12CO/13CO lower than 10."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -156968,6 +161591,9 @@ window.ATLAS = {
     "quote": "Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -157051,6 +161677,9 @@ window.ATLAS = {
     "quote": "This code has been advanced by Kraus (2009) to include the emission from the isotope 13CO, for which we see clear indication in the spectra of both stars."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -157098,6 +161727,9 @@ window.ATLAS = {
     "quote": "We report two stars, J013248.26+303950.4 and J013442.14+303216.0, showing absence of the CO molecule."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -157173,6 +161805,9 @@ window.ATLAS = {
     "quote": "Two of our objects (J013406.63+304147.8 and J013235.25+303017.6) display CO bands and lines from the hydrogen Pfund series in emission (Fig. 4)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -157256,6 +161891,9 @@ window.ATLAS = {
     "quote": "This code has been advanced by Kraus (2009) to include the emission from the isotope 13CO, for which we see clear indication in the spectra of both stars."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -157315,6 +161953,9 @@ window.ATLAS = {
     "quote": "Pure absorption is seen in lines of SO2 and NS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -157374,6 +162015,9 @@ window.ATLAS = {
     "quote": "Pure absorption is seen in lines of SO2 and NS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -157446,6 +162090,9 @@ window.ATLAS = {
     "quote": "Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -157531,6 +162178,9 @@ window.ATLAS = {
     "quote": "Mixed absorption and emission profiles are seen in lines of SO and in CO 3-2."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -157601,6 +162251,9 @@ window.ATLAS = {
     "quote": "In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -157660,6 +162313,9 @@ window.ATLAS = {
     "quote": "In the same spectrum, we see pure emission features of CO, SO, SiS, and SiO arising in gas of higher excitation"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -157707,6 +162363,9 @@ window.ATLAS = {
     "quote": "We extracted and examined molecular spectra of several species (e.g., CO 3-2 and HCO + 4-3) in apertures placed at the location of the main continuum clumps."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -157758,6 +162417,9 @@ window.ATLAS = {
     "quote": "We identify VO bandheads of the B4Π-X4Σ electronic transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "HST"
+   ],
    "observations": [
     0,
     1
@@ -157840,6 +162502,9 @@ window.ATLAS = {
     "quote": "For TiO, the A3Φ-X3∆ electronic band is prominent with numerous sharp R-branch (∆ J = +1) bandheads with less intense P and Q features arising from the (0,1), (1,2) and (2,3) vibrational sequence."
    },
    "emission": "thermal",
+   "telescopes": [
+    "HST"
+   ],
    "observations": [
     0,
     1
@@ -157940,6 +162605,10 @@ window.ATLAS = {
     "quote": "The merged interferometric maps obtained for AFGL 2233 for the CO J=1-0 and J=2-1 transitions are presented in Figures 1 and 2, respectively, while those corresponding to IRC +10401 are shown in Figures 3 and 4."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m",
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1,
@@ -158055,6 +162724,10 @@ window.ATLAS = {
     "quote": "The merged interferometric maps obtained for AFGL 2233 for the CO J=1-0 and J=2-1 transitions are presented in Figures 1 and 2, respectively, while those corresponding to IRC +10401 are shown in Figures 3 and 4."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m",
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1,
@@ -158253,6 +162926,9 @@ window.ATLAS = {
     "quote": "We found significant emission of CO and 13CO J = 1 ! 0 and J = 2 ! 1 in the velocity range (+13.4, +17.4) kms�1 , tracing a structure with a clear circumstellar distribution."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -158464,6 +163140,9 @@ window.ATLAS = {
     "quote": "We found significant emission of CO and 13CO J = 1 ! 0 and J = 2 ! 1 in the velocity range (+13.4, +17.4) kms�1 , tracing a structure with a clear circumstellar distribution."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -158559,6 +163238,9 @@ window.ATLAS = {
     "quote": "However, the non-detection of C18O in the structure supports the 13CO overproduction hypothesis."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -158592,6 +163274,9 @@ window.ATLAS = {
     "quote": "C18O was detected only towards the southeast of the source, and C17O was not detected at any position."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -158667,6 +163352,9 @@ window.ATLAS = {
     "quote": "In particular, we detected a bright CO clump, as bright as the central source in the line, at 1.80 arcsec south-west from the star, in the blue channel maps."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0
    ],
@@ -158763,6 +163451,9 @@ window.ATLAS = {
     "quote": "Our best PAMPERO fit model for α Sco shows a total thickness of 0.7R⋆ for 7 layers each with a thickness of 0.1R⋆."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -158828,6 +163519,9 @@ window.ATLAS = {
     "quote": "VX Sgr and U Her: These are the highly variable (�V > 7.0) longest-period pulsators (P > 400 days). Strong emission from all four lines is detected."
    },
    "emission": "maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     0,
     1
@@ -158917,6 +163611,9 @@ window.ATLAS = {
     "quote": "| CO 4-3           | 3.77 (0.36) K"
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     1
    ],
@@ -158997,6 +163694,9 @@ window.ATLAS = {
     "quote": "| 29 SiO 11-10 v=0 | ... (0.54) K"
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     1
    ],
@@ -159032,6 +163732,9 @@ window.ATLAS = {
     "quote": "| SiO 11-10 v=1    | ... (27.9) Jy"
    },
    "emission": "maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     1
    ],
@@ -159067,6 +163770,9 @@ window.ATLAS = {
     "quote": "4 VX Sgr 18-May-2015\nCO 4-3\nSO/29SiO v0"
    },
    "emission": "thermal",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     1
    ],
@@ -159148,6 +163854,9 @@ window.ATLAS = {
     "quote": "The observed intensity distribution of 12 CO J = 2-1 emission peaks in three principal velocity ranges, centered at -70, -5, and +70 km s -1 (±10 km s -1 ), spanning a full-width at zero intensity (FWZI) range of -150 to +150 km s -1 ; see Figure 1."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -159294,6 +164003,10 @@ window.ATLAS = {
     "quote": "We attribute emission and prominent absorption observed at 231.28 GHz to the torsional ground state (νt = 0) transition of CH3OH 102 -93 A - ; see Figure 4."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "Herschel"
+   ],
    "observations": [
     0,
     2
@@ -159444,6 +164157,9 @@ window.ATLAS = {
     "quote": "Figure 6 shows two features in our HIFI spectral scan observations which we identify as H2O 11,0-10,1 556.936 GHz and 20,2-11,1 987.927 GHz transitions."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1,
     2
@@ -159525,6 +164241,9 @@ window.ATLAS = {
     "quote": "The labeled HNCO and CH3OH are tentative identifications."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1,
     2
@@ -159561,6 +164280,9 @@ window.ATLAS = {
     "quote": "No features were detected to within 3σ of the 10 - 50 mK of baseline noise (varying by band)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3
    ],
@@ -159594,6 +164316,9 @@ window.ATLAS = {
     "quote": "We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3
    ],
@@ -159627,6 +164352,9 @@ window.ATLAS = {
     "quote": "We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3
    ],
@@ -159660,6 +164388,9 @@ window.ATLAS = {
     "quote": "We performed a search of all HIFI observations of η Car, taken in most mixer bands, for transitions of CS as well as OCS, H2CS, and C2S that would support an association of 13 CS with the 231 GHz feature."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     3
    ],
@@ -159695,6 +164426,9 @@ window.ATLAS = {
     "quote": "Toward this source, we only detect emission from 30SiO and SiS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SOFIA"
+   ],
    "observations": [
     0
    ],
@@ -159730,6 +164464,9 @@ window.ATLAS = {
     "quote": "Toward this source, we only detect emission from 30SiO and SiS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SOFIA"
+   ],
    "observations": [
     0
    ],
@@ -159806,6 +164543,9 @@ window.ATLAS = {
     "quote": "Similar to the case of IRC+10216, we saw no emission from SiH nor FeH in the O-rich envelope of VY CMa (Fig. 4)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SOFIA"
+   ],
    "observations": [
     0,
     1
@@ -159916,6 +164656,9 @@ window.ATLAS = {
     "quote": "Similar to the case of IRC+10216, we saw no emission from SiH nor FeH in the O-rich envelope of VY CMa (Fig. 4)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SOFIA"
+   ],
    "observations": [
     2
    ],
@@ -159991,6 +164734,9 @@ window.ATLAS = {
     "quote": "Two successive rotational transitions of AlO in the ground vibrational state (N = 8 → 7 at 306 GHz, and N = 9 → 8 at 344 GHz) were covered in the SMA survey, and both were also observed in vibrationally excited levels"
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -160024,6 +164770,9 @@ window.ATLAS = {
     "quote": "The corresponding lines of SO2 are much less prominent in the SMA survey of VY CMa than in the ALMA survey of R Dor, and did not preclude the identification of the N = 9 → 8 transition in the v = 1 level in VY CMa."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SMA"
+   ],
    "observations": [
     0
    ],
@@ -160101,6 +164850,9 @@ window.ATLAS = {
     "quote": "The Kband displays emission lines from the Pfund series ranging from Pf (24) up to Pf (62), weak CO band emission, as well as emission from a few metallic lines."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0,
     1
@@ -160186,6 +164938,9 @@ window.ATLAS = {
     "quote": "The disagreement between model and observations indicates that a significant amount of 13CO is present in the spectrum."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0,
     1
@@ -160234,6 +164989,9 @@ window.ATLAS = {
     "quote": "No traces of emission from the SiO molecule are found (see bottom panel of Fig. 2)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     2
    ],
@@ -160325,6 +165083,10 @@ window.ATLAS = {
     "quote": "The velocity of these four clumps, around ∼-9.4 kms -1 , strongly suggests that they represent the CO(3-2) counterpart of the CO(1-0) structure identified in Paper I as Component 3."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST",
+    "ASTE"
+   ],
    "observations": [
     0,
     1
@@ -160501,6 +165263,11 @@ window.ATLAS = {
     "quote": "As can be seen from the figure, these clumps seem to be part of a larger structure (extending beyond the area covered with ASTE) which very likely corresponds to the molecular emission identified as component 1 in Paper I (see Fig. 2 there)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "SEST",
+    "NANTEN",
+    "ASTE"
+   ],
    "observations": [
     0,
     1,
@@ -160615,6 +165382,9 @@ window.ATLAS = {
     "quote": "It is worth mentioning that no emission of HCO + (4-3) was detected in any velocity range in our data set"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ASTE"
+   ],
    "observations": [
     0
    ],
@@ -160726,6 +165496,9 @@ window.ATLAS = {
     "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1,
     2
@@ -160854,6 +165627,9 @@ window.ATLAS = {
     "quote": "| CO 13CO    | 6.1 (17) 1.5 (17) | Y N          |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -160949,6 +165725,9 @@ window.ATLAS = {
     "quote": "| HCO+       | 1.0 (14)          | Y            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161032,6 +165811,9 @@ window.ATLAS = {
     "quote": "| H13CO+     | 6.0 (13)          | N            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161118,6 +165900,9 @@ window.ATLAS = {
     "quote": "| CH         | 3.0 (15)          | N            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161203,6 +165988,9 @@ window.ATLAS = {
     "quote": "| CH+        | 7.5 (14)          | Y            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161261,6 +166049,9 @@ window.ATLAS = {
     "quote": "CH+ (1−0)\n13−CH+ (1−0)\nN2H+ (10−9)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161308,6 +166099,9 @@ window.ATLAS = {
     "quote": "Similarly, SiO has been included in the model, but is not detected in our Herschel spectra or reported in ground-based observations."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161389,6 +166183,9 @@ window.ATLAS = {
     "quote": "only one of these, the ortho-H2O 312 - 303 line at 36.604 cm-1 (1097.36 GHz), is free of blending with a strong line of a different but otherwise well-identified species."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161475,6 +166272,9 @@ window.ATLAS = {
     "quote": "| HCl        | 5.4 (14)          | N            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161534,6 +166334,9 @@ window.ATLAS = {
     "quote": "HCO+ (14−13)\nH−37−Cl (2−1)\nHCl (2−1)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161640,6 +166443,9 @@ window.ATLAS = {
     "quote": "The NH N = 2-1 transition is absent in the background, but detected by the strongest J = 3-2 spin-rotational component at 153.56 µm in the central region (Table 2) and the surrounding Homunculus."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1
@@ -161733,6 +166539,9 @@ window.ATLAS = {
     "quote": "NH2 4(22)−4(13)\nNH+ (3/2−1/2)\nNH2 2(20)−2(11)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -161813,6 +166622,9 @@ window.ATLAS = {
     "quote": "The NH2 is a first detection in η Car."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -161916,6 +166728,9 @@ window.ATLAS = {
     "quote": "two weak line complexes of NH2 (152.80 and 159.75 µm) and one weak line complex of NH3 (127.11µm) are detected (see Table 2)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0,
     1,
@@ -161987,6 +166802,9 @@ window.ATLAS = {
     "quote": "a weak, low significance identification of 15NH3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -162060,6 +166878,9 @@ window.ATLAS = {
     "quote": "| N2H+       | 4.2 (14)          | Y            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -162167,6 +166988,9 @@ window.ATLAS = {
     "quote": "| CN         | 1.2 (15)          | N            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -162271,6 +167095,9 @@ window.ATLAS = {
     "quote": "| 13CN       | 7.5 (14)          | N            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -162367,6 +167194,9 @@ window.ATLAS = {
     "quote": "| HCN        | 4.0 (14)          | Y            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -162463,6 +167293,9 @@ window.ATLAS = {
     "quote": "| H13CN      | 2.5 (14)          | N            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -162560,6 +167393,9 @@ window.ATLAS = {
     "quote": "| HNC        | 2.7 (14)          | Y            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -162656,6 +167492,9 @@ window.ATLAS = {
     "quote": "| HN13C      | 1.7 (14)          | N            |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     1
    ],
@@ -162715,6 +167554,9 @@ window.ATLAS = {
     "quote": "Four weak features of rotational doublets of the hydroxyl radical OH at 84.415/84.615 µm and 119.245/119.416 µm have been detected in the central spectrum."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -162777,6 +167619,9 @@ window.ATLAS = {
     "quote": "Emission from CH3OH 7+4 -8+5 E1 vt = 1 - 0 is tentatively identified at 69.00 µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     0
    ],
@@ -162868,6 +167713,9 @@ window.ATLAS = {
     "quote": "Such variations correlated with the CO optical depth point towards a molecular shell above the photosphere as previously evidenced"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -162930,6 +167778,9 @@ window.ATLAS = {
     "quote": "Such a feature has also been observed in Betelgeuse (Montargès et al. 2014) and other RSGs (Arroyo-Torres et al. 2013, 2015) and it can be attributed to the presence of H2O (Montargès et al. 2014)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -163031,6 +167882,9 @@ window.ATLAS = {
     "quote": "These include features of common oxides, SiO, CO, SO (along with 34 SO), and SO2, and of H2S."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163123,6 +167977,9 @@ window.ATLAS = {
     "quote": "We additionally tentatively detected rare isotopologues of 13 CO and 29 SiS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163172,6 +168029,9 @@ window.ATLAS = {
     "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163219,6 +168079,9 @@ window.ATLAS = {
     "quote": "Emission of the SiO 5-4 line is nearly equally bright and extended as that of CO 2-1."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163254,6 +168117,9 @@ window.ATLAS = {
     "quote": "The SO emission is concentrated north-east from the position of V838Mon and only weak emission is seen west of component M."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163289,6 +168155,9 @@ window.ATLAS = {
     "quote": "A similar emission distribution is seen in the corresponding line of 34 SO, but at a much lower S/N."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163325,6 +168194,9 @@ window.ATLAS = {
     "quote": "The emission region corresponding to the blend of SO2 and H2S has very similar characteristics to that of AlOH."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163360,6 +168232,9 @@ window.ATLAS = {
     "quote": "The emission region corresponding to the blend of SO2 and H2S has very similar characteristics to that of AlOH."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163395,6 +168270,9 @@ window.ATLAS = {
     "quote": "A newly detected species is AlOH which is observed through its J=7-6 transition (Apponi et al. 1993)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163430,6 +168308,9 @@ window.ATLAS = {
     "quote": "We additionally tentatively detected rare isotopologues of 13 CO and 29 SiS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -163471,6 +168352,10 @@ window.ATLAS = {
     "quote": "With the new APEX observations reported here, all ten of transitions listed in Table 2 have now been detected toward VY CMa."
    },
    "emission": "maser",
+   "telescopes": [
+    "APEX",
+    "Effelsberg"
+   ],
    "observations": [
     0,
     1,
@@ -163508,6 +168393,9 @@ window.ATLAS = {
     "quote": "one can notice the very faint contribution of the SiO line at velocities < 15 km s-1 , lower than any H2O emission."
    },
    "emission": "maser",
+   "telescopes": [
+    "APEX"
+   ],
    "observations": [
     1
    ],
@@ -163557,6 +168445,9 @@ window.ATLAS = {
     "quote": "The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -163656,6 +168547,9 @@ window.ATLAS = {
     "quote": "For SO, SO2, CS, and CO, a three-component fit was carried out, with central (spherical, as described), blueshifted and redshifted features (Adande et al. 2013)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -163763,6 +168657,9 @@ window.ATLAS = {
     "quote": "The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -163846,6 +168743,9 @@ window.ATLAS = {
     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -163916,6 +168816,9 @@ window.ATLAS = {
     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164013,6 +168916,9 @@ window.ATLAS = {
     "quote": "The asymmetric outflows are best traced in SO2 and SO, as for VY CMa."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164108,6 +169014,9 @@ window.ATLAS = {
     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164209,6 +169118,9 @@ window.ATLAS = {
     "quote": "Nevertheless, both line profiles exhibit a blueshifted spike-like component near -20kms -1 and a broader redshifted feature at ∼15kms -1 , as well as more symmetric emission at the LSR velocity of the star."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164300,6 +169212,9 @@ window.ATLAS = {
     "quote": "|        5 | CS         | 1             | 3.0 × 10     |           -8 | 170               | 1.4              |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164392,6 +169307,9 @@ window.ATLAS = {
     "quote": "For SO, SO2, CS, and CO, a three-component fit was carried out, with central (spherical, as described), blueshifted and redshifted features (Adande et al. 2013)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164491,6 +169409,9 @@ window.ATLAS = {
     "quote": "including the carbon-bearing species CO, HCN, HCO + , CN, and HNC"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164574,6 +169495,9 @@ window.ATLAS = {
     "quote": "New identifications include NaCl, AlO, and NS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164657,6 +169581,9 @@ window.ATLAS = {
     "quote": "sulfur- and silicon-containing compounds H2S, SO, SO2, SiO, and SiS; and more exotic NaCl and AlO"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164740,6 +169667,9 @@ window.ATLAS = {
     "quote": "New identifications include NaCl, AlO, and NS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164823,6 +169753,9 @@ window.ATLAS = {
     "quote": "While the PN transition appears Gaussian in shape, the two stronger SO2 lines"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164906,6 +169839,9 @@ window.ATLAS = {
     "quote": "|       11 | PO b       | 4             | 1.0 × 10     |           -8 | 280               | 2.3              |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -164989,6 +169925,9 @@ window.ATLAS = {
     "quote": "New identifications include NaCl, AlO, and NS."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -165074,6 +170013,9 @@ window.ATLAS = {
     "quote": "The off-scale lines are CO (J=2→1), HCN (J=3→2), and SiO (J=5→4, 6→5)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -165157,6 +170099,9 @@ window.ATLAS = {
     "quote": "including the carbon-bearing species CO, HCN, HCO + , CN, and HNC"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -165260,6 +170205,9 @@ window.ATLAS = {
     "quote": "HCO + is blended with SO2 in this survey, but other uncontaminated transitions appear to be present only in the asymmetric flows (Pulliam et al. 2011)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -165332,6 +170280,9 @@ window.ATLAS = {
     "quote": "|       17 | H2O        | 1             | L            |              | L                 | L                |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -165453,6 +170404,10 @@ window.ATLAS = {
     "quote": "By means of CO and 13 CO ALMA/ACA data, we report the detection of a molecular ring-like structure around AG Car, confirming the hypothesis by Nota et al. (2002)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "APEX"
+   ],
    "observations": [
     0,
     1
@@ -165614,6 +170569,9 @@ window.ATLAS = {
     "quote": "In the 13 CO 𝐽 � 2 � 1 integrated intensity map (not shown), only the lobes of the structure are visible, with an S/N ratio slightly above 5 𝜎."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -165694,6 +170652,9 @@ window.ATLAS = {
     "quote": "the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -165731,6 +170692,9 @@ window.ATLAS = {
     "quote": "The wind kinematic plots also show that the SiO velocities are greater than than those of CO in 15 of the 17 ATOMIUM sources (i.e., all sources except π1 Gru and RW Sco)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -165767,6 +170731,9 @@ window.ATLAS = {
     "quote": "| AH Sco(d)    | 23.0 (8)                 | -                        |               35.4 |                  52.0 | HCN J=3-2                  |                   5.8 | TiO v=1 Ω=1 J=7-6           |              3.8 | 5.0±0.9  |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -165803,6 +170770,9 @@ window.ATLAS = {
     "quote": "| AH Sco(d)    | 23.0 (8)                 | -                        |               35.4 |                  52.0 | HCN J=3-2                  |                   5.8 | TiO v=1 Ω=1 J=7-6           |              3.8 | 5.0±0.9  |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -165839,6 +170809,9 @@ window.ATLAS = {
     "quote": "Since the 12CO v=0 J=2-1 remains undetected in the medium-resolution data, the CO extent is deduced from the high-resolution data."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -165875,6 +170848,9 @@ window.ATLAS = {
     "quote": "Hence the CO extent plotted in Fig. C.12 is deduced from the high resolution data and some rotational transitions of SiO in the vibrational ground state which trace larger emission zones."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -165911,6 +170887,9 @@ window.ATLAS = {
     "quote": "| KWSgr(c,d)   | 27.0 (10)                | -                        |               27.7 |                  34.0 | SiO J=5-4                  |                   3.9 | 29Si34S J = 13 - 12         |              7.9 | -        |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -165947,6 +170926,9 @@ window.ATLAS = {
     "quote": "the three red supergiants in the sample (AH Sco, KW Sgr, and VX Sgr) have the largest CO velocities."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1,
@@ -165985,6 +170967,9 @@ window.ATLAS = {
     "quote": "12CO v=0 J=2-1 and 28SiO v=0 J=5-4 wind velocities of R Hya, π1 Gru, R Aql, IRC-10529, IRC+10011, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1,
@@ -166022,6 +171007,9 @@ window.ATLAS = {
     "quote": "| VX Sgr       | 24.3 (5)                 | 32.9                     |               34.4 |                  66.5 | HCN J=3-2                  |                   4.0 | 34SO2 242,22-241,23         |              3.9 | 2.2±0.5  |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -166058,6 +171046,9 @@ window.ATLAS = {
     "quote": "| VX Sgr       | 24.3 (5)                 | 32.9                     |               34.4 |                  66.5 | HCN J=3-2                  |                   4.0 | 34SO2 242,22-241,23         |              3.9 | 2.2±0.5  |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -166123,6 +171114,9 @@ window.ATLAS = {
     "quote": "The TiO molecule exhibits numerous features in the intensity and polarized spectrum of VY CMa."
    },
    "emission": "thermal",
+   "telescopes": [
+    "CFHT"
+   ],
    "observations": [
     0
    ],
@@ -166170,6 +171164,9 @@ window.ATLAS = {
     "quote": "In Figure 1 we show the spectra of Stokes I, Q, and U in the wavelength region containing the bands of ScO at 6037 and 6080 Å"
    },
    "emission": "thermal",
+   "telescopes": [
+    "CFHT"
+   ],
    "observations": [
     0
    ],
@@ -166205,6 +171202,9 @@ window.ATLAS = {
     "quote": "As shown in Table 1, most of the molecular bands of ScO, TiO, and VO are redshifted with respect to the central red supergiant star VY CMa."
    },
    "emission": "thermal",
+   "telescopes": [
+    "CFHT"
+   ],
    "observations": [
     0
    ],
@@ -166267,6 +171267,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166325,6 +171328,9 @@ window.ATLAS = {
     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166404,6 +171410,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166474,6 +171483,9 @@ window.ATLAS = {
     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166509,6 +171521,9 @@ window.ATLAS = {
     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166545,6 +171560,9 @@ window.ATLAS = {
     "quote": "| 242,095.0             | Si 18 O    | J = 6 → 5                     | Spherical      | 0.004 ± 0.001             | 33.2 ± 5.0           | -0.3 ± 5.0        |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166625,6 +171643,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166711,6 +171732,9 @@ window.ATLAS = {
     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166773,6 +171797,9 @@ window.ATLAS = {
     "quote": "| 245,088.4                    | 30 SiS                  | J = 14 → 13                     | Spherical                     | 0.003 ± 0.002                             | 24.9 ± 5.0                       | -3.0 ± 5.0                       |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166836,6 +171863,9 @@ window.ATLAS = {
     "quote": "| 229,500.8             | Si 34 S    | J = 13 → 12                   | Spherical      | 0.002 ± 0.001             | 25.2 ± 5.2           | -1.3 ± 5.2        |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166914,6 +171944,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -166973,6 +172006,9 @@ window.ATLAS = {
     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167062,6 +172098,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167121,6 +172160,9 @@ window.ATLAS = {
     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167156,6 +172198,9 @@ window.ATLAS = {
     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167218,6 +172263,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167303,6 +172351,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167388,6 +172439,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167444,6 +172498,9 @@ window.ATLAS = {
     "quote": "It is also noteworthy that a major transition of NO exists in the 1 mm band, but is not observed, while lines of NS have been detected."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167525,6 +172582,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167599,6 +172659,9 @@ window.ATLAS = {
     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167662,6 +172725,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167750,6 +172816,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167835,6 +172904,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167894,6 +172966,9 @@ window.ATLAS = {
     "quote": "| 268,149.2           | H2O v2 = 2    | JKa,Kc = 65,2 → 74,3                 | Combined                | ∼0.002                                  | ∼34                   | ∼-1                               |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -167956,6 +173031,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -168068,6 +173146,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -168148,6 +173229,9 @@ window.ATLAS = {
     "quote": "A number of isotopologues were also identified: 13 CO, H 13 CN, 29 SiS, 30 SiS, Si 34 S, 29 SiO, 30 SiO, Si 18 O, 34 SO, 34 SO2, SO 18 O, and Na 37 Cl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -168210,6 +173294,9 @@ window.ATLAS = {
     "quote": "Common species such as CO, CS, SiO, SiS, SO, SO2, H2S, H2O, HCN, HNC, HCO + , and CN are present in the survey, along with the more exotic species AlO, NaCl, NS, PN, and PO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -168282,6 +173369,9 @@ window.ATLAS = {
     "quote": "Note that the one identified HCO + transition in the survey (J=3→2), is blended with SO2; confirming lines were observed by Pulliam et al. (2011)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -168402,6 +173492,9 @@ window.ATLAS = {
     "quote": "We report SiO J = 5 → 4, SiS J = 12 → 11 and SiN N = 5 → 4 emission in the equatorial region of the Homunculus nebula"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -168560,6 +173653,9 @@ window.ATLAS = {
     "quote": "SiS is detected towards clumps C, D, E, F, G, H, J and L, whereas SiN is only found in positions D, F, G and H."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -168689,6 +173785,9 @@ window.ATLAS = {
     "quote": "SiS is detected towards clumps C, D, E, F, G, H, J and L, whereas SiN is only found in positions D, F, G and H."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -168813,6 +173912,9 @@ window.ATLAS = {
     "quote": "we identified emission from five molecules, namely SiO, SiS, SiN, 13CO and 13CN."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -168928,6 +174030,9 @@ window.ATLAS = {
     "quote": "we identified emission from five molecules, namely SiO, SiS, SiN, 13CO and 13CN."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -169006,6 +174111,9 @@ window.ATLAS = {
     "quote": "In particular, SO2, one of the main reservoirs of sulphur in AGB stars (Danilovich et al. 2016), has not yet been detected towards η Car."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -169053,6 +174161,9 @@ window.ATLAS = {
     "quote": "the non-detection of the 100,10 → 90,9 transition of the presumably more abundant isotopologue SiC2 at 220.773 GHz makes this identification highly unlikely"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -169128,6 +174239,9 @@ window.ATLAS = {
     "quote": "In particular, we detect emission from the 12CO and 13CO molecular bands."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -169211,6 +174325,9 @@ window.ATLAS = {
     "quote": "Our high-quality K-band spectrum of HD 269953 reveals molecular emission from 12CO, the isotope 13CO, and a zoo of tiny emission lines that we identified as from water vapor."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -169285,6 +174402,9 @@ window.ATLAS = {
     "quote": "this is to our knowledge the first detection of water vapor from an evolved massive star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -169390,6 +174510,11 @@ window.ATLAS = {
     "quote": "We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "JCMT",
+    "OSO 20 m"
+   ],
    "observations": [
     0,
     1,
@@ -169466,6 +174591,11 @@ window.ATLAS = {
     "quote": "We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "JCMT",
+    "OSO 20 m"
+   ],
    "observations": [
     0,
     1,
@@ -169521,6 +174651,10 @@ window.ATLAS = {
     "quote": "In the combined OSO and HIFI datasets, we investigated five 28 SiO emission lines"
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "Herschel",
+    "OSO 20 m"
+   ],
    "observations": [
     0,
     2
@@ -169585,6 +174719,10 @@ window.ATLAS = {
     "quote": "Clear fits to three components were found across all lines from 29 SiO and 30 SiO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "OSO 20 m"
+   ],
    "observations": [
     0,
     2
@@ -169634,6 +174772,10 @@ window.ATLAS = {
     "quote": "Clear fits to three components were found across all lines from 29 SiO and 30 SiO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "OSO 20 m"
+   ],
    "observations": [
     0,
     2
@@ -169685,6 +174827,10 @@ window.ATLAS = {
     "quote": "We also detected 12 CO and H 12 CN, and their isotopologues 13 CO and H 13 CN."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "OSO 20 m"
+   ],
    "observations": [
     0,
     2
@@ -169733,6 +174879,9 @@ window.ATLAS = {
     "quote": "The emission from H 13 CN 𝐽 � 1 � 0 in the OSO observations (Fig. B11) could be fit with strong blue- and red-shifted components."
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -169789,6 +174938,9 @@ window.ATLAS = {
     "quote": "For the thermal emission lines of H 16 2 O, 𝑣m�b was found to range from �13 to �7kms �1 and 𝑣m�r was found to range from 5 to 23kms �1 ."
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2
    ],
@@ -169836,6 +174988,9 @@ window.ATLAS = {
     "quote": "The emission from p-H 18 2 O 𝐽𝐾a�𝐾c � 11�1 � 00�0 �𝑣2 � 1� was found to be dominated by the central component"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2
    ],
@@ -169877,6 +175032,10 @@ window.ATLAS = {
     "quote": "We reproduced all SO emission lines well with three components."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "OSO 20 m"
+   ],
    "observations": [
     0,
     2
@@ -169915,6 +175074,9 @@ window.ATLAS = {
     "quote": "All three detected transitions of SO2 contain strong blue-shifted components"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -169950,6 +175112,9 @@ window.ATLAS = {
     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -169985,6 +175150,9 @@ window.ATLAS = {
     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2
    ],
@@ -170020,6 +175188,9 @@ window.ATLAS = {
     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2
    ],
@@ -170055,6 +175226,9 @@ window.ATLAS = {
     "quote": "We find that the observed emission profiles of SiS, NH3, H2S and OH 6 are well reproduced with multi-component fits"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel"
+   ],
    "observations": [
     2
    ],
@@ -170088,6 +175262,10 @@ window.ATLAS = {
     "quote": "analysing emission from e.g. C 18 O and Si 18 O, which were not detected in the OSO and HIFI spectra"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "OSO 20 m"
+   ],
    "observations": [
     0,
     2
@@ -170122,6 +175300,10 @@ window.ATLAS = {
     "quote": "analysing emission from e.g. C 18 O and Si 18 O, which were not detected in the OSO and HIFI spectra"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Herschel",
+    "OSO 20 m"
+   ],
    "observations": [
     0,
     2
@@ -170158,6 +175340,9 @@ window.ATLAS = {
     "quote": "| 30 SiO    | 𝐽 � 2 � 1            |          6.1 |            84746.166 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170193,6 +175378,9 @@ window.ATLAS = {
     "quote": "| 29 SiO    | 𝐽 � 2 � 1            |          6.2 |            85759.194 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170228,6 +175416,9 @@ window.ATLAS = {
     "quote": "| 28 SiO    | 𝐽 � 2 � 1            |          6.3 |            86846.985 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170263,6 +175454,9 @@ window.ATLAS = {
     "quote": "| H 13 CN   | 𝐽 � 1 � 0            |          4.1 |            86339.921 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170298,6 +175492,9 @@ window.ATLAS = {
     "quote": "| H 12 CN   | 𝐽 � 1 � 0            |          4.3 |            88631.602 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170333,6 +175530,9 @@ window.ATLAS = {
     "quote": "| HNC       | 𝐽 � 1 � 0            |          4.4 |            90663.568 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170368,6 +175568,9 @@ window.ATLAS = {
     "quote": "| CS        | 𝐽 � 2 � 1            |          7.1 |            97980.953 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170404,6 +175607,9 @@ window.ATLAS = {
     "quote": "| SO        | 𝑁𝐽 � 23 � 12         |          9.2 |            99299.870 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170439,6 +175645,9 @@ window.ATLAS = {
     "quote": "| SO2       | 𝐽𝐾a�𝐾c � 31�3 � 20�2 |          7.7 |           104029.418 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170474,6 +175683,9 @@ window.ATLAS = {
     "quote": "| 13 CO     | 𝐽 � 1 � 0            |          5.3 |           110201.354 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170509,6 +175721,9 @@ window.ATLAS = {
     "quote": "| 12 CO     | 𝐽 � 1 � 0            |          5.5 |           115271.202 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170542,6 +175757,9 @@ window.ATLAS = {
     "quote": "Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170575,6 +175793,9 @@ window.ATLAS = {
     "quote": "Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170608,6 +175829,9 @@ window.ATLAS = {
     "quote": "Tentative detections of the molecules N2H � , SO2, SiS and PN in the OSO data set are also shown"
    },
    "emission": "thermal",
+   "telescopes": [
+    "OSO 20 m"
+   ],
    "observations": [
     0
    ],
@@ -170645,6 +175869,9 @@ window.ATLAS = {
     "quote": "we observed that the interferometric maps of NaCl v = 0; 1 and H2S traced the collimated structures A and C observed in previous works"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -170680,6 +175907,9 @@ window.ATLAS = {
     "quote": "Na 37 Cl SO2 p-H2S SiS SiO SiS U SO2 NaCl"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -170715,6 +175945,9 @@ window.ATLAS = {
     "quote": "These structures are also clearly traced by certain species such as H2S or NaCl."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -170750,6 +175983,9 @@ window.ATLAS = {
     "quote": "On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -170788,6 +176024,9 @@ window.ATLAS = {
     "quote": "On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -170823,6 +176062,9 @@ window.ATLAS = {
     "quote": "SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -170858,6 +176100,9 @@ window.ATLAS = {
     "quote": "In particular, SO presents a series of bubble-like structures in its ejecta."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -170897,6 +176142,9 @@ window.ATLAS = {
     "quote": "The emission of SiO and other species such as SO or SO2 is absent in those regions where H2S emission arises"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -170932,6 +176180,9 @@ window.ATLAS = {
     "quote": "On the other hand, the emission from SiO, SiS, SO or 13 CO presents a more extended emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -170967,6 +176218,9 @@ window.ATLAS = {
     "quote": "SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171002,6 +176256,9 @@ window.ATLAS = {
     "quote": "SO SO2 AlOH 13 CO TiO2 Si 33 S o-H2O"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171037,6 +176294,9 @@ window.ATLAS = {
     "quote": "o-H2O U NaCl AlCl SiS SO2 SO2 NaCl SiS PN U SO2 U"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171072,6 +176332,9 @@ window.ATLAS = {
     "quote": "216.20 - 235.45 GHz which covers molecular lines from species such as NaCl, H2S, H2O, SiO, SiS, 13 CO, and PN, among others (Table 1)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171108,6 +176371,9 @@ window.ATLAS = {
     "quote": "We also obtained inteferometric maps of the maser emission of ortho-H2O 55;0 � 64;3, v2 = 1 at 232 GHz."
    },
    "emission": "maser",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171143,6 +176409,9 @@ window.ATLAS = {
     "quote": "For the temperature profile we use R.E., since the temperature inversion would either show depleted CO lines (λ =\n2.29 − 2.7 µm) for the spectra, which do not match with the observations"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -171178,6 +176447,9 @@ window.ATLAS = {
     "quote": "The best fit model for β and γ can reproduce the water features in λ = 2.29 − 2.5 µm with better accuracy than our initial"
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -171213,6 +176485,9 @@ window.ATLAS = {
     "quote": "in the region λ = 2.29 − 2.5 µm. As mentioned, this region not\nonly includes CO but also the presence of water."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -171248,6 +176523,9 @@ window.ATLAS = {
     "quote": "The main difference between both MARCS+wind models can be found in the |V|2 water\nregion at λ = 2.29 − 2.5 µm, where the new γ and β fit better."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -171285,6 +176563,9 @@ window.ATLAS = {
     "quote": "At each epoch intense molecular absorption bands dominate the spectral appearance. Most pronounced are the bands of vanadium oxide (VO) and titanium oxide (TiO)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOT"
+   ],
    "observations": [
     0
    ],
@@ -171320,6 +176601,9 @@ window.ATLAS = {
     "quote": "As for the low-resolution cases, the spectra are dominated by the molecular absorption bands of TiO, and the weakening of these bands with time is clearly seen."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOT"
+   ],
    "observations": [
     0,
     1
@@ -171396,6 +176680,9 @@ window.ATLAS = {
     "quote": "is masing in at least three stars (U Her, AH Sco, and IRC+10011) with brightness temperatures in the range 10 4 to 10 7 K"
    },
    "emission": "thermal_and_maser",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171459,6 +176746,9 @@ window.ATLAS = {
     "quote": "The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171494,6 +176784,9 @@ window.ATLAS = {
     "quote": "There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171530,6 +176823,9 @@ window.ATLAS = {
     "quote": "There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171563,6 +176859,9 @@ window.ATLAS = {
     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171596,6 +176895,9 @@ window.ATLAS = {
     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171644,6 +176946,9 @@ window.ATLAS = {
     "quote": "two stars which are generally line-poor, U Del and the distant SRc variable KW Sgr, are weakly detected at 268.149 GHz only"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171684,6 +176989,9 @@ window.ATLAS = {
     "quote": "| KW Sgr    | SRc M4Ia                    | 17 52 00.7282              | �28 01 20.572                  |              2400 | 5.6 x 10 �6                   | 3.9            | 4.0                     | �4.4                    | y, n                 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171717,6 +177025,9 @@ window.ATLAS = {
     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171750,6 +177061,9 @@ window.ATLAS = {
     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171798,6 +177112,9 @@ window.ATLAS = {
     "quote": "the star with the lowest mass-loss rate, SPav, exhibits as many detected transitions as our highest mass-loss rate star, VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171837,6 +177154,9 @@ window.ATLAS = {
     "quote": "The main sources of OH observed in this work in the �- doubling transitions of the X 2 �3=2, J = 27=2 and 29/2 states are: the SR and Mira variables R Hya, R Aql, S Pav, U Her, and T Mic; and the RSGs AH Sco and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171872,6 +177192,9 @@ window.ATLAS = {
     "quote": "There are two major features in this range, one near 254.217 GHz for the 3 = 0, J = 6 � 5 transition of 30 SiO, and another one around 254.28 GHz corresponding to the 3 = 0, JKa ;Kc = 63;3 � 62;4 transition of SO2"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171909,6 +177232,9 @@ window.ATLAS = {
     "quote": "The weak feature near �20 kms �1 in the 2019 spectrum corresponds to the 3 = 0, JKa;Kc = 95;5 � 104;6 transition of SO2 at 268168.335 MHz"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171942,6 +177268,9 @@ window.ATLAS = {
     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -171975,6 +177304,9 @@ window.ATLAS = {
     "quote": "Using the same line selection criterion as above, there are one H2 17 O and four H2 18 O transitions in our frequency setup. None of them are in the ground vibrational state and no signal was observed in the vicinity of the expected frequencies."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -172107,6 +177439,9 @@ window.ATLAS = {
     "quote": "24 ± 4 | 1.0 ± 0.2 | 0.30 ± 0.06"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -172308,6 +177643,9 @@ window.ATLAS = {
     "quote": "19 ± 5 | 78 ± 22   | 4.7 ± 1.3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -172472,6 +177810,9 @@ window.ATLAS = {
     "quote": "1.39 ± 0.06"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -172600,6 +177941,9 @@ window.ATLAS = {
     "quote": "4.9 ± 0.5"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -172730,6 +178074,9 @@ window.ATLAS = {
     "quote": "5.6 ± 0.2"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -172858,6 +178205,9 @@ window.ATLAS = {
     "quote": "3.9 ± 0.3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -172972,6 +178322,9 @@ window.ATLAS = {
     "quote": "1.9 ± 0.5"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -173083,6 +178436,9 @@ window.ATLAS = {
     "quote": "0.9 ± 0.3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0,
     1
@@ -173195,6 +178551,9 @@ window.ATLAS = {
     "quote": "The most intense lines are HCO + and HCN, two of the most abundant molecules in all environments besides H2 and CO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -173304,6 +178663,9 @@ window.ATLAS = {
     "quote": "Component B is clearly noted in HCO + , HCN, HNC, and the most intense CN and C2H transitions"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -173415,6 +178777,9 @@ window.ATLAS = {
     "quote": "The most intense lines are HCO + and HCN, two of the most abundant molecules in all environments besides H2 and CO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -173524,6 +178889,9 @@ window.ATLAS = {
     "quote": "Component B is clearly noted in HCO + , HCN, HNC, and the most intense CN and C2H transitions"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -173635,6 +179003,9 @@ window.ATLAS = {
     "quote": "component A is more intense in HCO + , HCN, HNC and N2H + , and similar or even less intense in the others"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -173744,6 +179115,9 @@ window.ATLAS = {
     "quote": "Component B is clearly noted in HCO + , HCN, HNC, and the most intense CN and C2H transitions"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -173842,6 +179216,9 @@ window.ATLAS = {
     "quote": "The non-detection of H 13 CO + and N2H + is consistent with the results obtained in the deep on-source integrations, described above."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -173941,6 +179318,9 @@ window.ATLAS = {
     "quote": "The non-detection of H 13 CO + and N2H + is consistent with the results obtained in the deep on-source integrations, described above."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -174054,6 +179434,9 @@ window.ATLAS = {
     "quote": "Besides C 17 O, the largest values are found in C2H and CN, with column densities of the order of 10 13 cm -2 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -174164,6 +179547,9 @@ window.ATLAS = {
     "quote": "Component B is clearly noted in HCO + , HCN, HNC, and the most intense CN and C2H transitions"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -174275,6 +179661,9 @@ window.ATLAS = {
     "quote": "Contrarily, the lowest values are from N2H + , which has only 9 × 10 11 cm -2 in the component A."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -174384,6 +179773,9 @@ window.ATLAS = {
     "quote": "Both components A and B are present in all the spectra, except N2H + , where component B is not detected."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -174497,6 +179889,9 @@ window.ATLAS = {
     "quote": "Besides C 17 O, the largest values are found in C2H and CN, with column densities of the order of 10 13 cm -2 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -174607,6 +180002,9 @@ window.ATLAS = {
     "quote": "Component B is clearly noted in HCO + , HCN, HNC, and the most intense CN and C2H transitions"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -174710,6 +180108,10 @@ window.ATLAS = {
     "quote": "Images for the 12 CO, J = 2→1 and HCN, J = 3→2 lines are shown in Figures 1 and 2, respectively"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -174774,6 +180176,9 @@ window.ATLAS = {
     "quote": "| 13 CO      |           220.399 | J = 2 → 1                |                       1.3 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -174809,6 +180214,10 @@ window.ATLAS = {
     "quote": "HCN emission (Figure 2) is primarily located near the star and appears only faintly in some extended features (Arc 2, NW Arc and NE Arc)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -174844,6 +180253,9 @@ window.ATLAS = {
     "quote": "| H 13 CN    |           259.012 | J = 3 → 2                |                       0.6 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -174879,6 +180291,9 @@ window.ATLAS = {
     "quote": "| SO2        |           251.200 | Jka,kc = 131,13 → 120,12 |                      13.0 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -174914,6 +180329,9 @@ window.ATLAS = {
     "quote": "| SiO        |           260.518 | J = 6 → 5                |                      14.2 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -174949,6 +180367,9 @@ window.ATLAS = {
     "quote": "| PO         |           239.954 | J = 11/2 → 9/2, e; Ω=1/2 |                      11.6 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -174984,6 +180405,9 @@ window.ATLAS = {
     "quote": "| PN         |           234.936 | J = 5 → 4                |                       5.0 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -175019,6 +180443,9 @@ window.ATLAS = {
     "quote": "| NaCl       |           234.252 | J = 18 → 17              |                       1.9 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -175054,6 +180481,9 @@ window.ATLAS = {
     "quote": "| Na 37 Cl   |           267.366 | J = 21 → 20              |                       1.1 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -175089,6 +180519,9 @@ window.ATLAS = {
     "quote": "In Figure 3, many components (more than eight) in the H2O maser spectra span from ∼-10 to ∼23 km s -1 ."
    },
    "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
    "observations": [
     0
    ],
@@ -175127,6 +180560,9 @@ window.ATLAS = {
     "quote": "The SiO masers appeared around the stellar velocity and exhibited a relatively simple spectrum and small time variation compared to the H2O masers (Figure 4)."
    },
    "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
    "observations": [
     1,
     2,
@@ -175217,6 +180653,9 @@ window.ATLAS = {
     "quote": "CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0,
     1
@@ -175351,6 +180790,9 @@ window.ATLAS = {
     "quote": "CO band head emission is detected in both B[e]SGs (black lines in Figure 2) despite the low quality of some of the spectral pieces and some telluric remnants in the red parts of the short wavelength portions (left lower panels)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0,
     1
@@ -175472,6 +180914,9 @@ window.ATLAS = {
     "quote": "The star [FMR2006] 15 shows CO band emission overimposed on the atmospheric spectrum of a presumably late-type star."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -175541,6 +180986,9 @@ window.ATLAS = {
     "quote": "It shows a hotter stellar photosphere along with CO absorption formed in a presumably cooler gas shell or outflow."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -175576,6 +181024,9 @@ window.ATLAS = {
     "quote": "The exception is 6 Cas, which has not been reported previously to have CO bands, and our own observations taken 25 years later also lack any CO band features."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -175611,6 +181062,9 @@ window.ATLAS = {
     "quote": "Since about 1988, the CO features have disappeared from the NIR spectra of V509 Cas, and our spectrum also shows no traces of molecular emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -175673,6 +181127,9 @@ window.ATLAS = {
     "quote": "For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -175732,6 +181189,9 @@ window.ATLAS = {
     "quote": "For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -175794,6 +181254,9 @@ window.ATLAS = {
     "quote": "For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -175852,6 +181315,9 @@ window.ATLAS = {
     "quote": "For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -175914,6 +181380,9 @@ window.ATLAS = {
     "quote": "For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -175972,6 +181441,9 @@ window.ATLAS = {
     "quote": "For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176034,6 +181506,9 @@ window.ATLAS = {
     "quote": "For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176092,6 +181567,9 @@ window.ATLAS = {
     "quote": "For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176154,6 +181632,9 @@ window.ATLAS = {
     "quote": "For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176212,6 +181693,9 @@ window.ATLAS = {
     "quote": "For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176261,6 +181745,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176308,6 +181795,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176357,6 +181847,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176404,6 +181897,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176453,6 +181949,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176500,6 +181999,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176549,6 +182051,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176596,6 +182101,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176645,6 +182153,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176692,6 +182203,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176741,6 +182255,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176788,6 +182305,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176837,6 +182357,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176884,6 +182407,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -176933,6 +182459,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -176980,6 +182509,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -177029,6 +182561,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177076,6 +182611,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -177111,6 +182649,9 @@ window.ATLAS = {
     "quote": "Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177146,6 +182687,9 @@ window.ATLAS = {
     "quote": "No other sources showed either line or had significant continuum detections."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -177210,6 +182754,9 @@ window.ATLAS = {
     "quote": "In particular, we analyse the James Clerk Maxwell Telescope (JCMT) data of α Ori, µ Cep, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0
    ],
@@ -177297,6 +182844,9 @@ window.ATLAS = {
     "quote": "In particular, we analyse the James Clerk Maxwell Telescope (JCMT) data of α Ori, µ Cep, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0
    ],
@@ -177384,6 +182934,9 @@ window.ATLAS = {
     "quote": "In particular, we analyse the James Clerk Maxwell Telescope (JCMT) data of α Ori, µ Cep, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "JCMT"
+   ],
    "observations": [
     0
    ],
@@ -177440,6 +182993,9 @@ window.ATLAS = {
     "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177473,6 +183029,9 @@ window.ATLAS = {
     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177506,6 +183065,9 @@ window.ATLAS = {
     "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177539,6 +183101,9 @@ window.ATLAS = {
     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177576,6 +183141,9 @@ window.ATLAS = {
     "quote": "All sources show vibrationally excited (up to � = 4) lines of SiO except the line-poor KW Sgr (up to � = 2)"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177611,6 +183179,9 @@ window.ATLAS = {
     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177646,6 +183217,9 @@ window.ATLAS = {
     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177679,6 +183253,9 @@ window.ATLAS = {
     "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177715,6 +183292,9 @@ window.ATLAS = {
     "quote": "The line-poor RSG KW Sgr was detected in SO but not in SO2."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177748,6 +183328,9 @@ window.ATLAS = {
     "quote": "The line-poor RSG KW Sgr was detected in SO but not in SO2."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177784,6 +183367,9 @@ window.ATLAS = {
     "quote": "Conversely, the six sources with no detected PO transitions - KW Sgr, π 1 Gru, SV Aqr, U Del, V PsA, and W Aql - also show the fewest detected H2O lines."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177817,6 +183403,9 @@ window.ATLAS = {
     "quote": "Specifically the chlorine-bearing molecules KCl and NaCl are found only in IRC+10011, IRC-10529, and GY Aql."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177850,6 +183439,9 @@ window.ATLAS = {
     "quote": "Specifically the chlorine-bearing molecules KCl and NaCl are found only in IRC+10011, IRC-10529, and GY Aql."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177886,6 +183478,9 @@ window.ATLAS = {
     "quote": "For example, in CO the smallest rmax of 29 R⋆ in the line-poor RSG KW Sgr is much smaller than the next smallest value of 530 R⋆ in AH Sco."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177919,6 +183514,9 @@ window.ATLAS = {
     "quote": "all four sources show their 13 C isotopologues and the CO � = 1 transition"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177955,6 +183553,9 @@ window.ATLAS = {
     "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -177988,6 +183589,9 @@ window.ATLAS = {
     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178027,6 +183631,9 @@ window.ATLAS = {
     "quote": "| AH Sco   | SiO � = 2 J = 5 - 4 |    214.089 | high       | 0.04             |        1.103 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178062,6 +183669,9 @@ window.ATLAS = {
     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178097,6 +183707,9 @@ window.ATLAS = {
     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178130,6 +183743,9 @@ window.ATLAS = {
     "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178163,6 +183779,9 @@ window.ATLAS = {
     "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178196,6 +183815,9 @@ window.ATLAS = {
     "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178229,6 +183851,9 @@ window.ATLAS = {
     "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178264,6 +183889,9 @@ window.ATLAS = {
     "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178301,6 +183929,9 @@ window.ATLAS = {
     "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178338,6 +183969,9 @@ window.ATLAS = {
     "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178371,6 +184005,9 @@ window.ATLAS = {
     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178404,6 +184041,9 @@ window.ATLAS = {
     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178441,6 +184081,9 @@ window.ATLAS = {
     "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178476,6 +184119,9 @@ window.ATLAS = {
     "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178509,6 +184155,9 @@ window.ATLAS = {
     "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178545,6 +184194,9 @@ window.ATLAS = {
     "quote": "PO in the vibrationally excited � = 1 transition, detected in the RSG AH Sco and the AGB stars IRC+10011, IRC10529, R Hya, and S Pav."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178582,6 +184234,9 @@ window.ATLAS = {
     "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178615,6 +184270,9 @@ window.ATLAS = {
     "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178648,6 +184306,9 @@ window.ATLAS = {
     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178681,6 +184342,9 @@ window.ATLAS = {
     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178717,6 +184381,9 @@ window.ATLAS = {
     "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178750,6 +184417,9 @@ window.ATLAS = {
     "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178783,6 +184453,9 @@ window.ATLAS = {
     "quote": "Furthermore, another chlorinebearing molecule, AlCl, is only found in the S-type star W Aql"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178819,6 +184492,9 @@ window.ATLAS = {
     "quote": "all four sources show their 13 C isotopologues and the CO � = 1 transition"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178852,6 +184528,9 @@ window.ATLAS = {
     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178888,6 +184567,9 @@ window.ATLAS = {
     "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178921,6 +184603,9 @@ window.ATLAS = {
     "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178957,6 +184642,9 @@ window.ATLAS = {
     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -178992,6 +184680,9 @@ window.ATLAS = {
     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179027,6 +184718,9 @@ window.ATLAS = {
     "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179060,6 +184754,9 @@ window.ATLAS = {
     "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179109,6 +184806,9 @@ window.ATLAS = {
     "quote": "The high 29 Si/ 30 Si ratio of 4 ± 1 measured in VX Sgr is outside the range of almost all measured Si ratios in evolved stars and in the local galaxy in general."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179156,6 +184856,9 @@ window.ATLAS = {
     "quote": "| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179189,6 +184892,9 @@ window.ATLAS = {
     "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179222,6 +184928,9 @@ window.ATLAS = {
     "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179255,6 +184964,9 @@ window.ATLAS = {
     "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179288,6 +185000,9 @@ window.ATLAS = {
     "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179323,6 +185038,9 @@ window.ATLAS = {
     "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179360,6 +185078,9 @@ window.ATLAS = {
     "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179397,6 +185118,9 @@ window.ATLAS = {
     "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179430,6 +185154,9 @@ window.ATLAS = {
     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179463,6 +185190,9 @@ window.ATLAS = {
     "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179500,6 +185230,9 @@ window.ATLAS = {
     "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179535,6 +185268,9 @@ window.ATLAS = {
     "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179568,6 +185304,9 @@ window.ATLAS = {
     "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179603,6 +185342,9 @@ window.ATLAS = {
     "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179640,6 +185382,9 @@ window.ATLAS = {
     "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179673,6 +185418,9 @@ window.ATLAS = {
     "quote": "Another surprising observation is that TiO extends further out than TiO2 in the only star where TiO2 is detected: the RSG VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179708,6 +185456,9 @@ window.ATLAS = {
     "quote": "OH is detected in 6/17 sources, of which five show both detected � = 0 doublets: R Aql, R Hya, S Pav, T Mic, and VX Sgr."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179741,6 +185492,9 @@ window.ATLAS = {
     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179774,6 +185528,9 @@ window.ATLAS = {
     "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179810,6 +185567,9 @@ window.ATLAS = {
     "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179843,6 +185603,9 @@ window.ATLAS = {
     "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179876,6 +185639,9 @@ window.ATLAS = {
     "quote": "Furthermore, another chlorinebearing molecule, AlCl, is only found in the S-type star W Aql"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -179912,6 +185678,9 @@ window.ATLAS = {
     "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     1
@@ -179948,6 +185717,9 @@ window.ATLAS = {
     "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -179984,6 +185756,9 @@ window.ATLAS = {
     "quote": "Our model matches better the spectra than MARCS at λ > 4.0µm, specifically for AH Sco (Fig. 3), where the SiO features appear in emission and MARCS does not reproduce."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1,
     2
@@ -180021,6 +185796,9 @@ window.ATLAS = {
     "quote": "In Fig. A.8, the depth of the CO bands (λ > 2.3µm) it is not matched by our model, while the same model fits better the MATISSE data (Fig. A.4)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     2
@@ -180057,6 +185835,9 @@ window.ATLAS = {
     "quote": "a possible explanation for this mismatch could be that for increasing ˙M, the models still fail to reproduce the extension of the water or CO layers."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     2
    ],
@@ -180093,6 +185874,9 @@ window.ATLAS = {
     "quote": "The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     1
@@ -180130,6 +185914,9 @@ window.ATLAS = {
     "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     1
@@ -180166,6 +185953,9 @@ window.ATLAS = {
     "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -180202,6 +185992,9 @@ window.ATLAS = {
     "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1,
     2
@@ -180239,6 +186032,9 @@ window.ATLAS = {
     "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     1
@@ -180275,6 +186071,9 @@ window.ATLAS = {
     "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -180311,6 +186110,9 @@ window.ATLAS = {
     "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1,
     2
@@ -180348,6 +186150,9 @@ window.ATLAS = {
     "quote": "V460 Car shows clearly less extended layers compared to the other targets, which could be caused by a lower luminosity and lower mass-loss rate."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0,
     1
@@ -180384,6 +186189,9 @@ window.ATLAS = {
     "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -180420,6 +186228,9 @@ window.ATLAS = {
     "quote": "The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     1,
     2
@@ -180456,6 +186267,9 @@ window.ATLAS = {
     "quote": "µ Cep exhibits two well-separated Zeeman signatures, also red-shifted, but with a low S/N."
    },
    "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
    "observations": [
     0
    ],
@@ -180491,6 +186305,9 @@ window.ATLAS = {
     "quote": "Figure 2 shows the 12CO emission at the clumps in two representative channels."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -180526,6 +186343,9 @@ window.ATLAS = {
     "quote": "In Table 3 we summarize the range of Doppler velocities measured toward each clump in the 12CO and 13CO image cubes."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -180564,6 +186384,9 @@ window.ATLAS = {
     "quote": "This study performed simultaneous VLBI monitoring observations of the 22.2GHz (616-523) H2O and 43.1, 42.8, 86.2, and 129.3GHz (v=1, J=1-0, v=2, J=1-0, v=1, J=2-1, J=3-2) SiO masers toward the red supergiant VX Sgr using KVN."
    },
    "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
    "observations": [
     1,
     2,
@@ -180602,6 +186425,9 @@ window.ATLAS = {
     "quote": "The SiO masers had ring-like structures within the ∼30 mas range, while the H2O masers had asymmetric structures up to ∼350mas."
    },
    "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
    "observations": [
     0
    ],
@@ -180652,6 +186478,10 @@ window.ATLAS = {
     "quote": "the emission of PO is confined to within 0.5″ of the star, or 60 R*, in a roughly circular shape"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -180713,6 +186543,10 @@ window.ATLAS = {
     "quote": "PN emission has almost an identical distribution with a similar elongation."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -180780,6 +186614,10 @@ window.ATLAS = {
     "quote": "However, PN also has weaker emission reaching 1 5 to the southwest, present in an outflow resembling a \"fan\" structure about 2″ across."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -180832,6 +186670,10 @@ window.ATLAS = {
     "quote": "NS (dipole moment: 1.81D) is very prominent in the SW Fan and the four cloudlets and shows a remarkable similarity to PN."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -180867,6 +186709,10 @@ window.ATLAS = {
     "quote": "SiO emission is clearly present in the SW Fan but not in the cloudlets, although it traces other structures."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -180902,6 +186748,10 @@ window.ATLAS = {
     "quote": "Note that the f line has a weak, blue-shifted \"shoulder\" arising from the J = 19 → 18 transition of Na 37 Cl, v = 1."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT / 12 m"
+   ],
    "observations": [
     0
    ],
@@ -180951,6 +186801,9 @@ window.ATLAS = {
     "quote": "Our analysis also shows that the V 2 and ϕ data appear different in the CO bandhead emission lines (λ = 2.31 - 2.38 µm), leading to the detection of an extended circumstellar envelope of size with a diameter of 2.91 ± 0.19 mas."
    },
    "emission": "thermal",
+   "telescopes": [
+    "CHARA"
+   ],
    "observations": [
     0
    ],
@@ -181001,6 +186854,9 @@ window.ATLAS = {
     "quote": "The SiO lines are weak, ≈ 20% of the pseudocontinuum , and are in absorption."
    },
    "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
    "observations": [
     0
    ],
@@ -181050,6 +186906,10 @@ window.ATLAS = {
     "quote": "We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m",
+    "NOEMA / PdBI"
+   ],
    "observations": [
     1,
     2
@@ -181098,6 +186958,10 @@ window.ATLAS = {
     "quote": "We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m",
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     2
@@ -181134,6 +186998,9 @@ window.ATLAS = {
     "quote": "We detect emission from 12 CO and 13 CO and for the first time also from C 18 O towards NML Cyg."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0
    ],
@@ -181170,6 +187037,9 @@ window.ATLAS = {
     "quote": "The SiO v = 0, J = 5 - 4 emission is seen across the range [-62; 55] kms -1 , whereas the SiO v = 1, J = 5 - 4 emission is limited to the range [-37; 46] kms -1 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0
    ],
@@ -181203,6 +187073,9 @@ window.ATLAS = {
     "quote": "This matches the emission peaks of a selection of high-S/N and rather compact molecular emission lines from SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0
    ],
@@ -181240,6 +187113,9 @@ window.ATLAS = {
     "quote": "We find SiS v = 0, J = 12 - 11 emission across [-53, 46] kms -1 and SiS v = 1, J = 12 - 11 emission across [-32, 26] kms -1 ."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181274,6 +187150,9 @@ window.ATLAS = {
     "quote": "This matches the emission peaks of a selection of high-S/N and rather compact molecular emission lines from SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181311,6 +187190,9 @@ window.ATLAS = {
     "quote": "Si33S,v = 2\nNaCl\n34SO2\nSi33S"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181347,6 +187229,10 @@ window.ATLAS = {
     "quote": "Pencil-beam spectra of selected transitions of SO2, SO, H2S, and PN, extracted towards the peak of component A reveal strong emission lines with a lowered emission and even absorption at blue-shifted velocities"
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m",
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     2
@@ -181381,6 +187267,9 @@ window.ATLAS = {
     "quote": "KCl\n34SO\nSiO,v = 1"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181418,6 +187307,10 @@ window.ATLAS = {
     "quote": "We observe that the detected SO2 emission shows a diverse range of behaviour: some transitions show the absorption feature towards the peak of component A mentioned above, whereas others show distinct emission in this same line of sight and velocity range (Fig. 2)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "IRAM 30 m",
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1,
@@ -181453,6 +187346,9 @@ window.ATLAS = {
     "quote": "Na37Cl,v = 1 SO\n34SO2\n34SO2"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181487,6 +187383,9 @@ window.ATLAS = {
     "quote": "KCl,v = 1\nSO17O\nSO2 U"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181523,6 +187422,9 @@ window.ATLAS = {
     "quote": "We find that the H2S emitting region is strongly correlated with the continuum emission presented in Sect. 3 and only extends somewhat beyond that, out to a distance of ≈ 1 ′′ .4 from the star"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0
    ],
@@ -181556,6 +187458,9 @@ window.ATLAS = {
     "quote": "The morphology of the emission from H2S and H 33 2 S traces the location of component A, the 'bridge' fromA to B, and, finally, the location of component B"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181592,6 +187497,9 @@ window.ATLAS = {
     "quote": "Pencil-beam spectra of selected transitions of SO2, SO, H2S, and PN, extracted towards the peak of component A reveal strong emission lines"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     1
    ],
@@ -181631,6 +187539,9 @@ window.ATLAS = {
     "quote": "Here, KCl and its isotopologue K 37 Cl are have been identified for the first time around an M-type (carbon-poor) supergiant."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181669,6 +187580,9 @@ window.ATLAS = {
     "quote": "Here, KCl and its isotopologue K 37 Cl are have been identified for the first time around an M-type (carbon-poor) supergiant."
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181709,6 +187623,9 @@ window.ATLAS = {
     "quote": "NaCl,v = 4 Na37Cl,v = 1 SO"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181746,6 +187663,9 @@ window.ATLAS = {
     "quote": "SiS,v = 2\nNa37Cl\nNaCl,v = 3"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181780,6 +187700,9 @@ window.ATLAS = {
     "quote": "NaCl,v = 2\nTiO2\nKCl,v = 1"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181814,6 +187737,9 @@ window.ATLAS = {
     "quote": "KCl,v = 3\nOCS\nNaCl,v = 1"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181848,6 +187774,9 @@ window.ATLAS = {
     "quote": "SO2 SO2, 2 = 1\nAlOH\nK37Cl,v = 2"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181882,6 +187811,9 @@ window.ATLAS = {
     "quote": "OCS\n13CS\nNaCl,v = 1 o-H2O, 2 = 1"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     0,
     1
@@ -181919,6 +187851,9 @@ window.ATLAS = {
     "quote": "coincide with the northern portion of component A and the region where we detect thermal H2O and SiO emission"
    },
    "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
    "observations": [
     1
    ],
@@ -182020,6 +187955,9 @@ window.ATLAS = {
     "quote": "With a maximum radius of ∼7.5 ′′ , the integrated 12 CO emission is significantly more extended than SiO."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -182112,6 +188050,9 @@ window.ATLAS = {
     "quote": "However, comparison of the 13 CO and 12 CO emission across the high signal-to-noise ratio channels free of ISM contamination leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     1
    ],
@@ -182147,6 +188088,9 @@ window.ATLAS = {
     "quote": "SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape."
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0,
     1
@@ -182183,6 +188127,9 @@ window.ATLAS = {
     "quote": "| 12CO       | J = 2 → 1                | All                     |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -182218,6 +188165,9 @@ window.ATLAS = {
     "quote": "| 13CO       | J = 2 → 1                | S-D/SW-A, S-E1/E2 S-arc |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -182253,6 +188203,9 @@ window.ATLAS = {
     "quote": "| NaCl       | J = 18 → 17              | S-E1/E2, S-arc          |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -182288,6 +188241,9 @@ window.ATLAS = {
     "quote": "| SO2        | Jks,kc = 131,13 → 120,12 | S-E1/E2, S-arc          |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -182323,6 +188279,9 @@ window.ATLAS = {
     "quote": "| PNa        | J = 5 → 4                | S-D, SW-A,SW-B, S-E1/E2 |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -182358,6 +188317,9 @@ window.ATLAS = {
     "quote": "| SiOa       | J = 5 → 4                | SW-B, S-E1/E2, S-arc    |"
    },
    "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
    "observations": [
     0
    ],
@@ -182433,6 +188395,9 @@ window.ATLAS = {
     "quote": "The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -182516,6 +188481,9 @@ window.ATLAS = {
     "quote": "Highlighted is the enrichment of the ejected gas in 13 CO, as this is inferred from the low carbon isotope ratio 12 C/ 13 C = 2.5±0.5."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -182603,6 +188571,9 @@ window.ATLAS = {
     "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -182686,6 +188657,9 @@ window.ATLAS = {
     "quote": "Nevertheless, the high enrichment in 13 CO in the spectrum of this object appears to be real"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -182773,6 +188747,9 @@ window.ATLAS = {
     "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -182856,6 +188833,9 @@ window.ATLAS = {
     "quote": "Therefore, the 13 CO band heads become prominent in the observed spectrum despite the 50 times lower column density of the 13 CO gas."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -182903,6 +188883,9 @@ window.ATLAS = {
     "quote": "The absence of both Pfund line and CO band emission suggests that neither the wind nor the equatorial environment of the star are dense enough to create detectable emission."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -182938,6 +188921,9 @@ window.ATLAS = {
     "quote": "Our 𝐾-band spectrum of J004415.00+420156.2 displays only emission from the Pfund series."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Gemini"
+   ],
    "observations": [
     0
    ],
@@ -182974,6 +188960,9 @@ window.ATLAS = {
     "quote": "the envelope spectra of WRAY 16-232 reveal distinct C60 features at 17.4 𝜇m and 18.9 𝜇m, whereas we did not notice these lines in the central source."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Spitzer"
+   ],
    "observations": [
     0
    ],
@@ -183012,6 +189001,9 @@ window.ATLAS = {
     "quote": "Both envelope pointings exhibit H2 rotational lines, including S(0) at 28.22 𝜇m and S(3) at 9.66 𝜇m. Additionally, the S(2) line at 12.28 𝜇m is detected in the spectrum of the central object."
    },
    "emission": "thermal",
+   "telescopes": [
+    "Spitzer"
+   ],
    "observations": [
     0
    ],
@@ -183050,6 +189042,9 @@ window.ATLAS = {
     "quote": "Alongside the H2 lines, we also report the detection of prominent PAH bands at 8.6, 11.2, 12.7, and possibly 16.4 𝜇m, consistent with previous detections in other LBVs and cLBVs"
    },
    "emission": "thermal",
+   "telescopes": [
+    "Spitzer"
+   ],
    "observations": [
     0
    ],
@@ -183088,6 +189083,10 @@ window.ATLAS = {
     "quote": "In addition, this study also represents the first VLBI detections of the SiO v = 3 and the SiO and 29SiO v = 0 maser emission towards VY CMa."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m",
+    "VERA"
+   ],
    "observations": [
     0
    ],
@@ -183123,6 +189122,10 @@ window.ATLAS = {
     "quote": "On the contrary, the 29SiO v = 0 maser spot seems to have a larger offset from the v = 1 and v = 2 maser spots."
    },
    "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m",
+    "VERA"
+   ],
    "observations": [
     0
    ],
@@ -183139,9 +189142,14 @@ window.ATLAS = {
  ],
  "method": {
   "protocol": {
-   "version": "7",
-   "date": "2026-10-02",
+   "version": "8",
+   "date": "2026-10-18",
    "changes": [
+    {
+     "version": "v8",
+     "date": "2026-10-18",
+     "text": "the stop year of phase 1 is 1975 (it was 1986)."
+    },
     {
      "version": "v7",
      "date": "2026-10-02",
@@ -185264,17 +191272,17 @@ window.ATLAS = {
       "EX-MASER": 1
      }
     },
-    "check": "pending: 0/16 rows reviewed",
-    "check_passed": false,
-    "overturned_inclusions": 0,
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 2,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 0,
+    "to_fulltext": 4,
     "no_fulltext": 0,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
     "included": 0,
-    "pending": 0,
+    "pending": 4,
     "done": false,
     "either": 6,
     "joint": 27,
@@ -185283,12 +191291,12 @@ window.ATLAS = {
      "excluded": 0,
      "no_fulltext": 0
     },
-    "awaiting_verdict": 6,
-    "dropped": 0,
+    "awaiting_verdict": 0,
+    "dropped": 2,
     "kept_out": 0,
-    "confirmed": 0,
+    "confirmed": 4,
     "confirmed_joint": 0,
-    "awaiting_extraction": 0,
+    "awaiting_extraction": 4,
     "kappa": 0.61,
     "agree": {
      "both": 3,
@@ -185327,31 +191335,31 @@ window.ATLAS = {
       "EX-MASER": 1
      }
     },
-    "check": "pending: 0/17 rows reviewed",
-    "check_passed": false,
-    "overturned_inclusions": 0,
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 3,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 0,
-    "no_fulltext": 0,
+    "to_fulltext": 4,
+    "no_fulltext": 1,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
-    "included": 0,
-    "pending": 0,
+    "included": 2,
+    "pending": 1,
     "done": false,
     "either": 7,
     "joint": 28,
     "outcomes": {
-     "included": 0,
+     "included": 2,
      "excluded": 0,
-     "no_fulltext": 0
+     "no_fulltext": 1
     },
-    "awaiting_verdict": 7,
-    "dropped": 0,
+    "awaiting_verdict": 0,
+    "dropped": 3,
     "kept_out": 0,
-    "confirmed": 0,
+    "confirmed": 4,
     "confirmed_joint": 0,
-    "awaiting_extraction": 0,
+    "awaiting_extraction": 1,
     "kappa": 0.68,
     "agree": {
      "both": 4,
@@ -185391,29 +191399,29 @@ window.ATLAS = {
       "EX-CITED": 1
      }
     },
-    "check": "pending: 0/30 rows reviewed",
-    "check_passed": false,
-    "overturned_inclusions": 0,
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 1,
     "overturned_exclusions": 0,
     "sampled": 28,
-    "to_fulltext": 0,
-    "no_fulltext": 0,
+    "to_fulltext": 1,
+    "no_fulltext": 1,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
     "included": 0,
     "pending": 0,
-    "done": false,
+    "done": true,
     "either": 2,
     "joint": 28,
     "outcomes": {
      "included": 0,
      "excluded": 0,
-     "no_fulltext": 0
+     "no_fulltext": 1
     },
-    "awaiting_verdict": 2,
-    "dropped": 0,
+    "awaiting_verdict": 0,
+    "dropped": 1,
     "kept_out": 0,
-    "confirmed": 0,
+    "confirmed": 1,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
     "kappa": -0.03,
@@ -185451,17 +191459,17 @@ window.ATLAS = {
       "EX-CITED": 1
      }
     },
-    "check": "pending: 0/16 rows reviewed",
-    "check_passed": false,
-    "overturned_inclusions": 0,
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 1,
     "overturned_exclusions": 0,
     "sampled": 14,
-    "to_fulltext": 0,
+    "to_fulltext": 1,
     "no_fulltext": 0,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
     "included": 0,
-    "pending": 0,
+    "pending": 1,
     "done": false,
     "either": 2,
     "joint": 14,
@@ -185470,12 +191478,12 @@ window.ATLAS = {
      "excluded": 0,
      "no_fulltext": 0
     },
-    "awaiting_verdict": 2,
-    "dropped": 0,
+    "awaiting_verdict": 0,
+    "dropped": 1,
     "kept_out": 0,
-    "confirmed": 0,
+    "confirmed": 1,
     "confirmed_joint": 0,
-    "awaiting_extraction": 0,
+    "awaiting_extraction": 1,
     "kappa": 0.64,
     "agree": {
      "both": 1,
@@ -185511,9 +191519,9 @@ window.ATLAS = {
       "EX-CITED": 1
      }
     },
-    "check": "pending: 0/18 rows reviewed",
-    "check_passed": false,
-    "overturned_inclusions": 0,
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 2,
     "overturned_exclusions": 0,
     "sampled": 16,
     "to_fulltext": 0,
@@ -185522,7 +191530,7 @@ window.ATLAS = {
     "fulltext_codes": {},
     "included": 0,
     "pending": 0,
-    "done": false,
+    "done": true,
     "either": 2,
     "joint": 16,
     "outcomes": {
@@ -185530,8 +191538,8 @@ window.ATLAS = {
      "excluded": 0,
      "no_fulltext": 0
     },
-    "awaiting_verdict": 2,
-    "dropped": 0,
+    "awaiting_verdict": 0,
+    "dropped": 2,
     "kept_out": 0,
     "confirmed": 0,
     "confirmed_joint": 0,
@@ -185571,8 +191579,8 @@ window.ATLAS = {
       "EX-ISM": 1
      }
     },
-    "check": "pending: 0/19 rows reviewed",
-    "check_passed": false,
+    "check": "passed",
+    "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": 19,
@@ -185582,7 +191590,7 @@ window.ATLAS = {
     "fulltext_codes": {},
     "included": 0,
     "pending": 0,
-    "done": false,
+    "done": true,
     "either": 0,
     "joint": 19,
     "outcomes": {
@@ -185629,17 +191637,17 @@ window.ATLAS = {
       "EX-NOMOL": 2
      }
     },
-    "check": "pending: 0/15 rows reviewed",
-    "check_passed": false,
+    "check": "passed",
+    "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": 12,
-    "to_fulltext": 0,
+    "to_fulltext": 3,
     "no_fulltext": 0,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
     "included": 0,
-    "pending": 0,
+    "pending": 3,
     "done": false,
     "either": 3,
     "joint": 12,
@@ -185648,12 +191656,12 @@ window.ATLAS = {
      "excluded": 0,
      "no_fulltext": 0
     },
-    "awaiting_verdict": 3,
+    "awaiting_verdict": 0,
     "dropped": 0,
     "kept_out": 0,
-    "confirmed": 0,
+    "confirmed": 3,
     "confirmed_joint": 0,
-    "awaiting_extraction": 0,
+    "awaiting_extraction": 3,
     "kappa": 0.76,
     "agree": {
      "both": 2,
@@ -185688,17 +191696,17 @@ window.ATLAS = {
       "EX-NOMOL": 1
      }
     },
-    "check": "pending: 0/19 rows reviewed",
-    "check_passed": false,
+    "check": "passed",
+    "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": 16,
-    "to_fulltext": 0,
+    "to_fulltext": 3,
     "no_fulltext": 0,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
     "included": 0,
-    "pending": 0,
+    "pending": 3,
     "done": false,
     "either": 3,
     "joint": 16,
@@ -185707,12 +191715,12 @@ window.ATLAS = {
      "excluded": 0,
      "no_fulltext": 0
     },
-    "awaiting_verdict": 3,
+    "awaiting_verdict": 0,
     "dropped": 0,
     "kept_out": 0,
-    "confirmed": 0,
+    "confirmed": 3,
     "confirmed_joint": 0,
-    "awaiting_extraction": 0,
+    "awaiting_extraction": 3,
     "kappa": 1.0,
     "agree": {
      "both": 3,
@@ -185749,9 +191757,9 @@ window.ATLAS = {
       "EX-CITED": 3
      }
     },
-    "check": "pending: 0/11 rows reviewed",
-    "check_passed": false,
-    "overturned_inclusions": 0,
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 1,
     "overturned_exclusions": 0,
     "sampled": 10,
     "to_fulltext": 0,
@@ -185760,7 +191768,7 @@ window.ATLAS = {
     "fulltext_codes": {},
     "included": 0,
     "pending": 0,
-    "done": false,
+    "done": true,
     "either": 1,
     "joint": 10,
     "outcomes": {
@@ -185768,8 +191776,8 @@ window.ATLAS = {
      "excluded": 0,
      "no_fulltext": 0
     },
-    "awaiting_verdict": 1,
-    "dropped": 0,
+    "awaiting_verdict": 0,
+    "dropped": 1,
     "kept_out": 0,
     "confirmed": 0,
     "confirmed_joint": 0,
@@ -185812,17 +191820,17 @@ window.ATLAS = {
       "EX-THEORY": 1
      }
     },
-    "check": "pending: 0/11 rows reviewed",
-    "check_passed": false,
+    "check": "passed",
+    "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": 9,
-    "to_fulltext": 0,
+    "to_fulltext": 2,
     "no_fulltext": 0,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
     "included": 0,
-    "pending": 0,
+    "pending": 2,
     "done": false,
     "either": 2,
     "joint": 9,
@@ -185831,18 +191839,663 @@ window.ATLAS = {
      "excluded": 0,
      "no_fulltext": 0
     },
-    "awaiting_verdict": 2,
+    "awaiting_verdict": 0,
     "dropped": 0,
     "kept_out": 0,
-    "confirmed": 0,
+    "confirmed": 2,
     "confirmed_joint": 0,
-    "awaiting_extraction": 0,
+    "awaiting_extraction": 2,
     "kappa": 0.62,
     "agree": {
      "both": 1,
      "a_only": 1,
      "b_only": 0,
      "neither": 9
+    }
+   },
+   {
+    "year": 1985,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:18+00:00",
+    "hits": 7,
+    "screened": {
+     "A": 7,
+     "B": 7
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 1,
+      "EX-PHOT": 2,
+      "EX-TARGET": 2,
+      "EX-NOMOL": 2
+     },
+     "B": {
+      "EX-THEORY": 1,
+      "EX-PHOT": 2,
+      "EX-TARGET": 3,
+      "EX-NOMOL": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 7,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": true,
+    "either": 0,
+    "joint": 7,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 7
+    }
+   },
+   {
+    "year": 1984,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:27+00:00",
+    "hits": 10,
+    "screened": {
+     "A": 10,
+     "B": 10
+    },
+    "passed": {
+     "A": 0,
+     "B": 1
+    },
+    "codes": {
+     "A": {
+      "EX-NOMOL": 2,
+      "EX-MASER": 1,
+      "EX-THEORY": 4,
+      "EX-TYPE": 1,
+      "EX-TARGET": 1,
+      "EX-PHOT": 1
+     },
+     "B": {
+      "EX-MASER": 1,
+      "EX-TARGET": 5,
+      "EX-THEORY": 2,
+      "EX-NOMOL": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 8,
+    "to_fulltext": 2,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 2,
+    "done": false,
+    "either": 2,
+    "joint": 8,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 2,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 2,
+    "kappa": 0.62,
+    "agree": {
+     "both": 1,
+     "a_only": 0,
+     "b_only": 1,
+     "neither": 8
+    }
+   },
+   {
+    "year": 1983,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:28+00:00",
+    "hits": 12,
+    "screened": {
+     "A": 12,
+     "B": 12
+    },
+    "passed": {
+     "A": 1,
+     "B": 1
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 5,
+      "EX-NOMOL": 5,
+      "EX-TARGET": 1
+     },
+     "B": {
+      "EX-THEORY": 4,
+      "EX-NOMOL": 5,
+      "EX-TARGET": 2
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 11,
+    "to_fulltext": 1,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 1,
+    "done": false,
+    "either": 1,
+    "joint": 11,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 1,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 1,
+    "kappa": 1.0,
+    "agree": {
+     "both": 1,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 11
+    }
+   },
+   {
+    "year": 1982,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:30+00:00",
+    "hits": 11,
+    "screened": {
+     "A": 11,
+     "B": 11
+    },
+    "passed": {
+     "A": 1,
+     "B": 1
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 3,
+      "EX-NOMOL": 5,
+      "EX-TARGET": 2
+     },
+     "B": {
+      "EX-THEORY": 3,
+      "EX-NOMOL": 3,
+      "EX-TARGET": 3,
+      "EX-ISM": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 10,
+    "to_fulltext": 1,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 1,
+    "done": false,
+    "either": 1,
+    "joint": 10,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 1,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 1,
+    "kappa": 1.0,
+    "agree": {
+     "both": 1,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 10
+    }
+   },
+   {
+    "year": 1981,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:38+00:00",
+    "hits": 10,
+    "screened": {
+     "A": 10,
+     "B": 10
+    },
+    "passed": {
+     "A": 2,
+     "B": 2
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 3,
+      "EX-TARGET": 2,
+      "EX-NOMOL": 2,
+      "EX-PHOT": 1
+     },
+     "B": {
+      "EX-THEORY": 4,
+      "EX-TARGET": 2,
+      "EX-PHOT": 1,
+      "EX-NOMOL": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 1,
+    "overturned_exclusions": 0,
+    "sampled": 7,
+    "to_fulltext": 2,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 2,
+    "done": false,
+    "either": 3,
+    "joint": 7,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 1,
+    "kept_out": 0,
+    "confirmed": 2,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 2,
+    "kappa": 0.37,
+    "agree": {
+     "both": 1,
+     "a_only": 1,
+     "b_only": 1,
+     "neither": 7
+    }
+   },
+   {
+    "year": 1980,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:47+00:00",
+    "hits": 8,
+    "screened": {
+     "A": 8,
+     "B": 8
+    },
+    "passed": {
+     "A": 1,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-NOMOL": 3,
+      "EX-THEORY": 3,
+      "EX-PHOT": 1
+     },
+     "B": {
+      "EX-NOMOL": 1,
+      "EX-THEORY": 3,
+      "EX-TARGET": 2,
+      "EX-MASER": 1,
+      "EX-PHOT": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 7,
+    "to_fulltext": 1,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 1,
+    "done": false,
+    "either": 1,
+    "joint": 7,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 1,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 1,
+    "kappa": 1.0,
+    "agree": {
+     "both": 1,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 7
+    }
+   },
+   {
+    "year": 1979,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:48+00:00",
+    "hits": 7,
+    "screened": {
+     "A": 7,
+     "B": 7
+    },
+    "passed": {
+     "A": 1,
+     "B": 1
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 1,
+      "EX-THEORY": 3,
+      "EX-NOMOL": 1,
+      "EX-PHOT": 1
+     },
+     "B": {
+      "EX-THEORY": 3,
+      "EX-TARGET": 1,
+      "EX-NOMOL": 1,
+      "EX-PHOT": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 6,
+    "to_fulltext": 1,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 1,
+    "done": false,
+    "either": 1,
+    "joint": 6,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 1,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 1,
+    "kappa": 1.0,
+    "agree": {
+     "both": 1,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 6
+    }
+   },
+   {
+    "year": 1978,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:49+00:00",
+    "hits": 6,
+    "screened": {
+     "A": 6,
+     "B": 6
+    },
+    "passed": {
+     "A": 1,
+     "B": 1
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 1,
+      "EX-THEORY": 3,
+      "EX-NOMOL": 1
+     },
+     "B": {
+      "EX-TARGET": 2,
+      "EX-THEORY": 3
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 5,
+    "to_fulltext": 1,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 1,
+    "done": false,
+    "either": 1,
+    "joint": 5,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 1,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 1,
+    "kappa": 1.0,
+    "agree": {
+     "both": 1,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 5
+    }
+   },
+   {
+    "year": 1977,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:50+00:00",
+    "hits": 2,
+    "screened": {
+     "A": 2,
+     "B": 2
+    },
+    "passed": {
+     "A": 1,
+     "B": 1
+    },
+    "codes": {
+     "A": {
+      "EX-ISM": 1
+     },
+     "B": {
+      "EX-ISM": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 1,
+    "to_fulltext": 1,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 1,
+    "done": false,
+    "either": 1,
+    "joint": 1,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 1,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 1,
+    "kappa": 1.0,
+    "agree": {
+     "both": 1,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 1
+    }
+   },
+   {
+    "year": 1976,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:52+00:00",
+    "hits": 7,
+    "screened": {
+     "A": 7,
+     "B": 7
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-NOMOL": 1,
+      "EX-MASER": 1,
+      "EX-THEORY": 4,
+      "EX-PHOT": 1
+     },
+     "B": {
+      "EX-TARGET": 1,
+      "EX-THEORY": 4,
+      "EX-CITED": 1,
+      "EX-PHOT": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 6,
+    "to_fulltext": 1,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 1,
+    "done": false,
+    "either": 1,
+    "joint": 6,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 1,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 1,
+    "kappa": -0.0,
+    "agree": {
+     "both": 0,
+     "a_only": 1,
+     "b_only": 0,
+     "neither": 6
+    }
+   },
+   {
+    "year": 1975,
+    "query_version": 4,
+    "run": "2026-10-18T12:44:53+00:00",
+    "hits": 4,
+    "screened": {
+     "A": 4,
+     "B": 4
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 4
+     },
+     "B": {
+      "EX-THEORY": 3,
+      "EX-TARGET": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 4,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": true,
+    "either": 0,
+    "joint": 4,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 4
     }
    }
   ]
@@ -186282,5 +192935,61 @@ window.ATLAS = {
     }
    ]
   }
+ },
+ "telescope_domains": {
+  "HST": "optical",
+  "CFHT": "optical",
+  "NOT": "optical",
+  "WHT": "optical",
+  "ESO 2.2 m (FEROS)": "optical",
+  "du Pont 2.5 m": "optical",
+  "Ritter 1 m": "optical",
+  "CASLEO": "optical",
+  "VLT": "nir",
+  "VLTI": "nir",
+  "Gemini": "nir",
+  "Keck": "nir",
+  "LBT": "nir",
+  "IRTF": "nir",
+  "UKIRT": "nir",
+  "SOAR": "nir",
+  "NTT": "nir",
+  "VATT": "nir",
+  "NAOJ 1.5 m": "nir",
+  "CHARA": "nir",
+  "Stratoscope II": "nir",
+  "ISO": "mir",
+  "Spitzer": "mir",
+  "ISI": "mir",
+  "Herschel": "fir",
+  "SOFIA": "fir",
+  "JCMT": "submm",
+  "APEX": "submm",
+  "ASTE": "submm",
+  "ALMA": "mm",
+  "IRAM 30 m": "mm",
+  "NOEMA / PdBI": "mm",
+  "SMA": "mm",
+  "ARO SMT / 12 m": "mm",
+  "Nobeyama 45 m": "mm",
+  "OSO 20 m": "mm",
+  "SEST": "mm",
+  "NANTEN": "mm",
+  "FCRAO 14 m": "mm",
+  "CfA 1.2 m": "mm",
+  "PMO 13.7 m": "mm",
+  "Mopra": "mm",
+  "OVRO": "mm",
+  "Yebes 40 m": "radio",
+  "Parkes": "radio",
+  "Effelsberg": "radio",
+  "Pushchino RT-22": "radio",
+  "KVN / KaVA": "radio",
+  "VERA": "radio",
+  "JVN": "radio",
+  "VLBA": "radio",
+  "VLA": "radio",
+  "MERLIN": "radio",
+  "ATCA": "radio"
  }
 };
