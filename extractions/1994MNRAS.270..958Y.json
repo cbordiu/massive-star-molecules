@@ -1,0 +1,978 @@
+{
+ "bibcode": "1994MNRAS.270..958Y",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "12020616201e1d0469e3abb57c2e6d1f239916d71b8bef98b2a979392585f66f",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 64988,
+    "sha256": "60806d423745255324afbec0478934233ff02382afb7fc1040fccf0e1b598ca0"
+   }
+  },
+  "source_sha256": "60806d423745255324afbec0478934233ff02382afb7fc1040fccf0e1b598ca0",
+  "started": "2026-10-24T14:06:39+00:00",
+  "finished": "2026-10-24T14:07:31+00:00",
+  "conversation_id": "93879be8-80d8-4c8f-b635-a795aa028677",
+  "usage": {
+   "input_tokens": 40001,
+   "output_tokens": 3593,
+   "thinking_tokens": 1009,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 35212,
+   "total_tokens": 43594,
+   "cost_usd": 0.3545214
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-24T14:07:07+00:00",
+    "seconds": 28.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "93879be8-80d8-4c8f-b635-a795aa028677",
+    "usage": {
+     "input_tokens": 40001,
+     "output_tokens": 3593,
+     "thinking_tokens": 1009,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 35212,
+     "total_tokens": 43594,
+     "cost_usd": 0.3545214
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "95bc5b83d5967b711a635de127f4b5492e4e2d29fe4868df3a3991084e101150",
+   "notes": "Added the H2O:H2 abundance of 4e-4 assumed in the Fig. 11 quenching model to the H2O records of all three supergiants, and added the inner/outer maser-zone radii and expansion velocities for S Per and VY CMa from Table 4, matched to stars by row order because the table text is scrambled.",
+   "added": [
+    "quantity S Per H2O abundance=4e-4",
+    "quantity VY CMa H2O abundance=4e-4",
+    "quantity NML Cyg H2O abundance=4e-4",
+    "parameter S Per shell_size=40",
+    "parameter S Per shell_size=82",
+    "parameter VY CMa shell_size=35",
+    "parameter VY CMa shell_size=400",
+    "parameter S Per expansion_velocity=5.0",
+    "parameter S Per expansion_velocity=12.0",
+    "parameter VY CMa expansion_velocity=7.0",
+    "parameter VY CMa expansion_velocity=27.0"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-24T14:07:31+00:00",
+     "seconds": 24.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6799455d-b583-432b-a74a-cdd3ccd5fd79",
+     "usage": {
+      "input_tokens": 72925,
+      "output_tokens": 2892,
+      "thinking_tokens": 635,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 69616,
+      "total_tokens": 75817,
+      "cost_usd": 0.6154374
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1994MNRAS.270..958Y",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of 22-GHz H2O maser emission from the circumstellar envelopes of three red supergiants: S Per, NML Cyg and VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "and the three supergiant stars S Per, NML Cyg and VY CMa\n\nare presented."
+   }
+  },
+  "targets": [
+   "S Per",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports MERLIN observations of 22-GHz H2O masers in six late-type stars. Only the three red supergiants (S Per, VY CMa, NML Cyg) are eligible, and each gets a maser-only H2O record with no quantities. The Miras and the semiregular variable (U Her, IK Tau, RT Vir) are not massive stars, so they are not included.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "MERLIN 22 GHz (Knockin, Darnhall, Tabley)",
+    "spectral_coverage": "22-GHz H2O 6(16)-5(23) maser line; 2.5 MHz (S Per) or 5.0 MHz (VY CMa, NML Cyg) bandwidth",
+    "sensitivity": "",
+    "beam": "restoring beam 50 mas (40 mas for S Per)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The bandwidths of 2.5 or 5.0 MHz that were used (see Table\n\n1) correspond to velocity ranges of 33.7 or 67.4 km s -1 ,"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "inner circumstellar envelope, aspherical maser shell (inner and outer boundaries)",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Fig. 10 caption",
+     "quote": "Radius-velocity plots of the 22-GHz H20 maser spot distributions around VY CMa, S Per and NML Cyg"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "inner circumstellar envelope; disc structure with material ejected along the polar axis",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "All three super-\n\ngiants have complex structures, as can be seen for VY CMa,\n\nwhich has a disc structure with material apparently ejected\n\nalong the polar axis of the disc."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "inner circumstellar envelope",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A6",
+     "quote": "Table A6. Relativepositionsof 22-GHz maser components in NMLCygni, 1985"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "27.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.7e-05,
+    "origin": "adopted",
+    "cited": "Gehrz & Woolf (1971)",
+    "note": "IR-based, rescaled to adopted distance"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "100.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Zuckerman & Dyck (1986)",
+    "note": "CO-based"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "180.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00018,
+    "origin": "adopted",
+    "cited": "Knapp et al. (1982)",
+    "note": "CO-based"
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2300",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Humphreys (1975)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann (1990)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Morris & Jura (1983)",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Humphreys 1975",
+    "note": "assumed for escape velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": "assumed for escape velocity"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1990",
+    "note": "assumed for escape velocity"
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "8.2±1.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 8.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell fit to H2O masers (Table 4)"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "23.3±2.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 23.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell fit to H2O masers (Table 4)"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "20.4±2.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell fit to H2O masers (Table 4)"
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "47±5",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 47,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell radius of the H2O maser shell"
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "138±17",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 138,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell radius of the H2O maser shell"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "268±26",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 268,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell radius of the H2O maser shell"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1994MNRAS.270..958Y\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new MERLIN maps of 22-GHz H2O maser emission from the circumstellar envelopes of three red supergiants: S Per, NML Cyg and VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Sect. 1\",\"quote\":\"and the three supergiant stars S Per, NML Cyg and VY CMa\\n\\nare presented.\"}},\"targets\":[\"S Per\",\"VY CMa\",\"NML Cyg\"],\"paper_notes\":\"The paper reports MERLIN observations of 22-GHz H2O masers in six late-type stars. Only the three red supergiants (S Per, VY CMa, NML Cyg) are eligible, and each gets a maser-only H2O record with no quantities. The Miras and the semiregular variable (U Her, IK Tau, RT Vir) are not massive stars, so they are not included.\",\"observations\":[{\"targets\":[\"S Per\",\"VY CMa\",\"NML Cyg\"],\"facility\":\"MERLIN 22 GHz (Knockin, Darnhall, Tabley)\",\"spectral_coverage\":\"22-GHz H2O 6(16)-5(23) maser line; 2.5 MHz (S Per) or 5.0 MHz (VY CMa, NML Cyg) bandwidth\",\"sensitivity\":\"\",\"beam\":\"restoring beam 50 mas (40 mas for S Per)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The bandwidths of 2.5 or 5.0 MHz that were used (see Table\\n\\n1) correspond to velocity ranges of 33.7 or 67.4 km s -1 ,\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"616-523\"],\"region\":\"inner circumstellar envelope, aspherical maser shell (inner and outer boundaries)\",\"facility\":\"MERLIN\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":12,\"location\":\"Fig. 10 caption\",\"quote\":\"Radius-velocity plots of the 22-GHz H20 maser spot distributions around VY CMa, S Per and NML Cyg\"}},{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"616-523\"],\"region\":\"inner circumstellar envelope; disc structure with material ejected along the polar axis\",\"facility\":\"MERLIN\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"All three super-\\n\\ngiants have complex structures, as can be seen for VY CMa,\\n\\nwhich has a disc structure with material apparently ejected\\n\\nalong the polar axis of the disc.\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"616-523\"],\"region\":\"inner circumstellar envelope\",\"facility\":\"MERLIN\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table A6\",\"quote\":\"Table A6. Relativepositionsof 22-GHz maser components in NMLCygni, 1985\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"mass_loss_rate\",\"value\":\"27.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000027,\"origin\":\"adopted\",\"cited\":\"Gehrz & Woolf (1971)\",\"note\":\"IR-based, rescaled to adopted distance\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"100.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0001,\"origin\":\"adopted\",\"cited\":\"Zuckerman & Dyck (1986)\",\"note\":\"CO-based\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"180.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00018,\"origin\":\"adopted\",\"cited\":\"Knapp et al. (1982)\",\"note\":\"CO-based\"},{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2300\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Humphreys (1975)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Jura & Kleinmann (1990)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"2000\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"adopted\",\"cited\":\"Morris & Jura (1983)\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Humphreys 1975\",\"note\":\"assumed for escape velocity\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Lada & Reid 1978\",\"note\":\"assumed for escape velocity\"},{\"target\":\"NML Cyg\",\"param\":\"current_mass\",\"value\":\"50\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":50,\"origin\":\"adopted\",\"cited\":\"Jura & Kleinmann 1990\",\"note\":\"assumed for escape velocity\"},{\"target\":\"S Per\",\"param\":\"expansion_velocity\",\"value\":\"8.2±1.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":8.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"thin-shell fit to H2O masers (Table 4)\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"23.3±2.1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":23.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"thin-shell fit to H2O masers (Table 4)\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"20.4±2.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"thin-shell fit to H2O masers (Table 4)\"},{\"target\":\"S Per\",\"param\":\"shell_size\",\"value\":\"47±5\",\"unit\":\"mas\",\"limit\":\"none\",\"numeric\":47,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"thin-shell radius of the H2O maser shell\"},{\"target\":\"VY CMa\",\"param\":\"shell_size\",\"value\":\"138±17\",\"unit\":\"mas\",\"limit\":\"none\",\"numeric\":138,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"thin-shell radius of the H2O maser shell\"},{\"target\":\"NML Cyg\",\"param\":\"shell_size\",\"value\":\"268±26\",\"unit\":\"mas\",\"limit\":\"none\",\"numeric\":268,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"thin-shell radius of the H2O maser shell\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1994MNRAS.270..958Y",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of 22-GHz H2O maser emission from the circumstellar envelopes of three red supergiants: S Per, NML Cyg and VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "and the three supergiant stars S Per, NML Cyg and VY CMa\n\nare presented."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Per",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports MERLIN observations of 22-GHz H2O masers in six late-type stars. Only the three red supergiants (S Per, VY CMa, NML Cyg) are eligible, and each gets a maser-only H2O record with no quantities. The Miras and the semiregular variable (U Her, IK Tau, RT Vir) are not massive stars, so they are not included.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "MERLIN 22 GHz (Knockin, Darnhall, Tabley)",
+    "spectral_coverage": "22-GHz H2O 6(16)-5(23) maser line; 2.5 MHz (S Per) or 5.0 MHz (VY CMa, NML Cyg) bandwidth",
+    "sensitivity": "",
+    "beam": "restoring beam 50 mas (40 mas for S Per)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The bandwidths of 2.5 or 5.0 MHz that were used (see Table\n\n1) correspond to velocity ranges of 33.7 or 67.4 km s -1 ,"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "inner circumstellar envelope, aspherical maser shell (inner and outer boundaries)",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
+      "evidence": {
+       "page": 13,
+       "location": "Fig. 11 caption",
+       "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 12,
+     "location": "Fig. 10 caption",
+     "quote": "Radius-velocity plots of the 22-GHz H20 maser spot distributions around VY CMa, S Per and NML Cyg"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 12
+     },
+     "values": [
+      {
+       "value": "4e-4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "inner circumstellar envelope; disc structure with material ejected along the polar axis",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
+      "evidence": {
+       "page": 13,
+       "location": "Fig. 11 caption",
+       "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "All three super-\n\ngiants have complex structures, as can be seen for VY CMa,\n\nwhich has a disc structure with material apparently ejected\n\nalong the polar axis of the disc."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "4e-4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616-523"
+    ],
+    "region": "inner circumstellar envelope",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
+      "evidence": {
+       "page": 13,
+       "location": "Fig. 11 caption",
+       "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table A6",
+     "quote": "Table A6. Relativepositionsof 22-GHz maser components in NMLCygni, 1985"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": [
+      {
+       "value": "4e-4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 13
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "27.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2.7e-05,
+    "origin": "adopted",
+    "cited": "Gehrz & Woolf (1971)",
+    "note": "IR-based, rescaled to adopted distance",
+    "audit": {
+     "tokens": [
+      "27.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "100.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Zuckerman & Dyck (1986)",
+    "note": "CO-based",
+    "audit": {
+     "tokens": [
+      "100.0"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "180.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00018,
+    "origin": "adopted",
+    "cited": "Knapp et al. (1982)",
+    "note": "CO-based",
+    "audit": {
+     "tokens": [
+      "180.0"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2300",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Humphreys (1975)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann (1990)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Morris & Jura (1983)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Humphreys 1975",
+    "note": "assumed for escape velocity",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": "assumed for escape velocity",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1990",
+    "note": "assumed for escape velocity",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "8.2±1.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 8.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell fit to H2O masers (Table 4)",
+    "audit": {
+     "tokens": [
+      "8.2",
+      "1.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "23.3±2.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 23.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell fit to H2O masers (Table 4)",
+    "audit": {
+     "tokens": [
+      "23.3",
+      "2.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "20.4±2.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell fit to H2O masers (Table 4)",
+    "audit": {
+     "tokens": [
+      "20.4",
+      "2.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "47±5",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 47,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell radius of the H2O maser shell",
+    "audit": {
+     "tokens": [
+      "47",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "138±17",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 138,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell radius of the H2O maser shell",
+    "audit": {
+     "tokens": [
+      "138",
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "268±26",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 268,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "thin-shell radius of the H2O maser shell",
+    "audit": {
+     "tokens": [
+      "268",
+      "26"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "40",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner radius Ri of H2O maser zone (Table 4); row assignment inferred from row order",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "82",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 82,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius Ro of H2O maser zone (Table 4); row assignment inferred from row order",
+    "audit": {
+     "tokens": [
+      "82"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "35",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner radius Ri of H2O maser zone (Table 4); row assignment inferred from row order",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "400",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius Ro of H2O maser zone (Table 4); row assignment inferred from row order",
+    "audit": {
+     "tokens": [
+      "400"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "5.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "velocity at inner boundary of H2O maser zone (Table 4); row assignment inferred from row order",
+    "audit": {
+     "tokens": [
+      "5.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "12.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "velocity at outer boundary of H2O maser zone (Table 4); row assignment inferred from row order",
+    "audit": {
+     "tokens": [
+      "12.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "7.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "velocity at inner boundary of H2O maser zone (Table 4); row assignment inferred from row order",
+    "audit": {
+     "tokens": [
+      "7.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "27.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 27,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "velocity at outer boundary of H2O maser zone (Table 4); row assignment inferred from row order",
+    "audit": {
+     "tokens": [
+      "27.0"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1994,
+ "audit_summary": {
+  "exact": 3
+ }
+}

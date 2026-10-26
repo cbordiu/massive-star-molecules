@@ -1,0 +1,409 @@
+{
+ "bibcode": "1994AJ....107..747G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6535631487ef26b1cdea1c4191c7f5c816468592a636dabe59583940badbbc69",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 18781,
+    "sha256": "4b75e33f702a6c38517323c2ead2f87469c179e42b586a95ca35fb711e866db1"
+   }
+  },
+  "source_sha256": "4b75e33f702a6c38517323c2ead2f87469c179e42b586a95ca35fb711e866db1",
+  "started": "2026-10-24T14:06:10+00:00",
+  "finished": "2026-10-24T14:06:43+00:00",
+  "conversation_id": "07cc0b63-3ed5-47e5-b86d-5560af1919ad",
+  "usage": {
+   "input_tokens": 17088,
+   "output_tokens": 3321,
+   "thinking_tokens": 1234,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 17086,
+   "total_tokens": 20409,
+   "cost_usd": 0.20311600000000002
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-24T14:06:38+00:00",
+    "seconds": 27.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "07cc0b63-3ed5-47e5-b86d-5560af1919ad",
+    "usage": {
+     "input_tokens": 17088,
+     "output_tokens": 3321,
+     "thinking_tokens": 1234,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 17086,
+     "total_tokens": 20409,
+     "cost_usd": 0.20311600000000002
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b31c36fff008bcfbcc9aa8a522fb5a1d62d635067514cec0c802dbaf2cf2a033",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-10-24T14:06:43+00:00",
+     "seconds": 5.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "9c1d9cb9-6abb-40ca-9008-77a19699a712",
+     "usage": {
+      "input_tokens": 26512,
+      "output_tokens": 309,
+      "thinking_tokens": 169,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 26510,
+      "total_tokens": 26821,
+      "cost_usd": 0.218268
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1994AJ....107..747G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper uses coadded new and archival IUE SWP spectra to detect circumstellar CO fourth-positive absorption toward the red supergiant α Ori and to search for it in other cool supergiants and giants.\",\"evidence\":{\"page\":1,\"location\":\"Sect. 1\",\"quote\":\"The CO absorptions are clearly present in the\"}},\"targets\":[\"a Ori\",\"o 1 CMa\",\"ePeg\",\"rj Per\",\"A Vel\",\"<rCMa\"],\"paper_notes\":\"The paper surveys 15 K and M giants and supergiants with coadded IUE SWP low-dispersion spectra, looking for far-UV continua and CO A-X fourth-positive absorption bands. CO is detected only toward α Ori. For the other supergiants in the sample, CO non-detections are recorded; the paper states no upper limits. Giants and bright giants are not included as targets.\",\"observations\":[{\"targets\":[\"a Ori\",\"o 1 CMa\",\"ePeg\",\"rj Per\",\"A Vel\",\"<rCMa\"],\"facility\":\"IUE SWP low dispersion (coadded new and archival spectra)\",\"spectral_coverage\":\"1350-1450 A\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"1350-1450 A spectral region\"}}],\"records\":[{\"target\":\"a Ori\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"fourth-positive A-X (n,0) bands (n=0,...,9)\"],\"region\":\"circumstellar shell (absorption against chromospheric continuum)\",\"facility\":\"IUE SWP\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"only a Ori shows clear evidence of superposed\"}},{\"target\":\"o 1 CMa\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"fourth-positive A-X bands\"],\"region\":\"circumstellar shell\",\"facility\":\"IUE SWP\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"aside from a Ori, none of the program stars shows unam-\"}},{\"target\":\"ePeg\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"fourth-positive A-X bands\"],\"region\":\"circumstellar shell\",\"facility\":\"IUE SWP\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"aside from a Ori, none of the program stars shows unam-\"}},{\"target\":\"rj Per\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"fourth-positive A-X bands\"],\"region\":\"circumstellar shell\",\"facility\":\"IUE SWP\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"aside from a Ori, none of the program stars shows unam-\"}},{\"target\":\"A Vel\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"fourth-positive A-X bands\"],\"region\":\"circumstellar shell\",\"facility\":\"IUE SWP\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"aside from a Ori, none of the program stars shows unam-\"}},{\"target\":\"<rCMa\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"fourth-positive A-X bands\"],\"region\":\"circumstellar shell\",\"facility\":\"IUE SWP\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"aside from a Ori, none of the program stars shows unam-\"}}],\"stellar_parameters\":[{\"target\":\"a Ori\",\"param\":\"spectral_type\",\"value\":\"M2 Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Bright Star Catalog\",\"note\":\"\"},{\"target\":\"o 1 CMa\",\"param\":\"spectral_type\",\"value\":\"K2 Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Bright Star Catalog\",\"note\":\"Table 1 is garbled in the source text; star-to-type mapping assumed from list order\"},{\"target\":\"ePeg\",\"param\":\"spectral_type\",\"value\":\"K2 Ib\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Bright Star Catalog\",\"note\":\"Table 1 is garbled in the source text; mapping assumed from list order\"},{\"target\":\"rj Per\",\"param\":\"spectral_type\",\"value\":\"K3 Ib-II\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"simbad\",\"note\":\"The IUE spectra confirm the K3 classification\"},{\"target\":\"A Vel\",\"param\":\"spectral_type\",\"value\":\"K5 Ib\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"simbad\",\"note\":\"Table 1 is garbled in the source text; mapping assumed from list order\"},{\"target\":\"<rCMa\",\"param\":\"spectral_type\",\"value\":\"K7-M0 Ib\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Bright Star Catalog\",\"note\":\"Table 1 is garbled in the source text; mapping assumed from list order\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1994AJ....107..747G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper uses coadded new and archival IUE SWP spectra to detect circumstellar CO fourth-positive absorption toward the red supergiant α Ori and to search for it in other cool supergiants and giants.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "The CO absorptions are clearly present in the"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "a Ori",
+   "o 1 CMa",
+   "ePeg",
+   "rj Per",
+   "A Vel",
+   "<rCMa"
+  ],
+  "paper_notes": "The paper surveys 15 K and M giants and supergiants with coadded IUE SWP low-dispersion spectra, looking for far-UV continua and CO A-X fourth-positive absorption bands. CO is detected only toward α Ori. For the other supergiants in the sample, CO non-detections are recorded; the paper states no upper limits. Giants and bright giants are not included as targets.",
+  "observations": [
+   {
+    "targets": [
+     "a Ori",
+     "o 1 CMa",
+     "ePeg",
+     "rj Per",
+     "A Vel",
+     "<rCMa"
+    ],
+    "facility": "IUE SWP low dispersion (coadded new and archival spectra)",
+    "spectral_coverage": "1350-1450 A",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "1350-1450 A spectral region"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "a Ori",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "fourth-positive A-X (n,0) bands (n=0,...,9)"
+    ],
+    "region": "circumstellar shell (absorption against chromospheric continuum)",
+    "facility": "IUE SWP",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "only a Ori shows clear evidence of superposed"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "o 1 CMa",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "fourth-positive A-X bands"
+    ],
+    "region": "circumstellar shell",
+    "facility": "IUE SWP",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "aside from a Ori, none of the program stars shows unam-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 4,
+      "similarity": 0.982
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "ePeg",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "fourth-positive A-X bands"
+    ],
+    "region": "circumstellar shell",
+    "facility": "IUE SWP",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "aside from a Ori, none of the program stars shows unam-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 4,
+      "similarity": 0.982
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "rj Per",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "fourth-positive A-X bands"
+    ],
+    "region": "circumstellar shell",
+    "facility": "IUE SWP",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "aside from a Ori, none of the program stars shows unam-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 4,
+      "similarity": 0.982
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "A Vel",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "fourth-positive A-X bands"
+    ],
+    "region": "circumstellar shell",
+    "facility": "IUE SWP",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "aside from a Ori, none of the program stars shows unam-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 4,
+      "similarity": 0.982
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "<rCMa",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "fourth-positive A-X bands"
+    ],
+    "region": "circumstellar shell",
+    "facility": "IUE SWP",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "aside from a Ori, none of the program stars shows unam-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 4,
+      "similarity": 0.982
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "a Ori",
+    "param": "spectral_type",
+    "value": "M2 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bright Star Catalog",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "o 1 CMa",
+    "param": "spectral_type",
+    "value": "K2 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bright Star Catalog",
+    "note": "Table 1 is garbled in the source text; star-to-type mapping assumed from list order",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "ePeg",
+    "param": "spectral_type",
+    "value": "K2 Ib",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bright Star Catalog",
+    "note": "Table 1 is garbled in the source text; mapping assumed from list order",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "rj Per",
+    "param": "spectral_type",
+    "value": "K3 Ib-II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "simbad",
+    "note": "The IUE spectra confirm the K3 classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "A Vel",
+    "param": "spectral_type",
+    "value": "K5 Ib",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "simbad",
+    "note": "Table 1 is garbled in the source text; mapping assumed from list order",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "<rCMa",
+    "param": "spectral_type",
+    "value": "K7-M0 Ib",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bright Star Catalog",
+    "note": "Table 1 is garbled in the source text; mapping assumed from list order",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1994,
+ "audit_summary": {
+  "exact": 1,
+  "fuzzy": 5
+ }
+}

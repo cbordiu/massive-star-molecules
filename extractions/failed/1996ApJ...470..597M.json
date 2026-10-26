@@ -3,6 +3,6 @@
  "year": 1996,
  "ok": false,
  "outcome": "no_text_layer",
- "checked": "2026-10-16T16:53:57+00:00",
+ "checked": "2026-10-18T12:10:07+00:00",
  "note": "scanned PDF without a text layer; OCR is not part of the pipeline (text_source.py)"
 }
