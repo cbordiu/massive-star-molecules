@@ -1,4 +1,46 @@
 {
+ "1994AJ....107..747G": {
+  "source": "scan_ocr",
+  "pages": 4,
+  "scanned_pages": 4,
+  "scanned_without_text": 0
+ },
+ "1994ApJ...428..329C": {
+  "source": "scan_no_text",
+  "pages": 16,
+  "scanned_pages": 16,
+  "scanned_without_text": 16
+ },
+ "1994MNRAS.270..958Y": {
+  "source": "scan_ocr",
+  "pages": 19,
+  "scanned_pages": 19,
+  "scanned_without_text": 0
+ },
+ "1995Ap&SS.224..271S": {
+  "source": "scan_no_text",
+  "pages": 4,
+  "scanned_pages": 4,
+  "scanned_without_text": 4
+ },
+ "1995ApJ...448..416M": {
+  "source": "scan_no_text",
+  "pages": 10,
+  "scanned_pages": 10,
+  "scanned_without_text": 10
+ },
+ "1995ApJ...448..426S": {
+  "source": "scan_no_text",
+  "pages": 5,
+  "scanned_pages": 5,
+  "scanned_without_text": 5
+ },
+ "1995ApJ...450L..67M": {
+  "source": "scan_no_text",
+  "pages": 4,
+  "scanned_pages": 4,
+  "scanned_without_text": 4
+ },
  "1996A&A...306L..29V": {
   "source": "text_layer",
   "pages": 4,
