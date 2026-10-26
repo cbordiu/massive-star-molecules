@@ -1,0 +1,209 @@
+{
+ "year": 1984,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:27+00:00",
+ "counts": {
+  "Q1": 10
+ },
+ "hits": [
+  {
+   "bibcode": "1984A&A...138..194U",
+   "title": "New SiO maser sources : red-supergiants in the vicinity of molecular clouds.",
+   "year": 1984,
+   "authors": [
+    "Ukita, N.",
+    "Goldsmith, P. F."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "138",
+   "page": "194",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1984A&A...140...24L",
+   "title": "Optical study of the galactic nebula NGC 6357 and of its stellar content, Pis 24 and the WC 6 star HD 157504.",
+   "year": 1984,
+   "authors": [
+    "Lortet, M. C.",
+    "Testor, G.",
+    "Niemela, V."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "140",
+   "page": "24",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1984AdSpR...4b....K",
+   "title": "Particle acceleration processes, shockwaves, nucleosynthesis and cosmic rays; Proceedings of the Sixth and Eighth Symposia, Graz, Austria, June 25-July 7, 1984",
+   "year": 1984,
+   "authors": [
+    "Koch-Miramond, L.",
+    "Lee, M. A."
+   ],
+   "n_authors": 2,
+   "pub": "Advances in Space Research",
+   "volume": "4",
+   "page": null,
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1984Ap&SS.104...83H",
+   "title": "The post-RLOF structure of the secondary components in close binary systems, with an application to masses of Wolf-Rayet stars",
+   "year": 1984,
+   "authors": [
+    "Hellings, P."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "104",
+   "page": "83",
+   "doi": "10.1007/BF00653994",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1984ApJ...285..674H",
+   "title": "Oxygen isotopic abundances in the atmospheres of seven red giant stars.",
+   "year": 1984,
+   "authors": [
+    "Harris, M. J.",
+    "Lambert, D. L."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "285",
+   "page": "674",
+   "doi": "10.1086/162544",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1984ApJ...287..840K",
+   "title": "Nitrogen and helium enrichment in four Wolf-Rayet ring nebulae.",
+   "year": 1984,
+   "authors": [
+    "Kwitter, K. B."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "287",
+   "page": "840",
+   "doi": "10.1086/162742",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1984MNRAS.210..641M",
+   "title": "On the main-sequence evolution of massive stars with mass loss",
+   "year": 1984,
+   "authors": [
+    "Mitalas, R.",
+    "Falk, H. J."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "210",
+   "page": "641",
+   "doi": "10.1093/mnras/210.3.641",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1984MNRAS.211...15C",
+   "title": "The origin of the infrared luminosity in violent star formation regions.",
+   "year": 1984,
+   "authors": [
+    "Campbell, A. W.",
+    "Terlevich, R."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "211",
+   "page": "15",
+   "doi": "10.1093/mnras/211.1.15",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1984PAZh...10..723S",
+   "title": "Why are there no type II supernovae in irregular galaxies?",
+   "year": 1984,
+   "authors": [
+    "Shklovskij, I. S."
+   ],
+   "n_authors": 1,
+   "pub": "Pisma v Astronomicheskii Zhurnal",
+   "volume": "10",
+   "page": "723",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1984PhR...105..329I",
+   "title": "Single star evolution I. Massive stars and early evolution of low and intermediate mass stars",
+   "year": 1984,
+   "authors": [
+    "Iben, Icko",
+    "Renzini, Alvio"
+   ],
+   "n_authors": 2,
+   "pub": "Physics Reports",
+   "volume": "105",
+   "page": "329",
+   "doi": "10.1016/0370-1573(84)90142-X",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "year": 1979,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:48+00:00",
+ "counts": {
+  "Q1": 7
+ },
+ "hits": [
+  {
+   "bibcode": "1979A&A....71..151D",
+   "title": "Interaction of hot stars and the interstellar medium. IX. Morphology, excitation and kinematics of SH 2-158 (NGC 7538), a bright high excitation galactic nebula.",
+   "year": 1979,
+   "authors": [
+    "Deharveng, L.",
+    "Lortet, M. C.",
+    "Testor, G."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "71",
+   "page": "151",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1979A&A....74...62C",
+   "title": "Massive stars: evolution with mass-loss. II. Mass-loss in early phases, and evolutionary status of the transition Wolf Rayet stars.",
+   "year": 1979,
+   "authors": [
+    "Chiosi, C.",
+    "Nasi, E.",
+    "Bertelli, G."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "74",
+   "page": "62",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1979AJ.....84.1200C",
+   "title": "Wavelength dependence of polarization. XXXVI. Changes in polarization across TiO bands in cool stars.",
+   "year": 1979,
+   "authors": [
+    "Coyne, G. V.",
+    "Magalhaes, A. M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "84",
+   "page": "1200",
+   "doi": "10.1086/112528",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1979ApJ...231..193D",
+   "title": "Effects of mass loss on the evolution of massive stars. II. Critical mass loss rate.",
+   "year": 1979,
+   "authors": [
+    "Dearborn, D. S. P.",
+    "Blake, J. B."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "231",
+   "page": "193",
+   "doi": "10.1086/157179",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1979ApJ...232..409H",
+   "title": "Studies of luminous stars in nearby galaxies. III. Comments on the evolution of the most massive stars in the Milky Way and the Large Magellanic Cloud.",
+   "year": 1979,
+   "authors": [
+    "Humphreys, R. M.",
+    "Davidson, K."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "232",
+   "page": "409",
+   "doi": "10.1086/157301",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1979ApJ...234..154L",
+   "title": "Iron and the formation of astrophysical dust grains.",
+   "year": 1979,
+   "authors": [
+    "Lewis, J. S.",
+    "Ney, E. P."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "234",
+   "page": "154",
+   "doi": "10.1086/157481",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1979MNRAS.186..831F",
+   "title": "Spectral types of red supergiants in Magellanic Cloud clusters.",
+   "year": 1979,
+   "authors": [
+    "Feast, M. W."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "186",
+   "page": "831",
+   "doi": "10.1093/mnras/186.4.831",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

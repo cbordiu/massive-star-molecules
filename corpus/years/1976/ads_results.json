@@ -1,0 +1,151 @@
+{
+ "year": 1976,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:52+00:00",
+ "counts": {
+  "Q1": 7
+ },
+ "hits": [
+  {
+   "bibcode": "1976A&A....50..153G",
+   "title": "On the presence of lithium in S Persei, a late M supergiant with OH and H<SUB>2</SUB>O emission.",
+   "year": 1976,
+   "authors": [
+    "Gahm, G. F.",
+    "Hultqvist, L."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "50",
+   "page": "153",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1976A&A....51...31M",
+   "title": "Studies of the LMC stellar content. II. Distribution of supergiants, correlations with gas and basic stellar structure.",
+   "year": 1976,
+   "authors": [
+    "Martin, N.",
+    "Prevot, L.",
+    "Rebeirot, E."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "51",
+   "page": "31",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1976ApJ...204..472S",
+   "title": "Stellar evolution at high mass with semiconvective mixing according to the Schwarzschild criterion.",
+   "year": 1976,
+   "authors": [
+    "Stothers, R.",
+    "Chin, C.-W."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "204",
+   "page": "472",
+   "doi": "10.1086/154191",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1976ApJ...207..209L",
+   "title": "On the evolution of massive stars through the core carbon-burning phase.",
+   "year": 1976,
+   "authors": [
+    "Lamb, S. A.",
+    "Iben, I., Jr.",
+    "Howard, W. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "207",
+   "page": "209",
+   "doi": "10.1086/154486",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1976PASJ...28..199S",
+   "title": "Overstability of Gravity Modes in Massive Stars with the Semiconvective Zone",
+   "year": 1976,
+   "authors": [
+    "Shibahashi, Hiromoto",
+    "Osaki, Yoji"
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "28",
+   "page": "199",
+   "doi": "10.1093/pasj/28.2.199",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1976PASJ...28..543T",
+   "title": "Atmospheres of Red Supergiant Stars. I. Model Atmospheres Based on a Band-Model Opacity",
+   "year": 1976,
+   "authors": [
+    "Tsuji, T."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "28",
+   "page": "543",
+   "doi": "10.1093/pasj/28.4.543",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1976PASJ...28..567T",
+   "title": "Atmospheres of Red Supergiant Stars. II. The M 2 Supergiant Star Betelgeuse",
+   "year": 1976,
+   "authors": [
+    "Tsuji, T."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "28",
+   "page": "567",
+   "doi": "10.1093/pasj/28.4.567",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

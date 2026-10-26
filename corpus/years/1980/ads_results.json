@@ -1,0 +1,166 @@
+{
+ "year": 1980,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:47+00:00",
+ "counts": {
+  "Q1": 8
+ },
+ "hits": [
+  {
+   "bibcode": "1980A&A....87L...7S",
+   "title": "On the structure and composition of the Wolf-Rayet atmospheres .",
+   "year": 1980,
+   "authors": [
+    "Sahade, J."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "87",
+   "page": "L7",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1980A&A....88..230V",
+   "title": "On the binary frequency distribution and evolution of Wolf-Rayet stars .",
+   "year": 1980,
+   "authors": [
+    "Vanbeveren, D.",
+    "Conti, P. S."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "88",
+   "page": "230",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1980A&A....90L..17M",
+   "title": "The numbers of red supergiants and WR stars in galaxies : an extremely sensitive indicator of chemical composition.",
+   "year": 1980,
+   "authors": [
+    "Maeder, A.",
+    "Lequeux, J.",
+    "Azzopardi, M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "90",
+   "page": "L17",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1980A&A....92..101M",
+   "title": "The most massive stars in the Galaxy and the LMC - Quasi-homogeneous evolution, time-averaged mass loss rates and mass limits",
+   "year": 1980,
+   "authors": [
+    "Maeder, A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "92",
+   "page": "101",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1980AcASn..21..211Z",
+   "title": "An investigation of the maser radiation from NML Cyg at OH 1612 MHz.",
+   "year": 1980,
+   "authors": [
+    "Zhou, Z.-P."
+   ],
+   "n_authors": 1,
+   "pub": "Acta Astronomica Sinica",
+   "volume": "21",
+   "page": "211",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1980Ap&SS..67...61C",
+   "title": "Type-I and Type-II Supernovae and the Neutrino Mechanism of Thermonuclear Explosion of Degenerate Carbon / Oxygen Stellar Cores",
+   "year": 1980,
+   "authors": [
+    "Chechetkin, V. M.",
+    "Gershtein, S. S.",
+    "Imshennik, V. S."
+   ],
+   "n_authors": 5,
+   "pub": "Astrophysics and Space Science",
+   "volume": "67",
+   "page": "61",
+   "doi": "10.1007/BF00651868",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1980EnTR.....Q...1.",
+   "title": "The evolution of massive stars and the origin of the elements",
+   "year": 1980,
+   "authors": [],
+   "n_authors": 0,
+   "pub": "Energy Technology Review",
+   "volume": null,
+   "page": "1",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1980MNRAS.193..333L",
+   "title": "Spectra of red supergiant variables in the SMC.",
+   "year": 1980,
+   "authors": [
+    "Lloyd Evans, T."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "193",
+   "page": "333",
+   "doi": "10.1093/mnras/193.2.333",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

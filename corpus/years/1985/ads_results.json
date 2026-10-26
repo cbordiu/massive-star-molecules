@@ -1,0 +1,151 @@
+{
+ "year": 1985,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:18+00:00",
+ "counts": {
+  "Q1": 7
+ },
+ "hits": [
+  {
+   "bibcode": "1985A&A...144..275P",
+   "title": "An infrared study of the giant HII region NGC 3603.",
+   "year": 1985,
+   "authors": [
+    "Persi, P.",
+    "Tapia, M.",
+    "Roth, M."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "144",
+   "page": "275",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1985A&A...145..179L",
+   "title": "Evolution of massive stars with semiconvective diffusion",
+   "year": 1985,
+   "authors": [
+    "Langer, N.",
+    "El Eid, M. F.",
+    "Fricke, K. J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "145",
+   "page": "179",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1985ApJ...289..141E",
+   "title": "M supergiants in local group irregular galaxies : metallicities and distances.",
+   "year": 1985,
+   "authors": [
+    "Elias, J. H.",
+    "Frogel, J. A."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "289",
+   "page": "141",
+   "doi": "10.1086/162872",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1985ApJ...290..116R",
+   "title": "10 12 L starbursts and shocked molecular hydrogen in the colliding galaxies ARP 220 (=IC 4553) and NGC 6240.",
+   "year": 1985,
+   "authors": [
+    "Rieke, G. H.",
+    "Cutri, R. M.",
+    "Black, J. H."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "290",
+   "page": "116",
+   "doi": "10.1086/162965",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1985ApJ...290..449S",
+   "title": "Spatial variations in the physical conditions in the giant extragalactic HII region NGC 5471.",
+   "year": 1985,
+   "authors": [
+    "Skillman, E. D."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "290",
+   "page": "449",
+   "doi": "10.1086/163003",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1985ApJ...292..148T",
+   "title": "The young open cluster STOCK 16 : an example of star formation in an elephant trunk ?",
+   "year": 1985,
+   "authors": [
+    "Turner, D. G."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "292",
+   "page": "148",
+   "doi": "10.1086/163140",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1985IrAJ...17..128L",
+   "title": "Evolutionary Effects on the Surface Abundances of Early-Type Supergiants",
+   "year": 1985,
+   "authors": [
+    "Lennon, D. J."
+   ],
+   "n_authors": 1,
+   "pub": "Irish Astronomical Journal",
+   "volume": "17",
+   "page": "128",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

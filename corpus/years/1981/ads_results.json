@@ -1,0 +1,209 @@
+{
+ "year": 1981,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:38+00:00",
+ "counts": {
+  "Q1": 10
+ },
+ "hits": [
+  {
+   "bibcode": "1981A&A....94L...1G",
+   "title": "The C/N ratio and N-14 abundance as tests of the theories of Wolf-Rayet stars formation.",
+   "year": 1981,
+   "authors": [
+    "Gabriel, M.",
+    "Noels, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "94",
+   "page": "L1",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1981A&A....95...14H",
+   "title": "Evolution of massive stars with low metal abundance holding for the Magellanic Clouds",
+   "year": 1981,
+   "authors": [
+    "Hellings, P.",
+    "Vanbeveren, D."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "95",
+   "page": "14",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1981A&A....99...97M",
+   "title": "The most massive stars evolving to red supergiants - Evolution with mass loss, WR stars as post-red supergiants and pre-supernovae",
+   "year": 1981,
+   "authors": [
+    "Maeder, A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "99",
+   "page": "97",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1981A&A....99..341M",
+   "title": "Spectroscopic observations of H II regions in NGC 5128. III. Quantitative spectroscopy.",
+   "year": 1981,
+   "authors": [
+    "Moellenhoff, C."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "99",
+   "page": "341",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1981ApJ...243..184S",
+   "title": "The stellar wind bubble NGC 2359. I. CO, VLA, and optical observations.",
+   "year": 1981,
+   "authors": [
+    "Schneps, M. H.",
+    "Haschick, A. D.",
+    "Wright, E. L."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "243",
+   "page": "184",
+   "doi": "10.1086/158582",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1981ApJ...245..154K",
+   "title": "The chemical composition and origin of the Wolf-rayet ring nebula NGC6888.",
+   "year": 1981,
+   "authors": [
+    "Kwitter, K. B."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "245",
+   "page": "154",
+   "doi": "10.1086/158796",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1981ApJ...250..116M",
+   "title": "Infrared studies of the two stellar populations in 30 Doradus.",
+   "year": 1981,
+   "authors": [
+    "McGregor, P. J.",
+    "Hyland, A. R."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "250",
+   "page": "116",
+   "doi": "10.1086/159353",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1981ApJ...251..181J",
+   "title": "Model for the circumstellar gas around alpha Orionis.",
+   "year": 1981,
+   "authors": [
+    "Jura, M.",
+    "Morris, M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "251",
+   "page": "181",
+   "doi": "10.1086/159452",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1981SSRv...28..227V",
+   "title": "The Sixth Catalogue of Galactic Wolf-Rayet Stars - Their Past and Present",
+   "year": 1981,
+   "authors": [
+    "van der Hucht, K. A.",
+    "Conti, P. S.",
+    "Lundstrom, I."
+   ],
+   "n_authors": 4,
+   "pub": "Space Science Reviews",
+   "volume": "28",
+   "page": "227",
+   "doi": "10.1007/BF00173260",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1981SciAm.245b..46W",
+   "title": "The newest stars in Orion",
+   "year": 1981,
+   "authors": [
+    "Wynn-Williams, G."
+   ],
+   "n_authors": 1,
+   "pub": "Scientific American",
+   "volume": "245",
+   "page": "46",
+   "doi": "10.1038/scientificamerican0881-46",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

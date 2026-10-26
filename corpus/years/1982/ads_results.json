@@ -1,0 +1,226 @@
+{
+ "year": 1982,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:30+00:00",
+ "counts": {
+  "Q1": 11
+ },
+ "hits": [
+  {
+   "bibcode": "1982Ap&SS..85...17N",
+   "title": "Stochastic Mass Loss Rate Fluctuations and Evolution of Massive Stars",
+   "year": 1982,
+   "authors": [
+    "Nasi, E."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "85",
+   "page": "17",
+   "doi": "10.1007/BF00653427",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982ApJ...252..644B",
+   "title": "International ultraviolet explorer observations of alf Sco.",
+   "year": 1982,
+   "authors": [
+    "Bernat, A. P."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "252",
+   "page": "644",
+   "doi": "10.1086/159591",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982ApJ...254..287S",
+   "title": "The evolution of massive stars losing mass angular momentum - Origin of Wolf-Rayet stars",
+   "year": 1982,
+   "authors": [
+    "Sreenivasan, S. R.",
+    "Wilson, W. J. F."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "254",
+   "page": "287",
+   "doi": "10.1086/159732",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982ApJ...255...79C",
+   "title": "Ring nebulae associated with Wolf-Rayet stars in the Large Magellanic Cloud. II - Kinematics of DEM 45, 137, 165, 174, and 208",
+   "year": 1982,
+   "authors": [
+    "Chu, Y.-H."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "255",
+   "page": "79",
+   "doi": "10.1086/159805",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982ApJ...263..207B",
+   "title": "Mass loss rates for Wolf-rayet stars from radio continuum observations.",
+   "year": 1982,
+   "authors": [
+    "Bieging, J. H.",
+    "Abbott, D. C.",
+    "Churchwell, E. B."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "263",
+   "page": "207",
+   "doi": "10.1086/160495",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982ApJS...48..145W",
+   "title": "An atlas of interstellar CA II and NA I profiles in the Carina nebula.",
+   "year": 1982,
+   "authors": [
+    "Walborn, N. R."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "48",
+   "page": "145",
+   "doi": "10.1086/190772",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982ApJS...49..447B",
+   "title": "The evolution of massive stars. II. The influence of initial composition and mass loss.",
+   "year": 1982,
+   "authors": [
+    "Brunish, W. M.",
+    "Truran, J. W."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "49",
+   "page": "447",
+   "doi": "10.1086/190806",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982JenRv..27..118K",
+   "title": "The National Observatory of the Bulgarian People's Republic",
+   "year": 1982,
+   "authors": [
+    "Kovachev, B. Zh."
+   ],
+   "n_authors": 1,
+   "pub": "Jena Review",
+   "volume": "27",
+   "page": "118",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982MNRAS.199P..15F",
+   "title": "Ultraviolet spectra of planetary nebulae. VIII. The C/O abundance ratio in the ring nebula.",
+   "year": 1982,
+   "authors": [
+    "Flower, D. R."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "199",
+   "page": "15P",
+   "doi": "10.1093/mnras/199.1.15P",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982MNRAS.201..451S",
+   "title": "The carbon and nitrogen abundances in WN and WC Wolf-rayet stars.",
+   "year": 1982,
+   "authors": [
+    "Smith, L. J.",
+    "Willis, A. J."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "201",
+   "page": "451",
+   "doi": "10.1093/mnras/201.2.451",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1982PASP...94..789T",
+   "title": "Berkeley 87, a heavily-obscured young cluster associated with the ON2star-formation complex and containing the WO star Stephenson 3.",
+   "year": 1982,
+   "authors": [
+    "Turner, D. G.",
+    "Forbes, D."
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "94",
+   "page": "789",
+   "doi": "10.1086/131065",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

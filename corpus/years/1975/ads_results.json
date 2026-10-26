@@ -1,0 +1,90 @@
+{
+ "year": 1975,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:53+00:00",
+ "counts": {
+  "Q1": 4
+ },
+ "hits": [
+  {
+   "bibcode": "1975A&A....41...41S",
+   "title": "Extended static stellar atmospheres. II. Location in the HR-diagram and some properties of extended atmosphere stars.",
+   "year": 1975,
+   "authors": [
+    "Schmid-Burgk, J.",
+    "Scholz, M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "41",
+   "page": "41",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1975AZh....52..227V",
+   "title": "Evolution of massive stars",
+   "year": 1975,
+   "authors": [
+    "Varshavskii, V. I.",
+    "Tutukov, A. V."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomicheskii Zhurnal",
+   "volume": "52",
+   "page": "227",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1975ApJ...199..166S",
+   "title": "Patterns of convection in the evolution of massive stars.",
+   "year": 1975,
+   "authors": [
+    "Schlesinger, B. M."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "199",
+   "page": "166",
+   "doi": "10.1086/153676",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1975SvA....19..142V",
+   "title": "Evolution of massive stars",
+   "year": 1975,
+   "authors": [
+    "Varshavskii, V. I.",
+    "Tutukov, A. V."
+   ],
+   "n_authors": 2,
+   "pub": "Soviet Astronomy",
+   "volume": "19",
+   "page": "142",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

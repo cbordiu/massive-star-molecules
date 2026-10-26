@@ -1,0 +1,251 @@
+{
+ "year": 1983,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:28+00:00",
+ "counts": {
+  "Q1": 12
+ },
+ "hits": [
+  {
+   "bibcode": "1983A&A...117..127G",
+   "title": "NGC 2359 : the HII-region driven by the WR-star HD 56925.",
+   "year": 1983,
+   "authors": [
+    "Goudis, C.",
+    "Hippelein, H.",
+    "Muench, G."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "117",
+   "page": "127",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983A&A...120..113M",
+   "title": "Evolution of chemical abundances in massive stars. I. OB stars, Hubble-Sandage variables and Wolf-Rayet stars. Changes at stellar surfaces and galactic enrichment by stellar winds.",
+   "year": 1983,
+   "authors": [
+    "Maeder, A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "120",
+   "page": "113",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983A&A...120..130M",
+   "title": "Evolution of Chemical Abundances in Massive Stars - Part Two - Abundance Anomalies in Wolf-Rayet Stars in Relation with Cosmic-Rays and 22NE in Meteorites",
+   "year": 1983,
+   "authors": [
+    "Maeder, A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "120",
+   "page": "130",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983A&A...124...84M",
+   "title": "The populations of massive stars in the Galaxy: their frequency gradients in relation to metallicity and initial mass function.",
+   "year": 1983,
+   "authors": [
+    "Meylan, G.",
+    "Maeder, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "124",
+   "page": "84",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983A&AS...54..229S",
+   "title": "UV and visible spectrophotometry of nine LMC Wolf-Rayet stars.",
+   "year": 1983,
+   "authors": [
+    "Smith, L. J.",
+    "Willis, A. J."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "54",
+   "page": "229",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983ApJ...265..176H",
+   "title": "Studies of luminous stars in nearby galaxies. VIII. The Small Magellanic Cloud.",
+   "year": 1983,
+   "authors": [
+    "Humphreys, R. M."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "265",
+   "page": "176",
+   "doi": "10.1086/160662",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983ApJ...266..105P",
+   "title": "Photometric studies of composite stellar systems. V. Infrared photometry of star clusters in the Magellanic Clouds.",
+   "year": 1983,
+   "authors": [
+    "Persson, S. E.",
+    "Aaronson, M.",
+    "Cohen, J. G."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "266",
+   "page": "105",
+   "doi": "10.1086/160763",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983ApJ...268..228C",
+   "title": "The spectra of Wolf-Rayet stars. I. Optical line strengths and the hydrogen-to-helium ratios in WN type stars.",
+   "year": 1983,
+   "authors": [
+    "Conti, P. S.",
+    "Leep, M. E.",
+    "Perry, D. N."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "268",
+   "page": "228",
+   "doi": "10.1086/160948",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983ApJ...273..576M",
+   "title": "Wolf-rayet stars in M 33.",
+   "year": 1983,
+   "authors": [
+    "Massey, P.",
+    "Conti, P. S."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "273",
+   "page": "576",
+   "doi": "10.1086/161393",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983NInfo..52..107T",
+   "title": "On the Nature of the Symbiotic Stars",
+   "year": 1983,
+   "authors": [
+    "Tutukov, A. V.",
+    "Jungelson, L. R."
+   ],
+   "n_authors": 2,
+   "pub": "Nauchnye Informatsii",
+   "volume": "52",
+   "page": "107",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983PAZh....9..230T",
+   "title": "Abundances in the envelopes of massive stars undergoing mass loss",
+   "year": 1983,
+   "authors": [
+    "Tutukov, A. V.",
+    "Yungelson, L. R."
+   ],
+   "n_authors": 2,
+   "pub": "Pisma v Astronomicheskii Zhurnal",
+   "volume": "9",
+   "page": "230",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1983SSRv...36..173C",
+   "title": "Gamma-Rays from Active Regions in the Galaxy - the Possible Contribution of Stellar Winds",
+   "year": 1983,
+   "authors": [
+    "Cesarsky, C. J.",
+    "Montmerle, T."
+   ],
+   "n_authors": 2,
+   "pub": "Space Science Reviews",
+   "volume": "36",
+   "page": "173",
+   "doi": "10.1007/BF00167503",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "year": 1978,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:49+00:00",
+ "counts": {
+  "Q1": 6
+ },
+ "hits": [
+  {
+   "bibcode": "1978A&A....63..103C",
+   "title": "Massive stars evolution with mass-loss.",
+   "year": 1978,
+   "authors": [
+    "Chiosi, C.",
+    "Nasi, E.",
+    "Sreenivasan, S. R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "63",
+   "page": "103",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1978ApJ...219L..33B",
+   "title": "Detection of molecular hydrogen emission from five planetary nebulae.",
+   "year": 1978,
+   "authors": [
+    "Beckwith, S.",
+    "Persson, S. E.",
+    "Gatley, I."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "219",
+   "page": "L33",
+   "doi": "10.1086/182601",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1978ApJ...223..244A",
+   "title": "The effect of the heavy element abundance on the evolution of stars.",
+   "year": 1978,
+   "authors": [
+    "Alcock, C.",
+    "Paczynski, B."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "223",
+   "page": "244",
+   "doi": "10.1086/156256",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1978ApJ...225..165L",
+   "title": "Three southern hemisphere Of stars, HD 163758, HD 150958, and HD 152386. I. The lines in the blue region.",
+   "year": 1978,
+   "authors": [
+    "Leep, E. M."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "225",
+   "page": "165",
+   "doi": "10.1086/156477",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1978ApJS...36..217J",
+   "title": "An atlas of Copernicus ultraviolet spectra of Wolf-Rayet stars.",
+   "year": 1978,
+   "authors": [
+    "Johnson, H. M."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "36",
+   "page": "217",
+   "doi": "10.1086/190497",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1978PASJ...30...21W",
+   "title": "Model Study of the Sphericity Effects in Extended Atmospheres of Late-Type Stars",
+   "year": 1978,
+   "authors": [
+    "Watanabe, Tetsuya",
+    "Kodaira, Keiichi"
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "30",
+   "page": "21",
+   "doi": "10.1093/pasj/30.1.21",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

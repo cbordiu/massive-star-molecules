@@ -1,0 +1,50 @@
+{
+ "year": 1977,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-18T12:44:50+00:00",
+ "counts": {
+  "Q1": 2
+ },
+ "hits": [
+  {
+   "bibcode": "1977ApJ...212..102S",
+   "title": "Copernicus observations of distant unreddened stars. II. Line of sight to HD 50896.",
+   "year": 1977,
+   "authors": [
+    "Shull, J. M."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "212",
+   "page": "102",
+   "doi": "10.1086/155024",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1977MNRAS.180...37C",
+   "title": "Wolf-Rayet stars - VII. Optical spectropolarimetry of WC9 stars.",
+   "year": 1977,
+   "authors": [
+    "Cohen, M.",
+    "Kuhi, L. V."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "180",
+   "page": "37",
+   "doi": "10.1093/mnras/180.1.37",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
