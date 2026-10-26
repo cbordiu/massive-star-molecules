@@ -356,6 +356,49 @@ def letter_bands_ghz(text: str) -> list[list[float]]:
     return out
 
 
+# Telescopes named in a facility string as written ('IRAM 30m (A100/B100, filterbank + VESPA)', 'SMA, IRAM PdBI'),
+# in order; an instrument name stands for its telescope (SINFONI: VLT, HIFI: Herschel).
+_TELESCOPES = [
+    ("ALMA", r"\bALMA\b"), ("IRAM 30 m", r"IRAM[- ]?30|\bEMIR\b|\bHERA\b|\+\s*30[- ]?m\b"), ("NOEMA / PdBI", r"\bNOEMA\b|\bPdBI\b|Plateau de Bure"),
+    ("SMA", r"\bSMA\b"), ("Herschel", r"Herschel|\bHIFI\b|\bPACS\b|\bSPIRE\b"), ("JCMT", r"\bJCMT\b"),
+    ("APEX", r"\bAPEX\b|\bSEPIA|\bFLASH"), ("ARO SMT / 12 m", r"\bARO\b|\bSMT\b|NRAO 12\s*m"), ("Nobeyama 45 m", r"Nobeyama|\bNRO 45"),
+    ("OSO 20 m", r"\bOSO\b"), ("SEST", r"\bSEST\b"), ("Yebes 40 m", r"\bYebes\b"), ("NANTEN", r"\bNANTEN\b"),
+    ("FCRAO 14 m", r"\bFCRAO\b"), ("CfA 1.2 m", r"\bCfA\b|Dame et al"), ("PMO 13.7 m", r"\bPMO\b"), ("Mopra", r"\bMopra\b"),
+    ("ASTE", r"\bASTE\b"), ("OVRO", r"\bOVRO\b"), ("Parkes", r"\bParkes\b"), ("Effelsberg", r"\bEffelsberg\b"),
+    ("Pushchino RT-22", r"\bPushchino\b"), ("KVN / KaVA", r"\bKVN\b|\bKaVA\b"), ("VERA", r"\bVERA\b"),
+    ("JVN", r"\bJVN\b|Japanese VLBI"), ("VLBA", r"\bVLBA\b"), ("VLA", r"\bJ?VLA\b"), ("MERLIN", r"\bMERLIN\b"), ("ATCA", r"\bATCA\b"),
+    ("SOFIA", r"\bSOFIA\b"), ("ISO", r"\bISO\b"), ("Spitzer", r"\bSpitzer\b"), ("HST", r"\bHST\b"),
+    ("VLTI", r"\bVLTI\b|\bAMBER\b|\bMATISSE\b|\bGRAVITY\b|\bMIDI\b"),
+    ("VLT", r"\bVLT\b|\bSINFONI\b|\bCRIRES\b|\bISAAC\b|\bUVES\b|\bVISIR\b|\bNACO\b"),
+    ("Gemini", r"\bGemini\b|\bGEMINI\b|\bGNIRS\b|\bPhoenix\b|\bIGRINS\b|\bT-ReCS\b|\bFLAMINGOS"), ("Keck", r"\bKeck\b"),
+    ("LBT", r"\bLBT\b"), ("IRTF", r"\bIRTF\b"), ("UKIRT", r"\bUKIRT\b"), ("CFHT", r"\bCFHT\b"), ("NOT", r"\bNOT\b"),
+    ("WHT", r"\bWHT\b"), ("SOAR", r"\bSOAR\b"), ("NTT", r"\bNTT\b"), ("VATT", r"\bVATT\b"), ("ESO 2.2 m (FEROS)", r"\bFEROS\b"),
+    ("du Pont 2.5 m", r"du Pont"), ("NAOJ 1.5 m", r"\bNAOJ 1\.5"), ("Ritter 1 m", r"\bRitter\b"), ("CASLEO", r"\bCASLEO\b"), ("CHARA", r"\bCHARA\b"), ("ISI", r"\bISI\b"), ("Stratoscope II", r"Stratoscope"),
+]
+# The domain a telescope mostly works in, for a use whose band could not be read from its search (the site places
+# a use by its search band when it has one: Herschel's PACS is far-IR, SPIRE and HIFI sub-mm).
+TELESCOPE_DOMAIN = {
+    **dict.fromkeys(["HST", "CFHT", "NOT", "WHT", "ESO 2.2 m (FEROS)", "du Pont 2.5 m", "Ritter 1 m", "CASLEO"], "optical"),
+    **dict.fromkeys(["VLT", "VLTI", "Gemini", "Keck", "LBT", "IRTF", "UKIRT", "SOAR", "NTT", "VATT", "NAOJ 1.5 m", "CHARA",
+                     "Stratoscope II"], "nir"),
+    **dict.fromkeys(["ISO", "Spitzer", "ISI"], "mir"),
+    **dict.fromkeys(["Herschel", "SOFIA"], "fir"),
+    **dict.fromkeys(["JCMT", "APEX", "ASTE"], "submm"),
+    **dict.fromkeys(["ALMA", "IRAM 30 m", "NOEMA / PdBI", "SMA", "ARO SMT / 12 m", "Nobeyama 45 m", "OSO 20 m", "SEST", "NANTEN",
+                     "FCRAO 14 m", "CfA 1.2 m", "PMO 13.7 m", "Mopra", "OVRO"], "mm"),
+    **dict.fromkeys(["Yebes 40 m", "Parkes", "Effelsberg", "Pushchino RT-22", "KVN / KaVA", "VERA", "JVN", "VLBA", "VLA", "MERLIN",
+                     "ATCA"], "radio"),
+}
+# a receiver built for ALMA bands is not ALMA ('ARO SMT 1 mm (ALMA Band 6 receiver)', 'ALMA Band 9 mixers')
+_ALMA_RECEIVER = re.compile(r"ALMA Band \d+(?: (?:SBS|prototype))?(?: SIS)? (?:receiver|mixers)", re.I)
+
+
+def telescopes(facility: str) -> list[str]:
+    """Telescopes named in a facility string, in the order of _TELESCOPES; [] when none is recognised."""
+    text = _ALMA_RECEIVER.sub("", facility or "")
+    return [name for name, pat in _TELESCOPES if re.search(pat, text)]
+
+
 def search_coverage(coverage: str, facility: str) -> tuple[list[list[float]], str]:
     """Where a search was made, in GHz, and how that was read: 'text' (frequencies or wavelengths written in the
     coverage), 'lines' (named lines), 'facility' (a frequency, wavelength or line in the facility name, e.g.
@@ -534,8 +577,8 @@ def main() -> None:
             if skipped:
                 print(f"  {p['bibcode']} ({star}): not a species, left out: {', '.join(skipped)}")
             # the searches behind the records; absent from extractions made before 2026-09-30
-            observations = [{**o, **dict(zip(("ghz", "ghz_from"), search_coverage(o.get("spectral_coverage", ""), o.get("facility", ""))))}
-                            for o in obs_all]
+            observations = [{**o, **dict(zip(("ghz", "ghz_from"), search_coverage(o.get("spectral_coverage", ""), o.get("facility", "")))),
+                             "telescopes": telescopes(o.get("facility", ""))} for o in obs_all]
             summary = {}
             for r in recs:
                 v = (r.get("audit") or {}).get("quote", {}).get("verdict")
@@ -559,6 +602,7 @@ def main() -> None:
                     "species": key, "species_raw": rec["species"], "variant": variant,
                     **{k: rec[k] for k in ("status", "transitions", "region", "facility", "quantities", "first_detection_claim", "evidence")},
                     "emission": rec.get("emission", "thermal"),  # pre-v5 records: thermal lines only
+                    "telescopes": telescopes(rec.get("facility", "")),
                     "observations": [j for j in rec.get("observations", []) if 0 <= j < len(observations)],
                     "audit": rec.get("audit"), "model": prov["model"], "extractor": prov.get("extractor", ""),
                 })
@@ -597,6 +641,7 @@ def main() -> None:
         "records": records,
         "method": method_block(),
         "presets": presets_block(),
+        "telescope_domains": TELESCOPE_DOMAIN,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, indent=1) + ";\n")

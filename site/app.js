@@ -1984,6 +1984,130 @@
     return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Year of the first record of each species toward each star">${g}</svg>`;
   }
 
+  // Species detected together: for each pair, the stars where both are detected (best status per star). Absence of a
+  // pair means no star with both detections, not that one rules out the other; the tooltip gives the stars with a
+  // record of both, which is the coverage behind the count.
+  function cooccurrenceHTML(stars, iso) {
+    const ids = new Set(stars.map((s) => s.id));
+    const best = new Map();  // species -> star -> best status
+    for (const r of A.records) {
+      if (!ids.has(r.star) || (!iso && sp(r.species).isotopologue)) continue;
+      const m = best.get(r.species) || new Map();
+      if (!m.has(r.star) || RANK[r.status] < RANK[m.get(r.star)]) m.set(r.star, r.status);
+      best.set(r.species, m);
+    }
+    const det = (k) => [...best.get(k)].filter(([, st]) => st === "detected").map(([sid]) => sid);
+    const species = [...best.keys()].map((k) => ({ k, d: new Set(det(k)) })).filter((x) => x.d.size)
+      .sort((a, b) => b.d.size - a.d.size || a.k.localeCompare(b.k)).slice(0, 16);
+    if (species.length < 2) return `<p class="muted small">Fewer than two detected species in this selection.</p>`;
+    const both = (a, b) => [...a.d].filter((sid) => b.d.has(sid));
+    const max = Math.max(1, ...species.flatMap((a, i) => species.slice(0, i).map((b) => both(a, b).length)));
+    const names = (list) => list.slice(0, 12).map((sid) => esc(byId[sid]?.name || sid)).join(", ") + (list.length > 12 ? `, and ${list.length - 12} more` : "");
+    const rows = species.map((a, i) => {
+      const cells = species.map((b, j) => {
+        if (j > i) return `<td class="co-empty"></td>`;
+        if (j === i) return `<td class="mx co-diag" data-tip="${esc(`<b>${sp(a.k).html}</b>: detected toward ${plural(a.d.size, "star")}`)}">${a.d.size}</td>`;
+        const list = both(a, b);
+        const recorded = [...best.get(a.k).keys()].filter((sid) => best.get(b.k).has(sid)).length;
+        const tip = `<b>${sp(a.k).html}</b> and <b>${sp(b.k).html}</b><br>Both detected toward ${plural(list.length, "star")}${list.length ? `: ${names(list)}` : ""}`
+          + `<br><span class="muted">Both with a record toward ${plural(recorded, "star")}; ${sp(a.k).html} detected toward ${a.d.size}, ${sp(b.k).html} toward ${b.d.size}</span>`;
+        const f = list.length / max;
+        return `<td class="mx co" ${list.length ? `style="background:color-mix(in srgb, var(--accent) ${Math.round(10 + f * 65)}%, transparent)${f > 0.55 ? ";color:#fff" : ""}"` : ""} data-tip="${esc(tip)}">${list.length || `<span class="dash">·</span>`}</td>`;
+      }).join("");
+      return `<tr><th scope="row"><a href="#/molecule/${encodeURIComponent(a.k)}">${sp(a.k).html}</a></th>${cells}</tr>`;
+    }).join("");
+    return `<table class="matrix co-grid"><thead><tr><th></th>${species.map(({ k }) => `<th>${sp(k).html}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table>`;
+  }
+
+  // Telescopes over time, by wavelength domain: papers per publication year that used each telescope in each domain.
+  // A search naming one telescope is placed by its band (read by build_site.py); a search naming several, or with no
+  // band, and records from papers extracted before searches were recorded, take each telescope's usual domain.
+  const DOMAINS = [
+    { id: "optical", label: "Optical / UV", range: "below 0.9 µm", lo: 333000, hi: Infinity, cycles: 9 },
+    { id: "nir", label: "Near-IR", range: "0.9–3 µm", lo: 100000, hi: 333000, cycles: 7 },
+    { id: "mir", label: "Mid-IR", range: "3–30 µm", lo: 10000, hi: 100000, cycles: 5 },
+    { id: "fir", label: "Far-IR", range: "30–300 µm", lo: 1000, hi: 10000, cycles: 3.5 },
+    { id: "submm", label: "Sub-mm", range: "0.3–1 mm", lo: 300, hi: 1000, cycles: 2.5 },
+    { id: "mm", label: "Millimetre", range: "1–4 mm", lo: 70, hi: 300, cycles: 1.5 },
+    { id: "radio", label: "Radio", range: "above 4 mm", lo: 0, hi: 70, cycles: 0.75 },
+  ];
+  // a wave whose wavelength shortens from radio to optical, drawn at (x, y) in a w × h box
+  const waveIcon = (x, y, w, h, cycles) => {
+    const pts = [];
+    for (let i = 0; i <= 64; i++) pts.push(`${(x + (i / 64) * w).toFixed(1)},${(y + h / 2 - (h / 2) * Math.sin((i / 64) * cycles * 2 * Math.PI)).toFixed(1)}`);
+    return `<polyline class="tl-wave" points="${pts.join(" ")}"/>`;
+  };
+  function telescopesSVG() {
+    const home = A.telescope_domains || {};
+    const used = new Map();  // "domain|telescope" -> year -> Set(bibcode)
+    const add = (dom, t, p) => {
+      if (!dom) return;
+      const key = `${dom}|${t}`, m = used.get(key) || new Map(), s = m.get(+p.year) || new Set();
+      s.add(p.bibcode); m.set(+p.year, s); used.set(key, m);
+    };
+    // a range counts in a domain when it covers at least 5% of the domain's log width, so a spectrum ending at
+    // 9200 Å is not near-IR; a single frequency counts where it falls
+    const lg = (v) => Math.log10(Math.min(Math.max(v, 0.1), 3e6));
+    const domainsOf = (ghz) => DOMAINS.filter((d) => (ghz || []).some(([a, b]) => a === b ? a >= d.lo && a < d.hi
+      : lg(Math.min(b, d.hi)) - lg(Math.max(a, d.lo)) >= 0.05 * (lg(d.hi) - lg(d.lo)))).map((d) => d.id);
+    for (const p of A.papers) for (const [sid, b] of Object.entries(p.by_star || {})) {
+      if (b.status !== "done") continue;
+      if (b.has_coverage) {
+        for (const o of b.observations || []) {
+          const ts = o.telescopes || [], ds = ts.length === 1 ? domainsOf(o.ghz) : [];
+          for (const t of ts) for (const d of ds.length ? ds : [home[t]]) add(d, t, p);
+        }
+      } else {
+        for (const r of A.records) if (r.bibcode === p.bibcode && r.star === sid) for (const t of r.telescopes || []) add(home[t], t, p);
+      }
+    }
+    const total = (m) => new Set([...m.values()].flatMap((s) => [...s])).size;
+    const groups = DOMAINS.map((d) => {
+      let rows = [...used].filter(([k]) => k.startsWith(`${d.id}|`)).map(([k, m]) => ({ t: k.slice(d.id.length + 1), m, n: total(m), y: Math.min(...m.keys()) }));
+      const all = new Map();
+      for (const r of rows) for (const [yr, s] of r.m) all.set(yr, new Set([...(all.get(yr) || []), ...s]));
+      const rest = rows.filter((r) => r.n < 2);
+      rows = rows.filter((r) => r.n >= 2).sort((a, b) => a.y - b.y || b.n - a.n || a.t.localeCompare(b.t));
+      if (rest.length === 1) rows.push(rest[0]);
+      else if (rest.length) {
+        const m = new Map();
+        for (const r of rest) for (const [yr, s] of r.m) m.set(yr, new Set([...(m.get(yr) || []), ...s]));
+        rows.push({ t: `${rest.length} others`, m, n: total(m), y: Math.min(...m.keys()), others: rest.map((r) => r.t) });
+      }
+      return { d, rows, n: total(all) };
+    }).filter((g) => g.rows.length);
+    const years = papersPerYearData();
+    const y0 = years[0].year, y1 = years[years.length - 1].year;
+    const rowH = 20, headH = 30, L = 150, R = 40, T = 4, B = 30, W = 920;
+    const H = T + groups.reduce((h, g) => h + headH + g.rows.length * rowH, 0) + B;
+    const colW = (W - L - R) / (y1 - y0 + 1);
+    const x = (yr) => L + (yr - y0) * colW;
+    const max = Math.max(...groups.flatMap((g) => g.rows.flatMap((r) => [...r.m.values()].map((s) => s.size))));
+    const bottom = H - B;
+    let g = "";
+    for (const yr of years) if (yr.open) g += `<rect class="fr-open" x="${x(yr.year)}" y="${T}" width="${colW}" height="${bottom - T}"><title>${yr.year}: ${esc(yr.open)}</title></rect>`;
+    for (let yr = Math.ceil(y0 / 5) * 5; yr <= y1; yr += 5) g += `<line class="gridline" x1="${x(yr) + colW / 2}" x2="${x(yr) + colW / 2}" y1="${T}" y2="${bottom}"/><text class="axis-label" x="${x(yr) + colW / 2}" y="${bottom + 18}" text-anchor="middle">${yr}</text>`;
+    let y = T;
+    for (const { d, rows, n } of groups) {
+      g += `<line class="tl-sep" x1="0" x2="${W}" y1="${y + 0.5}" y2="${y + 0.5}"/>`;
+      g += waveIcon(4, y + 11, 26, 10, d.cycles);
+      g += `<text class="tl-domain" x="38" y="${y + 20}">${esc(d.label)} <tspan class="tl-range">${esc(d.range)}</tspan></text>`;
+      g += `<text class="axis-label" x="${W - R + 6}" y="${y + 20}" font-weight="600">${n}</text>`;
+      y += headH;
+      for (const r of rows) {
+        g += `<text class="tl-name" x="${L - 8}" y="${y + rowH / 2 + 4}" text-anchor="end">${esc(r.t)}${r.others ? `<title>${esc(r.others.join(", "))}</title>` : ""}</text>`;
+        g += `<text class="axis-label" x="${W - R + 6}" y="${y + rowH / 2 + 4}">${r.n}</text>`;
+        for (const [yr, s] of [...r.m].sort((a, b) => a[0] - b[0])) {
+          const f = s.size / max, list = [...s].map((b) => esc(paperOf[b]?.label || b));
+          const tip = `<b>${esc(r.t)}</b> · ${esc(d.label)} · ${yr}<br>${plural(s.size, "paper")}: ${list.slice(0, 8).join(", ")}${list.length > 8 ? `, and ${list.length - 8} more` : ""}${r.others ? `<br><span class="muted">${esc(r.others.join(", "))}</span>` : ""}`;
+          g += `<rect class="tl-cell" data-tip="${esc(tip)}" x="${x(yr) + 1}" y="${y + 2}" width="${colW - 2}" height="${rowH - 4}" rx="2" style="fill-opacity:${(0.25 + 0.75 * f).toFixed(2)}"/>`;
+        }
+        y += rowH;
+      }
+    }
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Papers per year that used each telescope, grouped by wavelength domain">${g}</svg>`;
+  }
+
   function attentionSVG(stars) {
     const pts = stars.map((s) => {
       const recs = A.records.filter((r) => r.star === s.id);
@@ -2115,7 +2239,7 @@
   function viewViz() {
     const curated = A.stars.filter((s) => s.status === "curated");
     const types = [...new Set(curated.map((s) => s.type))].sort();
-    const state = { type: "", iso: false, all: false, molType: "", molSort: "detected", frType: "", frIso: false };
+    const state = { type: "", iso: false, all: false, molType: "", molSort: "detected", frType: "", frIso: false, coType: "", coIso: false };
     const classOptions = `<option value="">All (${curated.length})</option>${types.map((t) => `<option value="${esc(t)}">${esc(t)} (${curated.filter((s) => s.type === t).length})</option>`).join("")}`;
     const ofType = (t) => curated.filter((s) => !t || s.type === t);
     app.innerHTML = `
@@ -2177,6 +2301,20 @@
       </section>
 
       <section>
+        <div class="toolbar"><h2 style="margin:0">Molecules seen together</h2>
+          <label class="small">Class <select id="vz-co-type" class="cx-input cx-small">${classOptions}</select></label>
+          <label class="cx-toggle small"><input type="checkbox" id="vz-co-iso"> Isotopologues</label></div>
+        <p class="small muted" style="margin:-4px 0 12px">For each pair of the 16 species detected toward most stars, the stars where both are detected (best status any paper reports); the diagonal is the stars where the species is detected. A dot means no star with both detections, which is not evidence that one excludes the other: most stars were searched for few species. Each tooltip gives the stars where both have a record.</p>
+        <div class="card"><div class="table-wrap" id="vz-co"></div></div>
+      </section>
+
+      <section>
+        <h2>Telescopes over time</h2>
+        <p class="small muted" style="margin:-4px 0 12px">Papers per publication year that used each telescope, grouped by wavelength domain, from the facilities named by their records and searches; darker cells have more papers, and the numbers at the right are papers in total (bold: the domain). A search naming one telescope is placed by its band, so a telescope can appear in two domains (Herschel: PACS far-IR, SPIRE and HIFI sub-mm); a search naming several telescopes or no band, and papers extracted before searches were recorded, take each telescope's usual domain. A paper counts once per row it uses. Telescopes with a single paper in a domain share its last row. Shaded years are still open in the atlas.</p>
+        <div class="card pad"><div class="chart tl" id="vz-tl"></div></div>
+      </section>
+
+      <section>
         <h2>Inventory and attention</h2>
         <p class="small muted" style="margin:-4px 0 12px">One dot per star: species detected against the papers in the atlas that report on it. Stars sharing a point are drawn as one grey dot with their number. The richest inventories belong to the most-observed stars, so a short inventory often means few searches rather than poor chemistry. Only the years extracted so far are counted.</p>
         <div class="card pad"><div class="chart at" id="vz-att">${attentionSVG(curated)}</div></div>
@@ -2222,7 +2360,16 @@
     document.getElementById("vz-sg-stars").innerHTML = sg.perStar;
     wireTooltips(document.getElementById("vz-sg-summary"));
     wireTooltips(document.getElementById("vz-sg-stars"));
-    renderMap(); renderMols(); renderFr();
+    const renderCo = () => {
+      const box = document.getElementById("vz-co");
+      box.innerHTML = cooccurrenceHTML(ofType(state.coType), state.coIso);
+      wireTooltips(box);
+    };
+    document.getElementById("vz-co-type").addEventListener("change", (e) => { state.coType = e.target.value; renderCo(); });
+    document.getElementById("vz-co-iso").addEventListener("change", (e) => { state.coIso = e.target.checked; renderCo(); });
+    document.getElementById("vz-tl").innerHTML = telescopesSVG();
+    wireTooltips(document.getElementById("vz-tl"));
+    renderMap(); renderMols(); renderFr(); renderCo();
     wireChemistryHr(curated);
     wireTooltips(document.getElementById("vz-elements"));
     wireTooltips(document.getElementById("vz-att"));

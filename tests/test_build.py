@@ -191,6 +191,19 @@ class Parsing(unittest.TestCase):
         self.assertEqual(s("tunings e, f", "ALMA Band 6")[0], [[211.0, 275.0]])
         self.assertEqual(s("Band 6", "SMA"), ([], ""))  # a band number means an ALMA band only with ALMA named
 
+    def test_telescopes(self):
+        t = build_site.telescopes
+        self.assertEqual(t("IRAM 30m (A100/B100, filterbank + VESPA)"), ["IRAM 30 m"])
+        self.assertEqual(t("SMA, IRAM PdBI"), ["NOEMA / PdBI", "SMA"])
+        self.assertEqual(t("IRAM PdBI (+ 30m zero-spacing)"), ["IRAM 30 m", "NOEMA / PdBI"])
+        self.assertEqual(t("VLT UT4 SINFONI K-band (R=4500)"), ["VLT"])
+        self.assertEqual(t("VLTI/AMBER MR-K 2.3 µm"), ["VLTI"])  # VLTI is not the VLT
+        self.assertEqual(t("VLBA; VLA"), ["VLBA", "VLA"])
+        self.assertEqual(t("ARO SMT 1 mm (ALMA Band 6 receiver)"), ["ARO SMT / 12 m"])  # a receiver, not ALMA
+        self.assertEqual(t("ALMA Band 6 (combined with ARO SMT via feathering)"), ["ALMA", "ARO SMT / 12 m"])
+        self.assertEqual(t("Single-dish line profiles from QL07 (reanalysed)"), [])  # no telescope named
+        self.assertEqual({n for n, _ in build_site._TELESCOPES} - set(build_site.TELESCOPE_DOMAIN), set())  # each has a domain
+
     def test_species_canonical(self):
         self.assertEqual(build_site.canonical("12CO")[0], "CO")
         self.assertEqual(build_site.canonical("13CO")[0], "13CO")

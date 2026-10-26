@@ -753,3 +753,19 @@ table.sg-grid td.sg-n { font-variant-numeric: tabular-nums; font-size: 13px; whi
 .fr-key { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); vertical-align: -1px; box-sizing: border-box; }
 .fr-key.tentative { background: var(--surface); border: 1.5px solid var(--accent); }
 .fr-key.claim { background: none; border: 1.2px solid var(--ink); width: 12px; height: 12px; }
+/* Molecules seen together */
+table.co-grid thead th { min-width: 40px; text-align: center; font-size: 13px; }
+table.co-grid thead th:first-child { min-width: 0; }
+table.co-grid tbody th[scope=row] { white-space: nowrap; font-weight: 500; }
+table.co-grid td.mx.co, table.co-grid td.mx.co-diag { padding: 4px 6px; font-variant-numeric: tabular-nums; font-size: 13px; }
+table.co-grid td.mx.co-diag { font-weight: 600; background: var(--surface-2); }
+table.co-grid td.co-empty { border-bottom-color: transparent; }
+/* Telescopes over time */
+.chart.tl svg { min-width: 640px; width: 100%; height: auto; }
+.chart .tl-name { fill: var(--ink); font: 12.5px var(--sans); }
+.chart .tl-cell { fill: var(--accent); }
+.chart .tl-cell:hover { stroke: var(--ink); stroke-width: 1.5; }
+.chart .tl-sep { stroke: var(--grid); stroke-width: 1; }
+.chart .tl-domain { fill: var(--ink); font: 600 13px var(--sans); }
+.chart .tl-range { fill: var(--muted); font-weight: 400; font-size: 12px; }
+.chart .tl-wave { fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
