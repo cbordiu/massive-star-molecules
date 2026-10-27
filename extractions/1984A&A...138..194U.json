@@ -1,0 +1,932 @@
+{
+ "bibcode": "1984A&A...138..194U",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "a4fb906991764056cced735d21e9180f8c9e4f15a8548d228f8dd07084ee28b6",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 37398,
+    "sha256": "5f7bd37150f54ed38b898343b470d1429f0d3081311eb5cee6708b566393a5cd"
+   }
+  },
+  "source_sha256": "5f7bd37150f54ed38b898343b470d1429f0d3081311eb5cee6708b566393a5cd",
+  "started": "2026-10-26T17:45:05+00:00",
+  "finished": "2026-10-26T17:45:48+00:00",
+  "conversation_id": "081e1e9e-7bf6-4f97-b47a-52c821fdf7b7",
+  "usage": {
+   "input_tokens": 25342,
+   "output_tokens": 3799,
+   "thinking_tokens": 874,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 20553,
+   "total_tokens": 29141,
+   "cost_usd": 0.24136939999999996
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T17:45:36+00:00",
+    "seconds": 30.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "081e1e9e-7bf6-4f97-b47a-52c821fdf7b7",
+    "usage": {
+     "input_tokens": 25342,
+     "output_tokens": 3799,
+     "thinking_tokens": 874,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 20553,
+     "total_tokens": 29141,
+     "cost_usd": 0.24136939999999996
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8ee2991cfcf591b096bef937c4084be062f261fcbc1cdfae4c0a079e5ea67125",
+   "notes": "Added the Table 3 luminosity of GL 2999 (adopted from Cohen and Kuhi, 1977; garbled exponent read as 7e4); no species, transitions or quantities are missing.",
+   "added": [
+    "parameter GL 2999 luminosity=7x10^4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T17:45:48+00:00",
+     "seconds": 12.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "59159f50-e123-4d83-a44d-e31633af42c0",
+     "usage": {
+      "input_tokens": 44139,
+      "output_tokens": 1229,
+      "thinking_tokens": 613,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 44137,
+      "total_tokens": 45368,
+      "cost_usd": 0.377684
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1984A&A...138..194U",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SiO v=1 J=2-1 and OH maser observations of GL 2103, GL 2139 and GL 2999, which it identifies as red supergiants.",
+   "evidence": {
+    "page": 1,
+    "quote": "SiO emission was detected in GL 2103, GL 2139, GL 2999, and GL 1074.",
+    "location": "Summary"
+   }
+  },
+  "targets": [
+   "GL 2103",
+   "GL 2139",
+   "GL 2999"
+  ],
+  "paper_notes": "The paper reports an FCRAO search for SiO v=1 J=2-1 masers toward 28 H2O/IR sources, with follow-up OH 18-cm observations at Nançay. Maser records are extracted for the three sources classed as red supergiants. GL 1074, a Type II OH/IR star, and the SiO non-detections, which are star-forming sources, are left out.",
+  "observations": [
+   {
+    "targets": [
+     "GL 2103",
+     "GL 2139",
+     "GL 2999"
+    ],
+    "facility": "FCRAO 13.7-m, 3-mm receiver",
+    "spectral_coverage": "SiO v=1, J=2-1 (86 GHz)",
+    "sensitivity": "typical sensitivity of 10 Jy (peak-topeak)",
+    "beam": "65\"",
+    "evidence": {
+     "page": 1,
+     "quote": "We made the SiO search with a typical sensitivity of 10 Jy (peak-topeak), which enables us to detect Orion-/VY CMa-like SiO",
+     "location": "Sect. III"
+    }
+   },
+   {
+    "targets": [
+     "GL 2103",
+     "GL 2139"
+    ],
+    "facility": "Nançay radio telescope, 18 cm",
+    "spectral_coverage": "OH 18 cm (1612, 1665, 1667, 1720 MHz)",
+    "sensitivity": "",
+    "beam": "3/5 by 19'",
+    "evidence": {
+     "page": 1,
+     "quote": "Subsequent OH observations at 18 cm were made in May 1982 with the Nangay telescope",
+     "location": "Sect. II"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "GL 2103",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=2-1"
+    ],
+    "region": "unresolved",
+    "facility": "FCRAO 13.7-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "The SiO maser emission is broad (~10kms~ *)and has a mean velocity of 45kms~! (Fig. 1).",
+     "location": "Sect. III(a)"
+    }
+   },
+   {
+    "target": "GL 2103",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz",
+     "1612 MHz",
+     "1720 MHz"
+    ],
+    "region": "unresolved",
+    "facility": "Nançay",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.3",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (satellite-line flux density, 1612/1720 MHz non-detection)",
+      "method": "3 sigma",
+      "evidence": {
+       "page": 3,
+       "quote": "[ <0.3 Jy (3c)]",
+       "location": "Sect. III(a)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "Figure 2 shows both main-line OH masers which display large circular polarization (also see Caswell and Haynes, 1983). No emission was found in either satellite line",
+     "location": "Sect. III(a)"
+    }
+   },
+   {
+    "target": "GL 2139",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=2-1"
+    ],
+    "region": "unresolved",
+    "facility": "FCRAO 13.7-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "quote": "The SiO maser has a single broad emission profile (Fig. 3).",
+     "location": "Sect. III(b)"
+    }
+   },
+   {
+    "target": "GL 2139",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "unresolved",
+    "facility": "Nançay",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.2",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (1720 MHz flux density)",
+      "method": "3 sigma",
+      "evidence": {
+       "page": 3,
+       "quote": "No 1720-MHz emission/absorption features were found [<0.2Jy (3c)].",
+       "location": "Sect. III(b)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "quote": "Figure4 shows the OH emission in two circular polarizations. No 1720-MHz emission/absorption features were found [<0.2Jy (3c)].",
+     "location": "Sect. III(b)"
+    }
+   },
+   {
+    "target": "GL 2999",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=2-1"
+    ],
+    "region": "unresolved",
+    "facility": "FCRAO 13.7-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "quote": "The SiO maser emission is very weak (~6 Jy) and has a single broad peak (linewidth ~ 10 kms~'; Fig. 5).",
+     "location": "Sect. III(c)"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "GL 2103",
+    "param": "distance",
+    "value": "4.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance"
+   },
+   {
+    "target": "GL 2103",
+    "param": "systemic_velocity",
+    "value": "45",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR"
+   },
+   {
+    "target": "GL 2103",
+    "param": "luminosity",
+    "value": "3x10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.48,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "exponent garbled in the source text ('310° Lo'); read as 3e5"
+   },
+   {
+    "target": "GL 2103",
+    "param": "initial_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "GL 2139",
+    "param": "distance",
+    "value": "4.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance"
+   },
+   {
+    "target": "GL 2139",
+    "param": "systemic_velocity",
+    "value": "42",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 42,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR"
+   },
+   {
+    "target": "GL 2139",
+    "param": "luminosity",
+    "value": "4x10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "exponent garbled in the source text ('410° Lo'); read as 4e5"
+   },
+   {
+    "target": "GL 2139",
+    "param": "initial_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "GL 2139",
+    "param": "spectral_type",
+    "value": "M8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hansen and Blanco, 1975",
+    "note": ""
+   },
+   {
+    "target": "GL 2999",
+    "param": "spectral_type",
+    "value": "M2 II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Cohen and Kuhi, 1977",
+    "note": ""
+   },
+   {
+    "target": "GL 2999",
+    "param": "systemic_velocity",
+    "value": "-50",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3 stellar velocity"
+   },
+   {
+    "target": "GL 2999",
+    "param": "distance",
+    "value": "4.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance"
+   },
+   {
+    "target": "GL 2999",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1984A&A...138..194U\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new SiO v=1 J=2-1 and OH maser observations of GL 2103, GL 2139 and GL 2999, which it identifies as red supergiants.\",\"evidence\":{\"page\":1,\"quote\":\"SiO emission was detected in GL 2103, GL 2139, GL 2999, and GL 1074.\",\"location\":\"Summary\"}},\"targets\":[\"GL 2103\",\"GL 2139\",\"GL 2999\"],\"paper_notes\":\"The paper reports an FCRAO search for SiO v=1 J=2-1 masers toward 28 H2O/IR sources, with follow-up OH 18-cm observations at Nançay. Maser records are extracted for the three sources classed as red supergiants. GL 1074, a Type II OH/IR star, and the SiO non-detections, which are star-forming sources, are left out.\",\"observations\":[{\"targets\":[\"GL 2103\",\"GL 2139\",\"GL 2999\"],\"facility\":\"FCRAO 13.7-m, 3-mm receiver\",\"spectral_coverage\":\"SiO v=1, J=2-1 (86 GHz)\",\"sensitivity\":\"typical sensitivity of 10 Jy (peak-topeak)\",\"beam\":\"65\\\"\",\"evidence\":{\"page\":1,\"quote\":\"We made the SiO search with a typical sensitivity of 10 Jy (peak-topeak), which enables us to detect Orion-/VY CMa-like SiO\",\"location\":\"Sect. III\"}},{\"targets\":[\"GL 2103\",\"GL 2139\"],\"facility\":\"Nançay radio telescope, 18 cm\",\"spectral_coverage\":\"OH 18 cm (1612, 1665, 1667, 1720 MHz)\",\"sensitivity\":\"\",\"beam\":\"3/5 by 19'\",\"evidence\":{\"page\":1,\"quote\":\"Subsequent OH observations at 18 cm were made in May 1982 with the Nangay telescope\",\"location\":\"Sect. II\"}}],\"records\":[{\"target\":\"GL 2103\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1, J=2-1\"],\"region\":\"unresolved\",\"facility\":\"FCRAO 13.7-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"quote\":\"The SiO maser emission is broad (~10kms~ *)and has a mean velocity of 45kms~! (Fig. 1).\",\"location\":\"Sect. III(a)\"}},{\"target\":\"GL 2103\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1665 MHz\",\"1667 MHz\",\"1612 MHz\",\"1720 MHz\"],\"region\":\"unresolved\",\"facility\":\"Nançay\",\"observations\":[1],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.3\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy (satellite-line flux density, 1612/1720 MHz non-detection)\",\"method\":\"3 sigma\",\"evidence\":{\"page\":3,\"quote\":\"[ <0.3 Jy (3c)]\",\"location\":\"Sect. III(a)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"quote\":\"Figure 2 shows both main-line OH masers which display large circular polarization (also see Caswell and Haynes, 1983). No emission was found in either satellite line\",\"location\":\"Sect. III(a)\"}},{\"target\":\"GL 2139\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1, J=2-1\"],\"region\":\"unresolved\",\"facility\":\"FCRAO 13.7-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"quote\":\"The SiO maser has a single broad emission profile (Fig. 3).\",\"location\":\"Sect. III(b)\"}},{\"target\":\"GL 2139\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\",\"1720 MHz\"],\"region\":\"unresolved\",\"facility\":\"Nançay\",\"observations\":[1],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.2\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy (1720 MHz flux density)\",\"method\":\"3 sigma\",\"evidence\":{\"page\":3,\"quote\":\"No 1720-MHz emission/absorption features were found [<0.2Jy (3c)].\",\"location\":\"Sect. III(b)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"quote\":\"Figure4 shows the OH emission in two circular polarizations. No 1720-MHz emission/absorption features were found [<0.2Jy (3c)].\",\"location\":\"Sect. III(b)\"}},{\"target\":\"GL 2999\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1, J=2-1\"],\"region\":\"unresolved\",\"facility\":\"FCRAO 13.7-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"quote\":\"The SiO maser emission is very weak (~6 Jy) and has a single broad peak (linewidth ~ 10 kms~'; Fig. 5).\",\"location\":\"Sect. III(c)\"}}],\"stellar_parameters\":[{\"target\":\"GL 2103\",\"param\":\"distance\",\"value\":\"4.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":4.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic distance\"},{\"target\":\"GL 2103\",\"param\":\"systemic_velocity\",\"value\":\"45\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":45,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR\"},{\"target\":\"GL 2103\",\"param\":\"luminosity\",\"value\":\"3x10^5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.48,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"exponent garbled in the source text ('310° Lo'); read as 3e5\"},{\"target\":\"GL 2103\",\"param\":\"initial_mass\",\"value\":\"30\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":30,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"GL 2139\",\"param\":\"distance\",\"value\":\"4.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":4.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic distance\"},{\"target\":\"GL 2139\",\"param\":\"systemic_velocity\",\"value\":\"42\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":42,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR\"},{\"target\":\"GL 2139\",\"param\":\"luminosity\",\"value\":\"4x10^5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"exponent garbled in the source text ('410° Lo'); read as 4e5\"},{\"target\":\"GL 2139\",\"param\":\"initial_mass\",\"value\":\"30\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":30,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"GL 2139\",\"param\":\"spectral_type\",\"value\":\"M8\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hansen and Blanco, 1975\",\"note\":\"\"},{\"target\":\"GL 2999\",\"param\":\"spectral_type\",\"value\":\"M2 II\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Cohen and Kuhi, 1977\",\"note\":\"\"},{\"target\":\"GL 2999\",\"param\":\"systemic_velocity\",\"value\":\"-50\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-50,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 3 stellar velocity\"},{\"target\":\"GL 2999\",\"param\":\"distance\",\"value\":\"4.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":4.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic distance\"},{\"target\":\"GL 2999\",\"param\":\"initial_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":15,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1984A&A...138..194U",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new SiO v=1 J=2-1 and OH maser observations of GL 2103, GL 2139 and GL 2999, which it identifies as red supergiants.",
+   "evidence": {
+    "page": 1,
+    "quote": "SiO emission was detected in GL 2103, GL 2139, GL 2999, and GL 1074.",
+    "location": "Summary"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "GL 2103",
+   "GL 2139",
+   "GL 2999"
+  ],
+  "paper_notes": "The paper reports an FCRAO search for SiO v=1 J=2-1 masers toward 28 H2O/IR sources, with follow-up OH 18-cm observations at Nançay. Maser records are extracted for the three sources classed as red supergiants. GL 1074, a Type II OH/IR star, and the SiO non-detections, which are star-forming sources, are left out.",
+  "observations": [
+   {
+    "targets": [
+     "GL 2103",
+     "GL 2139",
+     "GL 2999"
+    ],
+    "facility": "FCRAO 13.7-m, 3-mm receiver",
+    "spectral_coverage": "SiO v=1, J=2-1 (86 GHz)",
+    "sensitivity": "typical sensitivity of 10 Jy (peak-topeak)",
+    "beam": "65\"",
+    "evidence": {
+     "page": 1,
+     "quote": "We made the SiO search with a typical sensitivity of 10 Jy (peak-topeak), which enables us to detect Orion-/VY CMa-like SiO",
+     "location": "Sect. III"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "GL 2103",
+     "GL 2139"
+    ],
+    "facility": "Nançay radio telescope, 18 cm",
+    "spectral_coverage": "OH 18 cm (1612, 1665, 1667, 1720 MHz)",
+    "sensitivity": "",
+    "beam": "3/5 by 19'",
+    "evidence": {
+     "page": 1,
+     "quote": "Subsequent OH observations at 18 cm were made in May 1982 with the Nangay telescope",
+     "location": "Sect. II"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "GL 2103",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=2-1"
+    ],
+    "region": "unresolved",
+    "facility": "FCRAO 13.7-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "The SiO maser emission is broad (~10kms~ *)and has a mean velocity of 45kms~! (Fig. 1).",
+     "location": "Sect. III(a)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "GL 2103",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz",
+     "1612 MHz",
+     "1720 MHz"
+    ],
+    "region": "unresolved",
+    "facility": "Nançay",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.3",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (satellite-line flux density, 1612/1720 MHz non-detection)",
+      "method": "3 sigma",
+      "evidence": {
+       "page": 3,
+       "quote": "[ <0.3 Jy (3c)]",
+       "location": "Sect. III(a)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "Figure 2 shows both main-line OH masers which display large circular polarization (also see Caswell and Haynes, 1983). No emission was found in either satellite line",
+     "location": "Sect. III(a)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.3",
+       "tokens": [
+        "0.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "GL 2139",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=2-1"
+    ],
+    "region": "unresolved",
+    "facility": "FCRAO 13.7-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "quote": "The SiO maser has a single broad emission profile (Fig. 3).",
+     "location": "Sect. III(b)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "GL 2139",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "unresolved",
+    "facility": "Nançay",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.2",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (1720 MHz flux density)",
+      "method": "3 sigma",
+      "evidence": {
+       "page": 3,
+       "quote": "No 1720-MHz emission/absorption features were found [<0.2Jy (3c)].",
+       "location": "Sect. III(b)"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "quote": "Figure4 shows the OH emission in two circular polarizations. No 1720-MHz emission/absorption features were found [<0.2Jy (3c)].",
+     "location": "Sect. III(b)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.2",
+       "tokens": [
+        "0.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "GL 2999",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=2-1"
+    ],
+    "region": "unresolved",
+    "facility": "FCRAO 13.7-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "quote": "The SiO maser emission is very weak (~6 Jy) and has a single broad peak (linewidth ~ 10 kms~'; Fig. 5).",
+     "location": "Sect. III(c)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "GL 2103",
+    "param": "distance",
+    "value": "4.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance",
+    "audit": {
+     "tokens": [
+      "4.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2103",
+    "param": "systemic_velocity",
+    "value": "45",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2103",
+    "param": "luminosity",
+    "value": "3x10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.48,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "exponent garbled in the source text ('310° Lo'); read as 3e5",
+    "audit": {
+     "tokens": [
+      "3",
+      "105"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "GL 2103",
+    "param": "initial_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2139",
+    "param": "distance",
+    "value": "4.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance",
+    "audit": {
+     "tokens": [
+      "4.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2139",
+    "param": "systemic_velocity",
+    "value": "42",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 42,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "42"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2139",
+    "param": "luminosity",
+    "value": "4x10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "exponent garbled in the source text ('410° Lo'); read as 4e5",
+    "audit": {
+     "tokens": [
+      "4",
+      "105"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "GL 2139",
+    "param": "initial_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2139",
+    "param": "spectral_type",
+    "value": "M8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hansen and Blanco, 1975",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2999",
+    "param": "spectral_type",
+    "value": "M2 II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Cohen and Kuhi, 1977",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2999",
+    "param": "systemic_velocity",
+    "value": "-50",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -50,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3 stellar velocity",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2999",
+    "param": "distance",
+    "value": "4.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance",
+    "audit": {
+     "tokens": [
+      "4.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2999",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GL 2999",
+    "param": "luminosity",
+    "value": "7x10^4",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 4.85,
+    "origin": "adopted",
+    "cited": "Cohen and Kuhi, 1977",
+    "note": "Table 3; exponent garbled in the source text ('7x10\" §'); read as 7e4",
+    "audit": {
+     "tokens": [
+      "7",
+      "104"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1984,
+ "audit_summary": {
+  "exact": 5
+ }
+}

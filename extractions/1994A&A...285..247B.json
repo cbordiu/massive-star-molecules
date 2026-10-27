@@ -1,0 +1,3075 @@
+{
+ "bibcode": "1994A&A...285..247B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c12025a4e422865343be80e9a7a42ad9d3adfcc1d2fdff203b83e398a4f10dc5",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 145328,
+    "sha256": "6fae2e61328f4044f13a6347704cf2e1b3034772c9544eb605f8148bd077c63f"
+   }
+  },
+  "source_sha256": "6fae2e61328f4044f13a6347704cf2e1b3034772c9544eb605f8148bd077c63f",
+  "started": "2026-10-26T17:53:02+00:00",
+  "finished": "2026-10-26T17:55:23+00:00",
+  "conversation_id": "459d2446-383f-48de-8cbe-78f66e0b52b1",
+  "usage": {
+   "input_tokens": 59918,
+   "output_tokens": 13862,
+   "thinking_tokens": 5052,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 55129,
+   "total_tokens": 73780,
+   "cost_usd": 0.7192373999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T17:54:46+00:00",
+    "seconds": 104.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "459d2446-383f-48de-8cbe-78f66e0b52b1",
+    "usage": {
+     "input_tokens": 59918,
+     "output_tokens": 13862,
+     "thinking_tokens": 5052,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 55129,
+     "total_tokens": 73780,
+     "cost_usd": 0.7192373999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "0fc740506d5a25f0eab9ea0e1d05e9cecb7be0894f520e73b88f4a428612a893",
+   "notes": "Added the HC3N abundance upper limit for a Ori (Table 12) and applied the paper's assumed 20 K excitation temperature to all not-detected records (a Ori, VY CMa CS, IRC+10420 CS) whose upper limits were derived with it.",
+   "added": [
+    "quantity a Ori HC3N abundance=1.0e-7",
+    "quantity a Ori HC3N excitation_temperature=20",
+    "quantity a Ori HCN excitation_temperature=20",
+    "quantity a Ori HNC excitation_temperature=20",
+    "quantity a Ori SiS excitation_temperature=20",
+    "quantity a Ori CS excitation_temperature=20",
+    "quantity a Ori SiO excitation_temperature=20",
+    "quantity a Ori SO excitation_temperature=20",
+    "quantity VY CMa CS excitation_temperature=20",
+    "quantity IRC+10420 CS excitation_temperature=20"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T17:55:23+00:00",
+     "seconds": 37.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "febe19c1-6a31-4b32-9875-ca7d4d71e537",
+     "usage": {
+      "input_tokens": 121080,
+      "output_tokens": 4578,
+      "thinking_tokens": 1561,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 117771,
+      "total_tokens": 125658,
+      "cost_usd": 1.0343974
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1994A&A...285..247B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new IRAM 30-m molecular line observations, with abundance estimates, of circumstellar envelopes in a sample that includes red supergiants and the yellow hypergiant IRC+10420.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present observations of 10 microwave transitions of the molecules SiO, HCN, HNC, SiS, HC3N, CS, SO, and '3CO in a total sample of 47 evolved stars. The studied sources are mainly O- and C-rich standard AGB stars, as well as Orich red supergiants"
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "NML Cyg",
+   "a Ori",
+   "VX Sgr",
+   "IRC+10420"
+  ],
+  "paper_notes": "This is an IRAM 30-m survey of SiO, HCN, HNC, SiS, HC3N, CS, SO and 13CO lines in 47 evolved stars. Records were extracted only for the massive stars: the red supergiants VY CMa, NML Cyg, α Ori (written 'a Ori' in the text) and VX Sgr, and the hypergiant IRC+10420, which the paper lists as an O-rich PPN. Some line intensities (for example HCN in VY CMa and VX Sgr) were taken from earlier papers, but this paper derives the abundances itself (Table 12). The OCR of the tables is heavily garbled, so values that could not be read were left out.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg",
+     "a Ori",
+     "VX Sgr",
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30-m 3 mm SIS receiver",
+    "spectral_coverage": "SiO 2-1 (86.847 GHz), HCN 1-0 (88.63 GHz), HNC 1-0 (90.66 GHz), SiS 5-4 (90.77 GHz), HC3N 10-9 (90.98 GHz)",
+    "sensitivity": "",
+    "beam": "HPBW 26\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| SiO          | 2-1          | 86.847000         | 0.6    | 26        | 300        |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "a Ori",
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30-m 2 mm SIS receiver",
+    "spectral_coverage": "SiO 3-2 (130.27 GHz), CS 3-2 (146.97 GHz)",
+    "sensitivity": "",
+    "beam": "HPBW 17\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| SiO          | 3-2          | 130.268703\"       |        | 17        | 700        |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg",
+     "a Ori",
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30-m 1.3 mm SIS receiver",
+    "spectral_coverage": "SO 6,5-5,4 (219.95 GHz), 13CO 2-1 (220.40 GHz), CS 5-4 (244.94 GHz)",
+    "sensitivity": "",
+    "beam": "HPBW 13\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| sO           | 65-54        | 219.949391        | 0.45   | 13        | 1200       |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "envelope; wide plateau from -20 to +60 km/s",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "5.4e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=2e15 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "5.41075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "the emission in this transition of VY CMa is particularly intense and presents a very wide plateau that extends from -20 to + 60 kms~! LSR (Fig. 1)"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm; intensity from Nercessian et al. 1989",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "2.0 10-6"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1",
+     "quote": "three OH supergiants, two of which (VY CMa and VX Sgr) are strong in HCN"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-7",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<3510-7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table 12",
+     "quote": "<3510-7"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.3e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "131076"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. 5.5.2",
+     "quote": "They in general have a relatively large f(HCN)/f(CO) abundance ratio (and HCN abundance)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.9e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=2e15 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "1.91075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Table 3",
+     "quote": "0.64 0.02 25.3 3.3¢"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "1.11077"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Table 3",
+     "quote": "0.11 0.05 P23"
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.5e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e17 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "151075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Table 3",
+     "quote": "0.17 0.03 40"
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "HCN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.4e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<64 10-8"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "HNC",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.4e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<64 10-8"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "SiS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.7e-7",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<2710-7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "HC3N",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=10-9"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2",
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "7.4e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<7410-8"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "SO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "6,5-5,4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.5e-7",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<651077"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "7.7e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm; intensity from Nercessian et al. 1989",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "7.71077"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1",
+     "quote": "three OH supergiants, two of which (VY CMa and VX Sgr) are strong in HCN"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=2e15 cm; intensity from Bujarrabal et al.",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "211075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. 5.5.2",
+     "quote": "Note that the abundance of SiO is also large, so that IHCN)/I(SiO) is still in the same range as for the other O-rich CSEs."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "3.31075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. 5.5.2",
+     "quote": "They in general have a relatively large f(HCN)/f(CO) abundance ratio (and HCN abundance)."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "8.2e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=2e15 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "8210-5"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. 5.5.2",
+     "quote": "Note that the abundance of SiO is also large, so that IHCN)/I(SiO) is still in the same range as for the other O-rich CSEs."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.3e-6",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<23 10-6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table 12",
+     "quote": "<23 10-6"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. (1982)",
+    "note": "supergiant"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "33",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 33,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M4.5-M7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. (1982)",
+    "note": "supergiant"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1800",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "1.6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00016,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "a Ori",
+    "param": "spectral_type",
+    "value": "M1-M2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. (1982)",
+    "note": "supergiant"
+   },
+   {
+    "target": "a Ori",
+    "param": "distance",
+    "value": "190",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.19,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "a Ori",
+    "param": "expansion_velocity",
+    "value": "14",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 14,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "a Ori",
+    "param": "mass_loss_rate",
+    "value": "1.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-06,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4-M10",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. (1982)",
+    "note": "supergiant"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "410",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.41,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6e-06,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "F8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "classified as O-rich preplanetary nebula in the paper"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "3400",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 3.4,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "52",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 52,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "1.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1994A&A...285..247B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new IRAM 30-m molecular line observations, with abundance estimates, of circumstellar envelopes in a sample that includes red supergiants and the yellow hypergiant IRC+10420.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We present observations of 10 microwave transitions of the molecules SiO, HCN, HNC, SiS, HC3N, CS, SO, and '3CO in a total sample of 47 evolved stars. The studied sources are mainly O- and C-rich standard AGB stars, as well as Orich red supergiants\"}},\"targets\":[\"VY CMa\",\"NML Cyg\",\"a Ori\",\"VX Sgr\",\"IRC+10420\"],\"paper_notes\":\"This is an IRAM 30-m survey of SiO, HCN, HNC, SiS, HC3N, CS, SO and 13CO lines in 47 evolved stars. Records were extracted only for the massive stars: the red supergiants VY CMa, NML Cyg, α Ori (written 'a Ori' in the text) and VX Sgr, and the hypergiant IRC+10420, which the paper lists as an O-rich PPN. Some line intensities (for example HCN in VY CMa and VX Sgr) were taken from earlier papers, but this paper derives the abundances itself (Table 12). The OCR of the tables is heavily garbled, so values that could not be read were left out.\",\"observations\":[{\"targets\":[\"VY CMa\",\"NML Cyg\",\"a Ori\",\"VX Sgr\",\"IRC+10420\"],\"facility\":\"IRAM 30-m 3 mm SIS receiver\",\"spectral_coverage\":\"SiO 2-1 (86.847 GHz), HCN 1-0 (88.63 GHz), HNC 1-0 (90.66 GHz), SiS 5-4 (90.77 GHz), HC3N 10-9 (90.98 GHz)\",\"sensitivity\":\"\",\"beam\":\"HPBW 26\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| SiO          | 2-1          | 86.847000         | 0.6    | 26        | 300        |\"}},{\"targets\":[\"NML Cyg\",\"a Ori\",\"IRC+10420\"],\"facility\":\"IRAM 30-m 2 mm SIS receiver\",\"spectral_coverage\":\"SiO 3-2 (130.27 GHz), CS 3-2 (146.97 GHz)\",\"sensitivity\":\"\",\"beam\":\"HPBW 17\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| SiO          | 3-2          | 130.268703\\\"       |        | 17        | 700        |\"}},{\"targets\":[\"VY CMa\",\"NML Cyg\",\"a Ori\",\"IRC+10420\"],\"facility\":\"IRAM 30-m 1.3 mm SIS receiver\",\"spectral_coverage\":\"SO 6,5-5,4 (219.95 GHz), 13CO 2-1 (220.40 GHz), CS 5-4 (244.94 GHz)\",\"sensitivity\":\"\",\"beam\":\"HPBW 13\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| sO           | 65-54        | 219.949391        | 0.45   | 13        | 1200       |\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"envelope; wide plateau from -20 to +60 km/s\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"5.4e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=2e15 cm\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"5.41075\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"the emission in this transition of VY CMa is particularly intense and presents a very wide plateau that extends from -20 to + 60 kms~! LSR (Fig. 1)\"}},{\"target\":\"VY CMa\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"envelope\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.0e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=1e16 cm; intensity from Nercessian et al. 1989\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"2.0 10-6\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"three OH supergiants, two of which (VY CMa and VX Sgr) are strong in HCN\"}},{\"target\":\"VY CMa\",\"species\":\"CS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\"],\"region\":\"\",\"facility\":\"IRAM 30-m\",\"observations\":[2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.5e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"<3510-7\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"<3510-7\"}},{\"target\":\"NML Cyg\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"envelope\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.3e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=1e16 cm\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"131076\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":23,\"location\":\"Sect. 5.5.2\",\"quote\":\"They in general have a relatively large f(HCN)/f(CO) abundance ratio (and HCN abundance).\"}},{\"target\":\"NML Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\"],\"region\":\"envelope\",\"facility\":\"IRAM 30-m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=2e15 cm\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"1.91075\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"0.64 0.02 25.3 3.3¢\"}},{\"target\":\"NML Cyg\",\"species\":\"CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\"],\"region\":\"envelope\",\"facility\":\"IRAM 30-m\",\"observations\":[2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.1e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=1e16 cm\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"1.11077\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"0.11 0.05 P23\"}},{\"target\":\"a Ori\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"envelope\",\"facility\":\"IRAM 30-m\",\"observations\":[2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.5e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=1e17 cm\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"151075\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Table 3\",\"quote\":\"0.17 0.03 40\"}},{\"target\":\"a Ori\",\"species\":\"HCN\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6.4e-8\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"<64 10-8\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya.\"}},{\"target\":\"a Ori\",\"species\":\"HNC\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6.4e-8\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"<64 10-8\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya.\"}},{\"target\":\"a Ori\",\"species\":\"SiS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\"],\"region\":\"\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"<2710-7\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya.\"}},{\"target\":\"a Ori\",\"species\":\"HC3N\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=10-9\"],\"region\":\"\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya.\"}},{\"target\":\"a Ori\",\"species\":\"CS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\",\"J=5-4\"],\"region\":\"\",\"facility\":\"IRAM 30-m\",\"observations\":[1,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"7.4e-8\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"<7410-8\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya.\"}},{\"target\":\"a Ori\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya.\"}},{\"target\":\"a Ori\",\"species\":\"SO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"6,5-5,4\"],\"region\":\"\",\"facility\":\"IRAM 30-m\",\"observations\":[2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"6.5e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"<651077\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.2\",\"quote\":\"We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya.\"}},{\"target\":\"VX Sgr\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"envelope\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"7.7e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=1e16 cm; intensity from Nercessian et al. 1989\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"7.71077\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"three OH supergiants, two of which (VY CMa and VX Sgr) are strong in HCN\"}},{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"envelope\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.1e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=2e15 cm; intensity from Bujarrabal et al.\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"211075\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":23,\"location\":\"Sect. 5.5.2\",\"quote\":\"Note that the abundance of SiO is also large, so that IHCN)/I(SiO) is still in the same range as for the other O-rich CSEs.\"}},{\"target\":\"IRC+10420\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"envelope\",\"facility\":\"IRAM 30-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.3e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=1e16 cm\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"3.31075\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":23,\"location\":\"Sect. 5.5.2\",\"quote\":\"They in general have a relatively large f(HCN)/f(CO) abundance ratio (and HCN abundance).\"}},{\"target\":\"IRC+10420\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\"],\"region\":\"envelope\",\"facility\":\"IRAM 30-m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"8.2e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K, R=2e15 cm\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"8210-5\"}},{\"kind\":\"excitation_temperature\",\"value\":\"20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed\",\"evidence\":{\"page\":14,\"location\":\"Sect. 5.1\",\"quote\":\"we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":23,\"location\":\"Sect. 5.5.2\",\"quote\":\"Note that the abundance of SiO is also large, so that IHCN)/I(SiO) is still in the same range as for the other O-rich CSEs.\"}},{\"target\":\"IRC+10420\",\"species\":\"CS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5-4\"],\"region\":\"\",\"facility\":\"IRAM 30-m\",\"observations\":[2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2.3e-6\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"relative to H2\",\"method\":\"optically thin, assumed Tex 20 K\",\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"<23 10-6\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Table 12\",\"quote\":\"<23 10-6\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kholopov et al. (1982)\",\"note\":\"supergiant\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"33\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":33,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2.0e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"M4.5-M7\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kholopov et al. (1982)\",\"note\":\"supergiant\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1800\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.8,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"26\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":26,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"1.6e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00016,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"a Ori\",\"param\":\"spectral_type\",\"value\":\"M1-M2\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kholopov et al. (1982)\",\"note\":\"supergiant\"},{\"target\":\"a Ori\",\"param\":\"distance\",\"value\":\"190\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.19,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"a Ori\",\"param\":\"expansion_velocity\",\"value\":\"14\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":14,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"a Ori\",\"param\":\"mass_loss_rate\",\"value\":\"1.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000001,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4-M10\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kholopov et al. (1982)\",\"note\":\"supergiant\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"410\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.41,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"30\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":30,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"6.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000006,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"spectral_type\",\"value\":\"F8\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"classified as O-rich preplanetary nebula in the paper\"},{\"target\":\"IRC+10420\",\"param\":\"distance\",\"value\":\"3400\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":3.4,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"expansion_velocity\",\"value\":\"52\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":52,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"1.0e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0001,\"origin\":\"adopted\",\"cited\":\"Kastner (1990), Omont et al. (1993), Loup et al. (1993)\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1994A&A...285..247B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new IRAM 30-m molecular line observations, with abundance estimates, of circumstellar envelopes in a sample that includes red supergiants and the yellow hypergiant IRC+10420.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present observations of 10 microwave transitions of the molecules SiO, HCN, HNC, SiS, HC3N, CS, SO, and '3CO in a total sample of 47 evolved stars. The studied sources are mainly O- and C-rich standard AGB stars, as well as Orich red supergiants"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "NML Cyg",
+   "a Ori",
+   "VX Sgr",
+   "IRC+10420"
+  ],
+  "paper_notes": "This is an IRAM 30-m survey of SiO, HCN, HNC, SiS, HC3N, CS, SO and 13CO lines in 47 evolved stars. Records were extracted only for the massive stars: the red supergiants VY CMa, NML Cyg, α Ori (written 'a Ori' in the text) and VX Sgr, and the hypergiant IRC+10420, which the paper lists as an O-rich PPN. Some line intensities (for example HCN in VY CMa and VX Sgr) were taken from earlier papers, but this paper derives the abundances itself (Table 12). The OCR of the tables is heavily garbled, so values that could not be read were left out.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg",
+     "a Ori",
+     "VX Sgr",
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30-m 3 mm SIS receiver",
+    "spectral_coverage": "SiO 2-1 (86.847 GHz), HCN 1-0 (88.63 GHz), HNC 1-0 (90.66 GHz), SiS 5-4 (90.77 GHz), HC3N 10-9 (90.98 GHz)",
+    "sensitivity": "",
+    "beam": "HPBW 26\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| SiO          | 2-1          | 86.847000         | 0.6    | 26        | 300        |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg",
+     "a Ori",
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30-m 2 mm SIS receiver",
+    "spectral_coverage": "SiO 3-2 (130.27 GHz), CS 3-2 (146.97 GHz)",
+    "sensitivity": "",
+    "beam": "HPBW 17\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| SiO          | 3-2          | 130.268703\"       |        | 17        | 700        |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg",
+     "a Ori",
+     "IRC+10420"
+    ],
+    "facility": "IRAM 30-m 1.3 mm SIS receiver",
+    "spectral_coverage": "SO 6,5-5,4 (219.95 GHz), 13CO 2-1 (220.40 GHz), CS 5-4 (244.94 GHz)",
+    "sensitivity": "",
+    "beam": "HPBW 13\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| sO           | 65-54        | 219.949391        | 0.45   | 13        | 1200       |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "envelope; wide plateau from -20 to +60 km/s",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "5.4e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=2e15 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "5.41075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "the emission in this transition of VY CMa is particularly intense and presents a very wide plateau that extends from -20 to + 60 kms~! LSR (Fig. 1)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "5.4e-5",
+       "tokens": [
+        "5.4"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.0e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm; intensity from Nercessian et al. 1989",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "2.0 10-6"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1",
+     "quote": "three OH supergiants, two of which (VY CMa and VX Sgr) are strong in HCN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "2.0e-6",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.5e-7",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<3510-7"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table 12",
+     "quote": "<3510-7"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "not_found",
+      "page": 19,
+      "note": "quote too short"
+     },
+     "values": [
+      {
+       "value": "3.5e-7",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.3e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "131076"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. 5.5.2",
+     "quote": "They in general have a relatively large f(HCN)/f(CO) abundance ratio (and HCN abundance)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": [
+      {
+       "value": "1.3e-6",
+       "tokens": [
+        "1.3"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.9e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=2e15 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "1.91075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Table 3",
+     "quote": "0.64 0.02 25.3 3.3¢"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1.9e-5",
+       "tokens": [
+        "1.9"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "1.11077"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Table 3",
+     "quote": "0.11 0.05 P23"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1.1e-7",
+       "tokens": [
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.5e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e17 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "151075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Table 3",
+     "quote": "0.17 0.03 40"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1.5e-5",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "HCN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.4e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<64 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "6.4e-8",
+       "tokens": [
+        "6.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "HNC",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.4e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<64 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "6.4e-8",
+       "tokens": [
+        "6.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "SiS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.7e-7",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<2710-7"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "2.7e-7",
+       "tokens": [
+        "2.7"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "HC3N",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=10-9"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.0e-7",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K (OCR-garbled Table 12 entry)",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<101077"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "1.0e-7",
+       "tokens": [
+        "10-7"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2",
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "7.4e-8",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<7410-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "7.4e-8",
+       "tokens": [
+        "7.4"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "a Ori",
+    "species": "SO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "6,5-5,4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "6.5e-7",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<651077"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.2",
+     "quote": "We first note the low emission in all molecules (except !*>CO and '3CO) of a Ori (Betelgeuse) and V Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "6.5e-7",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "7.7e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm; intensity from Nercessian et al. 1989",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "7.71077"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1",
+     "quote": "three OH supergiants, two of which (VY CMa and VX Sgr) are strong in HCN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "7.7e-7",
+       "tokens": [
+        "7.7"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=2e15 cm; intensity from Bujarrabal et al.",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "211075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. 5.5.2",
+     "quote": "Note that the abundance of SiO is also large, so that IHCN)/I(SiO) is still in the same range as for the other O-rich CSEs."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": [
+      {
+       "value": "2.1e-5",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=1e16 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "3.31075"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. 5.5.2",
+     "quote": "They in general have a relatively large f(HCN)/f(CO) abundance ratio (and HCN abundance)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": [
+      {
+       "value": "3.3e-5",
+       "tokens": [
+        "3.3"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "envelope",
+    "facility": "IRAM 30-m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "8.2e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=2e15 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "8210-5"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 23,
+     "location": "Sect. 5.5.2",
+     "quote": "Note that the abundance of SiO is also large, so that IHCN)/I(SiO) is still in the same range as for the other O-rich CSEs."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 23
+     },
+     "values": [
+      {
+       "value": "8.2e-5",
+       "tokens": [
+        "8.2"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 19,
+        "note": "quote too short"
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5-4"
+    ],
+    "region": "",
+    "facility": "IRAM 30-m",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "2.3e-6",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<23 10-6"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 5.1",
+       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Table 12",
+     "quote": "<23 10-6"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": [
+      {
+       "value": "2.3e-6",
+       "tokens": [
+        "2.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. (1982)",
+    "note": "supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "33",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 33,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "33"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M4.5-M7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. (1982)",
+    "note": "supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1800",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "1.6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00016,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "a Ori",
+    "param": "spectral_type",
+    "value": "M1-M2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. (1982)",
+    "note": "supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "a Ori",
+    "param": "distance",
+    "value": "190",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.19,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "190"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "a Ori",
+    "param": "expansion_velocity",
+    "value": "14",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 14,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "14"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "a Ori",
+    "param": "mass_loss_rate",
+    "value": "1.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-06,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10-6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4-M10",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. (1982)",
+    "note": "supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "410",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.41,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "410"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "6.0e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 6e-06,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "F8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "classified as O-rich preplanetary nebula in the paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "3400",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 3.4,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "52",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 52,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "52"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "1.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10-4"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1994,
+ "audit_summary": {
+  "exact": 18,
+  "not_found": 1
+ }
+}

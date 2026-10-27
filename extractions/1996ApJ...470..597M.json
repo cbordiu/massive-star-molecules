@@ -1,0 +1,984 @@
+{
+ "bibcode": "1996ApJ...470..597M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "0fbf284266a3d99e419bf779a4871cc70bf86c67be18178d2ac4eeb9dafa6960",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 153444,
+    "sha256": "a6407dd96a71f1cd02120c5f9f7a0ffd9f9a396cc337dac889c6990d6b2eb68f"
+   }
+  },
+  "source_sha256": "a6407dd96a71f1cd02120c5f9f7a0ffd9f9a396cc337dac889c6990d6b2eb68f",
+  "started": "2026-10-26T17:59:22+00:00",
+  "finished": "2026-10-26T18:00:16+00:00",
+  "conversation_id": "f2a8b1a3-3e94-4e77-a933-321661900932",
+  "usage": {
+   "input_tokens": 70393,
+   "output_tokens": 4516,
+   "thinking_tokens": 1441,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 65604,
+   "total_tokens": 74909,
+   "cost_usd": 0.6161173999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T17:59:56+00:00",
+    "seconds": 34.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f2a8b1a3-3e94-4e77-a933-321661900932",
+    "usage": {
+     "input_tokens": 70393,
+     "output_tokens": 4516,
+     "thinking_tokens": 1441,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 65604,
+     "total_tokens": 74909,
+     "cost_usd": 0.6161173999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "99b355084fa5ce4bb6ad7b57efbf299cb6071734956e8c0ce78b1b33601dfe57",
+   "notes": "Added five stellar parameters: HD 72754 BN2pe var; AG Car as WN11 or Ofpe/WN9 at visual minimum and as B2 Ie-like in 1995; S18 wind velocity of 750 km/s. No molecular records were missing.",
+   "added": [
+    "parameter HD 72754 spectral_type=BN2pe var",
+    "parameter AG Car spectral_type=WN11",
+    "parameter AG Car spectral_type=Ofpe/WN9",
+    "parameter AG Car spectral_type=B2 Ie-like state",
+    "parameter S18 expansion_velocity=750"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T18:00:16+00:00",
+     "seconds": 20.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "38bd71d7-5b17-4059-9192-35b7e0fe3ce1",
+     "usage": {
+      "input_tokens": 134403,
+      "output_tokens": 2288,
+      "thinking_tokens": 589,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 131094,
+      "total_tokens": 136691,
+      "cost_usd": 1.0951814
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1996ApJ...470..597M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new K-band spectra that detect 12CO overtone bandhead emission from the circumstellar disks of the B[e] supergiants GG Car and S18, and notes that CO is absent in several other evolved massive stars.",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 3.5.2",
+    "quote": "We also see '7CO band head emission in S18, not previously detected by McGregor et al. (1989)."
+   }
+  },
+  "targets": [
+   "GG Car",
+   "S18",
+   "HD 72754",
+   "AG Car",
+   "WR 122",
+   "WR 85a"
+  ],
+  "paper_notes": "This is a near-infrared H- and K-band spectroscopic survey of Of, WNL, Ofpe/WN9, LBV, Be and B[e] stars. The only molecular data are 12CO overtone bandhead emission, detected in GG Car and S18 (where it is new), and the absence of CO noted for HD 72754, AG Car, WR 122 and WR 85a. The paper derives no molecular quantities.",
+  "observations": [
+   {
+    "targets": [
+     "GG Car",
+     "S18",
+     "HD 72754",
+     "AG Car"
+    ],
+    "facility": "CTIO 1.5 m / 4 m IRS (K band, R~1600)",
+    "spectral_coverage": "2.03 to 2.38 µm",
+    "sensitivity": "S/N > 80 (S18 S/N ~ 20)",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "The 75 line mmTM? grating was used in second order, giving a resolution of 1600 and a spectral coverage from 2.03 to 2.38 wm."
+    }
+   },
+   {
+    "targets": [
+     "WR 122",
+     "WR 85a",
+     "AG Car"
+    ],
+    "facility": "CTIO 4 m / 1.5 m OSIRIS cross-dispersed (H and K, R~570)",
+    "spectral_coverage": "J (1.20-1.45 µm), H (1.45-1.84 µm), K (1.93-2.40 µm)",
+    "sensitivity": "S/N 50-60",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "allows for simultaneous coverage of the J (1.20-1.45 ym), H (1.45-1.84 um), and K (1.93-2.40 um) bands at low resolution, R ~ 570."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "GG Car",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2, 0) band head",
+     "(3, 1) band head",
+     "(4, 2) band head"
+    ],
+    "region": "circumstellar disk",
+    "facility": "CTIO IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.5.4",
+     "quote": "the spectra of HD 72754, GG Car, and AG Car show that 12CO and NaI emission are not found together"
+    }
+   },
+   {
+    "target": "S18",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2, 0) band head",
+     "(3, 1) band head",
+     "(4, 2) band head"
+    ],
+    "region": "disk (recent density enhancement)",
+    "facility": "CTIO 4 m IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.5.2",
+     "quote": "We also see '7CO band head emission in S18, not previously detected by McGregor et al. (1989)."
+    }
+   },
+   {
+    "target": "HD 72754",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone band heads"
+    ],
+    "region": "",
+    "facility": "CTIO 4 m IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.5.3",
+     "quote": "Clearly, a cool disk of sufficient density to excite CO (Ny > 101° cm~°) is not present around HD 72754."
+    }
+   },
+   {
+    "target": "AG Car",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone band heads"
+    ],
+    "region": "expanding shell",
+    "facility": "CTIO IRS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. 5",
+     "quote": "Shell ejection is not expected to sustain high enough densities for CO emission explaming the lack of CO emission from LBVs (e.g., AG Car) where shell ejection has occurred."
+    }
+   },
+   {
+    "target": "WR 122",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone"
+    ],
+    "region": "",
+    "facility": "CTIO 4 m OSIRIS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.2.1",
+     "quote": "no immediate association of WR 122 or WR 85a with a disk morphology can be made in the absence of CO."
+    }
+   },
+   {
+    "target": "WR 85a",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone"
+    ],
+    "region": "",
+    "facility": "CTIO 4 m OSIRIS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.2.1",
+     "quote": "no immediate association of WR 122 or WR 85a with a disk morphology can be made in the absence of CO."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "GG Car",
+    "param": "spectral_type",
+    "value": "B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Carlson & Henize 1979",
+    "note": ""
+   },
+   {
+    "target": "GG Car",
+    "param": "luminosity",
+    "value": "5.2",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.2,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "GG Car",
+    "param": "binarity",
+    "value": "eclipsing binary, period 31.020 days",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hernandez et al. 1981; Gosset et al. 1985",
+    "note": ""
+   },
+   {
+    "target": "S18",
+    "param": "spectral_type",
+    "value": "B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Shore et al. 1987",
+    "note": "SMC"
+   },
+   {
+    "target": "S18",
+    "param": "expansion_velocity",
+    "value": "700",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "wind velocity from He I 2.058 um P Cygni absorption"
+   },
+   {
+    "target": "S18",
+    "param": "binarity",
+    "value": "possible companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Shore et al. 1987",
+    "note": ""
+   },
+   {
+    "target": "HD 72754",
+    "param": "spectral_type",
+    "value": "B2 Iape",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Thackeray et al. 1973",
+    "note": ""
+   },
+   {
+    "target": "HD 72754",
+    "param": "binarity",
+    "value": "beta Lyrae-type binary, companion probably B2 Ib",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "AG Car",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wolf & Stahl 1982",
+    "note": ""
+   },
+   {
+    "target": "AG Car",
+    "param": "expansion_velocity",
+    "value": "50",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "",
+    "note": "expanding shell"
+   },
+   {
+    "target": "WR 122",
+    "param": "teff",
+    "value": "12,000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 12000,
+    "origin": "adopted",
+    "cited": "van der Hucht et al. 1996",
+    "note": ""
+   },
+   {
+    "target": "WR 85a",
+    "param": "teff",
+    "value": "12,000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 12000,
+    "origin": "adopted",
+    "cited": "van der Hucht et al. 1996",
+    "note": ""
+   },
+   {
+    "target": "WR 122",
+    "param": "spectral_type",
+    "value": "? Ofpe/WN9 or B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "K. A. van der Hucht, private communication",
+    "note": ""
+   },
+   {
+    "target": "WR 85a",
+    "param": "spectral_type",
+    "value": "? Ofpe/WN9 or B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "K. A. van der Hucht, private communication",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1996ApJ...470..597M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new K-band spectra that detect 12CO overtone bandhead emission from the circumstellar disks of the B[e] supergiants GG Car and S18, and notes that CO is absent in several other evolved massive stars.\",\"evidence\":{\"page\":15,\"location\":\"Sect. 3.5.2\",\"quote\":\"We also see '7CO band head emission in S18, not previously detected by McGregor et al. (1989).\"}},\"targets\":[\"GG Car\",\"S18\",\"HD 72754\",\"AG Car\",\"WR 122\",\"WR 85a\"],\"paper_notes\":\"This is a near-infrared H- and K-band spectroscopic survey of Of, WNL, Ofpe/WN9, LBV, Be and B[e] stars. The only molecular data are 12CO overtone bandhead emission, detected in GG Car and S18 (where it is new), and the absence of CO noted for HD 72754, AG Car, WR 122 and WR 85a. The paper derives no molecular quantities.\",\"observations\":[{\"targets\":[\"GG Car\",\"S18\",\"HD 72754\",\"AG Car\"],\"facility\":\"CTIO 1.5 m / 4 m IRS (K band, R~1600)\",\"spectral_coverage\":\"2.03 to 2.38 µm\",\"sensitivity\":\"S/N > 80 (S18 S/N ~ 20)\",\"beam\":\"\",\"evidence\":{\"page\":5,\"location\":\"Sect. 2\",\"quote\":\"The 75 line mmTM? grating was used in second order, giving a resolution of 1600 and a spectral coverage from 2.03 to 2.38 wm.\"}},{\"targets\":[\"WR 122\",\"WR 85a\",\"AG Car\"],\"facility\":\"CTIO 4 m / 1.5 m OSIRIS cross-dispersed (H and K, R~570)\",\"spectral_coverage\":\"J (1.20-1.45 µm), H (1.45-1.84 µm), K (1.93-2.40 µm)\",\"sensitivity\":\"S/N 50-60\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"allows for simultaneous coverage of the J (1.20-1.45 ym), H (1.45-1.84 um), and K (1.93-2.40 um) bands at low resolution, R ~ 570.\"}}],\"records\":[{\"target\":\"GG Car\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2, 0) band head\",\"(3, 1) band head\",\"(4, 2) band head\"],\"region\":\"circumstellar disk\",\"facility\":\"CTIO IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.5.4\",\"quote\":\"the spectra of HD 72754, GG Car, and AG Car show that 12CO and NaI emission are not found together\"}},{\"target\":\"S18\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2, 0) band head\",\"(3, 1) band head\",\"(4, 2) band head\"],\"region\":\"disk (recent density enhancement)\",\"facility\":\"CTIO 4 m IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":15,\"location\":\"Sect. 3.5.2\",\"quote\":\"We also see '7CO band head emission in S18, not previously detected by McGregor et al. (1989).\"}},{\"target\":\"HD 72754\",\"species\":\"12CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"overtone band heads\"],\"region\":\"\",\"facility\":\"CTIO 4 m IRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. 3.5.3\",\"quote\":\"Clearly, a cool disk of sufficient density to excite CO (Ny > 101° cm~°) is not present around HD 72754.\"}},{\"target\":\"AG Car\",\"species\":\"12CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"overtone band heads\"],\"region\":\"expanding shell\",\"facility\":\"CTIO IRS\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":21,\"location\":\"Sect. 5\",\"quote\":\"Shell ejection is not expected to sustain high enough densities for CO emission explaming the lack of CO emission from LBVs (e.g., AG Car) where shell ejection has occurred.\"}},{\"target\":\"WR 122\",\"species\":\"12CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"overtone\"],\"region\":\"\",\"facility\":\"CTIO 4 m OSIRIS\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.2.1\",\"quote\":\"no immediate association of WR 122 or WR 85a with a disk morphology can be made in the absence of CO.\"}},{\"target\":\"WR 85a\",\"species\":\"12CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"overtone\"],\"region\":\"\",\"facility\":\"CTIO 4 m OSIRIS\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.2.1\",\"quote\":\"no immediate association of WR 122 or WR 85a with a disk morphology can be made in the absence of CO.\"}}],\"stellar_parameters\":[{\"target\":\"GG Car\",\"param\":\"spectral_type\",\"value\":\"B[e]\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Carlson & Henize 1979\",\"note\":\"\"},{\"target\":\"GG Car\",\"param\":\"luminosity\",\"value\":\"5.2\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.2,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"GG Car\",\"param\":\"binarity\",\"value\":\"eclipsing binary, period 31.020 days\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hernandez et al. 1981; Gosset et al. 1985\",\"note\":\"\"},{\"target\":\"S18\",\"param\":\"spectral_type\",\"value\":\"B[e]\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Shore et al. 1987\",\"note\":\"SMC\"},{\"target\":\"S18\",\"param\":\"expansion_velocity\",\"value\":\"700\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":700,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"wind velocity from He I 2.058 um P Cygni absorption\"},{\"target\":\"S18\",\"param\":\"binarity\",\"value\":\"possible companion\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Shore et al. 1987\",\"note\":\"\"},{\"target\":\"HD 72754\",\"param\":\"spectral_type\",\"value\":\"B2 Iape\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Thackeray et al. 1973\",\"note\":\"\"},{\"target\":\"HD 72754\",\"param\":\"binarity\",\"value\":\"beta Lyrae-type binary, companion probably B2 Ib\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"AG Car\",\"param\":\"spectral_type\",\"value\":\"LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Wolf & Stahl 1982\",\"note\":\"\"},{\"target\":\"AG Car\",\"param\":\"expansion_velocity\",\"value\":\"50\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":50,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"expanding shell\"},{\"target\":\"WR 122\",\"param\":\"teff\",\"value\":\"12,000\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":12000,\"origin\":\"adopted\",\"cited\":\"van der Hucht et al. 1996\",\"note\":\"\"},{\"target\":\"WR 85a\",\"param\":\"teff\",\"value\":\"12,000\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":12000,\"origin\":\"adopted\",\"cited\":\"van der Hucht et al. 1996\",\"note\":\"\"},{\"target\":\"WR 122\",\"param\":\"spectral_type\",\"value\":\"? Ofpe/WN9 or B[e]\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"K. A. van der Hucht, private communication\",\"note\":\"\"},{\"target\":\"WR 85a\",\"param\":\"spectral_type\",\"value\":\"? Ofpe/WN9 or B[e]\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"K. A. van der Hucht, private communication\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1996ApJ...470..597M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new K-band spectra that detect 12CO overtone bandhead emission from the circumstellar disks of the B[e] supergiants GG Car and S18, and notes that CO is absent in several other evolved massive stars.",
+   "evidence": {
+    "page": 15,
+    "location": "Sect. 3.5.2",
+    "quote": "We also see '7CO band head emission in S18, not previously detected by McGregor et al. (1989)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 15
+   }
+  },
+  "targets": [
+   "GG Car",
+   "S18",
+   "HD 72754",
+   "AG Car",
+   "WR 122",
+   "WR 85a"
+  ],
+  "paper_notes": "This is a near-infrared H- and K-band spectroscopic survey of Of, WNL, Ofpe/WN9, LBV, Be and B[e] stars. The only molecular data are 12CO overtone bandhead emission, detected in GG Car and S18 (where it is new), and the absence of CO noted for HD 72754, AG Car, WR 122 and WR 85a. The paper derives no molecular quantities.",
+  "observations": [
+   {
+    "targets": [
+     "GG Car",
+     "S18",
+     "HD 72754",
+     "AG Car"
+    ],
+    "facility": "CTIO 1.5 m / 4 m IRS (K band, R~1600)",
+    "spectral_coverage": "2.03 to 2.38 µm",
+    "sensitivity": "S/N > 80 (S18 S/N ~ 20)",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "The 75 line mmTM? grating was used in second order, giving a resolution of 1600 and a spectral coverage from 2.03 to 2.38 wm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   },
+   {
+    "targets": [
+     "WR 122",
+     "WR 85a",
+     "AG Car"
+    ],
+    "facility": "CTIO 4 m / 1.5 m OSIRIS cross-dispersed (H and K, R~570)",
+    "spectral_coverage": "J (1.20-1.45 µm), H (1.45-1.84 µm), K (1.93-2.40 µm)",
+    "sensitivity": "S/N 50-60",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "allows for simultaneous coverage of the J (1.20-1.45 ym), H (1.45-1.84 um), and K (1.93-2.40 um) bands at low resolution, R ~ 570."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "GG Car",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2, 0) band head",
+     "(3, 1) band head",
+     "(4, 2) band head"
+    ],
+    "region": "circumstellar disk",
+    "facility": "CTIO IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.5.4",
+     "quote": "the spectra of HD 72754, GG Car, and AG Car show that 12CO and NaI emission are not found together"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "S18",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2, 0) band head",
+     "(3, 1) band head",
+     "(4, 2) band head"
+    ],
+    "region": "disk (recent density enhancement)",
+    "facility": "CTIO 4 m IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. 3.5.2",
+     "quote": "We also see '7CO band head emission in S18, not previously detected by McGregor et al. (1989)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HD 72754",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone band heads"
+    ],
+    "region": "",
+    "facility": "CTIO 4 m IRS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. 3.5.3",
+     "quote": "Clearly, a cool disk of sufficient density to excite CO (Ny > 101° cm~°) is not present around HD 72754."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AG Car",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone band heads"
+    ],
+    "region": "expanding shell",
+    "facility": "CTIO IRS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 21,
+     "location": "Sect. 5",
+     "quote": "Shell ejection is not expected to sustain high enough densities for CO emission explaming the lack of CO emission from LBVs (e.g., AG Car) where shell ejection has occurred."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 21
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "WR 122",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone"
+    ],
+    "region": "",
+    "facility": "CTIO 4 m OSIRIS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.2.1",
+     "quote": "no immediate association of WR 122 or WR 85a with a disk morphology can be made in the absence of CO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "WR 85a",
+    "species": "12CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone"
+    ],
+    "region": "",
+    "facility": "CTIO 4 m OSIRIS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.2.1",
+     "quote": "no immediate association of WR 122 or WR 85a with a disk morphology can be made in the absence of CO."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "GG Car",
+    "param": "spectral_type",
+    "value": "B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Carlson & Henize 1979",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GG Car",
+    "param": "luminosity",
+    "value": "5.2",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.2,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GG Car",
+    "param": "binarity",
+    "value": "eclipsing binary, period 31.020 days",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hernandez et al. 1981; Gosset et al. 1985",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S18",
+    "param": "spectral_type",
+    "value": "B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Shore et al. 1987",
+    "note": "SMC",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S18",
+    "param": "expansion_velocity",
+    "value": "700",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "wind velocity from He I 2.058 um P Cygni absorption",
+    "audit": {
+     "tokens": [
+      "700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S18",
+    "param": "binarity",
+    "value": "possible companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Shore et al. 1987",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 72754",
+    "param": "spectral_type",
+    "value": "B2 Iape",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Thackeray et al. 1973",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 72754",
+    "param": "binarity",
+    "value": "beta Lyrae-type binary, companion probably B2 Ib",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wolf & Stahl 1982",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "expansion_velocity",
+    "value": "50",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "",
+    "note": "expanding shell",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 122",
+    "param": "teff",
+    "value": "12,000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 12000,
+    "origin": "adopted",
+    "cited": "van der Hucht et al. 1996",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "12000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 85a",
+    "param": "teff",
+    "value": "12,000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 12000,
+    "origin": "adopted",
+    "cited": "van der Hucht et al. 1996",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "12000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 122",
+    "param": "spectral_type",
+    "value": "? Ofpe/WN9 or B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "K. A. van der Hucht, private communication",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WR 85a",
+    "param": "spectral_type",
+    "value": "? Ofpe/WN9 or B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "K. A. van der Hucht, private communication",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 72754",
+    "param": "spectral_type",
+    "value": "BN2pe var",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Walborn (1976)",
+    "note": "alternative classification accounting for variability and nitrogen overabundance",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "spectral_type",
+    "value": "WN11",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Smith et al. 1994",
+    "note": "at visual minimum",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "spectral_type",
+    "value": "Ofpe/WN9",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Stahl 1986",
+    "note": "at visual minimum",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "spectral_type",
+    "value": "B2 Ie-like state",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "late 1995 K-band appearance",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S18",
+    "param": "expansion_velocity",
+    "value": "750",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 750,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. 1989",
+    "note": "from optical Balmer and He I P Cygni absorption",
+    "audit": {
+     "tokens": [
+      "750"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1996,
+ "audit_summary": {
+  "exact": 6
+ }
+}

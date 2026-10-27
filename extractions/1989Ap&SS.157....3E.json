@@ -1,0 +1,82 @@
+{
+ "bibcode": "1989Ap&SS.157....3E",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "244b7ad0b54235a36d7af39b8918fd6b989efbdac67aff789459eeee857ec7d4",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 10754,
+    "sha256": "465859ce9b6fd20253ec40f4fd7204a566620a1c67c942db662109bec0c91e8e"
+   }
+  },
+  "source_sha256": "465859ce9b6fd20253ec40f4fd7204a566620a1c67c942db662109bec0c91e8e",
+  "started": "2026-10-26T17:49:11+00:00",
+  "finished": "2026-10-26T17:49:17+00:00",
+  "conversation_id": "4900f1a8-2e0b-42c7-a423-ae15772a70f8",
+  "usage": {
+   "input_tokens": 13947,
+   "output_tokens": 473,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 9158,
+   "total_tokens": 14420,
+   "cost_usd": 0.0836894
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T17:49:17+00:00",
+    "seconds": 5.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "4900f1a8-2e0b-42c7-a423-ae15772a70f8",
+    "usage": {
+     "input_tokens": 13947,
+     "output_tokens": 473,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 9158,
+     "total_tokens": 14420,
+     "cost_usd": 0.0836894
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1989Ap&SS.157....3E\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-NOMOL\",\"reason\":\"The paper reports optical spectroscopy of ionized gas, giving elemental abundances (O, N, Ne, He), and contains no molecular data.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"For the first object we have determined abundances for O/H, Ne/H, N/H, and He/H in many different positions, including the ionized gas in the bubble, inside the optical shell structure, and the outermost zones associated with the S 298 HI region.\"}},\"targets\":[],\"paper_notes\":\"Optical long-slit spectroscopy of the WR ring nebulae NGC 2359 (HD 56925) and RCW 78 (HD 117688), used to derive ionized-gas elemental abundances. No molecular lines are observed, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1989Ap&SS.157....3E",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-NOMOL",
+   "reason": "The paper reports optical spectroscopy of ionized gas, giving elemental abundances (O, N, Ne, He), and contains no molecular data.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "For the first object we have determined abundances for O/H, Ne/H, N/H, and He/H in many different positions, including the ionized gas in the bubble, inside the optical shell structure, and the outermost zones associated with the S 298 HI region."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [],
+  "paper_notes": "Optical long-slit spectroscopy of the WR ring nebulae NGC 2359 (HD 56925) and RCW 78 (HD 117688), used to derive ionized-gas elemental abundances. No molecular lines are observed, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1989,
+ "audit_summary": {}
+}

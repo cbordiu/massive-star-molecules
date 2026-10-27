@@ -2,47 +2,47 @@
  "bibcode": "1997Ap&SS.251...55R",
  "ok": true,
  "provenance": {
-  "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default",
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
   "model": "claude-opus-5-5",
   "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
   "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
-  "prompt_sha256": "c5e864c8d3ed73e833b714bc93f33f3d6a96457ecdd49a34c10cb0fb299e85e5",
+  "prompt_sha256": "68dee65c6880ff9d73e3f421c54b1ad5fec1698645bc1190af3c226e7a974c87",
   "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
   "sources": {
    "markdown": {
-    "chars": 194,
-    "sha256": "972b0b8320d3ff196268c05e08bc6c8cd025b57e418d257f7ab9364860c5240b"
+    "chars": 14198,
+    "sha256": "f348db05f245a33f05264b9a097d723992ef65ebb1e815d85501c4411ab6a7bd"
    }
   },
-  "source_sha256": "972b0b8320d3ff196268c05e08bc6c8cd025b57e418d257f7ab9364860c5240b",
-  "started": "2026-10-16T16:41:36+00:00",
-  "finished": "2026-10-16T16:41:45+00:00",
-  "conversation_id": "602ae370-1317-4717-a7b5-3a4f26a8564f",
+  "source_sha256": "f348db05f245a33f05264b9a097d723992ef65ebb1e815d85501c4411ab6a7bd",
+  "started": "2026-10-26T18:00:30+00:00",
+  "finished": "2026-10-26T18:01:08+00:00",
+  "conversation_id": "d05853ad-6de7-4002-969b-36c8c90367ce",
   "usage": {
-   "input_tokens": 9685,
-   "output_tokens": 565,
-   "thinking_tokens": 136,
-   "cache_read_tokens": 0,
-   "cache_write_tokens": 9683,
-   "total_tokens": 10250,
-   "cost_usd": 0.088772
+   "input_tokens": 15673,
+   "output_tokens": 2914,
+   "thinking_tokens": 826,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 10884,
+   "total_tokens": 18587,
+   "cost_usd": 0.1463174
   },
   "status": "SUCCESS",
   "attempts": [
    {
-    "at": "2026-10-16T16:41:45+00:00",
-    "seconds": 8.9,
+    "at": "2026-10-26T18:00:52+00:00",
+    "seconds": 22.8,
     "ok": true,
     "reason": null,
-    "conversation_id": "602ae370-1317-4717-a7b5-3a4f26a8564f",
+    "conversation_id": "d05853ad-6de7-4002-969b-36c8c90367ce",
     "usage": {
-     "input_tokens": 9685,
-     "output_tokens": 565,
-     "thinking_tokens": 136,
-     "cache_read_tokens": 0,
-     "cache_write_tokens": 9683,
-     "total_tokens": 10250,
-     "cost_usd": 0.088772
+     "input_tokens": 15673,
+     "output_tokens": 2914,
+     "thinking_tokens": 826,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 10884,
+     "total_tokens": 18587,
+     "cost_usd": 0.1463174
     },
     "events": {},
     "models": [
@@ -50,33 +50,626 @@
     ]
    }
   ],
-  "completeness": null
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "ea9ebfa368d28e2169f1a7603e9fad11d34a5eea4a1ce6985bd3fe77b99c130e",
+   "notes": "Added four S Per stellar parameters: luminosity, adopted mass-loss rate range, inner H2O-shell expansion velocity, and H2O maser shell radius; no molecular records were missing.",
+   "added": [
+    "parameter S Per luminosity=2 x 10^5",
+    "parameter S Per mass_loss_rate=1e-5 - 1.8e-4",
+    "parameter S Per expansion_velocity=9",
+    "parameter S Per shell_size=24 - 75"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T18:01:08+00:00",
+     "seconds": 16.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "63adc018-5274-45fb-8181-924f7b10764c",
+     "usage": {
+      "input_tokens": 23624,
+      "output_tokens": 1751,
+      "thinking_tokens": 742,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 20315,
+      "total_tokens": 25375,
+      "cost_usd": 0.19820939999999998
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
  },
- "first_answer": null,
- "raw_response": "{\"bibcode\":\"1997Ap&SS.251...55R\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-NOMOL\",\"reason\":\"The supplied paper text has no extractable content (only image placeholders), so no molecular observations of an evolved massive star can be verified from it.\",\"evidence\":{\"page\":2,\"location\":\"Page 2 (image placeholder only)\",\"quote\":\"<!-- image -->\"}},\"targets\":[],\"paper_notes\":\"The supplied text has no readable content: pages 1–8 hold only empty pages or image placeholders, so I could not identify any targets, observations or molecular results. The paper is excluded provisionally (EX-NOMOL) and nothing was extracted; it should be checked again once a version with readable text (e.g. OCR'd) is available.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "first_answer": {
+  "bibcode": "1997Ap&SS.251...55R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of H2O and OH maser emission from the circumstellar envelopes of four red supergiants.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 2",
+    "quote": "Figure 1 (left} shows a ring of H2O masers surrounding $ Per, at a radius of 24 - 75 mas."
+   }
+  },
+  "targets": [
+   "S Per",
+   "VX Sgr",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports MERLIN mapping of 22 GHz H2O masers and of OH 1612/1665/1667 MHz masers in four red supergiants, with detailed results for S Per (and for VY CMa in Fig. 3). Only maser lines are reported, so the records carry no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "VX Sgr",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "MERLIN 22 GHz",
+    "spectral_coverage": "22 GHz H2O maser",
+    "sensitivity": "3σ noise 50 - 100 mJy/beam in a 0.1 km s~! channel",
+    "beam": "8 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "At 22 CHz the typical 3¢ noise in a 0.1 km s~! channel is 50 - 100 mJy/beam."
+    }
+   },
+   {
+    "targets": [
+     "S Per",
+     "VY CMa"
+    ],
+    "facility": "MERLIN 1.6 GHz",
+    "spectral_coverage": "OH masers at 1665 and 1667 MHz (mainline) and 1612 MHz",
+    "sensitivity": "",
+    "beam": "170 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "22 GHz H20 masers, and OH masers at 1665 and 1667 MHz (mainline) and 1612 MHz were observed by MERLIN in 1993/4. The beamwidth is 8 mas at 22 GHz and 170 mas at 1.6 GHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "shell of dense dusty blobs, radius 24 - 75 mas",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Figure 1 (left} shows a ring of H2O masers surrounding $ Per, at a radius of 24 - 75 mas."
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "1612 MHz from a more steadily expanding outer shell; mainline emission overlapping the H2O shell, in the inter-clump gas",
+    "facility": "MERLIN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Patchy OH mainline emission is found in a region which overlaps with the H2O maser shell but is mostly radially beamed."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "H2O maser shell, elongated parallel to the dust emission",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Similar maser features were seen in all four supergiants; results are presented here for the hest resalved, S Per."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "mainline"
+    ],
+    "region": "",
+    "facility": "MERLIN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Fig. 3, line labels",
+     "quote": "* VY CMa 22 GHz water4\n4 VY CMa OH moiniine"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Similar maser features were seen in all four supergiants; results are presented here for the hest resalved, S Per."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "H2O maser shell, elongated parallel to the dust emission",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Similar maser features were seen in all four supergiants; results are presented here for the hest resalved, S Per."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed for escape velocity"
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "16",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer edge of the H2O maser shell; 9 km/s at the inner edge"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1997Ap&SS.251...55R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new MERLIN maps of H2O and OH maser emission from the circumstellar envelopes of four red supergiants.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Figure 1 (left} shows a ring of H2O masers surrounding $ Per, at a radius of 24 - 75 mas.\"}},\"targets\":[\"S Per\",\"VX Sgr\",\"VY CMa\",\"NML Cyg\"],\"paper_notes\":\"The paper reports MERLIN mapping of 22 GHz H2O masers and of OH 1612/1665/1667 MHz masers in four red supergiants, with detailed results for S Per (and for VY CMa in Fig. 3). Only maser lines are reported, so the records carry no quantities.\",\"observations\":[{\"targets\":[\"S Per\",\"VX Sgr\",\"VY CMa\",\"NML Cyg\"],\"facility\":\"MERLIN 22 GHz\",\"spectral_coverage\":\"22 GHz H2O maser\",\"sensitivity\":\"3σ noise 50 - 100 mJy/beam in a 0.1 km s~! channel\",\"beam\":\"8 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 1\",\"quote\":\"At 22 CHz the typical 3¢ noise in a 0.1 km s~! channel is 50 - 100 mJy/beam.\"}},{\"targets\":[\"S Per\",\"VY CMa\"],\"facility\":\"MERLIN 1.6 GHz\",\"spectral_coverage\":\"OH masers at 1665 and 1667 MHz (mainline) and 1612 MHz\",\"sensitivity\":\"\",\"beam\":\"170 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 1\",\"quote\":\"22 GHz H20 masers, and OH masers at 1665 and 1667 MHz (mainline) and 1612 MHz were observed by MERLIN in 1993/4. The beamwidth is 8 mas at 22 GHz and 170 mas at 1.6 GHz.\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"shell of dense dusty blobs, radius 24 - 75 mas\",\"facility\":\"MERLIN\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Figure 1 (left} shows a ring of H2O masers surrounding $ Per, at a radius of 24 - 75 mas.\"}},{\"target\":\"S Per\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\"],\"region\":\"1612 MHz from a more steadily expanding outer shell; mainline emission overlapping the H2O shell, in the inter-clump gas\",\"facility\":\"MERLIN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Patchy OH mainline emission is found in a region which overlaps with the H2O maser shell but is mostly radially beamed.\"}},{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"H2O maser shell, elongated parallel to the dust emission\",\"facility\":\"MERLIN\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Similar maser features were seen in all four supergiants; results are presented here for the hest resalved, S Per.\"}},{\"target\":\"VY CMa\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"mainline\"],\"region\":\"\",\"facility\":\"MERLIN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Fig. 3, line labels\",\"quote\":\"* VY CMa 22 GHz water4\\n4 VY CMa OH moiniine\"}},{\"target\":\"VX Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"\",\"facility\":\"MERLIN\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Similar maser features were seen in all four supergiants; results are presented here for the hest resalved, S Per.\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"H2O maser shell, elongated parallel to the dust emission\",\"facility\":\"MERLIN\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Similar maser features were seen in all four supergiants; results are presented here for the hest resalved, S Per.\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed for escape velocity\"},{\"target\":\"S Per\",\"param\":\"expansion_velocity\",\"value\":\"16\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":16,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer edge of the H2O maser shell; 9 km/s at the inner edge\"}]}",
  "structured_output_used": true,
  "extraction": {
   "bibcode": "1997Ap&SS.251...55R",
   "eligibility": {
-   "decision": "exclude",
-   "code": "EX-NOMOL",
-   "reason": "The supplied paper text has no extractable content (only image placeholders), so no molecular observations of an evolved massive star can be verified from it.",
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of H2O and OH maser emission from the circumstellar envelopes of four red supergiants.",
    "evidence": {
     "page": 2,
-    "location": "Page 2 (image placeholder only)",
-    "quote": "<!-- image -->"
+    "location": "Sect. 2",
+    "quote": "Figure 1 (left} shows a ring of H2O masers surrounding $ Per, at a radius of 24 - 75 mas."
    },
    "audit": {
     "verdict": "exact",
     "page": 2
    }
   },
-  "targets": [],
-  "paper_notes": "The supplied text has no readable content: pages 1–8 hold only empty pages or image placeholders, so I could not identify any targets, observations or molecular results. The paper is excluded provisionally (EX-NOMOL) and nothing was extracted; it should be checked again once a version with readable text (e.g. OCR'd) is available.",
-  "observations": [],
-  "records": [],
-  "stellar_parameters": []
+  "targets": [
+   "S Per",
+   "VX Sgr",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports MERLIN mapping of 22 GHz H2O masers and of OH 1612/1665/1667 MHz masers in four red supergiants, with detailed results for S Per (and for VY CMa in Fig. 3). Only maser lines are reported, so the records carry no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "VX Sgr",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "MERLIN 22 GHz",
+    "spectral_coverage": "22 GHz H2O maser",
+    "sensitivity": "3σ noise 50 - 100 mJy/beam in a 0.1 km s~! channel",
+    "beam": "8 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "At 22 CHz the typical 3¢ noise in a 0.1 km s~! channel is 50 - 100 mJy/beam."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "S Per",
+     "VY CMa"
+    ],
+    "facility": "MERLIN 1.6 GHz",
+    "spectral_coverage": "OH masers at 1665 and 1667 MHz (mainline) and 1612 MHz",
+    "sensitivity": "",
+    "beam": "170 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "22 GHz H20 masers, and OH masers at 1665 and 1667 MHz (mainline) and 1612 MHz were observed by MERLIN in 1993/4. The beamwidth is 8 mas at 22 GHz and 170 mas at 1.6 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "shell of dense dusty blobs, radius 24 - 75 mas",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Figure 1 (left} shows a ring of H2O masers surrounding $ Per, at a radius of 24 - 75 mas."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "1612 MHz from a more steadily expanding outer shell; mainline emission overlapping the H2O shell, in the inter-clump gas",
+    "facility": "MERLIN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Patchy OH mainline emission is found in a region which overlaps with the H2O maser shell but is mostly radially beamed."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "H2O maser shell, elongated parallel to the dust emission",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Similar maser features were seen in all four supergiants; results are presented here for the hest resalved, S Per."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "mainline"
+    ],
+    "region": "",
+    "facility": "MERLIN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Fig. 3, line labels",
+     "quote": "* VY CMa 22 GHz water4\n4 VY CMa OH moiniine"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Similar maser features were seen in all four supergiants; results are presented here for the hest resalved, S Per."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "H2O maser shell, elongated parallel to the dust emission",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Similar maser features were seen in all four supergiants; results are presented here for the hest resalved, S Per."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed for escape velocity",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "16",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer edge of the H2O maser shell; 9 km/s at the inner edge",
+    "audit": {
+     "tokens": [
+      "16"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "luminosity",
+    "value": "2 x 10^5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": "printed garbled as '2 x 10° Lo'",
+    "audit": {
+     "tokens": [
+      "2",
+      "105"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "1e-5 - 1.8e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 9.5e-05,
+    "origin": "adopted",
+    "cited": "Knapp & Woodhams 1993, Knapp & Morris 1985",
+    "note": "from CO, OH and IR dust observations; exponents garbled in text",
+    "audit": {
+     "tokens": [
+      "10-5",
+      "1.8"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner edge of the H2O maser shell",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "24 - 75",
+    "unit": "mas",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the 22 GHz H2O maser ring",
+    "audit": {
+     "tokens": [
+      "24",
+      "75"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
  },
  "year": 1997,
- "audit_summary": {}
+ "audit_summary": {
+  "exact": 6
+ }
 }

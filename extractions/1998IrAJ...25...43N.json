@@ -1,0 +1,82 @@
+{
+ "bibcode": "1998IrAJ...25...43N",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "0cdd6853e623d9022e64edd9e90e04ae3be637b91bbd2835592c31a960609437",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 12292,
+    "sha256": "1aa1df3d8b8fafd9fd33e1b2f2afd20f99cd7a3b09e4c7c0fc0a6a12266efa09"
+   }
+  },
+  "source_sha256": "1aa1df3d8b8fafd9fd33e1b2f2afd20f99cd7a3b09e4c7c0fc0a6a12266efa09",
+  "started": "2026-10-26T18:01:22+00:00",
+  "finished": "2026-10-26T18:01:31+00:00",
+  "conversation_id": "91bafd13-5d85-4321-9ce2-97d9dc573fde",
+  "usage": {
+   "input_tokens": 14431,
+   "output_tokens": 478,
+   "thinking_tokens": 0,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 9642,
+   "total_tokens": 14909,
+   "cost_usd": 0.0876614
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T18:01:31+00:00",
+    "seconds": 8.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "91bafd13-5d85-4321-9ce2-97d9dc573fde",
+    "usage": {
+     "input_tokens": 14431,
+     "output_tokens": 478,
+     "thinking_tokens": 0,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 9642,
+     "total_tokens": 14909,
+     "cost_usd": 0.0876614
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1998IrAJ...25...43N\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-NOMOL\",\"reason\":\"The paper reports optical long-slit spectroscopy of WO stars and of the ionized nebula around Sand 4 (He, N, O and C lines); it contains no molecular data.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"The observations were performed in four wavelength ranges: 616-723 nm (r), 549-655 nm (y), 432-487 nm (b) and 354-409 nm (u).\"}},\"targets\":[],\"paper_notes\":\"This research note covers optical spectroscopy of WO Wolf-Rayet stars (Sand 4, Sand 5) and the ionized nebula G2.4+1.4: electron densities, He/N abundances and comparisons of line equivalent widths. No molecular lines are observed, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1998IrAJ...25...43N",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-NOMOL",
+   "reason": "The paper reports optical long-slit spectroscopy of WO stars and of the ionized nebula around Sand 4 (He, N, O and C lines); it contains no molecular data.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2",
+    "quote": "The observations were performed in four wavelength ranges: 616-723 nm (r), 549-655 nm (y), 432-487 nm (b) and 354-409 nm (u)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [],
+  "paper_notes": "This research note covers optical spectroscopy of WO Wolf-Rayet stars (Sand 4, Sand 5) and the ionized nebula G2.4+1.4: electron densities, He/N abundances and comparisons of line equivalent widths. No molecular lines are observed, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1998,
+ "audit_summary": {}
+}

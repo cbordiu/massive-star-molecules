@@ -1,0 +1,440 @@
+{
+ "bibcode": "1994ApJ...428..329C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "24cb1489e0e633fb37b018ee99128e5c77e455a5a380bbb20b62188ec56c7ad7",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 79304,
+    "sha256": "26fb9971d47da7f9b797dacb91da24de6f3a7388dc22190ae04e45b38370ad99"
+   }
+  },
+  "source_sha256": "26fb9971d47da7f9b797dacb91da24de6f3a7388dc22190ae04e45b38370ad99",
+  "started": "2026-10-26T17:50:45+00:00",
+  "finished": "2026-10-26T17:51:18+00:00",
+  "conversation_id": "c79b2a55-a45f-4b5e-a5fa-fdf593ca825c",
+  "usage": {
+   "input_tokens": 38672,
+   "output_tokens": 2508,
+   "thinking_tokens": 1017,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33883,
+   "total_tokens": 41180,
+   "cost_usd": 0.3221894
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T17:51:06+00:00",
+    "seconds": 21.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c79b2a55-a45f-4b5e-a5fa-fdf593ca825c",
+    "usage": {
+     "input_tokens": 38672,
+     "output_tokens": 2508,
+     "thinking_tokens": 1017,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33883,
+     "total_tokens": 41180,
+     "cost_usd": 0.3221894
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "1e47fb7223eae4685e04179667884d0679ef5abe2504d6f3ec10f83c4f191c9c",
+   "notes": "Added the CO turbulent velocity (5.0 km/s) from the slab fit and the extra CO transitions (0,9), (2,0) and the undetected fluorescent emission bands.",
+   "added": [
+    "quantity α Ori CO other=5.0",
+    "transition α Ori CO (0, 9)",
+    "transition α Ori CO (2, 0)",
+    "transition α Ori CO fluorescent A-X emission bands (not detected)"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T17:51:18+00:00",
+     "seconds": 12.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "335ec931-3611-49b9-b735-de66b3d0399d",
+     "usage": {
+      "input_tokens": 68801,
+      "output_tokens": 1210,
+      "thinking_tokens": 394,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 65492,
+      "total_tokens": 70011,
+      "cost_usd": 0.5488054
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1994ApJ...428..329C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new HST/GHRS detections of CO fourth-positive A-X absorption bands, which it attributes to the circumstellar shell of the red supergiant α Ori.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Modeling of this CO absorption indicates that it originates in the circumstellar shell in material characterized by T = 500 K, N(CO) = 1.0 x 1018 cm~?, and V,,,, = 5.0 km s~1."
+   }
+  },
+  "targets": [
+   "α Ori"
+  ],
+  "paper_notes": "HST/GHRS far-UV spectra of the red supergiant α Ori show nine broad CO A-X fourth-positive absorption bands, which the paper assigns to the circumstellar shell and models with a 500 K slab. The record is one CO entry. The atomic lines and the continuum are chromospheric and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "HST GHRS G140L/LSA",
+    "spectral_coverage": "1200-1930 A",
+    "sensitivity": "S/N about 10:1 on average",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We present far-UV (1200-1930 A) observations of the prototypical red supergiant star « Ori, obtained with the Goddard High Resolution Spectrograph (GHRS) on the Hubble Space Telescope."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "α Ori",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X fourth-positive (0, 0) to (8, 0) bands"
+    ],
+    "region": "circumstellar shell",
+    "facility": "HST GHRS G140L",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "isothermal slab synthetic spectrum fit to (1,0) band",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Modeling of this CO absorption indicates that it originates in the circumstellar shell in material characterized by T = 500 K, N(CO) = 1.0 x 1018 cm~?"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal slab synthetic spectrum fit",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 5",
+       "quote": "The best fit (Wahlgren et al. 1992) yields characteristic values of T = 500 K, N(CO) = 1.0 x 1018 cm~?, and V,,,, = 5.0 km s~!."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "The positions and widths of the broad absorption features seen in the low-resolution data correspond with those expected for the (0, 0) to (8, 0) bands of the fourth-positive A-X system of CO"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "α Ori",
+    "param": "spectral_type",
+    "value": "M2 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "α Ori",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fit Kurucz model to dereddened flux distribution"
+   },
+   {
+    "target": "α Ori",
+    "param": "radius",
+    "value": "794",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 794,
+    "origin": "adopted",
+    "cited": "Allen 1976",
+    "note": "assumed radius"
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "24",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24,
+    "origin": "adopted",
+    "cited": "Dupree et al. 1993",
+    "note": "heliocentric photospheric velocity, extrapolated"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1994ApJ...428..329C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new HST/GHRS detections of CO fourth-positive A-X absorption bands, which it attributes to the circumstellar shell of the red supergiant α Ori.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Modeling of this CO absorption indicates that it originates in the circumstellar shell in material characterized by T = 500 K, N(CO) = 1.0 x 1018 cm~?, and V,,,, = 5.0 km s~1.\"}},\"targets\":[\"α Ori\"],\"paper_notes\":\"HST/GHRS far-UV spectra of the red supergiant α Ori show nine broad CO A-X fourth-positive absorption bands, which the paper assigns to the circumstellar shell and models with a 500 K slab. The record is one CO entry. The atomic lines and the continuum are chromospheric and were not extracted.\",\"observations\":[{\"targets\":[\"α Ori\"],\"facility\":\"HST GHRS G140L/LSA\",\"spectral_coverage\":\"1200-1930 A\",\"sensitivity\":\"S/N about 10:1 on average\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We present far-UV (1200-1930 A) observations of the prototypical red supergiant star « Ori, obtained with the Goddard High Resolution Spectrograph (GHRS) on the Hubble Space Telescope.\"}}],\"records\":[{\"target\":\"α Ori\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"A-X fourth-positive (0, 0) to (8, 0) bands\"],\"region\":\"circumstellar shell\",\"facility\":\"HST GHRS G140L\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.0e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"isothermal slab synthetic spectrum fit to (1,0) band\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Modeling of this CO absorption indicates that it originates in the circumstellar shell in material characterized by T = 500 K, N(CO) = 1.0 x 1018 cm~?\"}},{\"kind\":\"excitation_temperature\",\"value\":\"500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"isothermal slab synthetic spectrum fit\",\"evidence\":{\"page\":15,\"location\":\"Sect. 5\",\"quote\":\"The best fit (Wahlgren et al. 1992) yields characteristic values of T = 500 K, N(CO) = 1.0 x 1018 cm~?, and V,,,, = 5.0 km s~!.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"The positions and widths of the broad absorption features seen in the low-resolution data correspond with those expected for the (0, 0) to (8, 0) bands of the fourth-positive A-X system of CO\"}}],\"stellar_parameters\":[{\"target\":\"α Ori\",\"param\":\"spectral_type\",\"value\":\"M2 Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best-fit Kurucz model to dereddened flux distribution\"},{\"target\":\"α Ori\",\"param\":\"radius\",\"value\":\"794\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":794,\"origin\":\"adopted\",\"cited\":\"Allen 1976\",\"note\":\"assumed radius\"},{\"target\":\"α Ori\",\"param\":\"systemic_velocity\",\"value\":\"24\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":24,\"origin\":\"adopted\",\"cited\":\"Dupree et al. 1993\",\"note\":\"heliocentric photospheric velocity, extrapolated\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1994ApJ...428..329C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new HST/GHRS detections of CO fourth-positive A-X absorption bands, which it attributes to the circumstellar shell of the red supergiant α Ori.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Modeling of this CO absorption indicates that it originates in the circumstellar shell in material characterized by T = 500 K, N(CO) = 1.0 x 1018 cm~?, and V,,,, = 5.0 km s~1."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "α Ori"
+  ],
+  "paper_notes": "HST/GHRS far-UV spectra of the red supergiant α Ori show nine broad CO A-X fourth-positive absorption bands, which the paper assigns to the circumstellar shell and models with a 500 K slab. The record is one CO entry. The atomic lines and the continuum are chromospheric and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "HST GHRS G140L/LSA",
+    "spectral_coverage": "1200-1930 A",
+    "sensitivity": "S/N about 10:1 on average",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We present far-UV (1200-1930 A) observations of the prototypical red supergiant star « Ori, obtained with the Goddard High Resolution Spectrograph (GHRS) on the Hubble Space Telescope."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "α Ori",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X fourth-positive (0, 0) to (8, 0) bands",
+     "(0, 9)",
+     "(2, 0)",
+     "fluorescent A-X emission bands (not detected)"
+    ],
+    "region": "circumstellar shell",
+    "facility": "HST GHRS G140L",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "isothermal slab synthetic spectrum fit to (1,0) band",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "Modeling of this CO absorption indicates that it originates in the circumstellar shell in material characterized by T = 500 K, N(CO) = 1.0 x 1018 cm~?"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal slab synthetic spectrum fit",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 5",
+       "quote": "The best fit (Wahlgren et al. 1992) yields characteristic values of T = 500 K, N(CO) = 1.0 x 1018 cm~?, and V,,,, = 5.0 km s~!."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5.0",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (turbulent velocity V_turb of CO-absorbing gas)",
+      "method": "isothermal slab synthetic spectrum fit to (1,0) band",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. 5",
+       "quote": "The best fit (Wahlgren et al. 1992) yields characteristic values of T = 500 K, N(CO) = 1.0 x 1018 cm~?, and V,,,, = 5.0 km s~!."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "The positions and widths of the broad absorption features seen in the low-resolution data correspond with those expected for the (0, 0) to (8, 0) bands of the fourth-positive A-X system of CO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 3,
+      "similarity": 0.99
+     },
+     "values": [
+      {
+       "value": "1.0e18",
+       "tokens": [
+        "1018"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.0",
+       "tokens": [
+        "5.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "α Ori",
+    "param": "spectral_type",
+    "value": "M2 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fit Kurucz model to dereddened flux distribution",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "radius",
+    "value": "794",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 794,
+    "origin": "adopted",
+    "cited": "Allen 1976",
+    "note": "assumed radius",
+    "audit": {
+     "tokens": [
+      "794"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "24",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24,
+    "origin": "adopted",
+    "cited": "Dupree et al. 1993",
+    "note": "heliocentric photospheric velocity, extrapolated",
+    "audit": {
+     "tokens": [
+      "24"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1994,
+ "audit_summary": {
+  "fuzzy": 1
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "bibcode": "1986Ap&SS.121..357L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b78896ce8553fcedc0d516b719aa93cf019f14b0de302343c950a01413b46b06",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 74150,
+    "sha256": "3a55079af4421b07d02870bbad2898e8bdb39c60b7ae0e74dae0a0e1ac3c6213"
+   }
+  },
+  "source_sha256": "3a55079af4421b07d02870bbad2898e8bdb39c60b7ae0e74dae0a0e1ac3c6213",
+  "started": "2026-10-26T17:48:45+00:00",
+  "finished": "2026-10-26T17:48:56+00:00",
+  "conversation_id": "054d8bce-1ce2-41f6-9af5-b0dd1da7fc3d",
+  "usage": {
+   "input_tokens": 37888,
+   "output_tokens": 837,
+   "thinking_tokens": 351,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33099,
+   "total_tokens": 38725,
+   "cost_usd": 0.2824974
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T17:48:56+00:00",
+    "seconds": 10.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "054d8bce-1ce2-41f6-9af5-b0dd1da7fc3d",
+    "usage": {
+     "input_tokens": 37888,
+     "output_tokens": 837,
+     "thinking_tokens": 351,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33099,
+     "total_tokens": 38725,
+     "cost_usd": 0.2824974
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1986Ap&SS.121..357L\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-CITED\",\"reason\":\"The paper's own observations are optical forbidden-line imaging and spectroscopy of the ring nebula around WR star HD 219460; all molecular (CO etc.) data are cited from other works and refer to interstellar clouds.\",\"evidence\":{\"page\":16,\"location\":\"Sect. 3\",\"quote\":\"Spiral structure of the galactic gas clouds shows up still more vividly in observations in the CO line (Cohen ef al., 1980).\"}},\"targets\":[],\"paper_notes\":\"This paper presents monochromatic [O III], [N II] and [S II] imaging and optical spectroscopy of the ring nebula Sh157 around the WR+B0III star HD 219460. All molecular information (CO and other molecular clouds) is taken from other works and refers to interstellar clouds, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1986Ap&SS.121..357L",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-CITED",
+   "reason": "The paper's own observations are optical forbidden-line imaging and spectroscopy of the ring nebula around WR star HD 219460; all molecular (CO etc.) data are cited from other works and refer to interstellar clouds.",
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3",
+    "quote": "Spiral structure of the galactic gas clouds shows up still more vividly in observations in the CO line (Cohen ef al., 1980)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 16
+   }
+  },
+  "targets": [],
+  "paper_notes": "This paper presents monochromatic [O III], [N II] and [S II] imaging and optical spectroscopy of the ring nebula Sh157 around the WR+B0III star HD 219460. All molecular information (CO and other molecular clouds) is taken from other works and refers to interstellar clouds, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1986,
+ "audit_summary": {}
+}

@@ -1,0 +1,82 @@
+{
+ "bibcode": "1979AJ.....84.1200C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "0fe3ab84c5b0ac51e225abc3683d62cf5b4d0dfb77dd09d2ca39eae429766755",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 46169,
+    "sha256": "0a6245387c2d03716daf1c75836c3b5c565488921b5abda025452d065d5ec683"
+   }
+  },
+  "source_sha256": "0a6245387c2d03716daf1c75836c3b5c565488921b5abda025452d065d5ec683",
+  "started": "2026-10-26T17:43:26+00:00",
+  "finished": "2026-10-26T17:43:36+00:00",
+  "conversation_id": "6ff273f7-4cec-41e5-bef9-73b449adfe89",
+  "usage": {
+   "input_tokens": 26002,
+   "output_tokens": 870,
+   "thinking_tokens": 363,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 21213,
+   "total_tokens": 26872,
+   "cost_usd": 0.1880694
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T17:43:36+00:00",
+    "seconds": 9.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6ff273f7-4cec-41e5-bef9-73b449adfe89",
+    "usage": {
+     "input_tokens": 26002,
+     "output_tokens": 870,
+     "thinking_tokens": 363,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 21213,
+     "total_tokens": 26872,
+     "cost_usd": 0.1880694
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1979AJ.....84.1200C\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-PHOT\",\"reason\":\"The paper measures linear polarization across the photospheric TiO absorption bands of cool stars, including the red supergiant mu Cep, but reports no circumstellar molecular detection, column density or limit.\",\"evidence\":{\"page\":4,\"location\":\"Sect. II\",\"quote\":\"For each star and for a given date (UT) the measurements are grouped according to wavelengths across a given spectral feature(s), mostly TiO bands. The last column identifies the bands of TiO by the wavelength of the band head.\"}},\"targets\":[],\"paper_notes\":\"Spectropolarimetry (ROE spectropolarimeter, Minipol) of cool variables and the red supergiant mu Cep across stellar TiO absorption bands. The TiO bands are photospheric features used only as polarimetric wavelength markers, and the paper gives no circumstellar molecular measurement, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1979AJ.....84.1200C",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-PHOT",
+   "reason": "The paper measures linear polarization across the photospheric TiO absorption bands of cool stars, including the red supergiant mu Cep, but reports no circumstellar molecular detection, column density or limit.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. II",
+    "quote": "For each star and for a given date (UT) the measurements are grouped according to wavelengths across a given spectral feature(s), mostly TiO bands. The last column identifies the bands of TiO by the wavelength of the band head."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 4
+   }
+  },
+  "targets": [],
+  "paper_notes": "Spectropolarimetry (ROE spectropolarimeter, Minipol) of cool variables and the red supergiant mu Cep across stellar TiO absorption bands. The TiO bands are photospheric features used only as polarimetric wavelength markers, and the paper gives no circumstellar molecular measurement, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1979,
+ "audit_summary": {}
+}

@@ -1,0 +1,918 @@
+{
+ "bibcode": "1995ApJ...448..416M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "4c328b867321e69809598a0f6a90fcb23899879d9d56830b3cc1c0359ce0d070",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 58882,
+    "sha256": "1b28485ca0a2a1d5c2b6825c4154c4b11d860468c6315df169ff0cb54ee8e7b1"
+   }
+  },
+  "source_sha256": "1b28485ca0a2a1d5c2b6825c4154c4b11d860468c6315df169ff0cb54ee8e7b1",
+  "started": "2026-10-26T17:55:52+00:00",
+  "finished": "2026-10-26T17:56:42+00:00",
+  "conversation_id": "fe0ec966-6c7b-4618-8e9c-fb5acfd80d72",
+  "usage": {
+   "input_tokens": 32885,
+   "output_tokens": 4216,
+   "thinking_tokens": 1026,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 28096,
+   "total_tokens": 37101,
+   "cost_usd": 0.3100534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T17:56:24+00:00",
+    "seconds": 32.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "fe0ec966-6c7b-4618-8e9c-fb5acfd80d72",
+    "usage": {
+     "input_tokens": 32885,
+     "output_tokens": 4216,
+     "thinking_tokens": 1026,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 28096,
+     "total_tokens": 37101,
+     "cost_usd": 0.3100534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "21e43eba3fba0dfddb3493c08e2a87697737b25ff321b8419eeacd118d3ffb7e",
+   "notes": "Added stellar parameters for IRC +10420 (the 4–6 kpc distance range from Jones et al. 1993; the original 2.6e-4 M_sun/yr mass-loss rate and 52 km/s expansion velocity from Knapp & Morris 1985) and the supergiant spectral class for VY CMa and NML Cyg; no molecular records were missing.",
+   "added": [
+    "parameter IRC +10420 distance=4-6",
+    "parameter IRC +10420 mass_loss_rate=2.6e-4",
+    "parameter IRC +10420 expansion_velocity=52",
+    "parameter VY CMa spectral_type=supergiant",
+    "parameter NML Cyg spectral_type=supergiant"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T17:56:42+00:00",
+     "seconds": 17.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "e42f7b6f-0f6b-46c0-973c-1db5d59e7034",
+     "usage": {
+      "input_tokens": 59375,
+      "output_tokens": 1933,
+      "thinking_tokens": 670,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 56066,
+      "total_tokens": 61308,
+      "cost_usd": 0.4878574
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1995ApJ...448..416M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Effelsberg NH3 and CSO HCN observations of the circumstellar envelope of the yellow hypergiant IRC +10420, and NH3 upper limits for the red supergiants VY CMa and NML Cyg.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We have detected emission in the NH, (1, 1) and (2, 2) lines toward IK Tau, IRC + 10420, and OH 231.8+4.2."
+   }
+  },
+  "targets": [
+   "IRC +10420",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "This paper reports NH3 inversion-line (Effelsberg) and HCN J=3-2 (CSO) observations of O-rich evolved stars. Records were extracted only for the massive stars: NH3 and HCN were detected toward the hypergiant IRC +10420, and NH3 was not detected toward the supergiants VY CMa and NML Cyg. IK Tau and OH 231.8+4.2 are AGB/post-AGB objects and were not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10420",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "Effelsberg 100 m K-band",
+    "spectral_coverage": "NH3 (1,1) and (2,2) at 23.694496 and 23.722631 GHz",
+    "sensitivity": "3 sigma upper limits 0.048-0.064 K (Tmb) at 3.7 km/s resolution (Table 2)",
+    "beam": "40\" (FWHM)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "A K-band maser receiver was used to observe the NH; (J, K) = (1, 1) and (2, 2) inversion transitions at frequencies of 23.694496 and 23.722631 GHz, respectively (Poynter & Kakar 1975)."
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "CSO 10.4 m SIS receiver",
+    "spectral_coverage": "HCN J=3-2 at 265.88643 GHz",
+    "sensitivity": "",
+    "beam": "28\" (FWHM)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations of the HCN J=3-2 transition at 265.88643 GHz (Maki 1974) were made with the 10.4 m telescope of the Caltech Submillimeter Observatory (CSO) on Mauna Kea, Hawaii, in 1992 February and 1994 May."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10420",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "circumstellar envelope, within ~3\" photodissociation-limited region",
+    "facility": "Effelsberg 100 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE spherical envelope model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.4",
+       "quote": "In summary, our model calculations suggest [NH3/H.] abundance ratios of order 4 x 10~° for both IK Tau and IRC + 10420."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5.5e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE model, line of sight to the star",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.4",
+       "quote": "The resulting total ammonia column densities along the line of sight to the star are 1.9 x 10'® cm~? and 5.5 x 10!7 cm~* for IK Tau and IRC +10420, respectively."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "15 - 100",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "model temperature profile adopted from Justtanont et al. (1994)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.4",
+       "quote": "The temperature in the region 10°© cm <r<2x 10!7 cm from which most of the IRC +10420 ammonia emission arises is between 15 and 100 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "we have discovered emission in the (J, K) = (1, 1) and (2, 2) inversion transitions of ammonia (NH,) toward the circumstellar envelopes of the Mira variable IK Tau and the OH/IR hypergiant IRC +10420."
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "CSO 10.4 m",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "The HCN J = 3 > 2 spectrum observed by us has a velocity spread of 72 km s~' centered at an LSR velocity of 77 km s~! (see Fig. 1 and Table 1)."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NH3",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "",
+    "facility": "Effelsberg 100 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.064",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (Tmb peak, (1,1) line)",
+      "method": "3 times rms at 3.7 km/s resolution; 40\" beam",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| VY CMa............   | 07 20 54.8 | -25 4012  | Irr.            |             +18 |       0.064 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa............   | 07 20 54.8 | -25 4012  | Irr.            |             +18 |       0.064 |"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NH3",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "",
+    "facility": "Effelsberg 100 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.048",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (Tmb peak, (1,1) line)",
+      "method": "3 times rms at 3.7 km/s resolution; 40\" beam",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| NML Cyg...........   | 20 44 33.8 | 39 55 57  | Irr.            |             -20 |       0.048 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| NML Cyg...........   | 20 44 33.8 | 39 55 57  | Irr.            |             -20 |       0.048 |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "F8 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "teff",
+    "value": "6200",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 6200,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": "Jones et al. place it between 4 and 6 kpc"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "expansion_velocity",
+    "value": "36",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 36,
+    "origin": "adopted",
+    "cited": "",
+    "note": "from OH and other molecular lines"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "2.7e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00027,
+    "origin": "this_paper",
+    "cited": "Knapp & Morris (1985)",
+    "note": "Knapp & Morris value rescaled to D = 5 kpc and v = 36 km/s"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "systemic_velocity",
+    "value": "77",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 77,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, center of HCN J=3-2"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 2"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 2"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1995ApJ...448..416M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new Effelsberg NH3 and CSO HCN observations of the circumstellar envelope of the yellow hypergiant IRC +10420, and NH3 upper limits for the red supergiants VY CMa and NML Cyg.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We have detected emission in the NH, (1, 1) and (2, 2) lines toward IK Tau, IRC + 10420, and OH 231.8+4.2.\"}},\"targets\":[\"IRC +10420\",\"VY CMa\",\"NML Cyg\"],\"paper_notes\":\"This paper reports NH3 inversion-line (Effelsberg) and HCN J=3-2 (CSO) observations of O-rich evolved stars. Records were extracted only for the massive stars: NH3 and HCN were detected toward the hypergiant IRC +10420, and NH3 was not detected toward the supergiants VY CMa and NML Cyg. IK Tau and OH 231.8+4.2 are AGB/post-AGB objects and were not recorded.\",\"observations\":[{\"targets\":[\"IRC +10420\",\"VY CMa\",\"NML Cyg\"],\"facility\":\"Effelsberg 100 m K-band\",\"spectral_coverage\":\"NH3 (1,1) and (2,2) at 23.694496 and 23.722631 GHz\",\"sensitivity\":\"3 sigma upper limits 0.048-0.064 K (Tmb) at 3.7 km/s resolution (Table 2)\",\"beam\":\"40\\\" (FWHM)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"A K-band maser receiver was used to observe the NH; (J, K) = (1, 1) and (2, 2) inversion transitions at frequencies of 23.694496 and 23.722631 GHz, respectively (Poynter & Kakar 1975).\"}},{\"targets\":[\"IRC +10420\"],\"facility\":\"CSO 10.4 m SIS receiver\",\"spectral_coverage\":\"HCN J=3-2 at 265.88643 GHz\",\"sensitivity\":\"\",\"beam\":\"28\\\" (FWHM)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The observations of the HCN J=3-2 transition at 265.88643 GHz (Maki 1974) were made with the 10.4 m telescope of the Caltech Submillimeter Observatory (CSO) on Mauna Kea, Hawaii, in 1992 February and 1994 May.\"}}],\"records\":[{\"target\":\"IRC +10420\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(1,1)\",\"(2,2)\"],\"region\":\"circumstellar envelope, within ~3\\\" photodissociation-limited region\",\"facility\":\"Effelsberg 100 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE spherical envelope model\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.4\",\"quote\":\"In summary, our model calculations suggest [NH3/H.] abundance ratios of order 4 x 10~° for both IK Tau and IRC + 10420.\"}},{\"kind\":\"column_density\",\"value\":\"5.5e17\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE model, line of sight to the star\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.4\",\"quote\":\"The resulting total ammonia column densities along the line of sight to the star are 1.9 x 10'® cm~? and 5.5 x 10!7 cm~* for IK Tau and IRC +10420, respectively.\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"15 - 100\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"model temperature profile adopted from Justtanont et al. (1994)\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.4\",\"quote\":\"The temperature in the region 10°© cm <r<2x 10!7 cm from which most of the IRC +10420 ammonia emission arises is between 15 and 100 K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"we have discovered emission in the (J, K) = (1, 1) and (2, 2) inversion transitions of ammonia (NH,) toward the circumstellar envelopes of the Mira variable IK Tau and the OH/IR hypergiant IRC +10420.\"}},{\"target\":\"IRC +10420\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"circumstellar envelope\",\"facility\":\"CSO 10.4 m\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"The HCN J = 3 > 2 spectrum observed by us has a velocity spread of 72 km s~' centered at an LSR velocity of 77 km s~! (see Fig. 1 and Table 1).\"}},{\"target\":\"VY CMa\",\"species\":\"NH3\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(1,1)\",\"(2,2)\"],\"region\":\"\",\"facility\":\"Effelsberg 100 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.064\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K (Tmb peak, (1,1) line)\",\"method\":\"3 times rms at 3.7 km/s resolution; 40\\\" beam\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| VY CMa............   | 07 20 54.8 | -25 4012  | Irr.            |             +18 |       0.064 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| VY CMa............   | 07 20 54.8 | -25 4012  | Irr.            |             +18 |       0.064 |\"}},{\"target\":\"NML Cyg\",\"species\":\"NH3\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(1,1)\",\"(2,2)\"],\"region\":\"\",\"facility\":\"Effelsberg 100 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.048\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K (Tmb peak, (1,1) line)\",\"method\":\"3 times rms at 3.7 km/s resolution; 40\\\" beam\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| NML Cyg...........   | 20 44 33.8 | 39 55 57  | Irr.            |             -20 |       0.048 |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| NML Cyg...........   | 20 44 33.8 | 39 55 57  | Irr.            |             -20 |       0.048 |\"}}],\"stellar_parameters\":[{\"target\":\"IRC +10420\",\"param\":\"spectral_type\",\"value\":\"F8 supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"teff\",\"value\":\"6200\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":6200,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"distance\",\"value\":\"5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Jones et al. (1993)\",\"note\":\"Jones et al. place it between 4 and 6 kpc\"},{\"target\":\"IRC +10420\",\"param\":\"expansion_velocity\",\"value\":\"36\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":36,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"from OH and other molecular lines\"},{\"target\":\"IRC +10420\",\"param\":\"mass_loss_rate\",\"value\":\"2.7e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00027,\"origin\":\"this_paper\",\"cited\":\"Knapp & Morris (1985)\",\"note\":\"Knapp & Morris value rescaled to D = 5 kpc and v = 36 km/s\"},{\"target\":\"IRC +10420\",\"param\":\"systemic_velocity\",\"value\":\"77\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":77,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR, center of HCN J=3-2\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"+18\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR, Table 2\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"-20\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-20,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR, Table 2\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1995ApJ...448..416M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Effelsberg NH3 and CSO HCN observations of the circumstellar envelope of the yellow hypergiant IRC +10420, and NH3 upper limits for the red supergiants VY CMa and NML Cyg.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We have detected emission in the NH, (1, 1) and (2, 2) lines toward IK Tau, IRC + 10420, and OH 231.8+4.2."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "IRC +10420",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "This paper reports NH3 inversion-line (Effelsberg) and HCN J=3-2 (CSO) observations of O-rich evolved stars. Records were extracted only for the massive stars: NH3 and HCN were detected toward the hypergiant IRC +10420, and NH3 was not detected toward the supergiants VY CMa and NML Cyg. IK Tau and OH 231.8+4.2 are AGB/post-AGB objects and were not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10420",
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "Effelsberg 100 m K-band",
+    "spectral_coverage": "NH3 (1,1) and (2,2) at 23.694496 and 23.722631 GHz",
+    "sensitivity": "3 sigma upper limits 0.048-0.064 K (Tmb) at 3.7 km/s resolution (Table 2)",
+    "beam": "40\" (FWHM)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "A K-band maser receiver was used to observe the NH; (J, K) = (1, 1) and (2, 2) inversion transitions at frequencies of 23.694496 and 23.722631 GHz, respectively (Poynter & Kakar 1975)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "CSO 10.4 m SIS receiver",
+    "spectral_coverage": "HCN J=3-2 at 265.88643 GHz",
+    "sensitivity": "",
+    "beam": "28\" (FWHM)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations of the HCN J=3-2 transition at 265.88643 GHz (Maki 1974) were made with the 10.4 m telescope of the Caltech Submillimeter Observatory (CSO) on Mauna Kea, Hawaii, in 1992 February and 1994 May."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10420",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "circumstellar envelope, within ~3\" photodissociation-limited region",
+    "facility": "Effelsberg 100 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE spherical envelope model",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 4.4",
+       "quote": "In summary, our model calculations suggest [NH3/H.] abundance ratios of order 4 x 10~° for both IK Tau and IRC + 10420."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5.5e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE model, line of sight to the star",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.4",
+       "quote": "The resulting total ammonia column densities along the line of sight to the star are 1.9 x 10'® cm~? and 5.5 x 10!7 cm~* for IK Tau and IRC +10420, respectively."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "15 - 100",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "model temperature profile adopted from Justtanont et al. (1994)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.4",
+       "quote": "The temperature in the region 10°© cm <r<2x 10!7 cm from which most of the IRC +10420 ammonia emission arises is between 15 and 100 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "we have discovered emission in the (J, K) = (1, 1) and (2, 2) inversion transitions of ammonia (NH,) toward the circumstellar envelopes of the Mira variable IK Tau and the OH/IR hypergiant IRC +10420."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "4e-6",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.5e17",
+       "tokens": [
+        "5.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15 - 100",
+       "tokens": [
+        "15",
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "CSO 10.4 m",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "The HCN J = 3 > 2 spectrum observed by us has a velocity spread of 72 km s~' centered at an LSR velocity of 77 km s~! (see Fig. 1 and Table 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "NH3",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "",
+    "facility": "Effelsberg 100 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.064",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (Tmb peak, (1,1) line)",
+      "method": "3 times rms at 3.7 km/s resolution; 40\" beam",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| VY CMa............   | 07 20 54.8 | -25 4012  | Irr.            |             +18 |       0.064 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa............   | 07 20 54.8 | -25 4012  | Irr.            |             +18 |       0.064 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "0.064",
+       "tokens": [
+        "0.064"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "NH3",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)"
+    ],
+    "region": "",
+    "facility": "Effelsberg 100 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.048",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (Tmb peak, (1,1) line)",
+      "method": "3 times rms at 3.7 km/s resolution; 40\" beam",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| NML Cyg...........   | 20 44 33.8 | 39 55 57  | Irr.            |             -20 |       0.048 |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| NML Cyg...........   | 20 44 33.8 | 39 55 57  | Irr.            |             -20 |       0.048 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "0.048",
+       "tokens": [
+        "0.048"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "F8 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "teff",
+    "value": "6200",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 6200,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": "Jones et al. place it between 4 and 6 kpc",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "expansion_velocity",
+    "value": "36",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 36,
+    "origin": "adopted",
+    "cited": "",
+    "note": "from OH and other molecular lines",
+    "audit": {
+     "tokens": [
+      "36"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "2.7e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00027,
+    "origin": "this_paper",
+    "cited": "Knapp & Morris (1985)",
+    "note": "Knapp & Morris value rescaled to D = 5 kpc and v = 36 km/s",
+    "audit": {
+     "tokens": [
+      "2.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "systemic_velocity",
+    "value": "77",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 77,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, center of HCN J=3-2",
+    "audit": {
+     "tokens": [
+      "77"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 2",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 2",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "4-6",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": "range of evidence discussed by Jones et al.; 5 kpc adopted",
+    "audit": {
+     "tokens": [
+      "4",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "2.6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00026,
+    "origin": "adopted",
+    "cited": "Knapp & Morris (1985)",
+    "note": "assuming D = 3400 pc and v = 52 km/s",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "expansion_velocity",
+    "value": "52",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 52,
+    "origin": "adopted",
+    "cited": "Knapp & Morris (1985)",
+    "note": "from low S/N CO J=1-0 spectrum; not adopted by this paper (36 km/s used instead)",
+    "audit": {
+     "tokens": [
+      "52"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2 note; irregular variable",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2 note; irregular variable",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1995,
+ "audit_summary": {
+  "exact": 4
+ }
+}

@@ -1,0 +1,1674 @@
+{
+ "bibcode": "1998IrAJ...25....7R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "e04b07500c68cc2c49e5a3e0beaba64eb671527448619b0c6f95fb0b272ef52c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 67274,
+    "sha256": "d84ee259e660a4674a3a4887d25fd2d10cb9309237098d3d5a65912c459e6fde"
+   }
+  },
+  "source_sha256": "d84ee259e660a4674a3a4887d25fd2d10cb9309237098d3d5a65912c459e6fde",
+  "started": "2026-10-26T18:01:52+00:00",
+  "finished": "2026-10-26T18:03:15+00:00",
+  "conversation_id": "66cef1e6-41a2-4d9b-a6b9-a7ba5aed675b",
+  "usage": {
+   "input_tokens": 35945,
+   "output_tokens": 6717,
+   "thinking_tokens": 1521,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 31156,
+   "total_tokens": 42662,
+   "cost_usd": 0.3845534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T18:02:42+00:00",
+    "seconds": 51.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "66cef1e6-41a2-4d9b-a6b9-a7ba5aed675b",
+    "usage": {
+     "input_tokens": 35945,
+     "output_tokens": 6717,
+     "thinking_tokens": 1521,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 31156,
+     "total_tokens": 42662,
+     "cost_usd": 0.3845534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "935e1659a2505fd2a3a46479ba75dd5e6dcddc16906ef61841d979d3d8a05216",
+   "notes": "Added Table 4/Table 3 stellar parameters (VX Sgr mass 40 M_sun, maser-quenching mass-loss rates, shell radii, inner/outer expansion velocities, S Per text mass-loss rate, VX Sgr adopted terminal velocity); no molecular records were missing.",
+   "added": [
+    "parameter VX Sgr current_mass=40",
+    "parameter VX Sgr mass_loss_rate=243 x 10°",
+    "parameter S Per mass_loss_rate=206 x 107°",
+    "parameter S Per mass_loss_rate=2.8x 107°",
+    "parameter VY CMa mass_loss_rate=512 x 107°",
+    "parameter NML Cyg mass_loss_rate=1120 x 107°",
+    "parameter VX Sgr shell_size=0.78 - 4.50",
+    "parameter S Per shell_size=0.83 - 2.59",
+    "parameter S Per shell_size=24 - 75",
+    "parameter VY CMa shell_size=0.90 - 10.34",
+    "parameter NML Cyg shell_size=1.50 - 7.20",
+    "parameter VX Sgr expansion_velocity=12",
+    "parameter VX Sgr expansion_velocity=21",
+    "parameter VX Sgr expansion_velocity=24",
+    "parameter S Per expansion_velocity=9",
+    "parameter S Per expansion_velocity=16",
+    "parameter S Per expansion_velocity=17.5",
+    "parameter S Per expansion_velocity=25.0",
+    "parameter VY CMa expansion_velocity=19",
+    "parameter VY CMa expansion_velocity=30",
+    "parameter NML Cyg expansion_velocity=15",
+    "parameter NML Cyg expansion_velocity=25"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T18:03:15+00:00",
+     "seconds": 32.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "00ed83f2-d7dd-49ea-933b-cfe267392bec",
+     "usage": {
+      "input_tokens": 67590,
+      "output_tokens": 3940,
+      "thinking_tokens": 1214,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 64281,
+      "total_tokens": 71530,
+      "cost_usd": 0.5937174000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1998IrAJ...25....7R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of 22 GHz H2O and OH masers in the circumstellar envelopes of four red supergiants.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "High resolution MERLIN maps of water and OH masers in the circumstellar envelopes of red supergiant stars reveal complex velocity gradients."
+   }
+  },
+  "targets": [
+   "S Per",
+   "VX Sgr",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "MERLIN observations (1986, 1993/4) of 22 GHz H2O masers in S Per, VX Sgr, VY CMa and NML Cyg, and OH 1612 and 1665/1667 MHz masers in S Per and VY CMa, used to derive shell kinematics and dust absorption coefficients. Only maser records were extracted, with no quantities. VX Sgr OH data are not the authors' own.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH 1612 MHz, 1986, 3 antennas)",
+    "spectral_coverage": "1.612 GHz, 0.3125 MHz bandwidth",
+    "sensitivity": "",
+    "beam": "300 x 300 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| S Per    | 860424/25       | 1.612"
+    }
+   },
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH mainline)",
+    "spectral_coverage": "1.665/7 GHz",
+    "sensitivity": "3 sigma rms 0.018 Jy/beam, 0.7 km/s channel",
+    "beam": "150 x 150 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| S Per    | 931206          | 1.665/7"
+    }
+   },
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 22 GHz (H2O)",
+    "spectral_coverage": "22.235 GHz",
+    "sensitivity": "3 sigma rms 0.060 Jy/beam, 0.105 km/s channel",
+    "beam": "10 x 10 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| S Per    | 940324          | 22.235"
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "MERLIN 22 GHz (H2O)",
+    "spectral_coverage": "22.235 GHz",
+    "sensitivity": "3 sigma rms 0.085 Jy/beam, 0.42 km/s channel",
+    "beam": "160 x 30 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VX Ser   | 940426          | 22.235"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH 1612 MHz)",
+    "spectral_coverage": "1.612 GHz",
+    "sensitivity": "3 sigma rms 0.025 Jy/beam, 0.7 km/s channel",
+    "beam": "600 x 300 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 931130          | 1.612"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH mainline)",
+    "spectral_coverage": "1.665/7 GHz",
+    "sensitivity": "3 sigma rms 0.030 Jy/beam, 0.7 km/s channel",
+    "beam": "600 x 300 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 931204          | 1.665/7"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "MERLIN 22 GHz (H2O)",
+    "spectral_coverage": "22.235 GHz",
+    "sensitivity": "3 sigma rms 0.130 Jy/beam, 0.21 km/s channel",
+    "beam": "200 x 40 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 940422          | 22.235"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "MERLIN 22 GHz (H2O)",
+    "spectral_coverage": "22,235 GHz",
+    "sensitivity": "3 sigma rms 0.014 Jy/beam, 0.42 km/s channel",
+    "beam": "13 x 13 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| NML Cyg  | 940326/27       | 22,235"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(16)-5(23) 22 GHz"
+    ],
+    "region": "thick shell of dense clouds, inner radius 24 mas to outer 75 mas",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The map of 22 GHz H2O maser emission integrated over all channels (Figure 2) shows a clearly defined broad ring of emission."
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "mainline shell ~55 mas (fast component to 150 mas); 1612 MHz shell ~270 mas",
+    "facility": "MERLIN 1.6 GHz",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "In contrast the OH masers in S Per have a twin-peaked velocity profile, with the brightest features at extreme velocities located closer to the centroid of emission."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "22 GHz maser shell",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VX Ser   | 940426          | 22.235"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "22 GHz maser shell",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 940422          | 22.235"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "OH mainline and 1612 MHz shells",
+    "facility": "MERLIN 1.6 GHz",
+    "observations": [
+     4,
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 931130          | 1.612"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "22 GHz maser shell",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| NML Cyg  | 940326/27       | 22,235"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": "LSR"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": "Table 4 lists 40 M_sun"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "2.5",
+    "unit": "M_sun yr-1 (scaled, exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": "Table 1"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "4.2",
+    "unit": "L_sun x 10^5 (as printed garbled)",
+    "limit": "none",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "~38.5",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": "sign uncertain in source text (V* of 38.5 km/s in Sect. 3.1)"
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "2.7",
+    "unit": "M_sun yr-1 (scaled, exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": "Table 1; maser quenching estimate also derived in this paper"
+   },
+   {
+    "target": "S Per",
+    "param": "luminosity",
+    "value": "2.0",
+    "unit": "L_sun x 10^5 (as printed garbled)",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "10.0",
+    "unit": "M_sun yr-1 (scaled, exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": "Table 1"
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5.6",
+    "unit": "L_sun x 10^5 (as printed garbled)",
+    "limit": "none",
+    "numeric": 5.75,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "0.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 0,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "18.0",
+    "unit": "M_sun yr-1 (scaled, exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": "Table 1"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "2.0",
+    "unit": "L_sun x 10^5 (as printed garbled)",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1998IrAJ...25....7R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new MERLIN maps of 22 GHz H2O and OH masers in the circumstellar envelopes of four red supergiants.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"High resolution MERLIN maps of water and OH masers in the circumstellar envelopes of red supergiant stars reveal complex velocity gradients.\"}},\"targets\":[\"S Per\",\"VX Sgr\",\"VY CMa\",\"NML Cyg\"],\"paper_notes\":\"MERLIN observations (1986, 1993/4) of 22 GHz H2O masers in S Per, VX Sgr, VY CMa and NML Cyg, and OH 1612 and 1665/1667 MHz masers in S Per and VY CMa, used to derive shell kinematics and dust absorption coefficients. Only maser records were extracted, with no quantities. VX Sgr OH data are not the authors' own.\",\"observations\":[{\"targets\":[\"S Per\"],\"facility\":\"MERLIN 1.6 GHz (OH 1612 MHz, 1986, 3 antennas)\",\"spectral_coverage\":\"1.612 GHz, 0.3125 MHz bandwidth\",\"sensitivity\":\"\",\"beam\":\"300 x 300 mas\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| S Per    | 860424/25       | 1.612\"}},{\"targets\":[\"S Per\"],\"facility\":\"MERLIN 1.6 GHz (OH mainline)\",\"spectral_coverage\":\"1.665/7 GHz\",\"sensitivity\":\"3 sigma rms 0.018 Jy/beam, 0.7 km/s channel\",\"beam\":\"150 x 150 mas\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| S Per    | 931206          | 1.665/7\"}},{\"targets\":[\"S Per\"],\"facility\":\"MERLIN 22 GHz (H2O)\",\"spectral_coverage\":\"22.235 GHz\",\"sensitivity\":\"3 sigma rms 0.060 Jy/beam, 0.105 km/s channel\",\"beam\":\"10 x 10 mas\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| S Per    | 940324          | 22.235\"}},{\"targets\":[\"VX Sgr\"],\"facility\":\"MERLIN 22 GHz (H2O)\",\"spectral_coverage\":\"22.235 GHz\",\"sensitivity\":\"3 sigma rms 0.085 Jy/beam, 0.42 km/s channel\",\"beam\":\"160 x 30 mas\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| VX Ser   | 940426          | 22.235\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"MERLIN 1.6 GHz (OH 1612 MHz)\",\"spectral_coverage\":\"1.612 GHz\",\"sensitivity\":\"3 sigma rms 0.025 Jy/beam, 0.7 km/s channel\",\"beam\":\"600 x 300 mas\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| VY CMa   | 931130          | 1.612\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"MERLIN 1.6 GHz (OH mainline)\",\"spectral_coverage\":\"1.665/7 GHz\",\"sensitivity\":\"3 sigma rms 0.030 Jy/beam, 0.7 km/s channel\",\"beam\":\"600 x 300 mas\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| VY CMa   | 931204          | 1.665/7\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"MERLIN 22 GHz (H2O)\",\"spectral_coverage\":\"22.235 GHz\",\"sensitivity\":\"3 sigma rms 0.130 Jy/beam, 0.21 km/s channel\",\"beam\":\"200 x 40 mas\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| VY CMa   | 940422          | 22.235\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"MERLIN 22 GHz (H2O)\",\"spectral_coverage\":\"22,235 GHz\",\"sensitivity\":\"3 sigma rms 0.014 Jy/beam, 0.42 km/s channel\",\"beam\":\"13 x 13 mas\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| NML Cyg  | 940326/27       | 22,235\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(16)-5(23) 22 GHz\"],\"region\":\"thick shell of dense clouds, inner radius 24 mas to outer 75 mas\",\"facility\":\"MERLIN 22 GHz\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"The map of 22 GHz H2O maser emission integrated over all channels (Figure 2) shows a clearly defined broad ring of emission.\"}},{\"target\":\"S Per\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\"],\"region\":\"mainline shell ~55 mas (fast component to 150 mas); 1612 MHz shell ~270 mas\",\"facility\":\"MERLIN 1.6 GHz\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"In contrast the OH masers in S Per have a twin-peaked velocity profile, with the brightest features at extreme velocities located closer to the centroid of emission.\"}},{\"target\":\"VX Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"22 GHz maser shell\",\"facility\":\"MERLIN 22 GHz\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| VX Ser   | 940426          | 22.235\"}},{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"22 GHz maser shell\",\"facility\":\"MERLIN 22 GHz\",\"observations\":[6],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| VY CMa   | 940422          | 22.235\"}},{\"target\":\"VY CMa\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\"],\"region\":\"OH mainline and 1612 MHz shells\",\"facility\":\"MERLIN 1.6 GHz\",\"observations\":[4,5],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| VY CMa   | 931130          | 1.612\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"22 GHz maser shell\",\"facility\":\"MERLIN 22 GHz\",\"observations\":[7],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| NML Cyg  | 940326/27       | 22,235\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Netzer (1989)\",\"note\":\"LSR\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Netzer (1989)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"current_mass\",\"value\":\"10\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":10,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Netzer (1989)\",\"note\":\"Table 4 lists 40 M_sun\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"2.5\",\"unit\":\"M_sun yr-1 (scaled, exponent illegible)\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Netzer (1989)\",\"note\":\"Table 1\"},{\"target\":\"VX Sgr\",\"param\":\"luminosity\",\"value\":\"4.2\",\"unit\":\"L_sun x 10^5 (as printed garbled)\",\"limit\":\"none\",\"numeric\":5.62,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Netzer (1989)\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"~38.5\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":-38.5,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Diamond et al. (1987)\",\"note\":\"sign uncertain in source text (V* of 38.5 km/s in Sect. 3.1)\"},{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Diamond et al. (1987)\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Diamond et al. (1987)\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"mass_loss_rate\",\"value\":\"2.7\",\"unit\":\"M_sun yr-1 (scaled, exponent illegible)\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Diamond et al. (1987)\",\"note\":\"Table 1; maser quenching estimate also derived in this paper\"},{\"target\":\"S Per\",\"param\":\"luminosity\",\"value\":\"2.0\",\"unit\":\"L_sun x 10^5 (as printed garbled)\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Yates, Cohen & Hills (1995); Diamond et al. (1987)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1997); Diamond et al. (1987)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1997); Diamond et al. (1987)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"50\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":50,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1997); Diamond et al. (1987)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"10.0\",\"unit\":\"M_sun yr-1 (scaled, exponent illegible)\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1997); Diamond et al. (1987)\",\"note\":\"Table 1\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"5.6\",\"unit\":\"L_sun x 10^5 (as printed garbled)\",\"limit\":\"none\",\"numeric\":5.75,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1997); Diamond et al. (1987)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"0.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":0,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1996); Morris & Jura (1983)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"2.0\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1996); Morris & Jura (1983)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"current_mass\",\"value\":\"50\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":50,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1996); Morris & Jura (1983)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"18.0\",\"unit\":\"M_sun yr-1 (scaled, exponent illegible)\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1996); Morris & Jura (1983)\",\"note\":\"Table 1\"},{\"target\":\"NML Cyg\",\"param\":\"luminosity\",\"value\":\"2.0\",\"unit\":\"L_sun x 10^5 (as printed garbled)\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Richards, Yates & Cohen (1996); Morris & Jura (1983)\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1998IrAJ...25....7R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of 22 GHz H2O and OH masers in the circumstellar envelopes of four red supergiants.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "High resolution MERLIN maps of water and OH masers in the circumstellar envelopes of red supergiant stars reveal complex velocity gradients."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Per",
+   "VX Sgr",
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "MERLIN observations (1986, 1993/4) of 22 GHz H2O masers in S Per, VX Sgr, VY CMa and NML Cyg, and OH 1612 and 1665/1667 MHz masers in S Per and VY CMa, used to derive shell kinematics and dust absorption coefficients. Only maser records were extracted, with no quantities. VX Sgr OH data are not the authors' own.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH 1612 MHz, 1986, 3 antennas)",
+    "spectral_coverage": "1.612 GHz, 0.3125 MHz bandwidth",
+    "sensitivity": "",
+    "beam": "300 x 300 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| S Per    | 860424/25       | 1.612"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH mainline)",
+    "spectral_coverage": "1.665/7 GHz",
+    "sensitivity": "3 sigma rms 0.018 Jy/beam, 0.7 km/s channel",
+    "beam": "150 x 150 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| S Per    | 931206          | 1.665/7"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "MERLIN 22 GHz (H2O)",
+    "spectral_coverage": "22.235 GHz",
+    "sensitivity": "3 sigma rms 0.060 Jy/beam, 0.105 km/s channel",
+    "beam": "10 x 10 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| S Per    | 940324          | 22.235"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "MERLIN 22 GHz (H2O)",
+    "spectral_coverage": "22.235 GHz",
+    "sensitivity": "3 sigma rms 0.085 Jy/beam, 0.42 km/s channel",
+    "beam": "160 x 30 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VX Ser   | 940426          | 22.235"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH 1612 MHz)",
+    "spectral_coverage": "1.612 GHz",
+    "sensitivity": "3 sigma rms 0.025 Jy/beam, 0.7 km/s channel",
+    "beam": "600 x 300 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 931130          | 1.612"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "MERLIN 1.6 GHz (OH mainline)",
+    "spectral_coverage": "1.665/7 GHz",
+    "sensitivity": "3 sigma rms 0.030 Jy/beam, 0.7 km/s channel",
+    "beam": "600 x 300 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 931204          | 1.665/7"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "MERLIN 22 GHz (H2O)",
+    "spectral_coverage": "22.235 GHz",
+    "sensitivity": "3 sigma rms 0.130 Jy/beam, 0.21 km/s channel",
+    "beam": "200 x 40 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 940422          | 22.235"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "MERLIN 22 GHz (H2O)",
+    "spectral_coverage": "22,235 GHz",
+    "sensitivity": "3 sigma rms 0.014 Jy/beam, 0.42 km/s channel",
+    "beam": "13 x 13 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| NML Cyg  | 940326/27       | 22,235"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(16)-5(23) 22 GHz"
+    ],
+    "region": "thick shell of dense clouds, inner radius 24 mas to outer 75 mas",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The map of 22 GHz H2O maser emission integrated over all channels (Figure 2) shows a clearly defined broad ring of emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "mainline shell ~55 mas (fast component to 150 mas); 1612 MHz shell ~270 mas",
+    "facility": "MERLIN 1.6 GHz",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "In contrast the OH masers in S Per have a twin-peaked velocity profile, with the brightest features at extreme velocities located closer to the centroid of emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "22 GHz maser shell",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VX Ser   | 940426          | 22.235"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "22 GHz maser shell",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     6
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 940422          | 22.235"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "OH mainline and 1612 MHz shells",
+    "facility": "MERLIN 1.6 GHz",
+    "observations": [
+     4,
+     5
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| VY CMa   | 931130          | 1.612"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "22 GHz maser shell",
+    "facility": "MERLIN 22 GHz",
+    "observations": [
+     7
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Table 2",
+     "quote": "| NML Cyg  | 940326/27       | 22,235"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": "Table 4 lists 40 M_sun",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "2.5",
+    "unit": "M_sun yr-1 (scaled, exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "4.2",
+    "unit": "L_sun x 10^5 (as printed garbled)",
+    "limit": "none",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Netzer (1989)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "~38.5",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": "sign uncertain in source text (V* of 38.5 km/s in Sect. 3.1)",
+    "audit": {
+     "tokens": [
+      "38.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "2.7",
+    "unit": "M_sun yr-1 (scaled, exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": "Table 1; maser quenching estimate also derived in this paper",
+    "audit": {
+     "tokens": [
+      "2.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "luminosity",
+    "value": "2.0",
+    "unit": "L_sun x 10^5 (as printed garbled)",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Yates, Cohen & Hills (1995); Diamond et al. (1987)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "22.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "10.0",
+    "unit": "M_sun yr-1 (scaled, exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "10.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5.6",
+    "unit": "L_sun x 10^5 (as printed garbled)",
+    "limit": "none",
+    "numeric": 5.75,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1997); Diamond et al. (1987)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "0.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 0,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "0.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "18.0",
+    "unit": "M_sun yr-1 (scaled, exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "18.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "2.0",
+    "unit": "L_sun x 10^5 (as printed garbled)",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Richards, Yates & Cohen (1996); Morris & Jura (1983)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 4 (differs from Table 1 value of 10)",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "243 x 10°",
+    "unit": "M_sun yr-1 (exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, from 22 GHz maser quenching",
+    "audit": {
+     "tokens": [
+      "243",
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "206 x 107°",
+    "unit": "M_sun yr-1 (exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, from 22 GHz maser quenching",
+    "audit": {
+     "tokens": [
+      "206",
+      "107"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "2.8x 107°",
+    "unit": "M_sun yr-1 (exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Sect. 3.2, from H2O maser quenching density; at least 15 times higher than previous estimates",
+    "audit": {
+     "tokens": [
+      "2.8",
+      "107"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "512 x 107°",
+    "unit": "M_sun yr-1 (exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, from 22 GHz maser quenching",
+    "audit": {
+     "tokens": [
+      "512",
+      "107"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "1120 x 107°",
+    "unit": "M_sun yr-1 (exponent illegible)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, from 22 GHz maser quenching",
+    "audit": {
+     "tokens": [
+      "1120",
+      "107"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "0.78 - 4.50",
+    "unit": "m x 10^14 (as printed garbled)",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, inner and outer radius of 22 GHz H2O maser shell",
+    "audit": {
+     "tokens": [
+      "0.78",
+      "4.50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "0.83 - 2.59",
+    "unit": "m x 10^14 (as printed garbled)",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, inner and outer radius of 22 GHz H2O maser shell",
+    "audit": {
+     "tokens": [
+      "0.83",
+      "2.59"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "24 - 75",
+    "unit": "mas",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3, H2O maser shell inner/outer radius (epsilon=0.5); OH mainline 55 mas, fast 150 mas, OH 1612 MHz 270 mas",
+    "audit": {
+     "tokens": [
+      "24",
+      "75"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "0.90 - 10.34",
+    "unit": "m x 10^14 (as printed garbled)",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, inner and outer radius of maser shells",
+    "audit": {
+     "tokens": [
+      "0.90",
+      "10.34"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "1.50 - 7.20",
+    "unit": "m x 10^14 (as printed garbled)",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4; outer radius excludes two isolated features further out",
+    "audit": {
+     "tokens": [
+      "1.50",
+      "7.20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "12",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, inner velocity",
+    "audit": {
+     "tokens": [
+      "12"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "21",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 21,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, outer velocity",
+    "audit": {
+     "tokens": [
+      "21"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "24",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen (1986)",
+    "note": "terminal velocity",
+    "audit": {
+     "tokens": [
+      "24"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, inner velocity of H2O maser shell",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "16",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, outer velocity of H2O maser shell",
+    "audit": {
+     "tokens": [
+      "16"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "17.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3, OH 1612 MHz shell",
+    "audit": {
+     "tokens": [
+      "17.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "25.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 3, OH mainline fast shell",
+    "audit": {
+     "tokens": [
+      "25.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "19",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, inner velocity",
+    "audit": {
+     "tokens": [
+      "19"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, outer velocity",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "15",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, inner velocity",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 4, outer velocity",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1998,
+ "audit_summary": {
+  "exact": 6
+ }
+}
