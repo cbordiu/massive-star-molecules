@@ -2,7 +2,8 @@
 
 Reads extractions/<bibcode>.json and, for every paper whose full-text
 extraction decided `include`, looks up each target name in SIMBAD (Sesame for
-position, type and main identifier; the SIMBAD TAP service for aliases). Names
+position, type and main identifier; the SIMBAD TAP service for aliases), falling
+back to a mirror (CfA for Sesame) when CDS does not answer. Names
 of the same object become one star. The lookup is deterministic, and each star
 records which string resolved it and which papers named it.
 
@@ -47,38 +48,52 @@ CAT_PREFIX = re.compile(r"^(?:V\*|\*|NAME|EM\*|Cl\*|\*\*)\s+")
 
 
 RETRY_WAITS = (5, 20, 60)  # seconds between attempts at a CDS request
+# Mirrors of the same service, tried in order within each attempt; the one that last answered is tried first.
+SESAME = ["https://cds.unistra.fr/cgi-bin/nph-sesame/-oxp/S?",
+          "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/S?"]
+SESAME_CDS = urllib.parse.urlsplit(SESAME[0]).netloc  # fixed here: fetch() reorders SESAME during the run
+SIMBAD_TAP = ["https://simbad.cds.unistra.fr/simbad/sim-tap/sync?",
+              "https://simbad.u-strasbg.fr/simbad/sim-tap/sync?"]
 
 
-def fetch(url: str, timeout: int) -> bytes:
-    """A CDS request, retried on network errors (timeouts, DNS). If every attempt fails the run stops: a name
-    left unresolved by an outage would get an id made from the name, not the one SIMBAD would give it."""
+def fetch(mirrors: list[str], query: str, timeout: int) -> tuple[bytes, str]:
+    """A CDS request (mirror base + query), retried on network errors (timeouts, DNS); returns the answer and the
+    mirror that gave it. If every mirror fails on every attempt the run stops: a name left unresolved by an outage
+    would get an id made from the name, not the one SIMBAD would give it."""
     for wait in (*RETRY_WAITS, None):
-        try:
-            return urllib.request.urlopen(url, timeout=timeout).read()
-        except OSError as e:
-            if wait is None:
-                raise SystemExit(f"promote: CDS unreachable after {len(RETRY_WAITS) + 1} attempts ({e}); "
-                                 "nothing written, re-run later") from e
-            log("promote", f"CDS request failed ({e}); retrying in {wait} s")
-            time.sleep(wait)
+        for base in list(mirrors):
+            try:
+                data = urllib.request.urlopen(base + query, timeout=timeout).read()
+            except OSError as e:
+                err = e
+                log("promote", f"CDS request to {urllib.parse.urlsplit(base).netloc} failed ({e})")
+                continue
+            mirrors.remove(base)
+            mirrors.insert(0, base)
+            return data, base
+        if wait is None:
+            raise SystemExit(f"promote: CDS unreachable after {len(RETRY_WAITS) + 1} attempts on "
+                             f"{len(mirrors)} mirror(s) ({err}); nothing written, re-run later") from err
+        log("promote", f"retrying in {wait} s")
+        time.sleep(wait)
 
 
 def sesame(name: str) -> dict | None:
-    url = "https://cds.unistra.fr/cgi-bin/nph-sesame/-oxp/S?" + urllib.parse.quote(name)
-    root = ET.fromstring(fetch(url, timeout=30))
-    r = root.find(".//Resolver")
+    data, base = fetch(SESAME, urllib.parse.quote(name), timeout=30)
+    r = ET.fromstring(data).find(".//Resolver")
     if r is None or r.find("oname") is None:
         return None
     return {"main_id": r.findtext("oname"), "otype": r.findtext("otype"), "jpos": r.findtext("jpos"),
-            "ra_deg": float(r.findtext("jradeg")), "dec_deg": float(r.findtext("jdedeg"))}
+            "ra_deg": float(r.findtext("jradeg")), "dec_deg": float(r.findtext("jdedeg")),
+            "sesame": urllib.parse.urlsplit(base).netloc}
 
 
 def aliases(main_id: str) -> list[str]:
     q = ("SELECT i2.id FROM ident AS i1 JOIN ident AS i2 ON i2.oidref = i1.oidref "
          f"WHERE i1.id = '{main_id.replace(chr(39), chr(39) * 2)}'")
-    url = "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?" + urllib.parse.urlencode(
-        {"request": "doQuery", "lang": "adql", "format": "json", "query": q})
-    return sorted(row[0] for row in json.load(urllib.request.urlopen(url, timeout=60))["data"])
+    data, _ = fetch(SIMBAD_TAP, urllib.parse.urlencode(
+        {"request": "doQuery", "lang": "adql", "format": "json", "query": q}), timeout=60)
+    return sorted(row[0] for row in json.loads(data)["data"])
 
 
 def slug(name: str) -> str:
@@ -127,15 +142,16 @@ def main() -> None:
                              "ra": ra.replace(":", " "), "dec": dec.replace(":", " "),
                              "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident="
                                        + urllib.parse.quote(hit["main_id"])}
-                    try:
-                        star["aliases"] = [" ".join(CAT_PREFIX.sub("", a).split()) for a in aliases(hit["main_id"])][:15]
-                    except OSError:
-                        star["aliases"] = []
+                    if hit["sesame"] != SESAME_CDS:
+                        star["sesame"] = hit["sesame"]  # resolved on a mirror, which may lag CDS
+                    star["aliases"] = [" ".join(CAT_PREFIX.sub("", a).split()) for a in aliases(hit["main_id"])][:15]
                 elif not hit:
                     star.setdefault("resolved", False)
                     star.setdefault("name", name)
                     star.setdefault("type", ov.get("type") or "Evolved massive star")
                     star.setdefault("aliases", [])
+                    if urllib.parse.urlsplit(SESAME[0]).netloc != SESAME_CDS:
+                        star["sesame"] = urllib.parse.urlsplit(SESAME[0]).netloc  # not found on a mirror: CDS may know it
                 if ov:
                     star.setdefault("overrides", {})[name] = ov
                 star["names_seen"] = sorted(set(star["names_seen"]) | {name})

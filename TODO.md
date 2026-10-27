@@ -21,6 +21,13 @@ Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios
   `o 1 CMa`, `ePeg`, `rj Per`, `A Vel`, `<rCMa` (probably ο¹ CMa, ε Peg, η Per, λ Vel, σ CMa;
   check against the paper). Give each a `simbad_query` in `pipeline/star_overrides.json` before
   `promote.py` runs, or it makes unresolved stars with ids from the garbled names.
+- [ ] **Stars looked up while CDS Sesame was down (2026-10-27):** 24 stars in
+  `pipeline/stars.json` carry `"sesame": "vizier.cfa.harvard.edu"` (resolved on, or not found
+  on, the CfA mirror, which may lag CDS). Once CDS answers, re-resolve them: drop them from
+  `stars.json` and re-run `promote.py`, or check each by hand. Known problems among them: `A Vel`
+  resolved to `* a Vel`, not λ Vel (the garbled names above); `WOHG64` is a second star beside
+  `woh-g-64`; `GL 2103`, `GL 2139`, `GL 2999`, `He 3-1359`, `Hen S12`, `S18`, `M31-2014-DS1`,
+  `HD 269599s`, `HD 269858f` need a `simbad_query` override or a CDS check.
 - [ ] **1994AJ....107..747G: check on the scan.** (a) The five non-detections rest on one
   sentence (p. 4, "none of the program stars shows unam[biguous]…"), but p. 4 also says
   "…Vel and tj Per) there is no strong evidence for the consistency between bands seen in
