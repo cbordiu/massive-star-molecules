@@ -1,5 +1,515 @@
 [
  {
+  "bibcode": "1977MNRAS.180...37C",
+  "title": "Wolf-Rayet stars - VII. Optical spectropolarimetry of WC9 stars.",
+  "year": 1977,
+  "first_author": "Cohen, M.",
+  "second_author": "Kuhi, L. V.",
+  "n_authors": 2,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "180",
+  "page": "37",
+  "doi": "10.1093/mnras/180.1.37",
+  "arxiv": null,
+  "citations": 26,
+  "stars": [
+   "mr-80",
+   "as-320",
+   "hd-313643"
+  ],
+  "target_ids": {
+   "Ve 2-45": "mr-80",
+   "AS 320": "as-320",
+   "MR 82": "hd-313643"
+  },
+  "search_year": 1977,
+  "control": false
+ },
+ {
+  "bibcode": "1981ApJ...243..184S",
+  "title": "The stellar wind bubble NGC 2359. I. CO, VLA, and optical observations.",
+  "year": 1981,
+  "first_author": "Schneps, M. H.",
+  "second_author": "Haschick, A. D.",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal",
+  "volume": "243",
+  "page": "184",
+  "doi": "10.1086/158582",
+  "arxiv": null,
+  "citations": 39,
+  "stars": [
+   "hd-56925"
+  ],
+  "target_ids": {
+   "HD 56925": "hd-56925"
+  },
+  "search_year": 1981,
+  "control": false
+ },
+ {
+  "bibcode": "1981ApJ...251..181J",
+  "title": "Model for the circumstellar gas around alpha Orionis.",
+  "year": 1981,
+  "first_author": "Jura, M.",
+  "second_author": "Morris, M.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "251",
+  "page": "181",
+  "doi": "10.1086/159452",
+  "arxiv": null,
+  "citations": 81,
+  "stars": [
+   "a-ori"
+  ],
+  "target_ids": {
+   "a Ori": "a-ori"
+  },
+  "search_year": 1981,
+  "control": false
+ },
+ {
+  "bibcode": "1984A&A...138..194U",
+  "title": "New SiO maser sources : red-supergiants in the vicinity of molecular clouds.",
+  "year": 1984,
+  "first_author": "Ukita, N.",
+  "second_author": "Goldsmith, P. F.",
+  "n_authors": 2,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "138",
+  "page": "194",
+  "doi": null,
+  "arxiv": null,
+  "citations": 12,
+  "stars": [
+   "gl-2103",
+   "gl-2139",
+   "gl-2999"
+  ],
+  "target_ids": {
+   "GL 2103": "gl-2103",
+   "GL 2139": "gl-2139",
+   "GL 2999": "gl-2999"
+  },
+  "search_year": 1984,
+  "control": false
+ },
+ {
+  "bibcode": "1988ApJ...324.1071M",
+  "title": "Atomic and Molecular Line Emission from Early-Type High-Luminosity Stars",
+  "year": 1988,
+  "first_author": "McGregor, P. J.",
+  "second_author": "Hyland, A. R.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "324",
+  "page": "1071",
+  "doi": "10.1086/165964",
+  "arxiv": null,
+  "citations": 211,
+  "stars": [
+   "hd-90177",
+   "cpd-52-9243",
+   "cd-57-3107",
+   "hd-94878",
+   "he-3-1359",
+   "bi-cru",
+   "ag-car"
+  ],
+  "target_ids": {
+   "HR Car": "hd-90177",
+   "CPD -52°9243": "cpd-52-9243",
+   "CPD -57°2874": "cd-57-3107",
+   "GG Car": "hd-94878",
+   "He 3-1359": "he-3-1359",
+   "BI Cru": "bi-cru",
+   "AG Car": "ag-car"
+  },
+  "search_year": 1988,
+  "control": false
+ },
+ {
+  "bibcode": "1988ApJ...334..639M",
+  "title": "CO Overtone Emission from Magellanic Cloud Supergiants",
+  "year": 1988,
+  "first_author": "McGregor, Peter J.",
+  "second_author": "Hillier, D. J.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "334",
+  "page": "639",
+  "doi": "10.1086/166867",
+  "arxiv": null,
+  "citations": 115,
+  "stars": [
+   "hd-268835",
+   "hen-s12",
+   "hd-38489",
+   "hd-37836",
+   "hd-269953",
+   "hd-269723",
+   "s-dor",
+   "hd-269858f",
+   "hd-269006",
+   "hd-34664",
+   "hd-269217",
+   "hd-37974",
+   "hd-269599s"
+  ],
+  "target_ids": {
+   "HD 268835": "hd-268835",
+   "Hen S12": "hen-s12",
+   "HD 38489": "hd-38489",
+   "HD 37836": "hd-37836",
+   "HD 269953": "hd-269953",
+   "HD 269723": "hd-269723",
+   "HD 35343": "s-dor",
+   "HD 269858f": "hd-269858f",
+   "HD 269006": "hd-269006",
+   "HD 34664": "hd-34664",
+   "HD 269217": "hd-269217",
+   "HD 37974": "hd-37974",
+   "HD 269599s": "hd-269599s"
+  },
+  "search_year": 1988,
+  "control": false
+ },
+ {
+  "bibcode": "1989ApJ...336..822K",
+  "title": "CO Emission from Evolved Stars and Proto--Planetary Nebulae",
+  "year": 1989,
+  "first_author": "Knapp, G. R.",
+  "second_author": "Sutin, B. M.",
+  "n_authors": 10,
+  "journal": "The Astrophysical Journal",
+  "volume": "336",
+  "page": "822",
+  "doi": "10.1086/167052",
+  "arxiv": null,
+  "citations": 64,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 1989,
+  "control": false
+ },
+ {
+  "bibcode": "1992ApJ...394..320S",
+  "title": "SO and SO 2 in Mass-Loss Envelopes of Red Giants: Probes of Nonequilibrium Circumstellar Chemistry and Mass-Loss Rates",
+  "year": 1992,
+  "first_author": "Sahai, Raghvendra",
+  "second_author": "Wannier, Peter G.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "394",
+  "page": "320",
+  "doi": "10.1086/171585",
+  "arxiv": null,
+  "citations": 31,
+  "stars": [
+   "vy-cma",
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 1992,
+  "control": false
+ },
+ {
+  "bibcode": "1994A&A...285..247B",
+  "title": "Molecular observations of O- and C-rich circumstellar envelopes",
+  "year": 1994,
+  "first_author": "Bujarrabal, V.",
+  "second_author": "Fuente, A.",
+  "n_authors": 3,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "285",
+  "page": "247",
+  "doi": null,
+  "arxiv": null,
+  "citations": 162,
+  "stars": [
+   "vy-cma",
+   "nml-cyg",
+   "a-ori",
+   "vx-sgr",
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg",
+   "a Ori": "a-ori",
+   "VX Sgr": "vx-sgr",
+   "IRC+10420": "irc-+10420"
+  },
+  "search_year": 1994,
+  "control": false
+ },
+ {
+  "bibcode": "1994AJ....107..747G",
+  "title": "Search for CO Absorption Bands in IUE Far-Ultraviolet Spectra of Cool Stars",
+  "year": 1994,
+  "first_author": "Gessner, S. E.",
+  "second_author": "Carpenter, K. G.",
+  "n_authors": 3,
+  "journal": "The Astronomical Journal",
+  "volume": "107",
+  "page": "747",
+  "doi": "10.1086/116894",
+  "arxiv": null,
+  "citations": 4,
+  "stars": [
+   "a-ori",
+   "o-1-cma",
+   "epeg",
+   "rj-per",
+   "a-vel",
+   "rcma"
+  ],
+  "target_ids": {
+   "a Ori": "a-ori",
+   "o 1 CMa": "o-1-cma",
+   "ePeg": "epeg",
+   "rj Per": "rj-per",
+   "A Vel": "a-vel",
+   "<rCMa": "rcma"
+  },
+  "search_year": 1994,
+  "control": false
+ },
+ {
+  "bibcode": "1994ApJ...428..329C",
+  "title": "GHRS Observations of Cool, Low-Gravity Stars. I. The Far-Ultraviolet Spectrum of alpha Orionis (M2 Iab)",
+  "year": 1994,
+  "first_author": "Carpenter, Kenneth G.",
+  "second_author": "Robinson, Richard D.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal",
+  "volume": "428",
+  "page": "329",
+  "doi": "10.1086/174244",
+  "arxiv": null,
+  "citations": 62,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "α Ori": "alf-ori"
+  },
+  "search_year": 1994,
+  "control": false
+ },
+ {
+  "bibcode": "1994MNRAS.270..958Y",
+  "title": "Circumstellar envelope structure of late-type stars as revealed by MERLIN observations of 22-GHz water masers.",
+  "year": 1994,
+  "first_author": "Yates, J. A.",
+  "second_author": "Cohen, R. J.",
+  "n_authors": 2,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "270",
+  "page": "958",
+  "doi": "10.1093/mnras/270.4.958",
+  "arxiv": null,
+  "citations": 67,
+  "stars": [
+   "s-per",
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "S Per": "s-per",
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1994,
+  "control": false
+ },
+ {
+  "bibcode": "1995Ap&SS.224..271S",
+  "title": "Detection of H<SUB>2</SUB> emission towards the wolf-rayet nebula NGC 2359",
+  "year": 1995,
+  "first_author": "St-Louis, N.",
+  "second_author": "Doyon, R.",
+  "n_authors": 4,
+  "journal": "Astrophysics and Space Science",
+  "volume": "224",
+  "page": "271",
+  "doi": "10.1007/BF00667857",
+  "arxiv": null,
+  "citations": 2,
+  "stars": [
+   "hd-56925"
+  ],
+  "target_ids": {
+   "HD 56925": "hd-56925"
+  },
+  "search_year": 1995,
+  "control": false
+ },
+ {
+  "bibcode": "1995ApJ...448..416M",
+  "title": "Detection of Ammonia Emission toward Oxygen-rich Evolved Stars",
+  "year": 1995,
+  "first_author": "Menten, Karl M.",
+  "second_author": "Alcolea, Javier",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "448",
+  "page": "416",
+  "doi": "10.1086/175971",
+  "arxiv": null,
+  "citations": 29,
+  "stars": [
+   "irc-+10420",
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "IRC +10420": "irc-+10420",
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1995,
+  "control": false
+ },
+ {
+  "bibcode": "1995ApJ...450L..67M",
+  "title": "Discovery of Strong Vibrationally Excited Water Masers at 658 GHz Toward Evolved Stars",
+  "year": 1995,
+  "first_author": "Menten, Karl M.",
+  "second_author": "Young, Ken",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "450",
+  "page": "L67",
+  "doi": "10.1086/316776",
+  "arxiv": null,
+  "citations": 55,
+  "stars": [
+   "vy-cma",
+   "vx-sgr",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1995,
+  "control": false
+ },
+ {
+  "bibcode": "1996A&A...306L..29V",
+  "title": "Discovery of the first extragalactic SiO maser.",
+  "year": 1996,
+  "first_author": "van Loon, J. T.",
+  "second_author": "Zijlstra, A. A.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "306",
+  "page": "L29",
+  "doi": "10.48550/arXiv.astro-ph/9601041",
+  "arxiv": "astro-ph/9601041",
+  "citations": 33,
+  "stars": [
+   "woh-g-64"
+  ],
+  "target_ids": {
+   "IRAS04553-6825": "woh-g-64"
+  },
+  "search_year": 1996,
+  "control": false
+ },
+ {
+  "bibcode": "1996ApJ...470..597M",
+  "title": "Infrared Spectra of Massive Stars in Transition: WNL, Of, Of/WN, Be, B[e], and Luminous Blue Variable Stars",
+  "year": 1996,
+  "first_author": "Morris, Patrick W.",
+  "second_author": "Eenens, P. R. J.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal",
+  "volume": "470",
+  "page": "597",
+  "doi": "10.1086/177892",
+  "arxiv": null,
+  "citations": 168,
+  "stars": [
+   "hd-94878",
+   "s18",
+   "hd-72754",
+   "ag-car",
+   "ls-iv-+00-5",
+   "wray-15-1656"
+  ],
+  "target_ids": {
+   "GG Car": "hd-94878",
+   "S18": "s18",
+   "HD 72754": "hd-72754",
+   "AG Car": "ag-car",
+   "WR 122": "ls-iv-+00-5",
+   "WR 85a": "wray-15-1656"
+  },
+  "search_year": 1996,
+  "control": false
+ },
+ {
+  "bibcode": "1996MNRAS.280.1062O",
+  "title": "The spectral energy distribution and mass-loss history of IRC+10420",
+  "year": 1996,
+  "first_author": "Oudmaijer, Rene D.",
+  "second_author": "Groenewegen, M. A. T.",
+  "n_authors": 5,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "280",
+  "page": "1062",
+  "doi": "10.1093/mnras/280.4.1062",
+  "arxiv": null,
+  "citations": 99,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 1996,
+  "control": false
+ },
+ {
+  "bibcode": "1997Ap&SS.251...55R",
+  "title": "Maser Mapping and Dust Properties of Red Supergiant Winds",
+  "year": 1997,
+  "first_author": "Richards, Anita M. S.",
+  "second_author": "Cohen, R. J.",
+  "n_authors": 3,
+  "journal": "Astrophysics and Space Science",
+  "volume": "251",
+  "page": "55",
+  "doi": "10.1023/A:1000703815681",
+  "arxiv": null,
+  "citations": 1,
+  "stars": [
+   "s-per",
+   "vx-sgr",
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "S Per": "s-per",
+   "VX Sgr": "vx-sgr",
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1997,
+  "control": false
+ },
+ {
   "bibcode": "1997MNRAS.287..663H",
   "title": "High-frequency SiO masers in long-period variable stars",
   "year": 1997,
@@ -66,6 +576,64 @@
   "control": false
  },
  {
+  "bibcode": "1998Ap&SS.255..293T",
+  "title": "Molecules of Non-Photospheric Origin in Red Giants and Supergiants Revealed by the ISO SWS",
+  "year": 1998,
+  "first_author": "Tsuji, T.",
+  "second_author": "Ohnaka, K.",
+  "n_authors": 4,
+  "journal": "Astrophysics and Space Science",
+  "volume": "255",
+  "page": "293",
+  "doi": "10.1023/A:1001579505934",
+  "arxiv": null,
+  "citations": 17,
+  "stars": [
+   "v403-per",
+   "fz-per",
+   "kk-per",
+   "su-per",
+   "s-per"
+  ],
+  "target_ids": {
+   "HD14580": "v403-per",
+   "FZ Per": "fz-per",
+   "KK Per": "kk-per",
+   "SU Per": "su-per",
+   "S Per": "s-per"
+  },
+  "search_year": 1998,
+  "control": false
+ },
+ {
+  "bibcode": "1998IrAJ...25....7R",
+  "title": "Maser Mapping of Dust-Driven Winds from Red Supergiants",
+  "year": 1998,
+  "first_author": "Richards, A. M. S.",
+  "second_author": "Yates, J. A.",
+  "n_authors": 2,
+  "journal": "Irish Astronomical Journal",
+  "volume": "25",
+  "page": "7",
+  "doi": null,
+  "arxiv": null,
+  "citations": 31,
+  "stars": [
+   "s-per",
+   "vx-sgr",
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "S Per": "s-per",
+   "VX Sgr": "vx-sgr",
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1998,
+  "control": false
+ },
+ {
   "bibcode": "1999ApJ...518..769M",
   "title": "Molecular Gas Associated with the Ejecta Ring Nebula around the Wolf-Rayet Star WR 16",
   "year": 1999,
@@ -121,7 +689,7 @@
   "page": "801",
   "doi": "10.1086/309185",
   "arxiv": null,
-  "citations": 82,
+  "citations": 84,
   "stars": [
    "a-ori",
    "k-cep"
@@ -223,7 +791,7 @@
   "page": "868",
   "doi": "10.1051/0004-6361:20011090",
   "arxiv": null,
-  "citations": 290,
+  "citations": 292,
   "stars": [
    "hd-179821",
    "irc-+10420"
@@ -379,7 +947,7 @@
   "page": "609",
   "doi": "10.1051/0004-6361:20030701",
   "arxiv": "astro-ph/0305207",
-  "citations": 77,
+  "citations": 78,
   "stars": [
    "alf-ori",
    "vy-cma",
@@ -457,7 +1025,7 @@
   "page": "1",
   "doi": "10.1046/j.1365-8711.2003.06626.x",
   "arxiv": null,
-  "citations": 36,
+  "citations": 37,
   "stars": [
    "vx-sgr"
   ],
@@ -593,7 +1161,7 @@
   "page": "L25",
   "doi": "10.1093/pasj/57.5.L25",
   "arxiv": "astro-ph/0507363",
-  "citations": 39,
+  "citations": 40,
   "stars": [
    "v838-mon",
    "v4332-sgr"
@@ -617,7 +1185,7 @@
   "page": "311",
   "doi": "10.1051/0004-6361:20053359",
   "arxiv": "astro-ph/0510486",
-  "citations": 58,
+  "citations": 61,
   "stars": [
    "alf-ori"
   ],
@@ -753,7 +1321,7 @@
   "page": "L139",
   "doi": "10.1086/507466",
   "arxiv": null,
-  "citations": 13,
+  "citations": 14,
   "stars": [
    "fmr2006-1",
    "fmr2006-2",
@@ -871,7 +1439,7 @@
   "page": "599",
   "doi": "10.1051/0004-6361:20077863",
   "arxiv": "0709.0356",
-  "citations": 52,
+  "citations": 56,
   "stars": [
    "alf-ori"
   ],
@@ -915,7 +1483,7 @@
   "page": "531",
   "doi": "10.1088/1009-9271/7/4/09",
   "arxiv": null,
-  "citations": 28,
+  "citations": 29,
   "stars": [
    "vx-sgr"
   ],
@@ -1003,7 +1571,7 @@
   "page": "371",
   "doi": "10.1051/0004-6361:200809469",
   "arxiv": "0803.3823",
-  "citations": 61,
+  "citations": 62,
   "stars": [
    "woh-g-64"
   ],
@@ -1049,7 +1617,7 @@
   "page": "1055",
   "doi": "10.1051/0004-6361:200810036",
   "arxiv": "0806.3557",
-  "citations": 111,
+  "citations": 112,
   "stars": [
    "pmmr-41",
    "sv-hv-2084",
@@ -1099,7 +1667,7 @@
   "page": "1016",
   "doi": "10.1086/527350",
   "arxiv": "0711.4757",
-  "citations": 100,
+  "citations": 101,
   "stars": [
    "oh-025-284-00-156",
    "fmr2006-15"
@@ -1167,7 +1735,7 @@
   "page": "1007",
   "doi": "10.1093/pasj/60.5.1007",
   "arxiv": "0808.0641",
-  "citations": 85,
+  "citations": 86,
   "stars": [
    "vy-cma"
   ],
@@ -1211,7 +1779,7 @@
   "page": "183",
   "doi": "10.1051/0004-6361/200912247",
   "arxiv": "0906.4792",
-  "citations": 78,
+  "citations": 81,
   "stars": [
    "alf-ori"
   ],
@@ -1233,7 +1801,7 @@
   "page": "115",
   "doi": "10.1051/0004-6361/200912521",
   "arxiv": "0907.1843",
-  "citations": 77,
+  "citations": 80,
   "stars": [
    "alf-ori"
   ],
@@ -1277,7 +1845,7 @@
   "page": "3558",
   "doi": "10.1088/0004-6256/137/3/3558",
   "arxiv": "0811.3037",
-  "citations": 180,
+  "citations": 181,
   "stars": [
    "alf-ori",
    "vy-cma"
@@ -1301,7 +1869,7 @@
   "page": "1604",
   "doi": "10.1088/0004-637X/695/2/1604",
   "arxiv": null,
-  "citations": 51,
+  "citations": 53,
   "stars": [
    "vy-cma",
    "nml-cyg"
@@ -1391,7 +1959,7 @@
   "page": "A51",
   "doi": "10.1051/0004-6361/200913288",
   "arxiv": "0911.4422",
-  "citations": 69,
+  "citations": 70,
   "stars": [
    "vx-sgr"
   ],
@@ -1435,7 +2003,7 @@
   "page": "A18",
   "doi": "10.1051/0004-6361/200913771",
   "arxiv": "1008.1083",
-  "citations": 237,
+  "citations": 240,
   "stars": [
    "nml-cyg",
    "alf-ori",
@@ -1471,7 +2039,7 @@
   "page": "1553",
   "doi": "10.1088/0004-6256/139/4/1553",
   "arxiv": "1001.4487",
-  "citations": 58,
+  "citations": 59,
   "stars": [
    "gm103"
   ],
@@ -1493,7 +2061,7 @@
   "page": "L93",
   "doi": "10.1088/2041-8205/712/1/L93",
   "arxiv": null,
-  "citations": 93,
+  "citations": 94,
   "stars": [
    "vy-cma"
   ],
@@ -1537,7 +2105,7 @@
   "page": "267",
   "doi": "10.1088/0004-637X/721/1/267",
   "arxiv": "1007.4874",
-  "citations": 52,
+  "citations": 53,
   "stars": [
    "s-per"
   ],
@@ -1653,7 +2221,7 @@
   "page": "391",
   "doi": "10.1093/pasj/62.2.391",
   "arxiv": "1002.2492",
-  "citations": 10,
+  "citations": 12,
   "stars": [
    "st2-01",
    "st2-02",
@@ -1725,7 +2293,7 @@
   "page": "A163",
   "doi": "10.1051/0004-6361/201016279",
   "arxiv": "1104.0958",
-  "citations": 114,
+  "citations": 118,
   "stars": [
    "alf-ori"
   ],
@@ -1791,7 +2359,7 @@
   "page": "L12",
   "doi": "10.1051/0004-6361/201219126",
   "arxiv": "1203.5194",
-  "citations": 75,
+  "citations": 78,
   "stars": [
    "vy-cma"
   ],
@@ -1813,7 +2381,7 @@
   "page": "A36",
   "doi": "10.1051/0004-6361/201118265",
   "arxiv": "1203.4727",
-  "citations": 25,
+  "citations": 27,
   "stars": [
    "fmr2006-1",
    "fmr2006-3",
@@ -2029,7 +2597,7 @@
   "page": "A42",
   "doi": "10.1051/0004-6361/201219587",
   "arxiv": "1207.1850",
-  "citations": 40,
+  "citations": 42,
   "stars": [
    "nml-cyg"
   ],
@@ -2213,7 +2781,7 @@
   "page": "65",
   "doi": "10.1088/0004-637X/760/1/65",
   "arxiv": "1209.6427",
-  "citations": 15,
+  "citations": 17,
   "stars": [
    "w-26",
    "w-237",
@@ -2263,7 +2831,7 @@
   "page": "A6",
   "doi": "10.1051/0004-6361/201220650",
   "arxiv": "1211.4156",
-  "citations": 36,
+  "citations": 37,
   "stars": [
    "vy-cma"
   ],
@@ -2329,7 +2897,7 @@
   "page": "A113",
   "doi": "10.1051/0004-6361/201220290",
   "arxiv": "1301.4344",
-  "citations": 76,
+  "citations": 78,
   "stars": [
    "vy-cma"
   ],
@@ -2351,7 +2919,7 @@
   "page": "A76",
   "doi": "10.1051/0004-6361/201220920",
   "arxiv": "1305.6179",
-  "citations": 45,
+  "citations": 51,
   "stars": [
    "ah-sco",
    "uy-sct",
@@ -2377,7 +2945,7 @@
   "page": "A24",
   "doi": "10.1051/0004-6361/201321063",
   "arxiv": "1304.4800",
-  "citations": 64,
+  "citations": 66,
   "stars": [
    "alf-sco"
   ],
@@ -2469,7 +3037,7 @@
   "page": "A93",
   "doi": "10.1051/0004-6361/201321683",
   "arxiv": "1310.2400",
-  "citations": 23,
+  "citations": 24,
   "stars": [
    "vy-cma"
   ],
@@ -2579,7 +3147,7 @@
   "page": "A47",
   "doi": "10.1051/0004-6361/201321581",
   "arxiv": "1310.7972",
-  "citations": 18,
+  "citations": 19,
   "stars": [
    "vy-cma",
    "vx-sgr",
@@ -2627,7 +3195,7 @@
   "page": "A17",
   "doi": "10.1051/0004-6361/201423538",
   "arxiv": "1408.2994",
-  "citations": 53,
+  "citations": 54,
   "stars": [
    "alf-ori"
   ],
@@ -2743,7 +3311,7 @@
   "page": "532",
   "doi": "10.1093/mnras/stt1906",
   "arxiv": "1310.2947",
-  "citations": 25,
+  "citations": 27,
   "stars": [
    "vy-cma"
   ],
@@ -2765,7 +3333,7 @@
   "page": "843",
   "doi": "10.1093/mnras/stt1943",
   "arxiv": "1310.2245",
-  "citations": 53,
+  "citations": 54,
   "stars": [
    "irc-10414"
   ],
@@ -2837,7 +3405,7 @@
   "page": "A50",
   "doi": "10.1051/0004-6361/201425212",
   "arxiv": "1501.01560",
-  "citations": 87,
+  "citations": 91,
   "stars": [
    "v602-car",
    "hd-95687"
@@ -2963,7 +3531,7 @@
   "page": "A51",
   "doi": "10.1051/0004-6361/201527688",
   "arxiv": "1605.09183",
-  "citations": 24,
+  "citations": 25,
   "stars": [
    "irc-+10420"
   ],
@@ -3187,7 +3755,7 @@
   "page": "A92",
   "doi": "10.1051/0004-6361/201730735",
   "arxiv": "1703.02084",
-  "citations": 43,
+  "citations": 44,
   "stars": [
    "vy-cma"
   ],
@@ -3231,7 +3799,7 @@
   "page": "79",
   "doi": "10.3847/1538-4357/aa71b3",
   "arxiv": "1706.05112",
-  "citations": 44,
+  "citations": 45,
   "stars": [
    "eta-car"
   ],
@@ -3305,7 +3873,7 @@
   "page": "310",
   "doi": "10.1038/nature23445",
   "arxiv": "1708.06372",
-  "citations": 54,
+  "citations": 55,
   "stars": [
    "alf-sco"
   ],
@@ -3349,7 +3917,7 @@
   "page": "A67",
   "doi": "10.1051/0004-6361/201731761",
   "arxiv": "1711.07983",
-  "citations": 83,
+  "citations": 86,
   "stars": [
    "alf-ori"
   ],
@@ -3419,7 +3987,7 @@
   "page": "14",
   "doi": "10.3847/1538-4357/aabba6",
   "arxiv": "1804.00894",
-  "citations": 17,
+  "citations": 19,
   "stars": [
    "vx-sgr"
   ],
@@ -3477,7 +4045,7 @@
   "page": "3706",
   "doi": "10.1093/mnras/sty2087",
   "arxiv": "1808.00008",
-  "citations": 20,
+  "citations": 21,
   "stars": [
    "lggs-j013248-26+303950-4",
    "d33-j013333-2+303344-5",
@@ -3507,7 +4075,7 @@
   "page": "A114",
   "doi": "10.1051/0004-6361/201935408",
   "arxiv": "1903.09558",
-  "citations": 28,
+  "citations": 32,
   "stars": [
    "vy-cma"
   ],
@@ -3619,7 +4187,7 @@
   "page": "2595",
   "doi": "10.1093/mnras/stz2240",
   "arxiv": "1909.03997",
-  "citations": 9,
+  "citations": 10,
   "stars": [
    "alf-sco"
   ],
@@ -3795,7 +4363,7 @@
   "page": "A37",
   "doi": "10.1051/0004-6361/202039501",
   "arxiv": "2105.09832",
-  "citations": 3,
+  "citations": 5,
   "stars": [
    "gcirs-7"
   ],
@@ -3817,7 +4385,7 @@
   "page": "A32",
   "doi": "10.1051/0004-6361/202141526",
   "arxiv": "2106.07427",
-  "citations": 34,
+  "citations": 39,
   "stars": [
    "v838-mon"
   ],
@@ -3905,7 +4473,7 @@
   "page": "A94",
   "doi": "10.1051/0004-6361/202140431",
   "arxiv": "2112.04399",
-  "citations": 49,
+  "citations": 53,
   "stars": [
    "ah-sco",
    "kw-sgr",
@@ -3931,7 +4499,7 @@
   "page": "219",
   "doi": "10.3847/1538-3881/ac9237",
   "arxiv": null,
-  "citations": 5,
+  "citations": 6,
   "stars": [
    "vy-cma"
   ],
@@ -3953,7 +4521,7 @@
   "page": "230",
   "doi": "10.3847/1538-3881/ac8df0",
   "arxiv": null,
-  "citations": 13,
+  "citations": 14,
   "stars": [
    "nml-cyg"
   ],
@@ -4019,7 +4587,7 @@
   "page": "383",
   "doi": "10.1093/mnras/stab3244",
   "arxiv": "2111.03324",
-  "citations": 9,
+  "citations": 10,
   "stars": [
    "nml-cyg",
    "irc-+10420"
@@ -4065,7 +4633,7 @@
   "page": "A76",
   "doi": "10.1051/0004-6361/202244503",
   "arxiv": "2210.14940",
-  "citations": 11,
+  "citations": 13,
   "stars": [
    "hd-95687",
    "v602-car"
@@ -4089,7 +4657,7 @@
   "page": "A13",
   "doi": "10.1051/0004-6361/202142959",
   "arxiv": "2211.06629",
-  "citations": 6,
+  "citations": 7,
   "stars": [
    "v838-mon"
   ],
@@ -4159,7 +4727,7 @@
   "page": "L1",
   "doi": "10.3847/2041-8213/ace7cb",
   "arxiv": null,
-  "citations": 17,
+  "citations": 19,
   "stars": [
    "vy-cma"
   ],
@@ -4203,7 +4771,7 @@
   "page": "76",
   "doi": "10.3390/galaxies11030076",
   "arxiv": "2306.10911",
-  "citations": 7,
+  "citations": 9,
   "stars": [
    "lha-120-s-12",
    "hd-38489",
@@ -4235,7 +4803,7 @@
   "page": "A17",
   "doi": "10.1051/0004-6361/202244635",
   "arxiv": "2303.09385",
-  "citations": 43,
+  "citations": 50,
   "stars": [
    "fmr2006-1",
    "fmr2006-2",
@@ -4291,7 +4859,7 @@
   "page": "A50",
   "doi": "10.1051/0004-6361/202347632",
   "arxiv": "2312.03467",
-  "citations": 23,
+  "citations": 24,
   "stars": [
    "kw-sgr",
    "ah-sco",
@@ -4317,7 +4885,7 @@
   "page": "A19",
   "doi": "10.1051/0004-6361/202348047",
   "arxiv": "2312.12521",
-  "citations": 9,
+  "citations": 12,
   "stars": [
    "ah-sco",
    "kw-sgr",
@@ -4369,7 +4937,7 @@
   "page": "94",
   "doi": "10.3847/1538-3881/ad1dd7",
   "arxiv": "2401.14467",
-  "citations": 15,
+  "citations": 16,
   "stars": [
    "vy-cma"
   ],
@@ -4391,7 +4959,7 @@
   "page": "53",
   "doi": "10.3847/1538-3881/ad5005",
   "arxiv": null,
-  "citations": 1,
+  "citations": 2,
   "stars": [
    "vx-sgr"
   ],
@@ -4435,7 +5003,7 @@
   "page": "113",
   "doi": "10.3847/1538-4357/ad6b2b",
   "arxiv": "2408.02756",
-  "citations": 3,
+  "citations": 5,
   "stars": [
    "rho-cas"
   ],
@@ -4457,7 +5025,7 @@
   "page": "L88",
   "doi": "10.1093/mnrasl/slad138",
   "arxiv": "2401.12404",
-  "citations": 12,
+  "citations": 14,
   "stars": [
    "alf-ori"
   ],
@@ -4501,7 +5069,7 @@
   "page": "L11",
   "doi": "10.1051/0004-6361/202555975",
   "arxiv": "2507.11609",
-  "citations": 1,
+  "citations": 3,
   "stars": [
    "stephenson-2-dfk-52"
   ],
@@ -4617,7 +5185,7 @@
   "page": "459",
   "doi": "10.1093/pasj/psaf013",
   "arxiv": "2503.05250",
-  "citations": 1,
+  "citations": 2,
   "stars": [
    "vy-cma"
   ],
@@ -4625,6 +5193,186 @@
    "VY CMa": "vy-cma"
   },
   "search_year": 2025,
+  "control": false
+ },
+ {
+  "bibcode": "2026A&A...706A.309C",
+  "title": "New constraints on the binary system HD 327083 and its gaseous and dusty environments",
+  "year": 2026,
+  "first_author": "Cidale, L.",
+  "second_author": "Marchiano, P.",
+  "n_authors": 14,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "706",
+  "page": "A309",
+  "doi": "10.1051/0004-6361/202451636",
+  "arxiv": "2608.11959",
+  "citations": 2,
+  "stars": [
+   "hd-327083"
+  ],
+  "target_ids": {
+   "HD 327083": "hd-327083"
+  },
+  "search_year": 2026,
+  "control": false
+ },
+ {
+  "bibcode": "2026A&A...709A..83K",
+  "title": "Spatial and spectral constraints on resolved mass loss of the massive post-red supergiant star IRAS 17163─3907 and its Fried Egg Nebula",
+  "year": 2026,
+  "first_author": "Koumpia, E.",
+  "second_author": "Cikota, A.",
+  "n_authors": 15,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "709",
+  "page": "A83",
+  "doi": "10.1051/0004-6361/202659501",
+  "arxiv": "2603.12526",
+  "citations": 0,
+  "stars": [
+   "wray-15-1676",
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRAS 17163": "wray-15-1676",
+   "IRC+10420": "irc-+10420"
+  },
+  "search_year": 2026,
+  "control": false
+ },
+ {
+  "bibcode": "2026A&A...711A.259J",
+  "title": "VLTI-GRAVITY measurements of cool evolved stars: II. Pulsation properties and mass-loss process of the Mira star R Car and the red supergiant VX Sgr",
+  "year": 2026,
+  "first_author": "Jadlovský, Daniel",
+  "second_author": "Wittkowski, Markus",
+  "n_authors": 12,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "711",
+  "page": "A259",
+  "doi": "10.1051/0004-6361/202659237",
+  "arxiv": "2604.21621",
+  "citations": 4,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2026,
+  "control": false
+ },
+ {
+  "bibcode": "2026ApJ...999L..25D",
+  "title": "Fading into Darkness: A Weak Mass Ejection and Low-efficiency Fallback Accompanying Black Hole Formation in M31-2014-DS1",
+  "year": 2026,
+  "first_author": "De, Kishalay",
+  "second_author": "MacLeod, Morgan",
+  "n_authors": 13,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "999",
+  "page": "L25",
+  "doi": "10.3847/2041-8213/ae468d",
+  "arxiv": "2601.05774",
+  "citations": 2,
+  "stars": [
+   "m31-2014-ds1"
+  ],
+  "target_ids": {
+   "M31-2014-DS1": "m31-2014-ds1"
+  },
+  "search_year": 2026,
+  "control": false
+ },
+ {
+  "bibcode": "2026ApJ..1000L..49A",
+  "title": "High-resolution Near-Infrared Spectroscopy of the B[e] Supergiant LHA 115-S 18: Discovery of Hot Water Vapor Emission",
+  "year": 2026,
+  "first_author": "Arias, María Laura",
+  "second_author": "Torres, Andrea Fabiana",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "1000",
+  "page": "L49",
+  "doi": "10.3847/2041-8213/ae524a",
+  "arxiv": "2603.22334",
+  "citations": 0,
+  "stars": [
+   "lha-115-s-18"
+  ],
+  "target_ids": {
+   "LHA 115-S 18": "lha-115-s-18"
+  },
+  "search_year": 2026,
+  "control": false
+ },
+ {
+  "bibcode": "2026ApJ..1002...80H",
+  "title": "HST-STIS Spectra of Antares (α Scorpii: M1.5 Iab)—Type II Supernova Progenitor and Betelgeuse's Chromospheric Twin",
+  "year": 2026,
+  "first_author": "Harper, Graham M.",
+  "second_author": "Ayres, Thomas R.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal",
+  "volume": "1002",
+  "page": "80",
+  "doi": "10.3847/1538-4357/ae581b",
+  "arxiv": null,
+  "citations": 1,
+  "stars": [
+   "alf-sco",
+   "alf-ori"
+  ],
+  "target_ids": {
+   "Antares": "alf-sco",
+   "Betelgeuse": "alf-ori"
+  },
+  "search_year": 2026,
+  "control": false
+ },
+ {
+  "bibcode": "2026ApJ..1005L..34B",
+  "title": "Discovery of Sulfur Oxides in the Ejecta of a B[e] Supergiant",
+  "year": 2026,
+  "first_author": "Bordiu, Cristobal",
+  "second_author": "Rizzo, J. Ricardo",
+  "n_authors": 15,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "1005",
+  "page": "L34",
+  "doi": "10.3847/2041-8213/ae7b2b",
+  "arxiv": null,
+  "citations": 0,
+  "stars": [
+   "hd-87643"
+  ],
+  "target_ids": {
+   "HD 87643": "hd-87643"
+  },
+  "search_year": 2026,
+  "control": false
+ },
+ {
+  "bibcode": "2026MNRAS.546ag012V",
+  "title": "A phoenix rises from the ashes: WOH G64 is still a red supergiant, for now",
+  "year": 2026,
+  "first_author": "van Loon, Jacco Th",
+  "second_author": "Ohnaka, Keiichi",
+  "n_authors": 2,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "546",
+  "page": "stag012",
+  "doi": "10.1093/mnras/stag012",
+  "arxiv": "2601.02057",
+  "citations": 7,
+  "stars": [
+   "wohg64"
+  ],
+  "target_ids": {
+   "WOHG64": "wohg64"
+  },
+  "search_year": 2026,
   "control": false
  }
 ]
