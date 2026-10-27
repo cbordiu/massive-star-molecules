@@ -1,0 +1,82 @@
+{
+ "bibcode": "1982ApJ...252..644B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "3444e95a3bf858d7853e1c5aefb5829d98c8b6af42942c8a2af4e2f21b85e581",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 32953,
+    "sha256": "e9cdffd2307585b3a6408889002e927e44b50200ba89743edbd4aa779064443a"
+   }
+  },
+  "source_sha256": "e9cdffd2307585b3a6408889002e927e44b50200ba89743edbd4aa779064443a",
+  "started": "2026-10-26T15:54:02+00:00",
+  "finished": "2026-10-26T15:54:10+00:00",
+  "conversation_id": "3cb8ce44-a3c8-4c76-a13f-bca4fcb9cbd0",
+  "usage": {
+   "input_tokens": 22991,
+   "output_tokens": 748,
+   "thinking_tokens": 207,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 18202,
+   "total_tokens": 23739,
+   "cost_usd": 0.1615414
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T15:54:10+00:00",
+    "seconds": 7.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "3cb8ce44-a3c8-4c76-a13f-bca4fcb9cbd0",
+    "usage": {
+     "input_tokens": 22991,
+     "output_tokens": 748,
+     "thinking_tokens": 207,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 18202,
+     "total_tokens": 23739,
+     "cost_usd": 0.1615414
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1982ApJ...252..644B\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-NOMOL\",\"reason\":\"The IUE absorption spectrum of α Sco's wind, seen against the B-star companion, contains only lines of atoms and atomic ions (C I, C II, Mg II, Fe II, Zn II, etc.); no molecular lines are reported.\",\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"The data are summarized in Table 1, from which it\\n\\ncan be seen that the Unes of numerous species were\\n\\nobserved, in particular, hues arising from dominant\\n\\nionization stages of many abundant metals.\"}},\"targets\":[],\"paper_notes\":\"The paper presents IUE ultraviolet observations of circumstellar absorption lines from the red supergiant α1 Sco's wind, seen against its B-star companion α2 Sco, and uses them to derive hydrogen column densities and a mass-loss rate. Only atomic and ionic species are measured (CO and TiO are mentioned only in the discussion), so no molecular records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1982ApJ...252..644B",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-NOMOL",
+   "reason": "The IUE absorption spectrum of α Sco's wind, seen against the B-star companion, contains only lines of atoms and atomic ions (C I, C II, Mg II, Fe II, Zn II, etc.); no molecular lines are reported.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. II",
+    "quote": "The data are summarized in Table 1, from which it\n\ncan be seen that the Unes of numerous species were\n\nobserved, in particular, hues arising from dominant\n\nionization stages of many abundant metals."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents IUE ultraviolet observations of circumstellar absorption lines from the red supergiant α1 Sco's wind, seen against its B-star companion α2 Sco, and uses them to derive hydrogen column densities and a mass-loss rate. Only atomic and ionic species are measured (CO and TiO are mentioned only in the discussion), so no molecular records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1982,
+ "audit_summary": {}
+}

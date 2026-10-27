@@ -1,0 +1,82 @@
+{
+ "bibcode": "1978ApJS...36..217J",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "33acc22b72fdb9ec1c30ddf1673eb1a70ca3d47baa3d1f94555e07cd4e2e05f8",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 43807,
+    "sha256": "a02039f448759bedf73645780667343b8d58a30b678171d4410bddc610a274bf"
+   }
+  },
+  "source_sha256": "a02039f448759bedf73645780667343b8d58a30b678171d4410bddc610a274bf",
+  "started": "2026-10-26T15:53:32+00:00",
+  "finished": "2026-10-26T15:53:40+00:00",
+  "conversation_id": "7c914b2a-ea97-4076-9371-68af2c39d560",
+  "usage": {
+   "input_tokens": 31577,
+   "output_tokens": 836,
+   "thinking_tokens": 364,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 26788,
+   "total_tokens": 32413,
+   "cost_usd": 0.2319894
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T15:53:40+00:00",
+    "seconds": 8.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "7c914b2a-ea97-4076-9371-68af2c39d560",
+    "usage": {
+     "input_tokens": 31577,
+     "output_tokens": 836,
+     "thinking_tokens": 364,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 26788,
+     "total_tokens": 32413,
+     "cost_usd": 0.2319894
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1978ApJS...36..217J\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-ISM\",\"reason\":\"The only molecular features (H2, HD, CO) in the Copernicus UV spectra of the Wolf-Rayet stars are classified as interstellar (IS) absorption lines, not circumstellar.\",\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"Table 2 contains many IS lines that are not listed by\\n\\nBurton, Evans, and Griffin (1974), notably the\\n\\nmolecular features.\"}},\"targets\":[],\"paper_notes\":\"This is an atlas of Copernicus UV spectra of γ2 Vel, HD 50896 and HD 92740. The molecular lines it identifies (H2 Lyman bands, HD, CO) are all classified as interstellar absorption, so no circumstellar molecular records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1978ApJS...36..217J",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-ISM",
+   "reason": "The only molecular features (H2, HD, CO) in the Copernicus UV spectra of the Wolf-Rayet stars are classified as interstellar (IS) absorption lines, not circumstellar.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. II",
+    "quote": "Table 2 contains many IS lines that are not listed by\n\nBurton, Evans, and Griffin (1974), notably the\n\nmolecular features."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [],
+  "paper_notes": "This is an atlas of Copernicus UV spectra of γ2 Vel, HD 50896 and HD 92740. The molecular lines it identifies (H2 Lyman bands, HD, CO) are all classified as interstellar absorption, so no circumstellar molecular records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1978,
+ "audit_summary": {}
+}

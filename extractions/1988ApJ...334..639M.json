@@ -1,0 +1,2119 @@
+{
+ "bibcode": "1988ApJ...334..639M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d8284546bc1d91b368c36dc402a37daa36f9c21c9dfbe88aa7ce5b15910132d1",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 81567,
+    "sha256": "2e6d25946f727bbc98f1fc757a770eef809ee561e2a7f0e65238363c4b0ed830"
+   }
+  },
+  "source_sha256": "2e6d25946f727bbc98f1fc757a770eef809ee561e2a7f0e65238363c4b0ed830",
+  "started": "2026-10-26T15:54:53+00:00",
+  "finished": "2026-10-26T15:56:18+00:00",
+  "conversation_id": "6fb15eab-e096-4817-9c95-d28d2f4d8ab7",
+  "usage": {
+   "input_tokens": 44350,
+   "output_tokens": 6862,
+   "thinking_tokens": 1633,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 39561,
+   "total_tokens": 51212,
+   "cost_usd": 0.4546934
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T15:55:44+00:00",
+    "seconds": 50.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6fb15eab-e096-4817-9c95-d28d2f4d8ab7",
+    "usage": {
+     "input_tokens": 44350,
+     "output_tokens": 6862,
+     "thinking_tokens": 1633,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 39561,
+     "total_tokens": 51212,
+     "cost_usd": 0.4546934
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "38a87b73bb85164d33a8b8cd60660b6061f876619ceb0134062d9ef797318845",
+   "notes": "Added the 2σ CO line-strength upper limit for HD 269006, the unadopted spectral-type-based Teff/L for HD 37836 and HD 38489 from the Table 8 notes, spectral types for the non-CO targets, and the adopted LMC distance modulus for all 13 targets.",
+   "added": [
+    "quantity HD 269006 CO integrated_intensity=3e-21",
+    "parameter HD 37836 teff=log Te = 4.51",
+    "parameter HD 37836 luminosity=6.69",
+    "parameter HD 38489 teff=log Te = 4.46",
+    "parameter HD 38489 luminosity=6.41",
+    "parameter HD 269599s spectral_type=B[e]",
+    "parameter HD 34664 spectral_type=B[e] supergiant",
+    "parameter HD 269217 spectral_type=B[e] supergiant",
+    "parameter HD 37974 spectral_type=B[e] supergiant",
+    "parameter HD 35343 spectral_type=S Doradus variable",
+    "parameter HD 269858f spectral_type=S Doradus variable",
+    "parameter HD 269006 spectral_type=S Doradus variable",
+    "parameter HD 268835 distance=18.35",
+    "parameter Hen S12 distance=18.35",
+    "parameter HD 38489 distance=18.35",
+    "parameter HD 37836 distance=18.35",
+    "parameter HD 269953 distance=18.35",
+    "parameter HD 269723 distance=18.35",
+    "parameter HD 35343 distance=18.35",
+    "parameter HD 269858f distance=18.35",
+    "parameter HD 269006 distance=18.35",
+    "parameter HD 34664 distance=18.35",
+    "parameter HD 269217 distance=18.35",
+    "parameter HD 37974 distance=18.35",
+    "parameter HD 269599s distance=18.35"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T15:56:18+00:00",
+     "seconds": 34.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "183bfbfe-b51a-420f-8ce5-5b352088de8c",
+     "usage": {
+      "input_tokens": 85240,
+      "output_tokens": 4177,
+      "thinking_tokens": 1045,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 81931,
+      "total_tokens": 89417,
+      "cost_usd": 0.7396574
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1988ApJ...334..639M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new AAT near-infrared spectra that detect circumstellar CO first-overtone emission in LMC B[e] supergiants and other luminous supergiants.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "CO first-overtone emission at 2.3 fim has been detected in six luminous emission-line stars in the Large"
+   }
+  },
+  "targets": [
+   "HD 268835",
+   "Hen S12",
+   "HD 38489",
+   "HD 37836",
+   "HD 269953",
+   "HD 269723",
+   "HD 35343",
+   "HD 269858f",
+   "HD 269006",
+   "HD 34664",
+   "HD 269217",
+   "HD 37974",
+   "HD 269599s"
+  ],
+  "paper_notes": "The paper reports AAT/FIGS K-band (2.0–2.4 µm) spectra of 63 LMC supergiants. CO first-overtone emission, attributed to dense circumstellar disks, is detected in six stars, and records were extracted for them. Non-detection records were added for the three S Doradus variables and for the dusty B[e] stars without CO emission. CO absorption from cool companions is photospheric, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "HD 268835",
+     "Hen S12",
+     "HD 38489",
+     "HD 37836",
+     "HD 269953",
+     "HD 269723",
+     "HD 35343",
+     "HD 269858f",
+     "HD 269006",
+     "HD 34664",
+     "HD 269217",
+     "HD 37974",
+     "HD 269599s"
+    ],
+    "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
+    "spectral_coverage": "2.0-2.4 pm",
+    "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
+    "beam": "3\"5 or 5'.'9 square aperture",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. II b",
+     "quote": "wavelength region 2.0-2.4 pm which contains the 2.3 pm CO"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 268835",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar (equatorial) disk, within ~1e14 cm",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    }
+   },
+   {
+    "target": "Hen S12",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar (equatorial) disk, within ~1e14 cm",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    }
+   },
+   {
+    "target": "HD 38489",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar (equatorial) disk, within ~1e14 cm",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    }
+   },
+   {
+    "target": "HD 37836",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar (equatorial) disk, within ~1e14 cm",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    }
+   },
+   {
+    "target": "HD 269953",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "hot dense gas within ~1e14 cm of the star",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    }
+   },
+   {
+    "target": "HD 269723",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "hot dense gas within ~1e14 cm of the star",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    }
+   },
+   {
+    "target": "HD 35343",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. V",
+     "quote": "CO emission was not found in any of the three LMC S"
+    }
+   },
+   {
+    "target": "HD 269858f",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. V",
+     "quote": "CO emission was not found in any of the three LMC S"
+    }
+   },
+   {
+    "target": "HD 269006",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. V",
+     "quote": "CO emission was not found in any of the three LMC S"
+    }
+   },
+   {
+    "target": "HD 34664",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. IV c",
+     "quote": "Several B[e] stars in our sample lack detectable CO emis-"
+    }
+   },
+   {
+    "target": "HD 269217",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. IV c",
+     "quote": "Several B[e] stars in our sample lack detectable CO emis-"
+    }
+   },
+   {
+    "target": "HD 37974",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. IV c",
+     "quote": "Several B[e] stars in our sample lack detectable CO emis-"
+    }
+   },
+   {
+    "target": "HD 269599s",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. IV c",
+     "quote": "Several B[e] stars in our sample lack detectable CO emis-"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 38489",
+    "param": "spectral_type",
+    "value": "B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. 1986",
+    "note": ""
+   },
+   {
+    "target": "HD 38489",
+    "param": "teff",
+    "value": "log Te = 4.41",
+    "unit": "log K",
+    "limit": "none",
+    "numeric": 25704,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986)",
+    "note": ""
+   },
+   {
+    "target": "HD 38489",
+    "param": "luminosity",
+    "value": "5.91",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.91,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986)",
+    "note": ""
+   },
+   {
+    "target": "HD 37836",
+    "param": "spectral_type",
+    "value": "08:",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hutchings 1980",
+    "note": "late O supergiant"
+   },
+   {
+    "target": "HD 37836",
+    "param": "teff",
+    "value": "30,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 30000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "fit to IUE spectrum"
+   },
+   {
+    "target": "HD 37836",
+    "param": "luminosity",
+    "value": "6.1",
+    "unit": "log L/L_sun",
+    "limit": "lower",
+    "numeric": 6.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "HD 268835",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. 1986",
+    "note": ""
+   },
+   {
+    "target": "Hen S12",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. 1986",
+    "note": ""
+   },
+   {
+    "target": "HD 269953",
+    "param": "spectral_type",
+    "value": "G supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "HD 269723",
+    "param": "spectral_type",
+    "value": "G supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1988ApJ...334..639M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new AAT near-infrared spectra that detect circumstellar CO first-overtone emission in LMC B[e] supergiants and other luminous supergiants.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"CO first-overtone emission at 2.3 fim has been detected in six luminous emission-line stars in the Large\"}},\"targets\":[\"HD 268835\",\"Hen S12\",\"HD 38489\",\"HD 37836\",\"HD 269953\",\"HD 269723\",\"HD 35343\",\"HD 269858f\",\"HD 269006\",\"HD 34664\",\"HD 269217\",\"HD 37974\",\"HD 269599s\"],\"paper_notes\":\"The paper reports AAT/FIGS K-band (2.0–2.4 µm) spectra of 63 LMC supergiants. CO first-overtone emission, attributed to dense circumstellar disks, is detected in six stars, and records were extracted for them. Non-detection records were added for the three S Doradus variables and for the dusty B[e] stars without CO emission. CO absorption from cool companions is photospheric, so it was not extracted.\",\"observations\":[{\"targets\":[\"HD 268835\",\"Hen S12\",\"HD 38489\",\"HD 37836\",\"HD 269953\",\"HD 269723\",\"HD 35343\",\"HD 269858f\",\"HD 269006\",\"HD 34664\",\"HD 269217\",\"HD 37974\",\"HD 269599s\"],\"facility\":\"AAT 3.9 m F.I.G.S. (K band, R~450)\",\"spectral_coverage\":\"2.0-2.4 pm\",\"sensitivity\":\"Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)\",\"beam\":\"3\\\"5 or 5'.'9 square aperture\",\"evidence\":{\"page\":3,\"location\":\"Sect. II b\",\"quote\":\"wavelength region 2.0-2.4 pm which contains the 2.3 pm CO\"}}],\"records\":[{\"target\":\"HD 268835\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"dense circumstellar (equatorial) disk, within ~1e14 cm\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"3000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"vibrational temperature from band ratios\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"Vibrational temperatures of 3000-5000 K are required to pro-\"}},{\"kind\":\"mass\",\"value\":\"4e-9 - 3e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"optically thin, LTE at ~3000 K\",\"components\":\"range across the six LMC CO emission stars\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. III\",\"quote\":\"Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723.\"}},{\"target\":\"Hen S12\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"dense circumstellar (equatorial) disk, within ~1e14 cm\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"3000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"vibrational temperature from band ratios\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"Vibrational temperatures of 3000-5000 K are required to pro-\"}},{\"kind\":\"mass\",\"value\":\"4e-9 - 3e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"optically thin, LTE at ~3000 K\",\"components\":\"range across the six LMC CO emission stars\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. III\",\"quote\":\"Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723.\"}},{\"target\":\"HD 38489\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"dense circumstellar (equatorial) disk, within ~1e14 cm\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"3000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"vibrational temperature from band ratios\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"Vibrational temperatures of 3000-5000 K are required to pro-\"}},{\"kind\":\"mass\",\"value\":\"4e-9 - 3e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"optically thin, LTE at ~3000 K\",\"components\":\"range across the six LMC CO emission stars\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. III\",\"quote\":\"Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723.\"}},{\"target\":\"HD 37836\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"dense circumstellar (equatorial) disk, within ~1e14 cm\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"3000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"vibrational temperature from band ratios\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"Vibrational temperatures of 3000-5000 K are required to pro-\"}},{\"kind\":\"mass\",\"value\":\"4e-9 - 3e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"optically thin, LTE at ~3000 K\",\"components\":\"range across the six LMC CO emission stars\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. III\",\"quote\":\"Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723.\"}},{\"target\":\"HD 269953\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"hot dense gas within ~1e14 cm of the star\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"3000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"vibrational temperature from band ratios\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"Vibrational temperatures of 3000-5000 K are required to pro-\"}},{\"kind\":\"mass\",\"value\":\"4e-9 - 3e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"optically thin, LTE at ~3000 K\",\"components\":\"range across the six LMC CO emission stars\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. III\",\"quote\":\"Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723.\"}},{\"target\":\"HD 269723\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"hot dense gas within ~1e14 cm of the star\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"3000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"vibrational temperature from band ratios\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"Vibrational temperatures of 3000-5000 K are required to pro-\"}},{\"kind\":\"mass\",\"value\":\"4e-9 - 3e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"optically thin, LTE at ~3000 K\",\"components\":\"range across the six LMC CO emission stars\",\"evidence\":{\"page\":14,\"location\":\"Sect. IV b\",\"quote\":\"These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. III\",\"quote\":\"Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723.\"}},{\"target\":\"HD 35343\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. V\",\"quote\":\"CO emission was not found in any of the three LMC S\"}},{\"target\":\"HD 269858f\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. V\",\"quote\":\"CO emission was not found in any of the three LMC S\"}},{\"target\":\"HD 269006\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. V\",\"quote\":\"CO emission was not found in any of the three LMC S\"}},{\"target\":\"HD 34664\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. IV c\",\"quote\":\"Several B[e] stars in our sample lack detectable CO emis-\"}},{\"target\":\"HD 269217\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. IV c\",\"quote\":\"Several B[e] stars in our sample lack detectable CO emis-\"}},{\"target\":\"HD 37974\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. IV c\",\"quote\":\"Several B[e] stars in our sample lack detectable CO emis-\"}},{\"target\":\"HD 269599s\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. IV c\",\"quote\":\"Several B[e] stars in our sample lack detectable CO emis-\"}}],\"stellar_parameters\":[{\"target\":\"HD 38489\",\"param\":\"spectral_type\",\"value\":\"B[e]\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. 1986\",\"note\":\"\"},{\"target\":\"HD 38489\",\"param\":\"teff\",\"value\":\"log Te = 4.41\",\"unit\":\"log K\",\"limit\":\"none\",\"numeric\":25704,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986)\",\"note\":\"\"},{\"target\":\"HD 38489\",\"param\":\"luminosity\",\"value\":\"5.91\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.91,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986)\",\"note\":\"\"},{\"target\":\"HD 37836\",\"param\":\"spectral_type\",\"value\":\"08:\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hutchings 1980\",\"note\":\"late O supergiant\"},{\"target\":\"HD 37836\",\"param\":\"teff\",\"value\":\"30,000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":30000,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"fit to IUE spectrum\"},{\"target\":\"HD 37836\",\"param\":\"luminosity\",\"value\":\"6.1\",\"unit\":\"log L/L_sun\",\"limit\":\"lower\",\"numeric\":6.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"HD 268835\",\"param\":\"spectral_type\",\"value\":\"B[e] supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. 1986\",\"note\":\"\"},{\"target\":\"Hen S12\",\"param\":\"spectral_type\",\"value\":\"B[e] supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. 1986\",\"note\":\"\"},{\"target\":\"HD 269953\",\"param\":\"spectral_type\",\"value\":\"G supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"HD 269723\",\"param\":\"spectral_type\",\"value\":\"G supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1988ApJ...334..639M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new AAT near-infrared spectra that detect circumstellar CO first-overtone emission in LMC B[e] supergiants and other luminous supergiants.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "CO first-overtone emission at 2.3 fim has been detected in six luminous emission-line stars in the Large"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "HD 268835",
+   "Hen S12",
+   "HD 38489",
+   "HD 37836",
+   "HD 269953",
+   "HD 269723",
+   "HD 35343",
+   "HD 269858f",
+   "HD 269006",
+   "HD 34664",
+   "HD 269217",
+   "HD 37974",
+   "HD 269599s"
+  ],
+  "paper_notes": "The paper reports AAT/FIGS K-band (2.0–2.4 µm) spectra of 63 LMC supergiants. CO first-overtone emission, attributed to dense circumstellar disks, is detected in six stars, and records were extracted for them. Non-detection records were added for the three S Doradus variables and for the dusty B[e] stars without CO emission. CO absorption from cool companions is photospheric, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "HD 268835",
+     "Hen S12",
+     "HD 38489",
+     "HD 37836",
+     "HD 269953",
+     "HD 269723",
+     "HD 35343",
+     "HD 269858f",
+     "HD 269006",
+     "HD 34664",
+     "HD 269217",
+     "HD 37974",
+     "HD 269599s"
+    ],
+    "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
+    "spectral_coverage": "2.0-2.4 pm",
+    "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
+    "beam": "3\"5 or 5'.'9 square aperture",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. II b",
+     "quote": "wavelength region 2.0-2.4 pm which contains the 2.3 pm CO"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 268835",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar (equatorial) disk, within ~1e14 cm",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3000 - 5000",
+       "tokens": [
+        "3000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 14,
+        "similarity": 1.0
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-9 - 3e-8",
+       "tokens": [
+        "4",
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Hen S12",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar (equatorial) disk, within ~1e14 cm",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3000 - 5000",
+       "tokens": [
+        "3000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 14,
+        "similarity": 1.0
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-9 - 3e-8",
+       "tokens": [
+        "4",
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 38489",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar (equatorial) disk, within ~1e14 cm",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3000 - 5000",
+       "tokens": [
+        "3000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 14,
+        "similarity": 1.0
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-9 - 3e-8",
+       "tokens": [
+        "4",
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 37836",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar (equatorial) disk, within ~1e14 cm",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3000 - 5000",
+       "tokens": [
+        "3000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 14,
+        "similarity": 1.0
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-9 - 3e-8",
+       "tokens": [
+        "4",
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 269953",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "hot dense gas within ~1e14 cm of the star",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3000 - 5000",
+       "tokens": [
+        "3000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 14,
+        "similarity": 1.0
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-9 - 3e-8",
+       "tokens": [
+        "4",
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 269723",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "hot dense gas within ~1e14 cm of the star",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "3000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "vibrational temperature from band ratios",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "Vibrational temperatures of 3000-5000 K are required to pro-"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4e-9 - 3e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin, LTE at ~3000 K",
+      "components": "range across the six LMC CO emission stars",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. IV b",
+       "quote": "These CO masses are in the range 4 x 10 -9 to 3 x 10 -8 M0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III",
+     "quote": "Hen S12, HD 38489, HD 37836, HD 269953, and HD 269723."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "3000 - 5000",
+       "tokens": [
+        "3000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "fuzzy",
+        "page": 14,
+        "similarity": 1.0
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-9 - 3e-8",
+       "tokens": [
+        "4",
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 35343",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. V",
+     "quote": "CO emission was not found in any of the three LMC S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HD 269858f",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. V",
+     "quote": "CO emission was not found in any of the three LMC S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HD 269006",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3e-21",
+      "error": "",
+      "limit": "upper",
+      "unit": "W cm-2",
+      "method": "approximate 2σ limit for featureless spectra (Tables 3 and 4); 3e-21 for K~9 mag to 1e-21 for K~12 mag",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. III",
+       "quote": "range from 3 x 10\" 21 W cm -2 for the brighter stars (K ~ 9"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. V",
+     "quote": "CO emission was not found in any of the three LMC S"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": [
+      {
+       "value": "3e-21",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 34664",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. IV c",
+     "quote": "Several B[e] stars in our sample lack detectable CO emis-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 15,
+      "similarity": 0.982
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HD 269217",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. IV c",
+     "quote": "Several B[e] stars in our sample lack detectable CO emis-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 15,
+      "similarity": 0.982
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HD 37974",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. IV c",
+     "quote": "Several B[e] stars in our sample lack detectable CO emis-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 15,
+      "similarity": 0.982
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HD 269599s",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. IV c",
+     "quote": "Several B[e] stars in our sample lack detectable CO emis-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 15,
+      "similarity": 0.982
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 38489",
+    "param": "spectral_type",
+    "value": "B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. 1986",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 38489",
+    "param": "teff",
+    "value": "log Te = 4.41",
+    "unit": "log K",
+    "limit": "none",
+    "numeric": 25704,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.41"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 38489",
+    "param": "luminosity",
+    "value": "5.91",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.91,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.91"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 37836",
+    "param": "spectral_type",
+    "value": "08:",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hutchings 1980",
+    "note": "late O supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 37836",
+    "param": "teff",
+    "value": "30,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 30000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "fit to IUE spectrum",
+    "audit": {
+     "tokens": [
+      "30000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 37836",
+    "param": "luminosity",
+    "value": "6.1",
+    "unit": "log L/L_sun",
+    "limit": "lower",
+    "numeric": 6.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 268835",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. 1986",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen S12",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. 1986",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269953",
+    "param": "spectral_type",
+    "value": "G supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269723",
+    "param": "spectral_type",
+    "value": "G supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 37836",
+    "param": "teff",
+    "value": "log Te = 4.51",
+    "unit": "log K",
+    "limit": "none",
+    "numeric": 32359,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "analysis based on spectral type (Table 8 note f), not adopted",
+    "audit": {
+     "tokens": [
+      "4.51"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 37836",
+    "param": "luminosity",
+    "value": "6.69",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.69,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "analysis based on spectral type (Table 8 note f), not adopted",
+    "audit": {
+     "tokens": [
+      "6.69"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 38489",
+    "param": "teff",
+    "value": "log Te = 4.46",
+    "unit": "log K",
+    "limit": "none",
+    "numeric": 28840,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "analysis based on spectral type (Table 8 note g), not adopted",
+    "audit": {
+     "tokens": [
+      "4.46"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 38489",
+    "param": "luminosity",
+    "value": "6.41",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 6.41,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "analysis based on spectral type (Table 8 note g), not adopted",
+    "audit": {
+     "tokens": [
+      "6.41"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269599s",
+    "param": "spectral_type",
+    "value": "B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "classified from narrow forbidden lines (Stahl and Wolf 1986 spectra)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 34664",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al 1986",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269217",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al 1986",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 37974",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf et al 1986",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 35343",
+    "param": "spectral_type",
+    "value": "S Doradus variable",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Thackeray 1974; Stahl et al 1983a",
+    "note": "S Dor",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269858f",
+    "param": "spectral_type",
+    "value": "S Doradus variable",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Thackeray 1974; Stahl et al 1983a",
+    "note": "R127",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269006",
+    "param": "spectral_type",
+    "value": "S Doradus variable",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Thackeray 1974",
+    "note": "R71",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 268835",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen S12",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 38489",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 37836",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269953",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269723",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 35343",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269858f",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269006",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 34664",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269217",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 37974",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 269599s",
+    "param": "distance",
+    "value": "18.35",
+    "unit": "mag (distance modulus)",
+    "limit": "none",
+    "numeric": 46.8,
+    "origin": "adopted",
+    "cited": "Reid and Strugnell 1986",
+    "note": "LMC distance modulus",
+    "audit": {
+     "tokens": [
+      "18.35"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1988,
+ "audit_summary": {
+  "exact": 9,
+  "fuzzy": 4
+ }
+}

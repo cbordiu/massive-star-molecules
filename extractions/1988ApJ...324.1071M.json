@@ -1,0 +1,2485 @@
+{
+ "bibcode": "1988ApJ...324.1071M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "a63c58876d898897615e93287732a8b7e02ecb95e2b47acb7e41ebc92389e9bc",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 126374,
+    "sha256": "a50bd57b0e02ed6f12d7fe6a191e6731bdd40e00b4dc7fb1700a1dc5292b43a2"
+   }
+  },
+  "source_sha256": "a50bd57b0e02ed6f12d7fe6a191e6731bdd40e00b4dc7fb1700a1dc5292b43a2",
+  "started": "2026-10-26T15:05:29+00:00",
+  "finished": "2026-10-26T15:08:00+00:00",
+  "conversation_id": "a669f04f-36ef-4871-87aa-30af9721ff2f",
+  "usage": {
+   "input_tokens": 63819,
+   "output_tokens": 8761,
+   "thinking_tokens": 2931,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 59030,
+   "total_tokens": 72580,
+   "cost_usd": 0.6484254
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T15:06:36+00:00",
+    "seconds": 67.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a669f04f-36ef-4871-87aa-30af9721ff2f",
+    "usage": {
+     "input_tokens": 63819,
+     "output_tokens": 8761,
+     "thinking_tokens": 2931,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 59030,
+     "total_tokens": 72580,
+     "cost_usd": 0.6484254
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "d5f740d8b8acb96ffa19a20229be6e5786484f53fbdefad3b9682ebc93e88004",
+   "notes": "Added the second-overtone CO non-detection, the adopted T_CO = 3000 K and the CO-associated gas masses (Table 11) to the CO records; H2 non-detections for all CO stars; an H2O non-detection for BI Cru; and several missing stellar parameters.",
+   "added": [
+    "quantity HR Car CO excitation_temperature=3000",
+    "quantity HR Car CO other=1e-7 - 2e-7",
+    "transition HR Car CO second overtone (1.6 um), not detected",
+    "quantity CPD -52°9243 CO excitation_temperature=3000",
+    "quantity CPD -52°9243 CO other=1e-6 - 2e-6",
+    "transition CPD -52°9243 CO second overtone (1.6 um), not detected",
+    "quantity CPD -57°2874 CO excitation_temperature=3000",
+    "quantity CPD -57°2874 CO other=8e-7",
+    "transition CPD -57°2874 CO second overtone (1.6 um), not detected",
+    "quantity GG Car CO excitation_temperature=3000",
+    "quantity GG Car CO other=3e-7",
+    "transition GG Car CO second overtone (1.6 um), not detected",
+    "transition He 3-1359 CO second overtone (1.6 um), not detected",
+    "quantity BI Cru CO excitation_temperature=3000",
+    "quantity BI Cru CO other=1e-6",
+    "transition BI Cru CO second overtone (1.6 um), not detected",
+    "record HR Car H2 (not_detected, 0 quantities)",
+    "record CPD -52°9243 H2 (not_detected, 0 quantities)",
+    "record CPD -57°2874 H2 (not_detected, 0 quantities)",
+    "record GG Car H2 (not_detected, 0 quantities)",
+    "record He 3-1359 H2 (not_detected, 0 quantities)",
+    "record BI Cru H2 (not_detected, 0 quantities)",
+    "record BI Cru H2O (not_detected, 0 quantities)",
+    "parameter AG Car spectral_type=S Doradus variable",
+    "parameter AG Car expansion_velocity=455",
+    "parameter HR Car luminosity=6.2",
+    "parameter CPD -52°9243 spectral_type=B[e]",
+    "parameter BI Cru teff=16,000",
+    "parameter HR Car initial_mass=15",
+    "parameter CPD -52°9243 initial_mass=15",
+    "parameter CPD -57°2874 initial_mass=15",
+    "parameter GG Car initial_mass=15",
+    "parameter BI Cru initial_mass=15"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T15:08:00+00:00",
+     "seconds": 84.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "8608ab1f-4e2f-4808-b72d-cb5a99e60254",
+     "usage": {
+      "input_tokens": 257161,
+      "output_tokens": 11550,
+      "thinking_tokens": 2153,
+      "cache_read_tokens": 128197,
+      "cache_write_tokens": 128958,
+      "total_tokens": 268711,
+      "cost_usd": 1.2883274
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1988ApJ...324.1071M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New near-infrared spectra show circumstellar CO first-overtone band-head emission in several luminous early-type emission-line stars (LBVs and B[e] supergiants).",
+   "evidence": {
+    "page": 14,
+    "location": "Sect. III c(iv)",
+    "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+   }
+  },
+  "targets": [
+   "HR Car",
+   "CPD -52°9243",
+   "CPD -57°2874",
+   "GG Car",
+   "He 3-1359",
+   "BI Cru",
+   "AG Car"
+  ],
+  "paper_notes": "The paper presents 1.0-2.5 µm spectra (MSO CIGS and AAT FIGS) of 13 early-type emission-line stars. It detects CO first-overtone band-head emission in six of them, gives CO masses and temperatures, and reports a non-detection of H2 S(1) in the AG Car ring. CO upper limits that appear only in the garbled Table 3 for other stars (AG Car, HD 316285, η Car) were not extracted because the cells cannot be reliably assigned to a star.",
+  "observations": [
+   {
+    "targets": [
+     "HR Car",
+     "CPD -52°9243",
+     "CPD -57°2874",
+     "GG Car",
+     "He 3-1359",
+     "BI Cru",
+     "AG Car"
+    ],
+    "facility": "Mount Stromlo 74-inch telescope, cooled infrared grating spectrometer (CIGS), R~500",
+    "spectral_coverage": "1.0-2.5 µm",
+    "sensitivity": "",
+    "beam": "13\" x 13\" aperture",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "Spectra of these stars in the wavelength range 1.0-2.5 ^m"
+    }
+   },
+   {
+    "targets": [
+     "HR Car",
+     "He 3-1359",
+     "CPD -57°2874",
+     "CPD -52°9243"
+    ],
+    "facility": "AAT FIGS (H and K)",
+    "spectral_coverage": "H and K windows",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 11,
+     "location": "Fig. 3 caption",
+     "quote": "Spectra in the H and K windows obtained with FIGS on the AAT."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HR Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2"
+    ],
+    "region": "circumstellar low-excitation dense region; variable (absent in 1985-1986 spectra)",
+    "facility": "MSO CIGS; AAT FIGS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "8.4e-10 - 1.4e-9",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "2 epochs (1984 Mar, 1984 Jun), Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "8.4 x 10 -10"
+      },
+      "evidence_max": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1.4 x 10~ 9"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. III c(iv)",
+     "quote": "CO emis-\n\nsion of the same strength and character as in 1984 March was\n\nagain seen in 1984 June in HR Car"
+    }
+   },
+   {
+    "target": "CPD -52°9243",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "1.2e-8 - 1.4e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "2 epochs, Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1.2 x HT 8"
+      },
+      "evidence_max": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1.4 x 10 -8"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "optically thin lines, high-J population",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "roughly in excess of 7^ot = 3000 K are required to populate"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+    }
+   },
+   {
+    "target": "CPD -57°2874",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "6.9e-9",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "2 epochs, both lower limits; most constraining (1985 Apr), Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1985 Apr >6.9 xlO' 9"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "optically thin lines, high-J population",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "roughly in excess of 7^ot = 3000 K are required to populate"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+    }
+   },
+   {
+    "target": "GG Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "2.9e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "1984 Apr epoch, Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "2.9 x 10 -9"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+    }
+   },
+   {
+    "target": "He 3-1359",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS; AAT FIGS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "optically thin lines, high-J population",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "roughly in excess of 7^ot = 3000 K are required to populate"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "The higher signal-to-noise ratio FIGS spec-\n\ntrum of He 3-1359 in Figure 3 shows the CO band-head emis-\n\nsion structure more clearly for this object."
+    }
+   },
+   {
+    "target": "BI Cru",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "8.1e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "single epoch, Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "8.1 x HT 9"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "optically thin lines, high-J population",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "roughly in excess of 7^ot = 3000 K are required to populate"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+    }
+   },
+   {
+    "target": "AG Car",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(1)"
+    ],
+    "region": "brightest knot of AG Car ring, ~15\" SW of star",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "6e-19",
+      "error": "",
+      "limit": "upper",
+      "unit": "W cm-2",
+      "method": "3 sigma upper limit",
+      "evidence": {
+       "page": 16,
+       "location": "Sect. III c(vi)",
+       "quote": "no H2 S(l) line emission was seen to a 3 <j upper limit of 6 x 10~ 19 Wem -2 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. III c(vi)",
+     "quote": "H i Bry, P?» [Fe n] 1.644 /xm, and He i 1.083 /xm emission were detected, but no H2 S(l) line emission was seen to a 3 <j upper limit of 6 x 10~ 19 Wem -2 ."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AG Car",
+    "param": "distance",
+    "value": "2.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "Thé, Bakker, and Antalova 1980",
+    "note": "Carina clusters distance"
+   },
+   {
+    "target": "AG Car",
+    "param": "teff",
+    "value": "25,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 25000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "minimum state"
+   },
+   {
+    "target": "AG Car",
+    "param": "mass_loss_rate",
+    "value": "8e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from 10 µm free-free flux"
+   },
+   {
+    "target": "AG Car",
+    "param": "expansion_velocity",
+    "value": "290",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 290,
+    "origin": "adopted",
+    "cited": "Bensammar et al 1981",
+    "note": "terminal wind velocity"
+   },
+   {
+    "target": "HR Car",
+    "param": "teff",
+    "value": "20,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "HR Car",
+    "param": "mass_loss_rate",
+    "value": "3e-7",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Br gamma flux"
+   },
+   {
+    "target": "CPD -52°9243",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "adopted",
+    "cited": "Swings 1981",
+    "note": ""
+   },
+   {
+    "target": "CPD -52°9243",
+    "param": "teff",
+    "value": "15,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "uncertain"
+   },
+   {
+    "target": "CPD -52°9243",
+    "param": "expansion_velocity",
+    "value": "300",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 300,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "CPD -57°2874",
+    "param": "teff",
+    "value": "15,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "CPD -57°2874",
+    "param": "expansion_velocity",
+    "value": "200",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 200,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "GG Car",
+    "param": "distance",
+    "value": "2.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Carina cluster distance"
+   },
+   {
+    "target": "GG Car",
+    "param": "teff",
+    "value": "15,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "GG Car",
+    "param": "binarity",
+    "value": "eclipsing binary, period 31.020 days",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hernandez et al 1981; Gosset et al 1985",
+    "note": ""
+   },
+   {
+    "target": "He 3-1359",
+    "param": "spectral_type",
+    "value": "~B8",
+    "unit": "",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Carlson and Henize 1979",
+    "note": ""
+   },
+   {
+    "target": "He 3-1359",
+    "param": "distance",
+    "value": "2",
+    "unit": "kpc",
+    "limit": "lower",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "He 3-1359",
+    "param": "expansion_velocity",
+    "value": "216",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 216,
+    "origin": "adopted",
+    "cited": "",
+    "note": "shell expansion velocity"
+   },
+   {
+    "target": "BI Cru",
+    "param": "teff",
+    "value": "25,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 25000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "uncertain"
+   },
+   {
+    "target": "BI Cru",
+    "param": "distance",
+    "value": "4.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.4,
+    "origin": "adopted",
+    "cited": "Whitelock et al. 1983b",
+    "note": "from Mira period"
+   },
+   {
+    "target": "BI Cru",
+    "param": "binarity",
+    "value": "possibly symbiotic (Mira companion)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1988ApJ...324.1071M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New near-infrared spectra show circumstellar CO first-overtone band-head emission in several luminous early-type emission-line stars (LBVs and B[e] supergiants).\",\"evidence\":{\"page\":14,\"location\":\"Sect. III c(iv)\",\"quote\":\"First-overtone CO emission is present in the spectra of\\n\\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\\n\\n1359, and BI Cru.\"}},\"targets\":[\"HR Car\",\"CPD -52°9243\",\"CPD -57°2874\",\"GG Car\",\"He 3-1359\",\"BI Cru\",\"AG Car\"],\"paper_notes\":\"The paper presents 1.0-2.5 µm spectra (MSO CIGS and AAT FIGS) of 13 early-type emission-line stars. It detects CO first-overtone band-head emission in six of them, gives CO masses and temperatures, and reports a non-detection of H2 S(1) in the AG Car ring. CO upper limits that appear only in the garbled Table 3 for other stars (AG Car, HD 316285, η Car) were not extracted because the cells cannot be reliably assigned to a star.\",\"observations\":[{\"targets\":[\"HR Car\",\"CPD -52°9243\",\"CPD -57°2874\",\"GG Car\",\"He 3-1359\",\"BI Cru\",\"AG Car\"],\"facility\":\"Mount Stromlo 74-inch telescope, cooled infrared grating spectrometer (CIGS), R~500\",\"spectral_coverage\":\"1.0-2.5 µm\",\"sensitivity\":\"\",\"beam\":\"13\\\" x 13\\\" aperture\",\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"Spectra of these stars in the wavelength range 1.0-2.5 ^m\"}},{\"targets\":[\"HR Car\",\"He 3-1359\",\"CPD -57°2874\",\"CPD -52°9243\"],\"facility\":\"AAT FIGS (H and K)\",\"spectral_coverage\":\"H and K windows\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":11,\"location\":\"Fig. 3 caption\",\"quote\":\"Spectra in the H and K windows obtained with FIGS on the AAT.\"}}],\"records\":[{\"target\":\"HR Car\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=2-0\",\"v=3-1\",\"v=4-2\"],\"region\":\"circumstellar low-excitation dense region; variable (absent in 1985-1986 spectra)\",\"facility\":\"MSO CIGS; AAT FIGS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"mass\",\"value\":\"8.4e-10 - 1.4e-9\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"optically thin LTE at T_CO = 3000 K\",\"components\":\"2 epochs (1984 Mar, 1984 Jun), Table 11\",\"evidence\":{\"page\":21,\"location\":\"Table 11\",\"quote\":\"8.4 x 10 -10\"},\"evidence_max\":{\"page\":21,\"location\":\"Table 11\",\"quote\":\"1.4 x 10~ 9\"}},{\"kind\":\"other\",\"value\":\"2000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K (vibrational temperature)\",\"method\":\"relative band strengths\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"tional temperatures in the range 2000 K < 7^ib < 5000 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"CO emis-\\n\\nsion of the same strength and character as in 1984 March was\\n\\nagain seen in 1984 June in HR Car\"}},{\"target\":\"CPD -52°9243\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=2-0\",\"v=3-1\",\"v=4-2\"],\"region\":\"circumstellar dense low-excitation region\",\"facility\":\"MSO CIGS\",\"observations\":[0],\"quantities\":[{\"kind\":\"mass\",\"value\":\"1.2e-8 - 1.4e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun\",\"method\":\"optically thin LTE at T_CO = 3000 K\",\"components\":\"2 epochs, Table 11\",\"evidence\":{\"page\":21,\"location\":\"Table 11\",\"quote\":\"1.2 x HT 8\"},\"evidence_max\":{\"page\":21,\"location\":\"Table 11\",\"quote\":\"1.4 x 10 -8\"}},{\"kind\":\"rotational_temperature\",\"value\":\"3000\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"optically thin lines, high-J population\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"roughly in excess of 7^ot = 3000 K are required to populate\"}},{\"kind\":\"other\",\"value\":\"2000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K (vibrational temperature)\",\"method\":\"relative band strengths\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"tional temperatures in the range 2000 K < 7^ib < 5000 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"Sect. III c(iv)\",\"quote\":\"First-overtone CO emission is present in the spectra of\\n\\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\\n\\n1359, and BI Cru.\"}},{\"target\":\"CPD -57°2874\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=2-0\",\"v=3-1\",\"v=4-2\"],\"region\":\"circumstellar dense low-excitation region\",\"facility\":\"MSO CIGS\",\"observations\":[0],\"quantities\":[{\"kind\":\"mass\",\"value\":\"6.9e-9\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"M_sun\",\"method\":\"optically thin LTE at T_CO = 3000 K\",\"components\":\"2 epochs, both lower limits; most constraining (1985 Apr), Table 11\",\"evidence\":{\"page\":21,\"location\":\"Table 11\",\"quote\":\"1985 Apr >6.9 xlO' 9\"}},{\"kind\":\"rotational_temperature\",\"value\":\"3000\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"optically thin lines, high-J population\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"roughly in excess of 7^ot = 3000 K are required to populate\"}},{\"kind\":\"other\",\"value\":\"2000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K (vibrational temperature)\",\"method\":\"relative band strengths\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"tional temperatures in the range 2000 K < 7^ib < 5000 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"Sect. III c(iv)\",\"quote\":\"First-overtone CO emission is present in the spectra of\\n\\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\\n\\n1359, and BI Cru.\"}},{\"target\":\"GG Car\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=2-0\",\"v=3-1\",\"v=4-2\"],\"region\":\"circumstellar dense low-excitation region\",\"facility\":\"MSO CIGS\",\"observations\":[0],\"quantities\":[{\"kind\":\"mass\",\"value\":\"2.9e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"optically thin LTE at T_CO = 3000 K\",\"components\":\"1984 Apr epoch, Table 11\",\"evidence\":{\"page\":21,\"location\":\"Table 11\",\"quote\":\"2.9 x 10 -9\"}},{\"kind\":\"other\",\"value\":\"2000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K (vibrational temperature)\",\"method\":\"relative band strengths\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"tional temperatures in the range 2000 K < 7^ib < 5000 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"Sect. III c(iv)\",\"quote\":\"First-overtone CO emission is present in the spectra of\\n\\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\\n\\n1359, and BI Cru.\"}},{\"target\":\"He 3-1359\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=2-0\",\"v=3-1\",\"v=4-2\"],\"region\":\"circumstellar dense low-excitation region\",\"facility\":\"MSO CIGS; AAT FIGS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"3000\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"optically thin lines, high-J population\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"roughly in excess of 7^ot = 3000 K are required to populate\"}},{\"kind\":\"other\",\"value\":\"2000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K (vibrational temperature)\",\"method\":\"relative band strengths\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"tional temperatures in the range 2000 K < 7^ib < 5000 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"Sect. III c(iv)\",\"quote\":\"The higher signal-to-noise ratio FIGS spec-\\n\\ntrum of He 3-1359 in Figure 3 shows the CO band-head emis-\\n\\nsion structure more clearly for this object.\"}},{\"target\":\"BI Cru\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=2-0\",\"v=3-1\",\"v=4-2\"],\"region\":\"circumstellar dense low-excitation region\",\"facility\":\"MSO CIGS\",\"observations\":[0],\"quantities\":[{\"kind\":\"mass\",\"value\":\"8.1e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"optically thin LTE at T_CO = 3000 K\",\"components\":\"single epoch, Table 11\",\"evidence\":{\"page\":21,\"location\":\"Table 11\",\"quote\":\"8.1 x HT 9\"}},{\"kind\":\"rotational_temperature\",\"value\":\"3000\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"optically thin lines, high-J population\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"roughly in excess of 7^ot = 3000 K are required to populate\"}},{\"kind\":\"other\",\"value\":\"2000 - 5000\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K (vibrational temperature)\",\"method\":\"relative band strengths\",\"evidence\":{\"page\":15,\"location\":\"Sect. III c(iv)\",\"quote\":\"tional temperatures in the range 2000 K < 7^ib < 5000 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"Sect. III c(iv)\",\"quote\":\"First-overtone CO emission is present in the spectra of\\n\\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\\n\\n1359, and BI Cru.\"}},{\"target\":\"AG Car\",\"species\":\"H2\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"S(1)\"],\"region\":\"brightest knot of AG Car ring, ~15\\\" SW of star\",\"facility\":\"MSO CIGS\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"6e-19\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"W cm-2\",\"method\":\"3 sigma upper limit\",\"evidence\":{\"page\":16,\"location\":\"Sect. III c(vi)\",\"quote\":\"no H2 S(l) line emission was seen to a 3 <j upper limit of 6 x 10~ 19 Wem -2 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":16,\"location\":\"Sect. III c(vi)\",\"quote\":\"H i Bry, P?» [Fe n] 1.644 /xm, and He i 1.083 /xm emission were detected, but no H2 S(l) line emission was seen to a 3 <j upper limit of 6 x 10~ 19 Wem -2 .\"}}],\"stellar_parameters\":[{\"target\":\"AG Car\",\"param\":\"distance\",\"value\":\"2.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.5,\"origin\":\"adopted\",\"cited\":\"Thé, Bakker, and Antalova 1980\",\"note\":\"Carina clusters distance\"},{\"target\":\"AG Car\",\"param\":\"teff\",\"value\":\"25,000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":25000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"minimum state\"},{\"target\":\"AG Car\",\"param\":\"mass_loss_rate\",\"value\":\"8e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000008,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from 10 µm free-free flux\"},{\"target\":\"AG Car\",\"param\":\"expansion_velocity\",\"value\":\"290\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":290,\"origin\":\"adopted\",\"cited\":\"Bensammar et al 1981\",\"note\":\"terminal wind velocity\"},{\"target\":\"HR Car\",\"param\":\"teff\",\"value\":\"20,000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":20000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"HR Car\",\"param\":\"mass_loss_rate\",\"value\":\"3e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":3e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from Br gamma flux\"},{\"target\":\"CPD -52°9243\",\"param\":\"distance\",\"value\":\"3.1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.1,\"origin\":\"adopted\",\"cited\":\"Swings 1981\",\"note\":\"\"},{\"target\":\"CPD -52°9243\",\"param\":\"teff\",\"value\":\"15,000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":15000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"uncertain\"},{\"target\":\"CPD -52°9243\",\"param\":\"expansion_velocity\",\"value\":\"300\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":300,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"CPD -57°2874\",\"param\":\"teff\",\"value\":\"15,000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":15000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"CPD -57°2874\",\"param\":\"expansion_velocity\",\"value\":\"200\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":200,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"GG Car\",\"param\":\"distance\",\"value\":\"2.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Carina cluster distance\"},{\"target\":\"GG Car\",\"param\":\"teff\",\"value\":\"15,000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":15000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"GG Car\",\"param\":\"binarity\",\"value\":\"eclipsing binary, period 31.020 days\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hernandez et al 1981; Gosset et al 1985\",\"note\":\"\"},{\"target\":\"He 3-1359\",\"param\":\"spectral_type\",\"value\":\"~B8\",\"unit\":\"\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Carlson and Henize 1979\",\"note\":\"\"},{\"target\":\"He 3-1359\",\"param\":\"distance\",\"value\":\"2\",\"unit\":\"kpc\",\"limit\":\"lower\",\"numeric\":2,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"He 3-1359\",\"param\":\"expansion_velocity\",\"value\":\"216\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":216,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"shell expansion velocity\"},{\"target\":\"BI Cru\",\"param\":\"teff\",\"value\":\"25,000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":25000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"uncertain\"},{\"target\":\"BI Cru\",\"param\":\"distance\",\"value\":\"4.4\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":4.4,\"origin\":\"adopted\",\"cited\":\"Whitelock et al. 1983b\",\"note\":\"from Mira period\"},{\"target\":\"BI Cru\",\"param\":\"binarity\",\"value\":\"possibly symbiotic (Mira companion)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1988ApJ...324.1071M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New near-infrared spectra show circumstellar CO first-overtone band-head emission in several luminous early-type emission-line stars (LBVs and B[e] supergiants).",
+   "evidence": {
+    "page": 14,
+    "location": "Sect. III c(iv)",
+    "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 14
+   }
+  },
+  "targets": [
+   "HR Car",
+   "CPD -52°9243",
+   "CPD -57°2874",
+   "GG Car",
+   "He 3-1359",
+   "BI Cru",
+   "AG Car"
+  ],
+  "paper_notes": "The paper presents 1.0-2.5 µm spectra (MSO CIGS and AAT FIGS) of 13 early-type emission-line stars. It detects CO first-overtone band-head emission in six of them, gives CO masses and temperatures, and reports a non-detection of H2 S(1) in the AG Car ring. CO upper limits that appear only in the garbled Table 3 for other stars (AG Car, HD 316285, η Car) were not extracted because the cells cannot be reliably assigned to a star.",
+  "observations": [
+   {
+    "targets": [
+     "HR Car",
+     "CPD -52°9243",
+     "CPD -57°2874",
+     "GG Car",
+     "He 3-1359",
+     "BI Cru",
+     "AG Car"
+    ],
+    "facility": "Mount Stromlo 74-inch telescope, cooled infrared grating spectrometer (CIGS), R~500",
+    "spectral_coverage": "1.0-2.5 µm",
+    "sensitivity": "",
+    "beam": "13\" x 13\" aperture",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "Spectra of these stars in the wavelength range 1.0-2.5 ^m"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "HR Car",
+     "He 3-1359",
+     "CPD -57°2874",
+     "CPD -52°9243"
+    ],
+    "facility": "AAT FIGS (H and K)",
+    "spectral_coverage": "H and K windows",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 11,
+     "location": "Fig. 3 caption",
+     "quote": "Spectra in the H and K windows obtained with FIGS on the AAT."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 11
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HR Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2",
+     "second overtone (1.6 um), not detected"
+    ],
+    "region": "circumstellar low-excitation dense region; variable (absent in 1985-1986 spectra)",
+    "facility": "MSO CIGS; AAT FIGS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "8.4e-10 - 1.4e-9",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "2 epochs (1984 Mar, 1984 Jun), Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "8.4 x 10 -10"
+      },
+      "evidence_max": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1.4 x 10~ 9"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted T_CO for optically thin LTE mass estimate",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "CO gas is optically thin and in LTE at Tco = 3000 K are listed"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e-7 - 2e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun (gas mass associated with CO emission)",
+      "method": "solar C and O abundances",
+      "components": "2 epochs (1984 Mar, 1984 Jun), Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1. x KT 7"
+      },
+      "evidence_max": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "2. x 1(T 7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 15,
+     "location": "Sect. III c(iv)",
+     "quote": "CO emis-\n\nsion of the same strength and character as in 1984 March was\n\nagain seen in 1984 June in HR Car"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 15
+     },
+     "values": [
+      {
+       "value": "8.4e-10 - 1.4e-9",
+       "tokens": [
+        "8.4",
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 21
+       }
+      },
+      {
+       "value": "2000 - 5000",
+       "tokens": [
+        "2000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-7 - 2e-7",
+       "tokens": [
+        "10-7",
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 21
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "CPD -52°9243",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2",
+     "second overtone (1.6 um), not detected"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "1.2e-8 - 1.4e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "2 epochs, Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1.2 x HT 8"
+      },
+      "evidence_max": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1.4 x 10 -8"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "optically thin lines, high-J population",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "roughly in excess of 7^ot = 3000 K are required to populate"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted T_CO for optically thin LTE mass estimate",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "CO gas is optically thin and in LTE at Tco = 3000 K are listed"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e-6 - 2e-6",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun (gas mass associated with CO emission)",
+      "method": "solar C and O abundances",
+      "components": "2 epochs (1984 Jul, 1985 Apr), Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1. x KT 6"
+      },
+      "evidence_max": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "2. x 10 -6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": [
+      {
+       "value": "1.2e-8 - 1.4e-8",
+       "tokens": [
+        "1.2",
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 21
+       }
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2000 - 5000",
+       "tokens": [
+        "2000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-6 - 2e-6",
+       "tokens": [
+        "10-6",
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 21
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "CPD -57°2874",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2",
+     "second overtone (1.6 um), not detected"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "6.9e-9",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "2 epochs, both lower limits; most constraining (1985 Apr), Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1985 Apr >6.9 xlO' 9"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "optically thin lines, high-J population",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "roughly in excess of 7^ot = 3000 K are required to populate"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted T_CO for optically thin LTE mass estimate",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "CO gas is optically thin and in LTE at Tco = 3000 K are listed"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "8e-7",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun (gas mass associated with CO emission)",
+      "method": "solar C and O abundances",
+      "components": "2 epochs, both lower limits; most constraining (1985 Apr), Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": ">8. x KT 7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": [
+      {
+       "value": "6.9e-9",
+       "tokens": [
+        "6.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2000 - 5000",
+       "tokens": [
+        "2000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8e-7",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "GG Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2",
+     "second overtone (1.6 um), not detected"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "2.9e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "1984 Apr epoch, Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "2.9 x 10 -9"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted T_CO for optically thin LTE mass estimate",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "CO gas is optically thin and in LTE at Tco = 3000 K are listed"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (gas mass associated with CO emission)",
+      "method": "solar C and O abundances",
+      "components": "1984 Apr epoch, Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "3. x 10\" 7"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": [
+      {
+       "value": "2.9e-9",
+       "tokens": [
+        "2.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2000 - 5000",
+       "tokens": [
+        "2000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e-7",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "He 3-1359",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2",
+     "second overtone (1.6 um), not detected"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS; AAT FIGS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "optically thin lines, high-J population",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "roughly in excess of 7^ot = 3000 K are required to populate"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "The higher signal-to-noise ratio FIGS spec-\n\ntrum of He 3-1359 in Figure 3 shows the CO band-head emis-\n\nsion structure more clearly for this object."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": [
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2000 - 5000",
+       "tokens": [
+        "2000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "BI Cru",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2",
+     "second overtone (1.6 um), not detected"
+    ],
+    "region": "circumstellar dense low-excitation region",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "8.1e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "optically thin LTE at T_CO = 3000 K",
+      "components": "single epoch, Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "8.1 x HT 9"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "optically thin lines, high-J population",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "roughly in excess of 7^ot = 3000 K are required to populate"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2000 - 5000",
+      "error": "",
+      "limit": "range",
+      "unit": "K (vibrational temperature)",
+      "method": "relative band strengths",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "3000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted T_CO for optically thin LTE mass estimate",
+      "evidence": {
+       "page": 15,
+       "location": "Sect. III c(iv)",
+       "quote": "CO gas is optically thin and in LTE at Tco = 3000 K are listed"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (gas mass associated with CO emission)",
+      "method": "solar C and O abundances",
+      "components": "single epoch, Table 11",
+      "evidence": {
+       "page": 21,
+       "location": "Table 11",
+       "quote": "1. x 10\" 6"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 14,
+     "location": "Sect. III c(iv)",
+     "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 14
+     },
+     "values": [
+      {
+       "value": "8.1e-9",
+       "tokens": [
+        "8.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2000 - 5000",
+       "tokens": [
+        "2000",
+        "5000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3000",
+       "tokens": [
+        "3000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 15
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-6",
+       "tokens": [
+        "10-6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 21
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "AG Car",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(1)"
+    ],
+    "region": "brightest knot of AG Car ring, ~15\" SW of star",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "6e-19",
+      "error": "",
+      "limit": "upper",
+      "unit": "W cm-2",
+      "method": "3 sigma upper limit",
+      "evidence": {
+       "page": 16,
+       "location": "Sect. III c(vi)",
+       "quote": "no H2 S(l) line emission was seen to a 3 <j upper limit of 6 x 10~ 19 Wem -2 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. III c(vi)",
+     "quote": "H i Bry, P?» [Fe n] 1.644 /xm, and He i 1.083 /xm emission were detected, but no H2 S(l) line emission was seen to a 3 <j upper limit of 6 x 10~ 19 Wem -2 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": [
+      {
+       "value": "6e-19",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 16
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HR Car",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(1)"
+    ],
+    "region": "",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. III c(vi)",
+     "quote": "This emission is not seen in any\n\nof our spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "CPD -52°9243",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(1)"
+    ],
+    "region": "",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. III c(vi)",
+     "quote": "This emission is not seen in any\n\nof our spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "CPD -57°2874",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(1)"
+    ],
+    "region": "",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. III c(vi)",
+     "quote": "This emission is not seen in any\n\nof our spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "GG Car",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(1)"
+    ],
+    "region": "",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. III c(vi)",
+     "quote": "This emission is not seen in any\n\nof our spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "He 3-1359",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(1)"
+    ],
+    "region": "",
+    "facility": "MSO CIGS; AAT FIGS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. III c(vi)",
+     "quote": "This emission is not seen in any\n\nof our spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "BI Cru",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(1)"
+    ],
+    "region": "",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 16,
+     "location": "Sect. III c(vi)",
+     "quote": "This emission is not seen in any\n\nof our spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 16
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "BI Cru",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "near-IR absorption bands"
+    ],
+    "region": "putative late-type companion",
+    "facility": "MSO CIGS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Appendix (BI Cru)",
+     "quote": "there is no evidence (such as H20 or CO absorption) for"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 26
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AG Car",
+    "param": "distance",
+    "value": "2.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "Thé, Bakker, and Antalova 1980",
+    "note": "Carina clusters distance",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "teff",
+    "value": "25,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 25000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "minimum state",
+    "audit": {
+     "tokens": [
+      "25000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "mass_loss_rate",
+    "value": "8e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from 10 µm free-free flux",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "expansion_velocity",
+    "value": "290",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 290,
+    "origin": "adopted",
+    "cited": "Bensammar et al 1981",
+    "note": "terminal wind velocity",
+    "audit": {
+     "tokens": [
+      "290"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR Car",
+    "param": "teff",
+    "value": "20,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR Car",
+    "param": "mass_loss_rate",
+    "value": "3e-7",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from Br gamma flux",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD -52°9243",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "adopted",
+    "cited": "Swings 1981",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD -52°9243",
+    "param": "teff",
+    "value": "15,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "uncertain",
+    "audit": {
+     "tokens": [
+      "15000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD -52°9243",
+    "param": "expansion_velocity",
+    "value": "300",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 300,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD -57°2874",
+    "param": "teff",
+    "value": "15,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "15000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD -57°2874",
+    "param": "expansion_velocity",
+    "value": "200",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 200,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GG Car",
+    "param": "distance",
+    "value": "2.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Carina cluster distance",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GG Car",
+    "param": "teff",
+    "value": "15,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 15000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "15000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GG Car",
+    "param": "binarity",
+    "value": "eclipsing binary, period 31.020 days",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hernandez et al 1981; Gosset et al 1985",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "He 3-1359",
+    "param": "spectral_type",
+    "value": "~B8",
+    "unit": "",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Carlson and Henize 1979",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "He 3-1359",
+    "param": "distance",
+    "value": "2",
+    "unit": "kpc",
+    "limit": "lower",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "He 3-1359",
+    "param": "expansion_velocity",
+    "value": "216",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 216,
+    "origin": "adopted",
+    "cited": "",
+    "note": "shell expansion velocity",
+    "audit": {
+     "tokens": [
+      "216"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BI Cru",
+    "param": "teff",
+    "value": "25,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 25000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "uncertain",
+    "audit": {
+     "tokens": [
+      "25000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BI Cru",
+    "param": "distance",
+    "value": "4.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.4,
+    "origin": "adopted",
+    "cited": "Whitelock et al. 1983b",
+    "note": "from Mira period",
+    "audit": {
+     "tokens": [
+      "4.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BI Cru",
+    "param": "binarity",
+    "value": "possibly symbiotic (Mira companion)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "spectral_type",
+    "value": "S Doradus variable",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wolf and Stahl 1982",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AG Car",
+    "param": "expansion_velocity",
+    "value": "455",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 455,
+    "origin": "adopted",
+    "cited": "Johnson 1982",
+    "note": "alternative terminal wind velocity",
+    "audit": {
+     "tokens": [
+      "455"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR Car",
+    "param": "luminosity",
+    "value": "6.2",
+    "unit": "log L/L_sun",
+    "limit": "lower",
+    "numeric": 6.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "only CO star with luminosity in excess of log L/L_sun ~ 6.2",
+    "audit": {
+     "tokens": [
+      "6.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD -52°9243",
+    "param": "spectral_type",
+    "value": "B[e]",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Swings 1981",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BI Cru",
+    "param": "teff",
+    "value": "16,000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 16000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from UBV colours; not adopted",
+    "audit": {
+     "tokens": [
+      "16000"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "HR Car",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from HR diagram position",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD -52°9243",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from HR diagram position",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CPD -57°2874",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from HR diagram position",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "GG Car",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from HR diagram position",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BI Cru",
+    "param": "initial_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from HR diagram position",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1988,
+ "audit_summary": {
+  "exact": 14
+ }
+}

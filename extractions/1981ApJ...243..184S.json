@@ -1,0 +1,982 @@
+{
+ "bibcode": "1981ApJ...243..184S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "9a811c33b20ecf54ad6d7a90df0a5b6ee811a266d423c9209c748b21737eb9df",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 61191,
+    "sha256": "57978951b6c7cfd2c56c2d166f8635034f875407296ee4bf4062ae50a7d842dd"
+   }
+  },
+  "source_sha256": "57978951b6c7cfd2c56c2d166f8635034f875407296ee4bf4062ae50a7d842dd",
+  "started": "2026-10-26T15:00:59+00:00",
+  "finished": "2026-10-26T15:02:00+00:00",
+  "conversation_id": "771a1abe-95cc-4dcc-9959-aa500712d0f1",
+  "usage": {
+   "input_tokens": 33738,
+   "output_tokens": 4135,
+   "thinking_tokens": 1303,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 28949,
+   "total_tokens": 37873,
+   "cost_usd": 0.31525739999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-26T15:01:31+00:00",
+    "seconds": 32.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "771a1abe-95cc-4dcc-9959-aa500712d0f1",
+    "usage": {
+     "input_tokens": 33738,
+     "output_tokens": 4135,
+     "thinking_tokens": 1303,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 28949,
+     "total_tokens": 37873,
+     "cost_usd": 0.31525739999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "4cae6aa0a27c5f66c2d68d3fcfdbbd6d5987dfb50025904820a5a287994fded2",
+   "notes": "Added CO column density range (Table 1) and assumed CO/13CO isotope ratio of 40, plus distance range, alternative mass-loss range, age range, angular shell radius and nebular systemic velocity.",
+   "added": [
+    "quantity HD 56925 CO column_density=11.2e16 - 23.0e16",
+    "quantity HD 56925 CO isotopic_ratio=40",
+    "parameter HD 56925 distance=4-6.9",
+    "parameter HD 56925 mass_loss_rate=5e-7 - 2e-5",
+    "parameter HD 56925 age=3e4 - 2e5",
+    "parameter HD 56925 shell_size=160",
+    "parameter HD 56925 systemic_velocity=53 ± 8"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-26T15:02:00+00:00",
+     "seconds": 28.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "73678595-80eb-46ee-bca3-5de93929b85f",
+     "usage": {
+      "input_tokens": 60701,
+      "output_tokens": 3118,
+      "thinking_tokens": 1616,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 57392,
+      "total_tokens": 63819,
+      "cost_usd": 0.5221654
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1981ApJ...243..184S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own CO and 13CO observations of molecular clouds that it argues are interacting with, and partly swept up by, the wind bubble of the Wolf-Rayet star HD 56925, plus an H2O maser search.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. I",
+    "quote": "Microwave spectral line CO and 13 CO observa-\n\ntions demonstrate that the stellar wind shell is strongly\n\ninteracting with neutral molecular clouds."
+   }
+  },
+  "targets": [
+   "HD 56925"
+  ],
+  "paper_notes": "The paper reports NRAO 11 m CO and 13CO mapping of molecular clouds associated with the Wolf-Rayet ring nebula NGC 2359 (around HD 56925), and a Haystack H2O maser search that found nothing. Table 1 is badly garbled in the source text, so only the excitation temperatures, which can be identified, and the total cloud mass from the text were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "HD 56925"
+    ],
+    "facility": "NRAO 11 m, CO J=1-0 (115 GHz) and 13CO (110 GHz)",
+    "spectral_coverage": "CO (115 GHz) and 13 CO (110 GHz)",
+    "sensitivity": "",
+    "beam": "~ 11 (FWHM)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. IIa",
+     "quote": "Initial CO (115 GHz) and 13 CO (110 GHz) observa-\n\ntions were made during 1977 October and 1978 February."
+    }
+   },
+   {
+    "targets": [
+     "HD 56925"
+    ],
+    "facility": "Haystack 36.6 m, K band",
+    "spectral_coverage": "22.23508 GHz",
+    "sensitivity": "ATrms = 0.06 K; limit 3.4 Jy",
+    "beam": "~ 1'.5",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. IIc",
+     "quote": "observations of the water maser\n\nline at 22.23508 GHz were made during 1980 January"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 56925",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "three molecular clouds at LSR velocities of 37, 54 and 67 km/s along the eastern periphery of the nebula; the 37 km/s cloud is possibly swept up by the wind shell",
+    "facility": "NRAO 11 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "900",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun",
+      "method": "CO column densities converted to H2 (Dickman 1978); total for the molecular clouds",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. V",
+       "quote": "The mass of the region is apparently dominated by the\n\nmolecular clouds (> 900 M0)."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "9.0 - 12.0",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "two-level model of Martin and Barrett (1978)",
+      "components": "4 positions, Table 1 (T10 row, garbled extraction)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "12.0"
+      },
+      "evidence_max": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "9.0"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. IIIb",
+     "quote": "These observations are the first CO detections toward a stellar wind shell nebula."
+    }
+   },
+   {
+    "target": "HD 56925",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "molecular clouds at 37, 54 and 67 km/s",
+    "facility": "NRAO 11 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "9.0 - 12.0",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "two-level model of Martin and Barrett (1978)",
+      "components": "4 positions, Table 1 (T10 row, garbled extraction)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "12.0"
+      },
+      "evidence_max": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "9.0"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. IIIb",
+     "quote": "Notice that the 13 CO to CO intensity ratio is\n\n< 1:10 in the 54 and 67 km s \\_ 1 clouds-unusually low\n\nfor molecular clouds."
+    }
+   },
+   {
+    "target": "HD 56925",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "22.23508 GHz"
+    ],
+    "region": "10' x 10' area around the nebula",
+    "facility": "Haystack 36.6 m",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.4",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy",
+      "method": "flux density limit; ATrms = 0.06 K, 0.9 km/s resolution, ~1.5' beam",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. IIc",
+       "quote": "In all cases no H20\n\nmaser emission was detected to a limit of 3.4 Jy."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. IIc",
+     "quote": "In all cases no H20\n\nmaser emission was detected to a limit of 3.4 Jy."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 56925",
+    "param": "spectral_type",
+    "value": "WN5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Smith 1968",
+    "note": ""
+   },
+   {
+    "target": "HD 56925",
+    "param": "teff",
+    "value": "53,600",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 53600,
+    "origin": "adopted",
+    "cited": "Morton 1973",
+    "note": ""
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "compromise within the 4-6.9 kpc range"
+   },
+   {
+    "target": "HD 56925",
+    "param": "mass_loss_rate",
+    "value": "7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from VLA 6 cm non-detection, (D/5 kpc)^3/2"
+   },
+   {
+    "target": "HD 56925",
+    "param": "mass_loss_rate",
+    "value": "2e-8 - 2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 2e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Castor, McCray & Weaver model"
+   },
+   {
+    "target": "HD 56925",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell radial expansion, tentatively adopted"
+   },
+   {
+    "target": "HD 56925",
+    "param": "expansion_velocity",
+    "value": "2500",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Johnson 1980",
+    "note": "stellar wind terminal velocity"
+   },
+   {
+    "target": "HD 56925",
+    "param": "shell_mass",
+    "value": "16",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ionized shell, from VLA"
+   },
+   {
+    "target": "HD 56925",
+    "param": "shell_size",
+    "value": "3.8",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean shell radius at 5 kpc"
+   },
+   {
+    "target": "HD 56925",
+    "param": "age",
+    "value": "7.6e4",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 76000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of the shell"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1981ApJ...243..184S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own CO and 13CO observations of molecular clouds that it argues are interacting with, and partly swept up by, the wind bubble of the Wolf-Rayet star HD 56925, plus an H2O maser search.\",\"evidence\":{\"page\":2,\"location\":\"Sect. I\",\"quote\":\"Microwave spectral line CO and 13 CO observa-\\n\\ntions demonstrate that the stellar wind shell is strongly\\n\\ninteracting with neutral molecular clouds.\"}},\"targets\":[\"HD 56925\"],\"paper_notes\":\"The paper reports NRAO 11 m CO and 13CO mapping of molecular clouds associated with the Wolf-Rayet ring nebula NGC 2359 (around HD 56925), and a Haystack H2O maser search that found nothing. Table 1 is badly garbled in the source text, so only the excitation temperatures, which can be identified, and the total cloud mass from the text were extracted.\",\"observations\":[{\"targets\":[\"HD 56925\"],\"facility\":\"NRAO 11 m, CO J=1-0 (115 GHz) and 13CO (110 GHz)\",\"spectral_coverage\":\"CO (115 GHz) and 13 CO (110 GHz)\",\"sensitivity\":\"\",\"beam\":\"~ 11 (FWHM)\",\"evidence\":{\"page\":2,\"location\":\"Sect. IIa\",\"quote\":\"Initial CO (115 GHz) and 13 CO (110 GHz) observa-\\n\\ntions were made during 1977 October and 1978 February.\"}},{\"targets\":[\"HD 56925\"],\"facility\":\"Haystack 36.6 m, K band\",\"spectral_coverage\":\"22.23508 GHz\",\"sensitivity\":\"ATrms = 0.06 K; limit 3.4 Jy\",\"beam\":\"~ 1'.5\",\"evidence\":{\"page\":2,\"location\":\"Sect. IIc\",\"quote\":\"observations of the water maser\\n\\nline at 22.23508 GHz were made during 1980 January\"}}],\"records\":[{\"target\":\"HD 56925\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"three molecular clouds at LSR velocities of 37, 54 and 67 km/s along the eastern periphery of the nebula; the 37 km/s cloud is possibly swept up by the wind shell\",\"facility\":\"NRAO 11 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"mass\",\"value\":\"900\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"M_sun\",\"method\":\"CO column densities converted to H2 (Dickman 1978); total for the molecular clouds\",\"evidence\":{\"page\":12,\"location\":\"Sect. V\",\"quote\":\"The mass of the region is apparently dominated by the\\n\\nmolecular clouds (> 900 M0).\"}},{\"kind\":\"excitation_temperature\",\"value\":\"9.0 - 12.0\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"two-level model of Martin and Barrett (1978)\",\"components\":\"4 positions, Table 1 (T10 row, garbled extraction)\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"12.0\"},\"evidence_max\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"9.0\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. IIIb\",\"quote\":\"These observations are the first CO detections toward a stellar wind shell nebula.\"}},{\"target\":\"HD 56925\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"molecular clouds at 37, 54 and 67 km/s\",\"facility\":\"NRAO 11 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"9.0 - 12.0\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"two-level model of Martin and Barrett (1978)\",\"components\":\"4 positions, Table 1 (T10 row, garbled extraction)\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"12.0\"},\"evidence_max\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"9.0\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. IIIb\",\"quote\":\"Notice that the 13 CO to CO intensity ratio is\\n\\n< 1:10 in the 54 and 67 km s \\\\_ 1 clouds-unusually low\\n\\nfor molecular clouds.\"}},{\"target\":\"HD 56925\",\"species\":\"H2O\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"22.23508 GHz\"],\"region\":\"10' x 10' area around the nebula\",\"facility\":\"Haystack 36.6 m\",\"observations\":[1],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"3.4\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy\",\"method\":\"flux density limit; ATrms = 0.06 K, 0.9 km/s resolution, ~1.5' beam\",\"evidence\":{\"page\":3,\"location\":\"Sect. IIc\",\"quote\":\"In all cases no H20\\n\\nmaser emission was detected to a limit of 3.4 Jy.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. IIc\",\"quote\":\"In all cases no H20\\n\\nmaser emission was detected to a limit of 3.4 Jy.\"}}],\"stellar_parameters\":[{\"target\":\"HD 56925\",\"param\":\"spectral_type\",\"value\":\"WN5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Smith 1968\",\"note\":\"\"},{\"target\":\"HD 56925\",\"param\":\"teff\",\"value\":\"53,600\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":53600,\"origin\":\"adopted\",\"cited\":\"Morton 1973\",\"note\":\"\"},{\"target\":\"HD 56925\",\"param\":\"distance\",\"value\":\"5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"compromise within the 4-6.9 kpc range\"},{\"target\":\"HD 56925\",\"param\":\"mass_loss_rate\",\"value\":\"7e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":0.00007,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from VLA 6 cm non-detection, (D/5 kpc)^3/2\"},{\"target\":\"HD 56925\",\"param\":\"mass_loss_rate\",\"value\":\"2e-8 - 2e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":2e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Castor, McCray & Weaver model\"},{\"target\":\"HD 56925\",\"param\":\"expansion_velocity\",\"value\":\"30\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":30,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"shell radial expansion, tentatively adopted\"},{\"target\":\"HD 56925\",\"param\":\"expansion_velocity\",\"value\":\"2500\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"Johnson 1980\",\"note\":\"stellar wind terminal velocity\"},{\"target\":\"HD 56925\",\"param\":\"shell_mass\",\"value\":\"16\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":16,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"ionized shell, from VLA\"},{\"target\":\"HD 56925\",\"param\":\"shell_size\",\"value\":\"3.8\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"mean shell radius at 5 kpc\"},{\"target\":\"HD 56925\",\"param\":\"age\",\"value\":\"7.6e4\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":76000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"dynamical age of the shell\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1981ApJ...243..184S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own CO and 13CO observations of molecular clouds that it argues are interacting with, and partly swept up by, the wind bubble of the Wolf-Rayet star HD 56925, plus an H2O maser search.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. I",
+    "quote": "Microwave spectral line CO and 13 CO observa-\n\ntions demonstrate that the stellar wind shell is strongly\n\ninteracting with neutral molecular clouds."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "HD 56925"
+  ],
+  "paper_notes": "The paper reports NRAO 11 m CO and 13CO mapping of molecular clouds associated with the Wolf-Rayet ring nebula NGC 2359 (around HD 56925), and a Haystack H2O maser search that found nothing. Table 1 is badly garbled in the source text, so only the excitation temperatures, which can be identified, and the total cloud mass from the text were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "HD 56925"
+    ],
+    "facility": "NRAO 11 m, CO J=1-0 (115 GHz) and 13CO (110 GHz)",
+    "spectral_coverage": "CO (115 GHz) and 13 CO (110 GHz)",
+    "sensitivity": "",
+    "beam": "~ 11 (FWHM)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. IIa",
+     "quote": "Initial CO (115 GHz) and 13 CO (110 GHz) observa-\n\ntions were made during 1977 October and 1978 February."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "HD 56925"
+    ],
+    "facility": "Haystack 36.6 m, K band",
+    "spectral_coverage": "22.23508 GHz",
+    "sensitivity": "ATrms = 0.06 K; limit 3.4 Jy",
+    "beam": "~ 1'.5",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. IIc",
+     "quote": "observations of the water maser\n\nline at 22.23508 GHz were made during 1980 January"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 56925",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "three molecular clouds at LSR velocities of 37, 54 and 67 km/s along the eastern periphery of the nebula; the 37 km/s cloud is possibly swept up by the wind shell",
+    "facility": "NRAO 11 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "900",
+      "error": "",
+      "limit": "lower",
+      "unit": "M_sun",
+      "method": "CO column densities converted to H2 (Dickman 1978); total for the molecular clouds",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. V",
+       "quote": "The mass of the region is apparently dominated by the\n\nmolecular clouds (> 900 M0)."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "9.0 - 12.0",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "two-level model of Martin and Barrett (1978)",
+      "components": "4 positions, Table 1 (T10 row, garbled extraction)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "12.0"
+      },
+      "evidence_max": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "9.0"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "11.2e16 - 23.0e16",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "two-level model of Martin and Barrett (1978), assuming [CO]/[13CO] = 40",
+      "components": "3 positions with 13CO detections, Table 1 N(CO) row (garbled extraction); (2,0) only an upper limit",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "11.2"
+      },
+      "evidence_max": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "23.0"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "40",
+      "error": "",
+      "limit": "none",
+      "unit": "[CO]/[13CO]",
+      "method": "assumed",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. IIIb",
+       "quote": "[CO]/[ 13 CO] isotope ratio of 40."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. IIIb",
+     "quote": "These observations are the first CO detections toward a stellar wind shell nebula."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "900",
+       "tokens": [
+        "900"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.0 - 12.0",
+       "tokens": [
+        "9.0",
+        "12.0"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 6,
+        "note": "quote too short"
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "not_found",
+        "page": 6,
+        "note": "quote too short"
+       }
+      },
+      {
+       "value": "11.2e16 - 23.0e16",
+       "tokens": [
+        "11.2",
+        "23.0"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 6,
+        "note": "quote too short"
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "not_found",
+        "page": 6,
+        "note": "quote too short"
+       }
+      },
+      {
+       "value": "40",
+       "tokens": [
+        "40"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 56925",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "molecular clouds at 37, 54 and 67 km/s",
+    "facility": "NRAO 11 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "9.0 - 12.0",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "two-level model of Martin and Barrett (1978)",
+      "components": "4 positions, Table 1 (T10 row, garbled extraction)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "12.0"
+      },
+      "evidence_max": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "9.0"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. IIIb",
+     "quote": "Notice that the 13 CO to CO intensity ratio is\n\n< 1:10 in the 54 and 67 km s \\_ 1 clouds-unusually low\n\nfor molecular clouds."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "9.0 - 12.0",
+       "tokens": [
+        "9.0",
+        "12.0"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 6,
+        "note": "quote too short"
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "not_found",
+        "page": 6,
+        "note": "quote too short"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 56925",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "22.23508 GHz"
+    ],
+    "region": "10' x 10' area around the nebula",
+    "facility": "Haystack 36.6 m",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.4",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy",
+      "method": "flux density limit; ATrms = 0.06 K, 0.9 km/s resolution, ~1.5' beam",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. IIc",
+       "quote": "In all cases no H20\n\nmaser emission was detected to a limit of 3.4 Jy."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. IIc",
+     "quote": "In all cases no H20\n\nmaser emission was detected to a limit of 3.4 Jy."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3.4",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 56925",
+    "param": "spectral_type",
+    "value": "WN5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Smith 1968",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "teff",
+    "value": "53,600",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 53600,
+    "origin": "adopted",
+    "cited": "Morton 1973",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "53600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "compromise within the 4-6.9 kpc range",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "mass_loss_rate",
+    "value": "7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from VLA 6 cm non-detection, (D/5 kpc)^3/2",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "mass_loss_rate",
+    "value": "2e-8 - 2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 2e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Castor, McCray & Weaver model",
+    "audit": {
+     "tokens": [
+      "2",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell radial expansion, tentatively adopted",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "expansion_velocity",
+    "value": "2500",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Johnson 1980",
+    "note": "stellar wind terminal velocity",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "shell_mass",
+    "value": "16",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ionized shell, from VLA",
+    "audit": {
+     "tokens": [
+      "16"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "shell_size",
+    "value": "3.8",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean shell radius at 5 kpc",
+    "audit": {
+     "tokens": [
+      "3.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "age",
+    "value": "7.6e4",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 76000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical age of the shell",
+    "audit": {
+     "tokens": [
+      "7.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "distance",
+    "value": "4-6.9",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 5.45,
+    "origin": "adopted",
+    "cited": "Peimbert, Torres-Peimbert, and Rayo 1978",
+    "note": "range of distance estimates",
+    "audit": {
+     "tokens": [
+      "4",
+      "6.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "mass_loss_rate",
+    "value": "5e-7 - 2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 1e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "model without hot layer (Steigman, Strittmatter & Williams 1975)",
+    "audit": {
+     "tokens": [
+      "5",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "age",
+    "value": "3e4 - 2e5",
+    "unit": "yr",
+    "limit": "range",
+    "numeric": 76000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical shell age range from uncertainties in distance and expansion velocity",
+    "audit": {
+     "tokens": [
+      "3",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "shell_size",
+    "value": "160",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean angular radius of the bubble",
+    "audit": {
+     "tokens": [
+      "160"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 56925",
+    "param": "systemic_velocity",
+    "value": "53 ± 8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 53,
+    "origin": "adopted",
+    "cited": "Pismis, Recillas-Cruz, and Hasse 1977",
+    "note": "mean nebular LSR velocity from Halpha",
+    "audit": {
+     "tokens": [
+      "53",
+      "8"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1981,
+ "audit_summary": {
+  "exact": 3
+ }
+}
