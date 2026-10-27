@@ -28,6 +28,15 @@ Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios
   types were mapped from a garbled Table 1 by list order; η Per and λ Vel cite "simbad".
   (c) α Ori: the detection quote and the band range (n = 0–9). Quotes change through
   `amend.py`.
+- [ ] **Independent audit of the papers OCR'd by the atlas** (`scan_ocr_local`, status review,
+  eleventh decision). Their quotes were checked only against our Tesseract text, which misreads
+  subscripts, superscripts and Greek letters (C2 read as "C,", H2 as "H,", α as "a"). For every
+  included record, check species, transitions, star names and values on the scan, by someone
+  other than the extraction: 1976A&A....50..153G, 1979AJ.....84.1200C, 1983A&A...117..127G,
+  1984A&A...138..194U, 1984A&A...140...24L, 1986Ap&SS.121..357L, 1986JRASC..80..268U,
+  1989Ap&SS.157....3E, 1994A&A...285..247B, 1994ApJ...428..329C, 1995Ap&SS.224..271S,
+  1995ApJ...448..416M, 1995ApJ...448..426S, 1995ApJ...450L..67M, 1996ApJ...470..597M,
+  1997Ap&SS.251...55R, 1998Ap&SS.255..293T, 1998IrAJ...25....7R, 1998IrAJ...25...43N.
 
 ## Later
 

@@ -4,12 +4,15 @@ A scanned page is a picture of print, so its text layer (if any) was made by OCR
 not printed. The audit matches quotes against the text layer, so for a scan it
 checks the OCR text rather than what the paper printed. Deterministic, offline,
 from poppler (`pdfimages`, `pdfinfo`, `pdftotext`):
-  a page is scanned when its images cover most of it;
+  a page is scanned when its images cover most of it, or when it has no text at
+  all (a scan cut into strips, 1998Ap&SS.255..293T, covers under half the page);
   a paper is a scan when most of its pages are scanned.
 Sources:
   text_layer     typeset PDF: the text is what the paper printed
   scan_ocr       scanned, with a text layer from OCR (often added by the publisher)
   scan_no_text   scanned, no text layer: nothing to extract until it is OCR'd
+  scan_ocr_local scanned without a text layer, OCR'd by the atlas (OCRmyPDF + Tesseract) into
+                 corpus/pdf_ocr/; the text is read from that copy (status review, eleventh decision)
 Recorded in corpus/text_sources.json by pdf_to_text.py and extract.py; read by
 pdf_to_md.py, extract.py and build_site.py.
 
@@ -27,6 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "corpus" / "text_sources.json"
 PDF_DIR = ROOT / "corpus" / "pdf"
+OCR_DIR = ROOT / "corpus" / "pdf_ocr"  # OCR copies of scans without a text layer, made by the atlas
 _LOCK = threading.Lock()  # extract.py records from several worker threads
 
 SCAN_COVER = 0.6   # fraction of a page covered by images for it to count as scanned
@@ -35,6 +39,7 @@ SOURCE_LABEL = {
     "text_layer": "typeset text",
     "scan_ocr": "scan, OCR text layer",
     "scan_no_text": "scan, no text layer",
+    "scan_ocr_local": "scan, OCR by the atlas",
 }
 
 
@@ -67,7 +72,7 @@ def image_cover(pdf: Path, sizes: list[tuple[float, float]]) -> list[float]:
 def classify(cover: list[float], chars: list[int]) -> dict:
     """The paper's source from per-page image cover and text characters."""
     n = len(cover)
-    scanned = [i for i in range(n) if cover[i] >= SCAN_COVER]
+    scanned = [i for i in range(n) if cover[i] >= SCAN_COVER or chars[i] < MIN_CHARS]
     textless = [i for i in scanned if chars[i] < MIN_CHARS]
     if n == 0 or len(scanned) * 2 <= n:
         source = "text_layer"
@@ -97,9 +102,28 @@ def source_of(bibcode: str) -> str | None:
     return (load().get(bibcode) or {}).get("source")
 
 
+def ocr_tools() -> str:
+    """The OCR tools on this machine, recorded with each copy they made."""
+    try:
+        return f"ocrmypdf {_run('ocrmypdf', '--version').strip()}, {_run('tesseract', '--version').splitlines()[0]}"
+    except (OSError, subprocess.CalledProcessError):
+        return "unknown"
+
+
+def text_pdf(bibcode: str) -> Path:
+    """The PDF whose text layer is read: the atlas's OCR copy for a scan_ocr_local paper, else the paper's PDF."""
+    return (OCR_DIR if source_of(bibcode) == "scan_ocr_local" else PDF_DIR) / f"{bibcode}.pdf"
+
+
 def record(bibcode: str, pdf: Path) -> dict:
-    """Detect the paper's source and add it to corpus/text_sources.json."""
+    """Detect the paper's source and add it to corpus/text_sources.json. A scan without a text layer that has an
+    OCR copy in corpus/pdf_ocr/ is recorded as scan_ocr_local, with the copy's hash and the OCR tools."""
     found = detect(pdf)
+    ocr = OCR_DIR / f"{bibcode}.pdf"
+    if found["source"] == "scan_no_text" and ocr.exists():
+        import hashlib
+        found = {**found, "source": "scan_ocr_local",
+                 "ocr": {"sha256": hashlib.sha256(ocr.read_bytes()).hexdigest(), "tools": ocr_tools()}}
     with _LOCK:
         sources = load()
         sources[bibcode] = found

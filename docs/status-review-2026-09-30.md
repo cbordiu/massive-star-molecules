@@ -261,6 +261,43 @@ untested.
   says the quote was matched against OCR text and should be checked on the
   page. Typeset papers are unchanged. The extraction contract is unchanged.
 
+## Eleventh decision: the atlas OCRs scans without a text layer (2026-10-26)
+
+Revises the tenth decision. Nineteen papers (1976–1998, 191 pages) were scans
+without a text layer, so nothing in them could be read; among them are the
+SiO-maser, NH3 and 658 GHz H2O-maser papers and 1994A&A...285..247B. Two of
+them (1997Ap&SS.251...55R, 1998Ap&SS.255..293T) had been labelled typeset and
+extracted from empty Markdown, because their scans are cut into strips that
+cover under half of each page; `text_source.classify()` now counts a page with
+no text as scanned.
+
+- **Test.** Four short ADS scans with a publisher OCR layer and verified quotes
+  (1994AJ....107..747G, 1989ApJ...344L..13C, 1977MNRAS.180...37C,
+  1997MNRAS.287..663H) were OCR'd again with Tesseract after dropping their
+  layer, and copies of their extractions re-audited. No quote failed; 15 of 25
+  exact matches became fuzzy (similarity about 0.99), partly because the quotes
+  had copied the publisher OCR's own misreadings. Tesseract read "v=1, J=7-6"
+  where the publisher layer has "v = l, J=l-6", but "C," for C2; both read
+  α Ori as "a Ori".
+- **Tool.** OCRmyPDF 16.13 + Tesseract 5.5 (English), `--force-ocr`, into
+  `corpus/pdf_ocr/` (gitignored, like `corpus/pdf/`); the scan in `corpus/pdf/`
+  is kept. ADS scans made by `jb2pdf` break the PDF specification (an image
+  with both ImageMask and ColorSpace), which Ghostscript refuses; they were
+  OCR'd with `--continue-on-soft-render-error` after checking that a page
+  renders the same in Ghostscript and in poppler.
+- **Pipeline.** A new source, `scan_ocr_local`: a `scan_no_text` paper with a
+  copy in `corpus/pdf_ocr/`. `text_sources.json` records the copy's hash and
+  the OCR tools; `text_source.text_pdf()` gives the copy to `pdf_to_md.py`,
+  `pdf_to_text.py` and `extract.py`, so the model reads, and `verify.py`
+  checks quotes against, the atlas's own OCR text.
+- **Trust.** For these papers the audit shows only that a quote is in the OCR
+  text, not that the OCR read the page right: a misread subscript or value is
+  copied by the extraction and passes. The site labels them "Scan · OCR by the
+  atlas" and "Found in atlas OCR text", and asks for species, names and values
+  to be checked on the page. Every included record from these papers gets an
+  independent check on the scan (TODO.md). The extraction contract is
+  unchanged.
+
 ## 1. Coverage: "curated" overstates what is there
 
 | Star | Papers screened | Extracted | Pending | No full text |

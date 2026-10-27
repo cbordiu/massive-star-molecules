@@ -24,9 +24,10 @@
   const SCAN = {
     scan_ocr: { label: "Scan · OCR text", tip: "A scanned paper: its text layer was made by OCR. Quotes were matched against that text, not against the printed page; check them on the page." },
     scan_no_text: { label: "Scan · no text", tip: "A scanned paper without a text layer: nothing could be read for extraction." },
+    scan_ocr_local: { label: "Scan · OCR by the atlas", tip: "A scanned paper without a text layer, OCR'd by the atlas (Tesseract). Quotes were matched against that OCR text, not against the printed page; subscripts, superscripts and Greek letters are often misread, so check species, names and values on the page." },
   };
-  const verified = (p) => p?.text_source === "scan_ocr"
-    ? `<span class="badge ok" title="${esc(SCAN.scan_ocr.tip)}">${ICON.ok}Verified in OCR text</span>`
+  const verified = (p) => p?.text_source === "scan_ocr" || p?.text_source === "scan_ocr_local"
+    ? `<span class="badge ok" title="${esc(SCAN[p.text_source].tip)}">${ICON.ok}${p.text_source === "scan_ocr" ? "Verified in OCR text" : "Found in atlas OCR text"}</span>`
     : `<span class="badge ok">${ICON.ok}Verified</span>`;
   const scanTag = (p) => SCAN[p?.text_source] ? `<span class="badge neutral" title="${esc(SCAN[p.text_source].tip)}">${SCAN[p.text_source].label}</span>` : "";
   const EMISSION = { thermal: "Thermal lines", maser: "Maser lines only", thermal_and_maser: "Thermal and maser lines" };
@@ -1035,7 +1036,7 @@
             <div>
               <div class="eyebrow" style="margin:8px 0 6px">Evidence · ${esc(r.evidence.location || "")}, page ${esc(page)}</div>
               <blockquote class="quote">${esc(r.evidence.quote)}</blockquote>
-              ${p.text_source === "scan_ocr" ? `<div class="small amend">${esc(SCAN.scan_ocr.tip)}</div>` : ""}
+              ${p.text_source === "scan_ocr" || p.text_source === "scan_ocr_local" ? `<div class="small amend">${esc(SCAN[p.text_source].tip)}</div>` : ""}
               ${r.evidence.amended ? `<div class="small amend">Quote amended during integration: ${esc(r.evidence.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(r.evidence.original_quote)}”</span></div>` : ""}
               <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:13px">
                 ${pdf ? `<a href="${esc(pdf)}" target="_blank" rel="noopener">Open page ${esc(page)} in the arXiv PDF ↗</a>` : ""}

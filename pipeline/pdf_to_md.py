@@ -13,8 +13,9 @@ lines of the PDF text layer that the Markdown lacks are appended under a
 The plain-text renderings from pdf_to_text.py are kept: verify.py searches all
 renderings, so a quote is found even where the converter dropped something.
 Runs on CPU; expect a minute or more per paper. Existing files are kept.
-OCR is off: a scan with an OCR text layer is converted from that layer (and
-flagged by text_source.py); a scan without one is skipped.
+Docling's OCR is off: a scan with an OCR text layer is converted from that layer
+(and flagged by text_source.py); a scan without one is converted from the atlas's
+OCR copy in corpus/pdf_ocr/ when there is one (scan_ocr_local), else skipped.
 
 Usage:
     python pipeline/pdf_to_md.py [BIBCODE ...]     # no bibcodes: every corpus paper with a PDF
@@ -103,7 +104,7 @@ def main() -> None:
         for bib in bibs:
             out = TEXT_DIR / f"{bib}.md"
             if out.exists():
-                new = add_figure_text(fix_glyphs(out.read_text()), PDF_DIR / f"{bib}.pdf")
+                new = add_figure_text(fix_glyphs(out.read_text()), text_source.text_pdf(bib))
                 log("pdf2md", f"{bib}: +{len(new) - len(out.read_text()):,} chars of figure text")
                 out.write_text(new)
         return
@@ -112,13 +113,13 @@ def main() -> None:
         if out.exists():
             log("pdf2md", f"{bib}: exists, skipped")
             continue
-        if text_source.source_of(bib) == "scan_no_text":  # OCR is off: the Markdown would be empty
+        if text_source.source_of(bib) == "scan_no_text":  # no text layer and no OCR copy: the Markdown would be empty
             log("pdf2md", f"{bib}: scan without a text layer, skipped")
             continue
         conv = conv or converter()
         log("pdf2md", f"{bib}: converting (Docling)")
         t0 = time.time()
-        out.write_text(to_markdown(conv, PDF_DIR / f"{bib}.pdf"))
+        out.write_text(to_markdown(conv, text_source.text_pdf(bib)))
         log("pdf2md", f"{bib}: {out.stat().st_size:,} bytes in {time.time() - t0:.0f} s")
 
 

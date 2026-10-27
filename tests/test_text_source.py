@@ -57,8 +57,44 @@ class Classify(unittest.TestCase):
         r = text_source.classify([1.0] * 4, [0, 0, 0, 120])
         self.assertEqual((r["source"], r["scanned_without_text"]), ("scan_no_text", 3))
 
+    def test_scan_in_strips_without_text(self):
+        # images in line strips cover under half of each page, and no page has text (1998Ap&SS.255..293T)
+        r = text_source.classify([0.45] * 6, [0] * 6)
+        self.assertEqual((r["source"], r["scanned_without_text"]), ("scan_no_text", 6))
+
     def test_empty(self):
         self.assertEqual(text_source.classify([], [])["source"], "text_layer")
+
+
+class LocalOcr(unittest.TestCase):
+    """A scan without a text layer that has an OCR copy in corpus/pdf_ocr/ is read from that copy."""
+
+    def setUp(self):
+        from unittest import mock
+        self.tmp = Path(tempfile.mkdtemp())
+        for d in ("pdf", "pdf_ocr"):
+            (self.tmp / d).mkdir()
+        self.patches = [mock.patch.object(text_source, "SOURCES", self.tmp / "text_sources.json"),
+                        mock.patch.object(text_source, "PDF_DIR", self.tmp / "pdf"),
+                        mock.patch.object(text_source, "OCR_DIR", self.tmp / "pdf_ocr"),
+                        mock.patch.object(text_source, "ocr_tools", lambda: "test"),
+                        mock.patch.object(text_source, "detect", lambda pdf: text_source.classify([1.0] * 2, [0, 0]))]
+        for p in self.patches:
+            p.start()
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+
+    def test_without_copy(self):
+        self.assertEqual(text_source.record("B", self.tmp / "pdf" / "B.pdf")["source"], "scan_no_text")
+        self.assertEqual(text_source.text_pdf("B"), self.tmp / "pdf" / "B.pdf")
+
+    def test_with_copy(self):
+        (self.tmp / "pdf_ocr" / "B.pdf").write_bytes(b"%PDF-1.4 ocr")
+        r = text_source.record("B", self.tmp / "pdf" / "B.pdf")
+        self.assertEqual((r["source"], r["ocr"]["tools"], len(r["ocr"]["sha256"])), ("scan_ocr_local", "test", 64))
+        self.assertEqual(text_source.text_pdf("B"), self.tmp / "pdf_ocr" / "B.pdf")
 
 
 class Detect(unittest.TestCase):

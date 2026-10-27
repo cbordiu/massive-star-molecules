@@ -42,13 +42,13 @@ def main() -> None:
         if not fetch_corpus.complete_pdf(pdf):
             log("pdf2txt", f"{p['bibcode']}: NO FULL TEXT (missing, not a PDF, or incomplete)")
             continue
+        src = text_source.record(p["bibcode"], pdf)["source"]
         for suffix, layout in ((".txt", False), (".layout.txt", True)):
-            pages = pdf_to_pages(pdf, layout)
+            pages = pdf_to_pages(text_source.text_pdf(p["bibcode"]), layout)  # the OCR copy for scan_ocr_local
             body = "".join(
                 f"\n=== PAGE {i} ===\n{text}" for i, text in enumerate(pages, start=1)
             )
             (TEXT_DIR / f"{p['bibcode']}{suffix}").write_text(body)
-        src = text_source.record(p["bibcode"], pdf)["source"]
         log("pdf2txt", f"{p['bibcode']}: {len(pages)} pages"
             + ("" if src == "text_layer" else f", {text_source.SOURCE_LABEL[src]}"))
 

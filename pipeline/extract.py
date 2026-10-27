@@ -83,7 +83,7 @@ def build_prompt(bibcode: str) -> tuple[str, str, dict]:
         import pdf_to_md
         progress.log("pdf2md", f"{bibcode}: converting PDF to Markdown (Docling)")
         t0 = time.time()
-        md_path.write_text(pdf_to_md.to_markdown(pdf_to_md.converter(), pdf_to_md.PDF_DIR / f"{bibcode}.pdf"))
+        md_path.write_text(pdf_to_md.to_markdown(pdf_to_md.converter(), text_source.text_pdf(bibcode)))
         progress.log("pdf2md", f"{bibcode}: {md_path.stat().st_size:,} bytes in {time.time() - t0:.0f} s")
     template, md = PROMPT.read_text(), md_path.read_text()
     prompt = template.replace("{bibcode}", bibcode).replace("{markdown}", md)
@@ -335,7 +335,7 @@ def main() -> None:
             if text_source.record(bibcode, ROOT / "corpus" / "pdf" / f"{bibcode}.pdf")["source"] == "scan_no_text":
                 (FAILED_DIR / f"{bibcode}.json").write_text(json.dumps(
                     {"bibcode": bibcode, "year": args.year, "ok": False, "outcome": "no_text_layer", "checked": now(),
-                     "note": "scanned PDF without a text layer; OCR is not part of the pipeline (text_source.py)"}, indent=1))
+                     "note": "scanned PDF without a text layer and no OCR copy in corpus/pdf_ocr/ (text_source.py)"}, indent=1))
                 progress.log("extract", f"{bibcode}: SKIPPED, scan without a text layer")
                 return
             res = extract(bibcode, args.model, validator, args.effort)
