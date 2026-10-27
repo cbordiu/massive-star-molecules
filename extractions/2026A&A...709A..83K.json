@@ -1,0 +1,844 @@
+{
+ "bibcode": "2026A&A...709A..83K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5a010812ebcc8d9432e49f4305b867ad868fe5ab0fea16e23da6d002641d75f0",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 135037,
+    "sha256": "3afde7f4d05173947dadd8f53883df47786bec7b96bdc64333c5c9657e7b75cf"
+   }
+  },
+  "source_sha256": "3afde7f4d05173947dadd8f53883df47786bec7b96bdc64333c5c9657e7b75cf",
+  "started": "2026-10-27T13:36:02+00:00",
+  "finished": "2026-10-27T13:36:46+00:00",
+  "conversation_id": "06a7e528-024d-4d8e-8bab-1e9af05b9747",
+  "usage": {
+   "input_tokens": 61720,
+   "output_tokens": 3650,
+   "thinking_tokens": 849,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 56931,
+   "total_tokens": 65370,
+   "cost_usd": 0.5294134
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-27T13:36:30+00:00",
+    "seconds": 27.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "06a7e528-024d-4d8e-8bab-1e9af05b9747",
+    "usage": {
+     "input_tokens": 61720,
+     "output_tokens": 3650,
+     "thinking_tokens": 849,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 56931,
+     "total_tokens": 65370,
+     "cost_usd": 0.5294134
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "cfddd60eb5367e71a617bb0e4b00507639055bcdcceaeb0e803eaf1ae804fa37",
+   "notes": "Added missing stellar parameters for IRAS 17163 (rejected 5.2 kpc DR3 distance, T~8000 K, assumed 30 M_sun mass, CO outflow velocity ~100 km/s, inner-shell dynamical ages); no molecular records were missing.",
+   "added": [
+    "parameter IRAS 17163 distance=5.2",
+    "parameter IRAS 17163 teff=8000",
+    "parameter IRAS 17163 current_mass=30",
+    "parameter IRAS 17163 expansion_velocity=100",
+    "parameter IRAS 17163 age=70-400"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-27T13:36:46+00:00",
+     "seconds": 16.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "d5d20077-7d19-4076-87f6-cb5a4e4b6458",
+     "usage": {
+      "input_tokens": 116625,
+      "output_tokens": 1656,
+      "thinking_tokens": 515,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 113316,
+      "total_tokens": 118281,
+      "cost_usd": 0.9403174
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2026A&A...709A..83K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new CRIRES+ M-band spectra showing CO rovibrational absorption in IRC+10420 and searching for CO and H2 in IRAS 17163, both post-RSG yellow hypergiants.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3.1",
+    "quote": "IRC+10420 displays well-defined absorption features across multiple transitions (e.g., R(0)-R(6), P(1)-P(3)), consistent with classical P Cygni morphologies and the presence of a molecular envelope (Fig. A.1)."
+   }
+  },
+  "targets": [
+   "IRAS 17163",
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper presents CRIRES+ M-band spectra of IRAS 17163 and IRC+10420, plus MATISSE L-band interferometry and FORS2 spectropolarimetry of IRAS 17163. Only CRIRES+ searched for molecules: CO v=1-0 absorption is detected in IRC+10420 but not in IRAS 17163, and H2 S(n) lines are not detected in either star. No molecular quantities are derived.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 17163",
+     "IRC+10420"
+    ],
+    "facility": "VLT CRIRES+ M-band (settings M4266, M4318, M4368, M4416)",
+    "spectral_coverage": "3412 nm - 5359 nm",
+    "sensitivity": "",
+    "beam": "0.2\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "covering distinct spectral windows within the range of 3412 nm - 5359 nm, using the four spectral settings, M4266, M4318, M4368, and M4416"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10420",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 R(0)",
+     "R(1)",
+     "R(2)",
+     "R(3)",
+     "R(4)",
+     "R(5)",
+     "R(6)",
+     "P(1)",
+     "P(2)",
+     "P(3)"
+    ],
+    "region": "outflowing molecular envelope (P Cygni absorption)",
+    "facility": "VLT CRIRES+",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "IRC+10420 displays well-defined absorption features across multiple transitions (e.g., R(0)-R(6), P(1)-P(3)), consistent with classical P Cygni morphologies and the presence of a molecular envelope (Fig. A.1)."
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 R-branch",
+     "v=1-0 P-branch"
+    ],
+    "region": "inner circumstellar environment",
+    "facility": "VLT CRIRES+",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "Conversely, IRAS17163 shows little to no absorption in the CO lines (Fig. A.1)."
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(n)"
+    ],
+    "region": "",
+    "facility": "VLT CRIRES+",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The H2 S(n) transitions were searched for in both targets but remained undetected at the 3σ level"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(n)"
+    ],
+    "region": "",
+    "facility": "VLT CRIRES+",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The H2 S(n) transitions were searched for in both targets but remained undetected at the 3σ level"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 17163",
+    "param": "spectral_type",
+    "value": "A6 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "optical spectrum"
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "Gaia DR2-based; DR3 value of 5.2 kpc rejected"
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "initial_mass",
+    "value": "25-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 32.5,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": ""
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "at 1.2 kpc"
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "mass_loss_rate",
+    "value": "6e-7",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 6e-07,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "hot inner shell, at 1.2 kpc"
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "mass_loss_rate",
+    "value": "9e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0009,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "intermediate shell, at 1.2 kpc"
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "mass_loss_rate",
+    "value": "5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 5e-05,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "outer shell, at 1.2 kpc"
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "Wallström et al. 2017",
+    "note": "from optical Fe II"
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "radius",
+    "value": "312",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 312,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from L-band uniform-disc diameter of 2.42 mas at 1.2 kpc (R ≃ 1.45 au)"
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "expansion_velocity",
+    "value": "140",
+    "unit": "km s-1",
+    "limit": "lower",
+    "numeric": 140,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "projected outflow velocity of the ionised gas, from the Brα blue-shift"
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "binarity",
+    "value": "no companion detected (L-band Δm ≲ 3.3 mag at 3σ; K1 ≲ 5 km/s)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "1.2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00012,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "first CO mass-loss episode"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "second CO mass-loss episode"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2026A&A...709A..83K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new CRIRES+ M-band spectra showing CO rovibrational absorption in IRC+10420 and searching for CO and H2 in IRAS 17163, both post-RSG yellow hypergiants.\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"IRC+10420 displays well-defined absorption features across multiple transitions (e.g., R(0)-R(6), P(1)-P(3)), consistent with classical P Cygni morphologies and the presence of a molecular envelope (Fig. A.1).\"}},\"targets\":[\"IRAS 17163\",\"IRC+10420\"],\"paper_notes\":\"The paper presents CRIRES+ M-band spectra of IRAS 17163 and IRC+10420, plus MATISSE L-band interferometry and FORS2 spectropolarimetry of IRAS 17163. Only CRIRES+ searched for molecules: CO v=1-0 absorption is detected in IRC+10420 but not in IRAS 17163, and H2 S(n) lines are not detected in either star. No molecular quantities are derived.\",\"observations\":[{\"targets\":[\"IRAS 17163\",\"IRC+10420\"],\"facility\":\"VLT CRIRES+ M-band (settings M4266, M4318, M4368, M4416)\",\"spectral_coverage\":\"3412 nm - 5359 nm\",\"sensitivity\":\"\",\"beam\":\"0.2\\\" slit\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"covering distinct spectral windows within the range of 3412 nm - 5359 nm, using the four spectral settings, M4266, M4318, M4368, and M4416\"}}],\"records\":[{\"target\":\"IRC+10420\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0 R(0)\",\"R(1)\",\"R(2)\",\"R(3)\",\"R(4)\",\"R(5)\",\"R(6)\",\"P(1)\",\"P(2)\",\"P(3)\"],\"region\":\"outflowing molecular envelope (P Cygni absorption)\",\"facility\":\"VLT CRIRES+\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"IRC+10420 displays well-defined absorption features across multiple transitions (e.g., R(0)-R(6), P(1)-P(3)), consistent with classical P Cygni morphologies and the presence of a molecular envelope (Fig. A.1).\"}},{\"target\":\"IRAS 17163\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0 R-branch\",\"v=1-0 P-branch\"],\"region\":\"inner circumstellar environment\",\"facility\":\"VLT CRIRES+\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"Conversely, IRAS17163 shows little to no absorption in the CO lines (Fig. A.1).\"}},{\"target\":\"IRAS 17163\",\"species\":\"H2\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"S(n)\"],\"region\":\"\",\"facility\":\"VLT CRIRES+\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"The H2 S(n) transitions were searched for in both targets but remained undetected at the 3σ level\"}},{\"target\":\"IRC+10420\",\"species\":\"H2\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"S(n)\"],\"region\":\"\",\"facility\":\"VLT CRIRES+\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"The H2 S(n) transitions were searched for in both targets but remained undetected at the 3σ level\"}}],\"stellar_parameters\":[{\"target\":\"IRAS 17163\",\"param\":\"spectral_type\",\"value\":\"A6 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"optical spectrum\"},{\"target\":\"IRAS 17163\",\"param\":\"distance\",\"value\":\"1.2\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":1.2,\"origin\":\"adopted\",\"cited\":\"Koumpia et al. 2020\",\"note\":\"Gaia DR2-based; DR3 value of 5.2 kpc rejected\"},{\"target\":\"IRAS 17163\",\"param\":\"initial_mass\",\"value\":\"25-40\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":32.5,\"origin\":\"adopted\",\"cited\":\"Koumpia et al. 2020\",\"note\":\"\"},{\"target\":\"IRAS 17163\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Koumpia et al. 2020\",\"note\":\"at 1.2 kpc\"},{\"target\":\"IRAS 17163\",\"param\":\"mass_loss_rate\",\"value\":\"6e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":6e-7,\"origin\":\"adopted\",\"cited\":\"Koumpia et al. 2020\",\"note\":\"hot inner shell, at 1.2 kpc\"},{\"target\":\"IRAS 17163\",\"param\":\"mass_loss_rate\",\"value\":\"9e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0009,\"origin\":\"adopted\",\"cited\":\"Koumpia et al. 2020\",\"note\":\"intermediate shell, at 1.2 kpc\"},{\"target\":\"IRAS 17163\",\"param\":\"mass_loss_rate\",\"value\":\"5e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00005,\"origin\":\"adopted\",\"cited\":\"Koumpia et al. 2020\",\"note\":\"outer shell, at 1.2 kpc\"},{\"target\":\"IRAS 17163\",\"param\":\"systemic_velocity\",\"value\":\"+18\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18,\"origin\":\"adopted\",\"cited\":\"Wallström et al. 2017\",\"note\":\"from optical Fe II\"},{\"target\":\"IRAS 17163\",\"param\":\"radius\",\"value\":\"312\",\"unit\":\"R_sun\",\"limit\":\"approx\",\"numeric\":312,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from L-band uniform-disc diameter of 2.42 mas at 1.2 kpc (R ≃ 1.45 au)\"},{\"target\":\"IRAS 17163\",\"param\":\"expansion_velocity\",\"value\":\"140\",\"unit\":\"km s-1\",\"limit\":\"lower\",\"numeric\":140,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"projected outflow velocity of the ionised gas, from the Brα blue-shift\"},{\"target\":\"IRAS 17163\",\"param\":\"binarity\",\"value\":\"no companion detected (L-band Δm ≲ 3.3 mag at 3σ; K1 ≲ 5 km/s)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"1.2e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00012,\"origin\":\"adopted\",\"cited\":\"Castro-Carrizo et al. 2007\",\"note\":\"first CO mass-loss episode\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"3e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0003,\"origin\":\"adopted\",\"cited\":\"Castro-Carrizo et al. 2007\",\"note\":\"second CO mass-loss episode\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2026A&A...709A..83K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new CRIRES+ M-band spectra showing CO rovibrational absorption in IRC+10420 and searching for CO and H2 in IRAS 17163, both post-RSG yellow hypergiants.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 3.1",
+    "quote": "IRC+10420 displays well-defined absorption features across multiple transitions (e.g., R(0)-R(6), P(1)-P(3)), consistent with classical P Cygni morphologies and the presence of a molecular envelope (Fig. A.1)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 4
+   }
+  },
+  "targets": [
+   "IRAS 17163",
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper presents CRIRES+ M-band spectra of IRAS 17163 and IRC+10420, plus MATISSE L-band interferometry and FORS2 spectropolarimetry of IRAS 17163. Only CRIRES+ searched for molecules: CO v=1-0 absorption is detected in IRC+10420 but not in IRAS 17163, and H2 S(n) lines are not detected in either star. No molecular quantities are derived.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 17163",
+     "IRC+10420"
+    ],
+    "facility": "VLT CRIRES+ M-band (settings M4266, M4318, M4368, M4416)",
+    "spectral_coverage": "3412 nm - 5359 nm",
+    "sensitivity": "",
+    "beam": "0.2\" slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "covering distinct spectral windows within the range of 3412 nm - 5359 nm, using the four spectral settings, M4266, M4318, M4368, and M4416"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10420",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 R(0)",
+     "R(1)",
+     "R(2)",
+     "R(3)",
+     "R(4)",
+     "R(5)",
+     "R(6)",
+     "P(1)",
+     "P(2)",
+     "P(3)"
+    ],
+    "region": "outflowing molecular envelope (P Cygni absorption)",
+    "facility": "VLT CRIRES+",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "IRC+10420 displays well-defined absorption features across multiple transitions (e.g., R(0)-R(6), P(1)-P(3)), consistent with classical P Cygni morphologies and the presence of a molecular envelope (Fig. A.1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 R-branch",
+     "v=1-0 P-branch"
+    ],
+    "region": "inner circumstellar environment",
+    "facility": "VLT CRIRES+",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "Conversely, IRAS17163 shows little to no absorption in the CO lines (Fig. A.1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(n)"
+    ],
+    "region": "",
+    "facility": "VLT CRIRES+",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The H2 S(n) transitions were searched for in both targets but remained undetected at the 3σ level"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "H2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "S(n)"
+    ],
+    "region": "",
+    "facility": "VLT CRIRES+",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The H2 S(n) transitions were searched for in both targets but remained undetected at the 3σ level"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 17163",
+    "param": "spectral_type",
+    "value": "A6 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "optical spectrum",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "Gaia DR2-based; DR3 value of 5.2 kpc rejected",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "initial_mass",
+    "value": "25-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 32.5,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "25",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "at 1.2 kpc",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "mass_loss_rate",
+    "value": "6e-7",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 6e-07,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "hot inner shell, at 1.2 kpc",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "mass_loss_rate",
+    "value": "9e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0009,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "intermediate shell, at 1.2 kpc",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "mass_loss_rate",
+    "value": "5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 5e-05,
+    "origin": "adopted",
+    "cited": "Koumpia et al. 2020",
+    "note": "outer shell, at 1.2 kpc",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "Wallström et al. 2017",
+    "note": "from optical Fe II",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "radius",
+    "value": "312",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 312,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from L-band uniform-disc diameter of 2.42 mas at 1.2 kpc (R ≃ 1.45 au)",
+    "audit": {
+     "tokens": [
+      "312"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "expansion_velocity",
+    "value": "140",
+    "unit": "km s-1",
+    "limit": "lower",
+    "numeric": 140,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "projected outflow velocity of the ionised gas, from the Brα blue-shift",
+    "audit": {
+     "tokens": [
+      "140"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "binarity",
+    "value": "no companion detected (L-band Δm ≲ 3.3 mag at 3σ; K1 ≲ 5 km/s)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "1.2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00012,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "first CO mass-loss episode",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "second CO mass-loss episode",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "distance",
+    "value": "5.2",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 5.2,
+    "origin": "adopted",
+    "cited": "Oudmaijer et al. (2022)",
+    "note": "Gaia DR3-based distance, discussed and rejected in favour of 1.2 kpc",
+    "audit": {
+     "tokens": [
+      "5.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "teff",
+    "value": "8000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 8000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "'For a star with T ∼ 8000K' used in photospheric radius argument",
+    "audit": {
+     "tokens": [
+      "8000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "current_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "",
+    "note": "M1 = 30 M_sun assumed for companion radial-velocity constraints",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "expansion_velocity",
+    "value": "100",
+    "unit": "km s-1",
+    "limit": "upper",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "Wallström et al. 2017",
+    "note": "CO(2-1)/CO(3-2) fast molecular outflow expansion velocities up to ~100 km/s",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 17163",
+    "param": "age",
+    "value": "70-400",
+    "unit": "yr",
+    "limit": "range",
+    "numeric": 235,
+    "origin": "this_paper",
+    "cited": "de Wit et al. to be submitted",
+    "note": "dynamical ages of inner mid-IR shells at 1.2 kpc (VISIR); outer structures several thousand years",
+    "audit": {
+     "tokens": [
+      "70",
+      "400"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2026,
+ "audit_summary": {
+  "exact": 4
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "bibcode": "2026MNRAS.546ag012V",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "01a82e526842469946280766d12c110885c1ff7265bb6406d73f056b7acbf147",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 32315,
+    "sha256": "abf9aa745e5e1b2a13cde0d11868ba0dfd51a923ec25b517ea769e36763de13a"
+   }
+  },
+  "source_sha256": "abf9aa745e5e1b2a13cde0d11868ba0dfd51a923ec25b517ea769e36763de13a",
+  "started": "2026-10-27T13:38:26+00:00",
+  "finished": "2026-10-27T13:39:08+00:00",
+  "conversation_id": "af2e1fc5-2c25-4736-8d79-1e0598d4f674",
+  "usage": {
+   "input_tokens": 23164,
+   "output_tokens": 3360,
+   "thinking_tokens": 733,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 18375,
+   "total_tokens": 26524,
+   "cost_usd": 0.2151654
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-27T13:38:55+00:00",
+    "seconds": 28.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "af2e1fc5-2c25-4736-8d79-1e0598d4f674",
+    "usage": {
+     "input_tokens": 23164,
+     "output_tokens": 3360,
+     "thinking_tokens": 733,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 18375,
+     "total_tokens": 26524,
+     "cost_usd": 0.2151654
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "daff82e98c79cdb636380f6d47cfaf9842bdae93c8afc6896a5701bdcf3f17e8",
+   "notes": "Added the late-M spectral type suggested by the VO bands and the two dust shell sizes (~10 R_A and >15 R_A); no molecular records or quantities were missing.",
+   "added": [
+    "parameter WOHG64 spectral_type=late-M",
+    "parameter WOHG64 shell_size=10",
+    "parameter WOHG64 shell_size=15"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-27T13:39:08+00:00",
+     "seconds": 13.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "31b79f53-d6c6-47d6-a90b-96902f93596c",
+     "usage": {
+      "input_tokens": 38756,
+      "output_tokens": 1269,
+      "thinking_tokens": 466,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 35447,
+      "total_tokens": 40025,
+      "cost_usd": 0.3096254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2026MNRAS.546ag012V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New SALT optical spectra of the red supergiant WOH G64 show TiO absorption (and tentative VO) which the authors attribute to a highly extended, rarefied cool atmosphere.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Molecular absorption bands from TiO are seen at all times. This implies that WOHG64 is currently a red supergiant, and may never have ceased to be. However, the shallow, resolved bands and possible detection of VO hint at a highly extended atmosphere."
+   }
+  },
+  "targets": [
+   "WOHG64"
+  ],
+  "paper_notes": "SALT RSS low-resolution optical spectra (2024-2025) of WOH G64 show TiO band absorption at all epochs and hints of VO bands, interpreted as arising in a highly extended, rarefied cool atmosphere. Records are given for TiO (detected) and VO (tentative); no column densities or temperatures are derived.",
+  "observations": [
+   {
+    "targets": [
+     "WOHG64"
+    ],
+    "facility": "SALT RSS PG0700 grating",
+    "spectral_coverage": "358-487, 495-619, 627-746 nm",
+    "sensitivity": "",
+    "beam": "slit 1.25\"; resolution 0.59-0.67 nm",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "|   1 | 13/11/24   | 900     |         0.88 |     1.237 | 2. ′′ 3  | 1. ′′ 25 | PG0700    | PC03400  |              0.62 | 359-487                  | 495-619                  | 627-746                  |"
+    }
+   },
+   {
+    "targets": [
+     "WOHG64"
+    ],
+    "facility": "SALT RSS PG0900 grating (590-889 nm tuning)",
+    "spectral_coverage": "590-689, 695-791, 796-889 nm",
+    "sensitivity": "",
+    "beam": "slit 1.50\"; resolution 0.58 nm",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "|   2 | 07/12/24   | 3×900   |         0.43 |     1.265 | 1. ′′ 0  | 1. ′′ 50 | PG0900    | PC04600  |              0.58 | 590-689                  | 695-791                  | 796-889                  |"
+    }
+   },
+   {
+    "targets": [
+     "WOHG64"
+    ],
+    "facility": "SALT RSS PG0900 grating (645-941 nm tuning)",
+    "spectral_coverage": "645-743, 750-845, 850-941 nm",
+    "sensitivity": "",
+    "beam": "slit 1.00\"; resolution 0.36-0.37 nm",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "|   5 | 27/10/25   | 900     |         0.34 |     1.265 | 1. ′′ 4  | 1. ′′ 00 | PG0900    | PC04600  |              0.36 | 645-743                  | 750-845                  | 850-941                  |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WOHG64",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "γ(0,0) 706 nm",
+     "γ'(1,0) 585 nm",
+     "γ' 616 nm",
+     "γ(1,0) 665 nm",
+     "γ(3,2)"
+    ],
+    "region": "highly extended, rarefied cool atmosphere of WOH G64 A",
+    "facility": "SALT RSS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "All spectral settings in our SALT observations of WOHG64 cover the 𝛾(0, 0) band with an edge at 706 nm. It is seen in all spectra; the bands at 585, 616 and 665 nm are also seen."
+    }
+   },
+   {
+    "target": "WOHG64",
+    "species": "VO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "B 4Π → X 4Σ- (0,0) 782 nm",
+     "B 4Π → X 4Σ- (1,0) 738 nm"
+    ],
+    "region": "extended cool atmosphere",
+    "facility": "SALT RSS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "We see hints of the B 4 Π →X 4 Σ - (0,0) and (1,0) band heads of vanadium oxide (VO) around 782nm and 738nm, respectively"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WOHG64",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Ohnaka et al. 2024; Muñoz-Sanchez et al. 2024",
+    "note": "bolometric luminosity stable"
+   },
+   {
+    "target": "WOHG64",
+    "param": "radius",
+    "value": "1540",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 1540,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2009",
+    "note": "radius of component A"
+   },
+   {
+    "target": "WOHG64",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed current mass of component A"
+   },
+   {
+    "target": "WOHG64",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "van Loon et al. (1996); Marshall et al. (2004)",
+    "note": "wind speed"
+   },
+   {
+    "target": "WOHG64",
+    "param": "spectral_type",
+    "value": "M7.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2009",
+    "note": "1990s"
+   },
+   {
+    "target": "WOHG64",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2009",
+    "note": "a decade after the 1990s"
+   },
+   {
+    "target": "WOHG64",
+    "param": "binarity",
+    "value": "proposed binary: RSG component A plus UV-bright component B with disk; orbital period > a century",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "interpretation"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2026MNRAS.546ag012V\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New SALT optical spectra of the red supergiant WOH G64 show TiO absorption (and tentative VO) which the authors attribute to a highly extended, rarefied cool atmosphere.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Molecular absorption bands from TiO are seen at all times. This implies that WOHG64 is currently a red supergiant, and may never have ceased to be. However, the shallow, resolved bands and possible detection of VO hint at a highly extended atmosphere.\"}},\"targets\":[\"WOHG64\"],\"paper_notes\":\"SALT RSS low-resolution optical spectra (2024-2025) of WOH G64 show TiO band absorption at all epochs and hints of VO bands, interpreted as arising in a highly extended, rarefied cool atmosphere. Records are given for TiO (detected) and VO (tentative); no column densities or temperatures are derived.\",\"observations\":[{\"targets\":[\"WOHG64\"],\"facility\":\"SALT RSS PG0700 grating\",\"spectral_coverage\":\"358-487, 495-619, 627-746 nm\",\"sensitivity\":\"\",\"beam\":\"slit 1.25\\\"; resolution 0.59-0.67 nm\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"|   1 | 13/11/24   | 900     |         0.88 |     1.237 | 2. ′′ 3  | 1. ′′ 25 | PG0700    | PC03400  |              0.62 | 359-487                  | 495-619                  | 627-746                  |\"}},{\"targets\":[\"WOHG64\"],\"facility\":\"SALT RSS PG0900 grating (590-889 nm tuning)\",\"spectral_coverage\":\"590-689, 695-791, 796-889 nm\",\"sensitivity\":\"\",\"beam\":\"slit 1.50\\\"; resolution 0.58 nm\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"|   2 | 07/12/24   | 3×900   |         0.43 |     1.265 | 1. ′′ 0  | 1. ′′ 50 | PG0900    | PC04600  |              0.58 | 590-689                  | 695-791                  | 796-889                  |\"}},{\"targets\":[\"WOHG64\"],\"facility\":\"SALT RSS PG0900 grating (645-941 nm tuning)\",\"spectral_coverage\":\"645-743, 750-845, 850-941 nm\",\"sensitivity\":\"\",\"beam\":\"slit 1.00\\\"; resolution 0.36-0.37 nm\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"|   5 | 27/10/25   | 900     |         0.34 |     1.265 | 1. ′′ 4  | 1. ′′ 00 | PG0900    | PC04600  |              0.36 | 645-743                  | 750-845                  | 850-941                  |\"}}],\"records\":[{\"target\":\"WOHG64\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"γ(0,0) 706 nm\",\"γ'(1,0) 585 nm\",\"γ' 616 nm\",\"γ(1,0) 665 nm\",\"γ(3,2)\"],\"region\":\"highly extended, rarefied cool atmosphere of WOH G64 A\",\"facility\":\"SALT RSS\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"All spectral settings in our SALT observations of WOHG64 cover the 𝛾(0, 0) band with an edge at 706 nm. It is seen in all spectra; the bands at 585, 616 and 665 nm are also seen.\"}},{\"target\":\"WOHG64\",\"species\":\"VO\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"B 4Π → X 4Σ- (0,0) 782 nm\",\"B 4Π → X 4Σ- (1,0) 738 nm\"],\"region\":\"extended cool atmosphere\",\"facility\":\"SALT RSS\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"We see hints of the B 4 Π →X 4 Σ - (0,0) and (1,0) band heads of vanadium oxide (VO) around 782nm and 738nm, respectively\"}}],\"stellar_parameters\":[{\"target\":\"WOHG64\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.48,\"origin\":\"adopted\",\"cited\":\"Ohnaka et al. 2024; Muñoz-Sanchez et al. 2024\",\"note\":\"bolometric luminosity stable\"},{\"target\":\"WOHG64\",\"param\":\"radius\",\"value\":\"1540\",\"unit\":\"R_sun\",\"limit\":\"approx\",\"numeric\":1540,\"origin\":\"adopted\",\"cited\":\"Levesque et al. 2009\",\"note\":\"radius of component A\"},{\"target\":\"WOHG64\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed current mass of component A\"},{\"target\":\"WOHG64\",\"param\":\"expansion_velocity\",\"value\":\"25\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"van Loon et al. (1996); Marshall et al. (2004)\",\"note\":\"wind speed\"},{\"target\":\"WOHG64\",\"param\":\"spectral_type\",\"value\":\"M7.5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Levesque et al. 2009\",\"note\":\"1990s\"},{\"target\":\"WOHG64\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Levesque et al. 2009\",\"note\":\"a decade after the 1990s\"},{\"target\":\"WOHG64\",\"param\":\"binarity\",\"value\":\"proposed binary: RSG component A plus UV-bright component B with disk; orbital period > a century\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"interpretation\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2026MNRAS.546ag012V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New SALT optical spectra of the red supergiant WOH G64 show TiO absorption (and tentative VO) which the authors attribute to a highly extended, rarefied cool atmosphere.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Molecular absorption bands from TiO are seen at all times. This implies that WOHG64 is currently a red supergiant, and may never have ceased to be. However, the shallow, resolved bands and possible detection of VO hint at a highly extended atmosphere."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "WOHG64"
+  ],
+  "paper_notes": "SALT RSS low-resolution optical spectra (2024-2025) of WOH G64 show TiO band absorption at all epochs and hints of VO bands, interpreted as arising in a highly extended, rarefied cool atmosphere. Records are given for TiO (detected) and VO (tentative); no column densities or temperatures are derived.",
+  "observations": [
+   {
+    "targets": [
+     "WOHG64"
+    ],
+    "facility": "SALT RSS PG0700 grating",
+    "spectral_coverage": "358-487, 495-619, 627-746 nm",
+    "sensitivity": "",
+    "beam": "slit 1.25\"; resolution 0.59-0.67 nm",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "|   1 | 13/11/24   | 900     |         0.88 |     1.237 | 2. ′′ 3  | 1. ′′ 25 | PG0700    | PC03400  |              0.62 | 359-487                  | 495-619                  | 627-746                  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "WOHG64"
+    ],
+    "facility": "SALT RSS PG0900 grating (590-889 nm tuning)",
+    "spectral_coverage": "590-689, 695-791, 796-889 nm",
+    "sensitivity": "",
+    "beam": "slit 1.50\"; resolution 0.58 nm",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "|   2 | 07/12/24   | 3×900   |         0.43 |     1.265 | 1. ′′ 0  | 1. ′′ 50 | PG0900    | PC04600  |              0.58 | 590-689                  | 695-791                  | 796-889                  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "WOHG64"
+    ],
+    "facility": "SALT RSS PG0900 grating (645-941 nm tuning)",
+    "spectral_coverage": "645-743, 750-845, 850-941 nm",
+    "sensitivity": "",
+    "beam": "slit 1.00\"; resolution 0.36-0.37 nm",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "|   5 | 27/10/25   | 900     |         0.34 |     1.265 | 1. ′′ 4  | 1. ′′ 00 | PG0900    | PC04600  |              0.36 | 645-743                  | 750-845                  | 850-941                  |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "WOHG64",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "γ(0,0) 706 nm",
+     "γ'(1,0) 585 nm",
+     "γ' 616 nm",
+     "γ(1,0) 665 nm",
+     "γ(3,2)"
+    ],
+    "region": "highly extended, rarefied cool atmosphere of WOH G64 A",
+    "facility": "SALT RSS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "All spectral settings in our SALT observations of WOHG64 cover the 𝛾(0, 0) band with an edge at 706 nm. It is seen in all spectra; the bands at 585, 616 and 665 nm are also seen."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "WOHG64",
+    "species": "VO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "B 4Π → X 4Σ- (0,0) 782 nm",
+     "B 4Π → X 4Σ- (1,0) 738 nm"
+    ],
+    "region": "extended cool atmosphere",
+    "facility": "SALT RSS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "We see hints of the B 4 Π →X 4 Σ - (0,0) and (1,0) band heads of vanadium oxide (VO) around 782nm and 738nm, respectively"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "WOHG64",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Ohnaka et al. 2024; Muñoz-Sanchez et al. 2024",
+    "note": "bolometric luminosity stable",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WOHG64",
+    "param": "radius",
+    "value": "1540",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 1540,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2009",
+    "note": "radius of component A",
+    "audit": {
+     "tokens": [
+      "1540"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WOHG64",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed current mass of component A",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WOHG64",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "van Loon et al. (1996); Marshall et al. (2004)",
+    "note": "wind speed",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WOHG64",
+    "param": "spectral_type",
+    "value": "M7.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2009",
+    "note": "1990s",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WOHG64",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2009",
+    "note": "a decade after the 1990s",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WOHG64",
+    "param": "binarity",
+    "value": "proposed binary: RSG component A plus UV-bright component B with disk; orbital period > a century",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "interpretation",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WOHG64",
+    "param": "spectral_type",
+    "value": "late-M",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "suggested by hints of VO bands in the SALT spectra",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WOHG64",
+    "param": "shell_size",
+    "value": "10",
+    "unit": "R_A",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Ohnaka et al. 2024",
+    "note": "newly formed dust at ~10 R_A (radius of component A)",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "WOHG64",
+    "param": "shell_size",
+    "value": "15",
+    "unit": "R_A",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Ohnaka et al. 2008",
+    "note": "pre-2008 dust envelope of WOH G64 A at > 15 R_A",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2026,
+ "audit_summary": {
+  "exact": 2
+ }
+}

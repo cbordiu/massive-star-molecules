@@ -1,0 +1,2607 @@
+{
+ "bibcode": "2026ApJ..1005L..34B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "597adc3439ed3ba51256e89c4e6eaa495124ba0bb5358313d3314e15427a4240",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 57554,
+    "sha256": "9f8e37dd112841a83394e428c0f8b3a9eda64536b6ed6afb2086539a16128be0"
+   }
+  },
+  "source_sha256": "9f8e37dd112841a83394e428c0f8b3a9eda64536b6ed6afb2086539a16128be0",
+  "started": "2026-10-27T13:38:15+00:00",
+  "finished": "2026-10-27T13:41:13+00:00",
+  "conversation_id": "735aff01-70b2-4dc3-9e0d-5cbf8936adb0",
+  "usage": {
+   "input_tokens": 81444,
+   "output_tokens": 22370,
+   "thinking_tokens": 4111,
+   "cache_read_tokens": 38582,
+   "cache_write_tokens": 42858,
+   "total_tokens": 103814,
+   "cost_usd": 0.7979963999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-27T13:40:49+00:00",
+    "seconds": 153.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "735aff01-70b2-4dc3-9e0d-5cbf8936adb0",
+    "usage": {
+     "input_tokens": 81444,
+     "output_tokens": 22370,
+     "thinking_tokens": 4111,
+     "cache_read_tokens": 38582,
+     "cache_write_tokens": 42858,
+     "total_tokens": 103814,
+     "cost_usd": 0.7979963999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b8f0110450a43097a23700f99e8a0766b1b418f81ff41faafc96f0a87dc32bb2",
+   "notes": "Added kinetic_temperature 50 K (assumed Tk for the NAUTILUS model) to the OCS, SO, SO2, HNCO and H2CO records, plus two stellar parameters for HD 87643: the chemical age of (0.9-2.7)e4 yr from this paper and the circumbinary envelope size of about 1600 au adopted from Millour et al. (2009).",
+   "added": [
+    "quantity HD 87643 OCS kinetic_temperature=50",
+    "quantity HD 87643 SO kinetic_temperature=50",
+    "quantity HD 87643 SO2 kinetic_temperature=50",
+    "quantity HD 87643 HNCO kinetic_temperature=50",
+    "quantity HD 87643 H2CO kinetic_temperature=50",
+    "parameter HD 87643 age=(0.9-2.7) × 10^4",
+    "parameter HD 87643 shell_size=1600"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-27T13:41:13+00:00",
+     "seconds": 23.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "577a606f-0fa4-448e-8989-5a3cbc642983",
+     "usage": {
+      "input_tokens": 68393,
+      "output_tokens": 2875,
+      "thinking_tokens": 696,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 65084,
+      "total_tokens": 71268,
+      "cost_usd": 0.5788414000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2026ApJ..1005L..34B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own ALMA ACA observations of molecular lines from the circumstellar environment of HD 87643, a B[e] supergiant.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+   }
+  },
+  "targets": [
+   "HD 87643"
+  ],
+  "paper_notes": "The paper reports ALMA ACA Band 6 observations of the B[e] supergiant HD 87643 that detect 10 molecular species (CO, 13CO, OCS, O13CS, SO, 33SO, SO2, HNCO, H2CO and 13CS) and give an upper limit for 33SO2. Column densities and abundances come from MADCUBA LTE fits at Tex = 50 and 100 K. Isotopic and abundance ratios, plus a NAUTILUS-derived gas density, are also extracted.",
+  "observations": [
+   {
+    "targets": [
+     "HD 87643"
+    ],
+    "facility": "ALMA ACA 7m array Band 6",
+    "spectral_coverage": "four spectral windows centered at 218.404, 220.398, 230.538, and 231.901 GHz",
+    "sensitivity": "line rms better than 30 mJy beam-1",
+    "beam": "7.1 × 4.7",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The spectral setup comprised four spectral windows centered at 218.404, 220.398, 230.538, and 231.901 GHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 87643",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "central component at the stellar position (slightly resolved, ~7.5 × 10 arcsec, circumbinary) plus dispersed clumps tracing the optical nebula",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "7.59e16",
+      "error": "0.17e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(7.59 ± 0.17) × 10 16 | 10-4 a"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted standard reference value",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(7.59 ± 0.17) × 10 16 | 10-4 a"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "lower",
+      "unit": "12CO/13CO",
+      "method": "from LTE column densities (Table 2)",
+      "evidence": {
+       "page": 9,
+       "location": "Appendix B",
+       "quote": "Consequently, the derived isotopic ratio of ∼3 must be regarded as a strict lower limit."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "central component at the stellar position (circumbinary) plus dispersed clumps",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.57e16",
+      "error": "0.79e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(2.57 ± 0.79) × 10 16 | 3.3 × 10-5"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(2.57 ± 0.79) × 10 16 | 3.3 × 10-5"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "OCS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "18 → 17",
+     "19 → 18"
+    ],
+    "region": "unresolved, at stellar position (likely circumbinary)",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.09e13",
+      "error": "0.15e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(2.09 ± 0.15) × 10 13 | 2.8 × 10-8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.8e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(2.09 ± 0.15) × 10 13 | 2.8 × 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "56",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "MADCUBA fit to two transitions (coarse)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "they yield coarse estimates of 56 and 48 K, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "O13CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "19 → 18"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.91e12",
+      "error": "1.02e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(8.91 ± 1.02) × 10 12 | 1.2 × 10-8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.2e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(8.91 ± 1.02) × 10 12 | 1.2 × 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "65 → 54"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.62e13",
+      "error": "0.07e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(5.62 ± 0.07) × 10 13 | 7.4 × 10-8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.4e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(5.62 ± 0.07) × 10 13 | 7.4 × 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "15",
+      "error": "",
+      "limit": "none",
+      "unit": "32SO/33SO",
+      "method": "approximate (~15)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "The analysis of our observations reveals an exceptionally low 32 SO/ 33 SO ratio of ∼15."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "33SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "65 → 54, F = 15/2 → 13/2"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.80e12",
+      "error": "0.30e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(3.80 ± 0.30) × 10 12 | 5.0 × 10-9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.0e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(3.80 ± 0.30) × 10 12 | 5.0 × 10-9"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "227,15 → 236,18"
+    ],
+    "region": "unresolved, at stellar position (likely circumbinary)",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.51e15",
+      "error": "1.17e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(8.51 ± 1.17) × 10 15 | 1.1 × 10-5"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "At Tex = 50 K, X(SO2) = 1.1 × 10-5 is close to the cosmic elemental abundance of sulfur"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "10 - 150",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to SO",
+      "method": "LTE column densities",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Therefore, HD 87643 stands out as an extreme case, with SO2 found to be 10-150 times more abundant than SO."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "140",
+      "error": "",
+      "limit": "lower",
+      "unit": "32S/33S (SO2/33SO2)",
+      "method": "from 3σ upper limit on 33SO2",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "This upper limit implies a close-to-standard (solar) 32 S/ 33 S ratio (>140)."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.3e7 - 1.6e7",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-3 (H2 density of emitting region)",
+      "method": "NAUTILUS chemical model fit to OCS, SO, SO2, HNCO, H2CO abundances",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "We found that the emitting region is best characterized by a density range (0.3-1.6) × 10 7 cm-3 and a chemical time (0.9-2.7) × 10 4 yr."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "33SO2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6e13",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "MADCUBA, 3σ",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "Using MADCUBA, we determine a 3σ upper limit N( 33 SO2) < 6 × 10 13 cm-2 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "Conversely, its isotopologue 33 SO2 is not detected, despite the frequency setup covering several of its transitions."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "HNCO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "101,10 → 91,9"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.63e12",
+      "error": "0.55e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(3.63 ± 0.55) × 10 12 | 4.8 × 10-9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.8e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(3.63 ± 0.55) × 10 12 | 4.8 × 10-9"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "H2CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "30,3 → 20,2",
+     "32,2 → 22,1",
+     "32,1 → 22,0"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.15e13",
+      "error": "0.11e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(1.15 ± 0.11) × 10 13 | 1.5 × 10-8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.5e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(1.15 ± 0.11) × 10 13 | 1.5 × 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "48",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "MADCUBA fit to three transitions (coarse)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "they yield coarse estimates of 56 and 48 K, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "13CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "5 → 4"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.89e11",
+      "error": "1.41e11",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(5.89 ± 1.41) × 10 11 | 7.8 × 10-10"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.8e-10",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(5.89 ± 1.41) × 10 11 | 7.8 × 10-10"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 87643",
+    "param": "spectral_type",
+    "value": "B3I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "S. N. Shore et al. 1990",
+    "note": ""
+   },
+   {
+    "target": "HD 87643",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Gaia DR3",
+    "note": "Gaia DR3 parallax gives 1.58 (+0.39/-0.25) kpc"
+   },
+   {
+    "target": "HD 87643",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "R. D. Oudmaijer et al. 1998",
+    "note": ""
+   },
+   {
+    "target": "HD 87643",
+    "param": "systemic_velocity",
+    "value": "-18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from CO central component"
+   },
+   {
+    "target": "HD 87643",
+    "param": "systemic_velocity",
+    "value": "-17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -17,
+    "origin": "adopted",
+    "cited": "R. D. Oudmaijer et al. (1998)",
+    "note": "± 4 km s-1, from Fe II and [O I] lines"
+   },
+   {
+    "target": "HD 87643",
+    "param": "teff",
+    "value": "18500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 18500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED fit, ± 1200 K"
+   },
+   {
+    "target": "HD 87643",
+    "param": "radius",
+    "value": "20",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED fit, ± 2"
+   },
+   {
+    "target": "HD 87643",
+    "param": "luminosity",
+    "value": "4.6",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SED results"
+   },
+   {
+    "target": "HD 87643",
+    "param": "mass_loss_rate",
+    "value": "1.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.7e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED stellar wind component, ± 1.0e-5"
+   },
+   {
+    "target": "HD 87643",
+    "param": "expansion_velocity",
+    "value": "1000",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 1000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal wind velocity assumed in SED model"
+   },
+   {
+    "target": "HD 87643",
+    "param": "binarity",
+    "value": "binary, projected separation 35±5 mas (~56 au)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "F. Millour et al. (2009)",
+    "note": ""
+   },
+   {
+    "target": "HD 87643",
+    "param": "shell_size",
+    "value": "12,000 × 16,000",
+    "unit": "au",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "central CO emission component, ~7.5 × 10 arcsec"
+   },
+   {
+    "target": "HD 87643",
+    "param": "shell_mass",
+    "value": "(3.7-7.3) × 10-2",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 0.055,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust mass of envelope for Td = 50 K"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2026ApJ..1005L..34B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own ALMA ACA observations of molecular lines from the circumstellar environment of HD 87643, a B[e] supergiant.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},\"targets\":[\"HD 87643\"],\"paper_notes\":\"The paper reports ALMA ACA Band 6 observations of the B[e] supergiant HD 87643 that detect 10 molecular species (CO, 13CO, OCS, O13CS, SO, 33SO, SO2, HNCO, H2CO and 13CS) and give an upper limit for 33SO2. Column densities and abundances come from MADCUBA LTE fits at Tex = 50 and 100 K. Isotopic and abundance ratios, plus a NAUTILUS-derived gas density, are also extracted.\",\"observations\":[{\"targets\":[\"HD 87643\"],\"facility\":\"ALMA ACA 7m array Band 6\",\"spectral_coverage\":\"four spectral windows centered at 218.404, 220.398, 230.538, and 231.901 GHz\",\"sensitivity\":\"line rms better than 30 mJy beam-1\",\"beam\":\"7.1 × 4.7\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The spectral setup comprised four spectral windows centered at 218.404, 220.398, 230.538, and 231.901 GHz.\"}}],\"records\":[{\"target\":\"HD 87643\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 → 1\"],\"region\":\"central component at the stellar position (slightly resolved, ~7.5 × 10 arcsec, circumbinary) plus dispersed clumps tracing the optical nebula\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"7.59e16\",\"error\":\"0.17e16\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(7.59 ± 0.17) × 10 16 | 10-4 a\"}},{\"kind\":\"abundance\",\"value\":\"1e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"adopted standard reference value\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(7.59 ± 0.17) × 10 16 | 10-4 a\"}},{\"kind\":\"excitation_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed (fixed); 100 K also considered\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K.\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"3\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"12CO/13CO\",\"method\":\"from LTE column densities (Table 2)\",\"evidence\":{\"page\":9,\"location\":\"Appendix B\",\"quote\":\"Consequently, the derived isotopic ratio of ∼3 must be regarded as a strict lower limit.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},{\"target\":\"HD 87643\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 → 1\"],\"region\":\"central component at the stellar position (circumbinary) plus dispersed clumps\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.57e16\",\"error\":\"0.79e16\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(2.57 ± 0.79) × 10 16 | 3.3 × 10-5\"}},{\"kind\":\"abundance\",\"value\":\"3.3e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE, Tex = 50 K, X(CO) = 1e-4\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(2.57 ± 0.79) × 10 16 | 3.3 × 10-5\"}},{\"kind\":\"excitation_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed (fixed); 100 K also considered\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},{\"target\":\"HD 87643\",\"species\":\"OCS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"18 → 17\",\"19 → 18\"],\"region\":\"unresolved, at stellar position (likely circumbinary)\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.09e13\",\"error\":\"0.15e13\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(2.09 ± 0.15) × 10 13 | 2.8 × 10-8\"}},{\"kind\":\"abundance\",\"value\":\"2.8e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE, Tex = 50 K, X(CO) = 1e-4\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(2.09 ± 0.15) × 10 13 | 2.8 × 10-8\"}},{\"kind\":\"excitation_temperature\",\"value\":\"56\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"MADCUBA fit to two transitions (coarse)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"they yield coarse estimates of 56 and 48 K, respectively.\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},{\"target\":\"HD 87643\",\"species\":\"O13CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"19 → 18\"],\"region\":\"unresolved, at stellar position\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"8.91e12\",\"error\":\"1.02e12\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(8.91 ± 1.02) × 10 12 | 1.2 × 10-8\"}},{\"kind\":\"abundance\",\"value\":\"1.2e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE, Tex = 50 K, X(CO) = 1e-4\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(8.91 ± 1.02) × 10 12 | 1.2 × 10-8\"}},{\"kind\":\"excitation_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed (fixed); 100 K also considered\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},{\"target\":\"HD 87643\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"65 → 54\"],\"region\":\"unresolved, at stellar position\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"5.62e13\",\"error\":\"0.07e13\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(5.62 ± 0.07) × 10 13 | 7.4 × 10-8\"}},{\"kind\":\"abundance\",\"value\":\"7.4e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE, Tex = 50 K, X(CO) = 1e-4\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(5.62 ± 0.07) × 10 13 | 7.4 × 10-8\"}},{\"kind\":\"excitation_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed (fixed); 100 K also considered\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K.\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"32SO/33SO\",\"method\":\"approximate (~15)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4\",\"quote\":\"The analysis of our observations reveals an exceptionally low 32 SO/ 33 SO ratio of ∼15.\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},{\"target\":\"HD 87643\",\"species\":\"33SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"65 → 54, F = 15/2 → 13/2\"],\"region\":\"unresolved, at stellar position\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.80e12\",\"error\":\"0.30e12\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(3.80 ± 0.30) × 10 12 | 5.0 × 10-9\"}},{\"kind\":\"abundance\",\"value\":\"5.0e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE, Tex = 50 K, X(CO) = 1e-4\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(3.80 ± 0.30) × 10 12 | 5.0 × 10-9\"}},{\"kind\":\"excitation_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed (fixed); 100 K also considered\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},{\"target\":\"HD 87643\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"227,15 → 236,18\"],\"region\":\"unresolved, at stellar position (likely circumbinary)\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"8.51e15\",\"error\":\"1.17e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(8.51 ± 1.17) × 10 15 | 1.1 × 10-5\"}},{\"kind\":\"abundance\",\"value\":\"1.1e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE, Tex = 50 K, X(CO) = 1e-4\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"At Tex = 50 K, X(SO2) = 1.1 × 10-5 is close to the cosmic elemental abundance of sulfur\"}},{\"kind\":\"excitation_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed (fixed); 100 K also considered\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"10 - 150\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to SO\",\"method\":\"LTE column densities\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"Therefore, HD 87643 stands out as an extreme case, with SO2 found to be 10-150 times more abundant than SO.\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"140\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"32S/33S (SO2/33SO2)\",\"method\":\"from 3σ upper limit on 33SO2\",\"evidence\":{\"page\":7,\"location\":\"Sect. 4\",\"quote\":\"This upper limit implies a close-to-standard (solar) 32 S/ 33 S ratio (>140).\"}},{\"kind\":\"other\",\"value\":\"0.3e7 - 1.6e7\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-3 (H2 density of emitting region)\",\"method\":\"NAUTILUS chemical model fit to OCS, SO, SO2, HNCO, H2CO abundances\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.4\",\"quote\":\"We found that the emitting region is best characterized by a density range (0.3-1.6) × 10 7 cm-3 and a chemical time (0.9-2.7) × 10 4 yr.\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},{\"target\":\"HD 87643\",\"species\":\"33SO2\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"stellar position\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6e13\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"MADCUBA, 3σ\",\"evidence\":{\"page\":7,\"location\":\"Sect. 4\",\"quote\":\"Using MADCUBA, we determine a 3σ upper limit N( 33 SO2) < 6 × 10 13 cm-2 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4\",\"quote\":\"Conversely, its isotopologue 33 SO2 is not detected, despite the frequency setup covering several of its transitions.\"}},{\"target\":\"HD 87643\",\"species\":\"HNCO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"101,10 → 91,9\"],\"region\":\"unresolved, at stellar position\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.63e12\",\"error\":\"0.55e12\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(3.63 ± 0.55) × 10 12 | 4.8 × 10-9\"}},{\"kind\":\"abundance\",\"value\":\"4.8e-9\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE, Tex = 50 K, X(CO) = 1e-4\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(3.63 ± 0.55) × 10 12 | 4.8 × 10-9\"}},{\"kind\":\"excitation_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed (fixed); 100 K also considered\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},{\"target\":\"HD 87643\",\"species\":\"H2CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"30,3 → 20,2\",\"32,2 → 22,1\",\"32,1 → 22,0\"],\"region\":\"unresolved, at stellar position\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.15e13\",\"error\":\"0.11e13\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(1.15 ± 0.11) × 10 13 | 1.5 × 10-8\"}},{\"kind\":\"abundance\",\"value\":\"1.5e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE, Tex = 50 K, X(CO) = 1e-4\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(1.15 ± 0.11) × 10 13 | 1.5 × 10-8\"}},{\"kind\":\"excitation_temperature\",\"value\":\"48\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"MADCUBA fit to three transitions (coarse)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"they yield coarse estimates of 56 and 48 K, respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}},{\"target\":\"HD 87643\",\"species\":\"13CS\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"5 → 4\"],\"region\":\"unresolved, at stellar position\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"5.89e11\",\"error\":\"1.41e11\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"MADCUBA LTE, Tex = 50 K\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(5.89 ± 1.41) × 10 11 | 7.8 × 10-10\"}},{\"kind\":\"abundance\",\"value\":\"7.8e-10\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"LTE, Tex = 50 K, X(CO) = 1e-4\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"(5.89 ± 1.41) × 10 11 | 7.8 × 10-10\"}},{\"kind\":\"excitation_temperature\",\"value\":\"50\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed (fixed); 100 K also considered\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.3\",\"quote\":\"Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines.\"}}],\"stellar_parameters\":[{\"target\":\"HD 87643\",\"param\":\"spectral_type\",\"value\":\"B3I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"S. N. Shore et al. 1990\",\"note\":\"\"},{\"target\":\"HD 87643\",\"param\":\"distance\",\"value\":\"1.6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.6,\"origin\":\"adopted\",\"cited\":\"Gaia DR3\",\"note\":\"Gaia DR3 parallax gives 1.58 (+0.39/-0.25) kpc\"},{\"target\":\"HD 87643\",\"param\":\"current_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"R. D. Oudmaijer et al. 1998\",\"note\":\"\"},{\"target\":\"HD 87643\",\"param\":\"systemic_velocity\",\"value\":\"-18\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-18,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO central component\"},{\"target\":\"HD 87643\",\"param\":\"systemic_velocity\",\"value\":\"-17\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-17,\"origin\":\"adopted\",\"cited\":\"R. D. Oudmaijer et al. (1998)\",\"note\":\"± 4 km s-1, from Fe II and [O I] lines\"},{\"target\":\"HD 87643\",\"param\":\"teff\",\"value\":\"18500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":18500,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SED fit, ± 1200 K\"},{\"target\":\"HD 87643\",\"param\":\"radius\",\"value\":\"20\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SED fit, ± 2\"},{\"target\":\"HD 87643\",\"param\":\"luminosity\",\"value\":\"4.6\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SED results\"},{\"target\":\"HD 87643\",\"param\":\"mass_loss_rate\",\"value\":\"1.7e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000017,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SED stellar wind component, ± 1.0e-5\"},{\"target\":\"HD 87643\",\"param\":\"expansion_velocity\",\"value\":\"1000\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":1000,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"terminal wind velocity assumed in SED model\"},{\"target\":\"HD 87643\",\"param\":\"binarity\",\"value\":\"binary, projected separation 35±5 mas (~56 au)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"F. Millour et al. (2009)\",\"note\":\"\"},{\"target\":\"HD 87643\",\"param\":\"shell_size\",\"value\":\"12,000 × 16,000\",\"unit\":\"au\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"central CO emission component, ~7.5 × 10 arcsec\"},{\"target\":\"HD 87643\",\"param\":\"shell_mass\",\"value\":\"(3.7-7.3) × 10-2\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":0.055,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"dust mass of envelope for Td = 50 K\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2026ApJ..1005L..34B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own ALMA ACA observations of molecular lines from the circumstellar environment of HD 87643, a B[e] supergiant.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "HD 87643"
+  ],
+  "paper_notes": "The paper reports ALMA ACA Band 6 observations of the B[e] supergiant HD 87643 that detect 10 molecular species (CO, 13CO, OCS, O13CS, SO, 33SO, SO2, HNCO, H2CO and 13CS) and give an upper limit for 33SO2. Column densities and abundances come from MADCUBA LTE fits at Tex = 50 and 100 K. Isotopic and abundance ratios, plus a NAUTILUS-derived gas density, are also extracted.",
+  "observations": [
+   {
+    "targets": [
+     "HD 87643"
+    ],
+    "facility": "ALMA ACA 7m array Band 6",
+    "spectral_coverage": "four spectral windows centered at 218.404, 220.398, 230.538, and 231.901 GHz",
+    "sensitivity": "line rms better than 30 mJy beam-1",
+    "beam": "7.1 × 4.7",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The spectral setup comprised four spectral windows centered at 218.404, 220.398, 230.538, and 231.901 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 87643",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "central component at the stellar position (slightly resolved, ~7.5 × 10 arcsec, circumbinary) plus dispersed clumps tracing the optical nebula",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "7.59e16",
+      "error": "0.17e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(7.59 ± 0.17) × 10 16 | 10-4 a"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted standard reference value",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(7.59 ± 0.17) × 10 16 | 10-4 a"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "3",
+      "error": "",
+      "limit": "lower",
+      "unit": "12CO/13CO",
+      "method": "from LTE column densities (Table 2)",
+      "evidence": {
+       "page": 9,
+       "location": "Appendix B",
+       "quote": "Consequently, the derived isotopic ratio of ∼3 must be regarded as a strict lower limit."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "7.59e16",
+       "tokens": [
+        "7.59"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 → 1"
+    ],
+    "region": "central component at the stellar position (circumbinary) plus dispersed clumps",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.57e16",
+      "error": "0.79e16",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(2.57 ± 0.79) × 10 16 | 3.3 × 10-5"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.3e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(2.57 ± 0.79) × 10 16 | 3.3 × 10-5"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2.57e16",
+       "tokens": [
+        "2.57"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.3e-5",
+       "tokens": [
+        "3.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "OCS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "18 → 17",
+     "19 → 18"
+    ],
+    "region": "unresolved, at stellar position (likely circumbinary)",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.09e13",
+      "error": "0.15e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(2.09 ± 0.15) × 10 13 | 2.8 × 10-8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.8e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(2.09 ± 0.15) × 10 13 | 2.8 × 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "56",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "MADCUBA fit to two transitions (coarse)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "they yield coarse estimates of 56 and 48 K, respectively."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed for NAUTILUS chemical model",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "For the model, we assumed that the molecular emission comes from a gas that fills the beam with Tk = 50 K."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2.09e13",
+       "tokens": [
+        "2.09"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.8e-8",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "56",
+       "tokens": [
+        "56"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "O13CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "19 → 18"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.91e12",
+      "error": "1.02e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(8.91 ± 1.02) × 10 12 | 1.2 × 10-8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.2e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(8.91 ± 1.02) × 10 12 | 1.2 × 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "8.91e12",
+       "tokens": [
+        "8.91"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.2e-8",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "65 → 54"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.62e13",
+      "error": "0.07e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(5.62 ± 0.07) × 10 13 | 7.4 × 10-8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.4e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(5.62 ± 0.07) × 10 13 | 7.4 × 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "15",
+      "error": "",
+      "limit": "none",
+      "unit": "32SO/33SO",
+      "method": "approximate (~15)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4",
+       "quote": "The analysis of our observations reveals an exceptionally low 32 SO/ 33 SO ratio of ∼15."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed for NAUTILUS chemical model",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "For the model, we assumed that the molecular emission comes from a gas that fills the beam with Tk = 50 K."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "5.62e13",
+       "tokens": [
+        "5.62"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.4e-8",
+       "tokens": [
+        "7.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "33SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "65 → 54, F = 15/2 → 13/2"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.80e12",
+      "error": "0.30e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(3.80 ± 0.30) × 10 12 | 5.0 × 10-9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.0e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(3.80 ± 0.30) × 10 12 | 5.0 × 10-9"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3.80e12",
+       "tokens": [
+        "3.80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.0e-9",
+       "tokens": [
+        "5.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "227,15 → 236,18"
+    ],
+    "region": "unresolved, at stellar position (likely circumbinary)",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.51e15",
+      "error": "1.17e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(8.51 ± 1.17) × 10 15 | 1.1 × 10-5"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.1e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "At Tex = 50 K, X(SO2) = 1.1 × 10-5 is close to the cosmic elemental abundance of sulfur"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "10 - 150",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to SO",
+      "method": "LTE column densities",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Therefore, HD 87643 stands out as an extreme case, with SO2 found to be 10-150 times more abundant than SO."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "140",
+      "error": "",
+      "limit": "lower",
+      "unit": "32S/33S (SO2/33SO2)",
+      "method": "from 3σ upper limit on 33SO2",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "This upper limit implies a close-to-standard (solar) 32 S/ 33 S ratio (>140)."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.3e7 - 1.6e7",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-3 (H2 density of emitting region)",
+      "method": "NAUTILUS chemical model fit to OCS, SO, SO2, HNCO, H2CO abundances",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "We found that the emitting region is best characterized by a density range (0.3-1.6) × 10 7 cm-3 and a chemical time (0.9-2.7) × 10 4 yr."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed for NAUTILUS chemical model",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "For the model, we assumed that the molecular emission comes from a gas that fills the beam with Tk = 50 K."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "8.51e15",
+       "tokens": [
+        "8.51"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.1e-5",
+       "tokens": [
+        "1.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "10 - 150",
+       "tokens": [
+        "10",
+        "150"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "140",
+       "tokens": [
+        "140"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.3e7 - 1.6e7",
+       "tokens": [
+        "0.3",
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "33SO2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6e13",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "MADCUBA, 3σ",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "Using MADCUBA, we determine a 3σ upper limit N( 33 SO2) < 6 × 10 13 cm-2 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "Conversely, its isotopologue 33 SO2 is not detected, despite the frequency setup covering several of its transitions."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "6e13",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "HNCO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "101,10 → 91,9"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.63e12",
+      "error": "0.55e12",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(3.63 ± 0.55) × 10 12 | 4.8 × 10-9"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.8e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(3.63 ± 0.55) × 10 12 | 4.8 × 10-9"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed for NAUTILUS chemical model",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "For the model, we assumed that the molecular emission comes from a gas that fills the beam with Tk = 50 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3.63e12",
+       "tokens": [
+        "3.63"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.8e-9",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "H2CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "30,3 → 20,2",
+     "32,2 → 22,1",
+     "32,1 → 22,0"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.15e13",
+      "error": "0.11e13",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(1.15 ± 0.11) × 10 13 | 1.5 × 10-8"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.5e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(1.15 ± 0.11) × 10 13 | 1.5 × 10-8"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "48",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "MADCUBA fit to three transitions (coarse)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.3",
+       "quote": "they yield coarse estimates of 56 and 48 K, respectively."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed for NAUTILUS chemical model",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 3.4",
+       "quote": "For the model, we assumed that the molecular emission comes from a gas that fills the beam with Tk = 50 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1.15e13",
+       "tokens": [
+        "1.15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5e-8",
+       "tokens": [
+        "1.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "48",
+       "tokens": [
+        "48"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 87643",
+    "species": "13CS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "5 → 4"
+    ],
+    "region": "unresolved, at stellar position",
+    "facility": "ALMA ACA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.89e11",
+      "error": "1.41e11",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "MADCUBA LTE, Tex = 50 K",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(5.89 ± 1.41) × 10 11 | 7.8 × 10-10"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.8e-10",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE, Tex = 50 K, X(CO) = 1e-4",
+      "evidence": {
+       "page": 6,
+       "location": "Table 2",
+       "quote": "(5.89 ± 1.41) × 10 11 | 7.8 × 10-10"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "50",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed (fixed); 100 K also considered",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.3",
+       "quote": "Under these assumptions, we reproduced the molecular emission using two representative excitation temperatures, namely 50 and 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Coincident with the continuum, we also identified emission from 10 different molecular species, namely CO, 13 CO, OCS, H2CO, SO, 33 SO, SO2, HNCO, O 13 CS, and 13 CS, totaling 13 spectral lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "5.89e11",
+       "tokens": [
+        "5.89"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.8e-10",
+       "tokens": [
+        "7.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "50",
+       "tokens": [
+        "50"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 87643",
+    "param": "spectral_type",
+    "value": "B3I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "S. N. Shore et al. 1990",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "distance",
+    "value": "1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "adopted",
+    "cited": "Gaia DR3",
+    "note": "Gaia DR3 parallax gives 1.58 (+0.39/-0.25) kpc",
+    "audit": {
+     "tokens": [
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "R. D. Oudmaijer et al. 1998",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "systemic_velocity",
+    "value": "-18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from CO central component",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "systemic_velocity",
+    "value": "-17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -17,
+    "origin": "adopted",
+    "cited": "R. D. Oudmaijer et al. (1998)",
+    "note": "± 4 km s-1, from Fe II and [O I] lines",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "teff",
+    "value": "18500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 18500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED fit, ± 1200 K",
+    "audit": {
+     "tokens": [
+      "18500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "radius",
+    "value": "20",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED fit, ± 2",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "luminosity",
+    "value": "4.6",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 4.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SED results",
+    "audit": {
+     "tokens": [
+      "4.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "mass_loss_rate",
+    "value": "1.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.7e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SED stellar wind component, ± 1.0e-5",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "expansion_velocity",
+    "value": "1000",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 1000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal wind velocity assumed in SED model",
+    "audit": {
+     "tokens": [
+      "1000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "binarity",
+    "value": "binary, projected separation 35±5 mas (~56 au)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "F. Millour et al. (2009)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "shell_size",
+    "value": "12,000 × 16,000",
+    "unit": "au",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "central CO emission component, ~7.5 × 10 arcsec",
+    "audit": {
+     "tokens": [
+      "12000",
+      "16000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "shell_mass",
+    "value": "(3.7-7.3) × 10-2",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 0.055,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust mass of envelope for Td = 50 K",
+    "audit": {
+     "tokens": [
+      "3.7",
+      "7.3",
+      "10",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "age",
+    "value": "(0.9-2.7) × 10^4",
+    "unit": "yr",
+    "limit": "lower",
+    "numeric": 9000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "NAUTILUS best-fit chemical time (0.9-2.7)e4 yr, stated to set a lower boundary on the age of the external Halpha nebula; numeric is the minimum of the range",
+    "audit": {
+     "tokens": [
+      "0.9",
+      "2.7",
+      "104"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 87643",
+    "param": "shell_size",
+    "value": "1600",
+    "unit": "au",
+    "limit": "upper",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "F. Millour et al. (2009)",
+    "note": "circumbinary dusty envelope size up to ~1 arcsec (~1600 au)",
+    "audit": {
+     "tokens": [
+      "1600"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2026,
+ "audit_summary": {
+  "exact": 11
+ }
+}

@@ -1,0 +1,785 @@
+{
+ "bibcode": "2026A&A...711A.259J",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "ccb732783f9c06b2cad2759c56b23d4a45f73a967e83b20dc50d6b75c6881b3e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 105452,
+    "sha256": "9edaee33274062da2925b2441b6310f84796a28c415eb82001320cb914a3a41d"
+   }
+  },
+  "source_sha256": "9edaee33274062da2925b2441b6310f84796a28c415eb82001320cb914a3a41d",
+  "started": "2026-10-27T13:35:26+00:00",
+  "finished": "2026-10-27T13:36:24+00:00",
+  "conversation_id": "ac83edd8-7c4d-4cdd-86ab-fdec7d18c9d1",
+  "usage": {
+   "input_tokens": 109919,
+   "output_tokens": 5707,
+   "thinking_tokens": 699,
+   "cache_read_tokens": 58067,
+   "cache_write_tokens": 51848,
+   "total_tokens": 115626,
+   "cost_usd": 0.5405534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-27T13:36:08+00:00",
+    "seconds": 42.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "ac83edd8-7c4d-4cdd-86ab-fdec7d18c9d1",
+    "usage": {
+     "input_tokens": 109919,
+     "output_tokens": 5707,
+     "thinking_tokens": 699,
+     "cache_read_tokens": 58067,
+     "cache_write_tokens": 51848,
+     "total_tokens": 115626,
+     "cost_usd": 0.5405534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "986277f126cdd8cca9c2797b1229293043fcb227eb23e7fd37b03ef1494e450b",
+   "notes": "Added a tentative 12C17O record (overtone blended with 12C16O v=3-1) and missing VX Sgr stellar parameters (Table 1 radius range, the September 2019 maximum radius, the 20-40 M_sun mass range and the alternative Chen et al. 2007 distance).",
+   "added": [
+    "record VX Sgr 12C17O (tentative, 0 quantities)",
+    "parameter VX Sgr radius=1350-1940",
+    "parameter VX Sgr radius=1798 ± 127",
+    "parameter VX Sgr current_mass=20 - 40",
+    "parameter VX Sgr distance=1.57 ± 0.27"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-27T13:36:24+00:00",
+     "seconds": 15.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "e2b6c2a1-fa5d-4c02-9f6f-6926f04ca1ec",
+     "usage": {
+      "input_tokens": 99256,
+      "output_tokens": 1684,
+      "thinking_tokens": 522,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 95947,
+      "total_tokens": 100940,
+      "cost_usd": 0.8019254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2026A&A...711A.259J",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New VLTI-GRAVITY K-band spectro-interferometry resolves extended CO and H2O molecular layers (MOLsphere) of the red supergiant VX Sgr, reaching up to ~2.2 R*.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 3.4.2",
+    "quote": "For VX Sgr, the extension of the outermost CO layers is typically in the range of ∼ 1.5-2.0R⋆, but it reached about ∼ 2.2R⋆ during some cycles."
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "This is a VLTI-GRAVITY K-band time series of the Mira R Car and the RSG VX Sgr, measuring the sizes of the continuum, the Ti I/Sc I lines, and the H2O and CO molecular layers. Records were extracted only for VX Sgr, the massive star: CO, its isotopologues and H2O in the extended atmosphere. R Car is an AGB star and is out of scope.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLTI-GRAVITY K-band (high spectral resolution, R~4000, AT small configuration)",
+    "spectral_coverage": "2.0 - 2.4 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The instrument operates in the near-IR K-band (2.0 - 2.4 µm) and we employed the high spectral-resolution mode (R ∼ 4000)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2",
+     "v=5-3"
+    ],
+    "region": "extended molecular atmosphere (CO layers, ~1.5-2.2 R*)",
+    "facility": "VLTI-GRAVITY",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2850",
+      "error": "200",
+      "limit": "none",
+      "unit": "R_sun (mean radius of CO layer)",
+      "method": "uniform-disk fit to |V|2 at CO band heads",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.4.2",
+       "quote": "The mean radius of CO extension was about 2850 ± 200 R⊙ (∼ 13 au)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2.4",
+     "quote": "We can resolve specific molecular band heads of 12 C 16 O corresponding to vibrational transitions v = 2 - 0 (first overtone), 3 - 1, 4 - 2, and 5 - 3."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "13C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone band heads"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLTI-GRAVITY",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2.4",
+     "quote": "We can also resolve the overtones for the isotopologs 13 C 16 O and 12 C 18 O"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "12C18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone band heads"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLTI-GRAVITY",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2.4",
+     "quote": "We can also resolve the overtones for the isotopologs 13 C 16 O and 12 C 18 O"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "bands at 1.97-2.05 µm"
+    ],
+    "region": "extended molecular atmosphere (H2O layer above Ti I/Sc I layer, up to ~2.2 R* in Aug 2021)",
+    "facility": "VLTI-GRAVITY",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.2",
+      "error": "",
+      "limit": "none",
+      "unit": "R* (approximate maximum extension of H2O layer, Aug 2021)",
+      "method": "uniform-disk fit to |V|2",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.4.2",
+       "quote": "Surprisingly, θH2O reached a similar angular diameter as that of θCO, ∼ 2.2R⋆"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2.3",
+     "quote": "The part of the spectrum that is the most dominated by the H2O molecular bands is located between 1.97 and 2.05 µm."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M3-M8",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "2900-3700",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 3300,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "∼ 5.3",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.56 ± 0.11",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.56,
+    "origin": "adopted",
+    "cited": "Xu et al. 2018",
+    "note": "maser parallax"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-05,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1556 ± 110",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1556,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "active cycle"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1456 ± 108",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1456,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "quiescent cycle"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2026A&A...711A.259J\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New VLTI-GRAVITY K-band spectro-interferometry resolves extended CO and H2O molecular layers (MOLsphere) of the red supergiant VX Sgr, reaching up to ~2.2 R*.\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.4.2\",\"quote\":\"For VX Sgr, the extension of the outermost CO layers is typically in the range of ∼ 1.5-2.0R⋆, but it reached about ∼ 2.2R⋆ during some cycles.\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"This is a VLTI-GRAVITY K-band time series of the Mira R Car and the RSG VX Sgr, measuring the sizes of the continuum, the Ti I/Sc I lines, and the H2O and CO molecular layers. Records were extracted only for VX Sgr, the massive star: CO, its isotopologues and H2O in the extended atmosphere. R Car is an AGB star and is out of scope.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"VLTI-GRAVITY K-band (high spectral resolution, R~4000, AT small configuration)\",\"spectral_coverage\":\"2.0 - 2.4 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1\",\"quote\":\"The instrument operates in the near-IR K-band (2.0 - 2.4 µm) and we employed the high spectral-resolution mode (R ∼ 4000).\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"12C16O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=2-0\",\"v=3-1\",\"v=4-2\",\"v=5-3\"],\"region\":\"extended molecular atmosphere (CO layers, ~1.5-2.2 R*)\",\"facility\":\"VLTI-GRAVITY\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"2850\",\"error\":\"200\",\"limit\":\"none\",\"unit\":\"R_sun (mean radius of CO layer)\",\"method\":\"uniform-disk fit to |V|2 at CO band heads\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.4.2\",\"quote\":\"The mean radius of CO extension was about 2850 ± 200 R⊙ (∼ 13 au).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2.4\",\"quote\":\"We can resolve specific molecular band heads of 12 C 16 O corresponding to vibrational transitions v = 2 - 0 (first overtone), 3 - 1, 4 - 2, and 5 - 3.\"}},{\"target\":\"VX Sgr\",\"species\":\"13C16O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"overtone band heads\"],\"region\":\"extended molecular atmosphere\",\"facility\":\"VLTI-GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2.4\",\"quote\":\"We can also resolve the overtones for the isotopologs 13 C 16 O and 12 C 18 O\"}},{\"target\":\"VX Sgr\",\"species\":\"12C18O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"overtone band heads\"],\"region\":\"extended molecular atmosphere\",\"facility\":\"VLTI-GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2.4\",\"quote\":\"We can also resolve the overtones for the isotopologs 13 C 16 O and 12 C 18 O\"}},{\"target\":\"VX Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"bands at 1.97-2.05 µm\"],\"region\":\"extended molecular atmosphere (H2O layer above Ti I/Sc I layer, up to ~2.2 R* in Aug 2021)\",\"facility\":\"VLTI-GRAVITY\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"2.2\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"R* (approximate maximum extension of H2O layer, Aug 2021)\",\"method\":\"uniform-disk fit to |V|2\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.4.2\",\"quote\":\"Surprisingly, θH2O reached a similar angular diameter as that of θCO, ∼ 2.2R⋆\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2.3\",\"quote\":\"The part of the spectrum that is the most dominated by the H2O molecular bands is located between 1.97 and 2.05 µm.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M3-M8\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"2900-3700\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":3300,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"VX Sgr\",\"param\":\"luminosity\",\"value\":\"∼ 5.3\",\"unit\":\"log L/L_sun\",\"limit\":\"approx\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.56 ± 0.11\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.56,\"origin\":\"adopted\",\"cited\":\"Xu et al. 2018\",\"note\":\"maser parallax\"},{\"target\":\"VX Sgr\",\"param\":\"current_mass\",\"value\":\"10-40\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"2e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00002,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"1556 ± 110\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1556,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"active cycle\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"1456 ± 108\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1456,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"quiescent cycle\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2026A&A...711A.259J",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New VLTI-GRAVITY K-band spectro-interferometry resolves extended CO and H2O molecular layers (MOLsphere) of the red supergiant VX Sgr, reaching up to ~2.2 R*.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 3.4.2",
+    "quote": "For VX Sgr, the extension of the outermost CO layers is typically in the range of ∼ 1.5-2.0R⋆, but it reached about ∼ 2.2R⋆ during some cycles."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 9
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "This is a VLTI-GRAVITY K-band time series of the Mira R Car and the RSG VX Sgr, measuring the sizes of the continuum, the Ti I/Sc I lines, and the H2O and CO molecular layers. Records were extracted only for VX Sgr, the massive star: CO, its isotopologues and H2O in the extended atmosphere. R Car is an AGB star and is out of scope.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLTI-GRAVITY K-band (high spectral resolution, R~4000, AT small configuration)",
+    "spectral_coverage": "2.0 - 2.4 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "The instrument operates in the near-IR K-band (2.0 - 2.4 µm) and we employed the high spectral-resolution mode (R ∼ 4000)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=2-0",
+     "v=3-1",
+     "v=4-2",
+     "v=5-3"
+    ],
+    "region": "extended molecular atmosphere (CO layers, ~1.5-2.2 R*)",
+    "facility": "VLTI-GRAVITY",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2850",
+      "error": "200",
+      "limit": "none",
+      "unit": "R_sun (mean radius of CO layer)",
+      "method": "uniform-disk fit to |V|2 at CO band heads",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.4.2",
+       "quote": "The mean radius of CO extension was about 2850 ± 200 R⊙ (∼ 13 au)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2.4",
+     "quote": "We can resolve specific molecular band heads of 12 C 16 O corresponding to vibrational transitions v = 2 - 0 (first overtone), 3 - 1, 4 - 2, and 5 - 3."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "2850",
+       "tokens": [
+        "2850"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "13C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone band heads"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLTI-GRAVITY",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2.4",
+     "quote": "We can also resolve the overtones for the isotopologs 13 C 16 O and 12 C 18 O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "12C18O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "overtone band heads"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLTI-GRAVITY",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2.4",
+     "quote": "We can also resolve the overtones for the isotopologs 13 C 16 O and 12 C 18 O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "bands at 1.97-2.05 µm"
+    ],
+    "region": "extended molecular atmosphere (H2O layer above Ti I/Sc I layer, up to ~2.2 R* in Aug 2021)",
+    "facility": "VLTI-GRAVITY",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.2",
+      "error": "",
+      "limit": "none",
+      "unit": "R* (approximate maximum extension of H2O layer, Aug 2021)",
+      "method": "uniform-disk fit to |V|2",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.4.2",
+       "quote": "Surprisingly, θH2O reached a similar angular diameter as that of θCO, ∼ 2.2R⋆"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2.3",
+     "quote": "The part of the spectrum that is the most dominated by the H2O molecular bands is located between 1.97 and 2.05 µm."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "2.2",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "12C17O",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "overtone band head (blended with 12C16O v=3-1)"
+    ],
+    "region": "extended molecular atmosphere",
+    "facility": "VLTI-GRAVITY",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2.4",
+     "quote": "while the overtone of the isotopolog 12 C 17 O is blended with the v = 3 - 1 transition of 12 C 16 O"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M3-M8",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "2900-3700",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 3300,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "2900",
+      "3700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "∼ 5.3",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.56 ± 0.11",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.56,
+    "origin": "adopted",
+    "cited": "Xu et al. 2018",
+    "note": "maser parallax",
+    "audit": {
+     "tokens": [
+      "1.56",
+      "0.11"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "10-40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-05,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1556 ± 110",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1556,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "active cycle",
+    "audit": {
+     "tokens": [
+      "1556",
+      "110"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1456 ± 108",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1456,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "quiescent cycle",
+    "audit": {
+     "tokens": [
+      "1456",
+      "108"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1350-1940",
+    "unit": "R_sun",
+    "limit": "range",
+    "numeric": 1645,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1 literature range",
+    "audit": {
+     "tokens": [
+      "1350",
+      "1940"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1798 ± 127",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1798,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum R* in September 2019",
+    "audit": {
+     "tokens": [
+      "1798",
+      "127"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "20 - 40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Arroyo-Torres et al. 2013, 2015",
+    "note": "mass range for an extreme RSG",
+    "audit": {
+     "tokens": [
+      "20",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.57 ± 0.27",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "adopted",
+    "cited": "Chen et al. 2007",
+    "note": "alternative maser distance, not the adopted value",
+    "audit": {
+     "tokens": [
+      "1.57",
+      "0.27"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2026,
+ "audit_summary": {
+  "exact": 5
+ }
+}

@@ -1,0 +1,1004 @@
+{
+ "bibcode": "2026A&A...706A.309C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "218c710ec2865bd30ffd8c100dd286160b7def25314fc008a441d9cec64764a5",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 87154,
+    "sha256": "d4c81f5fa553a48ba8fbdb55b60260cad7814257682eb65661cd73197de9aa79"
+   }
+  },
+  "source_sha256": "d4c81f5fa553a48ba8fbdb55b60260cad7814257682eb65661cd73197de9aa79",
+  "started": "2026-10-27T13:34:44+00:00",
+  "finished": "2026-10-27T13:35:40+00:00",
+  "conversation_id": "172ccd0d-d953-4b84-94b5-c318fa622312",
+  "usage": {
+   "input_tokens": 45131,
+   "output_tokens": 4158,
+   "thinking_tokens": 1090,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 45129,
+   "total_tokens": 49289,
+   "cost_usd": 0.44420000000000004
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-10-27T13:35:19+00:00",
+    "seconds": 34.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "172ccd0d-d953-4b84-94b5-c318fa622312",
+    "usage": {
+     "input_tokens": 45131,
+     "output_tokens": 4158,
+     "thinking_tokens": 1090,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 45129,
+     "total_tokens": 49289,
+     "cost_usd": 0.44420000000000004
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "9f986dad441dc586123fd3189ca002bf94f7cc070ae32abe7e0bcb7a2ddf3c34",
+   "notes": "I added six stellar parameters: the CO-disc and BSE-model system masses, the inner sizes of the CO ring and the dust structure, an upper limit on the cool star's radius (Table 7), and the alternative age from Vaidman et al. (2025); no molecular species or quantities were missing.",
+   "added": [
+    "parameter HD 327083 current_mass=31",
+    "parameter HD 327083 current_mass=26",
+    "parameter HD 327083 shell_size=4.89",
+    "parameter HD 327083 shell_size=12.5-44",
+    "parameter HD 327083 radius=106.0",
+    "parameter HD 327083 age=13.6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-10-27T13:35:40+00:00",
+     "seconds": 20.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "3fe6e281-0773-4228-b09f-73acc9974f8a",
+     "usage": {
+      "input_tokens": 83836,
+      "output_tokens": 1911,
+      "thinking_tokens": 654,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 83834,
+      "total_tokens": 85747,
+      "cost_usd": 0.7089000000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2026A&A...706A.309C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new IGRINS, Phoenix and reanalysed CRIRES near-IR spectra of CO band emission from the circumbinary ring of the B[e] supergiant binary HD 327083.",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 4.4 e)",
+    "quote": "Its wide wavelength coverage, up to 2.45 µm, encompasses five band heads of 12 CO and four band heads of 13 CO, which is essential to constrain the physical parameters of the molecular gas precisely."
+   }
+  },
+  "targets": [
+   "HD 327083"
+  ],
+  "paper_notes": "Multi-epoch optical/near-IR spectroscopy of the B[e]SG binary HD 327083; the CO first- and second-overtone band emission (12CO and 13CO) from a circumbinary ring is modelled with an LTE Keplerian ring. SiO is only cited from earlier L-band work and was not observed here, so it has no record.",
+  "observations": [
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "Gemini South IGRINS K band",
+    "spectral_coverage": "1.97 - 2.42 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "The spectrograph IGRINS provides a resolving power of R ∼ 45 000 with a wavelength range in the H and K bands of 1.49 - 1.78 µm and 1.97 - 2.42 µm, respectively."
+    }
+   },
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "Gemini South IGRINS H band",
+    "spectral_coverage": "1.49 - 1.78 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "The spectrograph IGRINS provides a resolving power of R ∼ 45 000 with a wavelength range in the H and K bands of 1.49 - 1.78 µm and 1.97 - 2.42 µm, respectively."
+    }
+   },
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "VLT CRIRES",
+    "spectral_coverage": "2.277 - 2.325 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "To supplement the data analysis, we also used the spectra available in the whole wavelength range 2.277 - 2.325 µm taken with the CRyogenic high-resolution InfraRed Echelle Spectrograph"
+    }
+   },
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "Gemini South Phoenix (2010, K4308 filter)",
+    "spectral_coverage": "2.319 - 2.329 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "2.319 - 2.329"
+    }
+   },
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "Gemini South Phoenix (2017, K4396 and K4308 filters)",
+    "spectral_coverage": "2.289 - 2.299 µm and 2.319 - 2.328 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "The completely covered wavelength intervals are 2.289 - 2.299 µm and 2.319 - 2.328 µm."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 327083",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (Δv=2)",
+     "second-overtone band heads (Δv=3)"
+    ],
+    "region": "circumbinary Keplerian ring (inner rim of CO disc)",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "(3 ± 0.5) × 10^21",
+      "error": "0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE Keplerian ring model fit to IGRINS spectrum",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "(3 ± 0.5) × 10 21"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE Keplerian ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "2300 ± 100"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "20",
+      "error": "5",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE Keplerian ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "20 ± 5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.4 e)",
+     "quote": "Its wide wavelength coverage, up to 2.45 µm, encompasses five band heads of 12 CO and four band heads of 13 CO, which is essential to constrain the physical parameters of the molecular gas precisely."
+    }
+   },
+   {
+    "target": "HD 327083",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (Δv=2)"
+    ],
+    "region": "circumbinary Keplerian ring",
+    "facility": "Gemini South IGRINS K band",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE Keplerian ring model (shared with 12CO)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "2300 ± 100"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.4 e)",
+     "quote": "From our model, we also found considerable enrichment of the molecular gas with 13 CO, in agreement with its origin from the surface of an evolved star."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 327083",
+    "param": "spectral_type",
+    "value": "F6 II-III",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cool component"
+   },
+   {
+    "target": "HD 327083",
+    "param": "spectral_type",
+    "value": "B1",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "hot component"
+   },
+   {
+    "target": "HD 327083",
+    "param": "teff",
+    "value": "6750",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6750,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cool component, ±150 K"
+   },
+   {
+    "target": "HD 327083",
+    "param": "teff",
+    "value": "26000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 26000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "hot component, ±2500 K"
+   },
+   {
+    "target": "HD 327083",
+    "param": "distance",
+    "value": "2.448",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.448,
+    "origin": "adopted",
+    "cited": "Gaia Collaboration 2020",
+    "note": "±0.145 kpc"
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "12.9",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 12.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "M1, cool component, BSE model"
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "12.7",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 12.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "M2, hot component, BSE model"
+   },
+   {
+    "target": "HD 327083",
+    "param": "initial_mass",
+    "value": "13.2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 13.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "BSE model, one component"
+   },
+   {
+    "target": "HD 327083",
+    "param": "initial_mass",
+    "value": "12.9",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 12.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "BSE model, other component"
+   },
+   {
+    "target": "HD 327083",
+    "param": "age",
+    "value": "15.4",
+    "unit": "Myr",
+    "limit": "approx",
+    "numeric": 15.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "BSE evolutionary model"
+   },
+   {
+    "target": "HD 327083",
+    "param": "systemic_velocity",
+    "value": "-29.23",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -29.23,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "barycentric RV gamma0, ±0.30"
+   },
+   {
+    "target": "HD 327083",
+    "param": "binarity",
+    "value": "Binary, P = 107.699 ± 0.005 d, e = 0.070, separation 1.3 AU",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2026A&A...706A.309C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new IGRINS, Phoenix and reanalysed CRIRES near-IR spectra of CO band emission from the circumbinary ring of the B[e] supergiant binary HD 327083.\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4.4 e)\",\"quote\":\"Its wide wavelength coverage, up to 2.45 µm, encompasses five band heads of 12 CO and four band heads of 13 CO, which is essential to constrain the physical parameters of the molecular gas precisely.\"}},\"targets\":[\"HD 327083\"],\"paper_notes\":\"Multi-epoch optical/near-IR spectroscopy of the B[e]SG binary HD 327083; the CO first- and second-overtone band emission (12CO and 13CO) from a circumbinary ring is modelled with an LTE Keplerian ring. SiO is only cited from earlier L-band work and was not observed here, so it has no record.\",\"observations\":[{\"targets\":[\"HD 327083\"],\"facility\":\"Gemini South IGRINS K band\",\"spectral_coverage\":\"1.97 - 2.42 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"The spectrograph IGRINS provides a resolving power of R ∼ 45 000 with a wavelength range in the H and K bands of 1.49 - 1.78 µm and 1.97 - 2.42 µm, respectively.\"}},{\"targets\":[\"HD 327083\"],\"facility\":\"Gemini South IGRINS H band\",\"spectral_coverage\":\"1.49 - 1.78 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"The spectrograph IGRINS provides a resolving power of R ∼ 45 000 with a wavelength range in the H and K bands of 1.49 - 1.78 µm and 1.97 - 2.42 µm, respectively.\"}},{\"targets\":[\"HD 327083\"],\"facility\":\"VLT CRIRES\",\"spectral_coverage\":\"2.277 - 2.325 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"To supplement the data analysis, we also used the spectra available in the whole wavelength range 2.277 - 2.325 µm taken with the CRyogenic high-resolution InfraRed Echelle Spectrograph\"}},{\"targets\":[\"HD 327083\"],\"facility\":\"Gemini South Phoenix (2010, K4308 filter)\",\"spectral_coverage\":\"2.319 - 2.329 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"2.319 - 2.329\"}},{\"targets\":[\"HD 327083\"],\"facility\":\"Gemini South Phoenix (2017, K4396 and K4308 filters)\",\"spectral_coverage\":\"2.289 - 2.299 µm and 2.319 - 2.328 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.3\",\"quote\":\"The completely covered wavelength intervals are 2.289 - 2.299 µm and 2.319 - 2.328 µm.\"}}],\"records\":[{\"target\":\"HD 327083\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (Δv=2)\",\"second-overtone band heads (Δv=3)\"],\"region\":\"circumbinary Keplerian ring (inner rim of CO disc)\",\"facility\":\"Gemini South IGRINS\",\"observations\":[0,1,2,3,4],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"(3 ± 0.5) × 10^21\",\"error\":\"0.5e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE Keplerian ring model fit to IGRINS spectrum\",\"evidence\":{\"page\":9,\"location\":\"Table 6\",\"quote\":\"(3 ± 0.5) × 10 21\"}},{\"kind\":\"excitation_temperature\",\"value\":\"2300\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE Keplerian ring model\",\"evidence\":{\"page\":9,\"location\":\"Table 6\",\"quote\":\"2300 ± 100\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"20\",\"error\":\"5\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE Keplerian ring model\",\"evidence\":{\"page\":9,\"location\":\"Table 6\",\"quote\":\"20 ± 5\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 4.4 e)\",\"quote\":\"Its wide wavelength coverage, up to 2.45 µm, encompasses five band heads of 12 CO and four band heads of 13 CO, which is essential to constrain the physical parameters of the molecular gas precisely.\"}},{\"target\":\"HD 327083\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band heads (Δv=2)\"],\"region\":\"circumbinary Keplerian ring\",\"facility\":\"Gemini South IGRINS K band\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2300\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE Keplerian ring model (shared with 12CO)\",\"evidence\":{\"page\":9,\"location\":\"Table 6\",\"quote\":\"2300 ± 100\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4.4 e)\",\"quote\":\"From our model, we also found considerable enrichment of the molecular gas with 13 CO, in agreement with its origin from the surface of an evolved star.\"}}],\"stellar_parameters\":[{\"target\":\"HD 327083\",\"param\":\"spectral_type\",\"value\":\"F6 II-III\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"cool component\"},{\"target\":\"HD 327083\",\"param\":\"spectral_type\",\"value\":\"B1\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"hot component\"},{\"target\":\"HD 327083\",\"param\":\"teff\",\"value\":\"6750\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":6750,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"cool component, ±150 K\"},{\"target\":\"HD 327083\",\"param\":\"teff\",\"value\":\"26000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":26000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"hot component, ±2500 K\"},{\"target\":\"HD 327083\",\"param\":\"distance\",\"value\":\"2.448\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.448,\"origin\":\"adopted\",\"cited\":\"Gaia Collaboration 2020\",\"note\":\"±0.145 kpc\"},{\"target\":\"HD 327083\",\"param\":\"current_mass\",\"value\":\"12.9\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":12.9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"M1, cool component, BSE model\"},{\"target\":\"HD 327083\",\"param\":\"current_mass\",\"value\":\"12.7\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":12.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"M2, hot component, BSE model\"},{\"target\":\"HD 327083\",\"param\":\"initial_mass\",\"value\":\"13.2\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":13.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"BSE model, one component\"},{\"target\":\"HD 327083\",\"param\":\"initial_mass\",\"value\":\"12.9\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":12.9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"BSE model, other component\"},{\"target\":\"HD 327083\",\"param\":\"age\",\"value\":\"15.4\",\"unit\":\"Myr\",\"limit\":\"approx\",\"numeric\":15.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"BSE evolutionary model\"},{\"target\":\"HD 327083\",\"param\":\"systemic_velocity\",\"value\":\"-29.23\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-29.23,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"barycentric RV gamma0, ±0.30\"},{\"target\":\"HD 327083\",\"param\":\"binarity\",\"value\":\"Binary, P = 107.699 ± 0.005 d, e = 0.070, separation 1.3 AU\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2026A&A...706A.309C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new IGRINS, Phoenix and reanalysed CRIRES near-IR spectra of CO band emission from the circumbinary ring of the B[e] supergiant binary HD 327083.",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 4.4 e)",
+    "quote": "Its wide wavelength coverage, up to 2.45 µm, encompasses five band heads of 12 CO and four band heads of 13 CO, which is essential to constrain the physical parameters of the molecular gas precisely."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 8
+   }
+  },
+  "targets": [
+   "HD 327083"
+  ],
+  "paper_notes": "Multi-epoch optical/near-IR spectroscopy of the B[e]SG binary HD 327083; the CO first- and second-overtone band emission (12CO and 13CO) from a circumbinary ring is modelled with an LTE Keplerian ring. SiO is only cited from earlier L-band work and was not observed here, so it has no record.",
+  "observations": [
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "Gemini South IGRINS K band",
+    "spectral_coverage": "1.97 - 2.42 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "The spectrograph IGRINS provides a resolving power of R ∼ 45 000 with a wavelength range in the H and K bands of 1.49 - 1.78 µm and 1.97 - 2.42 µm, respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "Gemini South IGRINS H band",
+    "spectral_coverage": "1.49 - 1.78 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "The spectrograph IGRINS provides a resolving power of R ∼ 45 000 with a wavelength range in the H and K bands of 1.49 - 1.78 µm and 1.97 - 2.42 µm, respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "VLT CRIRES",
+    "spectral_coverage": "2.277 - 2.325 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "To supplement the data analysis, we also used the spectra available in the whole wavelength range 2.277 - 2.325 µm taken with the CRyogenic high-resolution InfraRed Echelle Spectrograph"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "Gemini South Phoenix (2010, K4308 filter)",
+    "spectral_coverage": "2.319 - 2.329 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Table 2",
+     "quote": "2.319 - 2.329"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "HD 327083"
+    ],
+    "facility": "Gemini South Phoenix (2017, K4396 and K4308 filters)",
+    "spectral_coverage": "2.289 - 2.299 µm and 2.319 - 2.328 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.3",
+     "quote": "The completely covered wavelength intervals are 2.289 - 2.299 µm and 2.319 - 2.328 µm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 327083",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (Δv=2)",
+     "second-overtone band heads (Δv=3)"
+    ],
+    "region": "circumbinary Keplerian ring (inner rim of CO disc)",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "(3 ± 0.5) × 10^21",
+      "error": "0.5e21",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE Keplerian ring model fit to IGRINS spectrum",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "(3 ± 0.5) × 10 21"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE Keplerian ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "2300 ± 100"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "20",
+      "error": "5",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE Keplerian ring model",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "20 ± 5"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4.4 e)",
+     "quote": "Its wide wavelength coverage, up to 2.45 µm, encompasses five band heads of 12 CO and four band heads of 13 CO, which is essential to constrain the physical parameters of the molecular gas precisely."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "(3 ± 0.5) × 10^21",
+       "tokens": [
+        "3",
+        "0.5",
+        "1021"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": false
+      },
+      {
+       "value": "2300",
+       "tokens": [
+        "2300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 9,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 327083",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band heads (Δv=2)"
+    ],
+    "region": "circumbinary Keplerian ring",
+    "facility": "Gemini South IGRINS K band",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2300",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE Keplerian ring model (shared with 12CO)",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "2300 ± 100"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.4 e)",
+     "quote": "From our model, we also found considerable enrichment of the molecular gas with 13 CO, in agreement with its origin from the surface of an evolved star."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "2300",
+       "tokens": [
+        "2300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 327083",
+    "param": "spectral_type",
+    "value": "F6 II-III",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cool component",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "spectral_type",
+    "value": "B1",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "hot component",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "teff",
+    "value": "6750",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 6750,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cool component, ±150 K",
+    "audit": {
+     "tokens": [
+      "6750"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "teff",
+    "value": "26000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 26000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "hot component, ±2500 K",
+    "audit": {
+     "tokens": [
+      "26000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "distance",
+    "value": "2.448",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.448,
+    "origin": "adopted",
+    "cited": "Gaia Collaboration 2020",
+    "note": "±0.145 kpc",
+    "audit": {
+     "tokens": [
+      "2.448"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "12.9",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 12.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "M1, cool component, BSE model",
+    "audit": {
+     "tokens": [
+      "12.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "12.7",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 12.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "M2, hot component, BSE model",
+    "audit": {
+     "tokens": [
+      "12.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "initial_mass",
+    "value": "13.2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 13.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "BSE model, one component",
+    "audit": {
+     "tokens": [
+      "13.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "initial_mass",
+    "value": "12.9",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 12.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "BSE model, other component",
+    "audit": {
+     "tokens": [
+      "12.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "age",
+    "value": "15.4",
+    "unit": "Myr",
+    "limit": "approx",
+    "numeric": 15.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "BSE evolutionary model",
+    "audit": {
+     "tokens": [
+      "15.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "systemic_velocity",
+    "value": "-29.23",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -29.23,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "barycentric RV gamma0, ±0.30",
+    "audit": {
+     "tokens": [
+      "29.23"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "binarity",
+    "value": "Binary, P = 107.699 ± 0.005 d, e = 0.070, separation 1.3 AU",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "31",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 31,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total central mass of the system from CO disc Keplerian velocity (75 km/s) and radius 4.89 AU; ±11 M_sun",
+    "audit": {
+     "tokens": [
+      "31"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "current_mass",
+    "value": "26",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total mass of binary from BSE evolutionary model",
+    "audit": {
+     "tokens": [
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "shell_size",
+    "value": "4.89",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner edge of circumbinary CO ring revised to Gaia distance; ±1.73 AU",
+    "audit": {
+     "tokens": [
+      "4.89"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "shell_size",
+    "value": "12.5-44",
+    "unit": "AU",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner size of the elongated dusty region from VLTI/MIDI, varying with orbital phase and wavelength",
+    "audit": {
+     "tokens": [
+      "12.5",
+      "44"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "radius",
+    "value": "106.0",
+    "unit": "R_sun",
+    "limit": "upper",
+    "numeric": 106,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cool F-type component, Roche-lobe-filling upper limit for q=1, i=48.5 deg (Table 7)",
+    "audit": {
+     "tokens": [
+      "106.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 327083",
+    "param": "age",
+    "value": "13.6",
+    "unit": "Myr",
+    "limit": "none",
+    "numeric": 13.6,
+    "origin": "adopted",
+    "cited": "Vaidman et al. (2025)",
+    "note": "alternative MESA evolutionary model; ±0.1 Myr",
+    "audit": {
+     "tokens": [
+      "13.6"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2026,
+ "audit_summary": {
+  "exact": 2
+ }
+}
