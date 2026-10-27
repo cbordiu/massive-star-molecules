@@ -1,4 +1,154 @@
 {
+ "1976A&A....50..153G": {
+  "source": "scan_ocr_local",
+  "pages": 3,
+  "scanned_pages": 3,
+  "scanned_without_text": 3,
+  "ocr": {
+   "sha256": "58bac268310324b9692ed5e0fe90ad8e91257e38dcc4e5a58201cea329716fee",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1977MNRAS.180...37C": {
+  "source": "scan_ocr",
+  "pages": 8,
+  "scanned_pages": 8,
+  "scanned_without_text": 0
+ },
+ "1978ApJS...36..217J": {
+  "source": "scan_ocr",
+  "pages": 24,
+  "scanned_pages": 24,
+  "scanned_without_text": 0
+ },
+ "1979AJ.....84.1200C": {
+  "source": "scan_ocr_local",
+  "pages": 11,
+  "scanned_pages": 11,
+  "scanned_without_text": 11,
+  "ocr": {
+   "sha256": "55cba9c551f515f40be0a419c067b2a1b06925c60ae6f1605f52fcb2d447c07b",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1981ApJ...243..184S": {
+  "source": "scan_ocr",
+  "pages": 13,
+  "scanned_pages": 13,
+  "scanned_without_text": 0
+ },
+ "1981ApJ...251..181J": {
+  "source": "scan_ocr",
+  "pages": 9,
+  "scanned_pages": 9,
+  "scanned_without_text": 0
+ },
+ "1982ApJ...252..644B": {
+  "source": "scan_ocr",
+  "pages": 9,
+  "scanned_pages": 9,
+  "scanned_without_text": 0
+ },
+ "1983A&A...117..127G": {
+  "source": "scan_ocr_local",
+  "pages": 5,
+  "scanned_pages": 5,
+  "scanned_without_text": 5,
+  "ocr": {
+   "sha256": "d65490f0953c20a132228d32003f05b27fbef54f66de5123d3436046d3d72782",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1984A&A...138..194U": {
+  "source": "scan_ocr_local",
+  "pages": 7,
+  "scanned_pages": 7,
+  "scanned_without_text": 7,
+  "ocr": {
+   "sha256": "7b474cc14d4169296a440b2dd6521f7578ef29cb6ed977f24cd4350500e84c66",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1984A&A...140...24L": {
+  "source": "scan_ocr_local",
+  "pages": 9,
+  "scanned_pages": 9,
+  "scanned_without_text": 9,
+  "ocr": {
+   "sha256": "35a50c28ddcff7f240567533c560128a9e9b459ae7f78d5f72ff57c21e887add",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1986Ap&SS.121..357L": {
+  "source": "scan_ocr_local",
+  "pages": 30,
+  "scanned_pages": 30,
+  "scanned_without_text": 30,
+  "ocr": {
+   "sha256": "f9b330b136fab8a0857e1de5c8082b4187ef4ddcd4b57a124d13929f77ce6bd1",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1986JRASC..80..268U": {
+  "source": "scan_ocr_local",
+  "pages": 1,
+  "scanned_pages": 1,
+  "scanned_without_text": 1,
+  "ocr": {
+   "sha256": "d0d32c8478d57ed623ed2f939aa7e4b51e98f9b2df9ed1c06e1147f7b33c055d",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1988ApJ...324.1071M": {
+  "source": "scan_ocr",
+  "pages": 28,
+  "scanned_pages": 28,
+  "scanned_without_text": 0
+ },
+ "1988ApJ...334..639M": {
+  "source": "scan_ocr",
+  "pages": 18,
+  "scanned_pages": 18,
+  "scanned_without_text": 0
+ },
+ "1989Ap&SS.157....3E": {
+  "source": "scan_ocr_local",
+  "pages": 5,
+  "scanned_pages": 5,
+  "scanned_without_text": 5,
+  "ocr": {
+   "sha256": "150718edf05d4e78e5ff55ae157bae73ef67f2689702879cb14224a02e65d373",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1989ApJ...336..822K": {
+  "source": "scan_ocr",
+  "pages": 10,
+  "scanned_pages": 10,
+  "scanned_without_text": 0
+ },
+ "1989ApJ...344L..13C": {
+  "source": "scan_ocr",
+  "pages": 4,
+  "scanned_pages": 4,
+  "scanned_without_text": 0
+ },
+ "1992ApJ...394..320S": {
+  "source": "scan_ocr",
+  "pages": 20,
+  "scanned_pages": 20,
+  "scanned_without_text": 0
+ },
+ "1994A&A...285..247B": {
+  "source": "scan_ocr_local",
+  "pages": 25,
+  "scanned_pages": 25,
+  "scanned_without_text": 25,
+  "ocr": {
+   "sha256": "b4adf0d4840faaabbf5f3bf0ff5de205dbbbf22f7495f4799408b637d8fc7df6",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
  "1994AJ....107..747G": {
   "source": "scan_ocr",
   "pages": 4,
@@ -6,10 +156,14 @@
   "scanned_without_text": 0
  },
  "1994ApJ...428..329C": {
-  "source": "scan_no_text",
+  "source": "scan_ocr_local",
   "pages": 16,
   "scanned_pages": 16,
-  "scanned_without_text": 16
+  "scanned_without_text": 16,
+  "ocr": {
+   "sha256": "1f1bf24a5f024473f6652d4f5afed3d2acf6eef32eac9646537e378af487aa0b",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1994MNRAS.270..958Y": {
   "source": "scan_ocr",
@@ -18,28 +172,44 @@
   "scanned_without_text": 0
  },
  "1995Ap&SS.224..271S": {
-  "source": "scan_no_text",
+  "source": "scan_ocr_local",
   "pages": 4,
   "scanned_pages": 4,
-  "scanned_without_text": 4
+  "scanned_without_text": 4,
+  "ocr": {
+   "sha256": "9c73650c8866dac7eed1119f59480736d1f408ebef78da1a42eeb78ddef46017",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1995ApJ...448..416M": {
-  "source": "scan_no_text",
+  "source": "scan_ocr_local",
   "pages": 10,
   "scanned_pages": 10,
-  "scanned_without_text": 10
+  "scanned_without_text": 10,
+  "ocr": {
+   "sha256": "78385878bcc71c03ac62dd737d59ffb798aca803a66034c263491d7cd1d31236",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1995ApJ...448..426S": {
-  "source": "scan_no_text",
+  "source": "scan_ocr_local",
   "pages": 5,
   "scanned_pages": 5,
-  "scanned_without_text": 5
+  "scanned_without_text": 5,
+  "ocr": {
+   "sha256": "f7fba15a909d386d6b74cb3f884b3063893d3f69833fa9fa301e54f06363a89a",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1995ApJ...450L..67M": {
-  "source": "scan_no_text",
+  "source": "scan_ocr_local",
   "pages": 4,
   "scanned_pages": 4,
-  "scanned_without_text": 4
+  "scanned_without_text": 4,
+  "ocr": {
+   "sha256": "5bb5e08cc762e9038dcbb1a1ae3dcc2086714b39751355bf908aaca4f18b2710",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1996A&A...306L..29V": {
   "source": "text_layer",
@@ -48,10 +218,14 @@
   "scanned_without_text": 0
  },
  "1996ApJ...470..597M": {
-  "source": "scan_no_text",
+  "source": "scan_ocr_local",
   "pages": 24,
   "scanned_pages": 24,
-  "scanned_without_text": 24
+  "scanned_without_text": 24,
+  "ocr": {
+   "sha256": "9575278c2c585ab3d1f8dfb14cbb35aaafb0c3b8022cb95e3c8ef68f7394ff7e",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1996MNRAS.280.1062O": {
   "source": "scan_ocr",
@@ -60,10 +234,14 @@
   "scanned_without_text": 0
  },
  "1997Ap&SS.251...55R": {
-  "source": "text_layer",
+  "source": "scan_ocr_local",
   "pages": 8,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 8,
+  "scanned_without_text": 8,
+  "ocr": {
+   "sha256": "213af9aed4afe99ea83efc7fdeec18ef8968bde34f5b1589afb044e637e46a17",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1997MNRAS.287..663H": {
   "source": "scan_ocr",
@@ -82,6 +260,42 @@
   "pages": 8,
   "scanned_pages": 0,
   "scanned_without_text": 0
+ },
+ "1998Ap&SS.255..293T": {
+  "source": "scan_ocr_local",
+  "pages": 6,
+  "scanned_pages": 6,
+  "scanned_without_text": 6,
+  "ocr": {
+   "sha256": "e55221c65166fb66989b0ee8ed7af050e45e1f9e52b6d3ea0984753354405f3f",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1998ApJ...508..831L": {
+  "source": "text_layer",
+  "pages": 7,
+  "scanned_pages": 0,
+  "scanned_without_text": 0
+ },
+ "1998IrAJ...25....7R": {
+  "source": "scan_ocr_local",
+  "pages": 14,
+  "scanned_pages": 14,
+  "scanned_without_text": 14,
+  "ocr": {
+   "sha256": "57b41edc926474145216201e28d53741c3702ff04d1ab3d22e421bf803f6a645",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1998IrAJ...25...43N": {
+  "source": "scan_ocr_local",
+  "pages": 4,
+  "scanned_pages": 4,
+  "scanned_without_text": 4,
+  "ocr": {
+   "sha256": "ef5978910aa9f35b324ec8830500667c986ca76acd3bcd7ed97ebd49292d18f9",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1999A&A...341L..67V": {
   "source": "text_layer",
@@ -164,8 +378,8 @@
  "2001ApJ...556..408J": {
   "source": "text_layer",
   "pages": 25,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 6,
+  "scanned_without_text": 6
  },
  "2001ApJ...563..875M": {
   "source": "text_layer",
@@ -200,8 +414,8 @@
  "2002AJ....124.2920N": {
   "source": "text_layer",
   "pages": 36,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 5,
+  "scanned_without_text": 5
  },
  "2002ApJ...579L..91C": {
   "source": "text_layer",
@@ -224,8 +438,8 @@
  "2003ApJ...583..923L": {
   "source": "text_layer",
   "pages": 86,
-  "scanned_pages": 3,
-  "scanned_without_text": 3
+  "scanned_pages": 15,
+  "scanned_without_text": 15
  },
  "2003MNRAS.344....1M": {
   "source": "scan_ocr",
@@ -266,14 +480,14 @@
  "2005ApJ...628..758K": {
   "source": "text_layer",
   "pages": 31,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 1,
+  "scanned_without_text": 1
  },
  "2005ApJ...629.1034V": {
   "source": "text_layer",
   "pages": 23,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 4,
+  "scanned_without_text": 4
  },
  "2005BAAA...48..308D": {
   "source": "text_layer",
@@ -326,8 +540,8 @@
  "2006AJ....132.1890B": {
   "source": "text_layer",
   "pages": 46,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 1,
+  "scanned_without_text": 1
  },
  "2006ApJ...637.1040R": {
   "source": "text_layer",
@@ -368,8 +582,8 @@
  "2006ApJ...651.1130G": {
   "source": "text_layer",
   "pages": 30,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 9,
+  "scanned_without_text": 9
  },
  "2006ApJ...652.1626F": {
   "source": "text_layer",
@@ -482,8 +696,8 @@
  "2008ApJ...681..355R": {
   "source": "text_layer",
   "pages": 26,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 1,
+  "scanned_without_text": 1
  },
  "2008BAAA...51..181C": {
   "source": "text_layer",
@@ -584,8 +798,8 @@
  "2010AJ....139...68V": {
   "source": "text_layer",
   "pages": 31,
-  "scanned_pages": 1,
-  "scanned_without_text": 0
+  "scanned_pages": 2,
+  "scanned_without_text": 1
  },
  "2010AJ....139.1553V": {
   "source": "text_layer",
@@ -614,8 +828,8 @@
  "2010ApJS..191..301A": {
   "source": "text_layer",
   "pages": 39,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 2,
+  "scanned_without_text": 2
  },
  "2010BAAA...53..123M": {
   "source": "text_layer",
@@ -758,8 +972,8 @@
  "2012ApJ...751...68L": {
   "source": "text_layer",
   "pages": 54,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 1,
+  "scanned_without_text": 1
  },
  "2012ApJ...754...47S": {
   "source": "text_layer",
@@ -770,8 +984,8 @@
  "2012ApJ...760...65F": {
   "source": "text_layer",
   "pages": 52,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 2,
+  "scanned_without_text": 2
  },
  "2012MNRAS.426L..56O": {
   "source": "text_layer",
@@ -842,14 +1056,14 @@
  "2013ApJ...774..107K": {
   "source": "text_layer",
   "pages": 50,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 2,
+  "scanned_without_text": 2
  },
  "2013ApJS..209...38K": {
   "source": "text_layer",
   "pages": 67,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 19,
+  "scanned_without_text": 19
  },
  "2014A&A...561A..47O": {
   "source": "text_layer",
@@ -1004,8 +1218,8 @@
  "2016A&A...592A..51Q": {
   "source": "text_layer",
   "pages": 32,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 1,
+  "scanned_without_text": 1
  },
  "2016A&A...592A..76D": {
   "source": "text_layer",
@@ -1088,8 +1302,8 @@
  "2017ApJ...851...65D": {
   "source": "text_layer",
   "pages": 36,
-  "scanned_pages": 0,
-  "scanned_without_text": 0
+  "scanned_pages": 1,
+  "scanned_without_text": 1
  },
  "2017AstL...43..265U": {
   "source": "text_layer",
@@ -1328,8 +1542,8 @@
  "2022MNRAS.510..383A": {
   "source": "text_layer",
   "pages": 47,
-  "scanned_pages": 17,
-  "scanned_without_text": 7
+  "scanned_pages": 18,
+  "scanned_without_text": 8
  },
  "2022MNRAS.517...47A": {
   "source": "text_layer",
@@ -1487,9 +1701,57 @@
   "scanned_pages": 0,
   "scanned_without_text": 0
  },
+ "2026A&A...706A.309C": {
+  "source": "text_layer",
+  "pages": 15,
+  "scanned_pages": 0,
+  "scanned_without_text": 0
+ },
+ "2026A&A...709A..83K": {
+  "source": "text_layer",
+  "pages": 27,
+  "scanned_pages": 2,
+  "scanned_without_text": 0
+ },
+ "2026A&A...711A.259J": {
+  "source": "text_layer",
+  "pages": 23,
+  "scanned_pages": 6,
+  "scanned_without_text": 0
+ },
+ "2026ApJ...999L..25D": {
+  "source": "text_layer",
+  "pages": 16,
+  "scanned_pages": 0,
+  "scanned_without_text": 0
+ },
+ "2026ApJ..1000L..49A": {
+  "source": "text_layer",
+  "pages": 10,
+  "scanned_pages": 0,
+  "scanned_without_text": 0
+ },
+ "2026ApJ..1002...80H": {
+  "source": "text_layer",
+  "pages": 18,
+  "scanned_pages": 0,
+  "scanned_without_text": 0
+ },
  "2026ApJ..1005L..34B": {
   "source": "text_layer",
   "pages": 10,
+  "scanned_pages": 0,
+  "scanned_without_text": 0
+ },
+ "2026MNRAS.546ag012V": {
+  "source": "text_layer",
+  "pages": 5,
+  "scanned_pages": 0,
+  "scanned_without_text": 0
+ },
+ "2026NatAs..10..290S": {
+  "source": "text_layer",
+  "pages": 61,
   "scanned_pages": 0,
   "scanned_without_text": 0
  }
