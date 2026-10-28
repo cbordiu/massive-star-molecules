@@ -61,10 +61,10 @@
   "arxiv": null,
   "citations": 81,
   "stars": [
-   "a-ori"
+   "alf-ori"
   ],
   "target_ids": {
-   "a Ori": "a-ori"
+   "a Ori": "alf-ori"
   },
   "search_year": 1981,
   "control": false
@@ -113,7 +113,7 @@
    "cpd-52-9243",
    "cd-57-3107",
    "hd-94878",
-   "he-3-1359",
+   "hd-327083",
    "bi-cru",
    "ag-car"
   ],
@@ -122,7 +122,7 @@
    "CPD -52°9243": "cpd-52-9243",
    "CPD -57°2874": "cd-57-3107",
    "GG Car": "hd-94878",
-   "He 3-1359": "he-3-1359",
+   "He 3-1359": "hd-327083",
    "BI Cru": "bi-cru",
    "AG Car": "ag-car"
   },
@@ -144,13 +144,13 @@
   "citations": 115,
   "stars": [
    "hd-268835",
-   "hen-s12",
+   "lha-120-s-12",
    "hd-38489",
    "hd-37836",
    "hd-269953",
    "hd-269723",
    "s-dor",
-   "hd-269858f",
+   "hd-269858",
    "hd-269006",
    "hd-34664",
    "hd-269217",
@@ -159,13 +159,13 @@
   ],
   "target_ids": {
    "HD 268835": "hd-268835",
-   "Hen S12": "hen-s12",
+   "Hen S12": "lha-120-s-12",
    "HD 38489": "hd-38489",
    "HD 37836": "hd-37836",
    "HD 269953": "hd-269953",
    "HD 269723": "hd-269723",
    "HD 35343": "s-dor",
-   "HD 269858f": "hd-269858f",
+   "HD 269858f": "hd-269858",
    "HD 269006": "hd-269006",
    "HD 34664": "hd-34664",
    "HD 269217": "hd-269217",
@@ -237,14 +237,14 @@
   "stars": [
    "vy-cma",
    "nml-cyg",
-   "a-ori",
+   "alf-ori",
    "vx-sgr",
    "irc-+10420"
   ],
   "target_ids": {
    "VY CMa": "vy-cma",
    "NML Cyg": "nml-cyg",
-   "a Ori": "a-ori",
+   "a Ori": "alf-ori",
    "VX Sgr": "vx-sgr",
    "IRC+10420": "irc-+10420"
   },
@@ -265,20 +265,20 @@
   "arxiv": null,
   "citations": 4,
   "stars": [
-   "a-ori",
-   "o-1-cma",
-   "epeg",
-   "rj-per",
-   "a-vel",
-   "rcma"
+   "alf-ori",
+   "omi01-cma",
+   "eps-peg",
+   "eta-per",
+   "lam-vel",
+   "sig-cma"
   ],
   "target_ids": {
-   "a Ori": "a-ori",
-   "o 1 CMa": "o-1-cma",
-   "ePeg": "epeg",
-   "rj Per": "rj-per",
-   "A Vel": "a-vel",
-   "<rCMa": "rcma"
+   "a Ori": "alf-ori",
+   "o 1 CMa": "omi01-cma",
+   "ePeg": "eps-peg",
+   "rj Per": "eta-per",
+   "A Vel": "lam-vel",
+   "<rCMa": "sig-cma"
   },
   "search_year": 1994,
   "control": false
@@ -442,7 +442,7 @@
   "citations": 168,
   "stars": [
    "hd-94878",
-   "s18",
+   "lha-115-s-18",
    "hd-72754",
    "ag-car",
    "ls-iv-+00-5",
@@ -450,7 +450,7 @@
   ],
   "target_ids": {
    "GG Car": "hd-94878",
-   "S18": "s18",
+   "S18": "lha-115-s-18",
    "HD 72754": "hd-72754",
    "AG Car": "ag-car",
    "WR 122": "ls-iv-+00-5",
@@ -691,12 +691,12 @@
   "arxiv": null,
   "citations": 84,
   "stars": [
-   "a-ori",
-   "k-cep"
+   "alf-ori",
+   "mu-cep"
   ],
   "target_ids": {
-   "a Ori": "a-ori",
-   "k Cep": "k-cep"
+   "a Ori": "alf-ori",
+   "k Cep": "mu-cep"
   },
   "search_year": 2000,
   "control": false
@@ -1529,10 +1529,10 @@
   "arxiv": null,
   "citations": 10,
   "stars": [
-   "sub-cas"
+   "rho-cas"
   ],
   "target_ids": {
-   "SUB Cas": "sub-cas"
+   "SUB Cas": "rho-cas"
   },
   "search_year": 2007,
   "control": false
@@ -2223,38 +2223,38 @@
   "arxiv": "1002.2492",
   "citations": 12,
   "stars": [
-   "st2-01",
-   "st2-02",
-   "st2-03",
-   "st2-04",
-   "st2-05",
-   "st2-08",
-   "st2-11",
-   "st2-14",
-   "st2-15",
-   "st2-18",
-   "st2-26",
-   "mc8-03",
-   "mc8-05",
-   "mc13-5",
-   "mc13-6"
+   "cl-stephenson-2-4",
+   "stephenson-2-dfk-11",
+   "irc-10447",
+   "msx6c-g026-1903-00-0876",
+   "stephenson-2-dfk-10",
+   "stephenson-2-dfk-9",
+   "stephenson-2-dfk-49",
+   "stephenson-2-dfk-5",
+   "stephenson-2-dfk-4",
+   "stephenson-2-dfk-1",
+   "msx6c-g026-0708-00-0208",
+   "msx6c-g020-6156-00-0476",
+   "msx6c-g020-6545-00-0562",
+   "irc-+00389",
+   "msx6c-g033-8179-00-3008"
   ],
   "target_ids": {
-   "St2-01": "st2-01",
-   "St2-02": "st2-02",
-   "St2-03": "st2-03",
-   "St2-04": "st2-04",
-   "St2-05": "st2-05",
-   "St2-08": "st2-08",
-   "St2-11": "st2-11",
-   "St2-14": "st2-14",
-   "St2-15": "st2-15",
-   "St2-18": "st2-18",
-   "St2-26": "st2-26",
-   "Mc8-03": "mc8-03",
-   "Mc8-05": "mc8-05",
-   "Mc13-5": "mc13-5",
-   "Mc13-6": "mc13-6"
+   "St2-01": "cl-stephenson-2-4",
+   "St2-02": "stephenson-2-dfk-11",
+   "St2-03": "irc-10447",
+   "St2-04": "msx6c-g026-1903-00-0876",
+   "St2-05": "stephenson-2-dfk-10",
+   "St2-08": "stephenson-2-dfk-9",
+   "St2-11": "stephenson-2-dfk-49",
+   "St2-14": "stephenson-2-dfk-5",
+   "St2-15": "stephenson-2-dfk-4",
+   "St2-18": "stephenson-2-dfk-1",
+   "St2-26": "msx6c-g026-0708-00-0208",
+   "Mc8-03": "msx6c-g020-6156-00-0476",
+   "Mc8-05": "msx6c-g020-6545-00-0562",
+   "Mc13-5": "irc-+00389",
+   "Mc13-6": "msx6c-g033-8179-00-3008"
   },
   "search_year": 2010,
   "control": false
@@ -2388,7 +2388,7 @@
    "fmr2006-4",
    "oh-025-284-00-156",
    "stephenson-2-dfk-1",
-   "stephenson-2-dfk-2",
+   "irc-10447",
    "stephenson-2-dfk-49",
    "w-per",
    "s-per",
@@ -2399,21 +2399,21 @@
    "fmr2006-12",
    "fmr2006-14",
    "2mass-j18380129-0652519",
-   "stephenson-2-dfk-3",
+   "msx6c-g026-1903-00-0876",
    "stephenson-2-dfk-5",
-   "stephenson-2-dfk-6",
-   "stephenson-2-dfk-8",
+   "2mass-j18391838-0600383",
+   "cl-stephenson-2-4",
    "stephenson-2-dfk-9",
    "stephenson-2-dfk-10",
    "stephenson-2-dfk-11",
    "stephenson-2-dfk-13",
-   "stephenson-2-dfk-14",
-   "stephenson-2-dfk-15",
-   "stephenson-2-dfk-16",
+   "cl-stephenson-2-5",
+   "strs-234",
+   "2mass-j18392397-0603072",
    "stephenson-2-dfk-17",
-   "stephenson-2-dfk-18",
-   "stephenson-2-dfk-19",
-   "stephenson-2-dfk-20",
+   "2mass-j18392253-0600084",
+   "2mass-j18391952-0559194",
+   "cl-stephenson-2-9",
    "stephenson-2-dfk-21",
    "stephenson-2-dfk-23",
    "stephenson-2-dfk-26",
@@ -2433,10 +2433,10 @@
    "2mass-j18452813-0322546",
    "2mass-j18452902-0322374",
    "ztf-j184522-53-032226-2",
-   "ngc-7419-bmd-435",
-   "ngc-7419-bmd-696",
-   "ngc-7419-bmd-921",
-   "ngc-7419-bmd-139",
+   "ngc-7419-bnsw-d",
+   "ngc-7419-bnsw-c",
+   "ngc-7419-bnsw-a",
+   "ngc-7419-bnsw-e",
    "fz-per",
    "rs-per",
    "ad-per",
@@ -2477,7 +2477,7 @@
    "FMR2006 4": "fmr2006-4",
    "FMR2006 13": "oh-025-284-00-156",
    "Stephenson 2 DFK 1": "stephenson-2-dfk-1",
-   "Stephenson 2 DFK 2": "stephenson-2-dfk-2",
+   "Stephenson 2 DFK 2": "irc-10447",
    "Stephenson 2 DFK 49": "stephenson-2-dfk-49",
    "W Per": "w-per",
    "S Per": "s-per",
@@ -2488,21 +2488,21 @@
    "FMR2006 12": "fmr2006-12",
    "FMR2006 14": "fmr2006-14",
    "FMR2006 16": "2mass-j18380129-0652519",
-   "Stephenson 2 DFK 3": "stephenson-2-dfk-3",
+   "Stephenson 2 DFK 3": "msx6c-g026-1903-00-0876",
    "Stephenson 2 DFK 5": "stephenson-2-dfk-5",
-   "Stephenson 2 DFK 6": "stephenson-2-dfk-6",
-   "Stephenson 2 DFK 8": "stephenson-2-dfk-8",
+   "Stephenson 2 DFK 6": "2mass-j18391838-0600383",
+   "Stephenson 2 DFK 8": "cl-stephenson-2-4",
    "Stephenson 2 DFK 9": "stephenson-2-dfk-9",
    "Stephenson 2 DFK 10": "stephenson-2-dfk-10",
    "Stephenson 2 DFK 11": "stephenson-2-dfk-11",
    "Stephenson 2 DFK 13": "stephenson-2-dfk-13",
-   "Stephenson 2 DFK 14": "stephenson-2-dfk-14",
-   "Stephenson 2 DFK 15": "stephenson-2-dfk-15",
-   "Stephenson 2 DFK 16": "stephenson-2-dfk-16",
+   "Stephenson 2 DFK 14": "cl-stephenson-2-5",
+   "Stephenson 2 DFK 15": "strs-234",
+   "Stephenson 2 DFK 16": "2mass-j18392397-0603072",
    "Stephenson 2 DFK 17": "stephenson-2-dfk-17",
-   "Stephenson 2 DFK 18": "stephenson-2-dfk-18",
-   "Stephenson 2 DFK 19": "stephenson-2-dfk-19",
-   "Stephenson 2 DFK 20": "stephenson-2-dfk-20",
+   "Stephenson 2 DFK 18": "2mass-j18392253-0600084",
+   "Stephenson 2 DFK 19": "2mass-j18391952-0559194",
+   "Stephenson 2 DFK 20": "cl-stephenson-2-9",
    "Stephenson 2 DFK 21": "stephenson-2-dfk-21",
    "Stephenson 2 DFK 23": "stephenson-2-dfk-23",
    "Stephenson 2 DFK 26": "stephenson-2-dfk-26",
@@ -2522,10 +2522,10 @@
    "CND2009 S9": "2mass-j18452813-0322546",
    "CND2009 S14": "2mass-j18452902-0322374",
    "2MASS J18452254-0322261": "ztf-j184522-53-032226-2",
-   "NGC 7419 BMD 435": "ngc-7419-bmd-435",
-   "NGC 7419 BMD 696": "ngc-7419-bmd-696",
-   "NGC 7419 BMD 921": "ngc-7419-bmd-921",
-   "NGC 7419 BMD 139": "ngc-7419-bmd-139",
+   "NGC 7419 BMD 435": "ngc-7419-bnsw-d",
+   "NGC 7419 BMD 696": "ngc-7419-bnsw-c",
+   "NGC 7419 BMD 921": "ngc-7419-bnsw-a",
+   "NGC 7419 BMD 139": "ngc-7419-bnsw-e",
    "FZ Per": "fz-per",
    "RS Per": "rs-per",
    "AD Per": "ad-per",
@@ -2783,16 +2783,16 @@
   "arxiv": "1209.6427",
   "citations": 17,
   "stars": [
-   "w-26",
-   "w-237",
-   "w-20",
-   "cyg-x-fir-36"
+   "2mass-j16470540-4550367",
+   "westerlund-1-w-237",
+   "westerlund-1-w-20",
+   "2mass-j16470892-4549585"
   ],
   "target_ids": {
-   "W 26": "w-26",
-   "W 237": "w-237",
-   "W 20": "w-20",
-   "W 75": "cyg-x-fir-36"
+   "W 26": "2mass-j16470540-4550367",
+   "W 237": "westerlund-1-w-237",
+   "W 20": "westerlund-1-w-20",
+   "W 75": "2mass-j16470892-4549585"
   },
   "search_year": 2012,
   "control": false
@@ -2811,10 +2811,10 @@
   "arxiv": "1207.6294",
   "citations": 27,
   "stars": [
-   "s-65"
+   "cpd-75-116"
   ],
   "target_ids": {
-   "S 65": "s-65"
+   "S 65": "cpd-75-116"
   },
   "search_year": 2012,
   "control": false
@@ -2855,10 +2855,10 @@
   "arxiv": "1211.5149",
   "citations": 45,
   "stars": [
-   "ggcar"
+   "hd-94878"
   ],
   "target_ids": {
-   "GGCar": "ggcar"
+   "GGCar": "hd-94878"
   },
   "search_year": 2013,
   "control": false
@@ -3665,11 +3665,11 @@
   "arxiv": "1608.01729",
   "citations": 16,
   "stars": [
-   "iras-05280-6910",
+   "oh-279-6-32-6",
    "woh-g-64"
   ],
   "target_ids": {
-   "IRAS 05280−6910": "iras-05280-6910",
+   "IRAS 05280−6910": "oh-279-6-32-6",
    "WOH G64": "woh-g-64"
   },
   "search_year": 2016,
@@ -5367,10 +5367,10 @@
   "arxiv": "2601.02057",
   "citations": 7,
   "stars": [
-   "wohg64"
+   "woh-g-64"
   ],
   "target_ids": {
-   "WOHG64": "wohg64"
+   "WOHG64": "woh-g-64"
   },
   "search_year": 2026,
   "control": false

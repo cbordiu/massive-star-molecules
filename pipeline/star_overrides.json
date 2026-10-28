@@ -122,5 +122,283 @@
   "IRAS 17163": {
     "simbad_query": "IRAS 17163-3907",
     "reason": "2015A&A...574A.139W writes the target as 'the Fried Egg nebula IRAS 17163-3907'; the extraction cut the name to 'IRAS 17163', which SIMBAD does not resolve. Same star as 2017A&A...597A..99W (WRAY 15-1676)."
+  },
+  "a Ori": {
+    "simbad_query": "alf Ori",
+    "reason": "The PDF text layer reads the Greek alpha as 'a': 1994A&A...285..247B writes 'a Ori (Betelgeuse)', 2000ApJ...538..801T 'Betelgeuse (a Ori)'."
+  },
+  "k Cep": {
+    "simbad_query": "mu. Cep",
+    "reason": "2000ApJ...538..801T: 'the M supergiant k Cep (M2 Ia)', observed by Stratoscope II with a Ori; kappa Cep is B9 III, mu Cep is M2 Ia. Identified by spectral type: the text layer misreads Greek letters (alpha as 'a')."
+  },
+  "SUB Cas": {
+    "simbad_query": "rho Cas",
+    "reason": "2007PASJ...59..973Y: the text layer writes rho as 'SUB'; its table lists 'HR 9045 (SUB Cas)', and HR 9045 is rho Cas.",
+    "type": "Yellow hypergiant"
+  },
+  "A Vel": {
+    "simbad_query": "lam Vel",
+    "reason": "1994AJ....107..747G, Table 1: 'AVel' listed as K5 Ib among the supergiants; a Vel is A0 II, lambda Vel is K4 Ib. The text layer misreads Greek letters (alpha as 'a')."
+  },
+  "ePeg": {
+    "simbad_query": "eps Peg",
+    "type": "Red supergiant",
+    "reason": "1994AJ....107..747G, Table 1: 'ePeg' typed K2 Ib among the supergiants; eps Peg is K2 Ib-II, which SIMBAD lists as a long-period variable (LP*)."
+  },
+  "o 1 CMa": {
+    "simbad_query": "omi01 CMa",
+    "reason": "1994AJ....107..747G, Table 1: 'o 1 CMa' typed K2 Iab; omicron1 CMa is K2 Iab (omicron2 CMa is B3 Ia). The text layer splits the superscript."
+  },
+  "<rCMa": {
+    "simbad_query": "sig CMa",
+    "reason": "1994AJ....107..747G, Table 1: '<rCMa' ('uCMa' in Table 2) typed K7-M0 Ib; sigma CMa (K5 Ib, M0 Iab in older references) is the only cool supergiant among the Greek-letter stars of CMa (delta CMa F8 Ia, tau CMa O9 II). Identified by type and table position."
+  },
+  "rj Per": {
+    "simbad_query": "eta Per",
+    "type": "Red supergiant",
+    "reason": "1994AJ....107..747G, Table 1: 'T/Per' ('rj Per', 'tj Per' in the text) typed K3 Ib-II, 'whose spectral type is shown as M3 in the Bright Star Catalog, rather than the K3 given in all other references'; eta Per is K3 Ib-IIa (SIMBAD type '*'). rho Per is listed separately (M4 II)."
+  },
+  "GGCar": {
+    "simbad_query": "GG Car",
+    "type": "B[e] supergiant",
+    "reason": "The paper writes 'GGCar' (keywords: 'GG Car'), which SIMBAD does not resolve. 2013A&A...549A..28K: 'the eccentric binary system GGCar, whose primary component is proposed to be a B[e] supergiant'; SIMBAD lists a double star (**)."
+  },
+  "WOHG64": {
+    "simbad_query": "WOH G 64",
+    "type": "Red supergiant",
+    "reason": "The paper writes 'WOHG64', which SIMBAD does not resolve. 2026MNRAS.546ag012V: 'WOHG64 is still a red supergiant, for now' (title); SIMBAD lists a Mira variable (Mi*)."
+  },
+  "IRAS 05280−6910": {
+    "simbad_query": "IRAS 05280-6910",
+    "type": "Red supergiant",
+    "reason": "The extraction writes the name with a Unicode minus sign (U+2212), which Sesame does not resolve. 2016MNRAS.462.2995M: 'The primary target, IRAS05280-6910 was chosen because it is the brightest LMC RSG at far-infrared wavelengths'; SIMBAD lists an OH/IR source (OH*)."
+  },
+  "Hen S12": {
+    "simbad_query": "LHA 120-S 12",
+    "type": "B[e] supergiant",
+    "reason": "Henize's designation, which SIMBAD lists as LHA 120-S 12 (LMC; LHA 115-S 12 is in the SMC); the paper's sample is of the Large Magellanic Cloud. 1988ApJ...334..639M: 'HD 38489 and Hen S12 by Stahl et al 1984a). These stars are all B[e] supergiants (Zickgraf et al 1986)'; SIMBAD lists a blue supergiant."
+  },
+  "S18": {
+    "simbad_query": "LHA 115-S 18",
+    "type": "B[e] supergiant",
+    "reason": "Henize's designation, which SIMBAD lists as LHA 115-S 18 (SMC; LHA 120-S 18 is in the LMC). 2026ApJ..1000L..49A: 'High-resolution Near-Infrared Spectroscopy of the B[e] Supergiant LHA 115-S 18' (title); 1996ApJ...470..597M: 'the SMC B[e] star S18'; SIMBAD lists a blue supergiant."
+  },
+  "S 65": {
+    "simbad_query": "LHA 115-S 65",
+    "type": "B[e] supergiant",
+    "reason": "The extraction shortened the name; the paper's title has 'LHA 115-S 65'. 2012MNRAS.426L..56O: 'we report on the detection of CO band head emission in the B[e] supergiant LHA 115-S 65'; SIMBAD lists a blue supergiant."
+  },
+  "HD 269858f": {
+    "simbad_query": "HD 269858",
+    "type": "LBV",
+    "reason": "The 'f' is not part of the HD designation (a note mark or text-layer error). 1988ApJ...334..639M: 'HD 35343 (S Dor) and HD 269858f (R127) are two of the three known LMC S Doradus variables'; SIMBAD gives spectral type LBV but object type blue supergiant."
+  },
+  "W 237": {
+    "simbad_query": "Cl* Westerlund 1 W 237",
+    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; SIMBAD needs the cluster prefix."
+  },
+  "W 26": {
+    "simbad_query": "Cl* Westerlund 1 W 26",
+    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star."
+  },
+  "W 20": {
+    "simbad_query": "Cl* Westerlund 1 W 20",
+    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star."
+  },
+  "W 75": {
+    "simbad_query": "Cl* Westerlund 1 W 75",
+    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star."
+  },
+  "He 3-1359": {
+    "simbad_query": "HD 327083",
+    "reason": "1988ApJ...324.1071M: 'He 3-1359 (HD 327083, MWC 873) is a P Cygni star of relatively late spectral type'; SIMBAD writes the Henize name 'Hen 3-1359'."
+  },
+  "HD 327083": {
+    "type": "B[e] supergiant",
+    "reason": "2026A&A...706A.309C, running head: 'The B[e] supergiant HD 327083'; SIMBAD lists a blue supergiant."
+  },
+  "Stephenson 2 DFK 1": {
+    "simbad_query": "Cl* Stephenson 2 DFK 1",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 1 at 18:39:02.40 -06:05:10.6; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+  },
+  "Stephenson 2 DFK 2": {
+    "simbad_query": "Cl* Stephenson 2 DFK 2",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 2 at 18:39:19.60 -06:00:40.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+  },
+  "Stephenson 2 DFK 3": {
+    "simbad_query": "Cl* Stephenson 2 DFK 3",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 3 at 18:39:24.60 -06:02:13.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+  },
+  "Stephenson 2 DFK 5": {
+    "simbad_query": "Cl* Stephenson 2 DFK 5",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 5 at 18:39:08.10 -06:05:24.4; SIMBAD needs the cluster prefix, and its position is 0.9\" from the table's."
+  },
+  "Stephenson 2 DFK 6": {
+    "simbad_query": "Cl* Stephenson 2 DFK 6",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 6 at 18:39:18.40 -06:00:38.4; SIMBAD needs the cluster prefix, and its position is 0.3\" from the table's."
+  },
+  "Stephenson 2 DFK 8": {
+    "simbad_query": "Cl* Stephenson 2 DFK 8",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 8 at 18:39:19.90 -06:01:48.1; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+  },
+  "Stephenson 2 DFK 9": {
+    "simbad_query": "Cl* Stephenson 2 DFK 9",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 9 at 18:39:06.80 -06:03:20.3; SIMBAD needs the cluster prefix, and its position is 14.1\" from the table's, a 1 s offset in right ascension; no other star lies within 20\" of the table position."
+  },
+  "Stephenson 2 DFK 10": {
+    "simbad_query": "Cl* Stephenson 2 DFK 10",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 10 at 18:39:14.70 -06:01:36.6; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's."
+  },
+  "Stephenson 2 DFK 11": {
+    "simbad_query": "Cl* Stephenson 2 DFK 11",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 11 at 18:39:18.30 -06:02:14.3; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's."
+  },
+  "Stephenson 2 DFK 13": {
+    "simbad_query": "Cl* Stephenson 2 DFK 13",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 13 at 18:39:17.70 -06:04:02.5; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's."
+  },
+  "Stephenson 2 DFK 14": {
+    "simbad_query": "Cl* Stephenson 2 DFK 14",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 14 at 18:39:20.40 -06:01:42.6; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's."
+  },
+  "Stephenson 2 DFK 15": {
+    "simbad_query": "Cl* Stephenson 2 DFK 15",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 15 at 18:39:22.40 -06:01:50.1; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's."
+  },
+  "Stephenson 2 DFK 16": {
+    "simbad_query": "Cl* Stephenson 2 DFK 16",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 16 at 18:39:24.00 -06:03:07.3; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+  },
+  "Stephenson 2 DFK 17": {
+    "simbad_query": "Cl* Stephenson 2 DFK 17",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 17 at 18:39:15.10 -06:05:19.1; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's."
+  },
+  "Stephenson 2 DFK 18": {
+    "simbad_query": "Cl* Stephenson 2 DFK 18",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 18 at 18:39:22.50 -06:00:08.4; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+  },
+  "Stephenson 2 DFK 19": {
+    "simbad_query": "Cl* Stephenson 2 DFK 19",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 19 at 18:39:19.50 -05:59:19.4; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+  },
+  "Stephenson 2 DFK 20": {
+    "simbad_query": "Cl* Stephenson 2 DFK 20",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 20 at 18:39:24.10 -06:00:22.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+  },
+  "Stephenson 2 DFK 21": {
+    "simbad_query": "Cl* Stephenson 2 DFK 21",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 21 at 18:39:15.80 -06:02:05.5; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+  },
+  "Stephenson 2 DFK 23": {
+    "simbad_query": "Cl* Stephenson 2 DFK 23",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 23 at 18:39:01.50 -06:00:59.9; SIMBAD needs the cluster prefix, and its position is 0.4\" from the table's."
+  },
+  "Stephenson 2 DFK 26": {
+    "simbad_query": "Cl* Stephenson 2 DFK 26",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 26 at 18:39:35.10 -05:59:15.8; SIMBAD needs the cluster prefix, and its position is 0.4\" from the table's."
+  },
+  "Stephenson 2 DFK 27": {
+    "simbad_query": "Cl* Stephenson 2 DFK 27",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 27 at 18:39:16.00 -06:05:03.2; SIMBAD needs the cluster prefix, and its position is 0.6\" from the table's."
+  },
+  "Stephenson 2 DFK 29": {
+    "simbad_query": "Cl* Stephenson 2 DFK 29",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 29 at 18:39:22.20 -06:02:14.7; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+  },
+  "Stephenson 2 DFK 30": {
+    "simbad_query": "Cl* Stephenson 2 DFK 30",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 30 at 18:39:23.40 -05:59:01.3; SIMBAD needs the cluster prefix, and its position is 0.4\" from the table's."
+  },
+  "Stephenson 2 DFK 31": {
+    "simbad_query": "Cl* Stephenson 2 DFK 31",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 31 at 18:39:09.30 -06:01:06.9; SIMBAD needs the cluster prefix, and its position is 0.6\" from the table's."
+  },
+  "Stephenson 2 DFK 49": {
+    "simbad_query": "Cl* Stephenson 2 DFK 49",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 49 at 18:39:05.60 -06:04:26.6; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+  },
+  "Stephenson 2 DFK 72": {
+    "simbad_query": "Cl* Stephenson 2 DFK 72",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 72 at 18:39:16.20 -06:03:07.2; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+  },
+  "St2-01": {
+    "simbad_query": "2MASS J18391989-0601481",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-01 is 2MASS 18391989-0601481, D07 number 8 (Stephenson 2 DFK 8); SIMBAD resolves both to the same object."
+  },
+  "St2-02": {
+    "simbad_query": "2MASS J18391825-0602142",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-02 is 2MASS 18391825-0602142, D07 number 11 (Stephenson 2 DFK 11); SIMBAD resolves both to the same object."
+  },
+  "St2-03": {
+    "simbad_query": "2MASS J18391961-0600408",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-03 is 2MASS 18391961-0600408, D07 number 2 (Stephenson 2 DFK 2); SIMBAD resolves both to the same object."
+  },
+  "St2-04": {
+    "simbad_query": "2MASS J18392461-0602138",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-04 is 2MASS 18392461-0602138, D07 number 3 (Stephenson 2 DFK 3); SIMBAD resolves both to the same object."
+  },
+  "St2-05": {
+    "simbad_query": "2MASS J18391470-0601366",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-05 is 2MASS 18391470-0601366, D07 number 10 (Stephenson 2 DFK 10); SIMBAD resolves both to the same object."
+  },
+  "St2-08": {
+    "simbad_query": "2MASS J18390776-0603203",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-08 is 2MASS 18390776-0603203, D07 number 9 (Stephenson 2 DFK 9); SIMBAD resolves both to the same object."
+  },
+  "St2-11": {
+    "simbad_query": "2MASS J18390558-0604265",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-11 is 2MASS 18390558-0604265, D07 number 49 (Stephenson 2 DFK 49); SIMBAD resolves both to the same object."
+  },
+  "St2-14": {
+    "simbad_query": "2MASS J18390805-0605244",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-14 is 2MASS 18390805-0605244, D07 number 5 (Stephenson 2 DFK 5); SIMBAD resolves both to the same object."
+  },
+  "St2-15": {
+    "simbad_query": "2MASS J18392947-0557165",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-15 is 2MASS 18392947-0557165, D07 number 4 (Stephenson 2 DFK 4); SIMBAD resolves both to the same object."
+  },
+  "St2-18": {
+    "simbad_query": "2MASS J18390238-0605106",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-18 is 2MASS 18390238-0605106, D07 number 1 (Stephenson 2 DFK 1); SIMBAD resolves both to the same object."
+  },
+  "St2-26": {
+    "simbad_query": "2MASS J18385699-0606459",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-26 is 2MASS 18385699-0606459; the paper's short name is its own ('we assigned a short name to each star')."
+  },
+  "Mc8-03": {
+    "simbad_query": "2MASS J18285207-1057576",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc8-03 is 2MASS 18285207-1057576; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars.",
+    "type": "Red supergiant candidate"
+  },
+  "Mc8-05": {
+    "simbad_query": "2MASS J18285844-1056069",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc8-05 is 2MASS 18285844-1056069; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars.",
+    "type": "Red supergiant candidate"
+  },
+  "Mc13-5": {
+    "simbad_query": "2MASS J18535249+0039313",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc13-5 is 2MASS 18535249+0039313; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars.",
+    "type": "Red supergiant candidate"
+  },
+  "Mc13-6": {
+    "simbad_query": "2MASS J18540749+0039039",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc13-6 is 2MASS 18540749+0039039; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars.",
+    "type": "Red supergiant candidate"
+  },
+  "NGC 7419 BMD 139": {
+    "simbad_query": "Cl* NGC 7419 BMD 139",
+    "reason": "2012A&A...541A..36V, Table 3 (Caron et al. 2003, NGC 7419): NGC 7419 BMD 139 at 22:54:01.28 +60:47:42.0; SIMBAD needs the cluster prefix and lists it as NGC 7419 BNSW e, 0.5\" from the table position."
+  },
+  "NGC 7419 BMD 435": {
+    "simbad_query": "Cl* NGC 7419 BMD 435",
+    "reason": "2012A&A...541A..36V, Table 3 (Caron et al. 2003, NGC 7419): NGC 7419 BMD 435 at 22:54:16.14 +60:49:29.0; SIMBAD needs the cluster prefix and lists it as NGC 7419 BNSW d, 0.3\" from the table position."
+  },
+  "NGC 7419 BMD 696": {
+    "simbad_query": "Cl* NGC 7419 BMD 696",
+    "reason": "2012A&A...541A..36V, Table 3 (Caron et al. 2003, NGC 7419): NGC 7419 BMD 696 at 22:54:22.67 +60:48:31.7; SIMBAD needs the cluster prefix and lists it as NGC 7419 BNSW c, 0.2\" from the table position."
+  },
+  "NGC 7419 BMD 921": {
+    "simbad_query": "Cl* NGC 7419 BMD 921",
+    "reason": "2012A&A...541A..36V, Table 3 (Caron et al. 2003, NGC 7419): NGC 7419 BMD 921 at 22:54:30.49 +60:47:50.7; SIMBAD needs the cluster prefix and lists it as NGC 7419 BNSW a, 0.3\" from the table position."
   }
 }
