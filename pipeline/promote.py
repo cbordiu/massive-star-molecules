@@ -53,7 +53,8 @@ SESAME = ["https://cds.unistra.fr/cgi-bin/nph-sesame/-oxp/S?",
           "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/S?"]
 SESAME_CDS = urllib.parse.urlsplit(SESAME[0]).netloc  # fixed here: fetch() reorders SESAME during the run
 SIMBAD_TAP = ["https://simbad.cds.unistra.fr/simbad/sim-tap/sync?",
-              "https://simbad.u-strasbg.fr/simbad/sim-tap/sync?"]
+              "https://simbad.u-strasbg.fr/simbad/sim-tap/sync?",
+              "https://simbad.harvard.edu/simbad/sim-tap/sync?"]
 
 
 def fetch(mirrors: list[str], query: str, timeout: int) -> tuple[bytes, str]:
@@ -164,6 +165,16 @@ def main() -> None:
                 ids.append(sid)
         paper_stars[bib] = ids
         log("promote", f"{bib}: {', '.join(f'{n} -> {i}' for n, i in zip(r['targets'], ids)) or 'no targets'}")
+
+    # A type override applies on every run, under any name a star was seen by, not only to the name that created it
+    for star in stars.values():
+        typed = {n: overrides[n] for n in sorted(star["names_seen"]) if "type" in overrides.get(n, {})}
+        if typed:
+            types = sorted({ov["type"] for ov in typed.values()})
+            if len(types) > 1:
+                log("promote", f"{star['id']}: conflicting type overrides {types}; using {next(iter(typed.values()))['type']}")
+            star["type"] = next(iter(typed.values()))["type"]
+            star.setdefault("overrides", {}).update(typed)
 
     STARS.write_text(json.dumps(sorted(stars.values(), key=lambda s: s["id"]), indent=1, ensure_ascii=False) + "\n")
     log("promote", f"ADS metadata for {len(paper_stars)} paper(s)")

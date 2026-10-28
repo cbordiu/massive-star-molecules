@@ -80,6 +80,17 @@ class Main(unittest.TestCase):
         papers = json.loads((self.root / "corpus" / "papers.json").read_text())
         self.assertEqual(papers[0]["target_ids"], {"Star A": "a-sta", "Star B": "star-b"})
 
+    def test_type_override_applies_to_a_star_already_known_under_another_name(self):
+        known = {"id": "a-sta", "status": "queued", "names_seen": ["Star A", "HD 1"], "found_in": [], "summary": "",
+                 "distance_kpc": None, "resolved": True, "simbad_id": "V* A Sta", "name": "A Sta", "otype": "LP*",
+                 "type": "Evolved massive star", "aliases": []}
+        (self.root / "pipeline" / "stars.json").write_text(json.dumps([known]))
+        ov = {"type": "Red supergiant", "reason": "test"}
+        (self.root / "pipeline" / "star_overrides.json").write_text(json.dumps({"HD 1": ov}))
+        promote.main()
+        star = {s["id"]: s for s in json.loads((self.root / "pipeline" / "stars.json").read_text())}["a-sta"]
+        self.assertEqual((star["type"], star["overrides"]), ("Red supergiant", {"HD 1": ov}))
+
 
 if __name__ == "__main__":
     unittest.main()
