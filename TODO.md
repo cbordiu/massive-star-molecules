@@ -49,3 +49,10 @@ Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios
 
 - [ ] Phase 2 (`docs/protocol.md`): name queries for every discovered star and reference lists of
   included papers, once discovery reaches 2006.
+- [ ] **Review the red supergiant candidates** (type `Red supergiant candidate` in
+  `pipeline/star_overrides.json`, set 2026-10-28/29): the papers call them red supergiants
+  (or candidates), SIMBAD lists AGB or Mira stars. GL 2103 = V5102 Sgr and GL 2999 = AS 501
+  (1984A&A...138..194U), GM103 = IRAS F00486-7308 (2010AJ....139.1553V), and the Mercer
+  cluster stars Mc8-03, Mc8-05, Mc13-5 = IRC +00389 and Mc13-6 (2010PASJ...62..391D). Check
+  each against later work (luminosity, distance, cluster membership); a star shown to be an
+  AGB star can be dropped from the atlas, with the decision and its reason recorded in `docs/`.
