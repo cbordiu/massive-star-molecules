@@ -447,5 +447,25 @@
   "W-R 1503-160L": {
     "simbad_query": "[SFZ2012] 1503-160L",
     "reason": "Shara et al. (2012) designation, which SIMBAD lists as '[SFZ2012] 1503-160L' (WR 120-7, WN7); the paper gives the star at l = 27.2987, b = -0.1207, 0.1\" from WR 120-7, and the subtype 'WN7; Shara et al. 2012'."
+  },
+  "GM103": {
+    "simbad_query": "IRAS F00486-7308",
+    "name": "GM103",
+    "type": "Red supergiant candidate",
+    "reason": "2010AJ....139.1553V, Table 1, #4: GM103, alternative name IRAS00486-7308, object type RSG, at 0 50 30.62 -72 51 29.9; SIMBAD lists it as IRAS F00486-7308, 0.1\" away. Type: the table says RSG, but the text places it near the AGB maximum ('a luminosity near the AGB maximum'), and SIMBAD lists a Mira (M8 II); kept as a candidate."
+  },
+  "GL 2103": {
+    "simbad_query": "AFGL 2103",
+    "type": "Red supergiant candidate",
+    "reason": "1984A&A...138..194U: 'GL2103 (IRC -20454, Case 45), (l= 14.17, b= -0.06)'; SIMBAD resolves AFGL 2103 and IRC -20454 to the same object, V5102 Sgr. Type: the paper concludes 'that these objects are red supergiants', but SIMBAD lists an AGB star (M7); kept as a candidate."
+  },
+  "GL 2139": {
+    "simbad_query": "AFGL 2139",
+    "reason": "1984A&A...138..194U: 'GL2139 (IRC -10414), (l=17.55, b= -0.13)'; SIMBAD resolves AFGL 2139 and IRC -10414 to the same object (M7 I)."
+  },
+  "GL 2999": {
+    "simbad_query": "AFGL 2999",
+    "type": "Red supergiant candidate",
+    "reason": "1984A&A...138..194U: 'GL2999 (AS 501), (l= 108.65, b= -0.86)'; SIMBAD resolves AFGL 2999 and AS 501 to the same object. The paper notes 'The evolutionary state of this source has been a subject of heated debate'. Type: the paper concludes 'that these objects are red supergiants', but SIMBAD lists an AGB star (M2 II-III); kept as a candidate."
   }
 }

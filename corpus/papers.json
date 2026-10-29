@@ -83,14 +83,14 @@
   "arxiv": null,
   "citations": 12,
   "stars": [
-   "gl-2103",
-   "gl-2139",
-   "gl-2999"
+   "v5102-sgr",
+   "irc-10414",
+   "as-501"
   ],
   "target_ids": {
-   "GL 2103": "gl-2103",
-   "GL 2139": "gl-2139",
-   "GL 2999": "gl-2999"
+   "GL 2103": "v5102-sgr",
+   "GL 2139": "irc-10414",
+   "GL 2999": "as-501"
   },
   "search_year": 1984,
   "control": false
@@ -2041,10 +2041,10 @@
   "arxiv": "1001.4487",
   "citations": 59,
   "stars": [
-   "gm103"
+   "iras-f00486-7308"
   ],
   "target_ids": {
-   "GM103": "gm103"
+   "GM103": "iras-f00486-7308"
   },
   "search_year": 2010,
   "control": false

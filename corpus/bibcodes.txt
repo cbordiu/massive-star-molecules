@@ -2,7 +2,7 @@
 1977MNRAS.180...37C  mr-80,as-320,hd-313643                   # Wolf-Rayet stars - VII. Optical spectropolarimetry of WC9 stars.
 1981ApJ...243..184S  hd-56925                                 # The stellar wind bubble NGC 2359. I. CO, VLA, and optical observations
 1981ApJ...251..181J  alf-ori                                  # Model for the circumstellar gas around alpha Orionis.
-1984A&A...138..194U  gl-2103,gl-2139,gl-2999                  # New SiO maser sources : red-supergiants in the vicinity of molecular c
+1984A&A...138..194U  v5102-sgr,irc-10414,as-501               # New SiO maser sources : red-supergiants in the vicinity of molecular c
 1988ApJ...324.1071M  hd-90177,cpd-52-9243,cd-57-3107,hd-94878,hd-327083,bi-cru,ag-car # Atomic and Molecular Line Emission from Early-Type High-Luminosity Sta
 1988ApJ...334..639M  hd-268835,lha-120-s-12,hd-38489,hd-37836,hd-269953,hd-269723,s-dor,hd-269858,hd-269006,hd-34664,hd-269217,hd-37974,hd-269599s # CO Overtone Emission from Magellanic Cloud Supergiants
 1989ApJ...336..822K  vx-sgr                                   # CO Emission from Evolved Stars and Proto--Planetary Nebulae
@@ -82,7 +82,7 @@
 2010A&A...511A..51C  vx-sgr                                   # VLTI/AMBER spectro-interferometric imaging of VX Sagittarii's inhomoge
 2010A&A...518L.145R  vy-cma                                   # PACS and SPIRE spectroscopy of the red supergiant VY CMa
 2010A&A...523A..18D  nml-cyg,alf-ori,vy-cma,vx-sgr,mu-cep,irc-+10420,hd-179821,alf-sco # Probing the mass-loss history of AGB and red supergiant stars from CO 
-2010AJ....139.1553V  gm103                                    # A Spitzer Space Telescope Far-infrared Spectral Atlas of Compact Sourc
+2010AJ....139.1553V  iras-f00486-7308                         # A Spitzer Space Telescope Far-infrared Spectral Atlas of Compact Sourc
 2010ApJ...712L..93T  vy-cma                                   # Exotic Metal Molecules in Oxygen-rich Envelopes: Detection of AlOH (X<
 2010ApJ...713..429J  iras-20298+4011                          # Multiple Shells Around G79.29+0.46 Revealed from Near-IR to Millimeter
 2010ApJ...721..267A  s-per                                    # Distance and Proper Motion Measurement of the Red Supergiant, S Persei

@@ -1297,6 +1297,53 @@
   "ascii": "AS 374"
  },
  {
+  "id": "as-501",
+  "status": "queued",
+  "names_seen": [
+   "GL 2999"
+  ],
+  "found_in": [
+   "1984A&A...138..194U"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "EM* AS  501",
+  "resolved_by": "AFGL 2999",
+  "name": "AS 501",
+  "otype": "AB*",
+  "type": "Red supergiant candidate",
+  "ra": "22 57 40.97",
+  "dec": "+58 49 12.5",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=EM%2A%20AS%20%20501",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J22574095+5849127",
+   "AAVSO 2253+58",
+   "AS 501",
+   "VES 949",
+   "GEN# +6.20055949",
+   "GSC 03997-01169",
+   "Gaia DR2 2013433148849034368",
+   "Gaia DR3 2013433148849034368",
+   "HBC 316",
+   "HBHA 5705-04",
+   "HIC 113373",
+   "HIP 113373",
+   "IRAS 22556+5833",
+   "IRCO 646",
+   "MHA 73-59"
+  ],
+  "overrides": {
+   "GL 2999": {
+    "simbad_query": "AFGL 2999",
+    "type": "Red supergiant candidate",
+    "reason": "1984A&A...138..194U: 'GL2999 (AS 501), (l= 108.65, b= -0.86)'; SIMBAD resolves AFGL 2999 and AS 501 to the same object. The paper notes 'The evolutionary state of this source has been a subject of heated debate'. Type: the paper concludes 'that these objects are red supergiants', but SIMBAD lists an AGB star (M2 II-III); kept as a candidate."
+   }
+  },
+  "ascii": "AS 501"
+ },
+ {
   "id": "ba-1-425",
   "status": "queued",
   "names_seen": [
@@ -3006,77 +3053,6 @@
    "[GPE2000] 5.75"
   ],
   "ascii": "GCIRS 7"
- },
- {
-  "id": "gl-2103",
-  "status": "queued",
-  "names_seen": [
-   "GL 2103"
-  ],
-  "found_in": [
-   "1984A&A...138..194U"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "GL 2103",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "sesame": "vizier.cfa.harvard.edu",
-  "ascii": "GL 2103"
- },
- {
-  "id": "gl-2139",
-  "status": "queued",
-  "names_seen": [
-   "GL 2139"
-  ],
-  "found_in": [
-   "1984A&A...138..194U"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "GL 2139",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "sesame": "vizier.cfa.harvard.edu",
-  "ascii": "GL 2139"
- },
- {
-  "id": "gl-2999",
-  "status": "queued",
-  "names_seen": [
-   "GL 2999"
-  ],
-  "found_in": [
-   "1984A&A...138..194U"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "GL 2999",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "sesame": "vizier.cfa.harvard.edu",
-  "ascii": "GL 2999"
- },
- {
-  "id": "gm103",
-  "status": "queued",
-  "names_seen": [
-   "GM103"
-  ],
-  "found_in": [
-   "2010AJ....139.1553V"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "GM103",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "GM103"
  },
  {
   "id": "gp-cas",
@@ -4858,6 +4834,54 @@
   "ascii": "G79.29+0.46"
  },
  {
+  "id": "iras-f00486-7308",
+  "status": "queued",
+  "names_seen": [
+   "GM103"
+  ],
+  "found_in": [
+   "2010AJ....139.1553V"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "IRAS F00486-7308",
+  "resolved_by": "IRAS F00486-7308",
+  "name": "GM103",
+  "otype": "Mi*",
+  "type": "Red supergiant candidate",
+  "ra": "00 50 30.63",
+  "dec": "-72 51 29.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%20F00486-7308",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J00503062-7251298",
+   "AKARI-IRC-V1 J0050305-725130",
+   "DCMC J005030.70-725129.6",
+   "Gaia DR2 4688960902568226432",
+   "Gaia DR3 4688960902568226432",
+   "IRAS F00486-7308",
+   "LI-SMC 65",
+   "MSX SMC 126",
+   "GM 103",
+   "OGLE J005030.57-725129.5",
+   "OGLE SMC-LPV-8384",
+   "OGLE SMC-SC5 219935",
+   "SSTISAGEMA J005030.59-725129.9",
+   "TIC 181055903",
+   "WISE J005030.62-725129.8"
+  ],
+  "overrides": {
+   "GM103": {
+    "simbad_query": "IRAS F00486-7308",
+    "name": "GM103",
+    "type": "Red supergiant candidate",
+    "reason": "2010AJ....139.1553V, Table 1, #4: GM103, alternative name IRAS00486-7308, object type RSG, at 0 50 30.62 -72 51 29.9; SIMBAD lists it as IRAS F00486-7308, 0.1\" away. Type: the table says RSG, but the text places it near the AGB maximum ('a luminosity near the AGB maximum'), and SIMBAD lists a Mira (M8 II); kept as a candidate."
+   }
+  },
+  "ascii": "GM103"
+ },
+ {
   "id": "irc-+00389",
   "status": "queued",
   "names_seen": [
@@ -4964,9 +4988,11 @@
   "id": "irc-10414",
   "status": "queued",
   "names_seen": [
+   "GL 2139",
    "IRC-10414"
   ],
   "found_in": [
+   "1984A&A...138..194U",
    "2006A&AT...25..399P",
    "2014MNRAS.437..843G"
   ],
@@ -4998,7 +5024,13 @@
    "WISEA J182317.91-134246.9",
    "[LBR81] B182027.88-134422.5"
   ],
-  "ascii": "IRC -10414"
+  "ascii": "IRC -10414",
+  "overrides": {
+   "GL 2139": {
+    "simbad_query": "AFGL 2139",
+    "reason": "1984A&A...138..194U: 'GL2139 (IRC -10414), (l=17.55, b= -0.13)'; SIMBAD resolves AFGL 2139 and IRC -10414 to the same object (M7 I)."
+   }
+  }
  },
  {
   "id": "irc-10447",
@@ -8284,6 +8316,53 @@
     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
    }
   }
+ },
+ {
+  "id": "v5102-sgr",
+  "status": "queued",
+  "names_seen": [
+   "GL 2103"
+  ],
+  "found_in": [
+   "1984A&A...138..194U"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* V5102 Sgr",
+  "resolved_by": "AFGL 2103",
+  "name": "V5102 Sgr",
+  "otype": "AB*",
+  "type": "Red supergiant candidate",
+  "ra": "18 16 26.02",
+  "dec": "-16 39 56.2",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V5102%20Sgr",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J18162603-1639563",
+   "BAaDE ce3a-00127",
+   "Caswell H2O 014.17-00.06",
+   "GSC 06265-01611",
+   "Gaia DR2 4097592902860821888",
+   "Gaia DR3 4097592902860821888",
+   "Had V99",
+   "IRAS 18135-1641",
+   "IRC -20454",
+   "OH 014.17-00.06",
+   "RAFGL 2103",
+   "TIC 112434063",
+   "V5102 Sgr",
+   "[JGD81] H2O 014.17-0.06",
+   "[NBM54] 45"
+  ],
+  "overrides": {
+   "GL 2103": {
+    "simbad_query": "AFGL 2103",
+    "type": "Red supergiant candidate",
+    "reason": "1984A&A...138..194U: 'GL2103 (IRC -20454, Case 45), (l= 14.17, b= -0.06)'; SIMBAD resolves AFGL 2103 and IRC -20454 to the same object, V5102 Sgr. Type: the paper concludes 'that these objects are red supergiants', but SIMBAD lists an AGB star (M7); kept as a candidate."
+   }
+  },
+  "ascii": "V5102 Sgr"
  },
  {
   "id": "v602-car",
