@@ -91,6 +91,13 @@ class Main(unittest.TestCase):
         star = {s["id"]: s for s in json.loads((self.root / "pipeline" / "stars.json").read_text())}["a-sta"]
         self.assertEqual((star["type"], star["overrides"]), ("Red supergiant", {"HD 1": ov}))
 
+    def test_name_override_replaces_the_simbad_main_identifier(self):
+        ov = {"name": "Nebula A", "reason": "test"}
+        (self.root / "pipeline" / "star_overrides.json").write_text(json.dumps({"Star A": ov}))
+        promote.main()
+        star = {s["id"]: s for s in json.loads((self.root / "pipeline" / "stars.json").read_text())}["a-sta"]
+        self.assertEqual((star["simbad_id"], star["name"], star["ascii"]), ("V* A Sta", "Nebula A", "Nebula A"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -166,15 +166,21 @@ def main() -> None:
         paper_stars[bib] = ids
         log("promote", f"{bib}: {', '.join(f'{n} -> {i}' for n, i in zip(r['targets'], ids)) or 'no targets'}")
 
-    # A type override applies on every run, under any name a star was seen by, not only to the name that created it
+    # A type or name override applies on every run, under any name a star was seen by, not only to the name that
+    # created it. Without a name override a resolved star shows SIMBAD's main identifier.
     for star in stars.values():
-        typed = {n: overrides[n] for n in sorted(star["names_seen"]) if "type" in overrides.get(n, {})}
-        if typed:
-            types = sorted({ov["type"] for ov in typed.values()})
-            if len(types) > 1:
-                log("promote", f"{star['id']}: conflicting type overrides {types}; using {next(iter(typed.values()))['type']}")
-            star["type"] = next(iter(typed.values()))["type"]
-            star.setdefault("overrides", {}).update(typed)
+        if star.get("simbad_id"):
+            star["name"] = " ".join(CAT_PREFIX.sub("", star["simbad_id"]).split())
+        for field in ("type", "name"):
+            given = {n: overrides[n] for n in sorted(star["names_seen"]) if field in overrides.get(n, {})}
+            if given:
+                values = sorted({ov[field] for ov in given.values()})
+                if len(values) > 1:
+                    log("promote", f"{star['id']}: conflicting {field} overrides {values}; "
+                                   f"using {next(iter(given.values()))[field]}")
+                star[field] = next(iter(given.values()))[field]
+                star.setdefault("overrides", {}).update(given)
+        star["ascii"] = star["name"]
 
     STARS.write_text(json.dumps(sorted(stars.values(), key=lambda s: s["id"]), indent=1, ensure_ascii=False) + "\n")
     log("promote", f"ADS metadata for {len(paper_stars)} paper(s)")
