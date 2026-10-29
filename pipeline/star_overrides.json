@@ -1,5 +1,5 @@
 {
-  "_doc": "Hand fixes for pipeline/promote.py, keyed by the target name as written in a paper. simbad_query: the string that resolves the name in SIMBAD. type: the class to show, when the paper is more specific than SIMBAD's object type. Every entry gives its reason.",
+  "_doc": "Hand fixes for pipeline/promote.py, keyed by the target name as written in a paper. simbad_query: the string that resolves the name in SIMBAD. type: the class to show, when the paper is more specific than SIMBAD's object type. name: the name to show, when SIMBAD's main identifier is not the one the papers use. Every entry gives its reason.",
   "6 Cas": {
     "type": "Yellow hypergiant",
     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
@@ -186,7 +186,8 @@
   "S 65": {
     "simbad_query": "LHA 115-S 65",
     "type": "B[e] supergiant",
-    "reason": "The extraction shortened the name; the paper's title has 'LHA 115-S 65'. 2012MNRAS.426L..56O: 'we report on the detection of CO band head emission in the B[e] supergiant LHA 115-S 65'; SIMBAD lists a blue supergiant."
+    "reason": "The extraction shortened the name; the paper's title has 'LHA 115-S 65'. 2012MNRAS.426L..56O: 'we report on the detection of CO band head emission in the B[e] supergiant LHA 115-S 65'; SIMBAD lists a blue supergiant. Name: the paper's own (title), not SIMBAD's main identifier CPD-75 116.",
+    "name": "LHA 115-S 65"
   },
   "HD 269858f": {
     "simbad_query": "HD 269858",
@@ -199,7 +200,8 @@
   },
   "W 26": {
     "simbad_query": "Cl* Westerlund 1 W 26",
-    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star."
+    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star. Name: the cluster designation, not SIMBAD's main identifier (2MASS).",
+    "name": "Westerlund 1 W 26"
   },
   "W 20": {
     "simbad_query": "Cl* Westerlund 1 W 20",
@@ -207,7 +209,8 @@
   },
   "W 75": {
     "simbad_query": "Cl* Westerlund 1 W 75",
-    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star."
+    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star. Name: the cluster designation, not SIMBAD's main identifier (2MASS).",
+    "name": "Westerlund 1 W 75"
   },
   "He 3-1359": {
     "simbad_query": "HD 327083",
@@ -223,11 +226,13 @@
   },
   "Stephenson 2 DFK 2": {
     "simbad_query": "Cl* Stephenson 2 DFK 2",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 2 at 18:39:19.60 -06:00:40.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 2 at 18:39:19.60 -06:00:40.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's. Name: the paper's, not SIMBAD's main identifier IRC -10447.",
+    "name": "Stephenson 2 DFK 2"
   },
   "Stephenson 2 DFK 3": {
     "simbad_query": "Cl* Stephenson 2 DFK 3",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 3 at 18:39:24.60 -06:02:13.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 3 at 18:39:24.60 -06:02:13.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's. Name: the paper's, not SIMBAD's main identifier MSX6C G026.1903-00.0876.",
+    "name": "Stephenson 2 DFK 3"
   },
   "Stephenson 2 DFK 5": {
     "simbad_query": "Cl* Stephenson 2 DFK 5",
@@ -235,11 +240,13 @@
   },
   "Stephenson 2 DFK 6": {
     "simbad_query": "Cl* Stephenson 2 DFK 6",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 6 at 18:39:18.40 -06:00:38.4; SIMBAD needs the cluster prefix, and its position is 0.3\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 6 at 18:39:18.40 -06:00:38.4; SIMBAD needs the cluster prefix, and its position is 0.3\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18391838-0600383.",
+    "name": "Stephenson 2 DFK 6"
   },
   "Stephenson 2 DFK 8": {
     "simbad_query": "Cl* Stephenson 2 DFK 8",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 8 at 18:39:19.90 -06:01:48.1; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 8 at 18:39:19.90 -06:01:48.1; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's. Name: the paper's, not SIMBAD's main identifier Cl Stephenson 2 4.",
+    "name": "Stephenson 2 DFK 8"
   },
   "Stephenson 2 DFK 9": {
     "simbad_query": "Cl* Stephenson 2 DFK 9",
@@ -259,15 +266,18 @@
   },
   "Stephenson 2 DFK 14": {
     "simbad_query": "Cl* Stephenson 2 DFK 14",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 14 at 18:39:20.40 -06:01:42.6; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 14 at 18:39:20.40 -06:01:42.6; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's. Name: the paper's, not SIMBAD's main identifier Cl Stephenson 2 5.",
+    "name": "Stephenson 2 DFK 14"
   },
   "Stephenson 2 DFK 15": {
     "simbad_query": "Cl* Stephenson 2 DFK 15",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 15 at 18:39:22.40 -06:01:50.1; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 15 at 18:39:22.40 -06:01:50.1; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's. Name: the paper's, not SIMBAD's main identifier StRS 234.",
+    "name": "Stephenson 2 DFK 15"
   },
   "Stephenson 2 DFK 16": {
     "simbad_query": "Cl* Stephenson 2 DFK 16",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 16 at 18:39:24.00 -06:03:07.3; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 16 at 18:39:24.00 -06:03:07.3; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18392397-0603072.",
+    "name": "Stephenson 2 DFK 16"
   },
   "Stephenson 2 DFK 17": {
     "simbad_query": "Cl* Stephenson 2 DFK 17",
@@ -275,15 +285,18 @@
   },
   "Stephenson 2 DFK 18": {
     "simbad_query": "Cl* Stephenson 2 DFK 18",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 18 at 18:39:22.50 -06:00:08.4; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 18 at 18:39:22.50 -06:00:08.4; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18392253-0600084.",
+    "name": "Stephenson 2 DFK 18"
   },
   "Stephenson 2 DFK 19": {
     "simbad_query": "Cl* Stephenson 2 DFK 19",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 19 at 18:39:19.50 -05:59:19.4; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 19 at 18:39:19.50 -05:59:19.4; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18391952-0559194.",
+    "name": "Stephenson 2 DFK 19"
   },
   "Stephenson 2 DFK 20": {
     "simbad_query": "Cl* Stephenson 2 DFK 20",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 20 at 18:39:24.10 -06:00:22.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 20 at 18:39:24.10 -06:00:22.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's. Name: the paper's, not SIMBAD's main identifier Cl Stephenson 2 9.",
+    "name": "Stephenson 2 DFK 20"
   },
   "Stephenson 2 DFK 21": {
     "simbad_query": "Cl* Stephenson 2 DFK 21",
@@ -400,5 +413,39 @@
   "NGC 7419 BMD 921": {
     "simbad_query": "Cl* NGC 7419 BMD 921",
     "reason": "2012A&A...541A..36V, Table 3 (Caron et al. 2003, NGC 7419): NGC 7419 BMD 921 at 22:54:30.49 +60:47:50.7; SIMBAD needs the cluster prefix and lists it as NGC 7419 BNSW a, 0.3\" from the table position."
+  },
+  "G79.29+0.46": {
+    "simbad_query": "IRAS 20298+4011",
+    "name": "G79.29+0.46",
+    "type": "LBV candidate",
+    "reason": "The papers name the star by its nebula: 2014A&A...564A..21R gives 'the exciting star, at (RA, Dec.) = (20h31m42.29s; +40d21m59.1s)', 0.07\" from IRAS 20298+4011, which SIMBAD also lists as 'NAME G79.29+0.46*'. Type: 'an LBV-candidate located at the centre of two concentric infrared rings' (2014A&A...564A..21R); SIMBAD lists LP?."
+  },
+  "G24.73+0.69": {
+    "simbad_query": "V481 Sct",
+    "name": "G24.73+0.69",
+    "type": "LBV",
+    "reason": "The paper names the star by its nebula ('The ring nebula around the LBV star G24.73+0.69 (hereafter G24) was discovered by Clark et al. (2003)') and gives no coordinates; SIMBAD lists V481 Sct as 'GAL 024.73+00.69', 5.9\" from the position of l=24.73, b=+0.69 (rounded to 0.01 deg), spectral type LBV_B[e]:, and no other candidate within 70\". Type: 'the luminous blue variable star G24.73+0.69' (abstract)."
+  },
+  "G26.47+0.02": {
+    "simbad_query": "MSX6C G026.4700+00.0207",
+    "name": "G26.47+0.02",
+    "type": "LBV candidate",
+    "reason": "The paper names the star by its nebula ('We study the LBV star candidate G26.47+0.02') and gives no coordinates; SIMBAD lists MSX6C G026.4700+00.0207 as 'GAL 026.47+00.02', 3.1\" from l=26.47, b=+0.02, spectral type LBV_B; the next stars are a WC8 star at 32\" and a K7 Ib star at 43\". Type: the title, 'the luminous blue variable star candidate G26.47+0.02'."
+  },
+  "MGE 042.0787+00.5084": {
+    "simbad_query": "MGE G042.0787+00.5084",
+    "name": "MGE 042.0787+00.5084",
+    "type": "LBV candidate",
+    "reason": "SIMBAD writes the Mizuno et al. (2010) name with a G ('MGE G042.0787+00.5084', main identifier IRAS 19040+0817); its position is 0.5\" from the paper's (RA, Dec.) = (19h06m24.57s, +08d22m01.9s). Type: 'the recently identified candidate LBV MGE 042.0787+00.5084' (abstract); SIMBAD lists LP?."
+  },
+  "M31-2014-DS1": {
+    "simbad_query": "2MASS J00451346+4132332",
+    "name": "M31-2014-DS1",
+    "type": "Yellow supergiant",
+    "reason": "Not in SIMBAD under this name. The discovery paper (2026Sci...391..689D) gives 'Right Ascension 00h 45m 13.47s, Declination +41d 32m 33.14s'; 2MASS J00451346+4132332 (DIRECT V7984 M31B) lies 0.06\" away, the only source within 5\". Type: 'the failed explosion of a ~12-13 Msun yellow supergiant' (2026ApJ...999L..25D)."
+  },
+  "W-R 1503-160L": {
+    "simbad_query": "[SFZ2012] 1503-160L",
+    "reason": "Shara et al. (2012) designation, which SIMBAD lists as '[SFZ2012] 1503-160L' (WR 120-7, WN7); the paper gives the star at l = 27.2987, b = -0.1207, 0.1\" from WR 120-7, and the subtype 'WN7; Shara et al. 2012'."
   }
 }

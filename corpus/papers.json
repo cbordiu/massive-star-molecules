@@ -1617,7 +1617,7 @@
   "page": "1055",
   "doi": "10.1051/0004-6361:200810036",
   "arxiv": "0806.3557",
-  "citations": 112,
+  "citations": 113,
   "stars": [
    "pmmr-41",
    "sv-hv-2084",
@@ -1693,10 +1693,10 @@
   "arxiv": "0804.0266",
   "citations": 24,
   "stars": [
-   "g79-29+0-46"
+   "iras-20298+4011"
   ],
   "target_ids": {
-   "G79.29+0.46": "g79-29+0-46"
+   "G79.29+0.46": "iras-20298+4011"
   },
   "search_year": 2008,
   "control": false
@@ -2085,10 +2085,10 @@
   "arxiv": "1003.4455",
   "citations": 25,
   "stars": [
-   "g79-29+0-46"
+   "iras-20298+4011"
   ],
   "target_ids": {
-   "G79.29+0.46": "g79-29+0-46"
+   "G79.29+0.46": "iras-20298+4011"
   },
   "search_year": 2010,
   "control": false
@@ -2317,10 +2317,10 @@
   "arxiv": "1111.6043",
   "citations": 10,
   "stars": [
-   "g24-73+0-69"
+   "v481-sct"
   ],
   "target_ids": {
-   "G24.73+0.69": "g24-73+0-69"
+   "G24.73+0.69": "v481-sct"
   },
   "search_year": 2012,
   "control": false
@@ -2577,10 +2577,10 @@
   "arxiv": "1205.1469",
   "citations": 10,
   "stars": [
-   "g26-47+0-02"
+   "msx6c-g026-4700+00-0207"
   ],
   "target_ids": {
-   "G26.47+0.02": "g26-47+0-02"
+   "G26.47+0.02": "msx6c-g026-4700+00-0207"
   },
   "search_year": 2012,
   "control": false
@@ -3175,10 +3175,10 @@
   "arxiv": "1401.6186",
   "citations": 17,
   "stars": [
-   "g79-29+0-46"
+   "iras-20298+4011"
   ],
   "target_ids": {
-   "G79.29+0.46": "g79-29+0-46"
+   "G79.29+0.46": "iras-20298+4011"
   },
   "search_year": 2014,
   "control": false
@@ -3291,10 +3291,10 @@
   "arxiv": "1401.8248",
   "citations": 8,
   "stars": [
-   "g79-29+0-46"
+   "iras-20298+4011"
   ],
   "target_ids": {
-   "G79.29+0.46": "g79-29+0-46"
+   "G79.29+0.46": "iras-20298+4011"
   },
   "search_year": 2014,
   "control": false
@@ -3621,10 +3621,10 @@
   "arxiv": "1605.02211",
   "citations": 11,
   "stars": [
-   "w-r-1503-160l"
+   "wr-120-7"
   ],
   "target_ids": {
-   "W-R 1503-160L": "w-r-1503-160l"
+   "W-R 1503-160L": "wr-120-7"
   },
   "search_year": 2016,
   "control": false
@@ -4145,10 +4145,10 @@
   "arxiv": "1810.04897",
   "citations": 6,
   "stars": [
-   "mge-042-0787+00-5084"
+   "iras-19040+0817"
   ],
   "target_ids": {
-   "MGE 042.0787+00.5084": "mge-042-0787+00-5084"
+   "MGE 042.0787+00.5084": "iras-19040+0817"
   },
   "search_year": 2019,
   "control": false
@@ -5277,10 +5277,10 @@
   "arxiv": "2601.05774",
   "citations": 2,
   "stars": [
-   "m31-2014-ds1"
+   "2mass-j00451346+4132332"
   ],
   "target_ids": {
-   "M31-2014-DS1": "m31-2014-ds1"
+   "M31-2014-DS1": "2mass-j00451346+4132332"
   },
   "search_year": 2026,
   "control": false

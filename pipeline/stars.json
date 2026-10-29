@@ -1,5 +1,44 @@
 [
  {
+  "id": "2mass-j00451346+4132332",
+  "status": "queued",
+  "names_seen": [
+   "M31-2014-DS1"
+  ],
+  "found_in": [
+   "2026ApJ...999L..25D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "2MASS J00451346+4132332",
+  "resolved_by": "2MASS J00451346+4132332",
+  "name": "M31-2014-DS1",
+  "otype": "*",
+  "type": "Yellow supergiant",
+  "ra": "00 45 13.47",
+  "dec": "+41 32 33.1",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J00451346%2B4132332",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J00451346+4132332",
+   "DIRECT V7984 M31B",
+   "Gaia DR2 369287369785313152",
+   "Gaia DR3 369287369785313152",
+   "TIC 115782929",
+   "WTP 16aathhy"
+  ],
+  "overrides": {
+   "M31-2014-DS1": {
+    "simbad_query": "2MASS J00451346+4132332",
+    "name": "M31-2014-DS1",
+    "type": "Yellow supergiant",
+    "reason": "Not in SIMBAD under this name. The discovery paper (2026Sci...391..689D) gives 'Right Ascension 00h 45m 13.47s, Declination +41d 32m 33.14s'; 2MASS J00451346+4132332 (DIRECT V7984 M31B) lies 0.06\" away, the only source within 5\". Type: 'the failed explosion of a ~12-13 Msun yellow supergiant' (2026ApJ...999L..25D)."
+   }
+  },
+  "ascii": "M31-2014-DS1"
+ },
+ {
   "id": "2mass-j16470540-4550367",
   "status": "queued",
   "names_seen": [
@@ -13,7 +52,7 @@
   "resolved": true,
   "simbad_id": "2MASS J16470540-4550367",
   "resolved_by": "Cl* Westerlund 1 W 26",
-  "name": "2MASS J16470540-4550367",
+  "name": "Westerlund 1 W 26",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "16 47 05.40",
@@ -32,10 +71,11 @@
   "overrides": {
    "W 26": {
     "simbad_query": "Cl* Westerlund 1 W 26",
-    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star."
+    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star. Name: the cluster designation, not SIMBAD's main identifier (2MASS).",
+    "name": "Westerlund 1 W 26"
    }
   },
-  "ascii": "2MASS J16470540-4550367"
+  "ascii": "Westerlund 1 W 26"
  },
  {
   "id": "2mass-j16470892-4549585",
@@ -51,7 +91,7 @@
   "resolved": true,
   "simbad_id": "2MASS J16470892-4549585",
   "resolved_by": "Cl* Westerlund 1 W 75",
-  "name": "2MASS J16470892-4549585",
+  "name": "Westerlund 1 W 75",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "16 47 08.91",
@@ -69,10 +109,11 @@
   "overrides": {
    "W 75": {
     "simbad_query": "Cl* Westerlund 1 W 75",
-    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star."
+    "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star. Name: the cluster designation, not SIMBAD's main identifier (2MASS).",
+    "name": "Westerlund 1 W 75"
    }
   },
-  "ascii": "2MASS J16470892-4549585"
+  "ascii": "Westerlund 1 W 75"
  },
  {
   "id": "2mass-j18075072-2004092",
@@ -376,7 +417,7 @@
   "resolved": true,
   "simbad_id": "2MASS J18391838-0600383",
   "resolved_by": "Cl* Stephenson 2 DFK 6",
-  "name": "2MASS J18391838-0600383",
+  "name": "Stephenson 2 DFK 6",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 18.37",
@@ -395,10 +436,11 @@
   "overrides": {
    "Stephenson 2 DFK 6": {
     "simbad_query": "Cl* Stephenson 2 DFK 6",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 6 at 18:39:18.40 -06:00:38.4; SIMBAD needs the cluster prefix, and its position is 0.3\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 6 at 18:39:18.40 -06:00:38.4; SIMBAD needs the cluster prefix, and its position is 0.3\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18391838-0600383.",
+    "name": "Stephenson 2 DFK 6"
    }
   },
-  "ascii": "2MASS J18391838-0600383"
+  "ascii": "Stephenson 2 DFK 6"
  },
  {
   "id": "2mass-j18391952-0559194",
@@ -414,7 +456,7 @@
   "resolved": true,
   "simbad_id": "2MASS J18391952-0559194",
   "resolved_by": "Cl* Stephenson 2 DFK 19",
-  "name": "2MASS J18391952-0559194",
+  "name": "Stephenson 2 DFK 19",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 19.51",
@@ -434,10 +476,11 @@
   "overrides": {
    "Stephenson 2 DFK 19": {
     "simbad_query": "Cl* Stephenson 2 DFK 19",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 19 at 18:39:19.50 -05:59:19.4; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 19 at 18:39:19.50 -05:59:19.4; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18391952-0559194.",
+    "name": "Stephenson 2 DFK 19"
    }
   },
-  "ascii": "2MASS J18391952-0559194"
+  "ascii": "Stephenson 2 DFK 19"
  },
  {
   "id": "2mass-j18392253-0600084",
@@ -453,7 +496,7 @@
   "resolved": true,
   "simbad_id": "2MASS J18392253-0600084",
   "resolved_by": "Cl* Stephenson 2 DFK 18",
-  "name": "2MASS J18392253-0600084",
+  "name": "Stephenson 2 DFK 18",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 22.53",
@@ -474,10 +517,11 @@
   "overrides": {
    "Stephenson 2 DFK 18": {
     "simbad_query": "Cl* Stephenson 2 DFK 18",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 18 at 18:39:22.50 -06:00:08.4; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 18 at 18:39:22.50 -06:00:08.4; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18392253-0600084.",
+    "name": "Stephenson 2 DFK 18"
    }
   },
-  "ascii": "2MASS J18392253-0600084"
+  "ascii": "Stephenson 2 DFK 18"
  },
  {
   "id": "2mass-j18392397-0603072",
@@ -493,7 +537,7 @@
   "resolved": true,
   "simbad_id": "2MASS J18392397-0603072",
   "resolved_by": "Cl* Stephenson 2 DFK 16",
-  "name": "2MASS J18392397-0603072",
+  "name": "Stephenson 2 DFK 16",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 23.96",
@@ -514,10 +558,11 @@
   "overrides": {
    "Stephenson 2 DFK 16": {
     "simbad_query": "Cl* Stephenson 2 DFK 16",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 16 at 18:39:24.00 -06:03:07.3; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 16 at 18:39:24.00 -06:03:07.3; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18392397-0603072.",
+    "name": "Stephenson 2 DFK 16"
    }
   },
-  "ascii": "2MASS J18392397-0603072"
+  "ascii": "Stephenson 2 DFK 16"
  },
  {
   "id": "2mass-j18452006-0322471",
@@ -1880,7 +1925,7 @@
   "resolved": true,
   "simbad_id": "Cl Stephenson    2     4",
   "resolved_by": "2MASS J18391989-0601481",
-  "name": "Cl Stephenson 2 4",
+  "name": "Stephenson 2 DFK 8",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 19.88",
@@ -1906,10 +1951,11 @@
    },
    "Stephenson 2 DFK 8": {
     "simbad_query": "Cl* Stephenson 2 DFK 8",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 8 at 18:39:19.90 -06:01:48.1; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 8 at 18:39:19.90 -06:01:48.1; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's. Name: the paper's, not SIMBAD's main identifier Cl Stephenson 2 4.",
+    "name": "Stephenson 2 DFK 8"
    }
   },
-  "ascii": "Cl Stephenson 2 4"
+  "ascii": "Stephenson 2 DFK 8"
  },
  {
   "id": "cl-stephenson-2-5",
@@ -1925,7 +1971,7 @@
   "resolved": true,
   "simbad_id": "Cl Stephenson    2     5",
   "resolved_by": "Cl* Stephenson 2 DFK 14",
-  "name": "Cl Stephenson 2 5",
+  "name": "Stephenson 2 DFK 14",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 20.35",
@@ -1946,10 +1992,11 @@
   "overrides": {
    "Stephenson 2 DFK 14": {
     "simbad_query": "Cl* Stephenson 2 DFK 14",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 14 at 18:39:20.40 -06:01:42.6; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 14 at 18:39:20.40 -06:01:42.6; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's. Name: the paper's, not SIMBAD's main identifier Cl Stephenson 2 5.",
+    "name": "Stephenson 2 DFK 14"
    }
   },
-  "ascii": "Cl Stephenson 2 5"
+  "ascii": "Stephenson 2 DFK 14"
  },
  {
   "id": "cl-stephenson-2-9",
@@ -1965,7 +2012,7 @@
   "resolved": true,
   "simbad_id": "Cl Stephenson    2     9",
   "resolved_by": "Cl* Stephenson 2 DFK 20",
-  "name": "Cl Stephenson 2 9",
+  "name": "Stephenson 2 DFK 20",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 24.10",
@@ -1985,10 +2032,11 @@
   "overrides": {
    "Stephenson 2 DFK 20": {
     "simbad_query": "Cl* Stephenson 2 DFK 20",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 20 at 18:39:24.10 -06:00:22.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 20 at 18:39:24.10 -06:00:22.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's. Name: the paper's, not SIMBAD's main identifier Cl Stephenson 2 9.",
+    "name": "Stephenson 2 DFK 20"
    }
   },
-  "ascii": "Cl Stephenson 2 9"
+  "ascii": "Stephenson 2 DFK 20"
  },
  {
   "id": "cpd-52-9243",
@@ -2048,7 +2096,7 @@
   "resolved": true,
   "simbad_id": "CPD-75   116",
   "resolved_by": "LHA 115-S 65",
-  "name": "CPD-75 116",
+  "name": "LHA 115-S 65",
   "otype": "s*b",
   "type": "B[e] supergiant",
   "ra": "01 44 03.87",
@@ -2071,12 +2119,13 @@
    "IRAS 01432-7455",
    "IRAS F01432-7455"
   ],
-  "ascii": "CPD-75 116",
+  "ascii": "LHA 115-S 65",
   "overrides": {
    "S 65": {
     "simbad_query": "LHA 115-S 65",
     "type": "B[e] supergiant",
-    "reason": "The extraction shortened the name; the paper's title has 'LHA 115-S 65'. 2012MNRAS.426L..56O: 'we report on the detection of CO band head emission in the B[e] supergiant LHA 115-S 65'; SIMBAD lists a blue supergiant."
+    "reason": "The extraction shortened the name; the paper's title has 'LHA 115-S 65'. 2012MNRAS.426L..56O: 'we report on the detection of CO band head emission in the B[e] supergiant LHA 115-S 65'; SIMBAD lists a blue supergiant. Name: the paper's own (title), not SIMBAD's main identifier CPD-75 116.",
+    "name": "LHA 115-S 65"
    }
   }
  },
@@ -2824,60 +2873,6 @@
    "IRAS 02174+5655"
   ],
   "ascii": "FZ Per"
- },
- {
-  "id": "g24-73+0-69",
-  "status": "queued",
-  "names_seen": [
-   "G24.73+0.69"
-  ],
-  "found_in": [
-   "2012A&A...538A..14P"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "G24.73+0.69",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "G24.73+0.69"
- },
- {
-  "id": "g26-47+0-02",
-  "status": "queued",
-  "names_seen": [
-   "G26.47+0.02"
-  ],
-  "found_in": [
-   "2012A&A...543A..23P"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "G26.47+0.02",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "G26.47+0.02"
- },
- {
-  "id": "g79-29+0-46",
-  "status": "queued",
-  "names_seen": [
-   "G79.29+0.46"
-  ],
-  "found_in": [
-   "2008ApJ...681..355R",
-   "2010ApJ...713..429J",
-   "2014A&A...564A..21R",
-   "2014ApJ...784L..21P"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "G79.29+0.46",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "G79.29+0.46"
  },
  {
   "id": "gcirs-18",
@@ -4732,6 +4727,47 @@
   "ascii": "IRAS 18576+0341"
  },
  {
+  "id": "iras-19040+0817",
+  "status": "queued",
+  "names_seen": [
+   "MGE 042.0787+00.5084"
+  ],
+  "found_in": [
+   "2019MNRAS.482.1651B"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "IRAS 19040+0817",
+  "resolved_by": "MGE G042.0787+00.5084",
+  "name": "MGE 042.0787+00.5084",
+  "otype": "LP?",
+  "type": "LBV candidate",
+  "ra": "19 06 24.56",
+  "dec": "+08 22 01.4",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2019040%2B0817",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J19062457+0822015",
+   "AKARI-IRC-V1 J1906245+082201",
+   "Gaia DR2 4307460432455822976",
+   "Gaia DR3 4307460432455822976",
+   "IRAS 19040+0817",
+   "MGE G042.0787+00.5084",
+   "TIC 196042957",
+   "[GKF2010] MN101"
+  ],
+  "overrides": {
+   "MGE 042.0787+00.5084": {
+    "simbad_query": "MGE G042.0787+00.5084",
+    "name": "MGE 042.0787+00.5084",
+    "type": "LBV candidate",
+    "reason": "SIMBAD writes the Mizuno et al. (2010) name with a G ('MGE G042.0787+00.5084', main identifier IRAS 19040+0817); its position is 0.5\" from the paper's (RA, Dec.) = (19h06m24.57s, +08d22m01.9s). Type: 'the recently identified candidate LBV MGE 042.0787+00.5084' (abstract); SIMBAD lists LP?."
+   }
+  },
+  "ascii": "MGE 042.0787+00.5084"
+ },
+ {
   "id": "iras-19312+1950",
   "status": "queued",
   "names_seen": [
@@ -4769,6 +4805,57 @@
    "OH 055.371+00.185"
   ],
   "ascii": "IRAS 19312+1950"
+ },
+ {
+  "id": "iras-20298+4011",
+  "status": "queued",
+  "names_seen": [
+   "G79.29+0.46"
+  ],
+  "found_in": [
+   "2008ApJ...681..355R",
+   "2010ApJ...713..429J",
+   "2014A&A...564A..21R",
+   "2014ApJ...784L..21P"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "IRAS 20298+4011",
+  "resolved_by": "IRAS 20298+4011",
+  "name": "G79.29+0.46",
+  "otype": "LP?",
+  "type": "LBV candidate",
+  "ra": "20 31 42.28",
+  "dec": "+40 21 59.0",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2020298%2B4011",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J20314228+4021591",
+   "GAL 079.29+00.46",
+   "GRS G079.29 +00.46",
+   "Gaia DR2 2067716793824240256",
+   "Gaia DR3 2067716793824240256",
+   "HBHA 4203-09",
+   "IRAS 20298+4011",
+   "G79.29+0.46*",
+   "[KP71] 33",
+   "StRS 368",
+   "TIC 16738938",
+   "UCAC4 652-091070",
+   "WISE J203142.22+402159.0",
+   "WISEA J203142.28+402159.1",
+   "[HWL94] 2-5"
+  ],
+  "overrides": {
+   "G79.29+0.46": {
+    "simbad_query": "IRAS 20298+4011",
+    "name": "G79.29+0.46",
+    "type": "LBV candidate",
+    "reason": "The papers name the star by its nebula: 2014A&A...564A..21R gives 'the exciting star, at (RA, Dec.) = (20h31m42.29s; +40d21m59.1s)', 0.07\" from IRAS 20298+4011, which SIMBAD also lists as 'NAME G79.29+0.46*'. Type: 'an LBV-candidate located at the centre of two concentric infrared rings' (2014A&A...564A..21R); SIMBAD lists LP?."
+   }
+  },
+  "ascii": "G79.29+0.46"
  },
  {
   "id": "irc-+00389",
@@ -4929,7 +5016,7 @@
   "resolved": true,
   "simbad_id": "IRC -10447",
   "resolved_by": "2MASS J18391961-0600408",
-  "name": "IRC -10447",
+  "name": "Stephenson 2 DFK 2",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 19.60",
@@ -4957,10 +5044,11 @@
    },
    "Stephenson 2 DFK 2": {
     "simbad_query": "Cl* Stephenson 2 DFK 2",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 2 at 18:39:19.60 -06:00:40.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 2 at 18:39:19.60 -06:00:40.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's. Name: the paper's, not SIMBAD's main identifier IRC -10447.",
+    "name": "Stephenson 2 DFK 2"
    }
   },
-  "ascii": "IRC -10447"
+  "ascii": "Stephenson 2 DFK 2"
  },
  {
   "id": "kk-per",
@@ -5617,24 +5705,6 @@
   "ascii": "LS IV +00 5"
  },
  {
-  "id": "m31-2014-ds1",
-  "status": "queued",
-  "names_seen": [
-   "M31-2014-DS1"
-  ],
-  "found_in": [
-   "2026ApJ...999L..25D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "M31-2014-DS1",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "sesame": "vizier.cfa.harvard.edu",
-  "ascii": "M31-2014-DS1"
- },
- {
   "id": "mfd2010-5",
   "status": "queued",
   "names_seen": [
@@ -5723,23 +5793,6 @@
    "[MMF2014] 46"
   ],
   "ascii": "[MFD2010] 8"
- },
- {
-  "id": "mge-042-0787+00-5084",
-  "status": "queued",
-  "names_seen": [
-   "MGE 042.0787+00.5084"
-  ],
-  "found_in": [
-   "2019MNRAS.482.1651B"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "MGE 042.0787+00.5084",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "MGE 042.0787+00.5084"
  },
  {
   "id": "mr-35",
@@ -5951,7 +6004,7 @@
   "resolved": true,
   "simbad_id": "MSX6C G026.1903-00.0876",
   "resolved_by": "2MASS J18392461-0602138",
-  "name": "MSX6C G026.1903-00.0876",
+  "name": "Stephenson 2 DFK 3",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 24.60",
@@ -5978,10 +6031,54 @@
    },
    "Stephenson 2 DFK 3": {
     "simbad_query": "Cl* Stephenson 2 DFK 3",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 3 at 18:39:24.60 -06:02:13.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 3 at 18:39:24.60 -06:02:13.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's. Name: the paper's, not SIMBAD's main identifier MSX6C G026.1903-00.0876.",
+    "name": "Stephenson 2 DFK 3"
    }
   },
-  "ascii": "MSX6C G026.1903-00.0876"
+  "ascii": "Stephenson 2 DFK 3"
+ },
+ {
+  "id": "msx6c-g026-4700+00-0207",
+  "status": "queued",
+  "names_seen": [
+   "G26.47+0.02"
+  ],
+  "found_in": [
+   "2012A&A...543A..23P"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "MSX6C G026.4700+00.0207",
+  "resolved_by": "MSX6C G026.4700+00.0207",
+  "name": "G26.47+0.02",
+  "otype": "s*b",
+  "type": "LBV candidate",
+  "ra": "18 39 32.24",
+  "dec": "-05 44 20.1",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G026.4700%2B00.0207",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J18393224-0544204",
+   "GAL 026.47+00.02",
+   "GPSR 026.470+0.021",
+   "GPSR5 26.470+0.021",
+   "Gaia DR2 4256472156970283904",
+   "Gaia DR3 4256472156970283904",
+   "MGE G026.4700+00.0209",
+   "MSX6C G026.4700+00.0207",
+   "TIC 175996914",
+   "[SPK2012] MWP1G026472+000239"
+  ],
+  "overrides": {
+   "G26.47+0.02": {
+    "simbad_query": "MSX6C G026.4700+00.0207",
+    "name": "G26.47+0.02",
+    "type": "LBV candidate",
+    "reason": "The paper names the star by its nebula ('We study the LBV star candidate G26.47+0.02') and gives no coordinates; SIMBAD lists MSX6C G026.4700+00.0207 as 'GAL 026.47+00.02', 3.1\" from l=26.47, b=+0.02, spectral type LBV_B; the next stars are a WC8 star at 32\" and a K7 Ib star at 43\". Type: the title, 'the luminous blue variable star candidate G26.47+0.02'."
+   }
+  },
+  "ascii": "G26.47+0.02"
  },
  {
   "id": "msx6c-g033-8179-00-3008",
@@ -7639,7 +7736,7 @@
   "resolved": true,
   "simbad_id": "StRS 234",
   "resolved_by": "Cl* Stephenson 2 DFK 15",
-  "name": "StRS 234",
+  "name": "Stephenson 2 DFK 15",
   "otype": "s*r",
   "type": "Red supergiant",
   "ra": "18 39 22.40",
@@ -7660,10 +7757,11 @@
   "overrides": {
    "Stephenson 2 DFK 15": {
     "simbad_query": "Cl* Stephenson 2 DFK 15",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 15 at 18:39:22.40 -06:01:50.1; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 15 at 18:39:22.40 -06:01:50.1; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's. Name: the paper's, not SIMBAD's main identifier StRS 234.",
+    "name": "Stephenson 2 DFK 15"
    }
   },
-  "ascii": "StRS 234"
+  "ascii": "Stephenson 2 DFK 15"
  },
  {
   "id": "su-per",
@@ -8056,6 +8154,50 @@
    "Gaia DR2 413876521969066496"
   ],
   "ascii": "V466 Cas"
+ },
+ {
+  "id": "v481-sct",
+  "status": "queued",
+  "names_seen": [
+   "G24.73+0.69"
+  ],
+  "found_in": [
+   "2012A&A...538A..14P"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* V481 Sct",
+  "resolved_by": "V481 Sct",
+  "name": "G24.73+0.69",
+  "otype": "s*b",
+  "type": "LBV",
+  "ra": "18 33 55.27",
+  "dec": "-06 58 38.6",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V481%20Sct",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J18335528-0658386",
+   "GAL 024.73+00.69",
+   "Gaia DR2 4255908794692238848",
+   "Gaia DR3 4255908794692238848",
+   "IRAS 18311-0701",
+   "MGE G024.7290+00.6910",
+   "MSX6C G024.7287+00.6911",
+   "SSTGLMC G024.7287+00.6911",
+   "TIC 218225649",
+   "V481 Sct",
+   "[SPK2012] MWP1G024729+006913"
+  ],
+  "overrides": {
+   "G24.73+0.69": {
+    "simbad_query": "V481 Sct",
+    "name": "G24.73+0.69",
+    "type": "LBV",
+    "reason": "The paper names the star by its nebula ('The ring nebula around the LBV star G24.73+0.69 (hereafter G24) was discovered by Clark et al. (2003)') and gives no coordinates; SIMBAD lists V481 Sct as 'GAL 024.73+00.69', 5.9\" from the position of l=24.73, b=+0.69 (rounded to 0.01 deg), spectral type LBV_B[e]:, and no other candidate within 70\". Type: 'the luminous blue variable star G24.73+0.69' (abstract)."
+   }
+  },
+  "ascii": "G24.73+0.69"
  },
  {
   "id": "v500-cas",
@@ -8486,23 +8628,6 @@
   "ascii": "W Per"
  },
  {
-  "id": "w-r-1503-160l",
-  "status": "queued",
-  "names_seen": [
-   "W-R 1503-160L"
-  ],
-  "found_in": [
-   "2016ApJ...826...27D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "W-R 1503-160L",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "W-R 1503-160L"
- },
- {
   "id": "wb92a-895",
   "status": "queued",
   "names_seen": [
@@ -8798,6 +8923,44 @@
    "WR 112"
   ],
   "ascii": "WR 112"
+ },
+ {
+  "id": "wr-120-7",
+  "status": "queued",
+  "names_seen": [
+   "W-R 1503-160L"
+  ],
+  "found_in": [
+   "2016ApJ...826...27D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "WR 120-7",
+  "resolved_by": "[SFZ2012] 1503-160L",
+  "name": "WR 120-7",
+  "otype": "WR*",
+  "type": "Wolf-Rayet star",
+  "ra": "18 41 34.07",
+  "dec": "-05 04 01.2",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WR%20120-7",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J18413407-0504012",
+   "Gaia DR2 4256626608314233344",
+   "Gaia DR3 4256626608314233344",
+   "TIC 180870867",
+   "WR 120-7",
+   "[MVM2011b] MDM43",
+   "[SFZ2012] 1503-160L"
+  ],
+  "overrides": {
+   "W-R 1503-160L": {
+    "simbad_query": "[SFZ2012] 1503-160L",
+    "reason": "Shara et al. (2012) designation, which SIMBAD lists as '[SFZ2012] 1503-160L' (WR 120-7, WN7); the paper gives the star at l = 27.2987, b = -0.1207, 0.1\" from WR 120-7, and the subtype 'WN7; Shara et al. 2012'."
+   }
+  },
+  "ascii": "WR 120-7"
  },
  {
   "id": "wr-32",

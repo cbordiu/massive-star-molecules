@@ -67,7 +67,7 @@
 2008A&A...487.1055V  pmmr-41,sv-hv-2084,sv-hv-1652,iras-00483-7347 # Molecules and dust production in the Magellanic Clouds
 2008A&A...488..203Q  hd-179821                                # The structure and chemistry of the massive shell around AFGL 2343: ^29
 2008ApJ...676.1016D  oh-025-284-00-156,fmr2006-15             # The Cool Supergiant Population of the Massive Young Star Cluster RSGC1
-2008ApJ...681..355R  g79-29+0-46                              # Discovery of Warm and Dense Molecular Gas Surrounding the Ring Nebula 
+2008ApJ...681..355R  iras-20298+4011                          # Discovery of Warm and Dense Molecular Gas Surrounding the Ring Nebula 
 2008BAAA...51..181C  hd-117688                                # Molecular gas related to the ring nebula RCW 78 around HD 117688
 2008PASJ...60.1007C  vy-cma                                   # Distance to VY Canis Majoris with VERA
 2008PASJ...60.1069N  nml-cyg                                  # H<SUB>2</SUB>O Maser Outflow from the Red Supergiant Star NML Cygni Ob
@@ -84,7 +84,7 @@
 2010A&A...523A..18D  nml-cyg,alf-ori,vy-cma,vx-sgr,mu-cep,irc-+10420,hd-179821,alf-sco # Probing the mass-loss history of AGB and red supergiant stars from CO 
 2010AJ....139.1553V  gm103                                    # A Spitzer Space Telescope Far-infrared Spectral Atlas of Compact Sourc
 2010ApJ...712L..93T  vy-cma                                   # Exotic Metal Molecules in Oxygen-rich Envelopes: Detection of AlOH (X<
-2010ApJ...713..429J  g79-29+0-46                              # Multiple Shells Around G79.29+0.46 Revealed from Near-IR to Millimeter
+2010ApJ...713..429J  iras-20298+4011                          # Multiple Shells Around G79.29+0.46 Revealed from Near-IR to Millimeter
 2010ApJ...721..267A  s-per                                    # Distance and Proper Motion Measurement of the Red Supergiant, S Persei
 2010BAAA...53..123M  lha-120-s-12,hd-268835,hd-269953         # Unveiling the evolutionary phase of B[e] supergiants
 2010MNRAS.403..387C  hd-211564                                # The radio and infrared counterparts of the ring nebula around HD211564
@@ -93,11 +93,11 @@
 2010PASJ...62..391D  cl-stephenson-2-4,stephenson-2-dfk-11,irc-10447,msx6c-g026-1903-00-0876,stephenson-2-dfk-10,stephenson-2-dfk-9,stephenson-2-dfk-49,stephenson-2-dfk-5,stephenson-2-dfk-4,stephenson-2-dfk-1,msx6c-g026-0708-00-0208,msx6c-g020-6156-00-0476,msx6c-g020-6545-00-0562,irc-+00389,msx6c-g033-8179-00-3008 # SiO and H<SUB>2</SUB>O Maser Observations of Red Supergiants in Star C
 2011A&A...525A..56R  s-per                                    # Observational evidence for the shrinking of bright maser spots
 2011A&A...529A.163O  alf-ori                                  # Imaging the dynamical atmosphere of the red supergiant Betelgeuse in t
-2012A&A...538A..14P  g24-73+0-69                              # The molecular gas around the luminous blue variable star G24.73+0.69
+2012A&A...538A..14P  v481-sct                                 # The molecular gas around the luminous blue variable star G24.73+0.69
 2012A&A...540A.121D  hd-117688                                # NANTEN <SUP>12</SUP>CO (J = 1 → 0) observations around the star WR 55
 2012A&A...540L..12W  vy-cma                                   # Fundamental properties and atmospheric structure of the red supergiant
 2012A&A...541A..36V  fmr2006-1,fmr2006-3,fmr2006-4,oh-025-284-00-156,stephenson-2-dfk-1,irc-10447,stephenson-2-dfk-49,w-per,s-per,my-cep,irc-+00389,cd-33-12241,fmr2006-11,fmr2006-12,fmr2006-14,2mass-j18380129-0652519,msx6c-g026-1903-00-0876,stephenson-2-dfk-5,2mass-j18391838-0600383,cl-stephenson-2-4,stephenson-2-dfk-9,stephenson-2-dfk-10,stephenson-2-dfk-11,stephenson-2-dfk-13,cl-stephenson-2-5,strs-234,2mass-j18392397-0603072,stephenson-2-dfk-17,2mass-j18392253-0600084,2mass-j18391952-0559194,cl-stephenson-2-9,stephenson-2-dfk-21,stephenson-2-dfk-23,stephenson-2-dfk-26,stephenson-2-dfk-27,stephenson-2-dfk-29,stephenson-2-dfk-30,stephenson-2-dfk-31,stephenson-2-dfk-52,stephenson-2-dfk-72,2mass-j18452360-0324139,2mass-j18452654-0323353,2mass-j18452434-0322421,2mass-j18452531-0323011,2mass-j18452326-0323441,2mass-j18452418-0323473,2mass-j18452006-0322471,2mass-j18452813-0322546,2mass-j18452902-0322374,ztf-j184522-53-032226-2,ngc-7419-bnsw-d,ngc-7419-bnsw-c,ngc-7419-bnsw-a,ngc-7419-bnsw-e,fz-per,rs-per,ad-per,gp-cas,t-per,yz-per,bu-per,v500-cas,xx-per,su-per,v466-cas,mfd2010-5,mfd2010-6,mfd2010-8,vlh96-a,vlh96-b,iras-18104-1755,bsd96-1,bsd96-14,gcirs-22,gcirs-7,bsd96-79,gcirs-19,gcirs-18,2mass-j18075072-2004092,2mass-j18083734-1950053,2mass-j18093749-1928271,2mass-j18145309-1700513,2mass-j18163818-1623339,2mass-j18165596-1609543,2mass-j18180530-1557193,2mass-j18251119-1228401,2mass-j18273907-1139230 # SiO maser emission from red supergiants across the Galaxy . I. Targets
-2012A&A...543A..23P  g26-47+0-02                              # Study of the luminous blue variable star candidate G26.47+0.02 and its
+2012A&A...543A..23P  msx6c-g026-4700+00-0207                  # Study of the luminous blue variable star candidate G26.47+0.02 and its
 2012A&A...544A..42Z  nml-cyg                                  # The distance and size of the red hypergiant NML Cygni from VLBA and VL
 2012A&A...545A..89V  hd-168206                                # Molecular gas toward G18.8+1.8
 2012A&A...545A..99T  nml-cyg,alf-ori,irc-+10420,hd-179821     # Herschel/HIFI observations of red supergiants and yellow hypergiants. 
@@ -121,12 +121,12 @@
 2013ApJ...774..107K  pz-cas                                   # Distance and Proper Motion Measurement of the Red Supergiant, PZ Cas, 
 2013ApJS..209...38K  vy-cma                                   # An Interferometric Spectral Line and Imaging Survey of VY Canis Majori
 2014A&A...561A..47O  vy-cma,vx-sgr,alf-her                    # High spectral resolution spectroscopy of the SiO fundamental lines in 
-2014A&A...564A..21R  g79-29+0-46                              # Ammonia observations in the LBV nebula G79.29+0.46. Discovery of a col
+2014A&A...564A..21R  iras-20298+4011                          # Ammonia observations in the LBV nebula G79.29+0.46. Discovery of a col
 2014A&A...572A..17M  alf-ori                                  # Properties of the CO and H<SUB>2</SUB>O MOLsphere of the red supergian
 2014A&A...572L...9R  vy-cma                                   # ALMA sub-mm maser and dust distribution of VY Canis Majoris
 2014AJ....147...18B  wr-60-6                                  # Detached Dust Shell around Wolf-Rayet Star WR60-6 in the Young Stellar
 2014ApJ...780L..10K  ba-1-47,amb2011-hii-3520,ba-1-425,basw-19 # Discovery of the First B[e] Supergiants in M 31
-2014ApJ...784L..21P  g79-29+0-46                              # A Luminous Blue Variable Star Interacting with a Nearby Infrared Dark 
+2014ApJ...784L..21P  iras-20298+4011                          # A Luminous Blue Variable Star Interacting with a Nearby Infrared Dark 
 2014MNRAS.437..532M  vy-cma                                   # Herschel SPIRE and PACS observations of the red supergiant VY CMa: ana
 2014MNRAS.437..843G  irc-10414                                # IRC -10414: a bow-shock-producing red supergiant star
 2014MNRAS.443..947L  mwc-137,bd+14-3887,ci-cam,mwc-300        # A K-band spectral mini-survey of Galactic B[e] stars
@@ -140,7 +140,7 @@
 2016A&A...592A..76D  vy-cma                                   # ALMA-resolved salt emission traces the chemical footprint and inner wi
 2016A&A...593A.112K  hd-268835                                # Inhomogeneous molecular ring around the B[e] supergiant LHA 120-S 73
 2016ApJ...825...16N  iras-19312+1950                          # Wide Field CO Mapping in the Region of IRAS 19312+1950
-2016ApJ...826...27D  w-r-1503-160l                            # Star-formation Activity in the Neighborhood of W-R 1503-160L Star in t
+2016ApJ...826...27D  wr-120-7                                 # Star-formation Activity in the Neighborhood of W-R 1503-160L Star in t
 2016ApJ...833...48L  eta-car                                  # Spatial Distribution and Kinematics of the Molecular Material Associat
 2016MNRAS.462.2995M  oh-279-6-32-6,woh-g-64                   # The mass-loss rates of red supergiants at low metallicity: detection o
 2017A&A...597A...9W  hd-119796                                # VLTI/AMBER spectro-interferometry of the late-type supergiants V766 Ce
@@ -162,7 +162,7 @@
 2019A&A...627A.114K  vy-cma                                   # Massive dust clumps in the envelope of the red supergiant VY Canis Maj
 2019ApJ...874L..26H  vy-cma                                   # The Unexpected Spectrum of the Innermost Ejecta of the Red Hypergiant 
 2019ApJ...876..116Q  case-181,case-176                        # Hints of the Existence of C-rich Massive Evolved Stars
-2019MNRAS.482.1651B  mge-042-0787+00-5084                     # A slowly expanding torus associated with the candidate LBV MGE 042.078
+2019MNRAS.482.1651B  iras-19040+0817                          # A slowly expanding torus associated with the candidate LBV MGE 042.078
 2019MNRAS.485.2417M  mu-cep                                   # NOEMA maps the CO J = 2 - 1 environment of the red supergiant μ Cep
 2019MNRAS.489.2595H  alf-sco                                  # A CO-multilayer outer atmosphere for eight evolved stars revealed with
 2020A&A...638A..19B  vx-sgr                                   # Submillimetre water masers at 437, 439, 471, and 474 GHz towards evolv
@@ -210,7 +210,7 @@
 2026A&A...706A.309C  hd-327083                                # New constraints on the binary system HD 327083 and its gaseous and dus
 2026A&A...709A..83K  wray-15-1676,irc-+10420                  # Spatial and spectral constraints on resolved mass loss of the massive 
 2026A&A...711A.259J  vx-sgr                                   # VLTI-GRAVITY measurements of cool evolved stars: II. Pulsation propert
-2026ApJ...999L..25D  m31-2014-ds1                             # Fading into Darkness: A Weak Mass Ejection and Low-efficiency Fallback
+2026ApJ...999L..25D  2mass-j00451346+4132332                  # Fading into Darkness: A Weak Mass Ejection and Low-efficiency Fallback
 2026ApJ..1000L..49A  lha-115-s-18                             # High-resolution Near-Infrared Spectroscopy of the B[e] Supergiant LHA 
 2026ApJ..1002...80H  alf-sco,alf-ori                          # HST-STIS Spectra of Antares (α Scorpii: M1.5 Iab)—Type II Supernova Pr
 2026ApJ..1005L..34B  hd-87643                                 # Discovery of Sulfur Oxides in the Ejecta of a B[e] Supergiant
