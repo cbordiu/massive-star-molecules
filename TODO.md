@@ -28,22 +28,14 @@ Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios
   resolved to `* a Vel`, not λ Vel (the garbled names above); `WOHG64` is a second star beside
   `woh-g-64`; `GL 2103`, `GL 2139`, `GL 2999`, `He 3-1359`, `Hen S12`, `S18`, `M31-2014-DS1`,
   `HD 269599s`, `HD 269858f` need a `simbad_query` override or a CDS check.
-- [ ] **1994AJ....107..747G: check on the scan.** (a) The five non-detections rest on one
-  sentence (p. 4, "none of the program stars shows unam[biguous]…"), but p. 4 also says
-  "…Vel and tj Per) there is no strong evidence for the consistency between bands seen in
-  a Ori": λ Vel and η Per may be tentative or inconclusive, not undetected. (b) Spectral
-  types were mapped from a garbled Table 1 by list order; η Per and λ Vel cite "simbad".
-  (c) α Ori: the detection quote and the band range (n = 0–9). Quotes change through
-  `amend.py`.
-- [ ] **Independent audit of the papers OCR'd by the atlas** (`scan_ocr_local`, status review,
-  eleventh decision). Their quotes were checked only against our Tesseract text, which misreads
-  subscripts, superscripts and Greek letters (C2 read as "C,", H2 as "H,", α as "a"). For every
-  included record, check species, transitions, star names and values on the scan, by someone
-  other than the extraction: 1976A&A....50..153G, 1979AJ.....84.1200C, 1983A&A...117..127G,
-  1984A&A...138..194U, 1984A&A...140...24L, 1986Ap&SS.121..357L, 1986JRASC..80..268U,
-  1989Ap&SS.157....3E, 1994A&A...285..247B, 1994ApJ...428..329C, 1995Ap&SS.224..271S,
-  1995ApJ...448..416M, 1995ApJ...448..426S, 1995ApJ...450L..67M, 1996ApJ...470..597M,
-  1997Ap&SS.251...55R, 1998Ap&SS.255..293T, 1998IrAJ...25....7R, 1998IrAJ...25...43N.
+- [ ] **1994AJ....107..747G: check on the scan.** (a) Done 2026-10-29: λ Vel and η Per are
+  now tentative (`docs/ocr-audit-2026-10-29/`). (b) Spectral types were mapped from a garbled
+  Table 1 by list order; η Per and λ Vel cite "simbad". (c) α Ori: the detection quote and the
+  band range (n = 0–9). Quotes change through `amend.py`.
+- [x] **Independent audit of the OCR'd papers** (status review, eleventh decision): done
+  2026-10-29 for all 22 included scans, atlas OCR and publisher OCR (`docs/ocr-audit-2026-10-29/`).
+  Open questions from it are listed there: ranges over a whole sample attached to each star, the
+  NGC 2359 clouds, and limits on undetected lines in maser records.
 
 ## Later
 
