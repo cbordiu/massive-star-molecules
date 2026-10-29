@@ -2230,6 +2230,23 @@
        "location": "Sect. 5.1",
        "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
       }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.1e-7",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to H2",
+      "method": "optically thin, assumed Tex 20 K, R=2e15 cm",
+      "evidence": {
+       "page": 19,
+       "location": "Table 12",
+       "quote": "<s.1107?"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 12 (scan p. 265), alpha Ori row, SiO column: '<5.1 10-7' (between CS <7.4 10-8 and SO <6.5 10-7, already recorded). The OCR text reads '<s.1107?' and the extractor left the value out. Found by an independent OCR audit (Gemini); checked twice on the scan."
+      }
      }
     ],
     "first_detection_claim": false,
@@ -2254,6 +2271,17 @@
         "page": 14
        },
        "in_quote": true
+      },
+      {
+       "value": "5.1e-7",
+       "tokens": [
+        "5.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 19
+       },
+       "in_quote": false
       }
      ]
     }

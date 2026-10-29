@@ -405,7 +405,7 @@
    },
    {
     "target": "NML Cyg",
-    "species": "CO",
+    "species": "13CO",
     "status": "detected",
     "emission": "thermal",
     "transitions": [
@@ -429,11 +429,18 @@
       "page": 2
      },
      "values": []
+    },
+    "amended_fields": {
+     "species": {
+      "original": "CO",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The scan (p. L68) labels this image-sideband line 13CO J = 6-5: Fig. 1 caption and panels '13CO (USB)', and Sect. 2 gives its frequency, 661.0673 GHz (13CO; 12CO J = 6-5 is at 691.47 GHz). The OCR text lost the superscript 13. Found by an independent OCR audit (Gemini); checked twice on the scan."
+     }
     }
    },
    {
     "target": "VY CMa",
-    "species": "CO",
+    "species": "13CO",
     "status": "tentative",
     "emission": "thermal",
     "transitions": [
@@ -457,6 +464,13 @@
       "page": 2
      },
      "values": []
+    },
+    "amended_fields": {
+     "species": {
+      "original": "CO",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The scan (p. L68) labels this image-sideband line 13CO J = 6-5: Fig. 1 caption and panels '13CO (USB)', and Sect. 2 gives its frequency, 661.0673 GHz (13CO; 12CO J = 6-5 is at 691.47 GHz). The OCR text lost the superscript 13. Found by an independent OCR audit (Gemini); checked twice on the scan."
+     }
     }
    }
   ],

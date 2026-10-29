@@ -713,7 +713,25 @@
     "region": "",
     "facility": "IRAM 30 m (Guilloteau et al. 1986 data, re-modelled)",
     "observations": [],
-    "quantities": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.3e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "filled-sphere model with the SO envelope parameters (Sect. 4.2), d = 3.4 kpc, Mdot = 2e-4 Msun/yr; SO2 integrated intensity from Guilloteau et al. 1986 (Table 1D)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 3, IRC +10420 row, f_SO2 (10^-6) column",
+       "quote": "3.3"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 3 (scan p. 325), IRC +10420 row: f_SO2 (10^-6) = 3.3; Sect. 4.2 says the SO2 abundances were derived with the SO filled-sphere parameters. The extractor left it out. Found by an independent OCR audit (Gemini); checked twice on the scan."
+      }
+     }
+    ],
     "first_detection_claim": false,
     "evidence": {
      "page": 15,
@@ -725,7 +743,20 @@
       "verdict": "exact",
       "page": 15
      },
-     "values": []
+     "values": [
+      {
+       "value": "3.3e-6",
+       "tokens": [
+        "3.3"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 6,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
     }
    }
   ],

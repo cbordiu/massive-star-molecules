@@ -223,7 +223,7 @@
    {
     "target": "rj Per",
     "species": "CO",
-    "status": "not_detected",
+    "status": "tentative",
     "emission": "thermal",
     "transitions": [
      "fourth-positive A-X bands"
@@ -238,21 +238,32 @@
     "evidence": {
      "page": 4,
      "location": "Sect. 3",
-     "quote": "aside from a Ori, none of the program stars shows unam-"
+     "quote": "While several stars show indications of absorption in several of the bands (e.g., A Vel and tj Per) there is no strong evidence for the consistency between bands seen in a Ori, and we conclude that, aside from a Ori, none of the program stars shows unambiguous evidence of CO in its circumstellar shell.",
+     "original_quote": "aside from a Ori, none of the program stars shows unam-",
+     "amended": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The full sentence, which names this star as showing indications of absorption (status now tentative); Greek letters as garbled in the OCR text (A = lambda, tj = eta, a = alpha)."
+     }
     },
     "audit": {
      "quote": {
-      "verdict": "fuzzy",
-      "page": 4,
-      "similarity": 0.982
+      "verdict": "exact",
+      "page": 4
      },
      "values": []
+    },
+    "amended_fields": {
+     "status": {
+      "original": "not_detected",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Sect. 3 (scan p. 750) names lambda Vel and eta Per as stars showing 'indications of absorption in several of the bands', without the band-to-band consistency seen in alpha Ori; the authors conclude no star but alpha Ori shows unambiguous evidence and set no upper limits. Tentative, not a non-detection: decision by cbordiu, 2026-10-29, after an independent OCR audit (Gemini)."
+     }
     }
    },
    {
     "target": "A Vel",
     "species": "CO",
-    "status": "not_detected",
+    "status": "tentative",
     "emission": "thermal",
     "transitions": [
      "fourth-positive A-X bands"
@@ -267,15 +278,26 @@
     "evidence": {
      "page": 4,
      "location": "Sect. 3",
-     "quote": "aside from a Ori, none of the program stars shows unam-"
+     "quote": "While several stars show indications of absorption in several of the bands (e.g., A Vel and tj Per) there is no strong evidence for the consistency between bands seen in a Ori, and we conclude that, aside from a Ori, none of the program stars shows unambiguous evidence of CO in its circumstellar shell.",
+     "original_quote": "aside from a Ori, none of the program stars shows unam-",
+     "amended": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The full sentence, which names this star as showing indications of absorption (status now tentative); Greek letters as garbled in the OCR text (A = lambda, tj = eta, a = alpha)."
+     }
     },
     "audit": {
      "quote": {
-      "verdict": "fuzzy",
-      "page": 4,
-      "similarity": 0.982
+      "verdict": "exact",
+      "page": 4
      },
      "values": []
+    },
+    "amended_fields": {
+     "status": {
+      "original": "not_detected",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Sect. 3 (scan p. 750) names lambda Vel and eta Per as stars showing 'indications of absorption in several of the bands', without the band-to-band consistency seen in alpha Ori; the authors conclude no star but alpha Ori shows unambiguous evidence and set no upper limits. Tentative, not a non-detection: decision by cbordiu, 2026-10-29, after an independent OCR audit (Gemini)."
+     }
     }
    },
    {
@@ -403,7 +425,7 @@
  },
  "year": 1994,
  "audit_summary": {
-  "exact": 1,
-  "fuzzy": 5
+  "exact": 3,
+  "fuzzy": 3
  }
 }

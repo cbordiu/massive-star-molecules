@@ -421,21 +421,7 @@
     "observations": [
      0
     ],
-    "quantities": [
-     {
-      "kind": "abundance",
-      "value": "4e-4",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
-      "evidence": {
-       "page": 13,
-       "location": "Fig. 11 caption",
-       "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
-      }
-     }
-    ],
+    "quantities": [],
     "first_detection_claim": false,
     "evidence": {
      "page": 12,
@@ -447,20 +433,27 @@
       "verdict": "exact",
       "page": 12
      },
-     "values": [
-      {
-       "value": "4e-4",
-       "tokens": [
-        "4"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 13
-       },
-       "in_quote": true
+     "values": []
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
+      "evidence": {
+       "page": 13,
+       "location": "Fig. 11 caption",
+       "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Not a measurement: Fig. 11 caption (scan p. 970) gives the collisional-quenching line 'for an assumed H2O:H2 abundance of 4 x 10^-4', calculated from Cooke & Elitzur (1985) model parameters; and maser records carry no quantities (protocol v5). Found by an independent OCR audit (Gemini); checked twice on the scan."
       }
-     ]
-    }
+     }
+    ]
    },
    {
     "target": "VY CMa",
@@ -475,21 +468,7 @@
     "observations": [
      0
     ],
-    "quantities": [
-     {
-      "kind": "abundance",
-      "value": "4e-4",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
-      "evidence": {
-       "page": 13,
-       "location": "Fig. 11 caption",
-       "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
-      }
-     }
-    ],
+    "quantities": [],
     "first_detection_claim": false,
     "evidence": {
      "page": 3,
@@ -501,20 +480,27 @@
       "verdict": "exact",
       "page": 3
      },
-     "values": [
-      {
-       "value": "4e-4",
-       "tokens": [
-        "4"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 13
-       },
-       "in_quote": true
+     "values": []
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
+      "evidence": {
+       "page": 13,
+       "location": "Fig. 11 caption",
+       "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Not a measurement: Fig. 11 caption (scan p. 970) gives the collisional-quenching line 'for an assumed H2O:H2 abundance of 4 x 10^-4', calculated from Cooke & Elitzur (1985) model parameters; and maser records carry no quantities (protocol v5). Found by an independent OCR audit (Gemini); checked twice on the scan."
       }
-     ]
-    }
+     }
+    ]
    },
    {
     "target": "NML Cyg",
@@ -529,21 +515,7 @@
     "observations": [
      0
     ],
-    "quantities": [
-     {
-      "kind": "abundance",
-      "value": "4e-4",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
-      "evidence": {
-       "page": 13,
-       "location": "Fig. 11 caption",
-       "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
-      }
-     }
-    ],
+    "quantities": [],
     "first_detection_claim": false,
     "evidence": {
      "page": 19,
@@ -555,20 +527,27 @@
       "verdict": "exact",
       "page": 19
      },
-     "values": [
-      {
-       "value": "4e-4",
-       "tokens": [
-        "4"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 13
-       },
-       "in_quote": true
+     "values": []
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
+      "evidence": {
+       "page": 13,
+       "location": "Fig. 11 caption",
+       "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Not a measurement: Fig. 11 caption (scan p. 970) gives the collisional-quenching line 'for an assumed H2O:H2 abundance of 4 x 10^-4', calculated from Cooke & Elitzur (1985) model parameters; and maser records carry no quantities (protocol v5). Found by an independent OCR audit (Gemini); checked twice on the scan."
       }
-     ]
-    }
+     }
+    ]
    }
   ],
   "stellar_parameters": [

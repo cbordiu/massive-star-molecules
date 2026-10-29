@@ -1371,16 +1371,39 @@
     "quantities": [
      {
       "kind": "mass",
-      "value": "2.9e-9",
+      "value": "1.2e-9 - 2.9e-9",
       "error": "",
-      "limit": "none",
+      "limit": "range",
       "unit": "M_sun",
       "method": "optically thin LTE at T_CO = 3000 K",
-      "components": "1984 Apr epoch, Table 11",
+      "components": "2 epochs (1984 Apr, 1985 Jan), Table 11",
       "evidence": {
        "page": 21,
        "location": "Table 11",
+       "quote": "1.2 x 10\" 9"
+      },
+      "evidence_max": {
+       "page": 21,
+       "location": "Table 11",
        "quote": "2.9 x 10 -9"
+      },
+      "replaced": {
+       "original": {
+        "kind": "mass",
+        "value": "2.9e-9",
+        "error": "",
+        "limit": "none",
+        "unit": "M_sun",
+        "method": "optically thin LTE at T_CO = 3000 K",
+        "components": "1984 Apr epoch, Table 11",
+        "evidence": {
+         "page": 21,
+         "location": "Table 11",
+         "quote": "2.9 x 10 -9"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 11 (scan p. 1091) gives GG Car at two epochs, 1984 Apr and 1985 Jan; the extractor kept only 1984 Apr. Now a two-epoch range, as for HR Car and CPD -52 9243 in the same table. Found by an independent OCR audit (Gemini); checked twice on the scan."
       }
      },
      {
@@ -1411,16 +1434,39 @@
      },
      {
       "kind": "other",
-      "value": "3e-7",
+      "value": "1e-7 - 3e-7",
       "error": "",
-      "limit": "none",
+      "limit": "range",
       "unit": "M_sun (gas mass associated with CO emission)",
       "method": "solar C and O abundances",
-      "components": "1984 Apr epoch, Table 11",
+      "components": "2 epochs (1984 Apr, 1985 Jan), Table 11",
       "evidence": {
        "page": 21,
        "location": "Table 11",
+       "quote": "1. x KT 7"
+      },
+      "evidence_max": {
+       "page": 21,
+       "location": "Table 11",
        "quote": "3. x 10\" 7"
+      },
+      "replaced": {
+       "original": {
+        "kind": "other",
+        "value": "3e-7",
+        "error": "",
+        "limit": "none",
+        "unit": "M_sun (gas mass associated with CO emission)",
+        "method": "solar C and O abundances",
+        "components": "1984 Apr epoch, Table 11",
+        "evidence": {
+         "page": 21,
+         "location": "Table 11",
+         "quote": "3. x 10\" 7"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 11 (scan p. 1091) gives GG Car at two epochs, 1984 Apr and 1985 Jan; the extractor kept only 1984 Apr. Now a two-epoch range, as for HR Car and CPD -52 9243 in the same table. Found by an independent OCR audit (Gemini); checked twice on the scan."
       }
      }
     ],
@@ -1437,15 +1483,20 @@
      },
      "values": [
       {
-       "value": "2.9e-9",
+       "value": "1.2e-9 - 2.9e-9",
        "tokens": [
+        "1.2",
         "2.9"
        ],
        "quote": {
         "verdict": "exact",
         "page": 21
        },
-       "in_quote": true
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 21
+       }
       },
       {
        "value": "2000 - 5000",
@@ -1471,15 +1522,20 @@
        "in_quote": true
       },
       {
-       "value": "3e-7",
+       "value": "1e-7 - 3e-7",
        "tokens": [
+        "10-7",
         "3"
        ],
        "quote": {
         "verdict": "exact",
         "page": 21
        },
-       "in_quote": true
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 21
+       }
       }
      ]
     }

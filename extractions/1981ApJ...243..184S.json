@@ -478,12 +478,22 @@
       "evidence": {
        "page": 6,
        "location": "Table 1",
-       "quote": "12.0"
+       "quote": "9.0",
+       "original_quote": "12.0",
+       "amended": {
+        "by": "claude-opus-5-5 (integration)",
+        "reason": "Min and max quotes were swapped: Table 1 (scan p. 189) gives T10 = 9.0 K at (2,0) as the minimum and 12.0 K at (3,5) as the maximum. Found in a spot-check of the Gemini OCR audit, checked on the scan."
+       }
       },
       "evidence_max": {
        "page": 6,
        "location": "Table 1",
-       "quote": "9.0"
+       "quote": "12.0",
+       "original_quote": "9.0",
+       "amended": {
+        "by": "claude-opus-5-5 (integration)",
+        "reason": "Min and max quotes were swapped: Table 1 (scan p. 189) gives T10 = 9.0 K at (2,0) as the minimum and 12.0 K at (3,5) as the maximum. Found in a spot-check of the Gemini OCR audit, checked on the scan."
+       }
       }
      },
      {
@@ -553,7 +563,7 @@
         "page": 6,
         "note": "quote too short"
        },
-       "in_quote": false,
+       "in_quote": true,
        "quote_max": {
         "verdict": "not_found",
         "page": 6,
@@ -617,12 +627,22 @@
       "evidence": {
        "page": 6,
        "location": "Table 1",
-       "quote": "12.0"
+       "quote": "9.0",
+       "original_quote": "12.0",
+       "amended": {
+        "by": "claude-opus-5-5 (integration)",
+        "reason": "Min and max quotes were swapped: Table 1 (scan p. 189) gives T10 = 9.0 K at (2,0) as the minimum and 12.0 K at (3,5) as the maximum. Found in a spot-check of the Gemini OCR audit, checked on the scan."
+       }
       },
       "evidence_max": {
        "page": 6,
        "location": "Table 1",
-       "quote": "9.0"
+       "quote": "12.0",
+       "original_quote": "9.0",
+       "amended": {
+        "by": "claude-opus-5-5 (integration)",
+        "reason": "Min and max quotes were swapped: Table 1 (scan p. 189) gives T10 = 9.0 K at (2,0) as the minimum and 12.0 K at (3,5) as the maximum. Found in a spot-check of the Gemini OCR audit, checked on the scan."
+       }
       }
      }
     ],
@@ -649,7 +669,7 @@
         "page": 6,
         "note": "quote too short"
        },
-       "in_quote": false,
+       "in_quote": true,
        "quote_max": {
         "verdict": "not_found",
         "page": 6,

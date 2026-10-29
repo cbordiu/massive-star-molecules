@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-10-29T11:41:47+00:00",
+ "generated": "2026-10-29T15:35:44+00:00",
  "corpus_query": "Query version 4 (docs/protocol.md, version 8 (2026-10-18)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -74179,7 +74179,7 @@ window.ATLAS = {
      "n_records": 1,
      "notes": "The paper surveys 15 K and M giants and supergiants with coadded IUE SWP low-dispersion spectra, looking for far-UV continua and CO A-X fourth-positive absorption bands. CO is detected only toward α Ori. For the other supergiants in the sample, CO non-detections are recorded; the paper states no upper limits. Giants and bright giants are not included as targets.",
      "audit_summary": {
-      "fuzzy": 1
+      "exact": 1
      },
      "skipped_species": [],
      "provenance": {
@@ -74227,7 +74227,7 @@ window.ATLAS = {
      "n_records": 1,
      "notes": "The paper surveys 15 K and M giants and supergiants with coadded IUE SWP low-dispersion spectra, looking for far-UV continua and CO A-X fourth-positive absorption bands. CO is detected only toward α Ori. For the other supergiants in the sample, CO non-detections are recorded; the paper states no upper limits. Giants and bright giants are not included as targets.",
      "audit_summary": {
-      "fuzzy": 1
+      "exact": 1
      },
      "skipped_species": [],
      "provenance": {
@@ -126114,12 +126114,22 @@ window.ATLAS = {
      "evidence": {
       "page": 6,
       "location": "Table 1",
-      "quote": "12.0"
+      "quote": "9.0",
+      "original_quote": "12.0",
+      "amended": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Min and max quotes were swapped: Table 1 (scan p. 189) gives T10 = 9.0 K at (2,0) as the minimum and 12.0 K at (3,5) as the maximum. Found in a spot-check of the Gemini OCR audit, checked on the scan."
+      }
      },
      "evidence_max": {
       "page": 6,
       "location": "Table 1",
-      "quote": "9.0"
+      "quote": "12.0",
+      "original_quote": "9.0",
+      "amended": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Min and max quotes were swapped: Table 1 (scan p. 189) gives T10 = 9.0 K at (2,0) as the minimum and 12.0 K at (3,5) as the maximum. Found in a spot-check of the Gemini OCR audit, checked on the scan."
+      }
      }
     },
     {
@@ -126194,7 +126204,7 @@ window.ATLAS = {
        "page": 6,
        "note": "quote too short"
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "not_found",
        "page": 6,
@@ -126261,12 +126271,22 @@ window.ATLAS = {
      "evidence": {
       "page": 6,
       "location": "Table 1",
-      "quote": "12.0"
+      "quote": "9.0",
+      "original_quote": "12.0",
+      "amended": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Min and max quotes were swapped: Table 1 (scan p. 189) gives T10 = 9.0 K at (2,0) as the minimum and 12.0 K at (3,5) as the maximum. Found in a spot-check of the Gemini OCR audit, checked on the scan."
+      }
      },
      "evidence_max": {
       "page": 6,
       "location": "Table 1",
-      "quote": "9.0"
+      "quote": "12.0",
+      "original_quote": "9.0",
+      "amended": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Min and max quotes were swapped: Table 1 (scan p. 189) gives T10 = 9.0 K at (2,0) as the minimum and 12.0 K at (3,5) as the maximum. Found in a spot-check of the Gemini OCR audit, checked on the scan."
+      }
      }
     }
    ],
@@ -126298,7 +126318,7 @@ window.ATLAS = {
        "page": 6,
        "note": "quote too short"
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "not_found",
        "page": 6,
@@ -127391,16 +127411,39 @@ window.ATLAS = {
    "quantities": [
     {
      "kind": "mass",
-     "value": "2.9e-9",
+     "value": "1.2e-9 - 2.9e-9",
      "error": "",
-     "limit": "none",
+     "limit": "range",
      "unit": "M_sun",
      "method": "optically thin LTE at T_CO = 3000 K",
-     "components": "1984 Apr epoch, Table 11",
+     "components": "2 epochs (1984 Apr, 1985 Jan), Table 11",
      "evidence": {
       "page": 21,
       "location": "Table 11",
+      "quote": "1.2 x 10\" 9"
+     },
+     "evidence_max": {
+      "page": 21,
+      "location": "Table 11",
       "quote": "2.9 x 10 -9"
+     },
+     "replaced": {
+      "original": {
+       "kind": "mass",
+       "value": "2.9e-9",
+       "error": "",
+       "limit": "none",
+       "unit": "M_sun",
+       "method": "optically thin LTE at T_CO = 3000 K",
+       "components": "1984 Apr epoch, Table 11",
+       "evidence": {
+        "page": 21,
+        "location": "Table 11",
+        "quote": "2.9 x 10 -9"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 11 (scan p. 1091) gives GG Car at two epochs, 1984 Apr and 1985 Jan; the extractor kept only 1984 Apr. Now a two-epoch range, as for HR Car and CPD -52 9243 in the same table. Found by an independent OCR audit (Gemini); checked twice on the scan."
      }
     },
     {
@@ -127431,16 +127474,39 @@ window.ATLAS = {
     },
     {
      "kind": "other",
-     "value": "3e-7",
+     "value": "1e-7 - 3e-7",
      "error": "",
-     "limit": "none",
+     "limit": "range",
      "unit": "M_sun (gas mass associated with CO emission)",
      "method": "solar C and O abundances",
-     "components": "1984 Apr epoch, Table 11",
+     "components": "2 epochs (1984 Apr, 1985 Jan), Table 11",
      "evidence": {
       "page": 21,
       "location": "Table 11",
+      "quote": "1. x KT 7"
+     },
+     "evidence_max": {
+      "page": 21,
+      "location": "Table 11",
       "quote": "3. x 10\" 7"
+     },
+     "replaced": {
+      "original": {
+       "kind": "other",
+       "value": "3e-7",
+       "error": "",
+       "limit": "none",
+       "unit": "M_sun (gas mass associated with CO emission)",
+       "method": "solar C and O abundances",
+       "components": "1984 Apr epoch, Table 11",
+       "evidence": {
+        "page": 21,
+        "location": "Table 11",
+        "quote": "3. x 10\" 7"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 11 (scan p. 1091) gives GG Car at two epochs, 1984 Apr and 1985 Jan; the extractor kept only 1984 Apr. Now a two-epoch range, as for HR Car and CPD -52 9243 in the same table. Found by an independent OCR audit (Gemini); checked twice on the scan."
      }
     }
    ],
@@ -127462,15 +127528,20 @@ window.ATLAS = {
     },
     "values": [
      {
-      "value": "2.9e-9",
+      "value": "1.2e-9 - 2.9e-9",
       "tokens": [
+       "1.2",
        "2.9"
       ],
       "quote": {
        "verdict": "exact",
        "page": 21
       },
-      "in_quote": true
+      "in_quote": true,
+      "quote_max": {
+       "verdict": "exact",
+       "page": 21
+      }
      },
      {
       "value": "2000 - 5000",
@@ -127496,15 +127567,20 @@ window.ATLAS = {
       "in_quote": true
      },
      {
-      "value": "3e-7",
+      "value": "1e-7 - 3e-7",
       "tokens": [
+       "10-7",
        "3"
       ],
       "quote": {
        "verdict": "exact",
        "page": 21
       },
-      "in_quote": true
+      "in_quote": false,
+      "quote_max": {
+       "verdict": "exact",
+       "page": 21
+      }
      }
     ]
    },
@@ -129189,7 +129265,25 @@ window.ATLAS = {
    ],
    "region": "",
    "facility": "IRAM 30 m (Guilloteau et al. 1986 data, re-modelled)",
-   "quantities": [],
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "3.3e-6",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "filled-sphere model with the SO envelope parameters (Sect. 4.2), d = 3.4 kpc, Mdot = 2e-4 Msun/yr; SO2 integrated intensity from Guilloteau et al. 1986 (Table 1D)",
+     "evidence": {
+      "page": 6,
+      "location": "Table 3, IRC +10420 row, f_SO2 (10^-6) column",
+      "quote": "3.3"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 3 (scan p. 325), IRC +10420 row: f_SO2 (10^-6) = 3.3; Sect. 4.2 says the SO2 abundances were derived with the SO filled-sphere parameters. The extractor left it out. Found by an independent OCR audit (Gemini); checked twice on the scan."
+     }
+    }
+   ],
    "first_detection_claim": false,
    "evidence": {
     "page": 15,
@@ -129206,7 +129300,20 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 15
     },
-    "values": []
+    "values": [
+     {
+      "value": "3.3e-6",
+      "tokens": [
+       "3.3"
+      ],
+      "quote": {
+       "verdict": "not_found",
+       "page": 6,
+       "note": "quote too short"
+      },
+      "in_quote": true
+     }
+    ]
    },
    "model": "claude-opus-5-5",
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
@@ -130308,6 +130415,23 @@ window.ATLAS = {
       "location": "Sect. 5.1",
       "quote": "we consider reasonable to assume an excitation temperature of 20 K for all the studied stars and molecules"
      }
+    },
+    {
+     "kind": "abundance",
+     "value": "5.1e-7",
+     "error": "",
+     "limit": "upper",
+     "unit": "relative to H2",
+     "method": "optically thin, assumed Tex 20 K, R=2e15 cm",
+     "evidence": {
+      "page": 19,
+      "location": "Table 12",
+      "quote": "<s.1107?"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 12 (scan p. 265), alpha Ori row, SiO column: '<5.1 10-7' (between CS <7.4 10-8 and SO <6.5 10-7, already recorded). The OCR text reads '<s.1107?' and the extractor left the value out. Found by an independent OCR audit (Gemini); checked twice on the scan."
+     }
     }
    ],
    "first_detection_claim": false,
@@ -130339,6 +130463,17 @@ window.ATLAS = {
        "page": 14
       },
       "in_quote": true
+     },
+     {
+      "value": "5.1e-7",
+      "tokens": [
+       "5.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 19
+      },
+      "in_quote": false
      }
     ]
    },
@@ -130998,7 +131133,7 @@ window.ATLAS = {
    "species": "CO",
    "species_raw": "CO",
    "variant": "",
-   "status": "not_detected",
+   "status": "tentative",
    "transitions": [
     "fourth-positive A-X bands"
    ],
@@ -131009,7 +131144,12 @@ window.ATLAS = {
    "evidence": {
     "page": 4,
     "location": "Sect. 3",
-    "quote": "aside from a Ori, none of the program stars shows unam-"
+    "quote": "While several stars show indications of absorption in several of the bands (e.g., A Vel and tj Per) there is no strong evidence for the consistency between bands seen in a Ori, and we conclude that, aside from a Ori, none of the program stars shows unambiguous evidence of CO in its circumstellar shell.",
+    "original_quote": "aside from a Ori, none of the program stars shows unam-",
+    "amended": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "The full sentence, which names this star as showing indications of absorption (status now tentative); Greek letters as garbled in the OCR text (A = lambda, tj = eta, a = alpha)."
+    }
    },
    "emission": "thermal",
    "telescopes": [],
@@ -131018,14 +131158,20 @@ window.ATLAS = {
    ],
    "audit": {
     "quote": {
-     "verdict": "fuzzy",
-     "page": 4,
-     "similarity": 0.982
+     "verdict": "exact",
+     "page": 4
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "status": {
+     "original": "not_detected",
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Sect. 3 (scan p. 750) names lambda Vel and eta Per as stars showing 'indications of absorption in several of the bands', without the band-to-band consistency seen in alpha Ori; the authors conclude no star but alpha Ori shows unambiguous evidence and set no upper limits. Tentative, not a non-detection: decision by cbordiu, 2026-10-29, after an independent OCR audit (Gemini)."
+    }
+   }
   },
   {
    "id": "1994AJ....107..747G#lam-vel#1",
@@ -131035,7 +131181,7 @@ window.ATLAS = {
    "species": "CO",
    "species_raw": "CO",
    "variant": "",
-   "status": "not_detected",
+   "status": "tentative",
    "transitions": [
     "fourth-positive A-X bands"
    ],
@@ -131046,7 +131192,12 @@ window.ATLAS = {
    "evidence": {
     "page": 4,
     "location": "Sect. 3",
-    "quote": "aside from a Ori, none of the program stars shows unam-"
+    "quote": "While several stars show indications of absorption in several of the bands (e.g., A Vel and tj Per) there is no strong evidence for the consistency between bands seen in a Ori, and we conclude that, aside from a Ori, none of the program stars shows unambiguous evidence of CO in its circumstellar shell.",
+    "original_quote": "aside from a Ori, none of the program stars shows unam-",
+    "amended": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "The full sentence, which names this star as showing indications of absorption (status now tentative); Greek letters as garbled in the OCR text (A = lambda, tj = eta, a = alpha)."
+    }
    },
    "emission": "thermal",
    "telescopes": [],
@@ -131055,14 +131206,20 @@ window.ATLAS = {
    ],
    "audit": {
     "quote": {
-     "verdict": "fuzzy",
-     "page": 4,
-     "similarity": 0.982
+     "verdict": "exact",
+     "page": 4
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "status": {
+     "original": "not_detected",
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Sect. 3 (scan p. 750) names lambda Vel and eta Per as stars showing 'indications of absorption in several of the bands', without the band-to-band consistency seen in alpha Ori; the authors conclude no star but alpha Ori shows unambiguous evidence and set no upper limits. Tentative, not a non-detection: decision by cbordiu, 2026-10-29, after an independent OCR audit (Gemini)."
+    }
+   }
   },
   {
    "id": "1994AJ....107..747G#sig-cma#1",
@@ -131231,21 +131388,7 @@ window.ATLAS = {
    ],
    "region": "inner circumstellar envelope, aspherical maser shell (inner and outer boundaries)",
    "facility": "MERLIN",
-   "quantities": [
-    {
-     "kind": "abundance",
-     "value": "4e-4",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
-     "evidence": {
-      "page": 13,
-      "location": "Fig. 11 caption",
-      "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
-     }
-    }
-   ],
+   "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 12,
@@ -131264,22 +131407,29 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 12
     },
-    "values": [
-     {
-      "value": "4e-4",
-      "tokens": [
-       "4"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 13
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "4e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
+     "evidence": {
+      "page": 13,
+      "location": "Fig. 11 caption",
+      "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Not a measurement: Fig. 11 caption (scan p. 970) gives the collisional-quenching line 'for an assumed H2O:H2 abundance of 4 x 10^-4', calculated from Cooke & Elitzur (1985) model parameters; and maser records carry no quantities (protocol v5). Found by an independent OCR audit (Gemini); checked twice on the scan."
+     }
+    }
+   ]
   },
   {
    "id": "1994MNRAS.270..958Y#vy-cma#1",
@@ -131295,21 +131445,7 @@ window.ATLAS = {
    ],
    "region": "inner circumstellar envelope; disc structure with material ejected along the polar axis",
    "facility": "MERLIN",
-   "quantities": [
-    {
-     "kind": "abundance",
-     "value": "4e-4",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
-     "evidence": {
-      "page": 13,
-      "location": "Fig. 11 caption",
-      "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
-     }
-    }
-   ],
+   "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 3,
@@ -131328,22 +131464,29 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 3
     },
-    "values": [
-     {
-      "value": "4e-4",
-      "tokens": [
-       "4"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 13
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "4e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
+     "evidence": {
+      "page": 13,
+      "location": "Fig. 11 caption",
+      "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Not a measurement: Fig. 11 caption (scan p. 970) gives the collisional-quenching line 'for an assumed H2O:H2 abundance of 4 x 10^-4', calculated from Cooke & Elitzur (1985) model parameters; and maser records carry no quantities (protocol v5). Found by an independent OCR audit (Gemini); checked twice on the scan."
+     }
+    }
+   ]
   },
   {
    "id": "1994MNRAS.270..958Y#nml-cyg#1",
@@ -131359,21 +131502,7 @@ window.ATLAS = {
    ],
    "region": "inner circumstellar envelope",
    "facility": "MERLIN",
-   "quantities": [
-    {
-     "kind": "abundance",
-     "value": "4e-4",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
-     "evidence": {
-      "page": 13,
-      "location": "Fig. 11 caption",
-      "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
-     }
-    }
-   ],
+   "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 19,
@@ -131392,22 +131521,29 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 19
     },
-    "values": [
-     {
-      "value": "4e-4",
-      "tokens": [
-       "4"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 13
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "4e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "assumed H2O:H2 abundance for the collisional-quenching radius (Cooke & Elitzur 1985 model), Fig. 11",
+     "evidence": {
+      "page": 13,
+      "location": "Fig. 11 caption",
+      "quote": "by collisional quenching of the maser for an assumed H20:H2 abundance of 4 x 10~ 4 ."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Not a measurement: Fig. 11 caption (scan p. 970) gives the collisional-quenching line 'for an assumed H2O:H2 abundance of 4 x 10^-4', calculated from Cooke & Elitzur (1985) model parameters; and maser records carry no quantities (protocol v5). Found by an independent OCR audit (Gemini); checked twice on the scan."
+     }
+    }
+   ]
   },
   {
    "id": "1995Ap&SS.224..271S#hd-56925#1",
@@ -131798,8 +131934,8 @@ window.ATLAS = {
    "star": "vy-cma",
    "bibcode": "1995ApJ...450L..67M",
    "year": 1995,
-   "species": "CO",
-   "species_raw": "CO",
+   "species": "13CO",
+   "species_raw": "13CO",
    "variant": "",
    "status": "tentative",
    "transitions": [
@@ -131827,7 +131963,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "species": {
+     "original": "CO",
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "The scan (p. L68) labels this image-sideband line 13CO J = 6-5: Fig. 1 caption and panels '13CO (USB)', and Sect. 2 gives its frequency, 661.0673 GHz (13CO; 12CO J = 6-5 is at 691.47 GHz). The OCR text lost the superscript 13. Found by an independent OCR audit (Gemini); checked twice on the scan."
+    }
+   }
   },
   {
    "id": "1995ApJ...450L..67M#vx-sgr#1",
@@ -131910,8 +132053,8 @@ window.ATLAS = {
    "star": "nml-cyg",
    "bibcode": "1995ApJ...450L..67M",
    "year": 1995,
-   "species": "CO",
-   "species_raw": "CO",
+   "species": "13CO",
+   "species_raw": "13CO",
    "variant": "",
    "status": "detected",
    "transitions": [
@@ -131939,7 +132082,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "species": {
+     "original": "CO",
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "The scan (p. L68) labels this image-sideband line 13CO J = 6-5: Fig. 1 caption and panels '13CO (USB)', and Sect. 2 gives its frequency, 661.0673 GHz (13CO; 12CO J = 6-5 is at 691.47 GHz). The OCR text lost the superscript 13. Found by an independent OCR audit (Gemini); checked twice on the scan."
+    }
+   }
   },
   {
    "id": "1996A&A...306L..29V#woh-g-64#1",
@@ -137093,7 +137243,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "6i6-523"
+    "616-523"
    ],
    "region": "thick spheroidal maser shell, ~55-190 mas radius, equatorial belt elongated ESE-WNW",
    "facility": "MERLIN",
@@ -137119,7 +137269,16 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "6i6-523"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "The scan (p. 1, Sect. 1) prints 6_16-5_23; the OCR text read the subscript 1 as 'i'. Written as for the same line in 1994MNRAS.270..958Y. Found by an independent OCR audit (Gemini); checked on the scan."
+    }
+   }
   },
   {
    "id": "2004ApJ...616L..47S#vy-cma#1",

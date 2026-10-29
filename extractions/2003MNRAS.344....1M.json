@@ -324,7 +324,7 @@
     "status": "detected",
     "emission": "maser",
     "transitions": [
-     "6i6-523"
+     "616-523"
     ],
     "region": "thick spheroidal maser shell, ~55-190 mas radius, equatorial belt elongated ESE-WNW",
     "facility": "MERLIN",
@@ -344,6 +344,15 @@
       "page": 3
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "6i6-523"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The scan (p. 1, Sect. 1) prints 6_16-5_23; the OCR text read the subscript 1 as 'i'. Written as for the same line in 1994MNRAS.270..958Y. Found by an independent OCR audit (Gemini); checked on the scan."
+     }
     }
    }
   ],
