@@ -1,7 +1,670 @@
 window.ATLAS = {
- "generated": "2026-10-27T15:23:28+00:00",
+ "generated": "2026-10-29T11:41:47+00:00",
  "corpus_query": "Query version 4 (docs/protocol.md, version 8 (2026-10-18)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
+  {
+   "id": "2mass-j00451346+4132332",
+   "status": "curated",
+   "names_seen": [
+    "M31-2014-DS1"
+   ],
+   "found_in": [
+    "2026ApJ...999L..25D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "2MASS J00451346+4132332",
+   "resolved_by": "2MASS J00451346+4132332",
+   "name": "M31-2014-DS1",
+   "otype": "*",
+   "type": "Yellow supergiant",
+   "ra": "00 45 13.47",
+   "dec": "+41 32 33.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J00451346%2B4132332",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J00451346+4132332",
+    "DIRECT V7984 M31B",
+    "Gaia DR2 369287369785313152",
+    "Gaia DR3 369287369785313152",
+    "TIC 115782929",
+    "WTP 16aathhy"
+   ],
+   "overrides": {
+    "M31-2014-DS1": {
+     "simbad_query": "2MASS J00451346+4132332",
+     "name": "M31-2014-DS1",
+     "type": "Yellow supergiant",
+     "reason": "Not in SIMBAD under this name. The discovery paper (2026Sci...391..689D) gives 'Right Ascension 00h 45m 13.47s, Declination +41d 32m 33.14s'; 2MASS J00451346+4132332 (DIRECT V7984 M31B) lies 0.06\" away, the only source within 5\". Type: 'the failed explosion of a ~12-13 Msun yellow supergiant' (2026ApJ...999L..25D)."
+    }
+   },
+   "ascii": "M31-2014-DS1",
+   "params": [
+    {
+     "target": "M31-2014-DS1",
+     "param": "spectral_type",
+     "value": "yellow supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "K. De et al. 2024",
+     "note": "progenitor classification",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "initial_mass",
+     "value": "12 - 13",
+     "unit": "M_sun",
+     "limit": "range",
+     "numeric": 12.5,
+     "origin": "adopted",
+     "cited": "K. De et al. 2024",
+     "note": "progenitor",
+     "audit": {
+      "tokens": [
+       "12",
+       "13"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "luminosity",
+     "value": "3.88",
+     "unit": "log L/L_sun",
+     "limit": "approx",
+     "numeric": 3.88,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "remnant central source in 2024, ≈7-8% of progenitor luminosity",
+     "audit": {
+      "tokens": [
+       "3.88"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "teff",
+     "value": "5300",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 5300,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "inner source temperature from DUSTY fit (+500 -700)",
+     "audit": {
+      "tokens": [
+       "5300"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "distance",
+     "value": "770",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 770,
+     "origin": "adopted",
+     "cited": "A. Savino et al. 2022",
+     "note": "distance to M31",
+     "audit": {
+      "tokens": [
+       "770"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "systemic_velocity",
+     "value": "-200 ± 50",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": -200,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "expected from M31 rotation curve, barycentric frame",
+     "audit": {
+      "tokens": [
+       "200",
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "expansion_velocity",
+     "value": "100",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 100,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "net blueshift of the molecular gas",
+     "audit": {
+      "tokens": [
+       "100"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "shell_mass",
+     "value": "0.1",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 0.1,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "molecular gas shell; dust mass ~1e-4 M_sun",
+     "audit": {
+      "tokens": [
+       "0.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "shell_size",
+     "value": "40 - 200",
+     "unit": "au",
+     "limit": "range",
+     "numeric": 120,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dust shell; molecular gas at 40-80 au",
+     "audit": {
+      "tokens": [
+       "40",
+       "200"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "radius",
+     "value": "100",
+     "unit": "R_sun",
+     "limit": "approx",
+     "numeric": 100,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "blackbody radius of the remnant's inner heating source",
+     "audit": {
+      "tokens": [
+       "100"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "radius",
+     "value": "500",
+     "unit": "R_sun",
+     "limit": "approx",
+     "numeric": 500,
+     "origin": "adopted",
+     "cited": "D26",
+     "note": "progenitor photospheric radius",
+     "audit": {
+      "tokens": [
+       "500"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "current_mass",
+     "value": "5",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 5,
+     "origin": "adopted",
+     "cited": "D26",
+     "note": "inferred black hole mass",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "shell_mass",
+     "value": "1e-4",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 0.0001,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dust mass of the shell at ≈ 40-200 au",
+     "audit": {
+      "tokens": [
+       "10-4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    },
+    {
+     "target": "M31-2014-DS1",
+     "param": "systemic_velocity",
+     "value": "-343.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -343.3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "observed common velocity of the molecular gas from slabspec fit (+0.5 -0.5), barycentric frame",
+     "audit": {
+      "tokens": [
+       "343.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ...999L..25D"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "M31-2014-DS1",
+    "reason": "Not in SIMBAD under this name. The discovery paper (2026Sci...391..689D) gives 'Right Ascension 00h 45m 13.47s, Declination +41d 32m 33.14s'; 2MASS J00451346+4132332 (DIRECT V7984 M31B) lies 0.06\" away, the only source within 5\". Type: 'the failed explosion of a ~12-13 Msun yellow supergiant' (2026ApJ...999L..25D)."
+   },
+   "simbad_type": "Yellow supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "2mass-j16470540-4550367",
+   "status": "curated",
+   "names_seen": [
+    "W 26"
+   ],
+   "found_in": [
+    "2012ApJ...760...65F"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "2MASS J16470540-4550367",
+   "resolved_by": "Cl* Westerlund 1 W 26",
+   "name": "Westerlund 1 W 26",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "16 47 05.40",
+   "dec": "-45 50 36.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J16470540-4550367",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J16470540-4550367",
+    "Westerlund 1 W 26",
+    "Westerlund 1 BKS A",
+    "Westerlund 1 BKS AS",
+    "Gaia DR2 5940106041452150272",
+    "Gaia DR3 5940106041452150272",
+    "TIC 237063796"
+   ],
+   "overrides": {
+    "W 26": {
+     "simbad_query": "Cl* Westerlund 1 W 26",
+     "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star. Name: the cluster designation, not SIMBAD's main identifier (2MASS).",
+     "name": "Westerlund 1 W 26"
+    }
+   },
+   "ascii": "Westerlund 1 W 26",
+   "params": [
+    {
+     "target": "W 26",
+     "param": "teff",
+     "value": "3700",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3700,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "DUSTY best-fit",
+     "audit": {
+      "tokens": [
+       "3700"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 26",
+     "param": "luminosity",
+     "value": "6.03",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 6.03,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "at 3.5 kpc",
+     "audit": {
+      "tokens": [
+       "6.03"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 26",
+     "param": "mass_loss_rate",
+     "value": "-4.65",
+     "unit": "log M_sun yr-1",
+     "limit": "none",
+     "numeric": 2.24e-05,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "DUSTY, rgd=200",
+     "audit": {
+      "tokens": [
+       "4.65"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 26",
+     "param": "systemic_velocity",
+     "value": "-38.1",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -38.1,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "median velocity of SiO maser profile",
+     "audit": {
+      "tokens": [
+       "38.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 26",
+     "param": "systemic_velocity",
+     "value": "-44.5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -44.5,
+     "origin": "adopted",
+     "cited": "Mengel & Tacconi-Garman 2009",
+     "note": "CO band-head",
+     "audit": {
+      "tokens": [
+       "44.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 26",
+     "param": "distance",
+     "value": "3.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 3.5,
+     "origin": "adopted",
+     "cited": "",
+     "note": "representative distance to Wd1",
+     "audit": {
+      "tokens": [
+       "3.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 26",
+     "param": "systemic_velocity",
+     "value": "-39.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -39.3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from H2O maser profile (peak velocity, single-peak profile)",
+     "audit": {
+      "tokens": [
+       "39.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 26",
+     "param": "luminosity",
+     "value": "1.1e6",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 6.04,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "at 3.5 kpc, Sect. 4",
+     "audit": {
+      "tokens": [
+       "1.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 26",
+     "param": "distance",
+     "value": "3.0",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance to Wd1 from SiO maser velocity, ±0.5 kpc",
+     "audit": {
+      "tokens": [
+       "3.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 26",
+     "param": "spectral_type",
+     "value": "RSG",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Mengel & Tacconi-Garman 2007",
+     "note": "red supergiant",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "RSG",
+    "bibcode": "2012ApJ...760...65F"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "2mass-j16470892-4549585",
+   "status": "curated",
+   "names_seen": [
+    "W 75"
+   ],
+   "found_in": [
+    "2012ApJ...760...65F"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "2MASS J16470892-4549585",
+   "resolved_by": "Cl* Westerlund 1 W 75",
+   "name": "Westerlund 1 W 75",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "16 47 08.91",
+   "dec": "-45 49 58.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J16470892-4549585",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J16470892-4549585",
+    "Westerlund 1 W 75",
+    "Westerlund 1 BKS E",
+    "Gaia DR2 5940199877892579584",
+    "Gaia DR3 5940199877892579584",
+    "TIC 237051828"
+   ],
+   "overrides": {
+    "W 75": {
+     "simbad_query": "Cl* Westerlund 1 W 75",
+     "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star. Name: the cluster designation, not SIMBAD's main identifier (2MASS).",
+     "name": "Westerlund 1 W 75"
+    }
+   },
+   "ascii": "Westerlund 1 W 75",
+   "params": [
+    {
+     "target": "W 75",
+     "param": "teff",
+     "value": "3600",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3600,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "DUSTY best-fit",
+     "audit": {
+      "tokens": [
+       "3600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 75",
+     "param": "luminosity",
+     "value": "4.83",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 4.83,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "at 3.5 kpc",
+     "audit": {
+      "tokens": [
+       "4.83"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 75",
+     "param": "mass_loss_rate",
+     "value": "-5.69",
+     "unit": "log M_sun yr-1",
+     "limit": "none",
+     "numeric": 2.04e-06,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "DUSTY, rgd=200",
+     "audit": {
+      "tokens": [
+       "5.69"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 75",
+     "param": "distance",
+     "value": "3.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 3.5,
+     "origin": "adopted",
+     "cited": "",
+     "note": "representative distance to Wd1",
+     "audit": {
+      "tokens": [
+       "3.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "W 75",
+     "param": "distance",
+     "value": "3.0",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance to Wd1 from SiO maser velocity, ±0.5 kpc",
+     "audit": {
+      "tokens": [
+       "3.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012ApJ...760...65F"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
   {
    "id": "2mass-j18075072-2004092",
    "status": "curated",
@@ -348,6 +1011,195 @@ window.ATLAS = {
     "from": "none"
    },
    "simbad_type": "Evolved massive star",
+   "sp_class": null
+  },
+  {
+   "id": "2mass-j18391838-0600383",
+   "status": "curated",
+   "names_seen": [
+    "Stephenson 2 DFK 6"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "2MASS J18391838-0600383",
+   "resolved_by": "Cl* Stephenson 2 DFK 6",
+   "name": "Stephenson 2 DFK 6",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 18.37",
+   "dec": "-06 00 38.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18391838-0600383",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391838-0600383",
+    "Cl Stephenson 2 1",
+    "Stephenson 2 DFK 6",
+    "Gaia DR2 4253086726305460608",
+    "Gaia DR3 4253086726305460608",
+    "TIC 328281363",
+    "[S90] 1"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 6": {
+     "simbad_query": "Cl* Stephenson 2 DFK 6",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 6 at 18:39:18.40 -06:00:38.4; SIMBAD needs the cluster prefix, and its position is 0.3\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18391838-0600383.",
+     "name": "Stephenson 2 DFK 6"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 6",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "2mass-j18391952-0559194",
+   "status": "curated",
+   "names_seen": [
+    "Stephenson 2 DFK 19"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "2MASS J18391952-0559194",
+   "resolved_by": "Cl* Stephenson 2 DFK 19",
+   "name": "Stephenson 2 DFK 19",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 19.51",
+   "dec": "-05 59 19.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18391952-0559194",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391952-0559194",
+    "Cl Stephenson 2 3",
+    "Stephenson 2 DFK 19",
+    "Gaia DR2 4256089256341119744",
+    "Gaia DR3 4256089256341119744",
+    "SSTGLMC G026.2237-00.0466",
+    "TIC 328281646",
+    "[S90] 3"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 19": {
+     "simbad_query": "Cl* Stephenson 2 DFK 19",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 19 at 18:39:19.50 -05:59:19.4; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18391952-0559194.",
+     "name": "Stephenson 2 DFK 19"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 19",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "2mass-j18392253-0600084",
+   "status": "curated",
+   "names_seen": [
+    "Stephenson 2 DFK 18"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "2MASS J18392253-0600084",
+   "resolved_by": "Cl* Stephenson 2 DFK 18",
+   "name": "Stephenson 2 DFK 18",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 22.53",
+   "dec": "-06 00 08.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18392253-0600084",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18392253-0600084",
+    "Cl Stephenson 2 7",
+    "Stephenson 2 DFK 18",
+    "DENIS J183922.5-060008",
+    "Gaia DR2 4253086764986749312",
+    "Gaia DR3 4253086764986749312",
+    "SSTGLMC G026.2174-00.0640",
+    "TIC 328281478",
+    "[S90] 7"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 18": {
+     "simbad_query": "Cl* Stephenson 2 DFK 18",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 18 at 18:39:22.50 -06:00:08.4; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18392253-0600084.",
+     "name": "Stephenson 2 DFK 18"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 18",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "2mass-j18392397-0603072",
+   "status": "curated",
+   "names_seen": [
+    "Stephenson 2 DFK 16"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "2MASS J18392397-0603072",
+   "resolved_by": "Cl* Stephenson 2 DFK 16",
+   "name": "Stephenson 2 DFK 16",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 23.96",
+   "dec": "-06 03 07.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18392397-0603072",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18392397-0603072",
+    "Cl Stephenson 2 8",
+    "Stephenson 2 DFK 16",
+    "DENIS J183923.9-060307",
+    "Gaia DR2 4253085596755575936",
+    "Gaia DR3 4253085596755575936",
+    "SSTGLMC G026.1760-00.0920",
+    "TIC 328138312",
+    "[S90] 8"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 16": {
+     "simbad_query": "Cl* Stephenson 2 DFK 16",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 16 at 18:39:24.00 -06:03:07.3; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Name: the paper's, not SIMBAD's main identifier 2MASS J18392397-0603072.",
+     "name": "Stephenson 2 DFK 16"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 16",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -919,6 +1771,12 @@ window.ATLAS = {
     "GCRV 23442"
    ],
    "ascii": "6 Cas",
+   "overrides": {
+    "6 Cas": {
+     "type": "Yellow hypergiant",
+     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+    }
+   },
    "params": [
     {
      "target": "6 Cas",
@@ -1015,527 +1873,8 @@ window.ATLAS = {
     "name": "6 Cas",
     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Yellow hypergiant",
    "sp_class": "A"
-  },
-  {
-   "id": "a-ori",
-   "status": "curated",
-   "names_seen": [
-    "a Ori"
-   ],
-   "found_in": [
-    "1981ApJ...251..181J",
-    "1994A&A...285..247B",
-    "1994AJ....107..747G",
-    "2000ApJ...538..801T"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "a Ori",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "a Ori",
-   "params": [
-    {
-     "target": "a Ori",
-     "param": "distance",
-     "value": "190",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": 0.19,
-     "origin": "adopted",
-     "cited": "Weymann 1962",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "190"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "expansion_velocity",
-     "value": "15",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 15,
-     "origin": "adopted",
-     "cited": "Bernat et al 1979; Knapp, Phillips, and Huggins 1980",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "15"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "mass_loss_rate",
-     "value": "1.5e-5",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 1.5e-05,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "total mass-loss rate from the CO + K I model",
-     "audit": {
-      "tokens": [
-       "1.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "teff",
-     "value": "3580",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 3580,
-     "origin": "adopted",
-     "cited": "Scargle and Strecker 1979",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "3580"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "luminosity",
-     "value": "1.3e5",
-     "unit": "L_sun",
-     "limit": "none",
-     "numeric": 5.11,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "at 190 pc",
-     "audit": {
-      "tokens": [
-       "1.3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "initial_mass",
-     "value": "15-30",
-     "unit": "M_sun",
-     "limit": "range",
-     "numeric": 22.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from the Stothers and Chin (1979) evolutionary tracks",
-     "audit": {
-      "tokens": [
-       "15",
-       "30"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "spectral_type",
-     "value": "red supergiant",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "mass_loss_rate",
-     "value": "1.1e-6",
-     "unit": "M_sun yr-1",
-     "limit": "lower",
-     "numeric": 1.1e-06,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "lower limit from grain radiation pressure (Appendix A, eq. A1); exponent sign missing in the scanned text",
-     "audit": {
-      "tokens": [
-       "1.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "current_mass",
-     "value": "20",
-     "unit": "M_sun",
-     "limit": "none",
-     "numeric": 20,
-     "origin": "adopted",
-     "cited": "Weymann 1962",
-     "note": "cited estimate",
-     "audit": {
-      "tokens": [
-       "20"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "current_mass",
-     "value": "15",
-     "unit": "M_sun",
-     "limit": "none",
-     "numeric": 15,
-     "origin": "adopted",
-     "cited": "Tomkin and Lambert 1974",
-     "note": "cited estimate",
-     "audit": {
-      "tokens": [
-       "15"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "distance",
-     "value": "100",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": 0.1,
-     "origin": "adopted",
-     "cited": "White 1980",
-     "note": "alternative distance; paper argues 100 pc is unlikely",
-     "audit": {
-      "tokens": [
-       "100"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "distance",
-     "value": "450",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": 0.45,
-     "origin": "adopted",
-     "cited": "",
-     "note": "distance of Orion Association with which the star is probably associated",
-     "audit": {
-      "tokens": [
-       "450"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...251..181J"
-    },
-    {
-     "target": "a Ori",
-     "param": "spectral_type",
-     "value": "M1-M2",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Kholopov et al. (1982)",
-     "note": "supergiant",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1994A&A...285..247B"
-    },
-    {
-     "target": "a Ori",
-     "param": "distance",
-     "value": "190",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": 0.19,
-     "origin": "adopted",
-     "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "190"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1994A&A...285..247B"
-    },
-    {
-     "target": "a Ori",
-     "param": "expansion_velocity",
-     "value": "14",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 14,
-     "origin": "adopted",
-     "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "14"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1994A&A...285..247B"
-    },
-    {
-     "target": "a Ori",
-     "param": "mass_loss_rate",
-     "value": "1.0e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 1e-06,
-     "origin": "adopted",
-     "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "10-6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1994A&A...285..247B"
-    },
-    {
-     "target": "a Ori",
-     "param": "spectral_type",
-     "value": "M2 Iab",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Bright Star Catalog",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1994AJ....107..747G"
-    },
-    {
-     "target": "a Ori",
-     "param": "spectral_type",
-     "value": "M2 Iab",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2000ApJ...538..801T"
-    },
-    {
-     "target": "a Ori",
-     "param": "teff",
-     "value": "3600",
-     "unit": "K",
-     "limit": "approx",
-     "numeric": 3600,
-     "origin": "adopted",
-     "cited": "",
-     "note": "model photosphere parameter; assumed the same for k Cep",
-     "audit": {
-      "tokens": [
-       "3600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2000ApJ...538..801T"
-    },
-    {
-     "target": "a Ori",
-     "param": "teff",
-     "value": "3605",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 3605,
-     "origin": "adopted",
-     "cited": "Dyck, van Belle, & Thompson 1998",
-     "note": "from interferometric angular diameter",
-     "audit": {
-      "tokens": [
-       "3605"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2000ApJ...538..801T"
-    },
-    {
-     "target": "a Ori",
-     "param": "radius",
-     "value": "650",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 650,
-     "origin": "adopted",
-     "cited": "",
-     "note": "model photosphere",
-     "audit": {
-      "tokens": [
-       "650"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2000ApJ...538..801T"
-    },
-    {
-     "target": "a Ori",
-     "param": "radius",
-     "value": "637",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 637,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from angular diameter combined with the Hipparcos parallax",
-     "audit": {
-      "tokens": [
-       "637"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2000ApJ...538..801T"
-    },
-    {
-     "target": "a Ori",
-     "param": "current_mass",
-     "value": "15",
-     "unit": "M_sun",
-     "limit": "none",
-     "numeric": 15,
-     "origin": "adopted",
-     "cited": "",
-     "note": "model photosphere",
-     "audit": {
-      "tokens": [
-       "15"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2000ApJ...538..801T"
-    },
-    {
-     "target": "a Ori",
-     "param": "luminosity",
-     "value": "6e4",
-     "unit": "L_sun",
-     "limit": "approx",
-     "numeric": 4.78,
-     "origin": "adopted",
-     "cited": "",
-     "note": "model photosphere",
-     "audit": {
-      "tokens": [
-       "6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2000ApJ...538..801T"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "red supergiant",
-    "bibcode": "1981ApJ...251..181J"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "a-vel",
-   "status": "curated",
-   "names_seen": [
-    "A Vel"
-   ],
-   "found_in": [
-    "1994AJ....107..747G"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "* a Vel",
-   "resolved_by": "A Vel",
-   "name": "a Vel",
-   "otype": "*",
-   "type": "Red supergiant",
-   "ra": "08 46 01.64",
-   "dec": "-46 02 29.5",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20a%20Vel",
-   "sesame": "vizier.cfa.harvard.edu",
-   "aliases": [
-    "a Vel",
-    "2MASS J08460164-4602295",
-    "CD-45 4517",
-    "CEL 2878",
-    "CPC 0 6493",
-    "CPD-45 3014",
-    "GC 12109",
-    "GCRV 5792",
-    "GEN# +1.00075063",
-    "GSC 08151-06254",
-    "Gaia DR2 5329941409467286912",
-    "Gaia DR3 5329941409468845824",
-    "Glazar Vel 24",
-    "HD 75063",
-    "HIC 43023"
-   ],
-   "ascii": "a Vel",
-   "params": [
-    {
-     "target": "A Vel",
-     "param": "spectral_type",
-     "value": "K5 Ib",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "simbad",
-     "note": "Table 1 is garbled in the source text; mapping assumed from list order",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1994AJ....107..747G"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "K5 Ib",
-    "bibcode": "1994AJ....107..747G"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "K"
   },
   {
    "id": "ad-per",
@@ -3430,11 +3769,16 @@ window.ATLAS = {
    "names_seen": [
     "Alpha Ori",
     "Betelgeuse",
+    "a Ori",
     "α Ori",
     "α Orionis"
    ],
    "found_in": [
+    "1981ApJ...251..181J",
+    "1994A&A...285..247B",
+    "1994AJ....107..747G",
     "1994ApJ...428..329C",
+    "2000ApJ...538..801T",
     "2003A&A...407..609K",
     "2006A&A...447..311V",
     "2006ApJ...645.1448T",
@@ -3481,7 +3825,314 @@ window.ATLAS = {
     "GCRV 3679"
    ],
    "ascii": "alf Ori",
+   "overrides": {
+    "a Ori": {
+     "simbad_query": "alf Ori",
+     "reason": "The PDF text layer reads the Greek alpha as 'a': 1994A&A...285..247B writes 'a Ori (Betelgeuse)', 2000ApJ...538..801T 'Betelgeuse (a Ori)'."
+    }
+   },
    "params": [
+    {
+     "target": "a Ori",
+     "param": "distance",
+     "value": "190",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 0.19,
+     "origin": "adopted",
+     "cited": "Weymann 1962",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "190"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "expansion_velocity",
+     "value": "15",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 15,
+     "origin": "adopted",
+     "cited": "Bernat et al 1979; Knapp, Phillips, and Huggins 1980",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "15"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "mass_loss_rate",
+     "value": "1.5e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 1.5e-05,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "total mass-loss rate from the CO + K I model",
+     "audit": {
+      "tokens": [
+       "1.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "teff",
+     "value": "3580",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3580,
+     "origin": "adopted",
+     "cited": "Scargle and Strecker 1979",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3580"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "luminosity",
+     "value": "1.3e5",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 5.11,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "at 190 pc",
+     "audit": {
+      "tokens": [
+       "1.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "initial_mass",
+     "value": "15-30",
+     "unit": "M_sun",
+     "limit": "range",
+     "numeric": 22.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from the Stothers and Chin (1979) evolutionary tracks",
+     "audit": {
+      "tokens": [
+       "15",
+       "30"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "spectral_type",
+     "value": "red supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "mass_loss_rate",
+     "value": "1.1e-6",
+     "unit": "M_sun yr-1",
+     "limit": "lower",
+     "numeric": 1.1e-06,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "lower limit from grain radiation pressure (Appendix A, eq. A1); exponent sign missing in the scanned text",
+     "audit": {
+      "tokens": [
+       "1.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "current_mass",
+     "value": "20",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 20,
+     "origin": "adopted",
+     "cited": "Weymann 1962",
+     "note": "cited estimate",
+     "audit": {
+      "tokens": [
+       "20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "current_mass",
+     "value": "15",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 15,
+     "origin": "adopted",
+     "cited": "Tomkin and Lambert 1974",
+     "note": "cited estimate",
+     "audit": {
+      "tokens": [
+       "15"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "distance",
+     "value": "100",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 0.1,
+     "origin": "adopted",
+     "cited": "White 1980",
+     "note": "alternative distance; paper argues 100 pc is unlikely",
+     "audit": {
+      "tokens": [
+       "100"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "distance",
+     "value": "450",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 0.45,
+     "origin": "adopted",
+     "cited": "",
+     "note": "distance of Orion Association with which the star is probably associated",
+     "audit": {
+      "tokens": [
+       "450"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...251..181J"
+    },
+    {
+     "target": "a Ori",
+     "param": "spectral_type",
+     "value": "M1-M2",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Kholopov et al. (1982)",
+     "note": "supergiant",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1994A&A...285..247B"
+    },
+    {
+     "target": "a Ori",
+     "param": "distance",
+     "value": "190",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 0.19,
+     "origin": "adopted",
+     "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "190"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1994A&A...285..247B"
+    },
+    {
+     "target": "a Ori",
+     "param": "expansion_velocity",
+     "value": "14",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 14,
+     "origin": "adopted",
+     "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "14"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1994A&A...285..247B"
+    },
+    {
+     "target": "a Ori",
+     "param": "mass_loss_rate",
+     "value": "1.0e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 1e-06,
+     "origin": "adopted",
+     "cited": "Kastner (1990), Omont et al. (1993), Loup et al. (1993)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "10-6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1994A&A...285..247B"
+    },
+    {
+     "target": "a Ori",
+     "param": "spectral_type",
+     "value": "M2 Iab",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Bright Star Catalog",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1994AJ....107..747G"
+    },
     {
      "target": "α Ori",
      "param": "spectral_type",
@@ -3551,6 +4202,130 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "1994ApJ...428..329C"
+    },
+    {
+     "target": "a Ori",
+     "param": "spectral_type",
+     "value": "M2 Iab",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "a Ori",
+     "param": "teff",
+     "value": "3600",
+     "unit": "K",
+     "limit": "approx",
+     "numeric": 3600,
+     "origin": "adopted",
+     "cited": "",
+     "note": "model photosphere parameter; assumed the same for k Cep",
+     "audit": {
+      "tokens": [
+       "3600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "a Ori",
+     "param": "teff",
+     "value": "3605",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3605,
+     "origin": "adopted",
+     "cited": "Dyck, van Belle, & Thompson 1998",
+     "note": "from interferometric angular diameter",
+     "audit": {
+      "tokens": [
+       "3605"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "a Ori",
+     "param": "radius",
+     "value": "650",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 650,
+     "origin": "adopted",
+     "cited": "",
+     "note": "model photosphere",
+     "audit": {
+      "tokens": [
+       "650"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "a Ori",
+     "param": "radius",
+     "value": "637",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 637,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from angular diameter combined with the Hipparcos parallax",
+     "audit": {
+      "tokens": [
+       "637"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "a Ori",
+     "param": "current_mass",
+     "value": "15",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 15,
+     "origin": "adopted",
+     "cited": "",
+     "note": "model photosphere",
+     "audit": {
+      "tokens": [
+       "15"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "a Ori",
+     "param": "luminosity",
+     "value": "6e4",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 4.78,
+     "origin": "adopted",
+     "cited": "",
+     "note": "model photosphere",
+     "audit": {
+      "tokens": [
+       "6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
     },
     {
      "target": "α Ori",
@@ -5642,8 +6417,8 @@ window.ATLAS = {
    ],
    "type_source": {
     "from": "spectral_type",
-    "value": "M2 Iab",
-    "bibcode": "1994ApJ...428..329C"
+    "value": "red supergiant",
+    "bibcode": "1981ApJ...251..181J"
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
@@ -6806,6 +7581,151 @@ window.ATLAS = {
    },
    "simbad_type": "Wolf-Rayet star",
    "sp_class": null
+  },
+  {
+   "id": "as-501",
+   "status": "curated",
+   "names_seen": [
+    "GL 2999"
+   ],
+   "found_in": [
+    "1984A&A...138..194U"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "EM* AS  501",
+   "resolved_by": "AFGL 2999",
+   "name": "AS 501",
+   "otype": "AB*",
+   "type": "Red supergiant candidate",
+   "ra": "22 57 40.97",
+   "dec": "+58 49 12.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=EM%2A%20AS%20%20501",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J22574095+5849127",
+    "AAVSO 2253+58",
+    "AS 501",
+    "VES 949",
+    "GEN# +6.20055949",
+    "GSC 03997-01169",
+    "Gaia DR2 2013433148849034368",
+    "Gaia DR3 2013433148849034368",
+    "HBC 316",
+    "HBHA 5705-04",
+    "HIC 113373",
+    "HIP 113373",
+    "IRAS 22556+5833",
+    "IRCO 646",
+    "MHA 73-59"
+   ],
+   "overrides": {
+    "GL 2999": {
+     "simbad_query": "AFGL 2999",
+     "type": "Red supergiant candidate",
+     "reason": "1984A&A...138..194U: 'GL2999 (AS 501), (l= 108.65, b= -0.86)'; SIMBAD resolves AFGL 2999 and AS 501 to the same object. The paper notes 'The evolutionary state of this source has been a subject of heated debate'. Type: the paper concludes 'that these objects are red supergiants', but SIMBAD lists an AGB star (M2 II-III); kept as a candidate."
+    }
+   },
+   "ascii": "AS 501",
+   "params": [
+    {
+     "target": "GL 2999",
+     "param": "spectral_type",
+     "value": "M2 II",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Cohen and Kuhi, 1977",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2999",
+     "param": "systemic_velocity",
+     "value": "-50",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -50,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Table 3 stellar velocity",
+     "audit": {
+      "tokens": [
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2999",
+     "param": "distance",
+     "value": "4.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 4.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance",
+     "audit": {
+      "tokens": [
+       "4.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2999",
+     "param": "initial_mass",
+     "value": "15",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 15,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "15"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2999",
+     "param": "luminosity",
+     "value": "7x10^4",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 4.85,
+     "origin": "adopted",
+     "cited": "Cohen and Kuhi, 1977",
+     "note": "Table 3; exponent garbled in the source text ('7x10\" §'); read as 7e4",
+     "audit": {
+      "tokens": [
+       "7",
+       "104"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "GL 2999",
+    "reason": "1984A&A...138..194U: 'GL2999 (AS 501), (l= 108.65, b= -0.86)'; SIMBAD resolves AFGL 2999 and AS 501 to the same object. The paper notes 'The evolutionary state of this source has been a subject of heated debate'. Type: the paper concludes 'that these objects are red supergiants', but SIMBAD lists an AGB star (M2 II-III); kept as a candidate."
+   },
+   "simbad_type": "Red supergiant candidate",
+   "sp_class": "M"
   },
   {
    "id": "ba-1-425",
@@ -9145,6 +10065,191 @@ window.ATLAS = {
    "sp_class": null
   },
   {
+   "id": "cl-stephenson-2-4",
+   "status": "curated",
+   "names_seen": [
+    "St2-01",
+    "Stephenson 2 DFK 8"
+   ],
+   "found_in": [
+    "2010PASJ...62..391D",
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "Cl Stephenson    2     4",
+   "resolved_by": "2MASS J18391989-0601481",
+   "name": "Stephenson 2 DFK 8",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 19.88",
+   "dec": "-06 01 48.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%20Stephenson%20%20%20%202%20%20%20%20%204",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391989-0601481",
+    "Cl Stephenson 2 4",
+    "Stephenson 2 DFK 8",
+    "DENIS J183919.8-060147",
+    "Gaia DR2 4253086421389340928",
+    "Gaia DR3 4253086421389340928",
+    "MSX6C G026.1886-00.0679",
+    "TIC 328281098",
+    "[DNZ2010] St2-1",
+    "[S90] 4"
+   ],
+   "overrides": {
+    "St2-01": {
+     "simbad_query": "2MASS J18391989-0601481",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-01 is 2MASS 18391989-0601481, D07 number 8 (Stephenson 2 DFK 8); SIMBAD resolves both to the same object."
+    },
+    "Stephenson 2 DFK 8": {
+     "simbad_query": "Cl* Stephenson 2 DFK 8",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 8 at 18:39:19.90 -06:01:48.1; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's. Name: the paper's, not SIMBAD's main identifier Cl Stephenson 2 4.",
+     "name": "Stephenson 2 DFK 8"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 8",
+   "params": [
+    {
+     "target": "St2-01",
+     "param": "spectral_type",
+     "value": "K5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 4 note",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-01",
+     "param": "distance",
+     "value": "5.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance of Stephenson #2",
+     "audit": {
+      "tokens": [
+       "5.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "K"
+  },
+  {
+   "id": "cl-stephenson-2-5",
+   "status": "curated",
+   "names_seen": [
+    "Stephenson 2 DFK 14"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "Cl Stephenson    2     5",
+   "resolved_by": "Cl* Stephenson 2 DFK 14",
+   "name": "Stephenson 2 DFK 14",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 20.35",
+   "dec": "-06 01 42.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%20Stephenson%20%20%20%202%20%20%20%20%205",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18392036-0601426",
+    "Cl Stephenson 2 5",
+    "Stephenson 2 DFK 14",
+    "Gaia DR2 4253086421389340544",
+    "Gaia DR3 4253086421389340544",
+    "SSTGLMC G026.1900-00.0680",
+    "StRS 233",
+    "TIC 328281119",
+    "[S90] 5"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 14": {
+     "simbad_query": "Cl* Stephenson 2 DFK 14",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 14 at 18:39:20.40 -06:01:42.6; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's. Name: the paper's, not SIMBAD's main identifier Cl Stephenson 2 5.",
+     "name": "Stephenson 2 DFK 14"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 14",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "cl-stephenson-2-9",
+   "status": "curated",
+   "names_seen": [
+    "Stephenson 2 DFK 20"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "Cl Stephenson    2     9",
+   "resolved_by": "Cl* Stephenson 2 DFK 20",
+   "name": "Stephenson 2 DFK 20",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 24.10",
+   "dec": "-06 00 22.8",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%20Stephenson%20%20%20%202%20%20%20%20%209",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18392411-0600228",
+    "Cl Stephenson 2 9",
+    "Stephenson 2 DFK 20",
+    "DENIS J183924.1-060022",
+    "Gaia DR2 4253086764986735872",
+    "Gaia DR3 4253086764986735872",
+    "TIC 328281418",
+    "[S90] 9"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 20": {
+     "simbad_query": "Cl* Stephenson 2 DFK 20",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 20 at 18:39:24.10 -06:00:22.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's. Name: the paper's, not SIMBAD's main identifier Cl Stephenson 2 9.",
+     "name": "Stephenson 2 DFK 20"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 20",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
    "id": "cpd-52-9243",
    "status": "curated",
    "names_seen": [
@@ -9432,9 +10537,11 @@ window.ATLAS = {
    "id": "cpd-75-116",
    "status": "curated",
    "names_seen": [
-    "LHA 115-S 65"
+    "LHA 115-S 65",
+    "S 65"
    ],
    "found_in": [
+    "2012MNRAS.426L..56O",
     "2013A&A...558A..17O"
    ],
    "summary": "",
@@ -9442,9 +10549,9 @@ window.ATLAS = {
    "resolved": true,
    "simbad_id": "CPD-75   116",
    "resolved_by": "LHA 115-S 65",
-   "name": "CPD-75 116",
+   "name": "LHA 115-S 65",
    "otype": "s*b",
-   "type": "Blue supergiant",
+   "type": "B[e] supergiant",
    "ra": "01 44 03.87",
    "dec": "-74 40 49.8",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=CPD-75%20%20%20116",
@@ -9465,8 +10572,86 @@ window.ATLAS = {
     "IRAS 01432-7455",
     "IRAS F01432-7455"
    ],
-   "ascii": "CPD-75 116",
+   "ascii": "LHA 115-S 65",
+   "overrides": {
+    "S 65": {
+     "simbad_query": "LHA 115-S 65",
+     "type": "B[e] supergiant",
+     "reason": "The extraction shortened the name; the paper's title has 'LHA 115-S 65'. 2012MNRAS.426L..56O: 'we report on the detection of CO band head emission in the B[e] supergiant LHA 115-S 65'; SIMBAD lists a blue supergiant. Name: the paper's own (title), not SIMBAD's main identifier CPD-75 116.",
+     "name": "LHA 115-S 65"
+    }
+   },
    "params": [
+    {
+     "target": "S 65",
+     "param": "spectral_type",
+     "value": "B2-3",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Zickgraf et al. (1986); Zickgraf (2000); Kraus et al. (2010)",
+     "note": "Table 1",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2012MNRAS.426L..56O"
+    },
+    {
+     "target": "S 65",
+     "param": "teff",
+     "value": "17",
+     "unit": "10^3 K",
+     "limit": "none",
+     "numeric": 17000,
+     "origin": "adopted",
+     "cited": "Zickgraf et al. (1986); Zickgraf (2000); Kraus et al. (2010)",
+     "note": "Table 1",
+     "audit": {
+      "tokens": [
+       "17"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012MNRAS.426L..56O"
+    },
+    {
+     "target": "S 65",
+     "param": "luminosity",
+     "value": "5.0",
+     "unit": "10^5 L_sun",
+     "limit": "none",
+     "numeric": 5.7,
+     "origin": "adopted",
+     "cited": "Zickgraf et al. (1986); Zickgraf (2000); Kraus et al. (2010)",
+     "note": "Table 1",
+     "audit": {
+      "tokens": [
+       "5.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012MNRAS.426L..56O"
+    },
+    {
+     "target": "S 65",
+     "param": "systemic_velocity",
+     "value": "191",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 191,
+     "origin": "adopted",
+     "cited": "Zickgraf et al. (1986); Zickgraf (2000); Kraus et al. (2010)",
+     "note": "Table 1",
+     "audit": {
+      "tokens": [
+       "191"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012MNRAS.426L..56O"
+    },
     {
      "target": "LHA 115-S 65",
      "param": "spectral_type",
@@ -9557,136 +10742,12 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "simbad",
-    "otype": "s*b"
+    "from": "paper",
+    "name": "S 65",
+    "reason": "The extraction shortened the name; the paper's title has 'LHA 115-S 65'. 2012MNRAS.426L..56O: 'we report on the detection of CO band head emission in the B[e] supergiant LHA 115-S 65'; SIMBAD lists a blue supergiant. Name: the paper's own (title), not SIMBAD's main identifier CPD-75 116."
    },
-   "simbad_type": "Blue supergiant",
+   "simbad_type": "B[e] supergiant",
    "sp_class": "B"
-  },
-  {
-   "id": "cyg-x-fir-36",
-   "status": "curated",
-   "names_seen": [
-    "W 75"
-   ],
-   "found_in": [
-    "2012ApJ...760...65F"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "NAME Cyg X FIR 36",
-   "resolved_by": "W 75",
-   "name": "Cyg X FIR 36",
-   "otype": "Rad",
-   "type": "Evolved massive star",
-   "ra": "20 39 01.60",
-   "dec": "+42 22 46.9",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NAME%20Cyg%20X%20FIR%2036",
-   "aliases": [
-    "CTB 96",
-    "Cyg X FIR 36",
-    "W 75",
-    "[CHT80] FIR 36"
-   ],
-   "ascii": "Cyg X FIR 36",
-   "params": [
-    {
-     "target": "W 75",
-     "param": "teff",
-     "value": "3600",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 3600,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "DUSTY best-fit",
-     "audit": {
-      "tokens": [
-       "3600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 75",
-     "param": "luminosity",
-     "value": "4.83",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 4.83,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "at 3.5 kpc",
-     "audit": {
-      "tokens": [
-       "4.83"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 75",
-     "param": "mass_loss_rate",
-     "value": "-5.69",
-     "unit": "log M_sun yr-1",
-     "limit": "none",
-     "numeric": 2.04e-06,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "DUSTY, rgd=200",
-     "audit": {
-      "tokens": [
-       "5.69"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 75",
-     "param": "distance",
-     "value": "3.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 3.5,
-     "origin": "adopted",
-     "cited": "",
-     "note": "representative distance to Wd1",
-     "audit": {
-      "tokens": [
-       "3.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 75",
-     "param": "distance",
-     "value": "3.0",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance to Wd1 from SiO maser velocity, ±0.5 kpc",
-     "audit": {
-      "tokens": [
-       "3.0"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
   },
   {
    "id": "d33-j013333-2+303344-5",
@@ -9794,7 +10855,7 @@ window.ATLAS = {
    "sp_class": null
   },
   {
-   "id": "epeg",
+   "id": "eps-peg",
    "status": "curated",
    "names_seen": [
     "ePeg"
@@ -9804,12 +10865,41 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "ePeg",
+   "resolved": true,
+   "simbad_id": "* eps Peg",
+   "resolved_by": "eps Peg",
+   "name": "ε Peg",
+   "otype": "LP*",
    "type": "Red supergiant",
-   "aliases": [],
+   "ra": "21 44 11.15",
+   "dec": "+09 52 30.0",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20eps%20Peg",
    "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "ePeg",
+   "aliases": [
+    "8 Peg",
+    "eps Peg",
+    "2MASS J21441114+0952302",
+    "AAVSO 2139+09",
+    "ADS 15268 A",
+    "AG+09 3049",
+    "BD+09 4891",
+    "CCDM J21441+0953A",
+    "CSI+09 4891 1",
+    "FK5 815",
+    "GC 30431",
+    "GCRV 13654",
+    "GEN# +1.00206778A",
+    "GSC 01125-02186",
+    "Gaia DR2 1765433632573306496"
+   ],
+   "overrides": {
+    "ePeg": {
+     "simbad_query": "eps Peg",
+     "type": "Red supergiant",
+     "reason": "1994AJ....107..747G, Table 1: 'ePeg' typed K2 Ib among the supergiants; eps Peg is K2 Ib-II, which SIMBAD lists as a long-period variable (LP*)."
+    }
+   },
+   "ascii": "eps Peg",
    "params": [
     {
      "target": "ePeg",
@@ -9829,11 +10919,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "spectral_type",
-    "value": "K2 Ib",
-    "bibcode": "1994AJ....107..747G"
+    "from": "paper",
+    "name": "ePeg",
+    "reason": "1994AJ....107..747G, Table 1: 'ePeg' typed K2 Ib among the supergiants; eps Peg is K2 Ib-II, which SIMBAD lists as a long-period variable (LP*)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": "K"
   },
   {
@@ -10987,6 +12077,78 @@ window.ATLAS = {
    "sp_class": "B"
   },
   {
+   "id": "eta-per",
+   "status": "curated",
+   "names_seen": [
+    "rj Per"
+   ],
+   "found_in": [
+    "1994AJ....107..747G"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "* eta Per",
+   "resolved_by": "eta Per",
+   "name": "η Per",
+   "otype": "*",
+   "type": "Red supergiant",
+   "ra": "02 50 41.80",
+   "dec": "+55 53 43.7",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20eta%20Per",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "15 Per",
+    "eta Per",
+    "STF 307A",
+    "2MASS J02504180+5553437",
+    "ADS 2157 A",
+    "AG+55 299",
+    "BD+55 714",
+    "CCDM J02506+5553A",
+    "CSI+55 714 1",
+    "FK5 99",
+    "GC 3390",
+    "GCRV 1584",
+    "GEN# +1.00017506A",
+    "GSC 03704-01332",
+    "Gaia DR2 454491381980370304"
+   ],
+   "overrides": {
+    "rj Per": {
+     "simbad_query": "eta Per",
+     "type": "Red supergiant",
+     "reason": "1994AJ....107..747G, Table 1: 'T/Per' ('rj Per', 'tj Per' in the text) typed K3 Ib-II, 'whose spectral type is shown as M3 in the Bright Star Catalog, rather than the K3 given in all other references'; eta Per is K3 Ib-IIa (SIMBAD type '*'). rho Per is listed separately (M4 II)."
+    }
+   },
+   "ascii": "eta Per",
+   "params": [
+    {
+     "target": "rj Per",
+     "param": "spectral_type",
+     "value": "K3 Ib-II",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "simbad",
+     "note": "The IUE spectra confirm the K3 classification",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1994AJ....107..747G"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "rj Per",
+    "reason": "1994AJ....107..747G, Table 1: 'T/Per' ('rj Per', 'tj Per' in the text) typed K3 Ib-II, 'whose spectral type is shown as M3 in the Bright Star Catalog, rather than the K3 given in all other references'; eta Per is K3 Ib-IIa (SIMBAD type '*'). rho Per is listed separately (M4 II)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "K"
+  },
+  {
    "id": "fmr2006-1",
    "status": "curated",
    "names_seen": [
@@ -11791,6 +12953,10 @@ window.ATLAS = {
      "simbad_query": "[FMR2006] 15",
      "type": "Yellow hypergiant",
      "reason": "2024A&A...681A..17D lists F15 in RSGC1 at 18 37 57.78 -06 52 32.0, the SIMBAD position of [FMR2006] 15 (18 37 57.79 -06 52 32.0), with the same Teff 6850 K and log L 5.36 from Davies et al. (2008): one star. Class as in 2023Galax..11...76K ('four Galactic YHGs, [FMR2006] 15, ...'); 2024A&A...681A..17D calls it '1 post-RSG (F15)', and a YHG is a post-RSG phase (decided 2026-10-03)."
+    },
+    "[FMR2006] 15": {
+     "type": "Yellow hypergiant",
+     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
     }
    },
    "params": [
@@ -12178,7 +13344,7 @@ window.ATLAS = {
     "name": "F15",
     "reason": "2024A&A...681A..17D lists F15 in RSGC1 at 18 37 57.78 -06 52 32.0, the SIMBAD position of [FMR2006] 15 (18 37 57.79 -06 52 32.0), with the same Teff 6850 K and log L 5.36 from Davies et al. (2008): one star. Class as in 2023Galax..11...76K ('four Galactic YHGs, [FMR2006] 15, ...'); 2024A&A...681A..17D calls it '1 post-RSG (F15)', and a YHG is a post-RSG phase (decided 2026-10-03)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Yellow hypergiant",
    "sp_class": "G"
   },
   {
@@ -13751,1166 +14917,6 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
-   "id": "g24-73+0-69",
-   "status": "curated",
-   "names_seen": [
-    "G24.73+0.69"
-   ],
-   "found_in": [
-    "2012A&A...538A..14P"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "G24.73+0.69",
-   "type": "LBV",
-   "aliases": [],
-   "ascii": "G24.73+0.69",
-   "params": [
-    {
-     "target": "G24.73+0.69",
-     "param": "spectral_type",
-     "value": "LBV",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "distance",
-     "value": "3.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 3.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "near kinematic distance of molecular shell",
-     "audit": {
-      "tokens": [
-       "3.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "distance",
-     "value": "5.2",
-     "unit": "kpc",
-     "limit": "upper",
-     "numeric": 5.2,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "5.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "luminosity",
-     "value": "5.25",
-     "unit": "log L/L_sun",
-     "limit": "approx",
-     "numeric": 5.25,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "rescaled to 3.5 kpc",
-     "audit": {
-      "tokens": [
-       "5.25"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "luminosity",
-     "value": "5.6",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 5.6,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "for d = 5.2 kpc",
-     "audit": {
-      "tokens": [
-       "5.6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "mass_loss_rate",
-     "value": "9.5e-5",
-     "unit": "M_sun/yr",
-     "limit": "approx",
-     "numeric": 9.5e-05,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "LBV phase",
-     "audit": {
-      "tokens": [
-       "9.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "expansion_velocity",
-     "value": "200",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 200,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "nebula/wind expansion velocity",
-     "audit": {
-      "tokens": [
-       "200"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "expansion_velocity",
-     "value": "13",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": 13,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "molecular shell, wind-bubble model",
-     "audit": {
-      "tokens": [
-       "13"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "systemic_velocity",
-     "value": "+42",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 42,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "adopted LSR systemic velocity of the molecular shell",
-     "audit": {
-      "tokens": [
-       "42"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "shell_mass",
-     "value": "1000",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 1000,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "molecular shell",
-     "audit": {
-      "tokens": [
-       "1000"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "shell_mass",
-     "value": "0.45",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 0.45,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "inner ring nebula",
-     "audit": {
-      "tokens": [
-       "0.45"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "shell_size",
-     "value": "40x34",
-     "unit": "arcsec",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "inner ring nebula ellipse",
-     "audit": {
-      "tokens": [
-       "40",
-       "34"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "shell_size",
-     "value": "4.6x2.3",
-     "unit": "arcmin",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "bipolar outer shell",
-     "audit": {
-      "tokens": [
-       "4.6",
-       "2.3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "age",
-     "value": "4800",
-     "unit": "yr",
-     "limit": "approx",
-     "numeric": 4800,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "age of the nebula",
-     "audit": {
-      "tokens": [
-       "4800"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "age",
-     "value": "0.2",
-     "unit": "Myr",
-     "limit": "approx",
-     "numeric": 200000,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "dynamical age of molecular shell",
-     "audit": {
-      "tokens": [
-       "0.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "shell_size",
-     "value": "3.5",
-     "unit": "pc",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "mean radius r0 of bipolar outer shell / molecular shell at 3.5 kpc",
-     "audit": {
-      "tokens": [
-       "3.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "shell_mass",
-     "value": "20",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 20,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "molecular gas superimposed on the inner ring nebula",
-     "audit": {
-      "tokens": [
-       "20"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "mass_loss_rate",
-     "value": "2e-6",
-     "unit": "M_sun/yr",
-     "limit": "none",
-     "numeric": 2e-06,
-     "origin": "adopted",
-     "cited": "Prinja et al. (1990) and Mokiem et al. (2007)",
-     "note": "assumed typical O-type star value for the main-sequence progenitor phase",
-     "audit": {
-      "tokens": [
-       "2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "expansion_velocity",
-     "value": "2000",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 2000,
-     "origin": "adopted",
-     "cited": "Prinja et al. (1990) and Mokiem et al. (2007)",
-     "note": "assumed stellar wind velocity of the O-type progenitor during MS phase",
-     "audit": {
-      "tokens": [
-       "2000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    },
-    {
-     "target": "G24.73+0.69",
-     "param": "age",
-     "value": "10^4",
-     "unit": "yr",
-     "limit": "approx",
-     "numeric": 10000,
-     "origin": "adopted",
-     "cited": "",
-     "note": "typical duration of the LBV phase assumed in energy budget",
-     "audit": {
-      "tokens": [
-       "104"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...538A..14P"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "LBV",
-    "bibcode": "2012A&A...538A..14P"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "g26-47+0-02",
-   "status": "curated",
-   "names_seen": [
-    "G26.47+0.02"
-   ],
-   "found_in": [
-    "2012A&A...543A..23P"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "G26.47+0.02",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "G26.47+0.02",
-   "params": [
-    {
-     "target": "G26.47+0.02",
-     "param": "distance",
-     "value": "4.8",
-     "unit": "kpc",
-     "limit": "approx",
-     "numeric": 4.8,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from HI absorption and the associated molecular gas",
-     "audit": {
-      "tokens": [
-       "4.8"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "distance",
-     "value": "6.5",
-     "unit": "kpc",
-     "limit": "upper",
-     "numeric": 6.5,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "distance used by Clark et al. 2003, treated here as a maximum",
-     "audit": {
-      "tokens": [
-       "6.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "systemic_velocity",
-     "value": "77.5",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 77.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "LSR velocity, from 13CO",
-     "audit": {
-      "tokens": [
-       "77.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "luminosity",
-     "value": "6.0",
-     "unit": "log L/L_sun",
-     "limit": "upper",
-     "numeric": 6,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "at 6.5 kpc",
-     "audit": {
-      "tokens": [
-       "6.0"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "luminosity",
-     "value": "5.4",
-     "unit": "log L/L_sun",
-     "limit": "approx",
-     "numeric": 5.4,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "scaled to 4.8 kpc",
-     "audit": {
-      "tokens": [
-       "5.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "mass_loss_rate",
-     "value": "9.5e-5",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 9.5e-05,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "at 6.5 kpc",
-     "audit": {
-      "tokens": [
-       "9.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "mass_loss_rate",
-     "value": "5.7e-5",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 5.7e-05,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "scaled to 4.8 kpc",
-     "audit": {
-      "tokens": [
-       "5.7"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "teff",
-     "value": "17,000",
-     "unit": "K",
-     "limit": "approx",
-     "numeric": 17000,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "stellar temperature used as the wind temperature",
-     "audit": {
-      "tokens": [
-       "17000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "binarity",
-     "value": "possible binary (R1+R2 or IRS1+IRS2); X-rays suggest wind-wind collision",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P",
-     "multiplicity": "suspected",
-     "key_number": null
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "distance",
-     "value": "4.3-6.5",
-     "unit": "kpc",
-     "limit": "range",
-     "numeric": 5.4,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from HI absorption (near kinematic distance 4.3 kpc) and the 6.5 kpc maximum used by Clark et al. 2003",
-     "audit": {
-      "tokens": [
-       "4.3",
-       "6.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "shell_mass",
-     "value": "0.019",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 0.019,
-     "origin": "adopted",
-     "cited": "Clark et al. (2003)",
-     "note": "mass estimated by Clark et al. 2003",
-     "audit": {
-      "tokens": [
-       "0.019"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    },
-    {
-     "target": "G26.47+0.02",
-     "param": "shell_mass",
-     "value": "60",
-     "unit": "M_sun",
-     "limit": "none",
-     "numeric": 60,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "gas mass from 1.1 mm dust mass (0.6 M_sun, Td=20 K) with gas-to-dust ratio 100; likely pre-existing swept-up ISM dust",
-     "audit": {
-      "tokens": [
-       "60"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...543A..23P"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "g79-29+0-46",
-   "status": "curated",
-   "names_seen": [
-    "G79.29+0.46"
-   ],
-   "found_in": [
-    "2008ApJ...681..355R",
-    "2010ApJ...713..429J",
-    "2014A&A...564A..21R",
-    "2014ApJ...784L..21P"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "G79.29+0.46",
-   "type": "LBV candidate",
-   "aliases": [],
-   "ascii": "G79.29+0.46",
-   "params": [
-    {
-     "target": "G79.29+0.46",
-     "param": "spectral_type",
-     "value": "LBV candidate",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Clark et al. 2005",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "distance",
-     "value": "1.7",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 1.7,
-     "origin": "adopted",
-     "cited": "Massey & Thompson 1991",
-     "note": "assumed distance (Cygnus OB2)",
-     "audit": {
-      "tokens": [
-       "1.7"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "distance",
-     "value": "2",
-     "unit": "kpc",
-     "limit": "approx",
-     "numeric": 2,
-     "origin": "adopted",
-     "cited": "Voors et al. 2000",
-     "note": "range 1-4 kpc",
-     "audit": {
-      "tokens": [
-       "2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "luminosity",
-     "value": ">1e5",
-     "unit": "L_sun",
-     "limit": "lower",
-     "numeric": 5,
-     "origin": "adopted",
-     "cited": "Waters et al. 1996; Voors et al. 2000",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "105"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "mass_loss_rate",
-     "value": "> 1e-6",
-     "unit": "M_sun yr-1",
-     "limit": "lower",
-     "numeric": 1e-06,
-     "origin": "adopted",
-     "cited": "Waters et al. 1996; Voors et al. 2000",
-     "note": "current",
-     "audit": {
-      "tokens": [
-       "10-6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "mass_loss_rate",
-     "value": "5e-4",
-     "unit": "M_sun yr-1",
-     "limit": "approx",
-     "numeric": 0.0005,
-     "origin": "adopted",
-     "cited": "Waters et al. 1996",
-     "note": "past high mass-loss epoch that formed the detached shell",
-     "audit": {
-      "tokens": [
-       "5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "shell_mass",
-     "value": "14",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 14,
-     "origin": "adopted",
-     "cited": "Waters et al. 1996",
-     "note": "from IRAS dust shell",
-     "audit": {
-      "tokens": [
-       "14"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "shell_size",
-     "value": "3.2",
-     "unit": "arcmin",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Wendker et al. 1991",
-     "note": "ring diameter",
-     "audit": {
-      "tokens": [
-       "3.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "systemic_velocity",
-     "value": "-3",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": -3,
-     "origin": "adopted",
-     "cited": "Higgs et al. 1994",
-     "note": "HI bubble LSR velocity",
-     "audit": {
-      "tokens": [
-       "3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "age",
-     "value": "1e3-1e4",
-     "unit": "yr",
-     "limit": "range",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "age of the shocked molecular clump / mass eruption",
-     "audit": {
-      "tokens": [
-       "103",
-       "104"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008ApJ...681..355R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "distance",
-     "value": "1.7",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 1.7,
-     "origin": "adopted",
-     "cited": "Rizzo et al. 2008b",
-     "note": "Paper I",
-     "audit": {
-      "tokens": [
-       "1.7"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "luminosity",
-     "value": ">1e5",
-     "unit": "L_sun",
-     "limit": "lower",
-     "numeric": 5,
-     "origin": "adopted",
-     "cited": "Waters et al. 1996",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "105"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "expansion_velocity",
-     "value": "94-110",
-     "unit": "km s-1",
-     "limit": "range",
-     "numeric": 102,
-     "origin": "adopted",
-     "cited": "Waters et al. 1996",
-     "note": "stellar wind velocity",
-     "audit": {
-      "tokens": [
-       "94",
-       "110"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "mass_loss_rate",
-     "value": "1e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 1e-06,
-     "origin": "adopted",
-     "cited": "Waters et al. 1996",
-     "note": "current mass-loss rate",
-     "audit": {
-      "tokens": [
-       "10-6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "mass_loss_rate",
-     "value": "5e-4",
-     "unit": "M_sun yr-1",
-     "limit": "approx",
-     "numeric": 0.0005,
-     "origin": "adopted",
-     "cited": "Waters et al. 1996",
-     "note": "past high mass-loss epoch that formed the detached shell",
-     "audit": {
-      "tokens": [
-       "5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "teff",
-     "value": "10000-30000",
-     "unit": "K",
-     "limit": "range",
-     "numeric": 20000,
-     "origin": "adopted",
-     "cited": "",
-     "note": "poorly constrained",
-     "audit": {
-      "tokens": [
-       "10000",
-       "30000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "shell_size",
-     "value": "3.7",
-     "unit": "arcmin",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "inner dust nebula diameter, ~1.8 pc",
-     "audit": {
-      "tokens": [
-       "3.7"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "shell_size",
-     "value": "6.8",
-     "unit": "arcmin",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "outer 24 µm shell diameter, ~3.4 pc",
-     "audit": {
-      "tokens": [
-       "6.8"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "age",
-     "value": "1e3-1e4",
-     "unit": "yr",
-     "limit": "range",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Rizzo et al. 2008b",
-     "note": "age of the nebula",
-     "audit": {
-      "tokens": [
-       "103",
-       "104"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "shell_mass",
-     "value": "15",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 15,
-     "origin": "adopted",
-     "cited": "Higgs et al. (1994)",
-     "note": "ionized shell of swept-up interstellar material",
-     "audit": {
-      "tokens": [
-       "15"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "luminosity",
-     "value": "1-2e5",
-     "unit": "L_sun",
-     "limit": "range",
-     "numeric": 5.18,
-     "origin": "adopted",
-     "cited": "",
-     "note": "range assumed for G0 estimate",
-     "audit": {
-      "tokens": [
-       "1",
-       "2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "teff",
-     "value": "15000-30000",
-     "unit": "K",
-     "limit": "range",
-     "numeric": 22500,
-     "origin": "adopted",
-     "cited": "",
-     "note": "range assumed for G0 estimate",
-     "audit": {
-      "tokens": [
-       "15000",
-       "30000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "shell_size",
-     "value": "3.2",
-     "unit": "arcmin",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Rizzo et al. 2008b",
-     "note": "diameter of CO ring-like structure (Paper I)",
-     "audit": {
-      "tokens": [
-       "3.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "shell_size",
-     "value": "1",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "distance of the 24 µm inner shell to the star, assumed for G0",
-     "audit": {
-      "tokens": [
-       "1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010ApJ...713..429J"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "spectral_type",
-     "value": "LBV candidate",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2014A&A...564A..21R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "distance",
-     "value": "1.4",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 1.4,
-     "origin": "this_paper",
-     "cited": "Rygl et al. 2012",
-     "note": "Distance adopted after discussing the IRDC and the nebula lying at similar distances",
-     "audit": {
-      "tokens": [
-       "1.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2014A&A...564A..21R"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "distance",
-     "value": "1.4",
-     "unit": "kpc",
-     "limit": "approx",
-     "numeric": 1.4,
-     "origin": "adopted",
-     "cited": "Rizzo et al. 2014",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "1.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2014ApJ...784L..21P"
-    },
-    {
-     "target": "G79.29+0.46",
-     "param": "spectral_type",
-     "value": "LBV candidate",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2014ApJ...784L..21P"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "LBV candidate",
-    "bibcode": "2008ApJ...681..355R"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
    "id": "gcirs-18",
    "status": "curated",
    "names_seen": [
@@ -15191,595 +15197,6 @@ window.ATLAS = {
     "from": "spectral_type",
     "value": "M1 red supergiant",
     "bibcode": "2021A&A...651A..37G"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "ggcar",
-   "status": "curated",
-   "names_seen": [
-    "GGCar"
-   ],
-   "found_in": [
-    "2013A&A...549A..28K"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "GGCar",
-   "type": "B[e] supergiant",
-   "aliases": [],
-   "ascii": "GGCar",
-   "params": [
-    {
-     "target": "GGCar",
-     "param": "spectral_type",
-     "value": "B[e] supergiant",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Lamers et al. 1998",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2013A&A...549A..28K"
-    },
-    {
-     "target": "GGCar",
-     "param": "teff",
-     "value": "23000",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 23000,
-     "origin": "adopted",
-     "cited": "Marchiano et al. 2012",
-     "note": "primary; ± 2000",
-     "audit": {
-      "tokens": [
-       "23000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2013A&A...549A..28K"
-    },
-    {
-     "target": "GGCar",
-     "param": "luminosity",
-     "value": "2.6e5",
-     "unit": "L_sun",
-     "limit": "none",
-     "numeric": 5.41,
-     "origin": "adopted",
-     "cited": "Marchiano et al. 2012",
-     "note": "primary; ± 1.0e5",
-     "audit": {
-      "tokens": [
-       "2.6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2013A&A...549A..28K"
-    },
-    {
-     "target": "GGCar",
-     "param": "radius",
-     "value": "32",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 32,
-     "origin": "adopted",
-     "cited": "Marchiano et al. 2012",
-     "note": "primary; ± 8",
-     "audit": {
-      "tokens": [
-       "32"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2013A&A...549A..28K"
-    },
-    {
-     "target": "GGCar",
-     "param": "current_mass",
-     "value": "26",
-     "unit": "M_sun",
-     "limit": "none",
-     "numeric": 26,
-     "origin": "adopted",
-     "cited": "Marchiano et al. 2012",
-     "note": "primary; ± 4; secondary ≃ 12 ± 2 M_sun",
-     "audit": {
-      "tokens": [
-       "26"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2013A&A...549A..28K"
-    },
-    {
-     "target": "GGCar",
-     "param": "distance",
-     "value": "5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5,
-     "origin": "adopted",
-     "cited": "Marchiano et al. 2012",
-     "note": "± 1",
-     "audit": {
-      "tokens": [
-       "5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2013A&A...549A..28K"
-    },
-    {
-     "target": "GGCar",
-     "param": "binarity",
-     "value": "eccentric binary, P = 31.033 ± 0.008 d, A = 0.65 ± 0.04 AU",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Marchiano et al. 2012",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2013A&A...549A..28K",
-     "multiplicity": "binary",
-     "key_number": null
-    },
-    {
-     "target": "GGCar",
-     "param": "shell_size",
-     "value": "2.90-5.54",
-     "unit": "AU",
-     "limit": "range",
-     "numeric": 4.22,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Narrow circumbinary CO-emitting ring. The two limiting cases are Rin,min = 2.90 AU (Rout = 2.97 AU) and Rin,max = 5.50 AU (Rout = 5.54 AU), derived from the CO emitting area of 1.33 ± 0.73 AU^2.",
-     "audit": {
-      "tokens": [
-       "2.90",
-       "5.54"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2013A&A...549A..28K"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "B[e] supergiant",
-    "bibcode": "2013A&A...549A..28K"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "gl-2103",
-   "status": "curated",
-   "names_seen": [
-    "GL 2103"
-   ],
-   "found_in": [
-    "1984A&A...138..194U"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "GL 2103",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "GL 2103",
-   "params": [
-    {
-     "target": "GL 2103",
-     "param": "distance",
-     "value": "4.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 4.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance",
-     "audit": {
-      "tokens": [
-       "4.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2103",
-     "param": "systemic_velocity",
-     "value": "45",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 45,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "LSR",
-     "audit": {
-      "tokens": [
-       "45"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2103",
-     "param": "luminosity",
-     "value": "3x10^5",
-     "unit": "L_sun",
-     "limit": "approx",
-     "numeric": 5.48,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "exponent garbled in the source text ('310° Lo'); read as 3e5",
-     "audit": {
-      "tokens": [
-       "3",
-       "105"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2103",
-     "param": "initial_mass",
-     "value": "30",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 30,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "30"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "gl-2139",
-   "status": "curated",
-   "names_seen": [
-    "GL 2139"
-   ],
-   "found_in": [
-    "1984A&A...138..194U"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "GL 2139",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "GL 2139",
-   "params": [
-    {
-     "target": "GL 2139",
-     "param": "distance",
-     "value": "4.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 4.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance",
-     "audit": {
-      "tokens": [
-       "4.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2139",
-     "param": "systemic_velocity",
-     "value": "42",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 42,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "LSR",
-     "audit": {
-      "tokens": [
-       "42"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2139",
-     "param": "luminosity",
-     "value": "4x10^5",
-     "unit": "L_sun",
-     "limit": "approx",
-     "numeric": 5.6,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "exponent garbled in the source text ('410° Lo'); read as 4e5",
-     "audit": {
-      "tokens": [
-       "4",
-       "105"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2139",
-     "param": "initial_mass",
-     "value": "30",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 30,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "30"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2139",
-     "param": "spectral_type",
-     "value": "M8",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Hansen and Blanco, 1975",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "gl-2999",
-   "status": "curated",
-   "names_seen": [
-    "GL 2999"
-   ],
-   "found_in": [
-    "1984A&A...138..194U"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "GL 2999",
-   "type": "Red supergiant",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "GL 2999",
-   "params": [
-    {
-     "target": "GL 2999",
-     "param": "spectral_type",
-     "value": "M2 II",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Cohen and Kuhi, 1977",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2999",
-     "param": "systemic_velocity",
-     "value": "-50",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -50,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Table 3 stellar velocity",
-     "audit": {
-      "tokens": [
-       "50"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2999",
-     "param": "distance",
-     "value": "4.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 4.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance",
-     "audit": {
-      "tokens": [
-       "4.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2999",
-     "param": "initial_mass",
-     "value": "15",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 15,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "15"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    },
-    {
-     "target": "GL 2999",
-     "param": "luminosity",
-     "value": "7x10^4",
-     "unit": "L_sun",
-     "limit": "approx",
-     "numeric": 4.85,
-     "origin": "adopted",
-     "cited": "Cohen and Kuhi, 1977",
-     "note": "Table 3; exponent garbled in the source text ('7x10\" §'); read as 7e4",
-     "audit": {
-      "tokens": [
-       "7",
-       "104"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1984A&A...138..194U"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "M2 II",
-    "bibcode": "1984A&A...138..194U"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "gm103",
-   "status": "curated",
-   "names_seen": [
-    "GM103"
-   ],
-   "found_in": [
-    "2010AJ....139.1553V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "GM103",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "GM103",
-   "params": [
-    {
-     "target": "GM103",
-     "param": "spectral_type",
-     "value": "late-M",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Groenewegen & Blommaert (1998)",
-     "note": "from optical spectrum",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010AJ....139.1553V"
-    },
-    {
-     "target": "GM103",
-     "param": "mass_loss_rate",
-     "value": "1e-5",
-     "unit": "M_sun yr-1",
-     "limit": "approx",
-     "numeric": 1e-05,
-     "origin": "adopted",
-     "cited": "Groenewegen et al. 1995",
-     "note": "SED modelling",
-     "audit": {
-      "tokens": [
-       "10-5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010AJ....139.1553V"
-    },
-    {
-     "target": "GM103",
-     "param": "distance",
-     "value": "60",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 60,
-     "origin": "adopted",
-     "cited": "",
-     "note": "assumed SMC distance",
-     "audit": {
-      "tokens": [
-       "60"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010AJ....139.1553V"
-    },
-    {
-     "target": "GM103",
-     "param": "spectral_type",
-     "value": "M4",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Groenewegen",
-     "note": "M4 type assumed by Groenewegen in other works; the optical spectrum of Groenewegen & Blommaert (1998) suggests a cooler, late-M type",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010AJ....139.1553V"
-    }
-   ],
-   "type_source": {
-    "from": "none"
    },
    "simbad_type": "Evolved massive star",
    "sp_class": "M"
@@ -17447,6 +16864,12 @@ window.ATLAS = {
     "HIP 94496"
    ],
    "ascii": "HD 179821",
+   "overrides": {
+    "HD 179821": {
+     "type": "Yellow hypergiant",
+     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+    }
+   },
    "params": [
     {
      "target": "AFGL 2343",
@@ -19146,7 +18569,7 @@ window.ATLAS = {
     "name": "HD 179821",
     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Yellow hypergiant",
    "sp_class": "G"
   },
   {
@@ -21765,9 +21188,11 @@ window.ATLAS = {
    "id": "hd-269858",
    "status": "curated",
    "names_seen": [
+    "HD 269858f",
     "LHA 120-S 128"
    ],
    "found_in": [
+    "1988ApJ...334..639M",
     "2013A&A...558A..17O"
    ],
    "summary": "",
@@ -21777,7 +21202,7 @@ window.ATLAS = {
    "resolved_by": "LHA 120-S 128",
    "name": "HD 269858",
    "otype": "s*b",
-   "type": "Blue supergiant",
+   "type": "LBV",
    "ra": "05 36 43.69",
    "dec": "-69 29 47.4",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20269858",
@@ -21799,7 +21224,48 @@ window.ATLAS = {
     "GSC 09167-00730"
    ],
    "ascii": "HD 269858",
+   "overrides": {
+    "HD 269858f": {
+     "simbad_query": "HD 269858",
+     "type": "LBV",
+     "reason": "The 'f' is not part of the HD designation (a note mark or text-layer error). 1988ApJ...334..639M: 'HD 35343 (S Dor) and HD 269858f (R127) are two of the three known LMC S Doradus variables'; SIMBAD gives spectral type LBV but object type blue supergiant."
+    }
+   },
    "params": [
+    {
+     "target": "HD 269858f",
+     "param": "spectral_type",
+     "value": "S Doradus variable",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Thackeray 1974; Stahl et al 1983a",
+     "note": "R127",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1988ApJ...334..639M"
+    },
+    {
+     "target": "HD 269858f",
+     "param": "distance",
+     "value": "18.35",
+     "unit": "mag (distance modulus)",
+     "limit": "none",
+     "numeric": 46.8,
+     "origin": "adopted",
+     "cited": "Reid and Strugnell 1986",
+     "note": "LMC distance modulus",
+     "audit": {
+      "tokens": [
+       "18.35"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1988ApJ...334..639M"
+    },
     {
      "target": "LHA 120-S 128",
      "param": "teff",
@@ -21875,69 +21341,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "simbad",
-    "otype": "s*b"
+    "from": "paper",
+    "name": "HD 269858f",
+    "reason": "The 'f' is not part of the HD designation (a note mark or text-layer error). 1988ApJ...334..639M: 'HD 35343 (S Dor) and HD 269858f (R127) are two of the three known LMC S Doradus variables'; SIMBAD gives spectral type LBV but object type blue supergiant."
    },
-   "simbad_type": "Blue supergiant",
-   "sp_class": null
-  },
-  {
-   "id": "hd-269858f",
-   "status": "curated",
-   "names_seen": [
-    "HD 269858f"
-   ],
-   "found_in": [
-    "1988ApJ...334..639M"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "HD 269858f",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "HD 269858f",
-   "params": [
-    {
-     "target": "HD 269858f",
-     "param": "spectral_type",
-     "value": "S Doradus variable",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Thackeray 1974; Stahl et al 1983a",
-     "note": "R127",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...334..639M"
-    },
-    {
-     "target": "HD 269858f",
-     "param": "distance",
-     "value": "18.35",
-     "unit": "mag (distance modulus)",
-     "limit": "none",
-     "numeric": 46.8,
-     "origin": "adopted",
-     "cited": "Reid and Strugnell 1986",
-     "note": "LMC distance modulus",
-     "audit": {
-      "tokens": [
-       "18.35"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...334..639M"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "LBV",
    "sp_class": null
   },
   {
@@ -22341,9 +21749,11 @@ window.ATLAS = {
    "id": "hd-327083",
    "status": "curated",
    "names_seen": [
-    "HD 327083"
+    "HD 327083",
+    "He 3-1359"
    ],
    "found_in": [
+    "1988ApJ...324.1071M",
     "2015ApJ...800L..20K",
     "2018MNRAS.480..320M",
     "2026A&A...706A.309C"
@@ -22377,7 +21787,69 @@ window.ATLAS = {
     "TIC 189167200"
    ],
    "ascii": "HD 327083",
+   "overrides": {
+    "He 3-1359": {
+     "simbad_query": "HD 327083",
+     "reason": "1988ApJ...324.1071M: 'He 3-1359 (HD 327083, MWC 873) is a P Cygni star of relatively late spectral type'; SIMBAD writes the Henize name 'Hen 3-1359'."
+    },
+    "HD 327083": {
+     "type": "B[e] supergiant",
+     "reason": "2026A&A...706A.309C, running head: 'The B[e] supergiant HD 327083'; SIMBAD lists a blue supergiant."
+    }
+   },
    "params": [
+    {
+     "target": "He 3-1359",
+     "param": "spectral_type",
+     "value": "~B8",
+     "unit": "",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Carlson and Henize 1979",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1988ApJ...324.1071M"
+    },
+    {
+     "target": "He 3-1359",
+     "param": "distance",
+     "value": "2",
+     "unit": "kpc",
+     "limit": "lower",
+     "numeric": 2,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1988ApJ...324.1071M"
+    },
+    {
+     "target": "He 3-1359",
+     "param": "expansion_velocity",
+     "value": "216",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 216,
+     "origin": "adopted",
+     "cited": "",
+     "note": "shell expansion velocity",
+     "audit": {
+      "tokens": [
+       "216"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1988ApJ...324.1071M"
+    },
     {
      "target": "HD 327083",
      "param": "teff",
@@ -22916,11 +22388,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "spectral_type",
-    "value": "B[e]SG",
-    "bibcode": "2015ApJ...800L..20K"
+    "from": "paper",
+    "name": "HD 327083",
+    "reason": "2026A&A...706A.309C, running head: 'The B[e] supergiant HD 327083'; SIMBAD lists a blue supergiant."
    },
-   "simbad_type": "Blue supergiant",
+   "simbad_type": "B[e] supergiant",
    "sp_class": "F"
   },
   {
@@ -26852,11 +26324,13 @@ window.ATLAS = {
    "id": "hd-94878",
    "status": "curated",
    "names_seen": [
-    "GG Car"
+    "GG Car",
+    "GGCar"
    ],
    "found_in": [
     "1988ApJ...324.1071M",
     "1996ApJ...470..597M",
+    "2013A&A...549A..28K",
     "2013A&A...558A..17O",
     "2018MNRAS.480..320M"
    ],
@@ -26889,6 +26363,13 @@ window.ATLAS = {
     "HIP 53444"
    ],
    "ascii": "HD 94878",
+   "overrides": {
+    "GGCar": {
+     "simbad_query": "GG Car",
+     "type": "B[e] supergiant",
+     "reason": "The paper writes 'GGCar' (keywords: 'GG Car'), which SIMBAD does not resolve. 2013A&A...549A..28K: 'the eccentric binary system GGCar, whose primary component is proposed to be a B[e] supergiant'; SIMBAD lists a double star (**)."
+    }
+   },
    "params": [
     {
      "target": "GG Car",
@@ -27013,6 +26494,149 @@ window.ATLAS = {
      "bibcode": "1996ApJ...470..597M",
      "multiplicity": "binary",
      "key_number": "P ≈ 31.020 d"
+    },
+    {
+     "target": "GGCar",
+     "param": "spectral_type",
+     "value": "B[e] supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Lamers et al. 1998",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2013A&A...549A..28K"
+    },
+    {
+     "target": "GGCar",
+     "param": "teff",
+     "value": "23000",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 23000,
+     "origin": "adopted",
+     "cited": "Marchiano et al. 2012",
+     "note": "primary; ± 2000",
+     "audit": {
+      "tokens": [
+       "23000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2013A&A...549A..28K"
+    },
+    {
+     "target": "GGCar",
+     "param": "luminosity",
+     "value": "2.6e5",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 5.41,
+     "origin": "adopted",
+     "cited": "Marchiano et al. 2012",
+     "note": "primary; ± 1.0e5",
+     "audit": {
+      "tokens": [
+       "2.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2013A&A...549A..28K"
+    },
+    {
+     "target": "GGCar",
+     "param": "radius",
+     "value": "32",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 32,
+     "origin": "adopted",
+     "cited": "Marchiano et al. 2012",
+     "note": "primary; ± 8",
+     "audit": {
+      "tokens": [
+       "32"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2013A&A...549A..28K"
+    },
+    {
+     "target": "GGCar",
+     "param": "current_mass",
+     "value": "26",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 26,
+     "origin": "adopted",
+     "cited": "Marchiano et al. 2012",
+     "note": "primary; ± 4; secondary ≃ 12 ± 2 M_sun",
+     "audit": {
+      "tokens": [
+       "26"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2013A&A...549A..28K"
+    },
+    {
+     "target": "GGCar",
+     "param": "distance",
+     "value": "5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5,
+     "origin": "adopted",
+     "cited": "Marchiano et al. 2012",
+     "note": "± 1",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2013A&A...549A..28K"
+    },
+    {
+     "target": "GGCar",
+     "param": "binarity",
+     "value": "eccentric binary, P = 31.033 ± 0.008 d, A = 0.65 ± 0.04 AU",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Marchiano et al. 2012",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2013A&A...549A..28K",
+     "multiplicity": "binary",
+     "key_number": null
+    },
+    {
+     "target": "GGCar",
+     "param": "shell_size",
+     "value": "2.90-5.54",
+     "unit": "AU",
+     "limit": "range",
+     "numeric": 4.22,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Narrow circumbinary CO-emitting ring. The two limiting cases are Rin,min = 2.90 AU (Rout = 2.97 AU) and Rin,max = 5.50 AU (Rout = 5.54 AU), derived from the CO emitting area of 1.33 ± 0.73 AU^2.",
+     "audit": {
+      "tokens": [
+       "2.90",
+       "5.54"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2013A&A...549A..28K"
     },
     {
      "target": "GG Car",
@@ -27177,11 +26801,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "spectral_type",
-    "value": "B[e]",
-    "bibcode": "1996ApJ...470..597M"
+    "from": "paper",
+    "name": "GGCar",
+    "reason": "The paper writes 'GGCar' (keywords: 'GG Car'), which SIMBAD does not resolve. 2013A&A...549A..28K: 'the eccentric binary system GGCar, whose primary component is proposed to be a B[e] supergiant'; SIMBAD lists a double star (**)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "B[e] supergiant",
    "sp_class": "B"
   },
   {
@@ -27610,144 +27234,6 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
-   "id": "he-3-1359",
-   "status": "curated",
-   "names_seen": [
-    "He 3-1359"
-   ],
-   "found_in": [
-    "1988ApJ...324.1071M"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "He 3-1359",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "He 3-1359",
-   "params": [
-    {
-     "target": "He 3-1359",
-     "param": "spectral_type",
-     "value": "~B8",
-     "unit": "",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Carlson and Henize 1979",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...324.1071M"
-    },
-    {
-     "target": "He 3-1359",
-     "param": "distance",
-     "value": "2",
-     "unit": "kpc",
-     "limit": "lower",
-     "numeric": 2,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...324.1071M"
-    },
-    {
-     "target": "He 3-1359",
-     "param": "expansion_velocity",
-     "value": "216",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 216,
-     "origin": "adopted",
-     "cited": "",
-     "note": "shell expansion velocity",
-     "audit": {
-      "tokens": [
-       "216"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...324.1071M"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "hen-s12",
-   "status": "curated",
-   "names_seen": [
-    "Hen S12"
-   ],
-   "found_in": [
-    "1988ApJ...334..639M"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Hen S12",
-   "type": "B[e] supergiant",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "Hen S12",
-   "params": [
-    {
-     "target": "Hen S12",
-     "param": "spectral_type",
-     "value": "B[e] supergiant",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Zickgraf et al. 1986",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...334..639M"
-    },
-    {
-     "target": "Hen S12",
-     "param": "distance",
-     "value": "18.35",
-     "unit": "mag (distance modulus)",
-     "limit": "none",
-     "numeric": 46.8,
-     "origin": "adopted",
-     "cited": "Reid and Strugnell 1986",
-     "note": "LMC distance modulus",
-     "audit": {
-      "tokens": [
-       "18.35"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...334..639M"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "B[e] supergiant",
-    "bibcode": "1988ApJ...334..639M"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
    "id": "hs80-b416",
    "status": "curated",
    "names_seen": [
@@ -28048,228 +27534,6 @@ window.ATLAS = {
    ],
    "type_source": {
     "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "iras-05280-6910",
-   "status": "curated",
-   "names_seen": [
-    "IRAS 05280−6910"
-   ],
-   "found_in": [
-    "2016MNRAS.462.2995M"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "IRAS 05280−6910",
-   "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "IRAS 05280−6910",
-   "params": [
-    {
-     "target": "IRAS 05280−6910",
-     "param": "teff",
-     "value": "3000",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 3000,
-     "origin": "adopted",
-     "cited": "Boyer et al. 2010",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "3000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "luminosity",
-     "value": "2.2e5",
-     "unit": "L_sun",
-     "limit": "none",
-     "numeric": 5.342,
-     "origin": "adopted",
-     "cited": "Boyer et al. 2010",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "2.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "radius",
-     "value": "1.21e14",
-     "unit": "cm",
-     "limit": "none",
-     "numeric": 1738,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "=1738 R_sun, computed from luminosity and Teff; numeric in R_sun",
-     "audit": {
-      "tokens": [
-       "1.21"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "mass_loss_rate",
-     "value": "3e-4",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 0.0003,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "gas mass-loss rate from SED+CO modelling, gas-to-dust 500",
-     "audit": {
-      "tokens": [
-       "3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "mass_loss_rate",
-     "value": "1e-3",
-     "unit": "M_sun yr-1",
-     "limit": "approx",
-     "numeric": 0.001,
-     "origin": "adopted",
-     "cited": "Boyer et al. (2010)",
-     "note": "IR-based, Table 4",
-     "audit": {
-      "tokens": [
-       "10-3"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "expansion_velocity",
-     "value": "17",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 17,
-     "origin": "adopted",
-     "cited": "Marshall et al. 2004",
-     "note": "from OH maser",
-     "audit": {
-      "tokens": [
-       "17"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "systemic_velocity",
-     "value": "270",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 270,
-     "origin": "adopted",
-     "cited": "Marshall et al. 2004",
-     "note": "LMC systemic velocity",
-     "audit": {
-      "tokens": [
-       "270"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "distance",
-     "value": "50",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 50,
-     "origin": "adopted",
-     "cited": "Pietrzynski et al. 2013",
-     "note": "LMC distance",
-     "audit": {
-      "tokens": [
-       "50"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "spectral_type",
-     "value": "RSG",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "mass_loss_rate",
-     "value": "5e-7",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 5e-07,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "dust mass-loss rate, Sect. 5.3",
-     "audit": {
-      "tokens": [
-       "5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    },
-    {
-     "target": "IRAS 05280−6910",
-     "param": "mass_loss_rate",
-     "value": "2e-4",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 0.0002,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "gas mass-loss rate quoted in Sect. 5.3 for the gas-input budget",
-     "audit": {
-      "tokens": [
-       "2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016MNRAS.462.2995M"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "RSG",
-    "bibcode": "2016MNRAS.462.2995M"
    },
    "simbad_type": "Evolved massive star",
    "sp_class": null
@@ -28746,6 +28010,326 @@ window.ATLAS = {
    "sp_class": null
   },
   {
+   "id": "iras-19040+0817",
+   "status": "curated",
+   "names_seen": [
+    "MGE 042.0787+00.5084"
+   ],
+   "found_in": [
+    "2019MNRAS.482.1651B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "IRAS 19040+0817",
+   "resolved_by": "MGE G042.0787+00.5084",
+   "name": "MGE 042.0787+00.5084",
+   "otype": "LP?",
+   "type": "LBV candidate",
+   "ra": "19 06 24.56",
+   "dec": "+08 22 01.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2019040%2B0817",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J19062457+0822015",
+    "AKARI-IRC-V1 J1906245+082201",
+    "Gaia DR2 4307460432455822976",
+    "Gaia DR3 4307460432455822976",
+    "IRAS 19040+0817",
+    "MGE G042.0787+00.5084",
+    "TIC 196042957",
+    "[GKF2010] MN101"
+   ],
+   "overrides": {
+    "MGE 042.0787+00.5084": {
+     "simbad_query": "MGE G042.0787+00.5084",
+     "name": "MGE 042.0787+00.5084",
+     "type": "LBV candidate",
+     "reason": "SIMBAD writes the Mizuno et al. (2010) name with a G ('MGE G042.0787+00.5084', main identifier IRAS 19040+0817); its position is 0.5\" from the paper's (RA, Dec.) = (19h06m24.57s, +08d22m01.9s). Type: 'the recently identified candidate LBV MGE 042.0787+00.5084' (abstract); SIMBAD lists LP?."
+    }
+   },
+   "ascii": "MGE 042.0787+00.5084",
+   "params": [
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "spectral_type",
+     "value": "candidate LBV",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Flagey et al. 2014",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "distance",
+     "value": "2.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 2.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "adopted conservative compromise distance",
+     "audit": {
+      "tokens": [
+       "2.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "distance",
+     "value": "1.2",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.2,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "near kinematic distance",
+     "audit": {
+      "tokens": [
+       "1.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "distance",
+     "value": "11.4",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 11.4,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "far kinematic distance",
+     "audit": {
+      "tokens": [
+       "11.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "distance",
+     "value": "3.8",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 3.8,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Gaia DR2 Bayesian geometric distance, +2.2/-1.3",
+     "audit": {
+      "tokens": [
+       "3.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "systemic_velocity",
+     "value": "15.4",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 15.4,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "LSR velocity of the molecular structure",
+     "audit": {
+      "tokens": [
+       "15.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "expansion_velocity",
+     "value": "3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "best-fitting LIME model A",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "expansion_velocity",
+     "value": "1.2-1.4",
+     "unit": "km s-1",
+     "limit": "range",
+     "numeric": 1.3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from PV diagrams; coarse lower limit",
+     "audit": {
+      "tokens": [
+       "1.2",
+       "1.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "mass_loss_rate",
+     "value": "0.8-1.2e-5",
+     "unit": "M_sun yr-1",
+     "limit": "range",
+     "numeric": 1e-05,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "average over dynamical age, d=2.5 kpc",
+     "audit": {
+      "tokens": [
+       "0.8",
+       "1.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "shell_mass",
+     "value": "0.6",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 0.6,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "total molecular gas mass, ±0.1, d=2.5 kpc",
+     "audit": {
+      "tokens": [
+       "0.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "shell_size",
+     "value": "0.18",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "deprojected torus radius at 2.5 kpc; angular size 35\"x21\"",
+     "audit": {
+      "tokens": [
+       "0.18"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "age",
+     "value": "6e4",
+     "unit": "yr",
+     "limit": "none",
+     "numeric": 60000,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dynamical age of torus",
+     "audit": {
+      "tokens": [
+       "6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "distance",
+     "value": "10",
+     "unit": "kpc",
+     "limit": "approx",
+     "numeric": 10,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "larger possible distance considered (e.g. 10 kpc), deemed less likely",
+     "audit": {
+      "tokens": [
+       "10"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "shell_mass",
+     "value": "9.6",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 9.6,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "molecular gas mass of torus if d = 10 kpc, ±1.6",
+     "audit": {
+      "tokens": [
+       "9.6"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    },
+    {
+     "target": "MGE 042.0787+00.5084",
+     "param": "age",
+     "value": "2.4e5",
+     "unit": "yr",
+     "limit": "none",
+     "numeric": 240000,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dynamical age if d = 10 kpc, Vexp = 3 km/s",
+     "audit": {
+      "tokens": [
+       "2.4"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2019MNRAS.482.1651B"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "MGE 042.0787+00.5084",
+    "reason": "SIMBAD writes the Mizuno et al. (2010) name with a G ('MGE G042.0787+00.5084', main identifier IRAS 19040+0817); its position is 0.5\" from the paper's (RA, Dec.) = (19h06m24.57s, +08d22m01.9s). Type: 'the recently identified candidate LBV MGE 042.0787+00.5084' (abstract); SIMBAD lists LP?."
+   },
+   "simbad_type": "LBV candidate",
+   "sp_class": null
+  },
+  {
    "id": "iras-19312+1950",
    "status": "curated",
    "names_seen": [
@@ -29119,12 +28703,703 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
+   "id": "iras-20298+4011",
+   "status": "curated",
+   "names_seen": [
+    "G79.29+0.46"
+   ],
+   "found_in": [
+    "2008ApJ...681..355R",
+    "2010ApJ...713..429J",
+    "2014A&A...564A..21R",
+    "2014ApJ...784L..21P"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "IRAS 20298+4011",
+   "resolved_by": "IRAS 20298+4011",
+   "name": "G79.29+0.46",
+   "otype": "LP?",
+   "type": "LBV candidate",
+   "ra": "20 31 42.28",
+   "dec": "+40 21 59.0",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2020298%2B4011",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J20314228+4021591",
+    "GAL 079.29+00.46",
+    "GRS G079.29 +00.46",
+    "Gaia DR2 2067716793824240256",
+    "Gaia DR3 2067716793824240256",
+    "HBHA 4203-09",
+    "IRAS 20298+4011",
+    "G79.29+0.46*",
+    "[KP71] 33",
+    "StRS 368",
+    "TIC 16738938",
+    "UCAC4 652-091070",
+    "WISE J203142.22+402159.0",
+    "WISEA J203142.28+402159.1",
+    "[HWL94] 2-5"
+   ],
+   "overrides": {
+    "G79.29+0.46": {
+     "simbad_query": "IRAS 20298+4011",
+     "name": "G79.29+0.46",
+     "type": "LBV candidate",
+     "reason": "The papers name the star by its nebula: 2014A&A...564A..21R gives 'the exciting star, at (RA, Dec.) = (20h31m42.29s; +40d21m59.1s)', 0.07\" from IRAS 20298+4011, which SIMBAD also lists as 'NAME G79.29+0.46*'. Type: 'an LBV-candidate located at the centre of two concentric infrared rings' (2014A&A...564A..21R); SIMBAD lists LP?."
+    }
+   },
+   "ascii": "G79.29+0.46",
+   "params": [
+    {
+     "target": "G79.29+0.46",
+     "param": "spectral_type",
+     "value": "LBV candidate",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Clark et al. 2005",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "distance",
+     "value": "1.7",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.7,
+     "origin": "adopted",
+     "cited": "Massey & Thompson 1991",
+     "note": "assumed distance (Cygnus OB2)",
+     "audit": {
+      "tokens": [
+       "1.7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "distance",
+     "value": "2",
+     "unit": "kpc",
+     "limit": "approx",
+     "numeric": 2,
+     "origin": "adopted",
+     "cited": "Voors et al. 2000",
+     "note": "range 1-4 kpc",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "luminosity",
+     "value": ">1e5",
+     "unit": "L_sun",
+     "limit": "lower",
+     "numeric": 5,
+     "origin": "adopted",
+     "cited": "Waters et al. 1996; Voors et al. 2000",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "105"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "mass_loss_rate",
+     "value": "> 1e-6",
+     "unit": "M_sun yr-1",
+     "limit": "lower",
+     "numeric": 1e-06,
+     "origin": "adopted",
+     "cited": "Waters et al. 1996; Voors et al. 2000",
+     "note": "current",
+     "audit": {
+      "tokens": [
+       "10-6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "mass_loss_rate",
+     "value": "5e-4",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 0.0005,
+     "origin": "adopted",
+     "cited": "Waters et al. 1996",
+     "note": "past high mass-loss epoch that formed the detached shell",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "shell_mass",
+     "value": "14",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 14,
+     "origin": "adopted",
+     "cited": "Waters et al. 1996",
+     "note": "from IRAS dust shell",
+     "audit": {
+      "tokens": [
+       "14"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "shell_size",
+     "value": "3.2",
+     "unit": "arcmin",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Wendker et al. 1991",
+     "note": "ring diameter",
+     "audit": {
+      "tokens": [
+       "3.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "systemic_velocity",
+     "value": "-3",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": -3,
+     "origin": "adopted",
+     "cited": "Higgs et al. 1994",
+     "note": "HI bubble LSR velocity",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "age",
+     "value": "1e3-1e4",
+     "unit": "yr",
+     "limit": "range",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "age of the shocked molecular clump / mass eruption",
+     "audit": {
+      "tokens": [
+       "103",
+       "104"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2008ApJ...681..355R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "distance",
+     "value": "1.7",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.7,
+     "origin": "adopted",
+     "cited": "Rizzo et al. 2008b",
+     "note": "Paper I",
+     "audit": {
+      "tokens": [
+       "1.7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "luminosity",
+     "value": ">1e5",
+     "unit": "L_sun",
+     "limit": "lower",
+     "numeric": 5,
+     "origin": "adopted",
+     "cited": "Waters et al. 1996",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "105"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "expansion_velocity",
+     "value": "94-110",
+     "unit": "km s-1",
+     "limit": "range",
+     "numeric": 102,
+     "origin": "adopted",
+     "cited": "Waters et al. 1996",
+     "note": "stellar wind velocity",
+     "audit": {
+      "tokens": [
+       "94",
+       "110"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "mass_loss_rate",
+     "value": "1e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 1e-06,
+     "origin": "adopted",
+     "cited": "Waters et al. 1996",
+     "note": "current mass-loss rate",
+     "audit": {
+      "tokens": [
+       "10-6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "mass_loss_rate",
+     "value": "5e-4",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 0.0005,
+     "origin": "adopted",
+     "cited": "Waters et al. 1996",
+     "note": "past high mass-loss epoch that formed the detached shell",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "teff",
+     "value": "10000-30000",
+     "unit": "K",
+     "limit": "range",
+     "numeric": 20000,
+     "origin": "adopted",
+     "cited": "",
+     "note": "poorly constrained",
+     "audit": {
+      "tokens": [
+       "10000",
+       "30000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "shell_size",
+     "value": "3.7",
+     "unit": "arcmin",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "inner dust nebula diameter, ~1.8 pc",
+     "audit": {
+      "tokens": [
+       "3.7"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "shell_size",
+     "value": "6.8",
+     "unit": "arcmin",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "outer 24 µm shell diameter, ~3.4 pc",
+     "audit": {
+      "tokens": [
+       "6.8"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "age",
+     "value": "1e3-1e4",
+     "unit": "yr",
+     "limit": "range",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Rizzo et al. 2008b",
+     "note": "age of the nebula",
+     "audit": {
+      "tokens": [
+       "103",
+       "104"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "shell_mass",
+     "value": "15",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 15,
+     "origin": "adopted",
+     "cited": "Higgs et al. (1994)",
+     "note": "ionized shell of swept-up interstellar material",
+     "audit": {
+      "tokens": [
+       "15"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "luminosity",
+     "value": "1-2e5",
+     "unit": "L_sun",
+     "limit": "range",
+     "numeric": 5.18,
+     "origin": "adopted",
+     "cited": "",
+     "note": "range assumed for G0 estimate",
+     "audit": {
+      "tokens": [
+       "1",
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "teff",
+     "value": "15000-30000",
+     "unit": "K",
+     "limit": "range",
+     "numeric": 22500,
+     "origin": "adopted",
+     "cited": "",
+     "note": "range assumed for G0 estimate",
+     "audit": {
+      "tokens": [
+       "15000",
+       "30000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "shell_size",
+     "value": "3.2",
+     "unit": "arcmin",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Rizzo et al. 2008b",
+     "note": "diameter of CO ring-like structure (Paper I)",
+     "audit": {
+      "tokens": [
+       "3.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "shell_size",
+     "value": "1",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "distance of the 24 µm inner shell to the star, assumed for G0",
+     "audit": {
+      "tokens": [
+       "1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010ApJ...713..429J"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "spectral_type",
+     "value": "LBV candidate",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2014A&A...564A..21R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "distance",
+     "value": "1.4",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.4,
+     "origin": "this_paper",
+     "cited": "Rygl et al. 2012",
+     "note": "Distance adopted after discussing the IRDC and the nebula lying at similar distances",
+     "audit": {
+      "tokens": [
+       "1.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2014A&A...564A..21R"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "distance",
+     "value": "1.4",
+     "unit": "kpc",
+     "limit": "approx",
+     "numeric": 1.4,
+     "origin": "adopted",
+     "cited": "Rizzo et al. 2014",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2014ApJ...784L..21P"
+    },
+    {
+     "target": "G79.29+0.46",
+     "param": "spectral_type",
+     "value": "LBV candidate",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2014ApJ...784L..21P"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "G79.29+0.46",
+    "reason": "The papers name the star by its nebula: 2014A&A...564A..21R gives 'the exciting star, at (RA, Dec.) = (20h31m42.29s; +40d21m59.1s)', 0.07\" from IRAS 20298+4011, which SIMBAD also lists as 'NAME G79.29+0.46*'. Type: 'an LBV-candidate located at the centre of two concentric infrared rings' (2014A&A...564A..21R); SIMBAD lists LP?."
+   },
+   "simbad_type": "LBV candidate",
+   "sp_class": null
+  },
+  {
+   "id": "iras-f00486-7308",
+   "status": "curated",
+   "names_seen": [
+    "GM103"
+   ],
+   "found_in": [
+    "2010AJ....139.1553V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "IRAS F00486-7308",
+   "resolved_by": "IRAS F00486-7308",
+   "name": "GM103",
+   "otype": "Mi*",
+   "type": "Red supergiant candidate",
+   "ra": "00 50 30.63",
+   "dec": "-72 51 29.8",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%20F00486-7308",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J00503062-7251298",
+    "AKARI-IRC-V1 J0050305-725130",
+    "DCMC J005030.70-725129.6",
+    "Gaia DR2 4688960902568226432",
+    "Gaia DR3 4688960902568226432",
+    "IRAS F00486-7308",
+    "LI-SMC 65",
+    "MSX SMC 126",
+    "GM 103",
+    "OGLE J005030.57-725129.5",
+    "OGLE SMC-LPV-8384",
+    "OGLE SMC-SC5 219935",
+    "SSTISAGEMA J005030.59-725129.9",
+    "TIC 181055903",
+    "WISE J005030.62-725129.8"
+   ],
+   "overrides": {
+    "GM103": {
+     "simbad_query": "IRAS F00486-7308",
+     "name": "GM103",
+     "type": "Red supergiant candidate",
+     "reason": "2010AJ....139.1553V, Table 1, #4: GM103, alternative name IRAS00486-7308, object type RSG, at 0 50 30.62 -72 51 29.9; SIMBAD lists it as IRAS F00486-7308, 0.1\" away. Type: the table says RSG, but the text places it near the AGB maximum ('a luminosity near the AGB maximum'), and SIMBAD lists a Mira (M8 II); kept as a candidate."
+    }
+   },
+   "ascii": "GM103",
+   "params": [
+    {
+     "target": "GM103",
+     "param": "spectral_type",
+     "value": "late-M",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Groenewegen & Blommaert (1998)",
+     "note": "from optical spectrum",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2010AJ....139.1553V"
+    },
+    {
+     "target": "GM103",
+     "param": "mass_loss_rate",
+     "value": "1e-5",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 1e-05,
+     "origin": "adopted",
+     "cited": "Groenewegen et al. 1995",
+     "note": "SED modelling",
+     "audit": {
+      "tokens": [
+       "10-5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010AJ....139.1553V"
+    },
+    {
+     "target": "GM103",
+     "param": "distance",
+     "value": "60",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 60,
+     "origin": "adopted",
+     "cited": "",
+     "note": "assumed SMC distance",
+     "audit": {
+      "tokens": [
+       "60"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010AJ....139.1553V"
+    },
+    {
+     "target": "GM103",
+     "param": "spectral_type",
+     "value": "M4",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Groenewegen",
+     "note": "M4 type assumed by Groenewegen in other works; the optical spectrum of Groenewegen & Blommaert (1998) suggests a cooler, late-M type",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2010AJ....139.1553V"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "GM103",
+    "reason": "2010AJ....139.1553V, Table 1, #4: GM103, alternative name IRAS00486-7308, object type RSG, at 0 50 30.62 -72 51 29.9; SIMBAD lists it as IRAS F00486-7308, 0.1\" away. Type: the table says RSG, but the text places it near the AGB maximum ('a luminosity near the AGB maximum'), and SIMBAD lists a Mira (M8 II); kept as a candidate."
+   },
+   "simbad_type": "Red supergiant candidate",
+   "sp_class": "M"
+  },
+  {
    "id": "irc-+00389",
    "status": "curated",
    "names_seen": [
-    "MDI2009 GLIMPSE13 1"
+    "MDI2009 GLIMPSE13 1",
+    "Mc13-5"
    ],
    "found_in": [
+    "2010PASJ...62..391D",
     "2012A&A...541A..36V"
    ],
    "summary": "",
@@ -29134,7 +29409,7 @@ window.ATLAS = {
    "resolved_by": "MDI2009 GLIMPSE13 1",
    "name": "IRC +00389",
    "otype": "AB*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant candidate",
    "ra": "18 53 52.48",
    "dec": "+00 39 31.3",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRC%20%2B00389",
@@ -29155,7 +29430,32 @@ window.ATLAS = {
     "[MDI2009] GLIMPSE13 1"
    ],
    "ascii": "IRC +00389",
+   "overrides": {
+    "Mc13-5": {
+     "simbad_query": "2MASS J18535249+0039313",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc13-5 is 2MASS 18535249+0039313; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars.",
+     "type": "Red supergiant candidate"
+    }
+   },
    "params": [
+    {
+     "target": "Mc13-5",
+     "param": "systemic_velocity",
+     "value": "72.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 72.3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO Vlsr, Table 1",
+     "audit": {
+      "tokens": [
+       "72.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
     {
      "target": "MDI2009 GLIMPSE13 1",
      "param": "systemic_velocity",
@@ -29210,9 +29510,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "Mc13-5",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc13-5 is 2MASS 18535249+0039313; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant candidate",
    "sp_class": "M"
   },
   {
@@ -31894,9 +32196,11 @@ window.ATLAS = {
    "id": "irc-10414",
    "status": "curated",
    "names_seen": [
+    "GL 2139",
     "IRC-10414"
    ],
    "found_in": [
+    "1984A&A...138..194U",
     "2006A&AT...25..399P",
     "2014MNRAS.437..843G"
    ],
@@ -31929,7 +32233,102 @@ window.ATLAS = {
     "[LBR81] B182027.88-134422.5"
    ],
    "ascii": "IRC -10414",
+   "overrides": {
+    "GL 2139": {
+     "simbad_query": "AFGL 2139",
+     "reason": "1984A&A...138..194U: 'GL2139 (IRC -10414), (l=17.55, b= -0.13)'; SIMBAD resolves AFGL 2139 and IRC -10414 to the same object (M7 I)."
+    }
+   },
    "params": [
+    {
+     "target": "GL 2139",
+     "param": "distance",
+     "value": "4.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 4.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance",
+     "audit": {
+      "tokens": [
+       "4.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2139",
+     "param": "systemic_velocity",
+     "value": "42",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 42,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "LSR",
+     "audit": {
+      "tokens": [
+       "42"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2139",
+     "param": "luminosity",
+     "value": "4x10^5",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 5.6,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "exponent garbled in the source text ('410° Lo'); read as 4e5",
+     "audit": {
+      "tokens": [
+       "4",
+       "105"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2139",
+     "param": "initial_mass",
+     "value": "30",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 30,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "30"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2139",
+     "param": "spectral_type",
+     "value": "M8",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Hansen and Blanco, 1975",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
     {
      "target": "IRC-10414",
      "param": "distance",
@@ -32565,117 +32964,203 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
-   "id": "k-cep",
+   "id": "irc-10447",
    "status": "curated",
    "names_seen": [
-    "k Cep"
+    "St2-03",
+    "Stephenson 2 DFK 2"
    ],
    "found_in": [
-    "2000ApJ...538..801T"
+    "2010PASJ...62..391D",
+    "2012A&A...541A..36V"
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "k Cep",
+   "resolved": true,
+   "simbad_id": "IRC -10447",
+   "resolved_by": "2MASS J18391961-0600408",
+   "name": "Stephenson 2 DFK 2",
+   "otype": "s*r",
    "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "k Cep",
+   "ra": "18 39 19.60",
+   "dec": "-06 00 40.7",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRC%20-10447",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391961-0600408",
+    "Cl Stephenson 2 2",
+    "Stephenson 2 DFK 2",
+    "DENIS J183919.6-060040",
+    "Gaia DR2 4253086661900000384",
+    "Gaia DR3 4253086661900000384",
+    "IRAS 18366-0603",
+    "IRC -10447",
+    "MSX6C G026.2038-00.0574",
+    "TIC 328281355",
+    "[DNZ2010] St2-3",
+    "[S90] 2"
+   ],
+   "overrides": {
+    "St2-03": {
+     "simbad_query": "2MASS J18391961-0600408",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-03 is 2MASS 18391961-0600408, D07 number 2 (Stephenson 2 DFK 2); SIMBAD resolves both to the same object."
+    },
+    "Stephenson 2 DFK 2": {
+     "simbad_query": "Cl* Stephenson 2 DFK 2",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 2 at 18:39:19.60 -06:00:40.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's. Name: the paper's, not SIMBAD's main identifier IRC -10447.",
+     "name": "Stephenson 2 DFK 2"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 2",
    "params": [
     {
-     "target": "k Cep",
+     "target": "St2-03",
+     "param": "systemic_velocity",
+     "value": "102.7",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 102.7,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO Vlsr, Table 1",
+     "audit": {
+      "tokens": [
+       "102.7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-03",
+     "param": "distance",
+     "value": "5.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance of Stephenson #2",
+     "audit": {
+      "tokens": [
+       "5.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-03",
      "param": "spectral_type",
-     "value": "M2 Ia",
+     "value": "M3",
      "unit": "",
      "limit": "none",
      "numeric": null,
      "origin": "adopted",
      "cited": "",
-     "note": "",
+     "note": "Table 4 note",
      "audit": {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "2000ApJ...538..801T"
+     "bibcode": "2010PASJ...62..391D"
     },
     {
-     "target": "k Cep",
-     "param": "teff",
-     "value": "3600",
-     "unit": "K",
-     "limit": "approx",
-     "numeric": 3600,
-     "origin": "adopted",
-     "cited": "",
-     "note": "model parameter assumed the same as for a Ori",
-     "audit": {
-      "tokens": [
-       "3600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2000ApJ...538..801T"
-    },
-    {
-     "target": "k Cep",
-     "param": "radius",
-     "value": "650",
-     "unit": "R_sun",
+     "target": "St2-03",
+     "param": "age",
+     "value": "17",
+     "unit": "Myr",
      "limit": "none",
-     "numeric": 650,
+     "numeric": 17,
      "origin": "adopted",
      "cited": "",
-     "note": "model parameter assumed the same as for a Ori",
+     "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
      "audit": {
       "tokens": [
-       "650"
+       "17"
       ],
       "in_paper": true
      },
-     "bibcode": "2000ApJ...538..801T"
+     "bibcode": "2010PASJ...62..391D"
     },
     {
-     "target": "k Cep",
-     "param": "current_mass",
+     "target": "Stephenson 2 DFK 2",
+     "param": "systemic_velocity",
+     "value": "101",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 101,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "LSR velocity of SiO maser peak",
+     "audit": {
+      "tokens": [
+       "101"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...541A..36V"
+    },
+    {
+     "target": "Stephenson 2 DFK 2",
+     "param": "distance",
+     "value": "5.83",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.83,
+     "origin": "adopted",
+     "cited": "Davies et al. 2007",
+     "note": "RSGC2 kinematic distance (+1.91 -0.78)",
+     "audit": {
+      "tokens": [
+       "5.83"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...541A..36V"
+    },
+    {
+     "target": "Stephenson 2 DFK 2",
+     "param": "age",
+     "value": "17",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 17,
+     "origin": "adopted",
+     "cited": "Davies et al. 2007",
+     "note": "RSGC2 cluster age ±3 (12±1 for non-rotating isochrones)",
+     "audit": {
+      "tokens": [
+       "17"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...541A..36V"
+    },
+    {
+     "target": "Stephenson 2 DFK 2",
+     "param": "initial_mass",
      "value": "15",
      "unit": "M_sun",
-     "limit": "none",
+     "limit": "approx",
      "numeric": 15,
      "origin": "adopted",
-     "cited": "",
-     "note": "model parameter assumed the same as for a Ori",
+     "cited": "Meynet & Maeder 2000",
+     "note": "RSGC2 RSGs initial masses of about 15 M_sun",
      "audit": {
       "tokens": [
        "15"
       ],
       "in_paper": true
      },
-     "bibcode": "2000ApJ...538..801T"
-    },
-    {
-     "target": "k Cep",
-     "param": "luminosity",
-     "value": "6e4",
-     "unit": "L_sun",
-     "limit": "approx",
-     "numeric": 4.78,
-     "origin": "adopted",
-     "cited": "",
-     "note": "model parameter assumed the same as for a Ori",
-     "audit": {
-      "tokens": [
-       "6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2000ApJ...538..801T"
+     "bibcode": "2012A&A...541A..36V"
     }
    ],
    "type_source": {
-    "from": "spectral_type",
-    "value": "M2 Ia",
-    "bibcode": "2000ApJ...538..801T"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": "M"
   },
   {
@@ -33709,6 +34194,77 @@ window.ATLAS = {
    "sp_class": "A"
   },
   {
+   "id": "lam-vel",
+   "status": "curated",
+   "names_seen": [
+    "A Vel"
+   ],
+   "found_in": [
+    "1994AJ....107..747G"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "* lam Vel",
+   "resolved_by": "lam Vel",
+   "name": "λ Vel",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "09 07 59.75",
+   "dec": "-43 25 57.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20lam%20Vel",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "lam Vel",
+    "2MASS J09075977-4325571",
+    "CCDM J09080-4326A",
+    "CD-42 4990",
+    "CPC 0 7024",
+    "CPD-42 3366",
+    "CSI-42 4990 21",
+    "CSV 6689",
+    "FK5 345",
+    "GC 12623",
+    "GCRV 5989",
+    "GEN# +1.00078647",
+    "GSC 07689-02617",
+    "HD 78647",
+    "HIC 44816"
+   ],
+   "overrides": {
+    "A Vel": {
+     "simbad_query": "lam Vel",
+     "reason": "1994AJ....107..747G, Table 1: 'AVel' listed as K5 Ib among the supergiants; a Vel is A0 II, lambda Vel is K4 Ib. The text layer misreads Greek letters (alpha as 'a')."
+    }
+   },
+   "ascii": "lam Vel",
+   "params": [
+    {
+     "target": "A Vel",
+     "param": "spectral_type",
+     "value": "K5 Ib",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "simbad",
+     "note": "Table 1 is garbled in the source text; mapping assumed from list order",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1994AJ....107..747G"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "K5 Ib",
+    "bibcode": "1994AJ....107..747G"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "K"
+  },
+  {
    "id": "lggs-j004229-87+410551-8",
    "status": "curated",
    "names_seen": [
@@ -34100,9 +34656,11 @@ window.ATLAS = {
    "id": "lha-115-s-18",
    "status": "curated",
    "names_seen": [
-    "LHA 115-S 18"
+    "LHA 115-S 18",
+    "S18"
    ],
    "found_in": [
+    "1996ApJ...470..597M",
     "2013A&A...558A..17O",
     "2026ApJ..1000L..49A"
    ],
@@ -34135,7 +34693,84 @@ window.ATLAS = {
     "UBV M 44234"
    ],
    "ascii": "LHA 115-S 18",
+   "overrides": {
+    "S18": {
+     "simbad_query": "LHA 115-S 18",
+     "type": "B[e] supergiant",
+     "reason": "Henize's designation, which SIMBAD lists as LHA 115-S 18 (SMC; LHA 120-S 18 is in the LMC). 2026ApJ..1000L..49A: 'High-resolution Near-Infrared Spectroscopy of the B[e] Supergiant LHA 115-S 18' (title); 1996ApJ...470..597M: 'the SMC B[e] star S18'; SIMBAD lists a blue supergiant."
+    }
+   },
    "params": [
+    {
+     "target": "S18",
+     "param": "spectral_type",
+     "value": "B[e]",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Shore et al. 1987",
+     "note": "SMC",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1996ApJ...470..597M"
+    },
+    {
+     "target": "S18",
+     "param": "expansion_velocity",
+     "value": "700",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 700,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "wind velocity from He I 2.058 um P Cygni absorption",
+     "audit": {
+      "tokens": [
+       "700"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1996ApJ...470..597M"
+    },
+    {
+     "target": "S18",
+     "param": "binarity",
+     "value": "possible companion",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Shore et al. 1987",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1996ApJ...470..597M",
+     "multiplicity": "suspected",
+     "key_number": null
+    },
+    {
+     "target": "S18",
+     "param": "expansion_velocity",
+     "value": "750",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 750,
+     "origin": "adopted",
+     "cited": "Zickgraf et al. 1989",
+     "note": "from optical Balmer and He I P Cygni absorption",
+     "audit": {
+      "tokens": [
+       "750"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1996ApJ...470..597M"
+    },
     {
      "target": "LHA 115-S 18",
      "param": "spectral_type",
@@ -34372,11 +35007,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "spectral_type",
-    "value": "B[e] supergiant",
-    "bibcode": "2026ApJ..1000L..49A"
+    "from": "paper",
+    "name": "S18",
+    "reason": "Henize's designation, which SIMBAD lists as LHA 115-S 18 (SMC; LHA 120-S 18 is in the LMC). 2026ApJ..1000L..49A: 'High-resolution Near-Infrared Spectroscopy of the B[e] Supergiant LHA 115-S 18' (title); 1996ApJ...470..597M: 'the SMC B[e] star S18'; SIMBAD lists a blue supergiant."
    },
-   "simbad_type": "Blue supergiant",
+   "simbad_type": "B[e] supergiant",
    "sp_class": "B"
   },
   {
@@ -34536,10 +35171,12 @@ window.ATLAS = {
    "id": "lha-120-s-12",
    "status": "curated",
    "names_seen": [
+    "Hen S12",
     "LHA 120-S 12",
     "LHA120-S12"
    ],
    "found_in": [
+    "1988ApJ...334..639M",
     "2010BAAA...53..123M",
     "2010MNRAS.408L...6L",
     "2013A&A...558A..17O",
@@ -34552,7 +35189,7 @@ window.ATLAS = {
    "resolved_by": "LHA 120-S 12",
    "name": "LHA 120-S 12",
    "otype": "s*b",
-   "type": "Blue supergiant",
+   "type": "B[e] supergiant",
    "ra": "04 57 36.77",
    "dec": "-67 47 37.3",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LHA%20120-S%20%2012",
@@ -34574,7 +35211,48 @@ window.ATLAS = {
     "SK -67 23"
    ],
    "ascii": "LHA 120-S 12",
+   "overrides": {
+    "Hen S12": {
+     "simbad_query": "LHA 120-S 12",
+     "type": "B[e] supergiant",
+     "reason": "Henize's designation, which SIMBAD lists as LHA 120-S 12 (LMC; LHA 115-S 12 is in the SMC); the paper's sample is of the Large Magellanic Cloud. 1988ApJ...334..639M: 'HD 38489 and Hen S12 by Stahl et al 1984a). These stars are all B[e] supergiants (Zickgraf et al 1986)'; SIMBAD lists a blue supergiant."
+    }
+   },
    "params": [
+    {
+     "target": "Hen S12",
+     "param": "spectral_type",
+     "value": "B[e] supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Zickgraf et al. 1986",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1988ApJ...334..639M"
+    },
+    {
+     "target": "Hen S12",
+     "param": "distance",
+     "value": "18.35",
+     "unit": "mag (distance modulus)",
+     "limit": "none",
+     "numeric": 46.8,
+     "origin": "adopted",
+     "cited": "Reid and Strugnell 1986",
+     "note": "LMC distance modulus",
+     "audit": {
+      "tokens": [
+       "18.35"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1988ApJ...334..639M"
+    },
     {
      "target": "LHA120-S12",
      "param": "teff",
@@ -34988,11 +35666,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "spectral_type",
-    "value": "B1 I",
-    "bibcode": "2010MNRAS.408L...6L"
+    "from": "paper",
+    "name": "Hen S12",
+    "reason": "Henize's designation, which SIMBAD lists as LHA 120-S 12 (LMC; LHA 115-S 12 is in the SMC); the paper's sample is of the Large Magellanic Cloud. 1988ApJ...334..639M: 'HD 38489 and Hen S12 by Stahl et al 1984a). These stars are all B[e] supergiants (Zickgraf et al 1986)'; SIMBAD lists a blue supergiant."
    },
-   "simbad_type": "Blue supergiant",
+   "simbad_type": "B[e] supergiant",
    "sp_class": "B"
   },
   {
@@ -36235,452 +36913,6 @@ window.ATLAS = {
    "sp_class": null
   },
   {
-   "id": "m31-2014-ds1",
-   "status": "curated",
-   "names_seen": [
-    "M31-2014-DS1"
-   ],
-   "found_in": [
-    "2026ApJ...999L..25D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "M31-2014-DS1",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "M31-2014-DS1",
-   "params": [
-    {
-     "target": "M31-2014-DS1",
-     "param": "spectral_type",
-     "value": "yellow supergiant",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "K. De et al. 2024",
-     "note": "progenitor classification",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "initial_mass",
-     "value": "12 - 13",
-     "unit": "M_sun",
-     "limit": "range",
-     "numeric": 12.5,
-     "origin": "adopted",
-     "cited": "K. De et al. 2024",
-     "note": "progenitor",
-     "audit": {
-      "tokens": [
-       "12",
-       "13"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "luminosity",
-     "value": "3.88",
-     "unit": "log L/L_sun",
-     "limit": "approx",
-     "numeric": 3.88,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "remnant central source in 2024, ≈7-8% of progenitor luminosity",
-     "audit": {
-      "tokens": [
-       "3.88"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "teff",
-     "value": "5300",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 5300,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "inner source temperature from DUSTY fit (+500 -700)",
-     "audit": {
-      "tokens": [
-       "5300"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "distance",
-     "value": "770",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 770,
-     "origin": "adopted",
-     "cited": "A. Savino et al. 2022",
-     "note": "distance to M31",
-     "audit": {
-      "tokens": [
-       "770"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "systemic_velocity",
-     "value": "-200 ± 50",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": -200,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "expected from M31 rotation curve, barycentric frame",
-     "audit": {
-      "tokens": [
-       "200",
-       "50"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "expansion_velocity",
-     "value": "100",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": 100,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "net blueshift of the molecular gas",
-     "audit": {
-      "tokens": [
-       "100"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "shell_mass",
-     "value": "0.1",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 0.1,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "molecular gas shell; dust mass ~1e-4 M_sun",
-     "audit": {
-      "tokens": [
-       "0.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "shell_size",
-     "value": "40 - 200",
-     "unit": "au",
-     "limit": "range",
-     "numeric": 120,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "dust shell; molecular gas at 40-80 au",
-     "audit": {
-      "tokens": [
-       "40",
-       "200"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "radius",
-     "value": "100",
-     "unit": "R_sun",
-     "limit": "approx",
-     "numeric": 100,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "blackbody radius of the remnant's inner heating source",
-     "audit": {
-      "tokens": [
-       "100"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "radius",
-     "value": "500",
-     "unit": "R_sun",
-     "limit": "approx",
-     "numeric": 500,
-     "origin": "adopted",
-     "cited": "D26",
-     "note": "progenitor photospheric radius",
-     "audit": {
-      "tokens": [
-       "500"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "current_mass",
-     "value": "5",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 5,
-     "origin": "adopted",
-     "cited": "D26",
-     "note": "inferred black hole mass",
-     "audit": {
-      "tokens": [
-       "5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "shell_mass",
-     "value": "1e-4",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 0.0001,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "dust mass of the shell at ≈ 40-200 au",
-     "audit": {
-      "tokens": [
-       "10-4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    },
-    {
-     "target": "M31-2014-DS1",
-     "param": "systemic_velocity",
-     "value": "-343.3",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -343.3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "observed common velocity of the molecular gas from slabspec fit (+0.5 -0.5), barycentric frame",
-     "audit": {
-      "tokens": [
-       "343.3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2026ApJ...999L..25D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "mc13-5",
-   "status": "curated",
-   "names_seen": [
-    "Mc13-5"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Mc13-5",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Mc13-5",
-   "params": [
-    {
-     "target": "Mc13-5",
-     "param": "systemic_velocity",
-     "value": "72.3",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 72.3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "SiO Vlsr, Table 1",
-     "audit": {
-      "tokens": [
-       "72.3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "mc13-6",
-   "status": "curated",
-   "names_seen": [
-    "Mc13-6"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Mc13-6",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Mc13-6",
-   "params": [
-    {
-     "target": "Mc13-6",
-     "param": "systemic_velocity",
-     "value": "73.3",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 73.3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "SiO Vlsr, Table 1",
-     "audit": {
-      "tokens": [
-       "73.3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "mc8-03",
-   "status": "curated",
-   "names_seen": [
-    "Mc8-03"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Mc8-03",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Mc8-03",
-   "params": [
-    {
-     "target": "Mc8-03",
-     "param": "systemic_velocity",
-     "value": "102.4",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 102.4,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "SiO Vlsr, Table 1",
-     "audit": {
-      "tokens": [
-       "102.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "mc8-05",
-   "status": "curated",
-   "names_seen": [
-    "Mc8-05"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Mc8-05",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Mc8-05",
-   "params": [
-    {
-     "target": "Mc8-05",
-     "param": "systemic_velocity",
-     "value": "108.6",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 108.6,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "SiO Vlsr, Table 1",
-     "audit": {
-      "tokens": [
-       "108.6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
    "id": "mfd2010-5",
    "status": "curated",
    "names_seen": [
@@ -36902,302 +37134,6 @@ window.ATLAS = {
     "otype": "s*r"
    },
    "simbad_type": "Red supergiant",
-   "sp_class": null
-  },
-  {
-   "id": "mge-042-0787+00-5084",
-   "status": "curated",
-   "names_seen": [
-    "MGE 042.0787+00.5084"
-   ],
-   "found_in": [
-    "2019MNRAS.482.1651B"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "MGE 042.0787+00.5084",
-   "type": "LBV candidate",
-   "aliases": [],
-   "ascii": "MGE 042.0787+00.5084",
-   "params": [
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "spectral_type",
-     "value": "candidate LBV",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Flagey et al. 2014",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "distance",
-     "value": "2.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 2.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "adopted conservative compromise distance",
-     "audit": {
-      "tokens": [
-       "2.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "distance",
-     "value": "1.2",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 1.2,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "near kinematic distance",
-     "audit": {
-      "tokens": [
-       "1.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "distance",
-     "value": "11.4",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 11.4,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "far kinematic distance",
-     "audit": {
-      "tokens": [
-       "11.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "distance",
-     "value": "3.8",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 3.8,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Gaia DR2 Bayesian geometric distance, +2.2/-1.3",
-     "audit": {
-      "tokens": [
-       "3.8"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "systemic_velocity",
-     "value": "15.4",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 15.4,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "LSR velocity of the molecular structure",
-     "audit": {
-      "tokens": [
-       "15.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "expansion_velocity",
-     "value": "3",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "best-fitting LIME model A",
-     "audit": {
-      "tokens": [
-       "3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "expansion_velocity",
-     "value": "1.2-1.4",
-     "unit": "km s-1",
-     "limit": "range",
-     "numeric": 1.3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from PV diagrams; coarse lower limit",
-     "audit": {
-      "tokens": [
-       "1.2",
-       "1.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "mass_loss_rate",
-     "value": "0.8-1.2e-5",
-     "unit": "M_sun yr-1",
-     "limit": "range",
-     "numeric": 1e-05,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "average over dynamical age, d=2.5 kpc",
-     "audit": {
-      "tokens": [
-       "0.8",
-       "1.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "shell_mass",
-     "value": "0.6",
-     "unit": "M_sun",
-     "limit": "none",
-     "numeric": 0.6,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "total molecular gas mass, ±0.1, d=2.5 kpc",
-     "audit": {
-      "tokens": [
-       "0.6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "shell_size",
-     "value": "0.18",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "deprojected torus radius at 2.5 kpc; angular size 35\"x21\"",
-     "audit": {
-      "tokens": [
-       "0.18"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "age",
-     "value": "6e4",
-     "unit": "yr",
-     "limit": "none",
-     "numeric": 60000,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "dynamical age of torus",
-     "audit": {
-      "tokens": [
-       "6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "distance",
-     "value": "10",
-     "unit": "kpc",
-     "limit": "approx",
-     "numeric": 10,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "larger possible distance considered (e.g. 10 kpc), deemed less likely",
-     "audit": {
-      "tokens": [
-       "10"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "shell_mass",
-     "value": "9.6",
-     "unit": "M_sun",
-     "limit": "none",
-     "numeric": 9.6,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "molecular gas mass of torus if d = 10 kpc, ±1.6",
-     "audit": {
-      "tokens": [
-       "9.6"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    },
-    {
-     "target": "MGE 042.0787+00.5084",
-     "param": "age",
-     "value": "2.4e5",
-     "unit": "yr",
-     "limit": "none",
-     "numeric": 240000,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "dynamical age if d = 10 kpc, Vexp = 3 km/s",
-     "audit": {
-      "tokens": [
-       "2.4"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "2019MNRAS.482.1651B"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "candidate LBV",
-    "bibcode": "2019MNRAS.482.1651B"
-   },
-   "simbad_type": "Evolved massive star",
    "sp_class": null
   },
   {
@@ -37530,14 +37466,672 @@ window.ATLAS = {
    "sp_class": null
   },
   {
+   "id": "msx6c-g020-6156-00-0476",
+   "status": "curated",
+   "names_seen": [
+    "Mc8-03"
+   ],
+   "found_in": [
+    "2010PASJ...62..391D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "MSX6C G020.6156-00.0476",
+   "resolved_by": "2MASS J18285207-1057576",
+   "name": "MSX6C G020.6156-00.0476",
+   "otype": "AB*",
+   "type": "Red supergiant candidate",
+   "ra": "18 28 52.07",
+   "dec": "-10 57 57.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G020.6156-00.0476",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18285207-1057576",
+    "Gaia DR3 4154928345430123520",
+    "MSX6C G020.6156-00.0476",
+    "OH 020.615-00.047",
+    "TIC 213261666",
+    "WISE J182852.08-105757.6",
+    "[DNZ2010] Mc8-3"
+   ],
+   "overrides": {
+    "Mc8-03": {
+     "simbad_query": "2MASS J18285207-1057576",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc8-03 is 2MASS 18285207-1057576; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars.",
+     "type": "Red supergiant candidate"
+    }
+   },
+   "ascii": "MSX6C G020.6156-00.0476",
+   "params": [
+    {
+     "target": "Mc8-03",
+     "param": "systemic_velocity",
+     "value": "102.4",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 102.4,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO Vlsr, Table 1",
+     "audit": {
+      "tokens": [
+       "102.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "Mc8-03",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc8-03 is 2MASS 18285207-1057576; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars."
+   },
+   "simbad_type": "Red supergiant candidate",
+   "sp_class": null
+  },
+  {
+   "id": "msx6c-g020-6545-00-0562",
+   "status": "curated",
+   "names_seen": [
+    "Mc8-05"
+   ],
+   "found_in": [
+    "2010PASJ...62..391D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "MSX6C G020.6545-00.0562",
+   "resolved_by": "2MASS J18285844-1056069",
+   "name": "MSX6C G020.6545-00.0562",
+   "otype": "Mi*",
+   "type": "Red supergiant candidate",
+   "ra": "18 28 58.45",
+   "dec": "-10 56 06.8",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G020.6545-00.0562",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18285844-1056069",
+    "Gaia DR2 4154928482881677824",
+    "Gaia DR3 4154928482881677824",
+    "MSX6C G020.6545-00.0562",
+    "OGLE DG1091.12.16386",
+    "OGLE GD-LPV-18222",
+    "TIC 213258953",
+    "[DNZ2010] Mc8-5"
+   ],
+   "overrides": {
+    "Mc8-05": {
+     "simbad_query": "2MASS J18285844-1056069",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc8-05 is 2MASS 18285844-1056069; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars.",
+     "type": "Red supergiant candidate"
+    }
+   },
+   "ascii": "MSX6C G020.6545-00.0562",
+   "params": [
+    {
+     "target": "Mc8-05",
+     "param": "systemic_velocity",
+     "value": "108.6",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 108.6,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO Vlsr, Table 1",
+     "audit": {
+      "tokens": [
+       "108.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "Mc8-05",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc8-05 is 2MASS 18285844-1056069; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars."
+   },
+   "simbad_type": "Red supergiant candidate",
+   "sp_class": null
+  },
+  {
+   "id": "msx6c-g026-0708-00-0208",
+   "status": "curated",
+   "names_seen": [
+    "St2-26"
+   ],
+   "found_in": [
+    "2010PASJ...62..391D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "MSX6C G026.0708-00.0208",
+   "resolved_by": "2MASS J18385699-0606459",
+   "name": "MSX6C G026.0708-00.0208",
+   "otype": "sg*",
+   "type": "Evolved massive star",
+   "ra": "18 38 56.99",
+   "dec": "-06 06 45.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G026.0708-00.0208",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18385699-0606459",
+    "MSX6C G026.0708-00.0208",
+    "TIC 7760320",
+    "[DNZ2010] St2-26"
+   ],
+   "overrides": {
+    "St2-26": {
+     "simbad_query": "2MASS J18385699-0606459",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-26 is 2MASS 18385699-0606459; the paper's short name is its own ('we assigned a short name to each star')."
+    }
+   },
+   "ascii": "MSX6C G026.0708-00.0208",
+   "params": [
+    {
+     "target": "St2-26",
+     "param": "systemic_velocity",
+     "value": "92.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 92.3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO Vlsr, Table 1",
+     "audit": {
+      "tokens": [
+       "92.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-26",
+     "param": "distance",
+     "value": "5.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance of Stephenson #2 (incl. #2 SW)",
+     "audit": {
+      "tokens": [
+       "5.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-26",
+     "param": "age",
+     "value": "17",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 17,
+     "origin": "adopted",
+     "cited": "",
+     "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
+     "audit": {
+      "tokens": [
+       "17"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
+   "type_source": {
+    "from": "none"
+   },
+   "simbad_type": "Evolved massive star",
+   "sp_class": null
+  },
+  {
+   "id": "msx6c-g026-1903-00-0876",
+   "status": "curated",
+   "names_seen": [
+    "St2-04",
+    "Stephenson 2 DFK 3"
+   ],
+   "found_in": [
+    "2010PASJ...62..391D",
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "MSX6C G026.1903-00.0876",
+   "resolved_by": "2MASS J18392461-0602138",
+   "name": "Stephenson 2 DFK 3",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 24.60",
+   "dec": "-06 02 13.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G026.1903-00.0876",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18392461-0602138",
+    "Cl Stephenson 2 10",
+    "Stephenson 2 DFK 3",
+    "DENIS J183924.6-060213",
+    "Gaia DR2 4253086387021852032",
+    "Gaia DR3 4253086387021852032",
+    "MSX6C G026.1903-00.0876",
+    "TIC 328138542",
+    "USNO-B1.0 0839-00409722",
+    "[DNZ2010] St2-4",
+    "[S90] 10"
+   ],
+   "overrides": {
+    "St2-04": {
+     "simbad_query": "2MASS J18392461-0602138",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-04 is 2MASS 18392461-0602138, D07 number 3 (Stephenson 2 DFK 3); SIMBAD resolves both to the same object."
+    },
+    "Stephenson 2 DFK 3": {
+     "simbad_query": "Cl* Stephenson 2 DFK 3",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 3 at 18:39:24.60 -06:02:13.8; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's. Name: the paper's, not SIMBAD's main identifier MSX6C G026.1903-00.0876.",
+     "name": "Stephenson 2 DFK 3"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 3",
+   "params": [
+    {
+     "target": "St2-04",
+     "param": "spectral_type",
+     "value": "M4",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 4 note",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-04",
+     "param": "distance",
+     "value": "5.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance of Stephenson #2",
+     "audit": {
+      "tokens": [
+       "5.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "msx6c-g026-4700+00-0207",
+   "status": "curated",
+   "names_seen": [
+    "G26.47+0.02"
+   ],
+   "found_in": [
+    "2012A&A...543A..23P"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "MSX6C G026.4700+00.0207",
+   "resolved_by": "MSX6C G026.4700+00.0207",
+   "name": "G26.47+0.02",
+   "otype": "s*b",
+   "type": "LBV candidate",
+   "ra": "18 39 32.24",
+   "dec": "-05 44 20.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G026.4700%2B00.0207",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18393224-0544204",
+    "GAL 026.47+00.02",
+    "GPSR 026.470+0.021",
+    "GPSR5 26.470+0.021",
+    "Gaia DR2 4256472156970283904",
+    "Gaia DR3 4256472156970283904",
+    "MGE G026.4700+00.0209",
+    "MSX6C G026.4700+00.0207",
+    "TIC 175996914",
+    "[SPK2012] MWP1G026472+000239"
+   ],
+   "overrides": {
+    "G26.47+0.02": {
+     "simbad_query": "MSX6C G026.4700+00.0207",
+     "name": "G26.47+0.02",
+     "type": "LBV candidate",
+     "reason": "The paper names the star by its nebula ('We study the LBV star candidate G26.47+0.02') and gives no coordinates; SIMBAD lists MSX6C G026.4700+00.0207 as 'GAL 026.47+00.02', 3.1\" from l=26.47, b=+0.02, spectral type LBV_B; the next stars are a WC8 star at 32\" and a K7 Ib star at 43\". Type: the title, 'the luminous blue variable star candidate G26.47+0.02'."
+    }
+   },
+   "ascii": "G26.47+0.02",
+   "params": [
+    {
+     "target": "G26.47+0.02",
+     "param": "distance",
+     "value": "4.8",
+     "unit": "kpc",
+     "limit": "approx",
+     "numeric": 4.8,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from HI absorption and the associated molecular gas",
+     "audit": {
+      "tokens": [
+       "4.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "distance",
+     "value": "6.5",
+     "unit": "kpc",
+     "limit": "upper",
+     "numeric": 6.5,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "distance used by Clark et al. 2003, treated here as a maximum",
+     "audit": {
+      "tokens": [
+       "6.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "systemic_velocity",
+     "value": "77.5",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 77.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "LSR velocity, from 13CO",
+     "audit": {
+      "tokens": [
+       "77.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "luminosity",
+     "value": "6.0",
+     "unit": "log L/L_sun",
+     "limit": "upper",
+     "numeric": 6,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "at 6.5 kpc",
+     "audit": {
+      "tokens": [
+       "6.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "luminosity",
+     "value": "5.4",
+     "unit": "log L/L_sun",
+     "limit": "approx",
+     "numeric": 5.4,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "scaled to 4.8 kpc",
+     "audit": {
+      "tokens": [
+       "5.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "mass_loss_rate",
+     "value": "9.5e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 9.5e-05,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "at 6.5 kpc",
+     "audit": {
+      "tokens": [
+       "9.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "mass_loss_rate",
+     "value": "5.7e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 5.7e-05,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "scaled to 4.8 kpc",
+     "audit": {
+      "tokens": [
+       "5.7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "teff",
+     "value": "17,000",
+     "unit": "K",
+     "limit": "approx",
+     "numeric": 17000,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "stellar temperature used as the wind temperature",
+     "audit": {
+      "tokens": [
+       "17000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "binarity",
+     "value": "possible binary (R1+R2 or IRS1+IRS2); X-rays suggest wind-wind collision",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P",
+     "multiplicity": "suspected",
+     "key_number": null
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "distance",
+     "value": "4.3-6.5",
+     "unit": "kpc",
+     "limit": "range",
+     "numeric": 5.4,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from HI absorption (near kinematic distance 4.3 kpc) and the 6.5 kpc maximum used by Clark et al. 2003",
+     "audit": {
+      "tokens": [
+       "4.3",
+       "6.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "shell_mass",
+     "value": "0.019",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 0.019,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "mass estimated by Clark et al. 2003",
+     "audit": {
+      "tokens": [
+       "0.019"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    },
+    {
+     "target": "G26.47+0.02",
+     "param": "shell_mass",
+     "value": "60",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 60,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "gas mass from 1.1 mm dust mass (0.6 M_sun, Td=20 K) with gas-to-dust ratio 100; likely pre-existing swept-up ISM dust",
+     "audit": {
+      "tokens": [
+       "60"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...543A..23P"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "G26.47+0.02",
+    "reason": "The paper names the star by its nebula ('We study the LBV star candidate G26.47+0.02') and gives no coordinates; SIMBAD lists MSX6C G026.4700+00.0207 as 'GAL 026.47+00.02', 3.1\" from l=26.47, b=+0.02, spectral type LBV_B; the next stars are a WC8 star at 32\" and a K7 Ib star at 43\". Type: the title, 'the luminous blue variable star candidate G26.47+0.02'."
+   },
+   "simbad_type": "LBV candidate",
+   "sp_class": null
+  },
+  {
+   "id": "msx6c-g033-8179-00-3008",
+   "status": "curated",
+   "names_seen": [
+    "Mc13-6"
+   ],
+   "found_in": [
+    "2010PASJ...62..391D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "MSX6C G033.8179-00.3008",
+   "resolved_by": "2MASS J18540749+0039039",
+   "name": "MSX6C G033.8179-00.3008",
+   "otype": "AB*",
+   "type": "Red supergiant candidate",
+   "ra": "18 54 07.48",
+   "dec": "+00 39 03.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G033.8179-00.3008",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18540749+0039039",
+    "Gaia DR2 4266692740313992192",
+    "Gaia DR3 4266692740313992192",
+    "MSX6C G033.8179-00.3008",
+    "TIC 226880920",
+    "WISE J185407.46+003903.6",
+    "WISEA J185407.46+003903.7",
+    "[DNZ2010] Mc13-6"
+   ],
+   "overrides": {
+    "Mc13-6": {
+     "simbad_query": "2MASS J18540749+0039039",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc13-6 is 2MASS 18540749+0039039; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars.",
+     "type": "Red supergiant candidate"
+    }
+   },
+   "ascii": "MSX6C G033.8179-00.3008",
+   "params": [
+    {
+     "target": "Mc13-6",
+     "param": "systemic_velocity",
+     "value": "73.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 73.3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO Vlsr, Table 1",
+     "audit": {
+      "tokens": [
+       "73.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "Mc13-6",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): Mc13-6 is 2MASS 18540749+0039039; the paper's short name is its own ('we assigned a short name to each star'). Type: the abstract calls them 'candidates for red supergiants in the star clusters, Mercer et al. (2005)'s #4, #8, and #13'; SIMBAD lists AGB or Mira stars."
+   },
+   "simbad_type": "Red supergiant candidate",
+   "sp_class": null
+  },
+  {
    "id": "mu-cep",
    "status": "curated",
    "names_seen": [
     "Mu Cep",
+    "k Cep",
     "µ Cep",
     "µ Cephei"
    ],
    "found_in": [
+    "2000ApJ...538..801T",
     "2003A&A...407..609K",
     "2006ApJ...645.1448T",
     "2010A&A...523A..18D",
@@ -37574,7 +38168,101 @@ window.ATLAS = {
     "Gaia DR2 2202630001591176064"
    ],
    "ascii": "mu. Cep",
+   "overrides": {
+    "k Cep": {
+     "simbad_query": "mu. Cep",
+     "reason": "2000ApJ...538..801T: 'the M supergiant k Cep (M2 Ia)', observed by Stratoscope II with a Ori; kappa Cep is B9 III, mu Cep is M2 Ia. Identified by spectral type: the text layer misreads Greek letters (alpha as 'a')."
+    }
+   },
    "params": [
+    {
+     "target": "k Cep",
+     "param": "spectral_type",
+     "value": "M2 Ia",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "k Cep",
+     "param": "teff",
+     "value": "3600",
+     "unit": "K",
+     "limit": "approx",
+     "numeric": 3600,
+     "origin": "adopted",
+     "cited": "",
+     "note": "model parameter assumed the same as for a Ori",
+     "audit": {
+      "tokens": [
+       "3600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "k Cep",
+     "param": "radius",
+     "value": "650",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 650,
+     "origin": "adopted",
+     "cited": "",
+     "note": "model parameter assumed the same as for a Ori",
+     "audit": {
+      "tokens": [
+       "650"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "k Cep",
+     "param": "current_mass",
+     "value": "15",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 15,
+     "origin": "adopted",
+     "cited": "",
+     "note": "model parameter assumed the same as for a Ori",
+     "audit": {
+      "tokens": [
+       "15"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
+    {
+     "target": "k Cep",
+     "param": "luminosity",
+     "value": "6e4",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 4.78,
+     "origin": "adopted",
+     "cited": "",
+     "note": "model parameter assumed the same as for a Ori",
+     "audit": {
+      "tokens": [
+       "6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2000ApJ...538..801T"
+    },
     {
      "target": "µ Cep",
      "param": "distance",
@@ -38672,8 +39360,8 @@ window.ATLAS = {
    ],
    "type_source": {
     "from": "spectral_type",
-    "value": "RSG (M2-IaB)",
-    "bibcode": "2024A&A...688A.143M"
+    "value": "M2 Ia",
+    "bibcode": "2000ApJ...538..801T"
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
@@ -40086,76 +40774,7 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
-   "id": "ngc-7419-bmd-139",
-   "status": "curated",
-   "names_seen": [
-    "NGC 7419 BMD 139"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "NGC 7419 BMD 139",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "NGC 7419 BMD 139",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "ngc-7419-bmd-435",
-   "status": "curated",
-   "names_seen": [
-    "NGC 7419 BMD 435"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "NGC 7419 BMD 435",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "NGC 7419 BMD 435",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "ngc-7419-bmd-696",
-   "status": "curated",
-   "names_seen": [
-    "NGC 7419 BMD 696"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "NGC 7419 BMD 696",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "NGC 7419 BMD 696",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "ngc-7419-bmd-921",
+   "id": "ngc-7419-bnsw-a",
    "status": "curated",
    "names_seen": [
     "NGC 7419 BMD 921"
@@ -40165,16 +40784,189 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "NGC 7419 BMD 921",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "NGC 7419 BMD 921",
+   "resolved": true,
+   "simbad_id": "Cl* NGC 7419   BNSW      a",
+   "resolved_by": "Cl* NGC 7419 BMD 921",
+   "name": "NGC 7419 BNSW a",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "22 54 30.44",
+   "dec": "+60 47 50.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20NGC%207419%20%20%20BNSW%20%20%20%20%20%20a",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J22543044+6047505",
+    "NGC 7419 BMD 921",
+    "NGC 7419 BNSW a",
+    "Gaia DR2 2014635606551385728",
+    "Gaia DR3 2014635606551385728",
+    "HBHA 6206-16",
+    "MSX6C G109.1445+01.0947",
+    "TIC 12961299",
+    "UCAC4 754-075917",
+    "WISE J225430.30+604751.2",
+    "WISEA J225430.45+604750.7",
+    "[KW97] 66-6"
+   ],
+   "overrides": {
+    "NGC 7419 BMD 921": {
+     "simbad_query": "Cl* NGC 7419 BMD 921",
+     "reason": "2012A&A...541A..36V, Table 3 (Caron et al. 2003, NGC 7419): NGC 7419 BMD 921 at 22:54:30.49 +60:47:50.7; SIMBAD needs the cluster prefix and lists it as NGC 7419 BNSW a, 0.3\" from the table position."
+    }
+   },
+   "ascii": "NGC 7419 BNSW a",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "ngc-7419-bnsw-c",
+   "status": "curated",
+   "names_seen": [
+    "NGC 7419 BMD 696"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "Cl* NGC 7419   BNSW      c",
+   "resolved_by": "Cl* NGC 7419 BMD 696",
+   "name": "NGC 7419 BNSW c",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "22 54 22.66",
+   "dec": "+60 48 31.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20NGC%207419%20%20%20BNSW%20%20%20%20%20%20c",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J22542266+6048314",
+    "NGC 7419 BMD 696",
+    "NGC 7419 BNSW c",
+    "Gaia DR2 2014636431182968704",
+    "Gaia DR3 2014636431182968704",
+    "MSX6C G109.1353+01.1118",
+    "TIC 12961400",
+    "UCAC4 755-075734",
+    "WISE J225422.13+604831.8",
+    "WISEA J225422.61+604831.4"
+   ],
+   "overrides": {
+    "NGC 7419 BMD 696": {
+     "simbad_query": "Cl* NGC 7419 BMD 696",
+     "reason": "2012A&A...541A..36V, Table 3 (Caron et al. 2003, NGC 7419): NGC 7419 BMD 696 at 22:54:22.67 +60:48:31.7; SIMBAD needs the cluster prefix and lists it as NGC 7419 BNSW c, 0.2\" from the table position."
+    }
+   },
+   "ascii": "NGC 7419 BNSW c",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "ngc-7419-bnsw-d",
+   "status": "curated",
+   "names_seen": [
+    "NGC 7419 BMD 435"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "Cl* NGC 7419   BNSW      d",
+   "resolved_by": "Cl* NGC 7419 BMD 435",
+   "name": "NGC 7419 BNSW d",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "22 54 16.09",
+   "dec": "+60 49 28.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20NGC%207419%20%20%20BNSW%20%20%20%20%20%20d",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J22541609+6049289",
+    "NGC 7419 BMD 435",
+    "NGC 7419 BNSW d",
+    "Gaia DR2 2014636671703465600",
+    "Gaia DR3 2014636671703465600",
+    "MSX6C G109.1302+01.1321",
+    "SSTSMOGA G109.1305+01.1319",
+    "TIC 12961534",
+    "UCAC4 755-075697",
+    "WISE J225416.01+604929.0"
+   ],
+   "overrides": {
+    "NGC 7419 BMD 435": {
+     "simbad_query": "Cl* NGC 7419 BMD 435",
+     "reason": "2012A&A...541A..36V, Table 3 (Caron et al. 2003, NGC 7419): NGC 7419 BMD 435 at 22:54:16.14 +60:49:29.0; SIMBAD needs the cluster prefix and lists it as NGC 7419 BNSW d, 0.3\" from the table position."
+    }
+   },
+   "ascii": "NGC 7419 BNSW d",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "ngc-7419-bnsw-e",
+   "status": "curated",
+   "names_seen": [
+    "NGC 7419 BMD 139"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "Cl* NGC 7419   BNSW      e",
+   "resolved_by": "Cl* NGC 7419 BMD 139",
+   "name": "NGC 7419 BNSW e",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "22 54 01.21",
+   "dec": "+60 47 41.7",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20NGC%207419%20%20%20BNSW%20%20%20%20%20%20e",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J22540122+6047417",
+    "NGC 7419 BMD 139",
+    "NGC 7419 BNSW e",
+    "Gaia DR2 2014636534263938816",
+    "Gaia DR3 2014636534263938816",
+    "IRAS 22520+6031",
+    "IRCO 711",
+    "MSX6C G109.0901+01.1184",
+    "SSTSMOGA G109.0903+01.1183",
+    "TIC 12961284",
+    "UCAC4 754-075877",
+    "WISE J225401.23+604741.9"
+   ],
+   "overrides": {
+    "NGC 7419 BMD 139": {
+     "simbad_query": "Cl* NGC 7419 BMD 139",
+     "reason": "2012A&A...541A..36V, Table 3 (Caron et al. 2003, NGC 7419): NGC 7419 BMD 139 at 22:54:01.28 +60:47:42.0; SIMBAD needs the cluster prefix and lists it as NGC 7419 BNSW e, 0.5\" from the table position."
+    }
+   },
+   "ascii": "NGC 7419 BNSW e",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -42575,49 +43367,6 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
-   "id": "o-1-cma",
-   "status": "curated",
-   "names_seen": [
-    "o 1 CMa"
-   ],
-   "found_in": [
-    "1994AJ....107..747G"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "o 1 CMa",
-   "type": "Red supergiant",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "o 1 CMa",
-   "params": [
-    {
-     "target": "o 1 CMa",
-     "param": "spectral_type",
-     "value": "K2 Iab",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Bright Star Catalog",
-     "note": "Table 1 is garbled in the source text; star-to-type mapping assumed from list order",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1994AJ....107..747G"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "K2 Iab",
-    "bibcode": "1994AJ....107..747G"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "K"
-  },
-  {
    "id": "oh-025-284-00-156",
    "status": "curated",
    "names_seen": [
@@ -43217,10 +43966,12 @@ window.ATLAS = {
    "id": "oh-279-6-32-6",
    "status": "curated",
    "names_seen": [
+    "IRAS 05280−6910",
     "IRAS05280-6910"
    ],
    "found_in": [
-    "2001A&A...368..950V"
+    "2001A&A...368..950V",
+    "2016MNRAS.462.2995M"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -43229,7 +43980,7 @@ window.ATLAS = {
    "resolved_by": "IRAS05280-6910",
    "name": "OH 279.6-32.6",
    "otype": "OH*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "05 27 40.78",
    "dec": "-69 08 05.7",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=OH%20279.6-32.6",
@@ -43246,6 +43997,13 @@ window.ATLAS = {
     "[WSI2008] 726"
    ],
    "ascii": "OH 279.6-32.6",
+   "overrides": {
+    "IRAS 05280−6910": {
+     "simbad_query": "IRAS 05280-6910",
+     "type": "Red supergiant",
+     "reason": "The extraction writes the name with a Unicode minus sign (U+2212), which Sesame does not resolve. 2016MNRAS.462.2995M: 'The primary target, IRAS05280-6910 was chosen because it is the brightest LMC RSG at far-infrared wavelengths'; SIMBAD lists an OH/IR source (OH*)."
+    }
+   },
    "params": [
     {
      "target": "IRAS05280-6910",
@@ -43300,13 +44058,282 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2001A&A...368..950V"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "teff",
+     "value": "3000",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3000,
+     "origin": "adopted",
+     "cited": "Boyer et al. 2010",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "luminosity",
+     "value": "2.2e5",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 5.342,
+     "origin": "adopted",
+     "cited": "Boyer et al. 2010",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "2.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "radius",
+     "value": "1.21e14",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": 1738,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "=1738 R_sun, computed from luminosity and Teff; numeric in R_sun",
+     "audit": {
+      "tokens": [
+       "1.21"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "mass_loss_rate",
+     "value": "3e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0003,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "gas mass-loss rate from SED+CO modelling, gas-to-dust 500",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "mass_loss_rate",
+     "value": "1e-3",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 0.001,
+     "origin": "adopted",
+     "cited": "Boyer et al. (2010)",
+     "note": "IR-based, Table 4",
+     "audit": {
+      "tokens": [
+       "10-3"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "expansion_velocity",
+     "value": "17",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 17,
+     "origin": "adopted",
+     "cited": "Marshall et al. 2004",
+     "note": "from OH maser",
+     "audit": {
+      "tokens": [
+       "17"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "systemic_velocity",
+     "value": "270",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 270,
+     "origin": "adopted",
+     "cited": "Marshall et al. 2004",
+     "note": "LMC systemic velocity",
+     "audit": {
+      "tokens": [
+       "270"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "distance",
+     "value": "50",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 50,
+     "origin": "adopted",
+     "cited": "Pietrzynski et al. 2013",
+     "note": "LMC distance",
+     "audit": {
+      "tokens": [
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "spectral_type",
+     "value": "RSG",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "mass_loss_rate",
+     "value": "5e-7",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 5e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dust mass-loss rate, Sect. 5.3",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280−6910",
+     "param": "mass_loss_rate",
+     "value": "2e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0002,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "gas mass-loss rate quoted in Sect. 5.3 for the gas-input budget",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016MNRAS.462.2995M"
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "IRAS 05280−6910",
+    "reason": "The extraction writes the name with a Unicode minus sign (U+2212), which Sesame does not resolve. 2016MNRAS.462.2995M: 'The primary target, IRAS05280-6910 was chosen because it is the brightest LMC RSG at far-infrared wavelengths'; SIMBAD lists an OH/IR source (OH*)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
+  },
+  {
+   "id": "omi01-cma",
+   "status": "curated",
+   "names_seen": [
+    "o 1 CMa"
+   ],
+   "found_in": [
+    "1994AJ....107..747G"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "* omi01 CMa",
+   "resolved_by": "omi01 CMa",
+   "name": "omi01 CMa",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "06 54 07.95",
+   "dec": "-24 11 03.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20omi01%20CMa",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "16 CMa",
+    "omi01 CMa",
+    "2MASS J06540794-2411031",
+    "CD-24 4567",
+    "CPD-24 1745",
+    "CSV 100781",
+    "Cl Collinder 121 1",
+    "Collinder 121 MMU 1",
+    "GC 9059",
+    "GCRV 4521",
+    "GEN# +5.11210001",
+    "GSC 06522-03271",
+    "Gaia DR2 2921973698674341504",
+    "Gaia DR3 2921973698674974592",
+    "HD 50877"
+   ],
+   "overrides": {
+    "o 1 CMa": {
+     "simbad_query": "omi01 CMa",
+     "reason": "1994AJ....107..747G, Table 1: 'o 1 CMa' typed K2 Iab; omicron1 CMa is K2 Iab (omicron2 CMa is B3 Ia). The text layer splits the superscript."
+    }
+   },
+   "ascii": "omi01 CMa",
+   "params": [
+    {
+     "target": "o 1 CMa",
+     "param": "spectral_type",
+     "value": "K2 Iab",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Bright Star Catalog",
+     "note": "Table 1 is garbled in the source text; star-to-type mapping assumed from list order",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1994AJ....107..747G"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "K2 Iab",
+    "bibcode": "1994AJ....107..747G"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "K"
   },
   {
    "id": "pmmr-41",
@@ -43857,57 +44884,16 @@ window.ATLAS = {
    "sp_class": null
   },
   {
-   "id": "rcma",
-   "status": "curated",
-   "names_seen": [
-    "<rCMa"
-   ],
-   "found_in": [
-    "1994AJ....107..747G"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "<rCMa",
-   "type": "Red supergiant",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "<rCMa",
-   "params": [
-    {
-     "target": "<rCMa",
-     "param": "spectral_type",
-     "value": "K7-M0 Ib",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Bright Star Catalog",
-     "note": "Table 1 is garbled in the source text; mapping assumed from list order",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1994AJ....107..747G"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "K7-M0 Ib",
-    "bibcode": "1994AJ....107..747G"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "K"
-  },
-  {
    "id": "rho-cas",
    "status": "curated",
    "names_seen": [
+    "SUB Cas",
     "ρ Cas"
    ],
    "found_in": [
     "2003ApJ...583..923L",
     "2006ApJ...651.1130G",
+    "2007PASJ...59..973Y",
     "2024ApJ...974..113A"
    ],
    "summary": "",
@@ -43939,6 +44925,13 @@ window.ATLAS = {
     "Gaia DR2 1998148532776177664"
    ],
    "ascii": "rho Cas",
+   "overrides": {
+    "SUB Cas": {
+     "simbad_query": "rho Cas",
+     "reason": "2007PASJ...59..973Y: the text layer writes rho as 'SUB'; its table lists 'HR 9045 (SUB Cas)', and HR 9045 is rho Cas.",
+     "type": "Yellow hypergiant"
+    }
+   },
    "params": [
     {
      "target": "ρ Cas",
@@ -44522,6 +45515,239 @@ window.ATLAS = {
      "bibcode": "2006ApJ...651.1130G"
     },
     {
+     "target": "SUB Cas",
+     "param": "teff",
+     "value": "7000",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 7000,
+     "origin": "adopted",
+     "cited": "Lobel et al. 1998; Israelian et al. 1999",
+     "note": "photospheric temperature assumed in the model",
+     "audit": {
+      "tokens": [
+       "7000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "teff",
+     "value": "5500-8000",
+     "unit": "K",
+     "limit": "range",
+     "numeric": 6750,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from near-IR line properties",
+     "audit": {
+      "tokens": [
+       "5500",
+       "8000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "radius",
+     "value": "400",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 400,
+     "origin": "adopted",
+     "cited": "Lobel et al. 1994",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "400"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "expansion_velocity",
+     "value": "35",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 35,
+     "origin": "adopted",
+     "cited": "Lobel et al. 2003",
+     "note": "assumed shell expansion velocity; likely an upper limit",
+     "audit": {
+      "tokens": [
+       "35"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "current_mass",
+     "value": "25",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 25,
+     "origin": "adopted",
+     "cited": "",
+     "note": "assumed for escape-velocity estimate",
+     "audit": {
+      "tokens": [
+       "25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "shell_mass",
+     "value": "2e-3",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 0.002,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "case (A); 5e-4 for case (B)",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "shell_size",
+     "value": "2500",
+     "unit": "R_sun",
+     "limit": "approx",
+     "numeric": 2500,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "shell radius in 2004 Feb, case (A)",
+     "audit": {
+      "tokens": [
+       "2500"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "spectral_type",
+     "value": "between middle A-type and late F-type",
+     "unit": "",
+     "limit": "range",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from near-IR line properties",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "teff",
+     "value": "7250",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 7250,
+     "origin": "adopted",
+     "cited": "Lobel et al. 1998",
+     "note": "1993, from optical Fe lines",
+     "audit": {
+      "tokens": [
+       "7250"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "teff",
+     "value": "7300",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 7300,
+     "origin": "adopted",
+     "cited": "Israelian et al. 1999",
+     "note": "1998, from UV absorption lines; ±200 K",
+     "audit": {
+      "tokens": [
+       "7300"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "shell_mass",
+     "value": "5e-4",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 0.0005,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "case (B): expanding shell plus static envelope",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "shell_size",
+     "value": "1300",
+     "unit": "R_sun",
+     "limit": "approx",
+     "numeric": 1300,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "shell radius in 2004 Feb, case (B)",
+     "audit": {
+      "tokens": [
+       "1300"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
+     "target": "SUB Cas",
+     "param": "expansion_velocity",
+     "value": "33",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 33,
+     "origin": "adopted",
+     "cited": "Gorlova et al. 2006",
+     "note": "blue shift of CO absorption lines in 2004 September",
+     "audit": {
+      "tokens": [
+       "33"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2007PASJ...59..973Y"
+    },
+    {
      "target": "ρ Cas",
      "param": "radius",
      "value": "564-700",
@@ -44899,55 +46125,12 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "spectral_type",
-    "value": "F8-G2 Ia0",
-    "bibcode": "2006ApJ...651.1130G"
+    "from": "paper",
+    "name": "SUB Cas",
+    "reason": "2007PASJ...59..973Y: the text layer writes rho as 'SUB'; its table lists 'HR 9045 (SUB Cas)', and HR 9045 is rho Cas."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Yellow hypergiant",
    "sp_class": "F"
-  },
-  {
-   "id": "rj-per",
-   "status": "curated",
-   "names_seen": [
-    "rj Per"
-   ],
-   "found_in": [
-    "1994AJ....107..747G"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "rj Per",
-   "type": "Red supergiant",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "rj Per",
-   "params": [
-    {
-     "target": "rj Per",
-     "param": "spectral_type",
-     "value": "K3 Ib-II",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "simbad",
-     "note": "The IUE spectra confirm the K3 classification",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1994AJ....107..747G"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "K3 Ib-II",
-    "bibcode": "1994AJ....107..747G"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "K"
   },
   {
    "id": "rs-per",
@@ -44994,100 +46177,6 @@ window.ATLAS = {
    },
    "simbad_type": "Red supergiant",
    "sp_class": null
-  },
-  {
-   "id": "s-65",
-   "status": "curated",
-   "names_seen": [
-    "S 65"
-   ],
-   "found_in": [
-    "2012MNRAS.426L..56O"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "S 65",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "S 65",
-   "params": [
-    {
-     "target": "S 65",
-     "param": "spectral_type",
-     "value": "B2-3",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Zickgraf et al. (1986); Zickgraf (2000); Kraus et al. (2010)",
-     "note": "Table 1",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2012MNRAS.426L..56O"
-    },
-    {
-     "target": "S 65",
-     "param": "teff",
-     "value": "17",
-     "unit": "10^3 K",
-     "limit": "none",
-     "numeric": 17000,
-     "origin": "adopted",
-     "cited": "Zickgraf et al. (1986); Zickgraf (2000); Kraus et al. (2010)",
-     "note": "Table 1",
-     "audit": {
-      "tokens": [
-       "17"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012MNRAS.426L..56O"
-    },
-    {
-     "target": "S 65",
-     "param": "luminosity",
-     "value": "5.0",
-     "unit": "10^5 L_sun",
-     "limit": "none",
-     "numeric": 5.7,
-     "origin": "adopted",
-     "cited": "Zickgraf et al. (1986); Zickgraf (2000); Kraus et al. (2010)",
-     "note": "Table 1",
-     "audit": {
-      "tokens": [
-       "5.0"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012MNRAS.426L..56O"
-    },
-    {
-     "target": "S 65",
-     "param": "systemic_velocity",
-     "value": "191",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 191,
-     "origin": "adopted",
-     "cited": "Zickgraf et al. (1986); Zickgraf (2000); Kraus et al. (2010)",
-     "note": "Table 1",
-     "audit": {
-      "tokens": [
-       "191"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012MNRAS.426L..56O"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "B"
   },
   {
    "id": "s-dor",
@@ -46877,677 +47966,123 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
-   "id": "s18",
+   "id": "sig-cma",
    "status": "curated",
    "names_seen": [
-    "S18"
+    "<rCMa"
    ],
    "found_in": [
-    "1996ApJ...470..597M"
+    "1994AJ....107..747G"
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "S18",
-   "type": "B[e] supergiant",
-   "aliases": [],
+   "resolved": true,
+   "simbad_id": "* sig CMa",
+   "resolved_by": "sig CMa",
+   "name": "sig CMa",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "07 01 43.14",
+   "dec": "-27 56 05.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20sig%20CMa",
    "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "S18",
+   "aliases": [
+    "22 CMa",
+    "sig CMa",
+    "2MASS J07014314-2756051",
+    "AAVSO 0657-27",
+    "ADS 5719 A",
+    "CCDM J07017-2756A",
+    "CD-27 3544",
+    "CPD-27 1648",
+    "CSI-27 3544 21",
+    "CSV 100796",
+    "Cl Collinder 121 28",
+    "Collinder 121 MMU 28",
+    "FK5 1183",
+    "GC 9276",
+    "GCRV 4625"
+   ],
+   "overrides": {
+    "<rCMa": {
+     "simbad_query": "sig CMa",
+     "reason": "1994AJ....107..747G, Table 1: '<rCMa' ('uCMa' in Table 2) typed K7-M0 Ib; sigma CMa (K5 Ib, M0 Iab in older references) is the only cool supergiant among the Greek-letter stars of CMa (delta CMa F8 Ia, tau CMa O9 II). Identified by type and table position."
+    }
+   },
+   "ascii": "sig CMa",
    "params": [
     {
-     "target": "S18",
+     "target": "<rCMa",
      "param": "spectral_type",
-     "value": "B[e]",
+     "value": "K7-M0 Ib",
      "unit": "",
      "limit": "none",
      "numeric": null,
      "origin": "adopted",
-     "cited": "Shore et al. 1987",
-     "note": "SMC",
+     "cited": "Bright Star Catalog",
+     "note": "Table 1 is garbled in the source text; mapping assumed from list order",
      "audit": {
       "tokens": [],
       "in_paper": true
      },
-     "bibcode": "1996ApJ...470..597M"
-    },
-    {
-     "target": "S18",
-     "param": "expansion_velocity",
-     "value": "700",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": 700,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "wind velocity from He I 2.058 um P Cygni absorption",
-     "audit": {
-      "tokens": [
-       "700"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1996ApJ...470..597M"
-    },
-    {
-     "target": "S18",
-     "param": "binarity",
-     "value": "possible companion",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Shore et al. 1987",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1996ApJ...470..597M",
-     "multiplicity": "suspected",
-     "key_number": null
-    },
-    {
-     "target": "S18",
-     "param": "expansion_velocity",
-     "value": "750",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 750,
-     "origin": "adopted",
-     "cited": "Zickgraf et al. 1989",
-     "note": "from optical Balmer and He I P Cygni absorption",
-     "audit": {
-      "tokens": [
-       "750"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1996ApJ...470..597M"
+     "bibcode": "1994AJ....107..747G"
     }
    ],
    "type_source": {
     "from": "spectral_type",
-    "value": "B[e]",
-    "bibcode": "1996ApJ...470..597M"
+    "value": "K7-M0 Ib",
+    "bibcode": "1994AJ....107..747G"
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "st2-01",
-   "status": "curated",
-   "names_seen": [
-    "St2-01"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-01",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-01",
-   "params": [
-    {
-     "target": "St2-01",
-     "param": "spectral_type",
-     "value": "K5",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "Table 4 note",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-01",
-     "param": "distance",
-     "value": "5.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance of Stephenson #2",
-     "audit": {
-      "tokens": [
-       "5.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": "K"
   },
   {
-   "id": "st2-02",
+   "id": "stephenson-2-dfk-1",
    "status": "curated",
    "names_seen": [
-    "St2-02"
+    "St2-18",
+    "Stephenson 2 DFK 1"
    ],
    "found_in": [
-    "2010PASJ...62..391D"
+    "2010PASJ...62..391D",
+    "2012A&A...541A..36V"
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-02",
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK       1",
+   "resolved_by": "2MASS J18390238-0605106",
+   "name": "Stephenson 2 DFK 1",
+   "otype": "s?r",
    "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-02",
-   "params": [
-    {
-     "target": "St2-02",
-     "param": "spectral_type",
-     "value": "M4",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "Table 4 note",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
+   "ra": "18 39 02.36",
+   "dec": "-06 05 10.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%20%201",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18390238-0605106",
+    "AKARI-IRC-V1 J1839024-060511",
+    "Stephenson 2 DFK 1",
+    "DENIS J183902.4-060510",
+    "Gaia DR2 4253084565963481856",
+    "Gaia DR3 4253084565963481856",
+    "IRAS 18363-0607",
+    "MSX6C G026.1044-00.0283",
+    "TIC 7759998",
+    "WISE J183902.34-060511.3",
+    "[DNZ2010] St2-18"
+   ],
+   "overrides": {
+    "St2-18": {
+     "simbad_query": "2MASS J18390238-0605106",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-18 is 2MASS 18390238-0605106, D07 number 1 (Stephenson 2 DFK 1); SIMBAD resolves both to the same object."
     },
-    {
-     "target": "St2-02",
-     "param": "distance",
-     "value": "5.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance of Stephenson #2",
-     "audit": {
-      "tokens": [
-       "5.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
+    "Stephenson 2 DFK 1": {
+     "simbad_query": "Cl* Stephenson 2 DFK 1",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 1 at 18:39:02.40 -06:05:10.6; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
     }
-   ],
-   "type_source": {
-    "from": "none"
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "st2-03",
-   "status": "curated",
-   "names_seen": [
-    "St2-03"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-03",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-03",
-   "params": [
-    {
-     "target": "St2-03",
-     "param": "systemic_velocity",
-     "value": "102.7",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 102.7,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "SiO Vlsr, Table 1",
-     "audit": {
-      "tokens": [
-       "102.7"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-03",
-     "param": "distance",
-     "value": "5.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance of Stephenson #2",
-     "audit": {
-      "tokens": [
-       "5.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-03",
-     "param": "spectral_type",
-     "value": "M3",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "Table 4 note",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-03",
-     "param": "age",
-     "value": "17",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 17,
-     "origin": "adopted",
-     "cited": "",
-     "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
-     "audit": {
-      "tokens": [
-       "17"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "st2-04",
-   "status": "curated",
-   "names_seen": [
-    "St2-04"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-04",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-04",
-   "params": [
-    {
-     "target": "St2-04",
-     "param": "spectral_type",
-     "value": "M4",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "Table 4 note",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-04",
-     "param": "distance",
-     "value": "5.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance of Stephenson #2",
-     "audit": {
-      "tokens": [
-       "5.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "st2-05",
-   "status": "curated",
-   "names_seen": [
-    "St2-05"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-05",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-05",
-   "params": [
-    {
-     "target": "St2-05",
-     "param": "spectral_type",
-     "value": "M5",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "Table 4 note",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-05",
-     "param": "distance",
-     "value": "5.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance of Stephenson #2",
-     "audit": {
-      "tokens": [
-       "5.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "st2-08",
-   "status": "curated",
-   "names_seen": [
-    "St2-08"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-08",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-08",
-   "params": [
-    {
-     "target": "St2-08",
-     "param": "spectral_type",
-     "value": "M5",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "Table 4 note",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-08",
-     "param": "distance",
-     "value": "5.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance of Stephenson #2 (incl. #2 SW)",
-     "audit": {
-      "tokens": [
-       "5.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "st2-11",
-   "status": "curated",
-   "names_seen": [
-    "St2-11"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-11",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-11",
-   "params": [
-    {
-     "target": "St2-11",
-     "param": "systemic_velocity",
-     "value": "98.6",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 98.6,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "SiO Vlsr, Table 1",
-     "audit": {
-      "tokens": [
-       "98.6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-11",
-     "param": "spectral_type",
-     "value": "K4",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "Table 4 note",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-11",
-     "param": "distance",
-     "value": "5.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance of Stephenson #2 (incl. #2 SW)",
-     "audit": {
-      "tokens": [
-       "5.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-11",
-     "param": "age",
-     "value": "17",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 17,
-     "origin": "adopted",
-     "cited": "",
-     "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
-     "audit": {
-      "tokens": [
-       "17"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "K"
-  },
-  {
-   "id": "st2-14",
-   "status": "curated",
-   "names_seen": [
-    "St2-14"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-14",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-14",
-   "params": [
-    {
-     "target": "St2-14",
-     "param": "spectral_type",
-     "value": "M4",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "Table 4 note",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-14",
-     "param": "distance",
-     "value": "5.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance of Stephenson #2 (incl. #2 SW)",
-     "audit": {
-      "tokens": [
-       "5.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "st2-15",
-   "status": "curated",
-   "names_seen": [
-    "St2-15"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-15",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-15",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "st2-18",
-   "status": "curated",
-   "names_seen": [
-    "St2-18"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-18",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-18",
+   "ascii": "Stephenson 2 DFK 1",
    "params": [
     {
      "target": "St2-18",
@@ -47620,109 +48155,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "st2-26",
-   "status": "curated",
-   "names_seen": [
-    "St2-26"
-   ],
-   "found_in": [
-    "2010PASJ...62..391D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "St2-26",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "St2-26",
-   "params": [
-    {
-     "target": "St2-26",
-     "param": "systemic_velocity",
-     "value": "92.3",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 92.3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "SiO Vlsr, Table 1",
-     "audit": {
-      "tokens": [
-       "92.3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
     },
-    {
-     "target": "St2-26",
-     "param": "distance",
-     "value": "5.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance of Stephenson #2 (incl. #2 SW)",
-     "audit": {
-      "tokens": [
-       "5.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    },
-    {
-     "target": "St2-26",
-     "param": "age",
-     "value": "17",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 17,
-     "origin": "adopted",
-     "cited": "",
-     "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
-     "audit": {
-      "tokens": [
-       "17"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2010PASJ...62..391D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-1",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 1"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 1",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 1",
-   "params": [
     {
      "target": "Stephenson 2 DFK 1",
      "param": "systemic_velocity",
@@ -47770,47 +48203,174 @@ window.ATLAS = {
    "id": "stephenson-2-dfk-10",
    "status": "curated",
    "names_seen": [
+    "St2-05",
     "Stephenson 2 DFK 10"
    ],
    "found_in": [
+    "2010PASJ...62..391D",
     "2012A&A...541A..36V"
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      10",
+   "resolved_by": "2MASS J18391470-0601366",
    "name": "Stephenson 2 DFK 10",
+   "otype": "sg*",
    "type": "Evolved massive star",
-   "aliases": [],
+   "ra": "18 39 14.69",
+   "dec": "-06 01 36.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2010",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391470-0601366",
+    "Stephenson 2 DFK 10",
+    "DENIS J183914.7-060136",
+    "Gaia DR2 4253086249590677888",
+    "Gaia DR3 4253086249590677888",
+    "MSX6C G026.1806-00.0465",
+    "TIC 328281139",
+    "[DNZ2010] St2-5"
+   ],
+   "overrides": {
+    "St2-05": {
+     "simbad_query": "2MASS J18391470-0601366",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-05 is 2MASS 18391470-0601366, D07 number 10 (Stephenson 2 DFK 10); SIMBAD resolves both to the same object."
+    },
+    "Stephenson 2 DFK 10": {
+     "simbad_query": "Cl* Stephenson 2 DFK 10",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 10 at 18:39:14.70 -06:01:36.6; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 10",
-   "params": [],
+   "params": [
+    {
+     "target": "St2-05",
+     "param": "spectral_type",
+     "value": "M5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 4 note",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-05",
+     "param": "distance",
+     "value": "5.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance of Stephenson #2",
+     "audit": {
+      "tokens": [
+       "5.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
    "type_source": {
     "from": "none"
    },
    "simbad_type": "Evolved massive star",
-   "sp_class": null
+   "sp_class": "M"
   },
   {
    "id": "stephenson-2-dfk-11",
    "status": "curated",
    "names_seen": [
+    "St2-02",
     "Stephenson 2 DFK 11"
    ],
    "found_in": [
+    "2010PASJ...62..391D",
     "2012A&A...541A..36V"
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      11",
+   "resolved_by": "2MASS J18391825-0602142",
    "name": "Stephenson 2 DFK 11",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 11",
-   "params": [],
-   "type_source": {
-    "from": "none"
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 18.25",
+   "dec": "-06 02 14.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2011",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391825-0602142",
+    "Stephenson 2 DFK 11",
+    "DENIS J183918.2-060214",
+    "Gaia DR2 4253086421389338624",
+    "Gaia DR3 4253086421389338624",
+    "MSX6C G026.1782-00.0641",
+    "TIC 328138539",
+    "[DNZ2010] St2-2"
+   ],
+   "overrides": {
+    "St2-02": {
+     "simbad_query": "2MASS J18391825-0602142",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-02 is 2MASS 18391825-0602142, D07 number 11 (Stephenson 2 DFK 11); SIMBAD resolves both to the same object."
+    },
+    "Stephenson 2 DFK 11": {
+     "simbad_query": "Cl* Stephenson 2 DFK 11",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 11 at 18:39:18.30 -06:02:14.3; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's."
+    }
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
+   "ascii": "Stephenson 2 DFK 11",
+   "params": [
+    {
+     "target": "St2-02",
+     "param": "spectral_type",
+     "value": "M4",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 4 note",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-02",
+     "param": "distance",
+     "value": "5.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance of Stephenson #2",
+     "audit": {
+      "tokens": [
+       "5.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "stephenson-2-dfk-13",
@@ -47823,85 +48383,36 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      13",
+   "resolved_by": "Cl* Stephenson 2 DFK 13",
    "name": "Stephenson 2 DFK 13",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 17.74",
+   "dec": "-06 04 02.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2013",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391774-0604025",
+    "Stephenson 2 DFK 13",
+    "Gaia DR2 4253085940352968832",
+    "Gaia DR3 4253085940352968832",
+    "TIC 328138057"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 13": {
+     "simbad_query": "Cl* Stephenson 2 DFK 13",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 13 at 18:39:17.70 -06:04:02.5; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 13",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-14",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 14"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 14",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 14",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-15",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 15"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 15",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 15",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-16",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 16"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 16",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 16",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -47915,181 +48426,36 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      17",
+   "resolved_by": "Cl* Stephenson 2 DFK 17",
    "name": "Stephenson 2 DFK 17",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 15.05",
+   "dec": "-06 05 19.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2017",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391505-0605191",
+    "Stephenson 2 DFK 17",
+    "Gaia DR2 4253085046991975296",
+    "Gaia DR3 4253085046991975296",
+    "TIC 328137716"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 17": {
+     "simbad_query": "Cl* Stephenson 2 DFK 17",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 17 at 18:39:15.10 -06:05:19.1; SIMBAD needs the cluster prefix, and its position is 0.7\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 17",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-18",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 18"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 18",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 18",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-19",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 19"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 19",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 19",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-2",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 2"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 2",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 2",
-   "params": [
-    {
-     "target": "Stephenson 2 DFK 2",
-     "param": "systemic_velocity",
-     "value": "101",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 101,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "LSR velocity of SiO maser peak",
-     "audit": {
-      "tokens": [
-       "101"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...541A..36V"
-    },
-    {
-     "target": "Stephenson 2 DFK 2",
-     "param": "distance",
-     "value": "5.83",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.83,
-     "origin": "adopted",
-     "cited": "Davies et al. 2007",
-     "note": "RSGC2 kinematic distance (+1.91 -0.78)",
-     "audit": {
-      "tokens": [
-       "5.83"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...541A..36V"
-    },
-    {
-     "target": "Stephenson 2 DFK 2",
-     "param": "age",
-     "value": "17",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 17,
-     "origin": "adopted",
-     "cited": "Davies et al. 2007",
-     "note": "RSGC2 cluster age ±3 (12±1 for non-rotating isochrones)",
-     "audit": {
-      "tokens": [
-       "17"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...541A..36V"
-    },
-    {
-     "target": "Stephenson 2 DFK 2",
-     "param": "initial_mass",
-     "value": "15",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 15,
-     "origin": "adopted",
-     "cited": "Meynet & Maeder 2000",
-     "note": "RSGC2 RSGs initial masses of about 15 M_sun",
-     "audit": {
-      "tokens": [
-       "15"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...541A..36V"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-20",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 20"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 20",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 20",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -48103,16 +48469,36 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      21",
+   "resolved_by": "Cl* Stephenson 2 DFK 21",
    "name": "Stephenson 2 DFK 21",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 15.78",
+   "dec": "-06 02 05.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2021",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391578-0602054",
+    "Stephenson 2 DFK 21",
+    "Gaia DR2 4253086249590664960",
+    "Gaia DR3 4253086249590664960",
+    "TIC 328281041"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 21": {
+     "simbad_query": "Cl* Stephenson 2 DFK 21",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 21 at 18:39:15.80 -06:02:05.5; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 21",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -48126,16 +48512,36 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      23",
+   "resolved_by": "Cl* Stephenson 2 DFK 23",
    "name": "Stephenson 2 DFK 23",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 01.47",
+   "dec": "-06 00 59.7",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2023",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18390149-0600599",
+    "Stephenson 2 DFK 23",
+    "Gaia DR2 4256088775304831104",
+    "Gaia DR3 4256088775304831104",
+    "TIC 7759087"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 23": {
+     "simbad_query": "Cl* Stephenson 2 DFK 23",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 23 at 18:39:01.50 -06:00:59.9; SIMBAD needs the cluster prefix, and its position is 0.4\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 23",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -48149,16 +48555,36 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      26",
+   "resolved_by": "Cl* Stephenson 2 DFK 26",
    "name": "Stephenson 2 DFK 26",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 35.07",
+   "dec": "-05 59 15.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2026",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18393508-0559158",
+    "Stephenson 2 DFK 26",
+    "Gaia DR2 4253461939024255360",
+    "Gaia DR3 4253461939024255360",
+    "TIC 328281659"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 26": {
+     "simbad_query": "Cl* Stephenson 2 DFK 26",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 26 at 18:39:35.10 -05:59:15.8; SIMBAD needs the cluster prefix, and its position is 0.4\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 26",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -48172,16 +48598,36 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      27",
+   "resolved_by": "Cl* Stephenson 2 DFK 27",
    "name": "Stephenson 2 DFK 27",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 16.03",
+   "dec": "-06 05 03.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2027",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391603-0605031",
+    "Stephenson 2 DFK 27",
+    "Gaia DR2 4253085081359496704",
+    "Gaia DR3 4253085081359496704",
+    "TIC 328137791"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 27": {
+     "simbad_query": "Cl* Stephenson 2 DFK 27",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 27 at 18:39:16.00 -06:05:03.2; SIMBAD needs the cluster prefix, and its position is 0.6\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 27",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -48195,39 +48641,37 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      29",
+   "resolved_by": "Cl* Stephenson 2 DFK 29",
    "name": "Stephenson 2 DFK 29",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 22.18",
+   "dec": "-06 02 14.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2029",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18392219-0602146",
+    "Stephenson 2 DFK 29",
+    "DENIS J183922.1-060214",
+    "Gaia DR2 4253086352670011392",
+    "Gaia DR3 4253086352670011392",
+    "TIC 328138536"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 29": {
+     "simbad_query": "Cl* Stephenson 2 DFK 29",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 29 at 18:39:22.20 -06:02:14.7; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 29",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-3",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 3"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 3",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 3",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -48241,16 +48685,36 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      30",
+   "resolved_by": "Cl* Stephenson 2 DFK 30",
    "name": "Stephenson 2 DFK 30",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 23.37",
+   "dec": "-05 59 01.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2030",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18392337-0559012",
+    "Stephenson 2 DFK 30",
+    "Gaia DR2 4253086863744419968",
+    "Gaia DR3 4253086863744419968",
+    "TIC 328281708"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 30": {
+     "simbad_query": "Cl* Stephenson 2 DFK 30",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 30 at 18:39:23.40 -05:59:01.3; SIMBAD needs the cluster prefix, and its position is 0.4\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 30",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -48264,11 +48728,76 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      31",
+   "resolved_by": "Cl* Stephenson 2 DFK 31",
    "name": "Stephenson 2 DFK 31",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 09.26",
+   "dec": "-06 01 06.7",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2031",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18390926-0601069",
+    "Stephenson 2 DFK 31",
+    "Gaia DR2 4256088740946347008",
+    "Gaia DR3 4256088740946347008",
+    "TIC 7759115"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 31": {
+     "simbad_query": "Cl* Stephenson 2 DFK 31",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 31 at 18:39:09.30 -06:01:06.9; SIMBAD needs the cluster prefix, and its position is 0.6\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 31",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "stephenson-2-dfk-4",
+   "status": "curated",
+   "names_seen": [
+    "St2-15"
+   ],
+   "found_in": [
+    "2010PASJ...62..391D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK       4",
+   "resolved_by": "2MASS J18392947-0557165",
+   "name": "Stephenson 2 DFK 4",
+   "otype": "sg*",
+   "type": "Evolved massive star",
+   "ra": "18 39 29.46",
+   "dec": "-05 57 16.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%20%204",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18392947-0557165",
+    "Stephenson 2 DFK 4",
+    "DENIS J183929.4-055716",
+    "Gaia DR2 4253462316981391232",
+    "Gaia DR3 4253462316981391232",
+    "MSX6C G026.2732-00.0679",
+    "TIC 328281934",
+    "[DNZ2010] St2-15"
+   ],
+   "overrides": {
+    "St2-15": {
+     "simbad_query": "2MASS J18392947-0557165",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-15 is 2MASS 18392947-0557165, D07 number 4 (Stephenson 2 DFK 4); SIMBAD resolves both to the same object."
+    }
+   },
+   "ascii": "Stephenson 2 DFK 4",
    "params": [],
    "type_source": {
     "from": "none"
@@ -48280,19 +48809,115 @@ window.ATLAS = {
    "id": "stephenson-2-dfk-49",
    "status": "curated",
    "names_seen": [
+    "St2-11",
     "Stephenson 2 DFK 49"
    ],
    "found_in": [
+    "2010PASJ...62..391D",
     "2012A&A...541A..36V"
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      49",
+   "resolved_by": "2MASS J18390558-0604265",
    "name": "Stephenson 2 DFK 49",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 05.58",
+   "dec": "-06 04 26.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2049",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18390558-0604265",
+    "Stephenson 2 DFK 49",
+    "DENIS J183905.5-060425",
+    "MSX6C G026.1215-00.0345",
+    "TIC 7759844",
+    "[DNZ2010] St2-11"
+   ],
+   "overrides": {
+    "St2-11": {
+     "simbad_query": "2MASS J18390558-0604265",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-11 is 2MASS 18390558-0604265, D07 number 49 (Stephenson 2 DFK 49); SIMBAD resolves both to the same object."
+    },
+    "Stephenson 2 DFK 49": {
+     "simbad_query": "Cl* Stephenson 2 DFK 49",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 49 at 18:39:05.60 -06:04:26.6; SIMBAD needs the cluster prefix, and its position is 0.2\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 49",
    "params": [
+    {
+     "target": "St2-11",
+     "param": "systemic_velocity",
+     "value": "98.6",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 98.6,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO Vlsr, Table 1",
+     "audit": {
+      "tokens": [
+       "98.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-11",
+     "param": "spectral_type",
+     "value": "K4",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 4 note",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-11",
+     "param": "distance",
+     "value": "5.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance of Stephenson #2 (incl. #2 SW)",
+     "audit": {
+      "tokens": [
+       "5.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-11",
+     "param": "age",
+     "value": "17",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 17,
+     "origin": "adopted",
+     "cited": "",
+     "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
+     "audit": {
+      "tokens": [
+       "17"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
     {
      "target": "Stephenson 2 DFK 49",
      "param": "systemic_velocity",
@@ -48367,33 +48992,98 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
+   "simbad_type": "Red supergiant",
+   "sp_class": "K"
   },
   {
    "id": "stephenson-2-dfk-5",
    "status": "curated",
    "names_seen": [
+    "St2-14",
     "Stephenson 2 DFK 5"
    ],
    "found_in": [
+    "2010PASJ...62..391D",
     "2012A&A...541A..36V"
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK       5",
+   "resolved_by": "2MASS J18390805-0605244",
    "name": "Stephenson 2 DFK 5",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 5",
-   "params": [],
-   "type_source": {
-    "from": "none"
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 08.04",
+   "dec": "-06 05 24.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%20%205",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18390805-0605244",
+    "Stephenson 2 DFK 5",
+    "DENIS J183908.0-060523",
+    "Gaia DR2 4253084325445447552",
+    "Gaia DR3 4253084325445447552",
+    "MSX6C G026.1120-00.0510",
+    "TIC 7760040",
+    "[DNZ2010] St2-14"
+   ],
+   "overrides": {
+    "St2-14": {
+     "simbad_query": "2MASS J18390805-0605244",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-14 is 2MASS 18390805-0605244, D07 number 5 (Stephenson 2 DFK 5); SIMBAD resolves both to the same object."
+    },
+    "Stephenson 2 DFK 5": {
+     "simbad_query": "Cl* Stephenson 2 DFK 5",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 5 at 18:39:08.10 -06:05:24.4; SIMBAD needs the cluster prefix, and its position is 0.9\" from the table's."
+    }
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
+   "ascii": "Stephenson 2 DFK 5",
+   "params": [
+    {
+     "target": "St2-14",
+     "param": "spectral_type",
+     "value": "M4",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 4 note",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-14",
+     "param": "distance",
+     "value": "5.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance of Stephenson #2 (incl. #2 SW)",
+     "audit": {
+      "tokens": [
+       "5.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "stephenson-2-dfk-52",
@@ -48798,29 +49488,6 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
-   "id": "stephenson-2-dfk-6",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 6"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 6",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 6",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
    "id": "stephenson-2-dfk-72",
    "status": "curated",
    "names_seen": [
@@ -48831,62 +49498,170 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK      72",
+   "resolved_by": "Cl* Stephenson 2 DFK 72",
    "name": "Stephenson 2 DFK 72",
-   "type": "Evolved massive star",
-   "aliases": [],
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 16.20",
+   "dec": "-06 03 07.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2072",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18391620-0603072",
+    "Stephenson 2 DFK 72",
+    "TIC 328138313"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 72": {
+     "simbad_query": "Cl* Stephenson 2 DFK 72",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 72 at 18:39:16.20 -06:03:07.2; SIMBAD needs the cluster prefix, and its position is 0.1\" from the table's."
+    }
+   },
    "ascii": "Stephenson 2 DFK 72",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "stephenson-2-dfk-8",
-   "status": "curated",
-   "names_seen": [
-    "Stephenson 2 DFK 8"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 8",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 8",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
    "id": "stephenson-2-dfk-9",
    "status": "curated",
    "names_seen": [
+    "St2-08",
     "Stephenson 2 DFK 9"
+   ],
+   "found_in": [
+    "2010PASJ...62..391D",
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "Cl* Stephenson    2    DFK       9",
+   "resolved_by": "2MASS J18390776-0603203",
+   "name": "Stephenson 2 DFK 9",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 07.74",
+   "dec": "-06 03 20.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%20%209",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18390776-0603203",
+    "Stephenson 2 DFK 9",
+    "DENIS J183907.7-060319",
+    "Gaia DR2 4253086112151722112",
+    "Gaia DR3 4253086112151722112",
+    "IRAS 18364-0605",
+    "MSX6C G026.1431-00.0343",
+    "TIC 7759599",
+    "[DNZ2010] St2-8"
+   ],
+   "overrides": {
+    "St2-08": {
+     "simbad_query": "2MASS J18390776-0603203",
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-08 is 2MASS 18390776-0603203, D07 number 9 (Stephenson 2 DFK 9); SIMBAD resolves both to the same object."
+    },
+    "Stephenson 2 DFK 9": {
+     "simbad_query": "Cl* Stephenson 2 DFK 9",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 9 at 18:39:06.80 -06:03:20.3; SIMBAD needs the cluster prefix, and its position is 14.1\" from the table's, a 1 s offset in right ascension; no other star lies within 20\" of the table position."
+    }
+   },
+   "ascii": "Stephenson 2 DFK 9",
+   "params": [
+    {
+     "target": "St2-08",
+     "param": "spectral_type",
+     "value": "M5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 4 note",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    },
+    {
+     "target": "St2-08",
+     "param": "distance",
+     "value": "5.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance of Stephenson #2 (incl. #2 SW)",
+     "audit": {
+      "tokens": [
+       "5.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2010PASJ...62..391D"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "strs-234",
+   "status": "curated",
+   "names_seen": [
+    "Stephenson 2 DFK 15"
    ],
    "found_in": [
     "2012A&A...541A..36V"
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "Stephenson 2 DFK 9",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "Stephenson 2 DFK 9",
+   "resolved": true,
+   "simbad_id": "StRS 234",
+   "resolved_by": "Cl* Stephenson 2 DFK 15",
+   "name": "Stephenson 2 DFK 15",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 39 22.40",
+   "dec": "-06 01 50.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=StRS%20234",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18392241-0601500",
+    "Cl Stephenson 2 6",
+    "Stephenson 2 DFK 15",
+    "DENIS J183922.3-060149",
+    "Gaia DR2 4253086455749065984",
+    "Gaia DR3 4253086455749065984",
+    "StRS 234",
+    "TIC 328281094",
+    "[S90] 6"
+   ],
+   "overrides": {
+    "Stephenson 2 DFK 15": {
+     "simbad_query": "Cl* Stephenson 2 DFK 15",
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 15 at 18:39:22.40 -06:01:50.1; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's. Name: the paper's, not SIMBAD's main identifier StRS 234.",
+     "name": "Stephenson 2 DFK 15"
+    }
+   },
+   "ascii": "Stephenson 2 DFK 15",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -48952,263 +49727,6 @@ window.ATLAS = {
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
-  },
-  {
-   "id": "sub-cas",
-   "status": "curated",
-   "names_seen": [
-    "SUB Cas"
-   ],
-   "found_in": [
-    "2007PASJ...59..973Y"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "SUB Cas",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "ascii": "SUB Cas",
-   "params": [
-    {
-     "target": "SUB Cas",
-     "param": "teff",
-     "value": "7000",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 7000,
-     "origin": "adopted",
-     "cited": "Lobel et al. 1998; Israelian et al. 1999",
-     "note": "photospheric temperature assumed in the model",
-     "audit": {
-      "tokens": [
-       "7000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "teff",
-     "value": "5500-8000",
-     "unit": "K",
-     "limit": "range",
-     "numeric": 6750,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from near-IR line properties",
-     "audit": {
-      "tokens": [
-       "5500",
-       "8000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "radius",
-     "value": "400",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 400,
-     "origin": "adopted",
-     "cited": "Lobel et al. 1994",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "400"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "expansion_velocity",
-     "value": "35",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 35,
-     "origin": "adopted",
-     "cited": "Lobel et al. 2003",
-     "note": "assumed shell expansion velocity; likely an upper limit",
-     "audit": {
-      "tokens": [
-       "35"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "current_mass",
-     "value": "25",
-     "unit": "M_sun",
-     "limit": "none",
-     "numeric": 25,
-     "origin": "adopted",
-     "cited": "",
-     "note": "assumed for escape-velocity estimate",
-     "audit": {
-      "tokens": [
-       "25"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "shell_mass",
-     "value": "2e-3",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 0.002,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "case (A); 5e-4 for case (B)",
-     "audit": {
-      "tokens": [
-       "2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "shell_size",
-     "value": "2500",
-     "unit": "R_sun",
-     "limit": "approx",
-     "numeric": 2500,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "shell radius in 2004 Feb, case (A)",
-     "audit": {
-      "tokens": [
-       "2500"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "spectral_type",
-     "value": "between middle A-type and late F-type",
-     "unit": "",
-     "limit": "range",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from near-IR line properties",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "teff",
-     "value": "7250",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 7250,
-     "origin": "adopted",
-     "cited": "Lobel et al. 1998",
-     "note": "1993, from optical Fe lines",
-     "audit": {
-      "tokens": [
-       "7250"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "teff",
-     "value": "7300",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 7300,
-     "origin": "adopted",
-     "cited": "Israelian et al. 1999",
-     "note": "1998, from UV absorption lines; ±200 K",
-     "audit": {
-      "tokens": [
-       "7300"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "shell_mass",
-     "value": "5e-4",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 0.0005,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "case (B): expanding shell plus static envelope",
-     "audit": {
-      "tokens": [
-       "5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "shell_size",
-     "value": "1300",
-     "unit": "R_sun",
-     "limit": "approx",
-     "numeric": 1300,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "shell radius in 2004 Feb, case (B)",
-     "audit": {
-      "tokens": [
-       "1300"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    },
-    {
-     "target": "SUB Cas",
-     "param": "expansion_velocity",
-     "value": "33",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 33,
-     "origin": "adopted",
-     "cited": "Gorlova et al. 2006",
-     "note": "blue shift of CO absorption lines in 2004 September",
-     "audit": {
-      "tokens": [
-       "33"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2007PASJ...59..973Y"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
   },
   {
    "id": "sv-hv-1652",
@@ -49852,6 +50370,12 @@ window.ATLAS = {
     "HD 66342"
    ],
    "ascii": "V460 Car",
+   "overrides": {
+    "V460 Car": {
+     "type": "Red supergiant",
+     "reason": "2024A&A...683A..19G: 'interferometric data of the RSGs AH Sco, KW Sgr, V602 Car, CK Car, and V460 Car'; SIMBAD lists a long-period variable."
+    }
+   },
    "params": [
     {
      "target": "V460 Car",
@@ -49969,7 +50493,7 @@ window.ATLAS = {
     "name": "V460 Car",
     "reason": "2024A&A...683A..19G: 'interferometric data of the RSGs AH Sco, KW Sgr, V602 Car, CK Car, and V460 Car'; SIMBAD lists a long-period variable."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -50035,6 +50559,419 @@ window.ATLAS = {
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
+  },
+  {
+   "id": "v481-sct",
+   "status": "curated",
+   "names_seen": [
+    "G24.73+0.69"
+   ],
+   "found_in": [
+    "2012A&A...538A..14P"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* V481 Sct",
+   "resolved_by": "V481 Sct",
+   "name": "G24.73+0.69",
+   "otype": "s*b",
+   "type": "LBV",
+   "ra": "18 33 55.27",
+   "dec": "-06 58 38.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V481%20Sct",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18335528-0658386",
+    "GAL 024.73+00.69",
+    "Gaia DR2 4255908794692238848",
+    "Gaia DR3 4255908794692238848",
+    "IRAS 18311-0701",
+    "MGE G024.7290+00.6910",
+    "MSX6C G024.7287+00.6911",
+    "SSTGLMC G024.7287+00.6911",
+    "TIC 218225649",
+    "V481 Sct",
+    "[SPK2012] MWP1G024729+006913"
+   ],
+   "overrides": {
+    "G24.73+0.69": {
+     "simbad_query": "V481 Sct",
+     "name": "G24.73+0.69",
+     "type": "LBV",
+     "reason": "The paper names the star by its nebula ('The ring nebula around the LBV star G24.73+0.69 (hereafter G24) was discovered by Clark et al. (2003)') and gives no coordinates; SIMBAD lists V481 Sct as 'GAL 024.73+00.69', 5.9\" from the position of l=24.73, b=+0.69 (rounded to 0.01 deg), spectral type LBV_B[e]:, and no other candidate within 70\". Type: 'the luminous blue variable star G24.73+0.69' (abstract)."
+    }
+   },
+   "ascii": "G24.73+0.69",
+   "params": [
+    {
+     "target": "G24.73+0.69",
+     "param": "spectral_type",
+     "value": "LBV",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "distance",
+     "value": "3.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 3.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "near kinematic distance of molecular shell",
+     "audit": {
+      "tokens": [
+       "3.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "distance",
+     "value": "5.2",
+     "unit": "kpc",
+     "limit": "upper",
+     "numeric": 5.2,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "5.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "luminosity",
+     "value": "5.25",
+     "unit": "log L/L_sun",
+     "limit": "approx",
+     "numeric": 5.25,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "rescaled to 3.5 kpc",
+     "audit": {
+      "tokens": [
+       "5.25"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "luminosity",
+     "value": "5.6",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.6,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "for d = 5.2 kpc",
+     "audit": {
+      "tokens": [
+       "5.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "mass_loss_rate",
+     "value": "9.5e-5",
+     "unit": "M_sun/yr",
+     "limit": "approx",
+     "numeric": 9.5e-05,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "LBV phase",
+     "audit": {
+      "tokens": [
+       "9.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "expansion_velocity",
+     "value": "200",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 200,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "nebula/wind expansion velocity",
+     "audit": {
+      "tokens": [
+       "200"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "expansion_velocity",
+     "value": "13",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 13,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "molecular shell, wind-bubble model",
+     "audit": {
+      "tokens": [
+       "13"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "systemic_velocity",
+     "value": "+42",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 42,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "adopted LSR systemic velocity of the molecular shell",
+     "audit": {
+      "tokens": [
+       "42"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "shell_mass",
+     "value": "1000",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 1000,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "molecular shell",
+     "audit": {
+      "tokens": [
+       "1000"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "shell_mass",
+     "value": "0.45",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 0.45,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "inner ring nebula",
+     "audit": {
+      "tokens": [
+       "0.45"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "shell_size",
+     "value": "40x34",
+     "unit": "arcsec",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "inner ring nebula ellipse",
+     "audit": {
+      "tokens": [
+       "40",
+       "34"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "shell_size",
+     "value": "4.6x2.3",
+     "unit": "arcmin",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "bipolar outer shell",
+     "audit": {
+      "tokens": [
+       "4.6",
+       "2.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "age",
+     "value": "4800",
+     "unit": "yr",
+     "limit": "approx",
+     "numeric": 4800,
+     "origin": "adopted",
+     "cited": "Clark et al. (2003)",
+     "note": "age of the nebula",
+     "audit": {
+      "tokens": [
+       "4800"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "age",
+     "value": "0.2",
+     "unit": "Myr",
+     "limit": "approx",
+     "numeric": 200000,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "dynamical age of molecular shell",
+     "audit": {
+      "tokens": [
+       "0.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "shell_size",
+     "value": "3.5",
+     "unit": "pc",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "mean radius r0 of bipolar outer shell / molecular shell at 3.5 kpc",
+     "audit": {
+      "tokens": [
+       "3.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "shell_mass",
+     "value": "20",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 20,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "molecular gas superimposed on the inner ring nebula",
+     "audit": {
+      "tokens": [
+       "20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "mass_loss_rate",
+     "value": "2e-6",
+     "unit": "M_sun/yr",
+     "limit": "none",
+     "numeric": 2e-06,
+     "origin": "adopted",
+     "cited": "Prinja et al. (1990) and Mokiem et al. (2007)",
+     "note": "assumed typical O-type star value for the main-sequence progenitor phase",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "expansion_velocity",
+     "value": "2000",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 2000,
+     "origin": "adopted",
+     "cited": "Prinja et al. (1990) and Mokiem et al. (2007)",
+     "note": "assumed stellar wind velocity of the O-type progenitor during MS phase",
+     "audit": {
+      "tokens": [
+       "2000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    },
+    {
+     "target": "G24.73+0.69",
+     "param": "age",
+     "value": "10^4",
+     "unit": "yr",
+     "limit": "approx",
+     "numeric": 10000,
+     "origin": "adopted",
+     "cited": "",
+     "note": "typical duration of the LBV phase assumed in energy budget",
+     "audit": {
+      "tokens": [
+       "104"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...538A..14P"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "G24.73+0.69",
+    "reason": "The paper names the star by its nebula ('The ring nebula around the LBV star G24.73+0.69 (hereafter G24) was discovered by Clark et al. (2003)') and gives no coordinates; SIMBAD lists V481 Sct as 'GAL 024.73+00.69', 5.9\" from the position of l=24.73, b=+0.69 (rounded to 0.01 deg), spectral type LBV_B[e]:, and no other candidate within 70\". Type: 'the luminous blue variable star G24.73+0.69' (abstract)."
+   },
+   "simbad_type": "LBV",
+   "sp_class": null
   },
   {
    "id": "v500-cas",
@@ -50121,6 +51058,12 @@ window.ATLAS = {
     "HIP 113561"
    ],
    "ascii": "V509 Cas",
+   "overrides": {
+    "V509 Cas": {
+     "type": "Yellow hypergiant",
+     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
+    }
+   },
    "params": [
     {
      "target": "HR 8752",
@@ -50273,7 +51216,136 @@ window.ATLAS = {
     "name": "V509 Cas",
     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Yellow hypergiant",
+   "sp_class": null
+  },
+  {
+   "id": "v5102-sgr",
+   "status": "curated",
+   "names_seen": [
+    "GL 2103"
+   ],
+   "found_in": [
+    "1984A&A...138..194U"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* V5102 Sgr",
+   "resolved_by": "AFGL 2103",
+   "name": "V5102 Sgr",
+   "otype": "AB*",
+   "type": "Red supergiant candidate",
+   "ra": "18 16 26.02",
+   "dec": "-16 39 56.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V5102%20Sgr",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18162603-1639563",
+    "BAaDE ce3a-00127",
+    "Caswell H2O 014.17-00.06",
+    "GSC 06265-01611",
+    "Gaia DR2 4097592902860821888",
+    "Gaia DR3 4097592902860821888",
+    "Had V99",
+    "IRAS 18135-1641",
+    "IRC -20454",
+    "OH 014.17-00.06",
+    "RAFGL 2103",
+    "TIC 112434063",
+    "V5102 Sgr",
+    "[JGD81] H2O 014.17-0.06",
+    "[NBM54] 45"
+   ],
+   "overrides": {
+    "GL 2103": {
+     "simbad_query": "AFGL 2103",
+     "type": "Red supergiant candidate",
+     "reason": "1984A&A...138..194U: 'GL2103 (IRC -20454, Case 45), (l= 14.17, b= -0.06)'; SIMBAD resolves AFGL 2103 and IRC -20454 to the same object, V5102 Sgr. Type: the paper concludes 'that these objects are red supergiants', but SIMBAD lists an AGB star (M7); kept as a candidate."
+    }
+   },
+   "ascii": "V5102 Sgr",
+   "params": [
+    {
+     "target": "GL 2103",
+     "param": "distance",
+     "value": "4.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 4.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "kinematic distance",
+     "audit": {
+      "tokens": [
+       "4.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2103",
+     "param": "systemic_velocity",
+     "value": "45",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 45,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "LSR",
+     "audit": {
+      "tokens": [
+       "45"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2103",
+     "param": "luminosity",
+     "value": "3x10^5",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 5.48,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "exponent garbled in the source text ('310° Lo'); read as 3e5",
+     "audit": {
+      "tokens": [
+       "3",
+       "105"
+      ],
+      "in_paper": false
+     },
+     "bibcode": "1984A&A...138..194U"
+    },
+    {
+     "target": "GL 2103",
+     "param": "initial_mass",
+     "value": "30",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 30,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "30"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1984A&A...138..194U"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "GL 2103",
+    "reason": "1984A&A...138..194U: 'GL2103 (IRC -20454, Case 45), (l= 14.17, b= -0.06)'; SIMBAD resolves AFGL 2103 and IRC -20454 to the same object, V5102 Sgr. Type: the paper concludes 'that these objects are red supergiants', but SIMBAD lists an AGB star (M7); kept as a candidate."
+   },
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   },
   {
@@ -50790,6 +51862,12 @@ window.ATLAS = {
     "V838 Mon"
    ],
    "ascii": "V838 Mon",
+   "overrides": {
+    "V838 Mon": {
+     "type": "Luminous red nova remnant",
+     "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant."
+    }
+   },
    "params": [
     {
      "target": "V838 Mon",
@@ -51584,7 +52662,7 @@ window.ATLAS = {
     "name": "V838 Mon",
     "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Luminous red nova remnant",
    "sp_class": "M"
   },
   {
@@ -62999,7 +64077,243 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
-   "id": "w-20",
+   "id": "w-per",
+   "status": "curated",
+   "names_seen": [
+    "W Per"
+   ],
+   "found_in": [
+    "2012A&A...541A..36V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* W Per",
+   "resolved_by": "W Per",
+   "name": "W Per",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "02 50 37.89",
+   "dec": "+56 59 00.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20W%20Per",
+   "aliases": [
+    "2MASS J02503790+5659000",
+    "AAVSO 0243+56A",
+    "AG+56 371",
+    "BD+56 724",
+    "GC 3383",
+    "GCRV 53447",
+    "GSC 03708-01083",
+    "Gaia DR2 460621159304139008",
+    "Gaia DR3 460621159304139008",
+    "HD 237008",
+    "HIC 13262",
+    "HIP 13262",
+    "IRAS 02469+5646",
+    "IRC +60097",
+    "IRCO 3983"
+   ],
+   "ascii": "W Per",
+   "params": [
+    {
+     "target": "W Per",
+     "param": "systemic_velocity",
+     "value": "-40",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -40,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "LSR velocity of SiO maser peak",
+     "audit": {
+      "tokens": [
+       "40"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...541A..36V"
+    },
+    {
+     "target": "W Per",
+     "param": "age",
+     "value": "14",
+     "unit": "Myr",
+     "limit": "approx",
+     "numeric": 14,
+     "origin": "adopted",
+     "cited": "Currie et al. 2010",
+     "note": "age of h/χ Per clusters in Per OB1",
+     "audit": {
+      "tokens": [
+       "14"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2012A&A...541A..36V"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "wb92a-895",
+   "status": "curated",
+   "names_seen": [
+    "J004621.08+421308.2"
+   ],
+   "found_in": [
+    "2025MNRAS.541.4049K"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "[WB92a] 895",
+   "resolved_by": "LGGS J004621.08+421308.2",
+   "name": "[WB92a] 895",
+   "otype": "s*b",
+   "type": "B[e] supergiant",
+   "ra": "00 46 21.06",
+   "dec": "+42 13 08.0",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BWB92a%5D%20895",
+   "aliases": [
+    "2MASS J00462104+4213084",
+    "Gaia DR2 375332759593218432",
+    "Gaia DR3 375332759593218432",
+    "LGGS J004621.08+421308.2",
+    "TIC 191548218",
+    "[AMB2011] HII 3794",
+    "[MLV92] 459351",
+    "[WB92a] 895"
+   ],
+   "overrides": {
+    "J004621.08+421308.2": {
+     "type": "B[e] supergiant",
+     "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+    }
+   },
+   "ascii": "[WB92a] 895",
+   "params": [
+    {
+     "target": "J004621.08+421308.2",
+     "param": "spectral_type",
+     "value": "B[e]SG",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "tentative new classification",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.541.4049K"
+    },
+    {
+     "target": "J004621.08+421308.2",
+     "param": "teff",
+     "value": "10000-15000",
+     "unit": "K",
+     "limit": "range",
+     "numeric": 12500,
+     "origin": "adopted",
+     "cited": "Sarkisyan et al. (2020)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "10000",
+       "15000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.541.4049K"
+    },
+    {
+     "target": "J004621.08+421308.2",
+     "param": "luminosity",
+     "value": "5.0 - 5.1",
+     "unit": "log L/L_sun",
+     "limit": "range",
+     "numeric": 5.05,
+     "origin": "adopted",
+     "cited": "Humphreys et al. 2014; Gordon et al. 2016",
+     "note": "range quoted jointly for the two CO-emitting objects",
+     "audit": {
+      "tokens": [
+       "5.0",
+       "5.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.541.4049K"
+    },
+    {
+     "target": "J004621.08+421308.2",
+     "param": "teff",
+     "value": "9000",
+     "unit": "K",
+     "limit": "approx",
+     "numeric": 9000,
+     "origin": "adopted",
+     "cited": "Gordon et al. (2016)",
+     "note": "earlier estimate, superseded by Sarkisyan et al. (2020)",
+     "audit": {
+      "tokens": [
+       "9000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.541.4049K"
+    },
+    {
+     "target": "J004621.08+421308.2",
+     "param": "spectral_type",
+     "value": "A0",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Gordon et al. (2016)",
+     "note": "literature spectral type",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.541.4049K"
+    },
+    {
+     "target": "J004621.08+421308.2",
+     "param": "initial_mass",
+     "value": "20",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 20,
+     "origin": "adopted",
+     "cited": "Ekström et al. 2012",
+     "note": "tracks for a 20 M_sun star said to approximately represent the evolution of the object",
+     "audit": {
+      "tokens": [
+       "20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.541.4049K"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "J004621.08+421308.2",
+    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+   },
+   "simbad_type": "B[e] supergiant",
+   "sp_class": "A"
+  },
+  {
+   "id": "westerlund-1-w-20",
    "status": "curated",
    "names_seen": [
     "W 20"
@@ -63010,18 +64324,31 @@ window.ATLAS = {
    "summary": "",
    "distance_kpc": null,
    "resolved": true,
-   "simbad_id": "W 20",
-   "resolved_by": "W 20",
-   "name": "W 20",
-   "otype": "Rad",
-   "type": "Evolved massive star",
-   "ra": "16 51 18.00",
-   "dec": "+04 58 59.9",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=W%2020",
+   "simbad_id": "Cl* Westerlund    1      W      20",
+   "resolved_by": "Cl* Westerlund 1 W 20",
+   "name": "Westerlund 1 W 20",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "16 47 04.69",
+   "dec": "-45 51 23.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Westerlund%20%20%20%201%20%20%20%20%20%20W%20%20%20%20%20%2020",
+   "sesame": "vizier.cfa.harvard.edu",
    "aliases": [
-    "W 20"
+    "2MASS J16470468-4551238",
+    "Westerlund 1 W 20",
+    "Westerlund 1 BKS D",
+    "Gaia DR2 5940106007092341120",
+    "Gaia DR3 5940106007092341120",
+    "TIC 237063175",
+    "[B2007] J164704.68-455123.9"
    ],
-   "ascii": "W 20",
+   "overrides": {
+    "W 20": {
+     "simbad_query": "Cl* Westerlund 1 W 20",
+     "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; the bare name resolves to a Westerhout radio source, not the Westerlund 1 star."
+    }
+   },
+   "ascii": "Westerlund 1 W 20",
    "params": [
     {
      "target": "W 20",
@@ -63115,13 +64442,14 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "simbad",
+    "otype": "s*r"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
-   "id": "w-237",
+   "id": "westerlund-1-w-237",
    "status": "curated",
    "names_seen": [
     "W 237"
@@ -63131,11 +64459,32 @@ window.ATLAS = {
    ],
    "summary": "",
    "distance_kpc": null,
-   "resolved": false,
-   "name": "W 237",
+   "resolved": true,
+   "simbad_id": "Cl* Westerlund    1      W     237",
+   "resolved_by": "Cl* Westerlund 1 W 237",
+   "name": "Westerlund 1 W 237",
+   "otype": "s*r",
    "type": "Red supergiant",
-   "aliases": [],
-   "ascii": "W 237",
+   "ra": "16 47 03.10",
+   "dec": "-45 52 18.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Westerlund%20%20%20%201%20%20%20%20%20%20W%20%20%20%20%20237",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J16470309-4552189",
+    "Westerlund 1 W 237",
+    "Westerlund 1 BKS B",
+    "Gaia DR2 5940105904021496064",
+    "Gaia DR3 5940105904023386752",
+    "TIC 237060258",
+    "[B2007] J164703.10-455218.8"
+   ],
+   "overrides": {
+    "W 237": {
+     "simbad_query": "Cl* Westerlund 1 W 237",
+     "reason": "2012ApJ...760...65F: 'In Wd1, Mengel & Tacconi-Garman (2007) have identified 4 RSGs (W 20, W 75, W 26 and W 237)'; SIMBAD needs the cluster prefix."
+    }
+   },
+   "ascii": "Westerlund 1 W 237",
    "params": [
     {
      "target": "W 237",
@@ -63321,694 +64670,24 @@ window.ATLAS = {
     "value": "RSG",
     "bibcode": "2012ApJ...760...65F"
    },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "w-26",
-   "status": "curated",
-   "names_seen": [
-    "W 26"
-   ],
-   "found_in": [
-    "2012ApJ...760...65F"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "W 26",
-   "resolved_by": "W 26",
-   "name": "W 26",
-   "otype": "Rad",
-   "type": "Red supergiant",
-   "ra": "18 10 00.00",
-   "dec": "-08 48 00.0",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=W%2026",
-   "aliases": [
-    "LMH 27",
-    "MM 28",
-    "W 26"
-   ],
-   "ascii": "W 26",
-   "params": [
-    {
-     "target": "W 26",
-     "param": "teff",
-     "value": "3700",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 3700,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "DUSTY best-fit",
-     "audit": {
-      "tokens": [
-       "3700"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 26",
-     "param": "luminosity",
-     "value": "6.03",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 6.03,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "at 3.5 kpc",
-     "audit": {
-      "tokens": [
-       "6.03"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 26",
-     "param": "mass_loss_rate",
-     "value": "-4.65",
-     "unit": "log M_sun yr-1",
-     "limit": "none",
-     "numeric": 2.24e-05,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "DUSTY, rgd=200",
-     "audit": {
-      "tokens": [
-       "4.65"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 26",
-     "param": "systemic_velocity",
-     "value": "-38.1",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -38.1,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "median velocity of SiO maser profile",
-     "audit": {
-      "tokens": [
-       "38.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 26",
-     "param": "systemic_velocity",
-     "value": "-44.5",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -44.5,
-     "origin": "adopted",
-     "cited": "Mengel & Tacconi-Garman 2009",
-     "note": "CO band-head",
-     "audit": {
-      "tokens": [
-       "44.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 26",
-     "param": "distance",
-     "value": "3.5",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 3.5,
-     "origin": "adopted",
-     "cited": "",
-     "note": "representative distance to Wd1",
-     "audit": {
-      "tokens": [
-       "3.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 26",
-     "param": "systemic_velocity",
-     "value": "-39.3",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -39.3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from H2O maser profile (peak velocity, single-peak profile)",
-     "audit": {
-      "tokens": [
-       "39.3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 26",
-     "param": "luminosity",
-     "value": "1.1e6",
-     "unit": "L_sun",
-     "limit": "none",
-     "numeric": 6.04,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "at 3.5 kpc, Sect. 4",
-     "audit": {
-      "tokens": [
-       "1.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 26",
-     "param": "distance",
-     "value": "3.0",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "kinematic distance to Wd1 from SiO maser velocity, ±0.5 kpc",
-     "audit": {
-      "tokens": [
-       "3.0"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    },
-    {
-     "target": "W 26",
-     "param": "spectral_type",
-     "value": "RSG",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Mengel & Tacconi-Garman 2007",
-     "note": "red supergiant",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2012ApJ...760...65F"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "RSG",
-    "bibcode": "2012ApJ...760...65F"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "w-per",
-   "status": "curated",
-   "names_seen": [
-    "W Per"
-   ],
-   "found_in": [
-    "2012A&A...541A..36V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "V* W Per",
-   "resolved_by": "W Per",
-   "name": "W Per",
-   "otype": "s*r",
-   "type": "Red supergiant",
-   "ra": "02 50 37.89",
-   "dec": "+56 59 00.2",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20W%20Per",
-   "aliases": [
-    "2MASS J02503790+5659000",
-    "AAVSO 0243+56A",
-    "AG+56 371",
-    "BD+56 724",
-    "GC 3383",
-    "GCRV 53447",
-    "GSC 03708-01083",
-    "Gaia DR2 460621159304139008",
-    "Gaia DR3 460621159304139008",
-    "HD 237008",
-    "HIC 13262",
-    "HIP 13262",
-    "IRAS 02469+5646",
-    "IRC +60097",
-    "IRCO 3983"
-   ],
-   "ascii": "W Per",
-   "params": [
-    {
-     "target": "W Per",
-     "param": "systemic_velocity",
-     "value": "-40",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -40,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "LSR velocity of SiO maser peak",
-     "audit": {
-      "tokens": [
-       "40"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...541A..36V"
-    },
-    {
-     "target": "W Per",
-     "param": "age",
-     "value": "14",
-     "unit": "Myr",
-     "limit": "approx",
-     "numeric": 14,
-     "origin": "adopted",
-     "cited": "Currie et al. 2010",
-     "note": "age of h/χ Per clusters in Per OB1",
-     "audit": {
-      "tokens": [
-       "14"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2012A&A...541A..36V"
-    }
-   ],
-   "type_source": {
-    "from": "simbad",
-    "otype": "s*r"
-   },
    "simbad_type": "Red supergiant",
    "sp_class": null
-  },
-  {
-   "id": "w-r-1503-160l",
-   "status": "curated",
-   "names_seen": [
-    "W-R 1503-160L"
-   ],
-   "found_in": [
-    "2016ApJ...826...27D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "W-R 1503-160L",
-   "type": "Wolf-Rayet star",
-   "aliases": [],
-   "ascii": "W-R 1503-160L",
-   "params": [
-    {
-     "target": "W-R 1503-160L",
-     "param": "spectral_type",
-     "value": "WN7 (weak-lined)",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Also classified WN7 by Shara et al. 2012",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "distance",
-     "value": "5.2",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 5.2,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "±0.7 kpc; weak-lined WN7 assumption",
-     "audit": {
-      "tokens": [
-       "5.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "distance",
-     "value": "3.1",
-     "unit": "kpc",
-     "limit": "approx",
-     "numeric": 3.1,
-     "origin": "adopted",
-     "cited": "Shara et al. 2012",
-     "note": "assuming a strong-lined WN7 star",
-     "audit": {
-      "tokens": [
-       "3.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "distance",
-     "value": "4.8",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 4.8,
-     "origin": "adopted",
-     "cited": "Beaumont & Williams 2010",
-     "note": "kinematic distance of bubble N46, ±1.4 kpc",
-     "audit": {
-      "tokens": [
-       "4.8"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "expansion_velocity",
-     "value": "1600",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": 1600,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "wind terminal velocity, ±400 km s-1",
-     "audit": {
-      "tokens": [
-       "1600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "expansion_velocity",
-     "value": "3",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": 3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "expansion velocity of the 13CO molecular shell",
-     "audit": {
-      "tokens": [
-       "3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "mass_loss_rate",
-     "value": "5.0e-5",
-     "unit": "M_sun yr-1",
-     "limit": "approx",
-     "numeric": 5e-05,
-     "origin": "adopted",
-     "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
-     "note": "typical value for WN7",
-     "audit": {
-      "tokens": [
-       "5.0"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "luminosity",
-     "value": "1e6",
-     "unit": "L_sun",
-     "limit": "approx",
-     "numeric": 6,
-     "origin": "adopted",
-     "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
-     "note": "typical WN7 bolometric luminosity",
-     "audit": {
-      "tokens": [
-       "106"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "age",
-     "value": "4",
-     "unit": "Myr",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Lamers & Cassinelli 1999",
-     "note": "typical WN7 age",
-     "audit": {
-      "tokens": [
-       "4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "shell_size",
-     "value": "1.93",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Churchwell et al. 2006",
-     "note": "average radius of bubble N46 (1.38 arcmin)",
-     "audit": {
-      "tokens": [
-       "1.93"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    },
-    {
-     "target": "W-R 1503-160L",
-     "param": "systemic_velocity",
-     "value": "92.6",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": 92.6,
-     "origin": "adopted",
-     "cited": "Beaumont & Williams 2010",
-     "note": "line-of-sight velocity of the molecular gas toward bubble N46",
-     "audit": {
-      "tokens": [
-       "92.6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2016ApJ...826...27D"
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "WN7 (weak-lined)",
-    "bibcode": "2016ApJ...826...27D"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "wb92a-895",
-   "status": "curated",
-   "names_seen": [
-    "J004621.08+421308.2"
-   ],
-   "found_in": [
-    "2025MNRAS.541.4049K"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "[WB92a] 895",
-   "resolved_by": "LGGS J004621.08+421308.2",
-   "name": "[WB92a] 895",
-   "otype": "s*b",
-   "type": "B[e] supergiant",
-   "ra": "00 46 21.06",
-   "dec": "+42 13 08.0",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BWB92a%5D%20895",
-   "aliases": [
-    "2MASS J00462104+4213084",
-    "Gaia DR2 375332759593218432",
-    "Gaia DR3 375332759593218432",
-    "LGGS J004621.08+421308.2",
-    "TIC 191548218",
-    "[AMB2011] HII 3794",
-    "[MLV92] 459351",
-    "[WB92a] 895"
-   ],
-   "overrides": {
-    "J004621.08+421308.2": {
-     "type": "B[e] supergiant",
-     "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
-    }
-   },
-   "ascii": "[WB92a] 895",
-   "params": [
-    {
-     "target": "J004621.08+421308.2",
-     "param": "spectral_type",
-     "value": "B[e]SG",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "tentative new classification",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.541.4049K"
-    },
-    {
-     "target": "J004621.08+421308.2",
-     "param": "teff",
-     "value": "10000-15000",
-     "unit": "K",
-     "limit": "range",
-     "numeric": 12500,
-     "origin": "adopted",
-     "cited": "Sarkisyan et al. (2020)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "10000",
-       "15000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.541.4049K"
-    },
-    {
-     "target": "J004621.08+421308.2",
-     "param": "luminosity",
-     "value": "5.0 - 5.1",
-     "unit": "log L/L_sun",
-     "limit": "range",
-     "numeric": 5.05,
-     "origin": "adopted",
-     "cited": "Humphreys et al. 2014; Gordon et al. 2016",
-     "note": "range quoted jointly for the two CO-emitting objects",
-     "audit": {
-      "tokens": [
-       "5.0",
-       "5.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.541.4049K"
-    },
-    {
-     "target": "J004621.08+421308.2",
-     "param": "teff",
-     "value": "9000",
-     "unit": "K",
-     "limit": "approx",
-     "numeric": 9000,
-     "origin": "adopted",
-     "cited": "Gordon et al. (2016)",
-     "note": "earlier estimate, superseded by Sarkisyan et al. (2020)",
-     "audit": {
-      "tokens": [
-       "9000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.541.4049K"
-    },
-    {
-     "target": "J004621.08+421308.2",
-     "param": "spectral_type",
-     "value": "A0",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Gordon et al. (2016)",
-     "note": "literature spectral type",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.541.4049K"
-    },
-    {
-     "target": "J004621.08+421308.2",
-     "param": "initial_mass",
-     "value": "20",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 20,
-     "origin": "adopted",
-     "cited": "Ekström et al. 2012",
-     "note": "tracks for a 20 M_sun star said to approximately represent the evolution of the object",
-     "audit": {
-      "tokens": [
-       "20"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.541.4049K"
-    }
-   ],
-   "type_source": {
-    "from": "paper",
-    "name": "J004621.08+421308.2",
-    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
-   },
-   "simbad_type": "B[e] supergiant",
-   "sp_class": "A"
   },
   {
    "id": "woh-g-64",
    "status": "curated",
    "names_seen": [
     "IRAS04553-6825",
-    "WOH G64"
+    "WOH G64",
+    "WOHG64"
    ],
    "found_in": [
     "1996A&A...306L..29V",
     "1998A&A...337..141V",
     "2001A&A...368..950V",
     "2008A&A...484..371O",
-    "2016MNRAS.462.2995M"
+    "2016MNRAS.462.2995M",
+    "2026MNRAS.546ag012V"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -64017,7 +64696,7 @@ window.ATLAS = {
    "resolved_by": "WOH G64",
    "name": "WOH G 64",
    "otype": "Mi*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "04 55 10.52",
    "dec": "-68 20 30.0",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WOH%20G%20%2064",
@@ -64039,6 +64718,13 @@ window.ATLAS = {
     "[YBJ2018] 77"
    ],
    "ascii": "WOH G 64",
+   "overrides": {
+    "WOHG64": {
+     "simbad_query": "WOH G 64",
+     "type": "Red supergiant",
+     "reason": "The paper writes 'WOHG64', which SIMBAD does not resolve. 2026MNRAS.546ag012V: 'WOHG64 is still a red supergiant, for now' (title); SIMBAD lists a Mira variable (Mi*)."
+    }
+   },
    "params": [
     {
      "target": "IRAS04553-6825",
@@ -64880,94 +65566,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2016MNRAS.462.2995M"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "woh-s-71",
-   "status": "curated",
-   "names_seen": [
-    "IRAS04553-6933"
-   ],
-   "found_in": [
-    "2001A&A...368..950V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "WOH S  71",
-   "resolved_by": "IRAS04553-6933",
-   "name": "WOH S 71",
-   "otype": "LP*",
-   "type": "Evolved massive star",
-   "ra": "04 55 03.08",
-   "dec": "-69 29 12.6",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WOH%20S%20%2071",
-   "aliases": [
-    "2MASS J04550307-6929127",
-    "2MASSI J0455030-692912",
-    "AKARI-IRC-V1 J0455028-692911",
-    "AP J04550307-6929127",
-    "DCMC J045503.06-692912.8",
-    "Gaia DR2 4655361094183816064",
-    "Gaia DR3 4655361094183816064",
-    "IRAS 04553-6933",
-    "LI-LMC 183",
-    "MSX LMC 1189",
-    "OGLE BRIGHT-LMC-LPV-110",
-    "SSTISAGEMC J045503.04-692912.7",
-    "TIC 30190247",
-    "UCAC2 1796202",
-    "UCAC4 103-005769"
-   ],
-   "ascii": "WOH S 71",
-   "params": [
-    {
-     "target": "IRAS04553-6933",
-     "param": "spectral_type",
-     "value": "M2",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Westerlund et al. 1981",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2001A&A...368..950V"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
-   "id": "wohg64",
-   "status": "curated",
-   "names_seen": [
-    "WOHG64"
-   ],
-   "found_in": [
-    "2026MNRAS.546ag012V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "WOHG64",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "WOHG64",
-   "params": [
+    },
     {
      "target": "WOHG64",
      "param": "luminosity",
@@ -65141,6 +65740,70 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2026MNRAS.546ag012V"
+    }
+   ],
+   "type_source": {
+    "from": "paper",
+    "name": "WOHG64",
+    "reason": "The paper writes 'WOHG64', which SIMBAD does not resolve. 2026MNRAS.546ag012V: 'WOHG64 is still a red supergiant, for now' (title); SIMBAD lists a Mira variable (Mi*)."
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "woh-s-71",
+   "status": "curated",
+   "names_seen": [
+    "IRAS04553-6933"
+   ],
+   "found_in": [
+    "2001A&A...368..950V"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "WOH S  71",
+   "resolved_by": "IRAS04553-6933",
+   "name": "WOH S 71",
+   "otype": "LP*",
+   "type": "Evolved massive star",
+   "ra": "04 55 03.08",
+   "dec": "-69 29 12.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WOH%20S%20%2071",
+   "aliases": [
+    "2MASS J04550307-6929127",
+    "2MASSI J0455030-692912",
+    "AKARI-IRC-V1 J0455028-692911",
+    "AP J04550307-6929127",
+    "DCMC J045503.06-692912.8",
+    "Gaia DR2 4655361094183816064",
+    "Gaia DR3 4655361094183816064",
+    "IRAS 04553-6933",
+    "LI-LMC 183",
+    "MSX LMC 1189",
+    "OGLE BRIGHT-LMC-LPV-110",
+    "SSTISAGEMC J045503.04-692912.7",
+    "TIC 30190247",
+    "UCAC2 1796202",
+    "UCAC4 103-005769"
+   ],
+   "ascii": "WOH S 71",
+   "params": [
+    {
+     "target": "IRAS04553-6933",
+     "param": "spectral_type",
+     "value": "M2",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Westerlund et al. 1981",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...368..950V"
     }
    ],
    "type_source": {
@@ -65872,6 +66535,249 @@ window.ATLAS = {
    "type_source": {
     "from": "simbad",
     "otype": "WR*"
+   },
+   "simbad_type": "Wolf-Rayet star",
+   "sp_class": null
+  },
+  {
+   "id": "wr-120-7",
+   "status": "curated",
+   "names_seen": [
+    "W-R 1503-160L"
+   ],
+   "found_in": [
+    "2016ApJ...826...27D"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "WR 120-7",
+   "resolved_by": "[SFZ2012] 1503-160L",
+   "name": "WR 120-7",
+   "otype": "WR*",
+   "type": "Wolf-Rayet star",
+   "ra": "18 41 34.07",
+   "dec": "-05 04 01.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WR%20120-7",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18413407-0504012",
+    "Gaia DR2 4256626608314233344",
+    "Gaia DR3 4256626608314233344",
+    "TIC 180870867",
+    "WR 120-7",
+    "[MVM2011b] MDM43",
+    "[SFZ2012] 1503-160L"
+   ],
+   "overrides": {
+    "W-R 1503-160L": {
+     "simbad_query": "[SFZ2012] 1503-160L",
+     "reason": "Shara et al. (2012) designation, which SIMBAD lists as '[SFZ2012] 1503-160L' (WR 120-7, WN7); the paper gives the star at l = 27.2987, b = -0.1207, 0.1\" from WR 120-7, and the subtype 'WN7; Shara et al. 2012'."
+    }
+   },
+   "ascii": "WR 120-7",
+   "params": [
+    {
+     "target": "W-R 1503-160L",
+     "param": "spectral_type",
+     "value": "WN7 (weak-lined)",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Also classified WN7 by Shara et al. 2012",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "distance",
+     "value": "5.2",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 5.2,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "±0.7 kpc; weak-lined WN7 assumption",
+     "audit": {
+      "tokens": [
+       "5.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "distance",
+     "value": "3.1",
+     "unit": "kpc",
+     "limit": "approx",
+     "numeric": 3.1,
+     "origin": "adopted",
+     "cited": "Shara et al. 2012",
+     "note": "assuming a strong-lined WN7 star",
+     "audit": {
+      "tokens": [
+       "3.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "distance",
+     "value": "4.8",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 4.8,
+     "origin": "adopted",
+     "cited": "Beaumont & Williams 2010",
+     "note": "kinematic distance of bubble N46, ±1.4 kpc",
+     "audit": {
+      "tokens": [
+       "4.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "expansion_velocity",
+     "value": "1600",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 1600,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "wind terminal velocity, ±400 km s-1",
+     "audit": {
+      "tokens": [
+       "1600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "expansion_velocity",
+     "value": "3",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "expansion velocity of the 13CO molecular shell",
+     "audit": {
+      "tokens": [
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "mass_loss_rate",
+     "value": "5.0e-5",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 5e-05,
+     "origin": "adopted",
+     "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
+     "note": "typical value for WN7",
+     "audit": {
+      "tokens": [
+       "5.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "luminosity",
+     "value": "1e6",
+     "unit": "L_sun",
+     "limit": "approx",
+     "numeric": 6,
+     "origin": "adopted",
+     "cited": "Lamers & Cassinelli 1999; Prinja et al. 1990",
+     "note": "typical WN7 bolometric luminosity",
+     "audit": {
+      "tokens": [
+       "106"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "age",
+     "value": "4",
+     "unit": "Myr",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Lamers & Cassinelli 1999",
+     "note": "typical WN7 age",
+     "audit": {
+      "tokens": [
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "shell_size",
+     "value": "1.93",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Churchwell et al. 2006",
+     "note": "average radius of bubble N46 (1.38 arcmin)",
+     "audit": {
+      "tokens": [
+       "1.93"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    },
+    {
+     "target": "W-R 1503-160L",
+     "param": "systemic_velocity",
+     "value": "92.6",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 92.6,
+     "origin": "adopted",
+     "cited": "Beaumont & Williams 2010",
+     "note": "line-of-sight velocity of the molecular gas toward bubble N46",
+     "audit": {
+      "tokens": [
+       "92.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2016ApJ...826...27D"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "WN7 (weak-lined)",
+    "bibcode": "2016ApJ...826...27D"
    },
    "simbad_type": "Wolf-Rayet star",
    "sp_class": null
@@ -70410,10 +71316,10 @@ window.ATLAS = {
    "arxiv": null,
    "citations": 81,
    "stars": [
-    "a-ori"
+    "alf-ori"
    ],
    "target_ids": {
-    "a Ori": "a-ori"
+    "a Ori": "alf-ori"
    },
    "search_year": 1981,
    "control": false,
@@ -70422,7 +71328,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "scan_ocr",
    "by_star": {
-    "a-ori": {
+    "alf-ori": {
      "status": "done",
      "observations": [
       {
@@ -70516,14 +71422,14 @@ window.ATLAS = {
    "arxiv": null,
    "citations": 12,
    "stars": [
-    "gl-2103",
-    "gl-2139",
-    "gl-2999"
+    "v5102-sgr",
+    "irc-10414",
+    "as-501"
    ],
    "target_ids": {
-    "GL 2103": "gl-2103",
-    "GL 2139": "gl-2139",
-    "GL 2999": "gl-2999"
+    "GL 2103": "v5102-sgr",
+    "GL 2139": "irc-10414",
+    "GL 2999": "as-501"
    },
    "search_year": 1984,
    "control": false,
@@ -70532,7 +71438,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "scan_ocr_local",
    "by_star": {
-    "gl-2103": {
+    "v5102-sgr": {
      "status": "done",
      "observations": [
       {
@@ -70627,7 +71533,7 @@ window.ATLAS = {
       "conversation_id": "081e1e9e-7bf6-4f97-b47a-52c821fdf7b7"
      }
     },
-    "gl-2139": {
+    "irc-10414": {
      "status": "done",
      "observations": [
       {
@@ -70722,7 +71628,7 @@ window.ATLAS = {
       "conversation_id": "081e1e9e-7bf6-4f97-b47a-52c821fdf7b7"
      }
     },
-    "gl-2999": {
+    "as-501": {
      "status": "done",
      "observations": [
       {
@@ -70796,7 +71702,7 @@ window.ATLAS = {
     "cpd-52-9243",
     "cd-57-3107",
     "hd-94878",
-    "he-3-1359",
+    "hd-327083",
     "bi-cru",
     "ag-car"
    ],
@@ -70805,7 +71711,7 @@ window.ATLAS = {
     "CPD -52°9243": "cpd-52-9243",
     "CPD -57°2874": "cd-57-3107",
     "GG Car": "hd-94878",
-    "He 3-1359": "he-3-1359",
+    "He 3-1359": "hd-327083",
     "BI Cru": "bi-cru",
     "AG Car": "ag-car"
    },
@@ -71104,7 +72010,7 @@ window.ATLAS = {
       "conversation_id": "a669f04f-36ef-4871-87aa-30af9721ff2f"
      }
     },
-    "he-3-1359": {
+    "hd-327083": {
      "status": "done",
      "observations": [
       {
@@ -71309,13 +72215,13 @@ window.ATLAS = {
    "citations": 115,
    "stars": [
     "hd-268835",
-    "hen-s12",
+    "lha-120-s-12",
     "hd-38489",
     "hd-37836",
     "hd-269953",
     "hd-269723",
     "s-dor",
-    "hd-269858f",
+    "hd-269858",
     "hd-269006",
     "hd-34664",
     "hd-269217",
@@ -71324,13 +72230,13 @@ window.ATLAS = {
    ],
    "target_ids": {
     "HD 268835": "hd-268835",
-    "Hen S12": "hen-s12",
+    "Hen S12": "lha-120-s-12",
     "HD 38489": "hd-38489",
     "HD 37836": "hd-37836",
     "HD 269953": "hd-269953",
     "HD 269723": "hd-269723",
     "HD 35343": "s-dor",
-    "HD 269858f": "hd-269858f",
+    "HD 269858f": "hd-269858",
     "HD 269006": "hd-269006",
     "HD 34664": "hd-34664",
     "HD 269217": "hd-269217",
@@ -71404,7 +72310,7 @@ window.ATLAS = {
       "conversation_id": "6fb15eab-e096-4817-9c95-d28d2f4d8ab7"
      }
     },
-    "hen-s12": {
+    "lha-120-s-12": {
      "status": "done",
      "observations": [
       {
@@ -71764,7 +72670,7 @@ window.ATLAS = {
       "conversation_id": "6fb15eab-e096-4817-9c95-d28d2f4d8ab7"
      }
     },
-    "hd-269858f": {
+    "hd-269858": {
      "status": "done",
      "observations": [
       {
@@ -72428,14 +73334,14 @@ window.ATLAS = {
    "stars": [
     "vy-cma",
     "nml-cyg",
-    "a-ori",
+    "alf-ori",
     "vx-sgr",
     "irc-+10420"
    ],
    "target_ids": {
     "VY CMa": "vy-cma",
     "NML Cyg": "nml-cyg",
-    "a Ori": "a-ori",
+    "a Ori": "alf-ori",
     "VX Sgr": "vx-sgr",
     "IRC+10420": "irc-+10420"
    },
@@ -72699,7 +73605,7 @@ window.ATLAS = {
       "conversation_id": "459d2446-383f-48de-8cbe-78f66e0b52b1"
      }
     },
-    "a-ori": {
+    "alf-ori": {
      "status": "done",
      "observations": [
       {
@@ -73073,20 +73979,20 @@ window.ATLAS = {
    "arxiv": null,
    "citations": 4,
    "stars": [
-    "a-ori",
-    "o-1-cma",
-    "epeg",
-    "rj-per",
-    "a-vel",
-    "rcma"
+    "alf-ori",
+    "omi01-cma",
+    "eps-peg",
+    "eta-per",
+    "lam-vel",
+    "sig-cma"
    ],
    "target_ids": {
-    "a Ori": "a-ori",
-    "o 1 CMa": "o-1-cma",
-    "ePeg": "epeg",
-    "rj Per": "rj-per",
-    "A Vel": "a-vel",
-    "<rCMa": "rcma"
+    "a Ori": "alf-ori",
+    "o 1 CMa": "omi01-cma",
+    "ePeg": "eps-peg",
+    "rj Per": "eta-per",
+    "A Vel": "lam-vel",
+    "<rCMa": "sig-cma"
    },
    "search_year": 1994,
    "control": false,
@@ -73095,7 +74001,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "scan_ocr",
    "by_star": {
-    "a-ori": {
+    "alf-ori": {
      "status": "done",
      "observations": [
       {
@@ -73143,7 +74049,7 @@ window.ATLAS = {
       "conversation_id": "07cc0b63-3ed5-47e5-b86d-5560af1919ad"
      }
     },
-    "o-1-cma": {
+    "omi01-cma": {
      "status": "done",
      "observations": [
       {
@@ -73191,7 +74097,7 @@ window.ATLAS = {
       "conversation_id": "07cc0b63-3ed5-47e5-b86d-5560af1919ad"
      }
     },
-    "epeg": {
+    "eps-peg": {
      "status": "done",
      "observations": [
       {
@@ -73239,7 +74145,7 @@ window.ATLAS = {
       "conversation_id": "07cc0b63-3ed5-47e5-b86d-5560af1919ad"
      }
     },
-    "rj-per": {
+    "eta-per": {
      "status": "done",
      "observations": [
       {
@@ -73287,7 +74193,7 @@ window.ATLAS = {
       "conversation_id": "07cc0b63-3ed5-47e5-b86d-5560af1919ad"
      }
     },
-    "a-vel": {
+    "lam-vel": {
      "status": "done",
      "observations": [
       {
@@ -73335,7 +74241,7 @@ window.ATLAS = {
       "conversation_id": "07cc0b63-3ed5-47e5-b86d-5560af1919ad"
      }
     },
-    "rcma": {
+    "sig-cma": {
      "status": "done",
      "observations": [
       {
@@ -74321,7 +75227,7 @@ window.ATLAS = {
    "citations": 168,
    "stars": [
     "hd-94878",
-    "s18",
+    "lha-115-s-18",
     "hd-72754",
     "ag-car",
     "ls-iv-+00-5",
@@ -74329,7 +75235,7 @@ window.ATLAS = {
    ],
    "target_ids": {
     "GG Car": "hd-94878",
-    "S18": "s18",
+    "S18": "lha-115-s-18",
     "HD 72754": "hd-72754",
     "AG Car": "ag-car",
     "WR 122": "ls-iv-+00-5",
@@ -74393,7 +75299,7 @@ window.ATLAS = {
       "conversation_id": "f2a8b1a3-3e94-4e77-a933-321661900932"
      }
     },
-    "s18": {
+    "lha-115-s-18": {
      "status": "done",
      "observations": [
       {
@@ -76337,12 +77243,12 @@ window.ATLAS = {
    "arxiv": null,
    "citations": 84,
    "stars": [
-    "a-ori",
-    "k-cep"
+    "alf-ori",
+    "mu-cep"
    ],
    "target_ids": {
-    "a Ori": "a-ori",
-    "k Cep": "k-cep"
+    "a Ori": "alf-ori",
+    "k Cep": "mu-cep"
    },
    "search_year": 2000,
    "control": false,
@@ -76351,7 +77257,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "a-ori": {
+    "alf-ori": {
      "status": "done",
      "observations": [
       {
@@ -76414,7 +77320,7 @@ window.ATLAS = {
       "conversation_id": "66e4fbe0-fac9-4b1c-a488-0e39b47efb8b"
      }
     },
-    "k-cep": {
+    "mu-cep": {
      "status": "done",
      "observations": [
       {
@@ -83615,10 +84521,10 @@ window.ATLAS = {
    "arxiv": null,
    "citations": 10,
    "stars": [
-    "sub-cas"
+    "rho-cas"
    ],
    "target_ids": {
-    "SUB Cas": "sub-cas"
+    "SUB Cas": "rho-cas"
    },
    "search_year": 2007,
    "control": false,
@@ -83627,7 +84533,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "sub-cas": {
+    "rho-cas": {
      "status": "done",
      "observations": [
       {
@@ -84154,7 +85060,7 @@ window.ATLAS = {
    "page": "1055",
    "doi": "10.1051/0004-6361:200810036",
    "arxiv": "0806.3557",
-   "citations": 112,
+   "citations": 113,
    "stars": [
     "pmmr-41",
     "sv-hv-2084",
@@ -84692,10 +85598,10 @@ window.ATLAS = {
    "arxiv": "0804.0266",
    "citations": 24,
    "stars": [
-    "g79-29+0-46"
+    "iras-20298+4011"
    ],
    "target_ids": {
-    "G79.29+0.46": "g79-29+0-46"
+    "G79.29+0.46": "iras-20298+4011"
    },
    "search_year": 2008,
    "control": false,
@@ -84704,7 +85610,7 @@ window.ATLAS = {
    "fulltext": true,
    "text_source": "text_layer",
    "by_star": {
-    "g79-29+0-46": {
+    "iras-20298+4011": {
      "status": "done",
      "observations": [
       {
@@ -87690,10 +88596,10 @@ window.ATLAS = {
    "arxiv": "1001.4487",
    "citations": 59,
    "stars": [
-    "gm103"
+    "iras-f00486-7308"
    ],
    "target_ids": {
-    "GM103": "gm103"
+    "GM103": "iras-f00486-7308"
    },
    "search_year": 2010,
    "control": false,
@@ -87702,7 +88608,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "gm103": {
+    "iras-f00486-7308": {
      "status": "done",
      "observations": [
       {
@@ -87886,10 +88792,10 @@ window.ATLAS = {
    "arxiv": "1003.4455",
    "citations": 25,
    "stars": [
-    "g79-29+0-46"
+    "iras-20298+4011"
    ],
    "target_ids": {
-    "G79.29+0.46": "g79-29+0-46"
+    "G79.29+0.46": "iras-20298+4011"
    },
    "search_year": 2010,
    "control": false,
@@ -87898,7 +88804,7 @@ window.ATLAS = {
    "fulltext": true,
    "text_source": "text_layer",
    "by_star": {
-    "g79-29+0-46": {
+    "iras-20298+4011": {
      "status": "done",
      "observations": [
       {
@@ -88614,38 +89520,38 @@ window.ATLAS = {
    "arxiv": "1002.2492",
    "citations": 12,
    "stars": [
-    "st2-01",
-    "st2-02",
-    "st2-03",
-    "st2-04",
-    "st2-05",
-    "st2-08",
-    "st2-11",
-    "st2-14",
-    "st2-15",
-    "st2-18",
-    "st2-26",
-    "mc8-03",
-    "mc8-05",
-    "mc13-5",
-    "mc13-6"
+    "cl-stephenson-2-4",
+    "stephenson-2-dfk-11",
+    "irc-10447",
+    "msx6c-g026-1903-00-0876",
+    "stephenson-2-dfk-10",
+    "stephenson-2-dfk-9",
+    "stephenson-2-dfk-49",
+    "stephenson-2-dfk-5",
+    "stephenson-2-dfk-4",
+    "stephenson-2-dfk-1",
+    "msx6c-g026-0708-00-0208",
+    "msx6c-g020-6156-00-0476",
+    "msx6c-g020-6545-00-0562",
+    "irc-+00389",
+    "msx6c-g033-8179-00-3008"
    ],
    "target_ids": {
-    "St2-01": "st2-01",
-    "St2-02": "st2-02",
-    "St2-03": "st2-03",
-    "St2-04": "st2-04",
-    "St2-05": "st2-05",
-    "St2-08": "st2-08",
-    "St2-11": "st2-11",
-    "St2-14": "st2-14",
-    "St2-15": "st2-15",
-    "St2-18": "st2-18",
-    "St2-26": "st2-26",
-    "Mc8-03": "mc8-03",
-    "Mc8-05": "mc8-05",
-    "Mc13-5": "mc13-5",
-    "Mc13-6": "mc13-6"
+    "St2-01": "cl-stephenson-2-4",
+    "St2-02": "stephenson-2-dfk-11",
+    "St2-03": "irc-10447",
+    "St2-04": "msx6c-g026-1903-00-0876",
+    "St2-05": "stephenson-2-dfk-10",
+    "St2-08": "stephenson-2-dfk-9",
+    "St2-11": "stephenson-2-dfk-49",
+    "St2-14": "stephenson-2-dfk-5",
+    "St2-15": "stephenson-2-dfk-4",
+    "St2-18": "stephenson-2-dfk-1",
+    "St2-26": "msx6c-g026-0708-00-0208",
+    "Mc8-03": "msx6c-g020-6156-00-0476",
+    "Mc8-05": "msx6c-g020-6545-00-0562",
+    "Mc13-5": "irc-+00389",
+    "Mc13-6": "msx6c-g033-8179-00-3008"
    },
    "search_year": 2010,
    "control": false,
@@ -88654,7 +89560,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "st2-01": {
+    "cl-stephenson-2-4": {
      "status": "done",
      "observations": [
       {
@@ -88764,7 +89670,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-02": {
+    "stephenson-2-dfk-11": {
      "status": "done",
      "observations": [
       {
@@ -88874,7 +89780,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-03": {
+    "irc-10447": {
      "status": "done",
      "observations": [
       {
@@ -88984,7 +89890,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-04": {
+    "msx6c-g026-1903-00-0876": {
      "status": "done",
      "observations": [
       {
@@ -89094,7 +90000,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-05": {
+    "stephenson-2-dfk-10": {
      "status": "done",
      "observations": [
       {
@@ -89204,7 +90110,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-08": {
+    "stephenson-2-dfk-9": {
      "status": "done",
      "observations": [
       {
@@ -89314,7 +90220,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-11": {
+    "stephenson-2-dfk-49": {
      "status": "done",
      "observations": [
       {
@@ -89424,7 +90330,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-14": {
+    "stephenson-2-dfk-5": {
      "status": "done",
      "observations": [
       {
@@ -89534,7 +90440,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-15": {
+    "stephenson-2-dfk-4": {
      "status": "done",
      "observations": [
       {
@@ -89644,7 +90550,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-18": {
+    "stephenson-2-dfk-1": {
      "status": "done",
      "observations": [
       {
@@ -89754,7 +90660,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "st2-26": {
+    "msx6c-g026-0708-00-0208": {
      "status": "done",
      "observations": [
       {
@@ -89864,7 +90770,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "mc8-03": {
+    "msx6c-g020-6156-00-0476": {
      "status": "done",
      "observations": [
       {
@@ -89974,7 +90880,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "mc8-05": {
+    "msx6c-g020-6545-00-0562": {
      "status": "done",
      "observations": [
       {
@@ -90084,7 +90990,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "mc13-5": {
+    "irc-+00389": {
      "status": "done",
      "observations": [
       {
@@ -90194,7 +91100,7 @@ window.ATLAS = {
       "conversation_id": "244e441d-07e1-4523-8f6b-e95187b20253"
      }
     },
-    "mc13-6": {
+    "msx6c-g033-8179-00-3008": {
      "status": "done",
      "observations": [
       {
@@ -90510,10 +91416,10 @@ window.ATLAS = {
    "arxiv": "1111.6043",
    "citations": 10,
    "stars": [
-    "g24-73+0-69"
+    "v481-sct"
    ],
    "target_ids": {
-    "G24.73+0.69": "g24-73+0-69"
+    "G24.73+0.69": "v481-sct"
    },
    "search_year": 2012,
    "control": false,
@@ -90522,7 +91428,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "g24-73+0-69": {
+    "v481-sct": {
      "status": "done",
      "observations": [
       {
@@ -90806,7 +91712,7 @@ window.ATLAS = {
     "fmr2006-4",
     "oh-025-284-00-156",
     "stephenson-2-dfk-1",
-    "stephenson-2-dfk-2",
+    "irc-10447",
     "stephenson-2-dfk-49",
     "w-per",
     "s-per",
@@ -90817,21 +91723,21 @@ window.ATLAS = {
     "fmr2006-12",
     "fmr2006-14",
     "2mass-j18380129-0652519",
-    "stephenson-2-dfk-3",
+    "msx6c-g026-1903-00-0876",
     "stephenson-2-dfk-5",
-    "stephenson-2-dfk-6",
-    "stephenson-2-dfk-8",
+    "2mass-j18391838-0600383",
+    "cl-stephenson-2-4",
     "stephenson-2-dfk-9",
     "stephenson-2-dfk-10",
     "stephenson-2-dfk-11",
     "stephenson-2-dfk-13",
-    "stephenson-2-dfk-14",
-    "stephenson-2-dfk-15",
-    "stephenson-2-dfk-16",
+    "cl-stephenson-2-5",
+    "strs-234",
+    "2mass-j18392397-0603072",
     "stephenson-2-dfk-17",
-    "stephenson-2-dfk-18",
-    "stephenson-2-dfk-19",
-    "stephenson-2-dfk-20",
+    "2mass-j18392253-0600084",
+    "2mass-j18391952-0559194",
+    "cl-stephenson-2-9",
     "stephenson-2-dfk-21",
     "stephenson-2-dfk-23",
     "stephenson-2-dfk-26",
@@ -90851,10 +91757,10 @@ window.ATLAS = {
     "2mass-j18452813-0322546",
     "2mass-j18452902-0322374",
     "ztf-j184522-53-032226-2",
-    "ngc-7419-bmd-435",
-    "ngc-7419-bmd-696",
-    "ngc-7419-bmd-921",
-    "ngc-7419-bmd-139",
+    "ngc-7419-bnsw-d",
+    "ngc-7419-bnsw-c",
+    "ngc-7419-bnsw-a",
+    "ngc-7419-bnsw-e",
     "fz-per",
     "rs-per",
     "ad-per",
@@ -90895,7 +91801,7 @@ window.ATLAS = {
     "FMR2006 4": "fmr2006-4",
     "FMR2006 13": "oh-025-284-00-156",
     "Stephenson 2 DFK 1": "stephenson-2-dfk-1",
-    "Stephenson 2 DFK 2": "stephenson-2-dfk-2",
+    "Stephenson 2 DFK 2": "irc-10447",
     "Stephenson 2 DFK 49": "stephenson-2-dfk-49",
     "W Per": "w-per",
     "S Per": "s-per",
@@ -90906,21 +91812,21 @@ window.ATLAS = {
     "FMR2006 12": "fmr2006-12",
     "FMR2006 14": "fmr2006-14",
     "FMR2006 16": "2mass-j18380129-0652519",
-    "Stephenson 2 DFK 3": "stephenson-2-dfk-3",
+    "Stephenson 2 DFK 3": "msx6c-g026-1903-00-0876",
     "Stephenson 2 DFK 5": "stephenson-2-dfk-5",
-    "Stephenson 2 DFK 6": "stephenson-2-dfk-6",
-    "Stephenson 2 DFK 8": "stephenson-2-dfk-8",
+    "Stephenson 2 DFK 6": "2mass-j18391838-0600383",
+    "Stephenson 2 DFK 8": "cl-stephenson-2-4",
     "Stephenson 2 DFK 9": "stephenson-2-dfk-9",
     "Stephenson 2 DFK 10": "stephenson-2-dfk-10",
     "Stephenson 2 DFK 11": "stephenson-2-dfk-11",
     "Stephenson 2 DFK 13": "stephenson-2-dfk-13",
-    "Stephenson 2 DFK 14": "stephenson-2-dfk-14",
-    "Stephenson 2 DFK 15": "stephenson-2-dfk-15",
-    "Stephenson 2 DFK 16": "stephenson-2-dfk-16",
+    "Stephenson 2 DFK 14": "cl-stephenson-2-5",
+    "Stephenson 2 DFK 15": "strs-234",
+    "Stephenson 2 DFK 16": "2mass-j18392397-0603072",
     "Stephenson 2 DFK 17": "stephenson-2-dfk-17",
-    "Stephenson 2 DFK 18": "stephenson-2-dfk-18",
-    "Stephenson 2 DFK 19": "stephenson-2-dfk-19",
-    "Stephenson 2 DFK 20": "stephenson-2-dfk-20",
+    "Stephenson 2 DFK 18": "2mass-j18392253-0600084",
+    "Stephenson 2 DFK 19": "2mass-j18391952-0559194",
+    "Stephenson 2 DFK 20": "cl-stephenson-2-9",
     "Stephenson 2 DFK 21": "stephenson-2-dfk-21",
     "Stephenson 2 DFK 23": "stephenson-2-dfk-23",
     "Stephenson 2 DFK 26": "stephenson-2-dfk-26",
@@ -90940,10 +91846,10 @@ window.ATLAS = {
     "CND2009 S9": "2mass-j18452813-0322546",
     "CND2009 S14": "2mass-j18452902-0322374",
     "2MASS J18452254-0322261": "ztf-j184522-53-032226-2",
-    "NGC 7419 BMD 435": "ngc-7419-bmd-435",
-    "NGC 7419 BMD 696": "ngc-7419-bmd-696",
-    "NGC 7419 BMD 921": "ngc-7419-bmd-921",
-    "NGC 7419 BMD 139": "ngc-7419-bmd-139",
+    "NGC 7419 BMD 435": "ngc-7419-bnsw-d",
+    "NGC 7419 BMD 696": "ngc-7419-bnsw-c",
+    "NGC 7419 BMD 921": "ngc-7419-bnsw-a",
+    "NGC 7419 BMD 139": "ngc-7419-bnsw-e",
     "FZ Per": "fz-per",
     "RS Per": "rs-per",
     "AD Per": "ad-per",
@@ -91665,7 +92571,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-2": {
+    "irc-10447": {
      "status": "done",
      "observations": [
       {
@@ -93161,7 +94067,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-3": {
+    "msx6c-g026-1903-00-0876": {
      "status": "done",
      "observations": [
       {
@@ -93433,7 +94339,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-6": {
+    "2mass-j18391838-0600383": {
      "status": "done",
      "observations": [
       {
@@ -93569,7 +94475,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-8": {
+    "cl-stephenson-2-4": {
      "status": "done",
      "observations": [
       {
@@ -94249,7 +95155,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-14": {
+    "cl-stephenson-2-5": {
      "status": "done",
      "observations": [
       {
@@ -94385,7 +95291,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-15": {
+    "strs-234": {
      "status": "done",
      "observations": [
       {
@@ -94521,7 +95427,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-16": {
+    "2mass-j18392397-0603072": {
      "status": "done",
      "observations": [
       {
@@ -94793,7 +95699,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-18": {
+    "2mass-j18392253-0600084": {
      "status": "done",
      "observations": [
       {
@@ -94929,7 +95835,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-19": {
+    "2mass-j18391952-0559194": {
      "status": "done",
      "observations": [
       {
@@ -95065,7 +95971,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "stephenson-2-dfk-20": {
+    "cl-stephenson-2-9": {
      "status": "done",
      "observations": [
       {
@@ -97785,7 +98691,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "ngc-7419-bmd-435": {
+    "ngc-7419-bnsw-d": {
      "status": "done",
      "observations": [
       {
@@ -97921,7 +98827,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "ngc-7419-bmd-696": {
+    "ngc-7419-bnsw-c": {
      "status": "done",
      "observations": [
       {
@@ -98057,7 +98963,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "ngc-7419-bmd-921": {
+    "ngc-7419-bnsw-a": {
      "status": "done",
      "observations": [
       {
@@ -98193,7 +99099,7 @@ window.ATLAS = {
       "conversation_id": "79c982d3-bbbb-48e1-8008-afb4d5ec1a41"
      }
     },
-    "ngc-7419-bmd-139": {
+    "ngc-7419-bnsw-e": {
      "status": "done",
      "observations": [
       {
@@ -102835,10 +103741,10 @@ window.ATLAS = {
    "arxiv": "1205.1469",
    "citations": 10,
    "stars": [
-    "g26-47+0-02"
+    "msx6c-g026-4700+00-0207"
    ],
    "target_ids": {
-    "G26.47+0.02": "g26-47+0-02"
+    "G26.47+0.02": "msx6c-g026-4700+00-0207"
    },
    "search_year": 2012,
    "control": false,
@@ -102847,7 +103753,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "g26-47+0-02": {
+    "msx6c-g026-4700+00-0207": {
      "status": "done",
      "observations": [
       {
@@ -104841,16 +105747,16 @@ window.ATLAS = {
    "arxiv": "1209.6427",
    "citations": 17,
    "stars": [
-    "w-26",
-    "w-237",
-    "w-20",
-    "cyg-x-fir-36"
+    "2mass-j16470540-4550367",
+    "westerlund-1-w-237",
+    "westerlund-1-w-20",
+    "2mass-j16470892-4549585"
    ],
    "target_ids": {
-    "W 26": "w-26",
-    "W 237": "w-237",
-    "W 20": "w-20",
-    "W 75": "cyg-x-fir-36"
+    "W 26": "2mass-j16470540-4550367",
+    "W 237": "westerlund-1-w-237",
+    "W 20": "westerlund-1-w-20",
+    "W 75": "2mass-j16470892-4549585"
    },
    "search_year": 2012,
    "control": false,
@@ -104859,7 +105765,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "w-26": {
+    "2mass-j16470540-4550367": {
      "status": "done",
      "observations": [
       {
@@ -104943,7 +105849,7 @@ window.ATLAS = {
       "conversation_id": "9fb01152-d263-4465-af9c-3ea9dee4790a"
      }
     },
-    "w-237": {
+    "westerlund-1-w-237": {
      "status": "done",
      "observations": [
       {
@@ -105027,7 +105933,7 @@ window.ATLAS = {
       "conversation_id": "9fb01152-d263-4465-af9c-3ea9dee4790a"
      }
     },
-    "w-20": {
+    "westerlund-1-w-20": {
      "status": "done",
      "observations": [
       {
@@ -105111,7 +106017,7 @@ window.ATLAS = {
       "conversation_id": "9fb01152-d263-4465-af9c-3ea9dee4790a"
      }
     },
-    "cyg-x-fir-36": {
+    "2mass-j16470892-4549585": {
      "status": "done",
      "observations": [
       {
@@ -105213,10 +106119,10 @@ window.ATLAS = {
    "arxiv": "1207.6294",
    "citations": 27,
    "stars": [
-    "s-65"
+    "cpd-75-116"
    ],
    "target_ids": {
-    "S 65": "s-65"
+    "S 65": "cpd-75-116"
    },
    "search_year": 2012,
    "control": false,
@@ -105225,7 +106131,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "s-65": {
+    "cpd-75-116": {
      "status": "done",
      "observations": [
       {
@@ -105409,10 +106315,10 @@ window.ATLAS = {
    "arxiv": "1211.5149",
    "citations": 45,
    "stars": [
-    "ggcar"
+    "hd-94878"
    ],
    "target_ids": {
-    "GGCar": "ggcar"
+    "GGCar": "hd-94878"
    },
    "search_year": 2013,
    "control": false,
@@ -105421,7 +106327,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "ggcar": {
+    "hd-94878": {
      "status": "done",
      "observations": [
       {
@@ -109166,10 +110072,10 @@ window.ATLAS = {
    "arxiv": "1401.6186",
    "citations": 17,
    "stars": [
-    "g79-29+0-46"
+    "iras-20298+4011"
    ],
    "target_ids": {
-    "G79.29+0.46": "g79-29+0-46"
+    "G79.29+0.46": "iras-20298+4011"
    },
    "search_year": 2014,
    "control": false,
@@ -109178,7 +110084,7 @@ window.ATLAS = {
    "fulltext": true,
    "text_source": "text_layer",
    "by_star": {
-    "g79-29+0-46": {
+    "iras-20298+4011": {
      "status": "done",
      "observations": [
       {
@@ -109874,10 +110780,10 @@ window.ATLAS = {
    "arxiv": "1401.8248",
    "citations": 8,
    "stars": [
-    "g79-29+0-46"
+    "iras-20298+4011"
    ],
    "target_ids": {
-    "G79.29+0.46": "g79-29+0-46"
+    "G79.29+0.46": "iras-20298+4011"
    },
    "search_year": 2014,
    "control": false,
@@ -109886,7 +110792,7 @@ window.ATLAS = {
    "fulltext": true,
    "text_source": "text_layer",
    "by_star": {
-    "g79-29+0-46": {
+    "iras-20298+4011": {
      "status": "done",
      "observations": [
       {
@@ -112235,10 +113141,10 @@ window.ATLAS = {
    "arxiv": "1605.02211",
    "citations": 11,
    "stars": [
-    "w-r-1503-160l"
+    "wr-120-7"
    ],
    "target_ids": {
-    "W-R 1503-160L": "w-r-1503-160l"
+    "W-R 1503-160L": "wr-120-7"
    },
    "search_year": 2016,
    "control": false,
@@ -112247,7 +113153,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "w-r-1503-160l": {
+    "wr-120-7": {
      "status": "done",
      "observations": [
       {
@@ -112399,11 +113305,11 @@ window.ATLAS = {
    "arxiv": "1608.01729",
    "citations": 16,
    "stars": [
-    "iras-05280-6910",
+    "oh-279-6-32-6",
     "woh-g-64"
    ],
    "target_ids": {
-    "IRAS 05280−6910": "iras-05280-6910",
+    "IRAS 05280−6910": "oh-279-6-32-6",
     "WOH G64": "woh-g-64"
    },
    "search_year": 2016,
@@ -112413,7 +113319,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "iras-05280-6910": {
+    "oh-279-6-32-6": {
      "status": "done",
      "observations": [
       {
@@ -115959,10 +116865,10 @@ window.ATLAS = {
    "arxiv": "1810.04897",
    "citations": 6,
    "stars": [
-    "mge-042-0787+00-5084"
+    "iras-19040+0817"
    ],
    "target_ids": {
-    "MGE 042.0787+00.5084": "mge-042-0787+00-5084"
+    "MGE 042.0787+00.5084": "iras-19040+0817"
    },
    "search_year": 2019,
    "control": false,
@@ -115971,7 +116877,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "mge-042-0787+00-5084": {
+    "iras-19040+0817": {
      "status": "done",
      "observations": [
       {
@@ -124425,10 +125331,10 @@ window.ATLAS = {
    "arxiv": "2601.05774",
    "citations": 2,
    "stars": [
-    "m31-2014-ds1"
+    "2mass-j00451346+4132332"
    ],
    "target_ids": {
-    "M31-2014-DS1": "m31-2014-ds1"
+    "M31-2014-DS1": "2mass-j00451346+4132332"
    },
    "search_year": 2026,
    "control": false,
@@ -124437,7 +125343,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "m31-2014-ds1": {
+    "2mass-j00451346+4132332": {
      "status": "done",
      "observations": [
       {
@@ -124823,10 +125729,10 @@ window.ATLAS = {
    "arxiv": "2601.02057",
    "citations": 7,
    "stars": [
-    "wohg64"
+    "woh-g-64"
    ],
    "target_ids": {
-    "WOHG64": "wohg64"
+    "WOHG64": "woh-g-64"
    },
    "search_year": 2026,
    "control": false,
@@ -124835,7 +125741,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "wohg64": {
+    "woh-g-64": {
      "status": "done",
      "observations": [
       {
@@ -125467,8 +126373,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1981ApJ...251..181J#a-ori#1",
-   "star": "a-ori",
+   "id": "1981ApJ...251..181J#alf-ori#1",
+   "star": "alf-ori",
    "bibcode": "1981ApJ...251..181J",
    "year": 1981,
    "species": "CO",
@@ -125605,8 +126511,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1984A&A...138..194U#gl-2103#1",
-   "star": "gl-2103",
+   "id": "1984A&A...138..194U#v5102-sgr#1",
+   "star": "v5102-sgr",
    "bibcode": "1984A&A...138..194U",
    "year": 1984,
    "species": "SiO",
@@ -125643,8 +126549,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1984A&A...138..194U#gl-2103#2",
-   "star": "gl-2103",
+   "id": "1984A&A...138..194U#v5102-sgr#2",
+   "star": "v5102-sgr",
    "bibcode": "1984A&A...138..194U",
    "year": 1984,
    "species": "OH",
@@ -125708,8 +126614,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1984A&A...138..194U#gl-2139#1",
-   "star": "gl-2139",
+   "id": "1984A&A...138..194U#irc-10414#1",
+   "star": "irc-10414",
    "bibcode": "1984A&A...138..194U",
    "year": 1984,
    "species": "SiO",
@@ -125746,8 +126652,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1984A&A...138..194U#gl-2139#2",
-   "star": "gl-2139",
+   "id": "1984A&A...138..194U#irc-10414#2",
+   "star": "irc-10414",
    "bibcode": "1984A&A...138..194U",
    "year": 1984,
    "species": "OH",
@@ -125811,8 +126717,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1984A&A...138..194U#gl-2999#1",
-   "star": "gl-2999",
+   "id": "1984A&A...138..194U#as-501#1",
+   "star": "as-501",
    "bibcode": "1984A&A...138..194U",
    "year": 1984,
    "species": "SiO",
@@ -126642,8 +127548,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1988ApJ...324.1071M#he-3-1359#1",
-   "star": "he-3-1359",
+   "id": "1988ApJ...324.1071M#hd-327083#1",
+   "star": "hd-327083",
    "bibcode": "1988ApJ...324.1071M",
    "year": 1988,
    "species": "CO",
@@ -126733,8 +127639,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1988ApJ...324.1071M#he-3-1359#2",
-   "star": "he-3-1359",
+   "id": "1988ApJ...324.1071M#hd-327083#2",
+   "star": "hd-327083",
    "bibcode": "1988ApJ...324.1071M",
    "year": 1988,
    "species": "H2",
@@ -127160,8 +128066,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1988ApJ...334..639M#hen-s12#1",
-   "star": "hen-s12",
+   "id": "1988ApJ...334..639M#lha-120-s-12#1",
+   "star": "lha-120-s-12",
    "bibcode": "1988ApJ...334..639M",
    "year": 1988,
    "species": "CO",
@@ -127658,8 +128564,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1988ApJ...334..639M#hd-269858f#1",
-   "star": "hd-269858f",
+   "id": "1988ApJ...334..639M#hd-269858#1",
+   "star": "hd-269858",
    "bibcode": "1988ApJ...334..639M",
    "year": 1988,
    "species": "CO",
@@ -128842,8 +129748,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994A&A...285..247B#a-ori#1",
-   "star": "a-ori",
+   "id": "1994A&A...285..247B#alf-ori#1",
+   "star": "alf-ori",
    "bibcode": "1994A&A...285..247B",
    "year": 1994,
    "species": "13CO",
@@ -128931,8 +129837,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994A&A...285..247B#a-ori#2",
-   "star": "a-ori",
+   "id": "1994A&A...285..247B#alf-ori#2",
+   "star": "alf-ori",
    "bibcode": "1994A&A...285..247B",
    "year": 1994,
    "species": "HCN",
@@ -129019,8 +129925,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994A&A...285..247B#a-ori#3",
-   "star": "a-ori",
+   "id": "1994A&A...285..247B#alf-ori#3",
+   "star": "alf-ori",
    "bibcode": "1994A&A...285..247B",
    "year": 1994,
    "species": "HNC",
@@ -129107,8 +130013,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994A&A...285..247B#a-ori#4",
-   "star": "a-ori",
+   "id": "1994A&A...285..247B#alf-ori#4",
+   "star": "alf-ori",
    "bibcode": "1994A&A...285..247B",
    "year": 1994,
    "species": "SiS",
@@ -129196,8 +130102,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994A&A...285..247B#a-ori#5",
-   "star": "a-ori",
+   "id": "1994A&A...285..247B#alf-ori#5",
+   "star": "alf-ori",
    "bibcode": "1994A&A...285..247B",
    "year": 1994,
    "species": "HC3N",
@@ -129285,8 +130191,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994A&A...285..247B#a-ori#6",
-   "star": "a-ori",
+   "id": "1994A&A...285..247B#alf-ori#6",
+   "star": "alf-ori",
    "bibcode": "1994A&A...285..247B",
    "year": 1994,
    "species": "CS",
@@ -129376,8 +130282,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994A&A...285..247B#a-ori#7",
-   "star": "a-ori",
+   "id": "1994A&A...285..247B#alf-ori#7",
+   "star": "alf-ori",
    "bibcode": "1994A&A...285..247B",
    "year": 1994,
    "species": "SiO",
@@ -129440,8 +130346,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994A&A...285..247B#a-ori#8",
-   "star": "a-ori",
+   "id": "1994A&A...285..247B#alf-ori#8",
+   "star": "alf-ori",
    "bibcode": "1994A&A...285..247B",
    "year": 1994,
    "species": "SO",
@@ -129975,8 +130881,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994AJ....107..747G#a-ori#1",
-   "star": "a-ori",
+   "id": "1994AJ....107..747G#alf-ori#1",
+   "star": "alf-ori",
    "bibcode": "1994AJ....107..747G",
    "year": 1994,
    "species": "CO",
@@ -130011,8 +130917,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994AJ....107..747G#o-1-cma#1",
-   "star": "o-1-cma",
+   "id": "1994AJ....107..747G#omi01-cma#1",
+   "star": "omi01-cma",
    "bibcode": "1994AJ....107..747G",
    "year": 1994,
    "species": "CO",
@@ -130048,8 +130954,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994AJ....107..747G#epeg#1",
-   "star": "epeg",
+   "id": "1994AJ....107..747G#eps-peg#1",
+   "star": "eps-peg",
    "bibcode": "1994AJ....107..747G",
    "year": 1994,
    "species": "CO",
@@ -130085,8 +130991,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994AJ....107..747G#rj-per#1",
-   "star": "rj-per",
+   "id": "1994AJ....107..747G#eta-per#1",
+   "star": "eta-per",
    "bibcode": "1994AJ....107..747G",
    "year": 1994,
    "species": "CO",
@@ -130122,8 +131028,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994AJ....107..747G#a-vel#1",
-   "star": "a-vel",
+   "id": "1994AJ....107..747G#lam-vel#1",
+   "star": "lam-vel",
    "bibcode": "1994AJ....107..747G",
    "year": 1994,
    "species": "CO",
@@ -130159,8 +131065,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1994AJ....107..747G#rcma#1",
-   "star": "rcma",
+   "id": "1994AJ....107..747G#sig-cma#1",
+   "star": "sig-cma",
    "bibcode": "1994AJ....107..747G",
    "year": 1994,
    "species": "CO",
@@ -131112,8 +132018,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1996ApJ...470..597M#s18#1",
-   "star": "s18",
+   "id": "1996ApJ...470..597M#lha-115-s-18#1",
+   "star": "lha-115-s-18",
    "bibcode": "1996ApJ...470..597M",
    "year": 1996,
    "species": "CO",
@@ -132432,8 +133338,8 @@ window.ATLAS = {
    "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2000ApJ...538..801T#a-ori#1",
-   "star": "a-ori",
+   "id": "2000ApJ...538..801T#alf-ori#1",
+   "star": "alf-ori",
    "bibcode": "2000ApJ...538..801T",
    "year": 2000,
    "species": "H2O",
@@ -132521,8 +133427,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2000ApJ...538..801T#k-cep#1",
-   "star": "k-cep",
+   "id": "2000ApJ...538..801T#mu-cep#1",
+   "star": "mu-cep",
    "bibcode": "2000ApJ...538..801T",
    "year": 2000,
    "species": "H2O",
@@ -142836,8 +143742,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2007PASJ...59..973Y#sub-cas#1",
-   "star": "sub-cas",
+   "id": "2007PASJ...59..973Y#rho-cas#1",
+   "star": "rho-cas",
    "bibcode": "2007PASJ...59..973Y",
    "year": 2007,
    "species": "CO",
@@ -144681,8 +145587,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2008ApJ...681..355R#g79-29+0-46#1",
-   "star": "g79-29+0-46",
+   "id": "2008ApJ...681..355R#iras-20298+4011#1",
+   "star": "iras-20298+4011",
    "bibcode": "2008ApJ...681..355R",
    "year": 2008,
    "species": "CO",
@@ -144927,8 +145833,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2008ApJ...681..355R#g79-29+0-46#2",
-   "star": "g79-29+0-46",
+   "id": "2008ApJ...681..355R#iras-20298+4011#2",
+   "star": "iras-20298+4011",
    "bibcode": "2008ApJ...681..355R",
    "year": 2008,
    "species": "13CO",
@@ -149491,8 +150397,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010AJ....139.1553V#gm103#1",
-   "star": "gm103",
+   "id": "2010AJ....139.1553V#iras-f00486-7308#1",
+   "star": "iras-f00486-7308",
    "bibcode": "2010AJ....139.1553V",
    "year": 2010,
    "species": "H2O",
@@ -149529,8 +150435,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010AJ....139.1553V#gm103#2",
-   "star": "gm103",
+   "id": "2010AJ....139.1553V#iras-f00486-7308#2",
+   "star": "iras-f00486-7308",
    "bibcode": "2010AJ....139.1553V",
    "year": 2010,
    "species": "OH",
@@ -150390,8 +151296,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010ApJ...713..429J#g79-29+0-46#1",
-   "star": "g79-29+0-46",
+   "id": "2010ApJ...713..429J#iras-20298+4011#1",
+   "star": "iras-20298+4011",
    "bibcode": "2010ApJ...713..429J",
    "year": 2010,
    "species": "CO",
@@ -150431,8 +151337,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010ApJ...713..429J#g79-29+0-46#2",
-   "star": "g79-29+0-46",
+   "id": "2010ApJ...713..429J#iras-20298+4011#2",
+   "star": "iras-20298+4011",
    "bibcode": "2010ApJ...713..429J",
    "year": 2010,
    "species": "H2",
@@ -151756,8 +152662,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-01#1",
-   "star": "st2-01",
+   "id": "2010PASJ...62..391D#cl-stephenson-2-4#1",
+   "star": "cl-stephenson-2-4",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -151795,8 +152701,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-01#2",
-   "star": "st2-01",
+   "id": "2010PASJ...62..391D#cl-stephenson-2-4#2",
+   "star": "cl-stephenson-2-4",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -151833,8 +152739,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-02#1",
-   "star": "st2-02",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-11#1",
+   "star": "stephenson-2-dfk-11",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -151872,8 +152778,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-02#2",
-   "star": "st2-02",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-11#2",
+   "star": "stephenson-2-dfk-11",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -151910,8 +152816,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-03#1",
-   "star": "st2-03",
+   "id": "2010PASJ...62..391D#irc-10447#1",
+   "star": "irc-10447",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -151949,8 +152855,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-03#2",
-   "star": "st2-03",
+   "id": "2010PASJ...62..391D#irc-10447#2",
+   "star": "irc-10447",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -151987,8 +152893,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-04#1",
-   "star": "st2-04",
+   "id": "2010PASJ...62..391D#msx6c-g026-1903-00-0876#1",
+   "star": "msx6c-g026-1903-00-0876",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152026,8 +152932,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-04#2",
-   "star": "st2-04",
+   "id": "2010PASJ...62..391D#msx6c-g026-1903-00-0876#2",
+   "star": "msx6c-g026-1903-00-0876",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152064,8 +152970,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-05#1",
-   "star": "st2-05",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-10#1",
+   "star": "stephenson-2-dfk-10",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152103,8 +153009,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-05#2",
-   "star": "st2-05",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-10#2",
+   "star": "stephenson-2-dfk-10",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152141,8 +153047,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-08#1",
-   "star": "st2-08",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-9#1",
+   "star": "stephenson-2-dfk-9",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152180,8 +153086,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-08#2",
-   "star": "st2-08",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-9#2",
+   "star": "stephenson-2-dfk-9",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152218,8 +153124,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-11#1",
-   "star": "st2-11",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-49#1",
+   "star": "stephenson-2-dfk-49",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152257,8 +153163,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-11#2",
-   "star": "st2-11",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-49#2",
+   "star": "stephenson-2-dfk-49",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152295,8 +153201,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-14#1",
-   "star": "st2-14",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-5#1",
+   "star": "stephenson-2-dfk-5",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152334,8 +153240,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-14#2",
-   "star": "st2-14",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-5#2",
+   "star": "stephenson-2-dfk-5",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152372,8 +153278,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-15#1",
-   "star": "st2-15",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-4#1",
+   "star": "stephenson-2-dfk-4",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152411,8 +153317,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-15#2",
-   "star": "st2-15",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-4#2",
+   "star": "stephenson-2-dfk-4",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152449,8 +153355,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-18#1",
-   "star": "st2-18",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-1#1",
+   "star": "stephenson-2-dfk-1",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152488,8 +153394,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-18#2",
-   "star": "st2-18",
+   "id": "2010PASJ...62..391D#stephenson-2-dfk-1#2",
+   "star": "stephenson-2-dfk-1",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152526,8 +153432,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-26#1",
-   "star": "st2-26",
+   "id": "2010PASJ...62..391D#msx6c-g026-0708-00-0208#1",
+   "star": "msx6c-g026-0708-00-0208",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152565,8 +153471,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#st2-26#2",
-   "star": "st2-26",
+   "id": "2010PASJ...62..391D#msx6c-g026-0708-00-0208#2",
+   "star": "msx6c-g026-0708-00-0208",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152603,8 +153509,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#mc8-03#1",
-   "star": "mc8-03",
+   "id": "2010PASJ...62..391D#msx6c-g020-6156-00-0476#1",
+   "star": "msx6c-g020-6156-00-0476",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152642,8 +153548,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#mc8-03#2",
-   "star": "mc8-03",
+   "id": "2010PASJ...62..391D#msx6c-g020-6156-00-0476#2",
+   "star": "msx6c-g020-6156-00-0476",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152680,8 +153586,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#mc8-05#1",
-   "star": "mc8-05",
+   "id": "2010PASJ...62..391D#msx6c-g020-6545-00-0562#1",
+   "star": "msx6c-g020-6545-00-0562",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152719,8 +153625,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#mc8-05#2",
-   "star": "mc8-05",
+   "id": "2010PASJ...62..391D#msx6c-g020-6545-00-0562#2",
+   "star": "msx6c-g020-6545-00-0562",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152757,8 +153663,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#mc13-5#1",
-   "star": "mc13-5",
+   "id": "2010PASJ...62..391D#irc-+00389#1",
+   "star": "irc-+00389",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152796,8 +153702,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#mc13-5#2",
-   "star": "mc13-5",
+   "id": "2010PASJ...62..391D#irc-+00389#2",
+   "star": "irc-+00389",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -152834,8 +153740,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#mc13-6#1",
-   "star": "mc13-6",
+   "id": "2010PASJ...62..391D#msx6c-g033-8179-00-3008#1",
+   "star": "msx6c-g033-8179-00-3008",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "SiO",
@@ -152873,8 +153779,8 @@ window.ATLAS = {
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2010PASJ...62..391D#mc13-6#2",
-   "star": "mc13-6",
+   "id": "2010PASJ...62..391D#msx6c-g033-8179-00-3008#2",
+   "star": "msx6c-g033-8179-00-3008",
    "bibcode": "2010PASJ...62..391D",
    "year": 2010,
    "species": "H2O",
@@ -153069,8 +153975,8 @@ window.ATLAS = {
    "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...538A..14P#g24-73+0-69#1",
-   "star": "g24-73+0-69",
+   "id": "2012A&A...538A..14P#v481-sct#1",
+   "star": "v481-sct",
    "bibcode": "2012A&A...538A..14P",
    "year": 2012,
    "species": "13CO",
@@ -153680,8 +154586,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-2#1",
-   "star": "stephenson-2-dfk-2",
+   "id": "2012A&A...541A..36V#irc-10447#1",
+   "star": "irc-10447",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -154206,8 +155112,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-3#1",
-   "star": "stephenson-2-dfk-3",
+   "id": "2012A&A...541A..36V#msx6c-g026-1903-00-0876#1",
+   "star": "msx6c-g026-1903-00-0876",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -154336,8 +155242,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-6#1",
-   "star": "stephenson-2-dfk-6",
+   "id": "2012A&A...541A..36V#2mass-j18391838-0600383#1",
+   "star": "2mass-j18391838-0600383",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -154401,8 +155307,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-8#1",
-   "star": "stephenson-2-dfk-8",
+   "id": "2012A&A...541A..36V#cl-stephenson-2-4#1",
+   "star": "cl-stephenson-2-4",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -154726,8 +155632,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-14#1",
-   "star": "stephenson-2-dfk-14",
+   "id": "2012A&A...541A..36V#cl-stephenson-2-5#1",
+   "star": "cl-stephenson-2-5",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -154791,8 +155697,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-15#1",
-   "star": "stephenson-2-dfk-15",
+   "id": "2012A&A...541A..36V#strs-234#1",
+   "star": "strs-234",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -154856,8 +155762,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-16#1",
-   "star": "stephenson-2-dfk-16",
+   "id": "2012A&A...541A..36V#2mass-j18392397-0603072#1",
+   "star": "2mass-j18392397-0603072",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -154986,8 +155892,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-18#1",
-   "star": "stephenson-2-dfk-18",
+   "id": "2012A&A...541A..36V#2mass-j18392253-0600084#1",
+   "star": "2mass-j18392253-0600084",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -155051,8 +155957,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-19#1",
-   "star": "stephenson-2-dfk-19",
+   "id": "2012A&A...541A..36V#2mass-j18391952-0559194#1",
+   "star": "2mass-j18391952-0559194",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -155116,8 +156022,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#stephenson-2-dfk-20#1",
-   "star": "stephenson-2-dfk-20",
+   "id": "2012A&A...541A..36V#cl-stephenson-2-9#1",
+   "star": "cl-stephenson-2-9",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -156358,8 +157264,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#ngc-7419-bmd-435#1",
-   "star": "ngc-7419-bmd-435",
+   "id": "2012A&A...541A..36V#ngc-7419-bnsw-d#1",
+   "star": "ngc-7419-bnsw-d",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -156423,8 +157329,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#ngc-7419-bmd-696#1",
-   "star": "ngc-7419-bmd-696",
+   "id": "2012A&A...541A..36V#ngc-7419-bnsw-c#1",
+   "star": "ngc-7419-bnsw-c",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -156488,8 +157394,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#ngc-7419-bmd-921#1",
-   "star": "ngc-7419-bmd-921",
+   "id": "2012A&A...541A..36V#ngc-7419-bnsw-a#1",
+   "star": "ngc-7419-bnsw-a",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -156553,8 +157459,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...541A..36V#ngc-7419-bmd-139#1",
-   "star": "ngc-7419-bmd-139",
+   "id": "2012A&A...541A..36V#ngc-7419-bnsw-e#1",
+   "star": "ngc-7419-bnsw-e",
    "bibcode": "2012A&A...541A..36V",
    "year": 2012,
    "species": "SiO",
@@ -158680,8 +159586,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012A&A...543A..23P#g26-47+0-02#1",
-   "star": "g26-47+0-02",
+   "id": "2012A&A...543A..23P#msx6c-g026-4700+00-0207#1",
+   "star": "msx6c-g026-4700+00-0207",
    "bibcode": "2012A&A...543A..23P",
    "year": 2012,
    "species": "13CO",
@@ -161810,8 +162716,8 @@ window.ATLAS = {
    "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012ApJ...760...65F#w-26#1",
-   "star": "w-26",
+   "id": "2012ApJ...760...65F#2mass-j16470540-4550367#1",
+   "star": "2mass-j16470540-4550367",
    "bibcode": "2012ApJ...760...65F",
    "year": 2012,
    "species": "SiO",
@@ -161848,8 +162754,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012ApJ...760...65F#w-26#2",
-   "star": "w-26",
+   "id": "2012ApJ...760...65F#2mass-j16470540-4550367#2",
+   "star": "2mass-j16470540-4550367",
    "bibcode": "2012ApJ...760...65F",
    "year": 2012,
    "species": "H2O",
@@ -161886,8 +162792,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012ApJ...760...65F#w-237#1",
-   "star": "w-237",
+   "id": "2012ApJ...760...65F#westerlund-1-w-237#1",
+   "star": "westerlund-1-w-237",
    "bibcode": "2012ApJ...760...65F",
    "year": 2012,
    "species": "SiO",
@@ -161924,8 +162830,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012ApJ...760...65F#w-237#2",
-   "star": "w-237",
+   "id": "2012ApJ...760...65F#westerlund-1-w-237#2",
+   "star": "westerlund-1-w-237",
    "bibcode": "2012ApJ...760...65F",
    "year": 2012,
    "species": "H2O",
@@ -161962,8 +162868,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012ApJ...760...65F#w-20#1",
-   "star": "w-20",
+   "id": "2012ApJ...760...65F#westerlund-1-w-20#1",
+   "star": "westerlund-1-w-20",
    "bibcode": "2012ApJ...760...65F",
    "year": 2012,
    "species": "SiO",
@@ -162026,8 +162932,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012ApJ...760...65F#w-20#2",
-   "star": "w-20",
+   "id": "2012ApJ...760...65F#westerlund-1-w-20#2",
+   "star": "westerlund-1-w-20",
    "bibcode": "2012ApJ...760...65F",
    "year": 2012,
    "species": "H2O",
@@ -162090,8 +162996,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012ApJ...760...65F#cyg-x-fir-36#1",
-   "star": "cyg-x-fir-36",
+   "id": "2012ApJ...760...65F#2mass-j16470892-4549585#1",
+   "star": "2mass-j16470892-4549585",
    "bibcode": "2012ApJ...760...65F",
    "year": 2012,
    "species": "SiO",
@@ -162154,8 +163060,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012ApJ...760...65F#cyg-x-fir-36#2",
-   "star": "cyg-x-fir-36",
+   "id": "2012ApJ...760...65F#2mass-j16470892-4549585#2",
+   "star": "2mass-j16470892-4549585",
    "bibcode": "2012ApJ...760...65F",
    "year": 2012,
    "species": "H2O",
@@ -162218,8 +163124,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012MNRAS.426L..56O#s-65#1",
-   "star": "s-65",
+   "id": "2012MNRAS.426L..56O#cpd-75-116#1",
+   "star": "cpd-75-116",
    "bibcode": "2012MNRAS.426L..56O",
    "year": 2012,
    "species": "CO",
@@ -162309,8 +163215,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2012MNRAS.426L..56O#s-65#2",
-   "star": "s-65",
+   "id": "2012MNRAS.426L..56O#cpd-75-116#2",
+   "star": "cpd-75-116",
    "bibcode": "2012MNRAS.426L..56O",
    "year": 2012,
    "species": "13CO",
@@ -162666,8 +163572,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2013A&A...549A..28K#ggcar#1",
-   "star": "ggcar",
+   "id": "2013A&A...549A..28K#hd-94878#1",
+   "star": "hd-94878",
    "bibcode": "2013A&A...549A..28K",
    "year": 2013,
    "species": "CO",
@@ -162782,8 +163688,8 @@ window.ATLAS = {
    "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2013A&A...549A..28K#ggcar#2",
-   "star": "ggcar",
+   "id": "2013A&A...549A..28K#hd-94878#2",
+   "star": "hd-94878",
    "bibcode": "2013A&A...549A..28K",
    "year": 2013,
    "species": "13CO",
@@ -172867,8 +173773,8 @@ window.ATLAS = {
    "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2014A&A...564A..21R#g79-29+0-46#1",
-   "star": "g79-29+0-46",
+   "id": "2014A&A...564A..21R#iras-20298+4011#1",
+   "star": "iras-20298+4011",
    "bibcode": "2014A&A...564A..21R",
    "year": 2014,
    "species": "NH3",
@@ -173768,8 +174674,8 @@ window.ATLAS = {
    "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2014ApJ...784L..21P#g79-29+0-46#1",
-   "star": "g79-29+0-46",
+   "id": "2014ApJ...784L..21P#iras-20298+4011#1",
+   "star": "iras-20298+4011",
    "bibcode": "2014ApJ...784L..21P",
    "year": 2014,
    "species": "NH3",
@@ -173861,8 +174767,8 @@ window.ATLAS = {
    "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2014ApJ...784L..21P#g79-29+0-46#2",
-   "star": "g79-29+0-46",
+   "id": "2014ApJ...784L..21P#iras-20298+4011#2",
+   "star": "iras-20298+4011",
    "bibcode": "2014ApJ...784L..21P",
    "year": 2014,
    "species": "c-C3H2",
@@ -180459,8 +181365,8 @@ window.ATLAS = {
    "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2016ApJ...826...27D#w-r-1503-160l#1",
-   "star": "w-r-1503-160l",
+   "id": "2016ApJ...826...27D#wr-120-7#1",
+   "star": "wr-120-7",
    "bibcode": "2016ApJ...826...27D",
    "year": 2016,
    "species": "13CO",
@@ -180535,8 +181441,8 @@ window.ATLAS = {
    "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2016MNRAS.462.2995M#iras-05280-6910#1",
-   "star": "iras-05280-6910",
+   "id": "2016MNRAS.462.2995M#oh-279-6-32-6#1",
+   "star": "oh-279-6-32-6",
    "bibcode": "2016MNRAS.462.2995M",
    "year": 2016,
    "species": "CO",
@@ -180633,8 +181539,8 @@ window.ATLAS = {
    "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2016MNRAS.462.2995M#iras-05280-6910#2",
-   "star": "iras-05280-6910",
+   "id": "2016MNRAS.462.2995M#oh-279-6-32-6#2",
+   "star": "oh-279-6-32-6",
    "bibcode": "2016MNRAS.462.2995M",
    "year": 2016,
    "species": "H2O",
@@ -185178,8 +186084,8 @@ window.ATLAS = {
    "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2019MNRAS.482.1651B#mge-042-0787+00-5084#1",
-   "star": "mge-042-0787+00-5084",
+   "id": "2019MNRAS.482.1651B#iras-19040+0817#1",
+   "star": "iras-19040+0817",
    "bibcode": "2019MNRAS.482.1651B",
    "year": 2019,
    "species": "CO",
@@ -185450,8 +186356,8 @@ window.ATLAS = {
    "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2019MNRAS.482.1651B#mge-042-0787+00-5084#2",
-   "star": "mge-042-0787+00-5084",
+   "id": "2019MNRAS.482.1651B#iras-19040+0817#2",
+   "star": "iras-19040+0817",
    "bibcode": "2019MNRAS.482.1651B",
    "year": 2019,
    "species": "13CO",
@@ -185615,8 +186521,8 @@ window.ATLAS = {
    "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2019MNRAS.482.1651B#mge-042-0787+00-5084#3",
-   "star": "mge-042-0787+00-5084",
+   "id": "2019MNRAS.482.1651B#iras-19040+0817#3",
+   "star": "iras-19040+0817",
    "bibcode": "2019MNRAS.482.1651B",
    "year": 2019,
    "species": "C18O",
@@ -185653,8 +186559,8 @@ window.ATLAS = {
    "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2019MNRAS.482.1651B#mge-042-0787+00-5084#4",
-   "star": "mge-042-0787+00-5084",
+   "id": "2019MNRAS.482.1651B#iras-19040+0817#4",
+   "star": "iras-19040+0817",
    "bibcode": "2019MNRAS.482.1651B",
    "year": 2019,
    "species": "C17O",
@@ -212129,8 +213035,8 @@ window.ATLAS = {
    "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2026ApJ...999L..25D#m31-2014-ds1#1",
-   "star": "m31-2014-ds1",
+   "id": "2026ApJ...999L..25D#2mass-j00451346+4132332#1",
+   "star": "2mass-j00451346+4132332",
    "bibcode": "2026ApJ...999L..25D",
    "year": 2026,
    "species": "CO",
@@ -212261,8 +213167,8 @@ window.ATLAS = {
    "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2026ApJ...999L..25D#m31-2014-ds1#2",
-   "star": "m31-2014-ds1",
+   "id": "2026ApJ...999L..25D#2mass-j00451346+4132332#2",
+   "star": "2mass-j00451346+4132332",
    "bibcode": "2026ApJ...999L..25D",
    "year": 2026,
    "species": "13CO",
@@ -212345,8 +213251,8 @@ window.ATLAS = {
    "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2026ApJ...999L..25D#m31-2014-ds1#3",
-   "star": "m31-2014-ds1",
+   "id": "2026ApJ...999L..25D#2mass-j00451346+4132332#3",
+   "star": "2mass-j00451346+4132332",
    "bibcode": "2026ApJ...999L..25D",
    "year": 2026,
    "species": "H2O",
@@ -212430,8 +213336,8 @@ window.ATLAS = {
    "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2026ApJ...999L..25D#m31-2014-ds1#4",
-   "star": "m31-2014-ds1",
+   "id": "2026ApJ...999L..25D#2mass-j00451346+4132332#4",
+   "star": "2mass-j00451346+4132332",
    "bibcode": "2026ApJ...999L..25D",
    "year": 2026,
    "species": "CO2",
@@ -212514,8 +213420,8 @@ window.ATLAS = {
    "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2026ApJ...999L..25D#m31-2014-ds1#5",
-   "star": "m31-2014-ds1",
+   "id": "2026ApJ...999L..25D#2mass-j00451346+4132332#5",
+   "star": "2mass-j00451346+4132332",
    "bibcode": "2026ApJ...999L..25D",
    "year": 2026,
    "species": "SO2",
@@ -214530,8 +215436,8 @@ window.ATLAS = {
    "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2026MNRAS.546ag012V#wohg64#1",
-   "star": "wohg64",
+   "id": "2026MNRAS.546ag012V#woh-g-64#1",
+   "star": "woh-g-64",
    "bibcode": "2026MNRAS.546ag012V",
    "year": 2026,
    "species": "TiO",
@@ -214572,8 +215478,8 @@ window.ATLAS = {
    "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2026MNRAS.546ag012V#wohg64#2",
-   "star": "wohg64",
+   "id": "2026MNRAS.546ag012V#woh-g-64#2",
+   "star": "woh-g-64",
    "bibcode": "2026MNRAS.546ag012V",
    "year": 2026,
    "species": "VO",
@@ -217989,6 +218895,485 @@ window.ATLAS = {
      "a_only": 0,
      "b_only": 0,
      "neither": 4
+    }
+   },
+   {
+    "year": 1974,
+    "query_version": 4,
+    "run": "2026-10-28T18:03:59+00:00",
+    "hits": 2,
+    "screened": {
+     "A": 2,
+     "B": 2
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 1,
+      "EX-TARGET": 1
+     },
+     "B": {
+      "EX-THEORY": 1,
+      "EX-TARGET": 1
+     }
+    },
+    "check": "pending: 1/2 rows reviewed",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 2,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": 0,
+    "joint": 2,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 2
+    }
+   },
+   {
+    "year": 1973,
+    "query_version": 4,
+    "run": "2026-10-28T18:04:24+00:00",
+    "hits": 1,
+    "screened": {
+     "A": 1,
+     "B": 1
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-ISM": 1
+     },
+     "B": {
+      "EX-TARGET": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 1,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": true,
+    "either": 0,
+    "joint": 1,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 1
+    }
+   },
+   {
+    "year": 1972,
+    "query_version": 4,
+    "run": "2026-10-28T18:04:47+00:00",
+    "hits": 2,
+    "screened": {
+     "A": 2,
+     "B": 2
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 2
+     },
+     "B": {
+      "EX-TARGET": 1,
+      "EX-THEORY": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 2,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": true,
+    "either": 0,
+    "joint": 2,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 2
+    }
+   },
+   {
+    "year": 1971,
+    "query_version": 4,
+    "run": "2026-10-28T18:05:09+00:00",
+    "hits": 1,
+    "screened": {
+     "A": 1,
+     "B": 1
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 1
+     },
+     "B": {
+      "EX-THEORY": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 1,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": true,
+    "either": 0,
+    "joint": 1,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 1
+    }
+   },
+   {
+    "year": 1970,
+    "query_version": 4,
+    "run": "2026-10-28T18:05:41+00:00",
+    "hits": 0,
+    "screened": {
+     "A": 0,
+     "B": 0
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {},
+     "B": {}
+    },
+    "check": "not drawn yet",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": 0,
+    "joint": 0,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 0
+    }
+   },
+   {
+    "year": 1969,
+    "query_version": 4,
+    "run": "2026-10-28T18:05:55+00:00",
+    "hits": 3,
+    "screened": {
+     "A": 3,
+     "B": 3
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-THEORY": 2,
+      "EX-TARGET": 1
+     },
+     "B": {
+      "EX-THEORY": 2,
+      "EX-TARGET": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 3,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": true,
+    "either": 0,
+    "joint": 3,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 3
+    }
+   },
+   {
+    "year": 1968,
+    "query_version": 4,
+    "run": "2026-10-28T18:11:03+00:00",
+    "hits": 0,
+    "screened": {
+     "A": 0,
+     "B": 0
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {},
+     "B": {}
+    },
+    "check": "not drawn yet",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": 0,
+    "joint": 0,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 0
+    }
+   },
+   {
+    "year": 1967,
+    "query_version": 4,
+    "run": "2026-10-28T18:11:20+00:00",
+    "hits": 0,
+    "screened": {
+     "A": 0,
+     "B": 0
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {},
+     "B": {}
+    },
+    "check": "not drawn yet",
+    "check_passed": false,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": null,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": false,
+    "either": 0,
+    "joint": 0,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 0
+    }
+   },
+   {
+    "year": 1966,
+    "query_version": 4,
+    "run": "2026-10-28T18:15:14+00:00",
+    "hits": 1,
+    "screened": {
+     "A": 1,
+     "B": 1
+    },
+    "passed": {
+     "A": 0,
+     "B": 0
+    },
+    "codes": {
+     "A": {
+      "EX-TARGET": 1
+     },
+     "B": {
+      "EX-TARGET": 1
+     }
+    },
+    "check": "passed",
+    "check_passed": true,
+    "overturned_inclusions": 0,
+    "overturned_exclusions": 0,
+    "sampled": 1,
+    "to_fulltext": 0,
+    "no_fulltext": 0,
+    "excluded_fulltext": 0,
+    "fulltext_codes": {},
+    "included": 0,
+    "pending": 0,
+    "done": true,
+    "either": 0,
+    "joint": 1,
+    "outcomes": {
+     "included": 0,
+     "excluded": 0,
+     "no_fulltext": 0
+    },
+    "awaiting_verdict": 0,
+    "dropped": 0,
+    "kept_out": 0,
+    "confirmed": 0,
+    "confirmed_joint": 0,
+    "awaiting_extraction": 0,
+    "kappa": null,
+    "agree": {
+     "both": 0,
+     "a_only": 0,
+     "b_only": 0,
+     "neither": 1
     }
    }
   ]
