@@ -1038,6 +1038,8 @@
               <blockquote class="quote">${esc(r.evidence.quote)}</blockquote>
               ${p.text_source === "scan_ocr" || p.text_source === "scan_ocr_local" ? `<div class="small amend">${esc(SCAN[p.text_source].tip)}</div>` : ""}
               ${r.evidence.amended ? `<div class="small amend">Quote amended during integration: ${esc(r.evidence.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(r.evidence.original_quote)}”</span></div>` : ""}
+              ${Object.entries(r.amended_fields || {}).map(([f, a]) => `<div class="small amend">${{ species: "Species", status: "Status", transitions: "Transitions" }[f] || esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${esc([].concat(a.original).join("; "))}</span></div>`).join("")}
+              ${(r.dropped_quantities || []).map((x) => `<div class="small amend">Value removed during integration by ${esc(x.dropped.by)}: ${esc(x.dropped.reason)}<br><span class="muted">Extractor’s value: ${esc(x.kind.replace(/_/g, " "))} ${esc(x.value)} ${esc(x.unit)}</span></div>`).join("")}
               <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:13px">
                 ${pdf ? `<a href="${esc(pdf)}" target="_blank" rel="noopener">Open page ${esc(page)} in the arXiv PDF ↗</a>` : ""}
                 ${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">Published version (DOI) ↗</a>` : ""}
@@ -1054,6 +1056,8 @@
                     ${x.method ? `<div class="small muted">${esc(x.method)}</div>` : ""}
                     ${x.components ? `<div class="small muted">Across ${esc(x.components)}</div>` : ""}
                     <blockquote class="quote small-quote">${esc(ev.quote)}</blockquote>
+                    ${x.added ? `<div class="small amend">Added during integration by ${esc(x.added.by)} (the extractor left it out): ${esc(x.added.reason)}</div>` : ""}
+                    ${x.replaced ? `<div class="small amend">Value replaced during integration by ${esc(x.replaced.by)}: ${esc(x.replaced.reason)}<br><span class="muted">Extractor’s value: ${esc(x.replaced.original.value)} ${esc(x.replaced.original.unit)} (${esc(x.replaced.original.limit)})</span></div>` : ""}
                     ${ev.amended ? `<div class="small amend">Quote amended during integration by ${esc(ev.amended.by)}: ${esc(ev.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(ev.original_quote)}”</span></div>` : ""}
                     <div class="small muted">${esc(ev.location || "")} · ${p.pdf_url ? `<a href="${esc(p.pdf_url)}#page=${esc(vp)}" target="_blank" rel="noopener">page ${esc(vp)} ↗</a>` : `page ${esc(vp)}`}</div>
                     ${x.evidence_max ? (() => {
@@ -2449,6 +2453,9 @@
 
   function viewPapers() {
     const starName = (id) => byId[id]?.name || id;
+    // scans whose text is OCR (publisher's or the atlas's): their quotes were matched against OCR text
+    const isOCR = (p) => p.text_source === "scan_ocr" || p.text_source === "scan_ocr_local";
+    const nOCR = A.papers.filter(isOCR).length;
     const rows = [...A.papers].sort((a, b) => b.year - a.year).map((p) => {
       const per = Object.entries(p.by_star || {});
       const badges = per.map(([sid, v]) => {
@@ -2468,7 +2475,7 @@
       const starPill = (sid) => byId[sid]?.status === "curated" ? `<a class="pill" href="#/star/${sid}">${esc(starName(sid))}</a>` : `<span class="pill">${esc(starName(sid))}</span>`;
       const stars = p.stars || [];
       const terms = [p.label, p.title, p.bibcode, p.doi, p.year, p.journal, ...stars.flatMap((sid) => [starName(sid), byId[sid]?.ascii, ...(byId[sid]?.aliases || [])])].filter(Boolean).map(norm);
-      return { terms, html: `<tr class="paper" tabindex="0" aria-expanded="false">
+      return { terms, ocr: isOCR(p), html: `<tr class="paper" tabindex="0" aria-expanded="false">
         <td style="white-space:nowrap"><b>${esc(p.label)}</b>${p.control ? ` <span class="pill pill-sm">control</span>` : ""}${scanTag(p) ? ` ${scanTag(p)}` : ""}<div class="small muted journal">${esc(p.journal || "")} ${esc(p.volume || "")}${p.page ? `, ${esc(p.page)}` : ""}</div></td>
         <td class="paper-title"><div class="t">${esc(p.title)}</div><div class="when-open">${notes}
           <div class="small" style="margin-top:4px;display:flex;gap:12px;flex-wrap:wrap">
@@ -2483,15 +2490,19 @@
     app.innerHTML = `
       <div class="crumbs"><a href="#/">Atlas</a> / Papers</div>
       <h1>Papers</h1>
-      <p class="lede" style="margin:10px 0 24px">The screened corpus, 2006–2026, including papers that yielded no records and deliberate negative controls. The extraction note explains each outcome.</p>
-      <div style="max-width:520px;margin-bottom:26px">${searchBox("pq", "Filter papers…", true)}</div>
+      <p class="lede" style="margin:10px 0 24px">The screened corpus, ${Math.min(...A.papers.map((p) => p.year))}–${Math.max(...A.papers.map((p) => p.year))}, including papers that yielded no records and deliberate negative controls. The extraction note explains each outcome.</p>
+      <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:26px">
+        <div style="flex:1 1 320px;max-width:520px">${searchBox("pq", "Filter papers…", true)}</div>
+        <label class="cx-toggle" title="Scanned papers whose text is OCR (the publisher's or the atlas's): their quotes were matched against OCR text, not the printed page. Untick to leave them out."><input type="checkbox" id="p-ocr"> Include OCR'd scans (${nOCR})</label>
+      </div>
       <div id="papers-list"></div>`;
     const root = document.getElementById("papers-list"), state = { page: 0 };
-    const input = document.getElementById("pq");
+    const input = document.getElementById("pq"), ocrBox = document.getElementById("p-ocr");
     input.value = route.params.get("q") || "";
+    ocrBox.checked = route.params.get("ocr") !== "0";
     const render = () => {
       const q = norm(input.value);
-      const shown = rows.filter((r) => !q || r.terms.some((t) => t.includes(q)));
+      const shown = rows.filter((r) => (ocrBox.checked || !r.ocr) && (!q || r.terms.some((t) => t.includes(q))));
       root.innerHTML = shown.length ? `<div class="card"><div class="table-wrap"><table><thead><tr><th>Paper</th><th>Title · extraction note</th><th>Stars</th><th>Records</th><th>Audit</th></tr></thead><tbody>${pageOf(shown, state).map((r) => r.html).join("")}</tbody></table></div></div>${pagerHTML(state, shown.length, "papers")}` : `<div class="empty">No paper matches this filter.</div>`;
       root.querySelectorAll("tr.paper").forEach((tr) => {
         const toggle = () => {
@@ -2503,13 +2514,16 @@
       });
       wirePager(root, state, render);
     };
-    input.addEventListener("input", () => {
+    const update = () => {
       state.page = 0;
       const q = new URLSearchParams();
       if (input.value) q.set("q", input.value);
+      if (!ocrBox.checked) q.set("ocr", "0");
       history.replaceState(null, "", `#/papers${q.size ? "?" + q.toString() : ""}`);
       render();
-    });
+    };
+    input.addEventListener("input", update);
+    ocrBox.addEventListener("change", update);
     render();
   }
 

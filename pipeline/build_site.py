@@ -605,6 +605,7 @@ def main() -> None:
                     "telescopes": telescopes(rec.get("facility", "")),
                     "observations": [j for j in rec.get("observations", []) if 0 <= j < len(observations)],
                     "audit": rec.get("audit"), "model": prov["model"], "extractor": prov.get("extractor", ""),
+                    **{k: rec[k] for k in ("amended_fields", "dropped_quantities") if rec.get(k)},
                 })
         # paper-level roll-up used by the Papers view
         states = [v["status"] for v in p["by_star"].values()]
