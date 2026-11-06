@@ -80,5 +80,14 @@ class Merge(unittest.TestCase):
         self.assertIn("2099NEW.......A", gate.hit_list(ydir))
 
 
+
+class RecallLine(unittest.TestCase):
+    def test_a_paper_only_q2_found_is_still_a_q1_miss(self):
+        import year_summary
+        line = year_summary.recall_line(2099, ["2099A", "2099B"], ["2099B"], 5, {"2099B"})
+        self.assertTrue(line.startswith("1 of the 2"))
+        self.assertIn("found by Q2 in phase 2", line)
+
+
 if __name__ == "__main__":
     unittest.main()

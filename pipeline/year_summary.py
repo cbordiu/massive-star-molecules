@@ -109,7 +109,8 @@ def main() -> None:
     F = facts(ydir)
     (res, hits, scr, ids, st, outcomes, included, excluded, no_ft, pending, inc, passed, joint, done, mine, dec, codes, ft_codes, model_of, s_use, x_tok, x_usd) = (F[k] for k in ("res", "hits", "scr", "ids", "st", "outcomes", "included", "excluded", "no_ft", "pending", "inc", "passed", "joint", "done", "mine", "dec", "codes", "ft_codes", "model_of", "s_use", "x_tok", "x_usd"))
     known = [l.split()[0] for l in KNOWN.read_text().splitlines() if l[:4] == str(args.year)] if KNOWN.exists() else []
-    missed = [b for b in known if b not in hits]
+    # the recall check tests Q1 alone: a paper only Q2 returned (phase 2) is still a Q1 miss
+    missed = [b for b in known if b not in hits or "Q1" not in hits[b].get("queries", ["Q1"])]
     step = (f"screen the remaining hits ({'; '.join(inc)}): python pipeline/screen.py --year {args.year} "
             "--screener <A|B>" if inc else
             "fill the Verdict column of human_check.md" if not st["passed"] else
@@ -179,7 +180,7 @@ def main() -> None:
     if no_ft:
         L += ["## No full text", "", *[f"- {b}: {hits[b]['title'][:80]}" for b in no_ft], ""]
     L += ["## Recall check (Q1 alone)", "",
-          recall_line(args.year, known, missed, res["query_version"]), "",
+          recall_line(args.year, known, missed, res["query_version"], {b for b, h in hits.items() if "Q2" in h.get("queries", [])}), "",
           "## Cost", "",
           "Screening: " + "; ".join(f"{s} ({model_of[s]}) {s_use[s][0]:,} tokens, {money(s_use[s][1])}" for s in ids)
           + f". Extraction: {x_tok:,} tokens, ${x_usd:.2f}. "
@@ -193,13 +194,13 @@ def main() -> None:
         log("summary", f"wrote corpus/years/{args.year}/human_check.md: fill its Verdict column")
 
 
-def recall_line(year: int, known: list[str], missed: list[str], version) -> str:
+def recall_line(year: int, known: list[str], missed: list[str], version, q2: set[str] = frozenset()) -> str:
     if not known:
         return f"No prototype-corpus papers from {year} to test against."
     causes = json.loads(RECALL_CAUSES.read_text()) if RECALL_CAUSES.exists() else {}
     line = f"{len(known) - len(missed)} of the {len(known)} prototype-corpus papers from {year} are among the Q1 hits"
-    line += "; missed: " + "; ".join(f"{b} ({causes[b]['cause'] if b in causes else 'cause to record: query gap, or left to phase 2'})"
-                                     for b in missed) + "." if missed else "."
+    line += "; missed: " + "; ".join(f"{b} ({causes[b]['cause'] if b in causes else 'cause to record: query gap, or left to phase 2'}"
+                                     f"{'; found by Q2 in phase 2' if b in q2 else ''})" for b in missed) + "." if missed else "."
     fixed = [b for b in known if b not in missed and b in causes]
     for b in fixed:
         c = causes[b]
