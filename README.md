@@ -6,7 +6,7 @@ You can explore and compare the chemical inventory of each star, and every
 number traces back to a verbatim quote and a page in the refereed paper it came from.
 
 **Status (2026-10-27):** being rebuilt by a systematic literature search
-(`docs/protocol.md`, version 8; query version 4). 1975–2026 are screened by
+(`docs/protocol.md`, version 9; phase 1 under query version 4, Q2 set in version 5). 1975–2026 are screened by
 both screeners, checked and extracted: 216 included papers, 263 stars,
 105 species, 1,368 records. 34 scanned papers were read from OCR text and
 are flagged (`text_source.py`): 15 from a publisher OCR layer, 19 OCR'd by

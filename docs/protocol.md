@@ -1,10 +1,43 @@
 # Literature search and screening protocol
 
-Version 8, 2026-10-18. Any change to this document is dated and versioned
+Version 9, 2026-11-06. Any change to this document is dated and versioned
 here; each year's records name the protocol and query version they were made
 under.
 
 Changes:
+- **v9 (2026-11-06):** query version 5, Q2 only (Q1 is unchanged, so no
+  phase-1 year is searched again). Q2 takes Q1's molecule terms plus `maser`
+  and `masers`, in place of its own molecule, band and facility terms
+  (submillimeter, millimeter, ALMA, IRAM, APEX, SMA, Plateau de Bure, NOEMA,
+  Herschel, JWST, Spitzer); it leaves out ADS's earth-science collection; and
+  its names follow a name rule (Identification): names ADS cannot search as
+  a phrase are searched only together with a class term. Maser papers are
+  in scope since v5; Q2 is the query that reaches them, by star name, and Q1
+  keeps its terms. Reason: an ADS probe of Q2 for all 241 discovered stars
+  (2026-11-04, no year limit, nothing screened; `docs/q2-probe-2026-11-04/`)
+  found that most off-topic hits came from names, not topic terms. ADS drops
+  a leading single letter or stopword from a phrase, so `S 65`, `W 20`, `S18`,
+  `MY Cep`, `k Cep` and `a Ori` matched a number or a constellation alone
+  (stratospheric ozone, Mars, Cepheus A); `Antares` matched the ANTARES
+  neutrino telescope; and `collection:astronomy` includes GeoRL, JGR and
+  P&SS, which Q1's class terms had kept out. SIMBAD pads identifiers
+  (`HD   6884`), which broke the phrase and matched about 3,300 papers per HD
+  star until the spaces were collapsed. New hits (not phase-1 hits) and recall
+  of the (star, included paper) pairs of phase 1, out of 528:
+
+  | Q2 variant | New hits | Before 1975 | 1975–1999 | 2000–2026 | Recall |
+  |---|---:|---:|---:|---:|---:|
+  | Query version 4 | 889 | 36 | 332 | 521 | 239 |
+  | Molecule terms only, no band or facility terms | 727 | 31 | 308 | 388 | 236 |
+  | Q1's molecule terms + maser | 946 | 47 | 380 | 519 | 245 |
+  | … without earth science | 903 | 46 | 372 | 485 | 245 |
+  | … with the name rule (**version 5**) | **533** | 37 | 224 | 272 | **245** |
+
+  Version 5 loses none of the included papers version 4 or the other variants
+  find. The band and facility terms mostly brought instrument, photometry and
+  X-ray papers. Recall stays near half for every variant: papers on samples
+  and clusters often do not name each star in the abstract, so the reference
+  lists of included papers (Other sources) are part of phase 2, not an extra.
 - **v8 (2026-10-18):** the stop year of phase 1 is 1975 (it was 1986).
   Query version 4 is unchanged. Reason: an ADS probe of Q1 for 1968–1996
   (2026-10-18, counts only, nothing screened) found that before 1975 Q1
@@ -162,12 +195,13 @@ year's `query.md`. The record of identification is the **result list**
 (bibcodes, titles, abstracts, hit counts), not the query string: ADS's index
 changes, so re-running the same string later can return different hits.
 
-**Query version 4** (v7, 2026-10-02: Q1 and Q2 add the molecule terms 12CO and 13CO; v6: Q1 adds "evolved massive binary". Version 2 had the Q1 and Q2 strings of version 1 and changed when Q2 runs)
+**Query version 5** (v9, 2026-11-06: Q2 takes Q1's molecule terms plus maser, leaves out earth science, and follows the name rule; v7: Q1 and Q2 add the molecule terms 12CO and 13CO; v6: Q1 adds "evolved massive binary". Version 2 had the Q1 and Q2 strings of version 1 and changed when Q2 runs. Q1 is the same in versions 4 and 5)
 
 Both queries are restricted to ADS's astronomy collection and journal articles.
 Without that filter, "LBV" (laminar burning velocity), "RSG" and "ammonia" pull
 in combustion, chemistry and biology papers: a 2025 test returned 120 hits,
-about half of them outside astronomy.
+about half of them outside astronomy. Q2 also leaves out the earth-science
+collection, which overlaps the astronomy one (GeoRL, JGR, P&SS).
 
 Q1, discovery by stellar class (phase 1):
 ```
@@ -182,17 +216,41 @@ abs:(molecul* OR "CO" OR "carbon monoxide" OR SiO OR HCN OR HNC OR "HCO+" OR "N2
      OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO)
 ```
 
-Q2, per object (phase 2), for every star studied by an included paper. Its names
-are the names used in the included papers plus the identifiers SIMBAD lists
-for the resolved object; the names used for each star are recorded with its
-query:
+Q2, per object (phase 2), for every star studied by an included paper, with
+its names split by the name rule below into `<names>` and `<context names>`
+(a part with no names is left out):
 ```
-collection:astronomy doctype:article property:refereed year:Y
-(title:(<names>) OR abs:(<names>))
-abs:(molecul* OR "CO" OR 12CO OR 13CO OR SiO OR HCN OR NH3 OR ammonia OR "H2" OR H2O OR chemistry
-     OR "SO2" OR "SO" OR submillimeter OR millimeter OR ALMA OR IRAM OR APEX OR SMA
-     OR "Plateau de Bure" OR NOEMA OR Herschel OR JWST OR Spitzer)
+collection:astronomy doctype:article property:refereed year:Y -collection:earthscience
+(title:(<names>) OR abs:(<names>)
+ OR ((title:(<context names>) OR abs:(<context names>))
+     abs:(<the class terms of Q1> OR supergiant OR supergiants)))
+abs:(molecul* OR "CO" OR "carbon monoxide" OR SiO OR HCN OR HNC OR "HCO+" OR "N2H+"
+     OR NH3 OR ammonia OR H2O OR water OR "SO" OR SO2 OR "CN" OR "H2" OR TiO OR AlO
+     OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO OR maser OR masers)
 ```
+
+**Name rule** (v9). The names of a star are recorded with its query, with
+the reason for each name left out or moved to `<context names>`.
+1. *Sources:* the names used in the included papers, the star's display name,
+   SIMBAD's main identifier, and the SIMBAD identifiers from the HD, HR, HIP,
+   IRAS, IRC, AFGL (RAFGL, CRL), MWC, Hen, WR and OH catalogues, variable-star
+   names (`V*`), Bayer and Flamsteed names (`*`) and `NAME` entries. Other
+   catalogues (Gaia, 2MASS, TIC, WISE…) are left out: in the probe they added
+   no hit. SIMBAD's prefixes (`V*`, `*`, `NAME`) are dropped and runs of
+   spaces collapsed (`HD   6884` → `HD 6884`).
+2. *Left out:* names garbled by a text layer (`<rCMa`, `a Ori`, `A Vel`),
+   when the star's correct names are in the list.
+3. *Context names:* names ADS cannot search as a phrase are searched only
+   together with a class term: one letter and a number (`S18`, `W 20`,
+   `S 65`, `F10`); a name whose first word is a single Latin letter or an
+   ADS stopword (`S Per`, `W Per`, `k Cep`, `MY Cep`, `AS 320`); and names
+   that are also common words or names of other things (`Antares`). A name
+   led by a stopword is also matched exactly (`=title:`, `=abs:`), so the
+   stopword is kept. Greek-letter names (`α Ori`, `η Car`) search well and
+   are ordinary names.
+4. *Check before screening:* each name's hit count is recorded with the
+   star's query. A name whose hits are mostly off topic on a look at their
+   titles is moved to context names or left out, with the reason.
 
 Each hit records the query and phase that returned it. A phase-2 hit already
 decided in phase 1 is not screened again.
@@ -364,8 +422,11 @@ where it serves as the known-item recall test.
   well-known stars before about 2000 (v8), and the first circumstellar
   detections predate 1975, so phase 2 may need to reach back further than
   phase 1 does.
-- Resolving names in phase 2 (SIMBAD, and names SIMBAD does not know, such as
-  M31 catalogue designations) is specified before phase 2 starts.
+- The names Q2 uses are set by the name rule (v9). Names SIMBAD does not know,
+  such as M31 catalogue designations, enter only as the papers write them.
+- In the v9 probe, `α Her` still matched Hercules (moving groups, dwarf
+  galaxies) as an ordinary name, and MY Cep kept some Cepheus star-formation
+  hits as a context name. Screening removes these.
 - The two screeners share a prompt, so a flaw in how the criteria are worded
   reaches both. Agreement between them measures model disagreement, not
   correctness; the human verdicts are what measure correctness.
