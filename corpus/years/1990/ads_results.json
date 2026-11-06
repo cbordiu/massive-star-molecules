@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-16T16:41:22+00:00",
  "counts": {
-  "Q1": 19
+  "Q1": 19,
+  "Q2": 7
  },
  "hits": [
   {
@@ -24,9 +25,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-117688",
+    "hd-56925"
+   ]
   },
   {
    "bibcode": "1990A&A...233..427R",
@@ -130,6 +136,53 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1990A&A...238..256P",
+   "title": "A model for the wind of the M supergiant VX Sagittarii.",
+   "year": 1990,
+   "authors": [
+    "Pijpers, F. P."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "238",
+   "page": "256",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "1990AJ.....99.1299W",
+   "title": "Absolute Positions of SiO Masers",
+   "year": 1990,
+   "authors": [
+    "Wright, M. C. H.",
+    "Carlstrom, J. E.",
+    "Plambeck, R. L."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "99",
+   "page": "1299",
+   "doi": "10.1086/115418",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1990AJ.....99.1953P",
@@ -253,6 +306,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1990ApJ...350L..41M",
+   "title": "Submillimeter Water Masers",
+   "year": 1990,
+   "authors": [
+    "Menten, Karl M.",
+    "Melnick, Gary J.",
+    "Phillips, Thomas G."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "350",
+   "page": "L41",
+   "doi": "10.1086/185663",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1990ApJ...352..544L",
    "title": "A Near-Infrared Spectroscopic Study of the Starburst Core of M82",
    "year": 1990,
@@ -272,6 +349,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1990ApJ...352L...9N",
+   "title": "Interpretation of the Newly Discovered Submillimeter Water Maser",
+   "year": 1990,
+   "authors": [
+    "Neufeld, David A.",
+    "Melnick, Gary J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "352",
+   "page": "L9",
+   "doi": "10.1086/185681",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1990ApJ...356L..59Z",
@@ -334,6 +434,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1990ApJ...363..554M",
+   "title": "Hot and Cold Gas toward Young Stellar Objects",
+   "year": 1990,
+   "authors": [
+    "Mitchell, George F.",
+    "Maillard, Jean-Pierre",
+    "Allen, Mark"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "363",
+   "page": "554",
+   "doi": "10.1086/169365",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "1990FCPh...14..321H",
    "title": "Formation and Early Evolution of Massive Stars",
    "year": 1990,
@@ -351,6 +475,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1990MNRAS.242...98M",
+   "title": "Spectrophotometry of the shell around AG Carinae.",
+   "year": 1990,
+   "authors": [
+    "Mitra, P. Mila",
+    "Dufour, Reginald J."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "242",
+   "page": "98",
+   "doi": "10.1093/mnras/242.2.98",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "ag-car",
+    "eta-car"
+   ]
   },
   {
    "bibcode": "1990Natur.343..238I",
@@ -392,5 +540,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

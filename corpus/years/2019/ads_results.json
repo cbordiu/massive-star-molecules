@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:12+00:00",
  "counts": {
-  "Q1": 31
+  "Q1": 31,
+  "Q2": 16
  },
  "hits": [
   {
@@ -87,9 +88,37 @@
    "doctype": "article",
    "arxiv": "1903.01762",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "as-320"
+   ]
+  },
+  {
+   "bibcode": "2019A&A...626A.131M",
+   "title": "Opening the Treasure Chest in Carina",
+   "year": 2019,
+   "authors": [
+    "Mookerjea, B.",
+    "Sandell, G.",
+    "Güsten, R."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "626",
+   "page": "A131",
+   "doi": "10.1051/0004-6361/201935482",
+   "doctype": "article",
+   "arxiv": "1905.03161",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2019A&A...627A.114K",
@@ -106,9 +135,13 @@
    "doctype": "article",
    "arxiv": "1903.09558",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2019A&A...627A.151S",
@@ -190,9 +223,15 @@
    "doctype": "article",
    "arxiv": "1910.02460",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-179821",
+    "rho-cas",
+    "v509-cas"
+   ]
   },
   {
    "bibcode": "2019A&A...631A.124A",
@@ -232,9 +271,38 @@
    "doctype": "article",
    "arxiv": "1910.04657",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mu-cep",
+    "my-cep"
+   ]
+  },
+  {
+   "bibcode": "2019AJ....157...57G",
+   "title": "Thermal Emission in the Southwest Clump of VY CMa",
+   "year": 2019,
+   "authors": [
+    "Gordon, Michael S.",
+    "Jones, Terry J.",
+    "Humphreys, Roberta M."
+   ],
+   "n_authors": 9,
+   "pub": "The Astronomical Journal",
+   "volume": "157",
+   "page": "57",
+   "doi": "10.3847/1538-3881/aaf5cb",
+   "doctype": "article",
+   "arxiv": "1811.05998",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2019ApJ...872..103G",
@@ -274,9 +342,13 @@
    "doctype": "article",
    "arxiv": "1903.08744",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2019ApJ...876..116Q",
@@ -295,9 +367,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "case-176",
+    "case-181"
+   ]
   },
   {
    "bibcode": "2019ApJ...881...16Y",
@@ -379,9 +456,13 @@
    "doctype": "article",
    "arxiv": "1909.08765",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-dor"
+   ]
   },
   {
    "bibcode": "2019M&PS...54.1647K",
@@ -419,9 +500,13 @@
    "doctype": "article",
    "arxiv": "1810.04897",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-19040+0817"
+   ]
   },
   {
    "bibcode": "2019MNRAS.482.3803P",
@@ -465,6 +550,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2019MNRAS.483.1437C",
+   "title": "Environmental conditions shaping star formation: the Carina Nebula",
+   "year": 2019,
+   "authors": [
+    "Contreras, Y.",
+    "Rebolledo, D.",
+    "Breen, S. L."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "483",
+   "page": "1437",
+   "doi": "10.1093/mnras/sty3201",
+   "doctype": "article",
+   "arxiv": "1811.07230",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2019MNRAS.483.3792K",
    "title": "A new outburst of the yellow hypergiant star ρ Cas",
    "year": 2019,
@@ -481,9 +590,13 @@
    "doctype": "article",
    "arxiv": "1812.03065",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "rho-cas"
+   ]
   },
   {
    "bibcode": "2019MNRAS.485.2417M",
@@ -502,9 +615,14 @@
    "doctype": "article",
    "arxiv": "1903.07129",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mu-cep",
+    "my-cep"
+   ]
   },
   {
    "bibcode": "2019MNRAS.485.5843K",
@@ -544,9 +662,14 @@
    "doctype": "article",
    "arxiv": "1909.03997",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-sco",
+    "lam-vel"
+   ]
   },
   {
    "bibcode": "2019MNRAS.489.4497Y",
@@ -568,6 +691,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2019MNRAS.490.1570B",
+   "title": "The peculiar chemistry of the inner ejecta of Eta Carina",
+   "year": 2019,
+   "authors": [
+    "Bordiu, Cristobal",
+    "Rizzo, J. Ricardo"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "490",
+   "page": "1570",
+   "doi": "10.1093/mnras/stz2621",
+   "doctype": "article",
+   "arxiv": "1904.00256",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2019MNRAS.490.1620K",
@@ -646,9 +792,19 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-dor"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

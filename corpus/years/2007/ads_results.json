@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-06T07:52:03+00:00",
  "counts": {
-  "Q1": 35
+  "Q1": 35,
+  "Q2": 19
  },
  "hits": [
   {
@@ -84,9 +85,14 @@
    "doctype": "article",
    "arxiv": "astro-ph/0702400",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-179821",
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "2007A&A...465L..29C",
@@ -128,6 +134,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2007A&A...467..269G",
+   "title": "Infrared spectroscopy of carbon monoxide in V838 Monocerotis during 2002-2006",
+   "year": 2007,
+   "authors": [
+    "Geballe, T. R.",
+    "Rushton, M. T.",
+    "Eyres, S. P. S."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "467",
+   "page": "269",
+   "doi": "10.1051/0004-6361:20066796",
+   "doctype": "article",
+   "arxiv": "astro-ph/0703379",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2007A&A...468..205L",
@@ -192,6 +222,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2007A&A...470..957M",
+   "title": "Near-infrared polarimetric study of the bipolar nebula IRAS 19312+1950",
+   "year": 2007,
+   "authors": [
+    "Murakawa, K.",
+    "Nakashima, J.",
+    "Ohnaka, K."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "470",
+   "page": "957",
+   "doi": "10.1051/0004-6361:20066574",
+   "doctype": "article",
+   "arxiv": "0704.2741",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
+  },
+  {
    "bibcode": "2007A&A...471..551Q",
    "title": "The chemical composition of the circumstellar envelopes around yellow hypergiant stars",
    "year": 2007,
@@ -208,9 +262,14 @@
    "doctype": "article",
    "arxiv": "0706.1639",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-179821",
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "2007A&A...471..585B",
@@ -234,6 +293,53 @@
    "phase": 1
   },
   {
+   "bibcode": "2007A&A...474..229B",
+   "title": "Multi-component absorption lines in the HST spectra of α Scorpii B",
+   "year": 2007,
+   "authors": [
+    "Baade, R.",
+    "Reimers, D."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "474",
+   "page": "229",
+   "doi": "10.1051/0004-6361:20077308",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-sco"
+   ]
+  },
+  {
+   "bibcode": "2007A&A...474..585M",
+   "title": "Eclipse of the B3V companion and flaring of emission lines in V838 Monocerotis",
+   "year": 2007,
+   "authors": [
+    "Munari, U.",
+    "Corradi, R. L. M.",
+    "Henden, A."
+   ],
+   "n_authors": 15,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "474",
+   "page": "585",
+   "doi": "10.1051/0004-6361:20077837",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2007A&A...474..599P",
    "title": "The molecular and dusty composition of Betelgeuse's inner circumstellar environment",
    "year": 2007,
@@ -250,9 +356,37 @@
    "doctype": "article",
    "arxiv": "0709.0356",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "2007A&A...475..569K",
+   "title": "Observations of V838 Monocerotis in the CO rotational transitions",
+   "year": 2007,
+   "authors": [
+    "Kamiński, T.",
+    "Miller, M.",
+    "Tylenda, R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "475",
+   "page": "569",
+   "doi": "10.1051/0004-6361:20077982",
+   "doctype": "article",
+   "arxiv": "0710.0749",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2007A&A...475L..19L",
@@ -318,6 +452,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2007AJ....134..205A",
+   "title": "Silicates in D-Type Symbiotic Stars: An Infrared Space Observatory Overview",
+   "year": 2007,
+   "authors": [
+    "Angeloni, R.",
+    "Contini, M.",
+    "Ciroi, S."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "134",
+   "page": "205",
+   "doi": "10.1086/518406",
+   "doctype": "article",
+   "arxiv": "astro-ph/0703636",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "bi-cru"
+   ]
+  },
+  {
    "bibcode": "2007AJ....134.2366I",
    "title": "Millimeter Interferometric HCN(1-0) and HCO<SUP>+</SUP>(1-0) Observations of Luminous Infrared Galaxies",
    "year": 2007,
@@ -358,6 +516,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...655..911S",
+   "title": "The Structure of the Homunculus. II. Modeling the Physical Conditions in η Carinae's Molecular Shell",
+   "year": 2007,
+   "authors": [
+    "Smith, Nathan",
+    "Ferland, Gary J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "655",
+   "page": "911",
+   "doi": "10.1086/510328",
+   "doctype": "article",
+   "arxiv": "astro-ph/0610530",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2007ApJ...655.1157D",
@@ -417,9 +598,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0611547",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2007ApJ...657..308K",
@@ -441,6 +626,102 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2007ApJ...666L..25B",
+   "title": "Spitzer Observations of V4332 Sagittarii: Detection of Alumina Dust",
+   "year": 2007,
+   "authors": [
+    "Banerjee, D. P. K.",
+    "Misselt, K. A.",
+    "Su, K. Y. L."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "666",
+   "page": "L25",
+   "doi": "10.1086/521528",
+   "doctype": "article",
+   "arxiv": "0707.3119",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
+  },
+  {
+   "bibcode": "2007ApJ...666L..29T",
+   "title": "Identification of Phosphorus Monoxide (X<SUP>2</SUP>Π<SUB>r</SUB>) in VY Canis Majoris: Detection of the First PO Bond in Space",
+   "year": 2007,
+   "authors": [
+    "Tenenbaum, E. D.",
+    "Woolf, N. J.",
+    "Ziurys, L. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "666",
+   "page": "L29",
+   "doi": "10.1086/521361",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2007ApJ...666L.101S",
+   "title": "Excited-State OH Main-Line Masers in AU Geminorum and NML Cygni",
+   "year": 2007,
+   "authors": [
+    "Sjouwerman, Loránt O.",
+    "Fish, Vincent L.",
+    "Claussen, Mark J."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "666",
+   "page": "L101",
+   "doi": "10.1086/521827",
+   "doctype": "article",
+   "arxiv": "0707.3788",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "2007ApJ...668L.131M",
+   "title": "Oxygen-rich Mass Loss with a Pinch of Salt: NaCl in the Circumstellar Gas of IK Tauri and VY Canis Majoris",
+   "year": 2007,
+   "authors": [
+    "Milam, S. N.",
+    "Apponi, A. J.",
+    "Woolf, N. J."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "668",
+   "page": "L131",
+   "doi": "10.1086/522928",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2007ApJ...670.1115S",
@@ -585,9 +866,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2007ChJAA...7..539S",
@@ -647,9 +932,36 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2007NewAR..51..443J",
+   "title": "Astrophysical lasers and nonlinear optical effects in space",
+   "year": 2007,
+   "authors": [
+    "Johansson, S.",
+    "Letokhov, V. S."
+   ],
+   "n_authors": 2,
+   "pub": "New Astronomy Reviews",
+   "volume": "51",
+   "page": "443",
+   "doi": "10.1016/j.newar.2007.03.002",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2007PASJ...59..973Y",
@@ -668,9 +980,15 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420",
+    "rho-cas",
+    "v509-cas"
+   ]
   },
   {
    "bibcode": "2007PhRvC..76b5805M",
@@ -732,5 +1050,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

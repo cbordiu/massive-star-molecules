@@ -4,9 +4,58 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:07:42+00:00",
  "counts": {
-  "Q1": 23
+  "Q1": 23,
+  "Q2": 22
  },
  "hits": [
+  {
+   "bibcode": "2004A&A...414..591D",
+   "title": "Polarimetric evolution of V838 Monocerotis",
+   "year": 2004,
+   "authors": [
+    "Desidera, S.",
+    "Giro, E.",
+    "Munari, U."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "414",
+   "page": "591",
+   "doi": "10.1051/0004-6361:20031689",
+   "doctype": "article",
+   "arxiv": "astro-ph/0310092",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
+   "bibcode": "2004A&A...416.1107K",
+   "title": "The peculiar variable <ASTROBJ>V838 Monocerotis</ASTROBJ>",
+   "year": 2004,
+   "authors": [
+    "Kipper, T.",
+    "Klochkova, V. G.",
+    "Annuk, K."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "416",
+   "page": "1107",
+   "doi": "10.1051/0004-6361:20031385",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
   {
    "bibcode": "2004A&A...418..675P",
    "title": "Interferometric observations of the supergiant stars α Orionis and α Herculis with FLUOR at IOTA",
@@ -24,9 +73,14 @@
    "doctype": "article",
    "arxiv": "astro-ph/0402099",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-her",
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2004A&A...419..191C",
@@ -47,6 +101,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2004A&A...421.1149O",
+   "title": "Warm water vapor envelope in the supergiants α Ori and α Her and its effects on the apparent size from the near-infrared to the mid-infrared",
+   "year": 2004,
+   "authors": [
+    "Ohnaka, K."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "421",
+   "page": "1149",
+   "doi": "10.1051/0004-6361:20035668",
+   "doctype": "article",
+   "arxiv": "astro-ph/0406053",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her",
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2004A&A...425..543P",
@@ -91,6 +168,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2004A&A...427..193V",
+   "title": "Discovery of multiple shells around V838 Monocerotis",
+   "year": 2004,
+   "authors": [
+    "van Loon, J. Th.",
+    "Evans, A.",
+    "Rushton, M. T."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "427",
+   "page": "193",
+   "doi": "10.1051/0004-6361:20041388",
+   "doctype": "article",
+   "arxiv": "astro-ph/0407141",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2004A&A...427..231G",
    "title": "The populations of planetary nebulae in the direction of the Galactic bulge.  Chemical abundances and Wolf-Rayet central stars",
    "year": 2004,
@@ -127,9 +228,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "wr-48a"
+   ]
   },
   {
    "bibcode": "2004A&A...428..425L",
@@ -151,6 +256,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2004A&A...428..497J",
+   "title": "Astrophysical lasers operating in optical Fe II lines in stellar ejecta of η Carinae",
+   "year": 2004,
+   "authors": [
+    "Johansson, S.",
+    "Letokhov, V. S."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "428",
+   "page": "497",
+   "doi": "10.1051/0004-6361:20040379",
+   "doctype": "article",
+   "arxiv": "astro-ph/0409069",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2004AJ....128.1196M",
@@ -214,6 +342,29 @@
    "phase": 1
   },
   {
+   "bibcode": "2004ApJ...605..854S",
+   "title": "Nitrogen and Oxygen Abundance Variations in the Outer Ejecta of η Carinae: Evidence for Recent Chemical Enrichment",
+   "year": 2004,
+   "authors": [
+    "Smith, Nathan",
+    "Morse, Jon A."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "605",
+   "page": "854",
+   "doi": "10.1086/382671",
+   "doctype": "article",
+   "arxiv": "astro-ph/0402476",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2004ApJ...606..862O",
    "title": "Stellar and Gaseous Abundances in M82",
    "year": 2004,
@@ -235,6 +386,53 @@
    "phase": 1
   },
   {
+   "bibcode": "2004ApJ...607..460L",
+   "title": "0.8-13 Micron Spectroscopy of V838 Monocerotis and a Model for Its Emission",
+   "year": 2004,
+   "authors": [
+    "Lynch, David K.",
+    "Rudy, Richard J.",
+    "Russell, Ray W."
+   ],
+   "n_authors": 13,
+   "pub": "The Astrophysical Journal",
+   "volume": "607",
+   "page": "460",
+   "doi": "10.1086/382667",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
+   "bibcode": "2004ApJ...608..480B",
+   "title": "Ground-State SiO Maser Emission toward Evolved Stars",
+   "year": 2004,
+   "authors": [
+    "Boboltz, D. A.",
+    "Claussen, M. J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "608",
+   "page": "480",
+   "doi": "10.1086/386541",
+   "doctype": "article",
+   "arxiv": "astro-ph/0403217",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
    "bibcode": "2004ApJ...609..378H",
    "title": "Far-Ultraviolet Spectroscopic Analyses of Four Central Stars of Planetary Nebulae",
    "year": 2004,
@@ -253,6 +451,78 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2004ApJ...610..427Z",
+   "title": "Observations of Water Vapor Outflow from NML Cygnus",
+   "year": 2004,
+   "authors": [
+    "Zubko, Viktor",
+    "Li, Di",
+    "Lim, Tanya"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "610",
+   "page": "427",
+   "doi": "10.1086/421700",
+   "doctype": "article",
+   "arxiv": "astro-ph/0405044",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2004ApJ...610L..29B",
+   "title": "A Search for Radioactive <SUP>26</SUP>Al in the Nova-like Variable V4332 Sagittarii",
+   "year": 2004,
+   "authors": [
+    "Banerjee, Dipankar P. K.",
+    "Ashok, Nagarhalli M.",
+    "Launila, Olli"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "610",
+   "page": "L29",
+   "doi": "10.1086/423171",
+   "doctype": "article",
+   "arxiv": "astro-ph/0406453",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
+  },
+  {
+   "bibcode": "2004ApJ...610L..41N",
+   "title": "Detection of Bipolar Flow toward the Unusual SiO Maser Source IRAS 19312+1950",
+   "year": 2004,
+   "authors": [
+    "Nakashima, Jun-ichi",
+    "Deguchi, Shuji"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "610",
+   "page": "L41",
+   "doi": "10.1086/423240",
+   "doctype": "article",
+   "arxiv": "astro-ph/0406289",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
   },
   {
    "bibcode": "2004ApJ...611..452E",
@@ -297,6 +567,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2004ApJ...615L..53B",
+   "title": "L and M Band Infrared Studies of V4332 Sagittarii: Detection of the Water Ice Absorption Band at 3.05 μm and the CO Fundamental Band in Emission",
+   "year": 2004,
+   "authors": [
+    "Banerjee, Dipankar P. K.",
+    "Varricatt, Watson P.",
+    "Ashok, Nagarhalli M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "615",
+   "page": "L53",
+   "doi": "10.1086/425963",
+   "doctype": "article",
+   "arxiv": "astro-ph/0409393",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
+  },
+  {
    "bibcode": "2004ApJ...616..506E",
    "title": "Infrared Observations of the Candidate LBV 1806-20 and Nearby Cluster Stars1,",
    "year": 2004,
@@ -334,9 +628,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0408298",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2004ApJS..153..243L",
@@ -422,6 +720,75 @@
    "phase": 1
   },
   {
+   "bibcode": "2004MNRAS.348...34E",
+   "title": "First polarimetric images of NML Cyg at 1612 and 1665 MHz",
+   "year": 2004,
+   "authors": [
+    "Etoka, S.",
+    "Diamond, P."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "348",
+   "page": "34",
+   "doi": "10.1111/j.1365-2966.2004.07370.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "2004MNRAS.348L..13B",
+   "title": "10-μm absorption spectra of silicates for two new diffuse interstellar medium sightlines",
+   "year": 2004,
+   "authors": [
+    "Bowey, J. E.",
+    "Rawlings, M. G.",
+    "Adamson, A. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "348",
+   "page": "L13",
+   "doi": "10.1111/j.1365-2966.2004.07497.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mu-cep"
+   ]
+  },
+  {
+   "bibcode": "2004MNRAS.351L..15S",
+   "title": "The systemic velocity of Eta Carinae<SUP>*</SUP>",
+   "year": 2004,
+   "authors": [
+    "Smith, Nathan"
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "351",
+   "page": "L15",
+   "doi": "10.1111/j.1365-2966.2004.07943.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0406523",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2004MNRAS.354..575R",
    "title": "On the origin of fluorine in the Milky Way",
    "year": 2004,
@@ -441,6 +808,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2004MNRAS.355.1348M",
+   "title": "Asymptotic giant branch superwind speed at low metallicity",
+   "year": 2004,
+   "authors": [
+    "Marshall, Jonathan R.",
+    "van Loon, Jacco Th.",
+    "Matsuura, Mikako"
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "355",
+   "page": "1348",
+   "doi": "10.1111/j.1365-2966.2004.08417.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0410120",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "woh-g-64"
+   ]
   },
   {
    "bibcode": "2004OAP....17..109V",
@@ -464,6 +855,78 @@
    "phase": 1
   },
   {
+   "bibcode": "2004PASJ...56..193N",
+   "title": "Study of the Bipolar Nebula IRAS 19312+1950. I. Mapping Observations",
+   "year": 2004,
+   "authors": [
+    "Nakashima, Jun-Ichi",
+    "Deguchi, Shuji",
+    "Kuno, Nario"
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "56",
+   "page": "193",
+   "doi": "10.1093/pasj/56.1.193",
+   "doctype": "article",
+   "arxiv": "astro-ph/0401485",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
+  },
+  {
+   "bibcode": "2004PASJ...56..475S",
+   "title": "First mm-VLBI Observations between the TRAO 14-m and the NRO 45-m Telescopes: Observations of 86 GHz SiO Masers in VY Canis Majoris",
+   "year": 2004,
+   "authors": [
+    "Shibata, Katsunori M.",
+    "Chung, Hyung-Soo",
+    "Kameno, Seiji"
+   ],
+   "n_authors": 20,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "56",
+   "page": "475",
+   "doi": "10.1093/pasj/56.3.475",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2004PASJ...56.1083D",
+   "title": "Study of the Bipolar Nebula IRAS 19312+1950. II. Circumstellar Chemistry",
+   "year": 2004,
+   "authors": [
+    "Deguchi, Shuji",
+    "Nakashima, Jun-Ichi",
+    "Takano, Shuro"
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "56",
+   "page": "1083",
+   "doi": "10.1093/pasj/56.6.1083",
+   "doctype": "article",
+   "arxiv": "astro-ph/0410252",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
+  },
+  {
    "bibcode": "2004PASP..116.1135H",
    "title": "Molecular Hydrogen Kinematics and Structure in the Ring Nebula",
    "year": 2004,
@@ -482,5 +945,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

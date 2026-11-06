@@ -4,9 +4,56 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:27+00:00",
  "counts": {
-  "Q1": 10
+  "Q1": 10,
+  "Q2": 11
  },
  "hits": [
+  {
+   "bibcode": "1984A&A...132..370S",
+   "title": "The polarization of alpha Orionis. I. Interpretation of broadband measures.",
+   "year": 1984,
+   "authors": [
+    "Schwarz, H. E.",
+    "Clarke, D."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "132",
+   "page": "370",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1984A&A...132..375C",
+   "title": "The polarization of alpha Orionis. II. Interpretation of narrowband measures.",
+   "year": 1984,
+   "authors": [
+    "Clarke, D.",
+    "Schwarz, H. E."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "132",
+   "page": "375",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
   {
    "bibcode": "1984A&A...138..194U",
    "title": "New SiO maser sources : red-supergiants in the vicinity of molecular clouds.",
@@ -23,9 +70,40 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "as-501",
+    "irc-10414",
+    "v5102-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1984A&A...138..359Z",
+   "title": "A geometrical model of VY Canis Majoris for SiO maser lines.",
+   "year": 1984,
+   "authors": [
+    "Zhou, Z.-P.",
+    "Kaifu, N."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "138",
+   "page": "359",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1984A&A...140...24L",
@@ -88,6 +166,52 @@
    "phase": 1
   },
   {
+   "bibcode": "1984ApJ...279..350B",
+   "title": "VLA observations of 1612 and 1667 MHz OH masers associated with IRC +10420.",
+   "year": 1984,
+   "authors": [
+    "Bowers, P. F."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "279",
+   "page": "350",
+   "doi": "10.1086/161895",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1984ApJ...284..223L",
+   "title": "Carbon, nitrogen and oxygen abundances in Betelgeuse.",
+   "year": 1984,
+   "authors": [
+    "Lambert, D. L.",
+    "Brown, J. A.",
+    "Hinkle, K. H."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "284",
+   "page": "223",
+   "doi": "10.1086/162401",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1984ApJ...285..674H",
    "title": "Oxygen isotopic abundances in the atmospheres of seven red giant stars.",
    "year": 1984,
@@ -103,9 +227,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "alf-sco"
+   ]
   },
   {
    "bibcode": "1984ApJ...287..840K",
@@ -122,9 +251,61 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-89358"
+   ]
+  },
+  {
+   "bibcode": "1984ApJS...54..177R",
+   "title": "An atlas of late-type stellar spectra, 2400-2778 inverse centimeters.",
+   "year": 1984,
+   "authors": [
+    "Ridgway, S. T.",
+    "Carbon, D. F.",
+    "Hall, D. N. B."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "54",
+   "page": "177",
+   "doi": "10.1086/190925",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1984MNRAS.207..611D",
+   "title": "MERLIN observations of the asymmetrical OH envelope around NML Cygnus.",
+   "year": 1984,
+   "authors": [
+    "Diamond, P. J.",
+    "Norris, R. P.",
+    "Booth, R. S."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "207",
+   "page": "611",
+   "doi": "10.1093/mnras/207.3.611",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "1984MNRAS.210..641M",
@@ -167,6 +348,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1984PASA....5..562N",
+   "title": "A search for OH emission from symbiotic stars.",
+   "year": 1984,
+   "authors": [
+    "Norris, R. P.",
+    "Allen, D. A.",
+    "Haynes, R. F."
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the Astronomical Society of Australia",
+   "volume": "5",
+   "page": "562",
+   "doi": "10.1017/S1323358000017616",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "bi-cru"
+   ]
+  },
+  {
    "bibcode": "1984PAZh...10..723S",
    "title": "Why are there no type II supernovae in irregular galaxies?",
    "year": 1984,
@@ -205,5 +410,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

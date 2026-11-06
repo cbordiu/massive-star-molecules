@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-15T18:27:21+00:00",
  "counts": {
-  "Q1": 18
+  "Q1": 18,
+  "Q2": 4
  },
  "hits": [
   {
@@ -85,6 +86,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1991A&A...249..465L",
+   "title": "S Persei : optical and water maser variability - 1984 to 1990.",
+   "year": 1991,
+   "authors": [
+    "Little-Marenin, I. R.",
+    "Benson, P. J.",
+    "McConahay, M. M."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "249",
+   "page": "465",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per"
+   ]
   },
   {
    "bibcode": "1991A&A...252..590P",
@@ -270,6 +295,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1991ApJ...377..647M",
+   "title": "321 GHz Submillimeter Water Masers around Evolved Stars",
+   "year": 1991,
+   "authors": [
+    "Menten, Karl M.",
+    "Melnick, Gary J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "377",
+   "page": "647",
+   "doi": "10.1086/170392",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1991ApJ...379..596B",
    "title": "IUE Observations of NGC 1068: The Extremely Luminous Starburst Knots",
    "year": 1991,
@@ -310,6 +358,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1991ApJ...382..606R",
+   "title": "The Temperature of the Circumstellar Envelope of Alpha Orionis",
+   "year": 1991,
+   "authors": [
+    "Rodgers, Bernadette",
+    "Glassgold, Alfred E."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "382",
+   "page": "606",
+   "doi": "10.1086/170748",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1991IrAJ...20...60R",
    "title": "The Chemical Composition of the Magellanic Clouds from Stellar Studies",
    "year": 1991,
@@ -327,6 +398,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1991JRASC..85..191F",
+   "title": "Detection of a new submillimetre water maser transition toward the supergiant VY CMa.",
+   "year": 1991,
+   "authors": [
+    "Feldman, P. A.",
+    "Matthews, H. E.",
+    "Cunningham, C. T."
+   ],
+   "n_authors": 7,
+   "pub": "Journal of the Royal Astronomical Society of Canada",
+   "volume": "85",
+   "page": "191",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1991QJRAS..32..217M",
@@ -368,5 +463,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

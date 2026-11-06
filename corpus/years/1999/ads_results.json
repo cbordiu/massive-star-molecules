@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T12:14:23+00:00",
  "counts": {
-  "Q1": 25
+  "Q1": 25,
+  "Q2": 14
  },
  "hits": [
   {
@@ -112,6 +113,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1999A&A...347L..35R",
+   "title": "Preliminary results on the circumstellar envelopes of alpha ORI and R Leo from CO 4.6 micron line emission",
+   "year": 1999,
+   "authors": [
+    "Ryde, N.",
+    "Gustafsson, B.",
+    "Hinkle, K. H."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "347",
+   "page": "L35",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1999A&A...348..446E",
    "title": "The interacting Wolf-Rayet galaxy MKN 8",
    "year": 1999,
@@ -130,6 +155,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1999A&A...348..888C",
+   "title": "Near IR spectroscopy of candidate B[e]/X-ray binaries",
+   "year": 1999,
+   "authors": [
+    "Clark, J. S.",
+    "Steele, I. A.",
+    "Fender, R. P."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "348",
+   "page": "888",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "ci-cam"
+   ]
   },
   {
    "bibcode": "1999A&A...350..163M",
@@ -174,6 +223,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1999A&AT...18...77B",
+   "title": "H2O maser emission of the M-type supergiant VX Sgr",
+   "year": 1999,
+   "authors": [
+    "Berulis, I. I.",
+    "Pashchenko, M. I.",
+    "Rudnitskij, G. M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomical and Astrophysical Transactions",
+   "volume": "18",
+   "page": "77",
+   "doi": "10.1080/10556799908203038",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "1999AJ....117..190B",
    "title": "Deep Hα Images of the Wolf-Rayet Galaxy HE 2-10",
    "year": 1999,
@@ -215,6 +288,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1999AJ....117.1834R",
+   "title": "Spectroscopic Study of HD 179821 (IRAS 19114+0002): Proto-Planetary Nebulaor Supergiant?",
+   "year": 1999,
+   "authors": [
+    "Reddy, B. E.",
+    "Hrivnak, Bruce J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "117",
+   "page": "1834",
+   "doi": "10.1086/300815",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "hd-179821"
+   ]
+  },
+  {
    "bibcode": "1999AJ....118..948C",
    "title": "A Study of Neutral and Ionized Gas of the Wolf-Rayet Ring Nebula NGC 2359",
    "year": 1999,
@@ -231,9 +327,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "as-320",
+    "hd-56925"
+   ]
+  },
+  {
+   "bibcode": "1999ARep...43..311P",
+   "title": "Observations of late-type variable stars in the water-vapor radio line. The supergiant VX Sagittarii",
+   "year": 1999,
+   "authors": [
+    "Pashchenko, M. I.",
+    "Rudnitskii, G. M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy Reports",
+   "volume": "43",
+   "page": "311",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "1999Ap&SS.265...77V",
@@ -359,6 +483,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1999ApJ...517L.147N",
+   "title": "Infrared Space Observatory Observations of Far-Infrared Rotational Emission Lines of Water Vapor toward the Supergiant Star VY Canis Majoris",
+   "year": 1999,
+   "authors": [
+    "Neufeld, David A.",
+    "Feuchtgruber, Helmut",
+    "Harwit, Martin"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "517",
+   "page": "L147",
+   "doi": "10.1086/312036",
+   "doctype": "article",
+   "arxiv": "astro-ph/9903480",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1999ApJ...518..769M",
    "title": "Molecular Gas Associated with the Ejecta Ring Nebula around the Wolf-Rayet Star WR 16",
    "year": 1999,
@@ -375,9 +523,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-86161"
+   ]
   },
   {
    "bibcode": "1999ApJ...519..667M",
@@ -420,6 +572,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1999ApJ...521..261M",
+   "title": "Mid-Infrared Spectra of Late-Type Stars: Long-Term Evolution",
+   "year": 1999,
+   "authors": [
+    "Monnier, J. D.",
+    "Geballe, T. R.",
+    "Danchi, W. C."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "521",
+   "page": "261",
+   "doi": "10.1086/307530",
+   "doctype": "article",
+   "arxiv": "astro-ph/9904034",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1999ApJ...522..387Y",
    "title": "The Molecular Envelope of the Helix Nebula",
    "year": 1999,
@@ -457,9 +633,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-per"
+   ]
   },
   {
    "bibcode": "1999MNRAS.308...82C",
@@ -477,9 +657,38 @@
    "doctype": "article",
    "arxiv": "astro-ph/9903410",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car",
+    "ls-iv-+00-5"
+   ]
+  },
+  {
+   "bibcode": "1999NewAR..43..563M",
+   "title": "VLBI Observations of OH stars: S Persei",
+   "year": 1999,
+   "authors": [
+    "Masheder, M. R. W.",
+    "van Langevelde, H. J.",
+    "Richards, A. M. S."
+   ],
+   "n_authors": 5,
+   "pub": "New Astronomy Reviews",
+   "volume": "43",
+   "page": "563",
+   "doi": "10.1016/S1387-6473(99)00055-X",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "1999OAP....12..175C",
@@ -501,6 +710,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1999PASJ...51..587I",
+   "title": "VLBA Observation of SiO Masers in the M Giant IRC -10414",
+   "year": 1999,
+   "authors": [
+    "Imai, Hiroshi",
+    "Deguchi, Shuji",
+    "Miyoshi, Makoto"
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "51",
+   "page": "587",
+   "doi": "10.1093/pasj/51.5.587",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-10414"
+   ]
+  },
+  {
    "bibcode": "1999PASP..111.1049G",
    "title": "Massive Stars: Their Environment and Formation",
    "year": 1999,
@@ -519,6 +752,36 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1999SoPh..189..387L",
+   "title": "Long-Term Radio Scintillation Variations in the Circumsolar Plasma",
+   "year": 1999,
+   "authors": [
+    "Lotova, N. A.",
+    "Obridko, V. N.",
+    "Vladimirskii, K. V."
+   ],
+   "n_authors": 8,
+   "pub": "Solar Physics",
+   "volume": "189",
+   "page": "387",
+   "doi": "10.1023/A:1005271415011",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-05T10:24:49+00:00",
  "counts": {
-  "Q1": 38
+  "Q1": 38,
+  "Q2": 23
  },
  "hits": [
   {
@@ -150,9 +151,37 @@
    "doctype": "article",
    "arxiv": "0906.4792",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "2009A&A...503..899T",
+   "title": "An analysis of a spectrum of V838 Monocerotis in October 2005",
+   "year": 2009,
+   "authors": [
+    "Tylenda, R.",
+    "Kamiński, T.",
+    "Schmidt, M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "503",
+   "page": "899",
+   "doi": "10.1051/0004-6361/200912312",
+   "doctype": "article",
+   "arxiv": "0907.0572",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2009A&A...504..115K",
@@ -171,9 +200,13 @@
    "doctype": "article",
    "arxiv": "0907.1843",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2009A&A...504..543T",
@@ -232,9 +265,13 @@
    "doctype": "article",
    "arxiv": "0907.1860",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2009A&A...508..355B",
@@ -294,9 +331,13 @@
    "doctype": "article",
    "arxiv": "0910.3157",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-117688"
+   ]
   },
   {
    "bibcode": "2009A&A...508.1539M",
@@ -314,9 +355,13 @@
    "doctype": "article",
    "arxiv": "0907.3248",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-her"
+   ]
   },
   {
    "bibcode": "2009A&ARv..17..309G",
@@ -355,9 +400,38 @@
    "doctype": "article",
    "arxiv": "0811.3037",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2009AJ....137.4744L",
+   "title": "The Physical Properties of the Red Supergiant WOH G64: The Largest Star Known?",
+   "year": 2009,
+   "authors": [
+    "Levesque, Emily M.",
+    "Massey, Philip",
+    "Plez, Bertrand"
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "137",
+   "page": "4744",
+   "doi": "10.1088/0004-6256/137/6/4744",
+   "doctype": "article",
+   "arxiv": "0903.2260",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "woh-g-64"
+   ]
   },
   {
    "bibcode": "2009AJ....137.4824A",
@@ -379,6 +453,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2009AcA....59..169G",
+   "title": "Light Curves of Symbiotic Stars in Massive Photometric Surveys I: D-Type Systems",
+   "year": 2009,
+   "authors": [
+    "Gromadzki, M.",
+    "Mikołajewska, J.",
+    "Whitelock, P."
+   ],
+   "n_authors": 4,
+   "pub": "Acta Astronomica",
+   "volume": "59",
+   "page": "169",
+   "doi": "10.48550/arXiv.0906.4136",
+   "doctype": "article",
+   "arxiv": "0906.4136",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "bi-cru"
+   ]
   },
   {
    "bibcode": "2009Ap&SS.324..321M",
@@ -442,6 +540,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2009ApJ...690..837M",
+   "title": "Circumstellar <SUP>12</SUP>C/<SUP>13</SUP>C Isotope Ratios from Millimeter Observations of CN and CO: Mixing in Carbon- and Oxygen-Rich Stars",
+   "year": 2009,
+   "authors": [
+    "Milam, S. N.",
+    "Woolf, N. J.",
+    "Ziurys, L. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "690",
+   "page": "837",
+   "doi": "10.1088/0004-637X/690/1/837",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "2009ApJ...691.1042L",
    "title": "Near-Infrared [Fe II] and H<SUB>2</SUB> Line Observations of the Supernova Remnant 3C 396: Probing the Presupernova Circumstellar Materials",
    "year": 2009,
@@ -461,6 +583,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...692..154M",
+   "title": "Evidence for Stable v = 0, j = 1 → 0 SiO Maser Emission from VY Canis Majoris",
+   "year": 2009,
+   "authors": [
+    "McIntosh, G. C.",
+    "Rislow, B."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "692",
+   "page": "154",
+   "doi": "10.1088/0004-637X/692/1/154",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2009ApJ...694...46D",
@@ -500,9 +645,36 @@
    "doctype": "article",
    "arxiv": "0901.2447",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-90177"
+   ]
+  },
+  {
+   "bibcode": "2009ApJ...694L..59T",
+   "title": "Millimeter Detection of AlO (X <SUP>2</SUP>Σ<SUP>+</SUP>): Metal Oxide Chemistry in the Envelope of VY Canis Majoris",
+   "year": 2009,
+   "authors": [
+    "Tenenbaum, E. D.",
+    "Ziurys, L. M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "694",
+   "page": "L59",
+   "doi": "10.1088/0004-637X/694/1/L59",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2009ApJ...695.1604Z",
@@ -521,9 +693,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2009ApJ...696..729M",
@@ -605,9 +782,13 @@
    "doctype": "article",
    "arxiv": "0903.3714",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "2009ApJ...697.1180K",
@@ -693,6 +874,54 @@
    "phase": 1
   },
   {
+   "bibcode": "2009ApJS..181..473N",
+   "title": "Eta Carinae Across the 2003.5 Minimum: Analysis in the Visible and Near-Infrared Spectral Region",
+   "year": 2009,
+   "authors": [
+    "Nielsen, K. E.",
+    "Kober, G. Vieira",
+    "Weis, K."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "181",
+   "page": "473",
+   "doi": "10.1088/0067-0049/181/2/473",
+   "doctype": "article",
+   "arxiv": "0901.0707",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2009ApJS..182...33K",
+   "title": "Keck/HIRES Spectroscopy of V838 Monocerotis in October 2005",
+   "year": 2009,
+   "authors": [
+    "Kamiński, T.",
+    "Schmidt, M.",
+    "Tylenda, R."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "182",
+   "page": "33",
+   "doi": "10.1088/0067-0049/182/1/33",
+   "doctype": "article",
+   "arxiv": "0812.4213",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2009BAAA...52..139D",
    "title": "Gas molecular en la nebulosa anillo alrededor de WR 16",
    "year": 2009,
@@ -708,9 +937,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-86161"
+   ]
   },
   {
    "bibcode": "2009CoAst.159....3S",
@@ -770,9 +1003,103 @@
    "doctype": "article",
    "arxiv": "0811.3349",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-219460b"
+   ]
+  },
+  {
+   "bibcode": "2009MNRAS.398.1339H",
+   "title": "Confirmation of simultaneous p and g mode excitation in HD 8801 and γ Peg from time-resolved multicolour photometry of six candidate `hybrid' pulsators",
+   "year": 2009,
+   "authors": [
+    "Handler, G."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "398",
+   "page": "1339",
+   "doi": "10.1111/j.1365-2966.2009.15005.x",
+   "doctype": "article",
+   "arxiv": "0904.4859",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "my-cep"
+   ]
+  },
+  {
+   "bibcode": "2009NewA...14...11K",
+   "title": "Possible implications of mass accretion in Eta Carinae",
+   "year": 2009,
+   "authors": [
+    "Kashi, Amit",
+    "Soker, Noam"
+   ],
+   "n_authors": 2,
+   "pub": "New Astronomy",
+   "volume": "14",
+   "page": "11",
+   "doi": "10.1016/j.newast.2008.04.003",
+   "doctype": "article",
+   "arxiv": "0802.0167",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2009OLEB...39..180B",
+   "title": "The Formation of Planetary Systems",
+   "year": 2009,
+   "authors": [
+    "Boss, Alan P."
+   ],
+   "n_authors": 1,
+   "pub": "Origins of Life and Evolution of the Biosphere",
+   "volume": "30",
+   "page": "180",
+   "doi": "10.1007/s11084-009-9164-7",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2009PhST..134a4002N",
+   "title": "Eta Carinae: an Astrophysical Laboratory",
+   "year": 2009,
+   "authors": [
+    "Nielsen, Krister E.",
+    "Gull, Theodore R."
+   ],
+   "n_authors": 2,
+   "pub": "Physica Scripta Volume T",
+   "volume": "134",
+   "page": "014002",
+   "doi": "10.1088/0031-8949/2009/T134/014002",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2009RvMA...21...97M",
@@ -795,5 +1122,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

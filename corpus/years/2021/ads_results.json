@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:28+00:00",
  "counts": {
-  "Q1": 41
+  "Q1": 41,
+  "Q2": 18
  },
  "hits": [
   {
@@ -90,6 +91,78 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2021A&A...646A..98T",
+   "title": "The nature of VX Sagitarii. Is it a TŻO, a RSG, or a high-mass AGB star?",
+   "year": 2021,
+   "authors": [
+    "Tabernero, H. M.",
+    "Dorda, R.",
+    "Negueruela, I."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "646",
+   "page": "A98",
+   "doi": "10.1051/0004-6361/202039236",
+   "doctype": "article",
+   "arxiv": "2011.09184",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "2021A&A...646A.119P",
+   "title": "Forbidden hugs in pandemic times. I. Luminous red nova AT 2019zhd, a new merger in M 31",
+   "year": 2021,
+   "authors": [
+    "Pastorello, A.",
+    "Fraser, M.",
+    "Valerin, G."
+   ],
+   "n_authors": 23,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "646",
+   "page": "A119",
+   "doi": "10.1051/0004-6361/202039952",
+   "doctype": "article",
+   "arxiv": "2011.10588",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
+   "bibcode": "2021A&A...647A..93P",
+   "title": "Forbidden hugs in pandemic times. II. The luminous red nova variety: AT 2020hat and AT 2020kog",
+   "year": 2021,
+   "authors": [
+    "Pastorello, A.",
+    "Valerin, G.",
+    "Fraser, M."
+   ],
+   "n_authors": 35,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "647",
+   "page": "A93",
+   "doi": "10.1051/0004-6361/202039953",
+   "doctype": "article",
+   "arxiv": "2011.10590",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2021A&A...647A.134B",
@@ -213,9 +286,13 @@
    "doctype": "article",
    "arxiv": "2104.08105",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2021A&A...651A..35O",
@@ -255,9 +332,13 @@
    "doctype": "article",
    "arxiv": "2105.09832",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "gcirs-7"
+   ]
   },
   {
    "bibcode": "2021A&A...651A..77C",
@@ -297,9 +378,13 @@
    "doctype": "article",
    "arxiv": "2102.05662",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2021A&A...654A.167U",
@@ -339,9 +424,37 @@
    "doctype": "article",
    "arxiv": "2106.07427",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
+   "bibcode": "2021AJ....161...66K",
+   "title": "Refined Telluric Absorption Correction for Low-resolution Ground-based Spectroscopy: Resolution and Radial Velocity Effects in the O<SUB>2</SUB> A-band for Exoplanets and K I Emission Lines",
+   "year": 2021,
+   "authors": [
+    "Kimeswenger, Stefan",
+    "Rainer, Manuel",
+    "Przybilla, Norbert"
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "161",
+   "page": "66",
+   "doi": "10.3847/1538-3881/abccd5",
+   "doctype": "article",
+   "arxiv": "2011.10845",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
   },
   {
    "bibcode": "2021AJ....161...98H",
@@ -360,9 +473,14 @@
    "doctype": "article",
    "arxiv": "2012.08550",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2021AJ....162..187M",
@@ -402,9 +520,13 @@
    "doctype": "article",
    "arxiv": "2011.01807",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2021ApJ...908..241G",
@@ -491,6 +613,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2021ApJ...917...57S",
+   "title": "Probing Polarization and the Role of Magnetic Fields in Cloud Destruction in the Keyhole Nebula",
+   "year": 2021,
+   "authors": [
+    "Seo, Young Min",
+    "Dowell, C. Darren",
+    "Goldsmith, Paul F."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "917",
+   "page": "57",
+   "doi": "10.3847/1538-4357/ac0c80",
+   "doctype": "article",
+   "arxiv": "2106.11364",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2021ApJ...920L..38S",
    "title": "Molecules and Outflows in NML Cygni: New Insights from a 1 mm Spectral Line Survey",
    "year": 2021,
@@ -507,9 +653,39 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "nml-cyg",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2021ApJ...921..136T",
+   "title": "Modeling Radio Recombination in MWC 349A. I. Saturation Properties",
+   "year": 2021,
+   "authors": [
+    "Tran, Hung N.",
+    "Dinh-V-Trung",
+    "Bui, Hai V."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "921",
+   "page": "136",
+   "doi": "10.3847/1538-4357/ac1fe3",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2021ApJ...922..177M",
@@ -566,9 +742,38 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "6-cas",
+    "s-dor"
+   ]
+  },
+  {
+   "bibcode": "2021BAAA...62..104A",
+   "title": "High-resolution, near-infrared observations of B[e] supergiants",
+   "year": 2021,
+   "authors": [
+    "Arias, M. L.",
+    "Vallverdú, R.",
+    "Torres, A. F."
+   ],
+   "n_authors": 4,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "62",
+   "page": "104",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "cd-57-3107"
+   ]
   },
   {
    "bibcode": "2021FrASS...7..119Z",
@@ -627,9 +832,13 @@
    "doctype": "article",
    "arxiv": "2011.08161",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car"
+   ]
   },
   {
    "bibcode": "2021MNRAS.501.2487M",
@@ -714,6 +923,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2021MNRAS.505..963D",
+   "title": "Spectroscopic signatures of the vanishing natural coronagraph of Eta Carinae",
+   "year": 2021,
+   "authors": [
+    "Damineli, A.",
+    "Navarete, F.",
+    "Hillier, D. J."
+   ],
+   "n_authors": 10,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "505",
+   "page": "963",
+   "doi": "10.1093/mnras/stab1398",
+   "doctype": "article",
+   "arxiv": "2105.00590",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2021MNRAS.506..919B",
@@ -819,6 +1052,29 @@
    "phase": 1
   },
   {
+   "bibcode": "2021OAP....34...40D",
+   "title": "The Possibility of Triple Detonation in White Dwarfs",
+   "year": 2021,
+   "authors": [
+    "Doikov, D. N.",
+    "Yushchenko, A. V."
+   ],
+   "n_authors": 2,
+   "pub": "Odessa Astronomical Publications",
+   "volume": "34",
+   "page": "40",
+   "doi": "10.18524/1810-4215.2021.34.244285",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2021OAP....34...70Y",
    "title": "Actinium Abundances in Stellar Atmospheres",
    "year": 2021,
@@ -860,5 +1116,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-16T16:56:34+00:00",
  "counts": {
-  "Q1": 54
+  "Q1": 54,
+  "Q2": 18
  },
  "hits": [
   {
@@ -149,9 +150,13 @@
    "doctype": "article",
    "arxiv": "2608.11959",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-327083"
+   ]
   },
   {
    "bibcode": "2026A&A...707A.253A",
@@ -258,6 +263,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2026A&A...709A..25R",
+   "title": "AT 2025abao: The fourth luminous red nova in M 31",
+   "year": 2026,
+   "authors": [
+    "Reguitti, A.",
+    "Pastorello, A.",
+    "Valerin, G."
+   ],
+   "n_authors": 18,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "709",
+   "page": "A25",
+   "doi": "10.1051/0004-6361/202659456",
+   "doctype": "article",
+   "arxiv": "2602.13678",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2026A&A...709A..83K",
    "title": "Spatial and spectral constraints on resolved mass loss of the massive post-red supergiant star IRAS 17163─3907 and its Fried Egg Nebula",
    "year": 2026,
@@ -274,9 +303,14 @@
    "doctype": "article",
    "arxiv": "2603.12526",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420",
+    "wray-15-1676"
+   ]
   },
   {
    "bibcode": "2026A&A...710A..18C",
@@ -400,9 +434,14 @@
    "doctype": "article",
    "arxiv": "2604.21621",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2026A&A...711A.305W",
@@ -421,9 +460,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mu-cep"
+   ]
   },
   {
    "bibcode": "2026A&A...712A..23P",
@@ -447,6 +490,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2026A&A...713A..13S",
+   "title": "First identification of the TiO i <SUP>1</SUP>Π-a <SUP>1</SUP>∆ system in stellar spectra and its spectroscopic characterization",
+   "year": 2026,
+   "authors": [
+    "Schmidt, Mirek R."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "713",
+   "page": "A13",
+   "doi": "10.1051/0004-6361/202659283",
+   "doctype": "article",
+   "arxiv": "2602.14895",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2026A&A...713A.167D",
    "title": "The dynamical environment of the high-mass star-forming region G28.288-0.364",
    "year": 2026,
@@ -466,6 +531,54 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2026A&A...713A.278G",
+   "title": "Unveiling the enigma of the Nakashima-Deguchi object (IRAS 19312+1950): A candidate Orion KL analog",
+   "year": 2026,
+   "authors": [
+    "Gong, Y.",
+    "Menten, K. M.",
+    "Kamiński, T."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "713",
+   "page": "A278",
+   "doi": "10.1051/0004-6361/202659637",
+   "doctype": "article",
+   "arxiv": "2607.10587",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
+  },
+  {
+   "bibcode": "2026A&A...714A.203D",
+   "title": "ALMA high-resolution observations of Betelgeuse: Persistent structure spanning the inner atmosphere",
+   "year": 2026,
+   "authors": [
+    "Dent, W. R. F.",
+    "Richards, A. M. S.",
+    "Harper, G. M."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "714",
+   "page": "A203",
+   "doi": "10.1051/0004-6361/202660964",
+   "doctype": "article",
+   "arxiv": "2608.19339",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2026AJ....172..130N",
@@ -531,6 +644,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2026ApJ...999..166E",
+   "title": "Spectroscopy and Photochemistry of the Astrochemical Molecules SiCP and AlCP",
+   "year": 2026,
+   "authors": [
+    "Esposito, Vincent J.",
+    "Trabelsi, Tarek",
+    "Firth, Rebecca"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "999",
+   "page": "166",
+   "doi": "10.3847/1538-4357/ae41b2",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "2026ApJ...999L..14T",
    "title": "Upper Limit on HF(1─0) Absorption in a Dusty Star-forming Galaxy at z = 6: Constraints on Early Fluorine Enrichment",
    "year": 2026,
@@ -568,9 +705,37 @@
    "doctype": "article",
    "arxiv": "2601.05774",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "2mass-j00451346+4132332"
+   ]
+  },
+  {
+   "bibcode": "2026ApJ...999L..35B",
+   "title": "Evidence for the Merger Hypothesis in V4332 Sgr: A Low <SUP>12</SUP>C/<SUP>13</SUP>C Ratio and Multiple Outbursts",
+   "year": 2026,
+   "authors": [
+    "Banerjee, D. P. K.",
+    "Evans, A.",
+    "Varricatt, Watson P."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "999",
+   "page": "L35",
+   "doi": "10.3847/2041-8213/ae46a3",
+   "doctype": "article",
+   "arxiv": "2602.14781",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
   },
   {
    "bibcode": "2026ApJ..1000...70S",
@@ -610,9 +775,13 @@
    "doctype": "article",
    "arxiv": "2603.22334",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "lha-115-s-18"
+   ]
   },
   {
    "bibcode": "2026ApJ..1001..218P",
@@ -631,9 +800,13 @@
    "doctype": "article",
    "arxiv": "2508.03912",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2026ApJ..1002...78B",
@@ -673,9 +846,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "alf-sco"
+   ]
   },
   {
    "bibcode": "2026ApJ..1002...82J",
@@ -720,6 +898,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2026ApJ..1004...57L",
+   "title": "M-type Star Spectral Analysis: ScO Line List Including the B<SUP>2</SUP>Σ<SUP>+</SUP>─X<SUP>2</SUP>Σ<SUP>+</SUP> Band System",
+   "year": 2026,
+   "authors": [
+    "Lavy, Léo",
+    "Liévin, Jacques",
+    "Bernath, Peter F."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "1004",
+   "page": "57",
+   "doi": "10.3847/1538-4357/ae6331",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2026ApJ..1005L..34B",
    "title": "Discovery of Sulfur Oxides in the Ejecta of a B[e] Supergiant",
    "year": 2026,
@@ -736,9 +938,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-87643"
+   ]
   },
   {
    "bibcode": "2026ApJ..1007..125O",
@@ -823,6 +1029,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2026ApJ..1010..128A",
+   "title": "The Hot, Continuum-compact State of the Yellow Hypergiant V509 Cassiopeiae: CHARA Diameters, CO-band Angular-extension Constraints, and Companion Limits",
+   "year": 2026,
+   "authors": [
+    "Anugu, Narsireddy",
+    "Schaefer, Gail H.",
+    "Gies, Douglas R."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "1010",
+   "page": "128",
+   "doi": "10.3847/1538-4357/aea08a",
+   "doctype": "article",
+   "arxiv": "2608.28829",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v509-cas"
+   ]
   },
   {
    "bibcode": "2026ApJS..284....3H",
@@ -945,9 +1175,13 @@
    "doctype": "article",
    "arxiv": "2601.02057",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "woh-g-64"
+   ]
   },
   {
    "bibcode": "2026MNRAS.546f2139W",
@@ -1138,5 +1372,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

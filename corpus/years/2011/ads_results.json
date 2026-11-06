@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-04T10:57:32+00:00",
  "counts": {
-  "Q1": 29
+  "Q1": 29,
+  "Q2": 21
  },
  "hits": [
   {
@@ -24,9 +25,37 @@
    "doctype": "article",
    "arxiv": "1010.4419",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "2011A&A...529A..48K",
+   "title": "A molecular cloud within the light echo of V838 Monocerotis",
+   "year": 2011,
+   "authors": [
+    "Kamiński, T.",
+    "Tylenda, R.",
+    "Deguchi, S."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "529",
+   "page": "A48",
+   "doi": "10.1051/0004-6361/201016229",
+   "doctype": "article",
+   "arxiv": "1102.5237",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2011A&A...529A.163O",
@@ -45,9 +74,13 @@
    "doctype": "article",
    "arxiv": "1104.0958",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2011A&A...530A.151C",
@@ -129,9 +162,13 @@
    "doctype": "article",
    "arxiv": "1106.5041",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2011A&A...532A..54S",
@@ -153,6 +190,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2011A&A...532A.138T",
+   "title": "High-resolution optical spectroscopy of V838 Monocerotis in 2009",
+   "year": 2011,
+   "authors": [
+    "Tylenda, R.",
+    "Kamiński, T.",
+    "Schmidt, M."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "532",
+   "page": "A138",
+   "doi": "10.1051/0004-6361/201116858",
+   "doctype": "article",
+   "arxiv": "1103.1763",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2011A&A...532A.141P",
@@ -192,9 +253,13 @@
    "doctype": "article",
    "arxiv": "1106.6162",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "my-cep"
+   ]
   },
   {
    "bibcode": "2011A&A...533A..25I",
@@ -258,6 +323,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2011AJ....141..202A",
+   "title": "Penetrating the Homunculus—Near-Infrared Adaptive Optics Images of Eta Carinae",
+   "year": 2011,
+   "authors": [
+    "Artigau, Étienne",
+    "Martin, John C.",
+    "Humphreys, Roberta M."
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "141",
+   "page": "202",
+   "doi": "10.1088/0004-6256/141/6/202",
+   "doctype": "article",
+   "arxiv": "1103.4671",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2011AJ....142...43S",
    "title": "Extended Narrow-line Emission in the Bright Seyfert 1.5 Galaxy HE 2211-3903",
    "year": 2011,
@@ -316,9 +405,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-dor"
+   ]
+  },
+  {
+   "bibcode": "2011ApJ...728...76N",
+   "title": "Maser Properties of the Enigmatic IRAS Source 19312+1950",
+   "year": 2011,
+   "authors": [
+    "Nakashima, Jun-ichi",
+    "Deguchi, Shuji",
+    "Imai, Hiroshi"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "728",
+   "page": "76",
+   "doi": "10.1088/0004-637X/728/2/76",
+   "doctype": "article",
+   "arxiv": "1012.1696",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
   },
   {
    "bibcode": "2011ApJ...728...93S",
@@ -342,6 +459,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2011ApJ...728..149V",
+   "title": "Magnetic Fields in Evolved Stars: Imaging the Polarized Emission of High-frequency SiO Masers",
+   "year": 2011,
+   "authors": [
+    "Vlemmings, W. H. T.",
+    "Humphreys, E. M. L.",
+    "Franco-Hernández, R."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "728",
+   "page": "149",
+   "doi": "10.1088/0004-637X/728/2/149",
+   "doctype": "article",
+   "arxiv": "1101.1960",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "2011ApJ...732....6K",
    "title": "IRAS 15099-5856: Remarkable Mid-infrared Source with Prominent Crystalline Silicate Emission Embedded in the Supernova Remnant MSH15-52",
    "year": 2011,
@@ -361,6 +502,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2011ApJ...732L..27J",
+   "title": "Extremely Broad Radio Recombination Maser Lines Toward the High-velocity Ionized Jet in Cepheus A HW2",
+   "year": 2011,
+   "authors": [
+    "Jiménez-Serra, I.",
+    "Martín-Pintado, J.",
+    "Báez-Rubio, A."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "732",
+   "page": "L27",
+   "doi": "10.1088/2041-8205/732/2/L27",
+   "doctype": "article",
+   "arxiv": "1103.4073",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2011ApJ...733L..31M",
@@ -421,9 +586,61 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-20298+4011"
+   ]
+  },
+  {
+   "bibcode": "2011ApJ...743...36P",
+   "title": "Circumstellar Ion-Molecule Chemistry: Observations of HCO<SUP>+</SUP> in the Envelopes of O-rich Stars and IRC+10216",
+   "year": 2011,
+   "authors": [
+    "Pulliam, R. L.",
+    "Edwards, J. L.",
+    "Ziurys, L. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "743",
+   "page": "36",
+   "doi": "10.1088/0004-637X/743/1/36",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "2011ApJ...743L...8A",
+   "title": "Discovery of a Giant, Highly Collimated Jet from Sanduleak's Star in the Large Magellanic Cloud",
+   "year": 2011,
+   "authors": [
+    "Angeloni, R.",
+    "Di Mille, F.",
+    "Bland-Hawthorn, J."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "743",
+   "page": "L8",
+   "doi": "10.1088/2041-8205/743/1/L8",
+   "doctype": "article",
+   "arxiv": "1111.0848",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2011BSRSL..80..440W",
@@ -440,9 +657,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car"
+   ]
   },
   {
    "bibcode": "2011BSRSL..80..714P",
@@ -461,9 +682,61 @@
    "doctype": "article",
    "arxiv": "1010.3206",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "my-cep"
+   ]
+  },
+  {
+   "bibcode": "2011JApA...32..261S",
+   "title": "Pumping Mechanisms for SiO Masers around VX Sgr",
+   "year": 2011,
+   "authors": [
+    "Su, J. B.",
+    "Shen, Z.-Q.",
+    "Chen, X."
+   ],
+   "n_authors": 6,
+   "pub": "Journal of Astrophysics and Astronomy",
+   "volume": "32",
+   "page": "261",
+   "doi": "10.1007/s12036-011-9002-y",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "2011MNRAS.410.2643B",
+   "title": "The abundance of iron-peak elements and the dust composition in η Carinae: manganese",
+   "year": 2011,
+   "authors": [
+    "Bautista, M. A.",
+    "Meléndez, M.",
+    "Hartman, H."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "410",
+   "page": "2643",
+   "doi": "10.1111/j.1365-2966.2010.17642.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2011MNRAS.411.1245R",
@@ -586,9 +859,13 @@
    "doctype": "article",
    "arxiv": "1106.0508",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "my-cep"
+   ]
   },
   {
    "bibcode": "2011MNRAS.418.2532S",
@@ -610,6 +887,60 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2011NIMPA.630..193S",
+   "title": "Galactic sources science with AGILE: The case of the Carina Region",
+   "year": 2011,
+   "authors": [
+    "Sabatini, S.",
+    "Tavani, M.",
+    "Pian, E."
+   ],
+   "n_authors": 66,
+   "pub": "Nuclear Instruments and Methods in Physics Research A",
+   "volume": "630",
+   "page": "193",
+   "doi": "10.1016/j.nima.2010.06.062",
+   "doctype": "article",
+   "arxiv": "1202.0444",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2011PASJ...63...81I",
+   "title": "Annual Parallax Distance and Kinematical Property of H<SUB>2</SUB>O Masers in IRAS 19312+1950",
+   "year": 2011,
+   "authors": [
+    "Imai, Hiroshi",
+    "Tafoya, Daniel",
+    "Honma, Mareki"
+   ],
+   "n_authors": 5,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "63",
+   "page": "81",
+   "doi": "10.1093/pasj/63.1.81",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

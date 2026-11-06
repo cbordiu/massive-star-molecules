@@ -15,3 +15,7 @@ Unique hits: **56**.
 ```
 collection:astronomy doctype:article property:refereed year:2012 abs:("luminous blue variable" OR LBV OR "yellow hypergiant" OR hypergiant OR "yellow supergiant" OR "post-red supergiant" OR "red supergiant" OR RSG OR "B[e] supergiant" OR "B[e] star" OR "sgB[e]" OR "Wolf-Rayet" OR "WR star" OR "WR nebula" OR "ring nebula" OR "evolved massive star" OR "massive evolved star" OR "evolved massive binary") abs:(molecul* OR "CO" OR "carbon monoxide" OR SiO OR HCN OR HNC OR "HCO+" OR "N2H+" OR NH3 OR ammonia OR H2O OR water OR "SO" OR SO2 OR "CN" OR "H2" OR TiO OR AlO OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO)
 ```
+
+## Phase 2
+
+Q2 run 2026-11-06T09:25:19+00:00, query version 5 (per-star strings and names: `corpus/phase2/q2.json`). Hits in 2012: 23, of which 9 new.

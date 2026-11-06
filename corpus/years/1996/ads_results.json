@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T16:48:29+00:00",
  "counts": {
-  "Q1": 26
+  "Q1": 26,
+  "Q2": 15
  },
  "hits": [
   {
@@ -44,9 +45,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/9601041",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "woh-g-64"
+   ]
   },
   {
    "bibcode": "1996A&A...310..239M",
@@ -127,9 +132,16 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-her",
+    "alf-ori",
+    "mu-cep",
+    "my-cep"
+   ]
   },
   {
    "bibcode": "1996A&A...315..421H",
@@ -191,6 +203,77 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...315L.217J",
+   "title": "The ISO-SWS spectrum of NML Cyg.",
+   "year": 1996,
+   "authors": [
+    "Justtanont, K.",
+    "de Jong, T.",
+    "Helmich, F. P."
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "315",
+   "page": "L217",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "1996AJ....112..252Z",
+   "title": "The Spatial Distribution of Circularly Polarized 1612 MHz OH Maser Emission From VX SGR",
+   "year": 1996,
+   "authors": [
+    "Zell, Philip J.",
+    "Fix, John D."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "112",
+   "page": "252",
+   "doi": "10.1086/118007",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "1996AJ....112..301L",
+   "title": "Circumstellar HCN Emission From Two Unusual Carbon Stars: IRC+10401 and AFGL 2233",
+   "year": 1996,
+   "authors": [
+    "Likkel, Lauren",
+    "Miao, Yanti"
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "112",
+   "page": "301",
+   "doi": "10.1086/118015",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "case-176",
+    "case-181"
+   ]
   },
   {
    "bibcode": "1996Ap&SS.237..145W",
@@ -272,6 +355,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1996ApJ...460..489R",
+   "title": "On the Evolution of Stars That Form Electron-degenerate Cores Processed by Carbon Burning. II. Isotope Abundances and Thermal Pulses in a 10 M<SUB>sun</SUB> Model with an ONe Core and Applications to Long-Period Variables, Classical Novae, and Accretion-induced Collapse",
+   "year": 1996,
+   "authors": [
+    "Ritossa, Claudio",
+    "Garcia-Berro, Enrique",
+    "Iben, Icko, Jr."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "460",
+   "page": "489",
+   "doi": "10.1086/176987",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1996ApJ...460..651G",
    "title": "Tracing the Dynamics of Disk Galaxies with Optical and Infrared Surface Photometry: Color Gradients in M99",
    "year": 1996,
@@ -329,9 +436,64 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car",
+    "hd-72754",
+    "hd-94878",
+    "lha-115-s-18"
+   ]
+  },
+  {
+   "bibcode": "1996ApJ...470.1118S",
+   "title": "Hydrogen Masers. I. Theory and Prospects",
+   "year": 1996,
+   "authors": [
+    "Strelnitski, Vladimir S.",
+    "Ponomarev, Victor O.",
+    "Smith, Howard A."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "470",
+   "page": "1118",
+   "doi": "10.1086/177936",
+   "doctype": "article",
+   "arxiv": "astro-ph/9511118",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
+   "bibcode": "1996ApJ...470.1134S",
+   "title": "Hydrogen Masers. II. MWC 349A",
+   "year": 1996,
+   "authors": [
+    "Strelnitski, Vladimir S.",
+    "Smith, Howard A.",
+    "Ponomarev, Victor O."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "470",
+   "page": "1134",
+   "doi": "10.1086/177937",
+   "doctype": "article",
+   "arxiv": "astro-ph/9511119",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "1996ApJ...471..211K",
@@ -375,6 +537,28 @@
    "phase": 1
   },
   {
+   "bibcode": "1996ApJ...472..806J",
+   "title": "Dust Particle Size Distributions around Oxygen-rich Mass-losing Red Giants",
+   "year": 1996,
+   "authors": [
+    "Jura, M."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "472",
+   "page": "806",
+   "doi": "10.1086/178109",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
    "bibcode": "1996ApJ...473..946N",
    "title": "The Nebula around HD 168625: Morphology, Dynamics, and Physical Properties",
    "year": 1996,
@@ -391,9 +575,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-90177"
+   ]
   },
   {
    "bibcode": "1996GeCoA..60.1823S",
@@ -474,9 +662,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "1996MNRAS.281..406K",
@@ -498,6 +690,54 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1996MNRAS.282..665R",
+   "title": "Proper motions of water vapour masers and bipolar outflow from NML Cygni",
+   "year": 1996,
+   "authors": [
+    "Richards, A. M. S.",
+    "Yates, J. A.",
+    "Cohen, R. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "282",
+   "page": "665",
+   "doi": "10.1093/mnras/282.2.665",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "1996MNRAS.282.1171Z",
+   "title": "The chemical composition of the protoplanetary nebula candidate HD 179821",
+   "year": 1996,
+   "authors": [
+    "Zacs, L.",
+    "Klochkova, V. G.",
+    "Panchuk, V. E."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "282",
+   "page": "1171",
+   "doi": "10.1093/mnras/282.4.1171",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "hd-179821"
+   ]
   },
   {
    "bibcode": "1996NewA....1..215L",
@@ -537,6 +777,36 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1996Sci...272.1459S",
+   "title": "Far-Infrared Hydrogen Lasers in the Peculiar Star MWC 349A",
+   "year": 1996,
+   "authors": [
+    "Strelnitski, Vladimir",
+    "Haas, Michael R.",
+    "Smith, Howard A."
+   ],
+   "n_authors": 6,
+   "pub": "Science",
+   "volume": "272",
+   "page": "1459",
+   "doi": "10.1126/science.272.5267.1459",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

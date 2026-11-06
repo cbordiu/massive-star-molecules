@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-16T16:49:54+00:00",
  "counts": {
-  "Q1": 19
+  "Q1": 19,
+  "Q2": 13
  },
  "hits": [
   {
@@ -90,6 +91,52 @@
    "phase": 1
   },
   {
+   "bibcode": "1988AZh....65.1187B",
+   "title": "The methods of restoration of radial brightness distribution across astellar disk from speckle interferometric data and its application toanalysis of observations of alpha Orionis.",
+   "year": 1988,
+   "authors": [
+    "Bogdanov, M. B."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomicheskii Zhurnal",
+   "volume": "65",
+   "page": "1187",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1988AcASn..29..253Z",
+   "title": "The maser emission of SiO's isotopic molecules coming from stars and their pumping mechanism.",
+   "year": 1988,
+   "authors": [
+    "Zhou, Z.-P.",
+    "Kaifu, N."
+   ],
+   "n_authors": 2,
+   "pub": "Acta Astronomica Sinica",
+   "volume": "29",
+   "page": "253",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1988Ap&SS.144..615H",
    "title": "Mass Pick-Up in Astronomical Flows",
    "year": 1988,
@@ -167,9 +214,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-90177"
+   ]
   },
   {
    "bibcode": "1988ApJ...325..604G",
@@ -212,6 +263,99 @@
    "phase": 1
   },
   {
+   "bibcode": "1988ApJ...329..511O",
+   "title": "The Laboratory Spectrum of the PS Radical and Related Astronomical Search",
+   "year": 1988,
+   "authors": [
+    "Ohishi, Masatoshi",
+    "Yamamoto, Satoshi",
+    "Saito, Shuji"
+   ],
+   "n_authors": 10,
+   "pub": "The Astrophysical Journal",
+   "volume": "329",
+   "page": "511",
+   "doi": "10.1086/166396",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1988ApJ...330..374N",
+   "title": "A Sensitive Line Search in Circumstellar Envelopes",
+   "year": 1988,
+   "authors": [
+    "Nguyen-Quang-Rieu",
+    "Deguchi, S.",
+    "Izumiura, H."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "330",
+   "page": "374",
+   "doi": "10.1086/166477",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1988ApJ...331..463W",
+   "title": "Photodestruction Rates in the Circumstellar Shell of Alpha Orionis by Chromospheric Radiation",
+   "year": 1988,
+   "authors": [
+    "Wirsich, J."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "331",
+   "page": "463",
+   "doi": "10.1086/166571",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1988ApJ...331..974K",
+   "title": "Small-Scale Structure in the Interstellar Medium. I. Discovery of Very Small Molecular Clouds toward alpha Orionis",
+   "year": 1988,
+   "authors": [
+    "Knapp, G. R.",
+    "Bowers, P. F."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "331",
+   "page": "974",
+   "doi": "10.1086/166614",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1988ApJ...334..639M",
    "title": "CO Overtone Emission from Magellanic Cloud Supergiants",
    "year": 1988,
@@ -228,9 +372,20 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-268835",
+    "hd-269599s",
+    "hd-269723",
+    "hd-269953",
+    "hd-37836",
+    "hd-38489",
+    "lha-120-s-12",
+    "s-dor"
+   ]
   },
   {
    "bibcode": "1988JRASC..82..179V",
@@ -266,9 +421,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "1988MNRAS.231.1139S",
@@ -289,6 +448,52 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1988MNRAS.232..661T",
+   "title": "The interstellar extinction in the open clusters TR 14, TR 15, TR 16/Cr 232 and CR 228 in NGC 3372 New near-infrared photometry.",
+   "year": 1988,
+   "authors": [
+    "Tapia, M.",
+    "Roth, M.",
+    "Marraco, H."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "232",
+   "page": "661",
+   "doi": "10.1093/mnras/232.3.661",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "1988MNRAS.233...33K",
+   "title": "Twisted accretion discs - IV. Alignment in polytropic discs and low alpha limit.",
+   "year": 1988,
+   "authors": [
+    "Kumar, S."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "233",
+   "page": "33",
+   "doi": "10.1093/mnras/233.1.33",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
   },
   {
    "bibcode": "1988MNRAS.234..115G",
@@ -370,6 +575,28 @@
    "phase": 1
   },
   {
+   "bibcode": "1988PZ.....22..929Y",
+   "title": "Usual flare of OH maser emission in VY CMa, life after the flare.",
+   "year": 1988,
+   "authors": [
+    "Yudaeva, N. A."
+   ],
+   "n_authors": 1,
+   "pub": "Peremennye Zvezdy",
+   "volume": "22",
+   "page": "929",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1988PhR...163...79W",
    "title": "Presupernova models: sensitivity to convective algorithm and Coulomb corrections.",
    "year": 1988,
@@ -388,6 +615,36 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1988RvMA....1..231G",
+   "title": "Nonequilibrium chemistry in circumstellar shells.",
+   "year": 1988,
+   "authors": [
+    "Goeres, A.",
+    "Henkel, R.",
+    "Sedlmayr, E."
+   ],
+   "n_authors": 4,
+   "pub": "Reviews in Modern Astronomy",
+   "volume": "1",
+   "page": "231",
+   "doi": "10.1007/978-3-642-74188-3_12",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

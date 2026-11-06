@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:38+00:00",
  "counts": {
-  "Q1": 51
+  "Q1": 51,
+  "Q2": 17
  },
  "hits": [
   {
@@ -255,9 +256,37 @@
    "doctype": "article",
    "arxiv": "2207.00734",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
+   "bibcode": "2022A&A...667A.163M",
+   "title": "The star formation history of Upper Scorpius and Ophiuchus. A 7D picture: positions, kinematics, and dynamical traceback ages",
+   "year": 2022,
+   "authors": [
+    "Miret-Roig, N.",
+    "Galli, P. A. B.",
+    "Olivares, J."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "667",
+   "page": "A163",
+   "doi": "10.1051/0004-6361/202244709",
+   "doctype": "article",
+   "arxiv": "2209.12938",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-sco"
+   ]
   },
   {
    "bibcode": "2022AJ....164..219D",
@@ -276,9 +305,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2022AJ....164..230S",
@@ -297,9 +330,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2022ARA&A..60..203V",
@@ -528,6 +566,78 @@
    "phase": 1
   },
   {
+   "bibcode": "2022ApJ...933..175G",
+   "title": "Eta Carinae: An Evolving View of the Central Binary, Its Interacting Winds and Its Foreground Ejecta",
+   "year": 2022,
+   "authors": [
+    "Gull, Theodore R.",
+    "Hillier, D. John",
+    "Hartman, Henrik"
+   ],
+   "n_authors": 16,
+   "pub": "The Astrophysical Journal",
+   "volume": "933",
+   "page": "175",
+   "doi": "10.3847/1538-4357/ac74c2",
+   "doctype": "article",
+   "arxiv": "2205.15116",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2022ApJ...935...40M",
+   "title": "Pre-supernova Alert System for Super-Kamiokande",
+   "year": 2022,
+   "authors": [
+    "Machado, L. N.",
+    "Abe, K.",
+    "Hayato, Y."
+   ],
+   "n_authors": 226,
+   "pub": "The Astrophysical Journal",
+   "volume": "935",
+   "page": "40",
+   "doi": "10.3847/1538-4357/ac7f9c",
+   "doctype": "article",
+   "arxiv": "2205.09881",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "2022ApJ...935...76Z",
+   "title": "Catching the Butterfly and the Homunculus of η Carinae with ALMA",
+   "year": 2022,
+   "authors": [
+    "Zapata, Luis A.",
+    "Loinard, Laurent",
+    "Fernández-López, Manuel"
+   ],
+   "n_authors": 10,
+   "pub": "The Astrophysical Journal",
+   "volume": "935",
+   "page": "76",
+   "doi": "10.3847/1538-4357/ac7461",
+   "doctype": "article",
+   "arxiv": "2205.13405",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2022ApJ...935..129W",
    "title": "Detection of Diffuse γ-Ray Emission toward a Massive Star-forming Region Hosting Wolf-Rayet Stars",
    "year": 2022,
@@ -565,9 +675,13 @@
    "doctype": "article",
    "arxiv": "2210.09774",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2022ApJ...940...32B",
@@ -649,9 +763,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-269953"
+   ]
+  },
+  {
+   "bibcode": "2022BAAA...63..101M",
+   "title": "Molecular emission of CO in BI Cru with high resolution spectroscopy",
+   "year": 2022,
+   "authors": [
+    "Marchiano, P. E.",
+    "Kraus, M.",
+    "Arias, M. L."
+   ],
+   "n_authors": 6,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "63",
+   "page": "101",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "bi-cru"
+   ]
   },
   {
    "bibcode": "2022CoBAO..69..217A",
@@ -675,6 +817,31 @@
    "phase": 1
   },
   {
+   "bibcode": "2022Galax..10...41L",
+   "title": "Follow-Up of Extended Shells around B[e] Stars",
+   "year": 2022,
+   "authors": [
+    "Liimets, Tiina",
+    "Kraus, Michaela",
+    "Moiseev, Alexei"
+   ],
+   "n_authors": 6,
+   "pub": "Galaxies",
+   "volume": "10",
+   "page": "41",
+   "doi": "10.3390/galaxies10020041",
+   "doctype": "article",
+   "arxiv": "2203.00963",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "bd+14-3887",
+    "mwc-137"
+   ]
+  },
+  {
    "bibcode": "2022JAVSO..50..205W",
    "title": "Visual and Near-Infrared Photometric Observations of Betelgeuse",
    "year": 2022,
@@ -689,9 +856,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2022MNRAS.509..974G",
@@ -773,9 +944,16 @@
    "doctype": "article",
    "arxiv": "2111.03324",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mu-cep",
+    "my-cep",
+    "nml-cyg",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2022MNRAS.512.1658B",
@@ -945,6 +1123,54 @@
    "phase": 1
   },
   {
+   "bibcode": "2022MNRAS.516.5021A",
+   "title": "Did a close tidal encounter cause the Great Dimming of Betelgeuse?",
+   "year": 2022,
+   "authors": [
+    "Aronson, Hailey",
+    "Baumgarte, Thomas W.",
+    "Shapiro, Stuart L."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "516",
+   "page": "5021",
+   "doi": "10.1093/mnras/stac2237",
+   "doctype": "article",
+   "arxiv": "2201.08438",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "2022MNRAS.517...47A",
+   "title": "Telluric absorption lines in the ALMA spectra of η Car",
+   "year": 2022,
+   "authors": [
+    "Abraham, Zulema",
+    "Beaklini, Pedro P. B.",
+    "Cox, Pierre"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "517",
+   "page": "47",
+   "doi": "10.1093/mnras/stac2661",
+   "doctype": "article",
+   "arxiv": "2209.09960",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2022MNRAS.517..140K",
    "title": "Massive young stellar objects in the Local Group spiral galaxy M 33 identified using machine learning",
    "year": 2022,
@@ -984,6 +1210,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2022MNRAS.517.5121G",
+   "title": "Diffuse γ-ray emission around the massive star forming region of Carina Nebula Complex",
+   "year": 2022,
+   "authors": [
+    "Ge, Ting-Ting",
+    "Sun, Xiao-Na",
+    "Yang, Rui-Zhi"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "517",
+   "page": "5121",
+   "doi": "10.1093/mnras/stac2885",
+   "doctype": "article",
+   "arxiv": "2210.01352",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2022NatAs...6.1308L",
@@ -1048,6 +1298,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2022PNAOJ..16....1T",
+   "title": "Radial Velocity Variation of the 2.3-μm CO Band of α Orionis",
+   "year": 2022,
+   "authors": [
+    "Tanaka, Wataru",
+    "Okada, Takafumi",
+    "Hashimoto, Osamu"
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the National Astronomical Observatory of Japan",
+   "volume": "16",
+   "page": "1",
+   "doi": "10.50916/pnaoj.16.0_1",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "2022Univ....8..465R",
    "title": "The C/M Ratio of AGB Stars in the Local Group Galaxies",
    "year": 2022,
@@ -1068,5 +1342,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

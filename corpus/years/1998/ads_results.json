@@ -4,9 +4,35 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T12:20:24+00:00",
  "counts": {
-  "Q1": 30
+  "Q1": 30,
+  "Q2": 18
  },
  "hits": [
+  {
+   "bibcode": "1998A&A...330..232F",
+   "title": "Inferring acetylene abundances from C_2H: the C_2H_2/HCN abundance ratio",
+   "year": 1998,
+   "authors": [
+    "Fuente, A.",
+    "Cernicharo, J.",
+    "Omont, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "330",
+   "page": "232",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "case-176",
+    "case-181"
+   ]
+  },
   {
    "bibcode": "1998A&A...330L...5W",
    "title": "ISOCAM images at 6.75mu M and 15mu m: the circumnuclear region of NGC4321 (M100)",
@@ -27,6 +53,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1998A&A...331..317T",
+   "title": "Excitation of far-infrared lines of OH and maser pumping efficiency in circumstellar envelopes",
+   "year": 1998,
+   "authors": [
+    "Thai-Q-Tung",
+    "Dinh-v-Trung",
+    "Nguyen-Q-Rieu"
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "331",
+   "page": "317",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "1998A&A...334..845S",
@@ -105,9 +155,14 @@
    "doctype": "article",
    "arxiv": "astro-ph/9806203",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "nml-cyg",
+    "woh-g-64"
+   ]
   },
   {
    "bibcode": "1998A&A...337..261S",
@@ -189,9 +244,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car"
+   ]
   },
   {
    "bibcode": "1998A&ARv...9...63V",
@@ -229,9 +288,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1998A&AS..133..299D",
+   "title": "Long-term spectroscopy of η Carinae. I. The high and low excitation phases",
+   "year": 1998,
+   "authors": [
+    "Damineli, A.",
+    "Stahl, O.",
+    "Kaufer, A."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "133",
+   "page": "299",
+   "doi": "10.1051/aas:1998461",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "1998AJ....115..472R",
@@ -269,9 +356,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-56925"
+   ]
   },
   {
    "bibcode": "1998ARep...42..453L",
@@ -332,9 +423,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "1998ApJ...494..400D",
+   "title": "VLBI Imaging of the 86 GHz SiO Maser Emission in the Circumstellar Envelope of VX Sagittarii",
+   "year": 1998,
+   "authors": [
+    "Doeleman, Sheperd S.",
+    "Lonsdale, Colin J.",
+    "Greenhill, Lincoln J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "494",
+   "page": "400",
+   "doi": "10.1086/305199",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "1998ApJ...498L..27O",
@@ -418,6 +537,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1998ApJ...505..749V",
+   "title": "Atomic Carbon in the Circumstellar Envelopes of Evolved Stars",
+   "year": 1998,
+   "authors": [
+    "van der Veen, W. E. C. J.",
+    "Huggins, P. J.",
+    "Matthews, H. E."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "505",
+   "page": "749",
+   "doi": "10.1086/306191",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1998ApJ...505L.131L",
    "title": "On the Multiplicity of η Carinae",
    "year": 1998,
@@ -434,9 +577,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "1998ApJ...507..384Z",
+   "title": "Rapid Fluctuations of Water Maser Emission in VY Canis Majoris",
+   "year": 1998,
+   "authors": [
+    "Zheng, Xing Wu",
+    "Scalise, Eugenio, Jr.",
+    "Han, Fu"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "507",
+   "page": "384",
+   "doi": "10.1086/306292",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1998ApJ...508..831L",
@@ -494,9 +665,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "1998IrAJ...25...43N",
@@ -541,6 +716,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1998MNRAS.297..497T",
+   "title": "The circumstellar magnetic field of VX Sagittarii",
+   "year": 1998,
+   "authors": [
+    "Trigilio, C.",
+    "Umana, G.",
+    "Cohen, R. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "297",
+   "page": "497",
+   "doi": "10.1046/j.1365-8711.1998.01538.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "1998MNRAS.297.1060G",
    "title": "CCD images and long-slit spectroscopy of the ring nebula around theta MUS",
    "year": 1998,
@@ -577,9 +776,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mu-cep"
+   ]
+  },
+  {
+   "bibcode": "1998MNRAS.299..319R",
+   "title": "MERLIN observations of water maser proper motions in VY Canis Majoris",
+   "year": 1998,
+   "authors": [
+    "Richards, A. M. S.",
+    "Yates, J. A.",
+    "Cohen, R. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "299",
+   "page": "319",
+   "doi": "10.1046/j.1365-8711.1998.01386.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1998MNRAS.299..625O",
@@ -620,6 +847,59 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1998PASP..110..671G",
+   "title": "The Chemical Compositions of the SRd Variable Stars. I. XY Aquarii, RX Cephei, AB Leonis, and SV Ursae Majoris",
+   "year": 1998,
+   "authors": [
+    "Giridhar, Sunetra",
+    "Lambert, David L.",
+    "Gonzalez, Guillermo"
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "110",
+   "page": "671",
+   "doi": "10.1086/316179",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "my-cep"
+   ]
+  },
+  {
+   "bibcode": "1998Sci...279..844J",
+   "title": "Water in Betelgeuse and Antares",
+   "year": 1998,
+   "authors": [
+    "Jennings, Donald E.",
+    "Sada, Pedro V."
+   ],
+   "n_authors": 2,
+   "pub": "Science",
+   "volume": "279",
+   "page": "844",
+   "doi": "10.1126/science.279.5352.844",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

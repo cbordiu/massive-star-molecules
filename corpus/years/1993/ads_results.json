@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-15T18:23:10+00:00",
  "counts": {
-  "Q1": 30
+  "Q1": 30,
+  "Q2": 8
  },
  "hits": [
   {
@@ -66,9 +67,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/9305023",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car"
+   ]
   },
   {
    "bibcode": "1993A&A...278..406M",
@@ -108,6 +113,31 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1993AJ....105..284B",
+   "title": "Position and Distributions of Water Masers Around Late-Type Stars",
+   "year": 1993,
+   "authors": [
+    "Bowers, P. F.",
+    "Claussen, M. J.",
+    "Johnston, K. J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "105",
+   "page": "284",
+   "doi": "10.1086/116426",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1993AJ....105..499R",
@@ -170,6 +200,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1993AcASn..34...26Y",
+   "title": "The study about the structure of VX SGR circumstellar envelope.",
+   "year": 1993,
+   "authors": [
+    "Yu, Zhi-Yao"
+   ],
+   "n_authors": 1,
+   "pub": "Acta Astronomica Sinica",
+   "volume": "34",
+   "page": "26",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "1993Ap&SS.205...29E",
@@ -252,6 +304,53 @@
    "phase": 1
   },
   {
+   "bibcode": "1993ApJ...407L..33C",
+   "title": "High-Excitation SiO Maser Emission in VY Canis Majoris: Detection of the V = 4 J = 5--4 Transition",
+   "year": 1993,
+   "authors": [
+    "Cernicharo, J.",
+    "Bujarrabal, V.",
+    "Santaren, J. L."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "407",
+   "page": "L33",
+   "doi": "10.1086/186799",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1993ApJ...410L.111H",
+   "title": "Detection of O i and SI II Far-Infrared Fine-Structure Emission from alpha Orionis",
+   "year": 1993,
+   "authors": [
+    "Haas, Michael R.",
+    "Glassgold, Alfred E."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "410",
+   "page": "L111",
+   "doi": "10.1086/186892",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1993ApJ...415..820T",
    "title": "Evidence for Hydrated Silicates toward SN 1987A",
    "year": 1993,
@@ -332,6 +431,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1993ApJS...88..173K",
+   "title": "The Dust Content of Evolved Circumstellar Envelopes and the Optical Properties of Dust at Submillimeter to Radio Wavelengths",
+   "year": 1993,
+   "authors": [
+    "Knapp, G. R.",
+    "Sandell, G.",
+    "Robson, E. I."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "88",
+   "page": "173",
+   "doi": "10.1086/191820",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1993JASS...10...25S",
@@ -433,6 +556,28 @@
    "phase": 1
   },
   {
+   "bibcode": "1993PASP..105..578B",
+   "title": "On the 1893 Absorption-Line Spectrum of Eta Carinae",
+   "year": 1993,
+   "authors": [
+    "Bidelman, William P."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "105",
+   "page": "578",
+   "doi": "10.1086/133197",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "1993PASP..105..999R",
    "title": "Mapping the Stellar Backbones of Spiral Galaxies",
    "year": 1993,
@@ -510,6 +655,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1993SSRv...66..225N",
+   "title": "The gradual acceleration of the outflow of VX-Sagittarii: A stellar evolutionary effect?",
+   "year": 1993,
+   "authors": [
+    "Netzer, Nathan"
+   ],
+   "n_authors": 1,
+   "pub": "Space Science Reviews",
+   "volume": "66",
+   "page": "225",
+   "doi": "10.1007/BF00771071",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "1993SSRv...66..237H",
@@ -611,5 +778,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

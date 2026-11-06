@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T12:26:57+00:00",
  "counts": {
-  "Q1": 29
+  "Q1": 29,
+  "Q2": 17
  },
  "hits": [
   {
@@ -26,6 +27,31 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1997A&A...317L..67I",
+   "title": "Detection of compact water maser spots around late-type stars.",
+   "year": 1997,
+   "authors": [
+    "Imai, H.",
+    "Sasao, T.",
+    "Kameya, O."
+   ],
+   "n_authors": 18,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "317",
+   "page": "L67",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1997A&A...318..571P",
@@ -132,6 +158,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1997AJ....114.2658S",
+   "title": "Mid-Infrared Hydrogen Recombination Line Emission From the Maser Star MWC 349A",
+   "year": 1997,
+   "authors": [
+    "Smith, Howard A.",
+    "Strelnitski, V.",
+    "Miles, J. W."
+   ],
+   "n_authors": 5,
+   "pub": "The Astronomical Journal",
+   "volume": "114",
+   "page": "2658",
+   "doi": "10.1086/118675",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "1997AJ....114.2679C",
    "title": "The Evolution of the Final Helium Shell Flash Star V605 Aquilae From 1917 to 1997",
    "year": 1997,
@@ -150,6 +200,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1997ARA&A..35.....B",
+   "title": "Annual review of astronomy and astrophysics. Vol. 35.",
+   "year": 1997,
+   "authors": [
+    "Burbidge, G.",
+    "Sandage, A.",
+    "Shu, F. H."
+   ],
+   "n_authors": 3,
+   "pub": "Annual Review of Astronomy and Astrophysics",
+   "volume": "35",
+   "page": null,
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "1997AdSpR..19..763M",
@@ -193,6 +267,51 @@
    "phase": 1
   },
   {
+   "bibcode": "1997Ap&SS.251..255M",
+   "title": "Carbon-Bearing Molecules in Oxygen-Rich Circumstellar Envelopes",
+   "year": 1997,
+   "authors": [
+    "Markwick, A. J.",
+    "Millar, T. J."
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "251",
+   "page": "255",
+   "doi": "10.1023/A:1000766924284",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1997Ap&SS.251..271S",
+   "title": "Detection of the Far-IR Pumping Lines for OH Masers",
+   "year": 1997,
+   "authors": [
+    "Sylvester, Roger J."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "251",
+   "page": "271",
+   "doi": "10.1023/A:1000775226101",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
    "bibcode": "1997Ap&SS.251..311V",
    "title": "Physical Properties of Wolf-Rayet Winds",
    "year": 1997,
@@ -232,6 +351,28 @@
    "phase": 1
   },
   {
+   "bibcode": "1997Ap&SS.252..279S",
+   "title": "Masers, Lasers and the Interstellar Medium",
+   "year": 1997,
+   "authors": [
+    "Strelnitski, Vladimir"
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "252",
+   "page": "279",
+   "doi": "10.1023/A:1000892300429",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "1997ApJ...477..679K",
    "title": "Hubble Space Telescope Faint Object Spectroscope Spectroscopy of Localized Chemical Enrichment from Massive Stars in NGC 5253",
    "year": 1997,
@@ -251,6 +392,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1997ApJ...481..420M",
+   "title": "Nonuniform Dust Outflow Observed around Infrared Object NML Cygni",
+   "year": 1997,
+   "authors": [
+    "Monnier, J. D.",
+    "Bester, M.",
+    "Danchi, W. C."
+   ],
+   "n_authors": 10,
+   "pub": "The Astrophysical Journal",
+   "volume": "481",
+   "page": "420",
+   "doi": "10.1086/304050",
+   "doctype": "article",
+   "arxiv": "astro-ph/9702103",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "1997ApJ...481L..75S",
@@ -293,6 +458,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1997ApJ...485..341J",
+   "title": "Circumstellar Gas in the Wide Binary HD 188037",
+   "year": 1997,
+   "authors": [
+    "Jura, M.",
+    "Kahane, C.",
+    "Fischer, D."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "485",
+   "page": "341",
+   "doi": "10.1086/304421",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-sco"
+   ]
+  },
+  {
    "bibcode": "1997ApJ...486..338N",
    "title": "The Bipolar HR Carinae Nebula: Dynamics and Chemical Abundances",
    "year": 1997,
@@ -309,9 +498,15 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car",
+    "eta-car",
+    "hd-90177"
+   ]
   },
   {
    "bibcode": "1997ApJ...487..328G",
@@ -439,6 +634,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1997IBVS.4499....1M",
+   "title": "Near IR TiO Band Photometry of alpha Ori, 1996-1997",
+   "year": 1997,
+   "authors": [
+    "Morgan, Nicholas D.",
+    "Wasatonic, Rick",
+    "Guinan, Edward F."
+   ],
+   "n_authors": 3,
+   "pub": "Information Bulletin on Variable Stars",
+   "volume": "4499",
+   "page": "1",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1997MNRAS.284..711K",
    "title": "Reality and the speckle imaging of stellar surfaces - II. The asymmetry of Alpha Orionis",
    "year": 1997,
@@ -455,9 +674,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "1997MNRAS.286..500M",
@@ -497,9 +720,36 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1997MNRAS.288..945S",
+   "title": "Polarization structure of the OH 1612-MHz maser envelope of VXSagittarii",
+   "year": 1997,
+   "authors": [
+    "Szymczak, M.",
+    "Cohen, R. J."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "288",
+   "page": "945",
+   "doi": "10.1093/mnras/288.4.945",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "1997MNRAS.290..265S",
@@ -518,9 +768,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car"
+   ]
   },
   {
    "bibcode": "1997MNRAS.290..465P",
@@ -540,6 +794,54 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1997MNRAS.291..797O",
+   "title": "Diffuse interstellar bands in the spectra of massive young stellar objects",
+   "year": 1997,
+   "authors": [
+    "Oudmaijer, Rene D.",
+    "Busfield, Graeme",
+    "Drew, Janet E."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "291",
+   "page": "797",
+   "doi": "10.1093/mnras/291.4.797",
+   "doctype": "article",
+   "arxiv": "astro-ph/9709235",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
+   "bibcode": "1997MNRAS.291L..42S",
+   "title": "Detection by ISO of the far-infrared OH maser pumping lines in IRC+10420",
+   "year": 1997,
+   "authors": [
+    "Sylvester, R. J.",
+    "Barlow, M. J.",
+    "Nguyen-Q-Rieu"
+   ],
+   "n_authors": 11,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "291",
+   "page": "L42",
+   "doi": "10.1093/mnras/291.3.L42",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "1997MNRAS.292...86D",
@@ -601,6 +903,36 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1997PASP..109.1286M",
+   "title": "The Circumstellar Environment of Evolved Stars as Revealed by Studies of Circumstellar Water Masers",
+   "year": 1997,
+   "authors": [
+    "Marvel, K."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "109",
+   "page": "1286",
+   "doi": "10.1086/134010",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vx-sgr",
+    "vy-cma"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

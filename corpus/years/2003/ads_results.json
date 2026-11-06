@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:10:11+00:00",
  "counts": {
-  "Q1": 28
+  "Q1": 28,
+  "Q2": 12
  },
  "hits": [
   {
@@ -189,9 +190,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0308527",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-56925"
+   ]
   },
   {
    "bibcode": "2003A&A...412..185C",
@@ -210,9 +215,39 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-20298+4011",
+    "msx6c-g026-4700+00-0207",
+    "v481-sct"
+   ]
+  },
+  {
+   "bibcode": "2003A&A...412..767R",
+   "title": "Search for molecular emission from V838 Monocerotis",
+   "year": 2003,
+   "authors": [
+    "Rushton, M. T.",
+    "Coulson, I. M.",
+    "Evans, A."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "412",
+   "page": "767",
+   "doi": "10.1051/0004-6361:20031476",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2003AJ....125..260B",
@@ -293,9 +328,41 @@
    "doctype": "article",
    "arxiv": "astro-ph/0301238",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "eta-car",
+    "mu-cep",
+    "my-cep",
+    "rho-cas"
+   ]
+  },
+  {
+   "bibcode": "2003ApJ...587L.105S",
+   "title": "Numerous Proplyd Candidates in the Harsh Environment of the Carina Nebula",
+   "year": 2003,
+   "authors": [
+    "Smith, Nathan",
+    "Bally, John",
+    "Morse, Jon A."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "587",
+   "page": "L105",
+   "doi": "10.1086/375312",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2003ApJ...594..605L",
@@ -340,6 +407,31 @@
    "phase": 1
   },
   {
+   "bibcode": "2003ApJ...598L..31B",
+   "title": "Remarkable Changes in the Near-Infrared Spectrum of the Nova-like Variable V4332 Sagittarii",
+   "year": 2003,
+   "authors": [
+    "Banerjee, Dipankar P. K.",
+    "Varricatt, Watson P.",
+    "Ashok, Nagarhalli M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "598",
+   "page": "L31",
+   "doi": "10.1086/380389",
+   "doctype": "article",
+   "arxiv": "astro-ph/0310088",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr",
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2003ApJS..144...21R",
    "title": "Synthetic High-Resolution Line Spectra of Star-forming Galaxies below 1200 Å",
    "year": 2003,
@@ -380,6 +472,52 @@
    "phase": 1
   },
   {
+   "bibcode": "2003AsUAI...2...65D",
+   "title": "Sorveglianza spettroscopica di stelle variabili luminose",
+   "year": 2003,
+   "authors": [
+    "Dalmeri, Italo",
+    "Favero, Giancarlo"
+   ],
+   "n_authors": 2,
+   "pub": "Astronomia. La rivista dell' Unione Astrofili Italiani",
+   "volume": "2",
+   "page": "65",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "2003BASI...31..181B",
+   "title": "IR Spectroscopy of Nova-like Sources",
+   "year": 2003,
+   "authors": [
+    "Banerjee, D. P. K.",
+    "Ashok, N. M."
+   ],
+   "n_authors": 2,
+   "pub": "Bulletin of the Astronomical Society of India",
+   "volume": "31",
+   "page": "181",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2003KFNTS...4..197C",
    "title": "Wolf-Rayet stars, neutron stars, and black holes in binary systems",
    "year": 2003,
@@ -418,6 +556,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2003MNRAS.340.1173B",
+   "title": "Galactic environment and the 10-μm silicate feature of young stellar objects",
+   "year": 2003,
+   "authors": [
+    "Bowey, J. E.",
+    "Adamson, A. J.",
+    "Yates, J. A."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "340",
+   "page": "1173",
+   "doi": "10.1046/j.1365-8711.2003.06369.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mu-cep"
+   ]
   },
   {
    "bibcode": "2003MNRAS.341..299D",
@@ -481,6 +643,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2003MNRAS.343.1054E",
+   "title": "V838 Mon: an L supergiant?",
+   "year": 2003,
+   "authors": [
+    "Evans, A.",
+    "Geballe, T. R.",
+    "Rushton, M. T."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "343",
+   "page": "1054",
+   "doi": "10.1046/j.1365-8711.2003.06755.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2003MNRAS.344....1M",
    "title": "The radially expanding molecular outflow of VX Sagittarii",
    "year": 2003,
@@ -497,9 +683,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2003MNRAS.345..111C",
@@ -584,6 +774,35 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2003PhRvL..90a1101J",
+   "title": "Radiative Cycle with Stimulated Emission from Atoms and Ions in an Astrophysical Plasma",
+   "year": 2003,
+   "authors": [
+    "Johansson, S.",
+    "Letokhov, V. S."
+   ],
+   "n_authors": 2,
+   "pub": "Physical Review Letters",
+   "volume": "90",
+   "page": "011101",
+   "doi": "10.1103/PhysRevLett.90.011101",
+   "doctype": "article",
+   "arxiv": "astro-ph/0212382",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

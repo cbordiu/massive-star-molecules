@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T20:17:26+00:00",
  "counts": {
-  "Q1": 42
+  "Q1": 42,
+  "Q2": 19
  },
  "hits": [
   {
@@ -45,9 +46,13 @@
    "doctype": "article",
    "arxiv": "1410.1622",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2015A&A...574A.139W",
@@ -66,9 +71,14 @@
    "doctype": "article",
    "arxiv": "1501.03362",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420",
+    "wray-15-1676"
+   ]
   },
   {
    "bibcode": "2015A&A...575A..34M",
@@ -108,9 +118,14 @@
    "doctype": "article",
    "arxiv": "1501.01560",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-95687",
+    "v602-car"
+   ]
   },
   {
    "bibcode": "2015A&A...575A..87F",
@@ -134,6 +149,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2015A&A...576A.113Z",
+   "title": "Stellar substructures in the solar neighbourhood . IV. Kinematic Group 1 in the Geneva-Copenhagen survey",
+   "year": 2015,
+   "authors": [
+    "Ženovienė, R.",
+    "Tautvaišienė, G.",
+    "Nordström, B."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "576",
+   "page": "A113",
+   "doi": "10.1051/0004-6361/201425088",
+   "doctype": "article",
+   "arxiv": "1501.06401",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2015A&A...577A..48W",
    "title": "Three-dimensional simulations of core-collapse supernovae: from shock revival to shock breakout",
    "year": 2015,
@@ -153,6 +192,55 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2015A&A...578A..75T",
+   "title": "VLT/UVES spectroscopy of V4332 Sagittarii in 2005: The best view on a decade-old stellar-merger remnant",
+   "year": 2015,
+   "authors": [
+    "Tylenda, R.",
+    "Górny, S. K.",
+    "Kamiński, T."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "578",
+   "page": "A75",
+   "doi": "10.1051/0004-6361/201425592",
+   "doctype": "article",
+   "arxiv": "1412.7822",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
+  },
+  {
+   "bibcode": "2015A&A...580A..34K",
+   "title": "Post-outburst spectra of a stellar-merger remnant of V1309 Scorpii: from a twin of V838 Monocerotis to a clone of V4332 Sagittarii",
+   "year": 2015,
+   "authors": [
+    "Kamiński, T.",
+    "Mason, E.",
+    "Tylenda, R."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "580",
+   "page": "A34",
+   "doi": "10.1051/0004-6361/201526212",
+   "doctype": "article",
+   "arxiv": "1504.03421",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr",
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2015A&A...580A..50L",
@@ -253,9 +341,36 @@
    "doctype": "article",
    "arxiv": "1509.07421",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-dor"
+   ]
+  },
+  {
+   "bibcode": "2015A&A...584A..26B",
+   "title": "Cosmography of OB stars in the solar neighbourhood",
+   "year": 2015,
+   "authors": [
+    "Bouy, H.",
+    "Alves, J."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "584",
+   "page": "A26",
+   "doi": "10.1051/0004-6361/201527058",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2015A&A...584A..27H",
@@ -295,9 +410,13 @@
    "doctype": "article",
    "arxiv": "1409.7550",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mwc-137"
+   ]
   },
   {
    "bibcode": "2015AJ....149...57M",
@@ -363,6 +482,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2015ApJ...799L..21W",
+   "title": "Star Formation in Ultrafaint Dwarfs: Continuous or Single-Age Bursts?",
+   "year": 2015,
+   "authors": [
+    "Webster, David",
+    "Bland-Hawthorn, Joss",
+    "Sutherland, Ralph"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "799",
+   "page": "L21",
+   "doi": "10.1088/2041-8205/799/2/L21",
+   "doctype": "article",
+   "arxiv": "1501.02799",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2015ApJ...800....4M",
    "title": "Constraints on the Surface Magnetic Fields and Age of a Cool Hypergiant: XMM-Newton X-Ray Observations of VY CMa",
    "year": 2015,
@@ -379,9 +522,13 @@
    "doctype": "article",
    "arxiv": "1412.5120",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2015ApJ...800L..20K",
@@ -400,9 +547,16 @@
    "doctype": "article",
    "arxiv": "1501.07063",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "cd-57-3107",
+    "cpd-52-9243",
+    "hd-327083",
+    "l-pup"
+   ]
   },
   {
    "bibcode": "2015ApJ...803...14P",
@@ -468,6 +622,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2015ApJ...805L..18W",
+   "title": "A Luminous Red Nova in M31 and its Progenitor System",
+   "year": 2015,
+   "authors": [
+    "Williams, S. C.",
+    "Darnley, M. J.",
+    "Bode, M. F."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "805",
+   "page": "L18",
+   "doi": "10.1088/2041-8205/805/2/L18",
+   "doctype": "article",
+   "arxiv": "1504.07747",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2015ApJ...806...21D",
    "title": "Red Supergiants as Cosmic Abundance Probes: The Magellanic Clouds",
    "year": 2015,
@@ -506,6 +684,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2015ApJ...814..109B",
+   "title": "Evolution of the Dust in V4332 Sagittarii",
+   "year": 2015,
+   "authors": [
+    "Banerjee, Dipankar. P. K.",
+    "Nuth, Joseph A., III",
+    "Misselt, Karl A."
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "814",
+   "page": "109",
+   "doi": "10.1088/0004-637X/814/2/109",
+   "doctype": "article",
+   "arxiv": "1510.05074",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
   },
   {
    "bibcode": "2015AstL...41..351U",
@@ -631,6 +833,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2015MNRAS.447.2404P",
+   "title": "Chemical abundances of solar neighbourhood RR Lyrae stars",
+   "year": 2015,
+   "authors": [
+    "Pancino, E.",
+    "Britavskiy, N.",
+    "Romano, D."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "447",
+   "page": "2404",
+   "doi": "10.1093/mnras/stu2616",
+   "doctype": "article",
+   "arxiv": "1412.4580",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2015MNRAS.447.3115J",
    "title": "Code dependencies of pre-supernova evolution and nucleosynthesis in massive stars: evolution to the end of core helium burning",
    "year": 2015,
@@ -709,9 +935,37 @@
    "doctype": "article",
    "arxiv": "1504.04526",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "as-374"
+   ]
+  },
+  {
+   "bibcode": "2015MNRAS.451.3801C",
+   "title": "Novalike cataclysmic variables are significant radio emitters",
+   "year": 2015,
+   "authors": [
+    "Coppejans, Deanne L.",
+    "Körding, Elmar G.",
+    "Miller-Jones, James C. A."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "451",
+   "page": "3801",
+   "doi": "10.1093/mnras/stv1225",
+   "doctype": "article",
+   "arxiv": "1506.00003",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
   },
   {
    "bibcode": "2015MNRAS.452.1764R",
@@ -777,6 +1031,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2015PASJ...67...35A",
+   "title": "The Very precise Echelle SpectroPolarimeter on the Araki telescope (VESPolA)",
+   "year": 2015,
+   "authors": [
+    "Arasaki, Takayuki",
+    "Ikeda, Yuji",
+    "Shinnaka, Yoshiharu"
+   ],
+   "n_authors": 6,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "67",
+   "page": "35",
+   "doi": "10.1093/pasj/psv004",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "2015PASJ...67...90T",
    "title": "The Central Molecular Zone in H<SUP>13</SUP>CO<SUP>+</SUP> and thermal SiO emission lines",
    "year": 2015,
@@ -796,6 +1074,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2015PASJ...67...95N",
+   "title": "Methanol observation of IRAS 19312+1950: A possible new type of class I methanol maser",
+   "year": 2015,
+   "authors": [
+    "Nakashima, Jun-ichi",
+    "Sobolev, Andrej M.",
+    "Salii, Svetlana V."
+   ],
+   "n_authors": 6,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "67",
+   "page": "95",
+   "doi": "10.1093/pasj/psv064",
+   "doctype": "article",
+   "arxiv": "1506.06551",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
   },
   {
    "bibcode": "2015PASJ...67..116P",
@@ -880,5 +1182,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

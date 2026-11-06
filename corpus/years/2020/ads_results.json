@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:21+00:00",
  "counts": {
-  "Q1": 41
+  "Q1": 41,
+  "Q2": 17
  },
  "hits": [
   {
@@ -45,9 +46,13 @@
    "doctype": "article",
    "arxiv": "2002.09243",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "v602-car"
+   ]
   },
   {
    "bibcode": "2020A&A...636A.104B",
@@ -92,6 +97,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2020A&A...638A..17O",
+   "title": "SiO maser astrometry of the red transient V838 Monocerotis",
+   "year": 2020,
+   "authors": [
+    "Ortiz-León, Gisela N.",
+    "Menten, Karl M.",
+    "Kamiński, Tomasz"
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "638",
+   "page": "A17",
+   "doi": "10.1051/0004-6361/202037712",
+   "doctype": "article",
+   "arxiv": "2004.01488",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2020A&A...638A..19B",
    "title": "Submillimetre water masers at 437, 439, 471, and 474 GHz towards evolved stars. APEX observations and radiative transfer modelling",
    "year": 2020,
@@ -131,6 +160,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2020A&A...638A.154K",
+   "title": "The HR 1614 moving group is not a dissolving cluster",
+   "year": 2020,
+   "authors": [
+    "Kushniruk, Iryna",
+    "Bensby, Thomas",
+    "Feltzing, Sofia"
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "638",
+   "page": "A154",
+   "doi": "10.1051/0004-6361/202037923",
+   "doctype": "article",
+   "arxiv": "2005.05054",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
   },
   {
    "bibcode": "2020A&A...639A.116Y",
@@ -259,6 +312,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2020AJ....160..145H",
+   "title": "Exploring the Mass-loss Histories of the Red Supergiants",
+   "year": 2020,
+   "authors": [
+    "Humphreys, Roberta M.",
+    "Helmel, Greta",
+    "Jones, Terry J."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "160",
+   "page": "145",
+   "doi": "10.3847/1538-3881/abab15",
+   "doctype": "article",
+   "arxiv": "2008.01108",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "my-cep"
+   ]
+  },
+  {
    "bibcode": "2020ApJ...888..111O",
    "title": "Matter Mixing in Aspherical Core-collapse Supernovae: Three-dimensional Simulations with Single-star and Binary Merger Progenitor Models for SN 1987A",
    "year": 2020,
@@ -338,9 +415,13 @@
    "doctype": "article",
    "arxiv": "2002.11053",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2020ApJ...893...37R",
@@ -362,6 +443,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...897L..33J",
+   "title": "The Ionized Warped Disk and Disk Wind of the Massive Protostar Monoceros R2-IRS2 Seen with ALMA",
+   "year": 2020,
+   "authors": [
+    "Jiménez-Serra, Izaskun",
+    "Báez-Rubio, Alejandro",
+    "Martín-Pintado, Jesús"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "897",
+   "page": "L33",
+   "doi": "10.3847/2041-8213/aba050",
+   "doctype": "article",
+   "arxiv": "2006.15853",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2020ApJ...898...80Y",
@@ -464,9 +569,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "fmr2006-12"
+   ]
   },
   {
    "bibcode": "2020ApJ...904...34H",
@@ -506,9 +615,13 @@
    "doctype": "article",
    "arxiv": "2010.06485",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2020ApJ...905...34H",
@@ -527,9 +640,13 @@
    "doctype": "article",
    "arxiv": "2011.05982",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2020CoBAO..67..232P",
@@ -630,9 +747,13 @@
    "doctype": "article",
    "arxiv": "2002.07780",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2020MNRAS.494...97S",
@@ -672,9 +793,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-86161"
+   ]
   },
   {
    "bibcode": "2020MNRAS.495.2564J",
@@ -776,9 +901,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2020MNRAS.498.1638K",
@@ -802,6 +931,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2020MNRAS.499.2493A",
+   "title": "η Carinae: high angular resolution continuum, H30α and He30α ALMA images",
+   "year": 2020,
+   "authors": [
+    "Abraham, Zulema",
+    "Beaklini, Pedro P. B.",
+    "Cox, Pierre"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "499",
+   "page": "2493",
+   "doi": "10.1093/mnras/staa2907",
+   "doctype": "article",
+   "arxiv": "2009.10829",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2020MNRAS.499.5269G",
    "title": "Eta carinae and the homunculus: far infrared/submillimetre spectral lines detected with the Herschel Space Observatory",
    "year": 2020,
@@ -818,9 +971,13 @@
    "doctype": "article",
    "arxiv": "2010.02351",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2020MNRAS.499L.116H",
@@ -839,9 +996,13 @@
    "doctype": "article",
    "arxiv": "2010.00983",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-117688"
+   ]
   },
   {
    "bibcode": "2020Natur.587..387H",
@@ -863,6 +1024,60 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2020RAA....20..192S",
+   "title": "Observational characteristics of SiO masers around VX Sgr",
+   "year": 2020,
+   "authors": [
+    "Su, Jiang-Bo",
+    "Shen, Zhi-Qiang",
+    "Chen, Xi"
+   ],
+   "n_authors": 6,
+   "pub": "Research in Astronomy and Astrophysics",
+   "volume": "20",
+   "page": "192",
+   "doi": "10.1088/1674-4527/20/12/192",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "2020TJAA....1S.135A",
+   "title": "Chemical Abundance Analysis of HD 33266 and 6 Cas",
+   "year": 2020,
+   "authors": [
+    "Avcı, Zeynep",
+    "Kılıçoğlu, Tolgahan",
+    "Elmaslı, Aslı"
+   ],
+   "n_authors": 7,
+   "pub": "Turkish Journal of Astronomy and Astrophysics",
+   "volume": "1",
+   "page": "135",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "6-cas"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

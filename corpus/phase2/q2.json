@@ -1,0 +1,4094 @@
+{
+ "query_version": 5,
+ "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+ "run": "2026-11-06T09:25:19+00:00",
+ "years": "1975-2026",
+ "stars": {
+  "2mass-j00451346+4132332": {
+   "names": [
+    "2MASS J00451346+4132332",
+    "M31-2014-DS1"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J00451346+4132332": 0,
+    "M31-2014-DS1": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J00451346+4132332\" OR \"M31-2014-DS1\") OR abs:(\"2MASS J00451346+4132332\" OR \"M31-2014-DS1\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j16470540-4550367": {
+   "names": [
+    "2MASS J16470540-4550367",
+    "Westerlund 1 W 26"
+   ],
+   "context": [
+    "W 26"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "W 26": "one letter and a number"
+   },
+   "name_hits": {
+    "2MASS J16470540-4550367": 0,
+    "Westerlund 1 W 26": 0,
+    "W 26": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J16470540-4550367\" OR \"Westerlund 1 W 26\") OR abs:(\"2MASS J16470540-4550367\" OR \"Westerlund 1 W 26\") OR ((title:(\"W 26\") OR abs:(\"W 26\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j16470892-4549585": {
+   "names": [
+    "2MASS J16470892-4549585",
+    "Westerlund 1 W 75"
+   ],
+   "context": [
+    "W 75"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "W 75": "one letter and a number"
+   },
+   "name_hits": {
+    "2MASS J16470892-4549585": 0,
+    "Westerlund 1 W 75": 0,
+    "W 75": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J16470892-4549585\" OR \"Westerlund 1 W 75\") OR abs:(\"2MASS J16470892-4549585\" OR \"Westerlund 1 W 75\") OR ((title:(\"W 75\") OR abs:(\"W 75\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18075072-2004092": {
+   "names": [
+    "2MASS J18075072-2004092",
+    "CTC2004 64"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18075072-2004092": 0,
+    "CTC2004 64": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18075072-2004092\" OR \"CTC2004 64\") OR abs:(\"2MASS J18075072-2004092\" OR \"CTC2004 64\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18083734-1950053": {
+   "names": [
+    "2MASS J18083734-1950053",
+    "CTC2004 70"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18083734-1950053": 0,
+    "CTC2004 70": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18083734-1950053\" OR \"CTC2004 70\") OR abs:(\"2MASS J18083734-1950053\" OR \"CTC2004 70\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18093749-1928271": {
+   "names": [
+    "2MASS J18093749-1928271",
+    "CTC2004 74"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18093749-1928271": 0,
+    "CTC2004 74": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18093749-1928271\" OR \"CTC2004 74\") OR abs:(\"2MASS J18093749-1928271\" OR \"CTC2004 74\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18145309-1700513": {
+   "names": [
+    "2MASS J18145309-1700513",
+    "CTC2004 97"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18145309-1700513": 0,
+    "CTC2004 97": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18145309-1700513\" OR \"CTC2004 97\") OR abs:(\"2MASS J18145309-1700513\" OR \"CTC2004 97\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18163818-1623339": {
+   "names": [
+    "2MASS J18163818-1623339",
+    "CTC2004 121"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18163818-1623339": 0,
+    "CTC2004 121": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18163818-1623339\" OR \"CTC2004 121\") OR abs:(\"2MASS J18163818-1623339\" OR \"CTC2004 121\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18165596-1609543": {
+   "names": [
+    "2MASS J18165596-1609543",
+    "CTC2004 125"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18165596-1609543": 0,
+    "CTC2004 125": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18165596-1609543\" OR \"CTC2004 125\") OR abs:(\"2MASS J18165596-1609543\" OR \"CTC2004 125\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18180530-1557193": {
+   "names": [
+    "2MASS J18180530-1557193",
+    "CTC2004 152"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18180530-1557193": 0,
+    "CTC2004 152": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18180530-1557193\" OR \"CTC2004 152\") OR abs:(\"2MASS J18180530-1557193\" OR \"CTC2004 152\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18251119-1228401": {
+   "names": [
+    "2MASS J18251119-1228401",
+    "CTC2004 184"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18251119-1228401": 0,
+    "CTC2004 184": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18251119-1228401\" OR \"CTC2004 184\") OR abs:(\"2MASS J18251119-1228401\" OR \"CTC2004 184\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18273907-1139230": {
+   "names": [
+    "2MASS J18273907-1139230",
+    "CTC2004 194"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18273907-1139230": 0,
+    "CTC2004 194": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18273907-1139230\" OR \"CTC2004 194\") OR abs:(\"2MASS J18273907-1139230\" OR \"CTC2004 194\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18380129-0652519": {
+   "names": [
+    "2MASS J18380129-0652519",
+    "FMR2006 16"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18380129-0652519": 0,
+    "FMR2006 16": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18380129-0652519\" OR \"FMR2006 16\") OR abs:(\"2MASS J18380129-0652519\" OR \"FMR2006 16\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18391838-0600383": {
+   "names": [
+    "2MASS J18391838-0600383",
+    "Stephenson 2 DFK 6"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18391838-0600383": 0,
+    "Stephenson 2 DFK 6": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18391838-0600383\" OR \"Stephenson 2 DFK 6\") OR abs:(\"2MASS J18391838-0600383\" OR \"Stephenson 2 DFK 6\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18391952-0559194": {
+   "names": [
+    "2MASS J18391952-0559194",
+    "Stephenson 2 DFK 19"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18391952-0559194": 0,
+    "Stephenson 2 DFK 19": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18391952-0559194\" OR \"Stephenson 2 DFK 19\") OR abs:(\"2MASS J18391952-0559194\" OR \"Stephenson 2 DFK 19\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18392253-0600084": {
+   "names": [
+    "2MASS J18392253-0600084",
+    "Stephenson 2 DFK 18"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18392253-0600084": 0,
+    "Stephenson 2 DFK 18": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18392253-0600084\" OR \"Stephenson 2 DFK 18\") OR abs:(\"2MASS J18392253-0600084\" OR \"Stephenson 2 DFK 18\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18392397-0603072": {
+   "names": [
+    "2MASS J18392397-0603072",
+    "Stephenson 2 DFK 16"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18392397-0603072": 0,
+    "Stephenson 2 DFK 16": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18392397-0603072\" OR \"Stephenson 2 DFK 16\") OR abs:(\"2MASS J18392397-0603072\" OR \"Stephenson 2 DFK 16\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18452006-0322471": {
+   "names": [
+    "2MASS J18452006-0322471",
+    "CND2009 S8"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452006-0322471": 0,
+    "CND2009 S8": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452006-0322471\" OR \"CND2009 S8\") OR abs:(\"2MASS J18452006-0322471\" OR \"CND2009 S8\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18452326-0323441": {
+   "names": [
+    "2MASS J18452326-0323441",
+    "CND2009 S5"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452326-0323441": 0,
+    "CND2009 S5": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452326-0323441\" OR \"CND2009 S5\") OR abs:(\"2MASS J18452326-0323441\" OR \"CND2009 S5\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18452360-0324139": {
+   "names": [
+    "2MASS J18452360-0324139",
+    "CND2009 S1"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452360-0324139": 0,
+    "CND2009 S1": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452360-0324139\" OR \"CND2009 S1\") OR abs:(\"2MASS J18452360-0324139\" OR \"CND2009 S1\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18452418-0323473": {
+   "names": [
+    "2MASS J18452418-0323473",
+    "CND2009 S7"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452418-0323473": 0,
+    "CND2009 S7": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452418-0323473\" OR \"CND2009 S7\") OR abs:(\"2MASS J18452418-0323473\" OR \"CND2009 S7\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18452434-0322421": {
+   "names": [
+    "2MASS J18452434-0322421",
+    "CND2009 S3"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452434-0322421": 0,
+    "CND2009 S3": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452434-0322421\" OR \"CND2009 S3\") OR abs:(\"2MASS J18452434-0322421\" OR \"CND2009 S3\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18452531-0323011": {
+   "names": [
+    "2MASS J18452531-0323011",
+    "CND2009 S4"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452531-0323011": 0,
+    "CND2009 S4": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452531-0323011\" OR \"CND2009 S4\") OR abs:(\"2MASS J18452531-0323011\" OR \"CND2009 S4\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18452654-0323353": {
+   "names": [
+    "2MASS J18452654-0323353",
+    "CND2009 S2"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452654-0323353": 0,
+    "CND2009 S2": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452654-0323353\" OR \"CND2009 S2\") OR abs:(\"2MASS J18452654-0323353\" OR \"CND2009 S2\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18452813-0322546": {
+   "names": [
+    "2MASS J18452813-0322546",
+    "CND2009 S9"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452813-0322546": 0,
+    "CND2009 S9": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452813-0322546\" OR \"CND2009 S9\") OR abs:(\"2MASS J18452813-0322546\" OR \"CND2009 S9\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "2mass-j18452902-0322374": {
+   "names": [
+    "2MASS J18452902-0322374",
+    "CND2009 S14"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452902-0322374": 0,
+    "CND2009 S14": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452902-0322374\" OR \"CND2009 S14\") OR abs:(\"2MASS J18452902-0322374\" OR \"CND2009 S14\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "6-cas": {
+   "names": [
+    "6 Cas",
+    "MWC 663"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "6 Cas": 3,
+    "MWC 663": 0
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"6 Cas\" OR \"MWC 663\") OR abs:(\"6 Cas\" OR \"MWC 663\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ad-per": {
+   "names": [
+    "AD Per",
+    "HD 14270",
+    "IRAS 02169+5645",
+    "IRC +60082"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "AD Per": 0,
+    "HD 14270": 0,
+    "IRAS 02169+5645": 0,
+    "IRC +60082": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"AD Per\" OR \"HD 14270\" OR \"IRAS 02169+5645\" OR \"IRC +60082\") OR abs:(\"AD Per\" OR \"HD 14270\" OR \"IRAS 02169+5645\" OR \"IRC +60082\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ag-car": {
+   "names": [
+    "AG Car",
+    "AG Carinae",
+    "MWC 216"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "AG Car": 12,
+    "AG Carinae": 12,
+    "MWC 216": 0
+   },
+   "hits": 12,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"AG Car\" OR \"AG Carinae\" OR \"MWC 216\") OR abs:(\"AG Car\" OR \"AG Carinae\" OR \"MWC 216\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ah-sco": {
+   "names": [
+    "AH Sco",
+    "HD 155161",
+    "HIP 84071",
+    "IRAS 17080-3215",
+    "IRC -30282"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "AH Sco": 6,
+    "HD 155161": 0,
+    "HIP 84071": 0,
+    "IRAS 17080-3215": 0,
+    "IRC -30282": 0
+   },
+   "hits": 6,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"AH Sco\" OR \"HD 155161\" OR \"HIP 84071\" OR \"IRAS 17080-3215\" OR \"IRC -30282\") OR abs:(\"AH Sco\" OR \"HD 155161\" OR \"HIP 84071\" OR \"IRAS 17080-3215\" OR \"IRC -30282\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "alf-her": {
+   "names": [
+    "HIP 84345",
+    "alf Her",
+    "α Her"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HIP 84345": 0,
+    "alf Her": 35,
+    "α Her": 35
+   },
+   "hits": 35,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HIP 84345\" OR \"alf Her\" OR \"α Her\") OR abs:(\"HIP 84345\" OR \"alf Her\" OR \"α Her\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "alf-ori": {
+   "names": [
+    "Alpha Ori",
+    "Betelgeuse",
+    "alf Ori",
+    "α Ori",
+    "α Orionis"
+   ],
+   "context": [],
+   "left_out": {
+    "a Ori": "garbled Greek letter (alpha Ori); matched 'Ori' alone in the probe of 2026-11-04 (3,458 hits)"
+   },
+   "context_reasons": {},
+   "name_hits": {
+    "Alpha Ori": 67,
+    "Betelgeuse": 53,
+    "alf Ori": 67,
+    "α Ori": 67,
+    "α Orionis": 67
+   },
+   "hits": 105,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Alpha Ori\" OR \"Betelgeuse\" OR \"alf Ori\" OR \"α Ori\" OR \"α Orionis\") OR abs:(\"Alpha Ori\" OR \"Betelgeuse\" OR \"alf Ori\" OR \"α Ori\" OR \"α Orionis\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "alf-sco": {
+   "names": [
+    "Alpha Sco",
+    "alf Sco",
+    "α Sco"
+   ],
+   "context": [
+    "Antares"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "Antares": "also the ANTARES neutrino telescope (probe of 2026-11-04)"
+   },
+   "name_hits": {
+    "Alpha Sco": 14,
+    "alf Sco": 14,
+    "α Sco": 14,
+    "Antares": 4
+   },
+   "hits": 15,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Alpha Sco\" OR \"alf Sco\" OR \"α Sco\") OR abs:(\"Alpha Sco\" OR \"alf Sco\" OR \"α Sco\") OR ((title:(\"Antares\") OR abs:(\"Antares\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "amb2011-hii-3520": {
+   "names": [
+    "J00452257+4150346",
+    "[AMB2011] HII 3520"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "J00452257+4150346": 1,
+    "[AMB2011] HII 3520": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"J00452257+4150346\" OR \"[AMB2011] HII 3520\") OR abs:(\"J00452257+4150346\" OR \"[AMB2011] HII 3520\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "as-320": {
+   "names": [
+    "EM* AS 320",
+    "HIP 91911"
+   ],
+   "context": [
+    "AS 320"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "AS 320": "led by an ADS stopword (matched exactly)"
+   },
+   "name_hits": {
+    "EM* AS 320": 0,
+    "HIP 91911": 0,
+    "AS 320": 4
+   },
+   "hits": 4,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"EM* AS 320\" OR \"HIP 91911\") OR abs:(\"EM* AS 320\" OR \"HIP 91911\") OR ((=title:\"AS 320\" OR =abs:\"AS 320\") abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "as-374": {
+   "names": [
+    "EM* AS 374",
+    "Hen 3-1810",
+    "WR 130"
+   ],
+   "context": [
+    "AS 374"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "AS 374": "led by an ADS stopword (matched exactly)"
+   },
+   "name_hits": {
+    "EM* AS 374": 0,
+    "Hen 3-1810": 0,
+    "WR 130": 1,
+    "AS 374": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"EM* AS 374\" OR \"Hen 3-1810\" OR \"WR 130\") OR abs:(\"EM* AS 374\" OR \"Hen 3-1810\" OR \"WR 130\") OR ((=title:\"AS 374\" OR =abs:\"AS 374\") abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "as-501": {
+   "names": [
+    "EM* AS 501",
+    "GL 2999",
+    "HIP 113373",
+    "IRAS 22556+5833"
+   ],
+   "context": [
+    "AS 501"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "AS 501": "led by an ADS stopword (matched exactly)"
+   },
+   "name_hits": {
+    "EM* AS 501": 0,
+    "GL 2999": 1,
+    "HIP 113373": 0,
+    "IRAS 22556+5833": 0,
+    "AS 501": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"EM* AS 501\" OR \"GL 2999\" OR \"HIP 113373\" OR \"IRAS 22556+5833\") OR abs:(\"EM* AS 501\" OR \"GL 2999\" OR \"HIP 113373\" OR \"IRAS 22556+5833\") OR ((=title:\"AS 501\" OR =abs:\"AS 501\") abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ba-1-425": {
+   "names": [
+    "BA 1-425",
+    "J00404307+4108459"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BA 1-425": 0,
+    "J00404307+4108459": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BA 1-425\" OR \"J00404307+4108459\") OR abs:(\"BA 1-425\" OR \"J00404307+4108459\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ba-1-47": {
+   "names": [
+    "BA 1-47",
+    "J00441709+4119273"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BA 1-47": 0,
+    "J00441709+4119273": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BA 1-47\" OR \"J00441709+4119273\") OR abs:(\"BA 1-47\" OR \"J00441709+4119273\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ba-1-558": {
+   "names": [
+    "BA 1-558",
+    "J004320.97+414039.6"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BA 1-558": 0,
+    "J004320.97+414039.6": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BA 1-558\" OR \"J004320.97+414039.6\") OR abs:(\"BA 1-558\" OR \"J004320.97+414039.6\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ba-1-621": {
+   "names": [
+    "BA 1-621",
+    "J004415.00+420156.2"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BA 1-621": 0,
+    "J004415.00+420156.2": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BA 1-621\" OR \"J004415.00+420156.2\") OR abs:(\"BA 1-621\" OR \"J004415.00+420156.2\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "basw-19": {
+   "names": [
+    "BASW 19",
+    "J00433308+4112103"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BASW 19": 0,
+    "J00433308+4112103": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BASW 19\" OR \"J00433308+4112103\") OR abs:(\"BASW 19\" OR \"J00433308+4112103\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "bd+14-3887": {
+   "names": [
+    "BD+14 3887",
+    "Hen 3-1745",
+    "MWC 314"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BD+14 3887": 0,
+    "Hen 3-1745": 0,
+    "MWC 314": 2
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BD+14 3887\" OR \"Hen 3-1745\" OR \"MWC 314\") OR abs:(\"BD+14 3887\" OR \"Hen 3-1745\" OR \"MWC 314\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "bi-cru": {
+   "names": [
+    "BI Cru",
+    "Hen 3-782",
+    "IRAS 12206-6221"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BI Cru": 6,
+    "Hen 3-782": 0,
+    "IRAS 12206-6221": 0
+   },
+   "hits": 6,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BI Cru\" OR \"Hen 3-782\" OR \"IRAS 12206-6221\") OR abs:(\"BI Cru\" OR \"Hen 3-782\" OR \"IRAS 12206-6221\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "bsd96-1": {
+   "names": [
+    "BSD96 1",
+    "[BSD96] 1"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BSD96 1": 0,
+    "[BSD96] 1": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BSD96 1\" OR \"[BSD96] 1\") OR abs:(\"BSD96 1\" OR \"[BSD96] 1\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "bsd96-14": {
+   "names": [
+    "BSD96 14",
+    "[BSD96] 14"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BSD96 14": 0,
+    "[BSD96] 14": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BSD96 14\" OR \"[BSD96] 14\") OR abs:(\"BSD96 14\" OR \"[BSD96] 14\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "bsd96-79": {
+   "names": [
+    "BSD96 79",
+    "[BSD96] 79"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BSD96 79": 0,
+    "[BSD96] 79": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BSD96 79\" OR \"[BSD96] 79\") OR abs:(\"BSD96 79\" OR \"[BSD96] 79\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "bu-per": {
+   "names": [
+    "BU Per",
+    "IRAS 02153+5711",
+    "IRC +60078"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BU Per": 0,
+    "IRAS 02153+5711": 0,
+    "IRC +60078": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BU Per\" OR \"IRAS 02153+5711\" OR \"IRC +60078\") OR abs:(\"BU Per\" OR \"IRAS 02153+5711\" OR \"IRC +60078\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "case-176": {
+   "names": [
+    "AFGL 2233",
+    "Case 176",
+    "IRAS 18398-0220",
+    "IRC +00365"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "AFGL 2233": 2,
+    "Case 176": 0,
+    "IRAS 18398-0220": 0,
+    "IRC +00365": 1
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"AFGL 2233\" OR \"Case 176\" OR \"IRAS 18398-0220\" OR \"IRC +00365\") OR abs:(\"AFGL 2233\" OR \"Case 176\" OR \"IRAS 18398-0220\" OR \"IRC +00365\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "case-181": {
+   "names": [
+    "Case 181",
+    "IRAS 19008+0726",
+    "IRC +10401",
+    "IRC+10401",
+    "RAFGL 2310"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Case 181": 0,
+    "IRAS 19008+0726": 0,
+    "IRC +10401": 3,
+    "IRC+10401": 3,
+    "RAFGL 2310": 0
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Case 181\" OR \"IRAS 19008+0726\" OR \"IRC +10401\" OR \"IRC+10401\" OR \"RAFGL 2310\") OR abs:(\"Case 181\" OR \"IRAS 19008+0726\" OR \"IRC +10401\" OR \"IRC+10401\" OR \"RAFGL 2310\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "cd-33-12241": {
+   "names": [
+    "CD-33 12241",
+    "Cl Trumpler 27 1",
+    "IRAS 17328-3327"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "CD-33 12241": 0,
+    "Cl Trumpler 27 1": 0,
+    "IRAS 17328-3327": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"CD-33 12241\" OR \"Cl Trumpler 27 1\" OR \"IRAS 17328-3327\") OR abs:(\"CD-33 12241\" OR \"Cl Trumpler 27 1\" OR \"IRAS 17328-3327\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "cd-57-3107": {
+   "names": [
+    "CD-57 3107",
+    "CPD -57°2874",
+    "CPD-57 2874",
+    "Hen 3-394",
+    "IRAS 10136-5736"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "CD-57 3107": 1,
+    "CPD -57°2874": 1,
+    "CPD-57 2874": 1,
+    "Hen 3-394": 0,
+    "IRAS 10136-5736": 0
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"CD-57 3107\" OR \"CPD -57°2874\" OR \"CPD-57 2874\" OR \"Hen 3-394\" OR \"IRAS 10136-5736\") OR abs:(\"CD-57 3107\" OR \"CPD -57°2874\" OR \"CPD-57 2874\" OR \"Hen 3-394\" OR \"IRAS 10136-5736\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ci-cam": {
+   "names": [
+    "CI Cam",
+    "MWC 84"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "CI Cam": 3,
+    "MWC 84": 1
+   },
+   "hits": 4,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"CI Cam\" OR \"MWC 84\") OR abs:(\"CI Cam\" OR \"MWC 84\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ck-car": {
+   "names": [
+    "CK Car",
+    "HD 90382",
+    "IRAS 10226-5956"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "CK Car": 1,
+    "HD 90382": 0,
+    "IRAS 10226-5956": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"CK Car\" OR \"HD 90382\" OR \"IRAS 10226-5956\") OR abs:(\"CK Car\" OR \"HD 90382\" OR \"IRAS 10226-5956\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "cl-stephenson-2-4": {
+   "names": [
+    "Cl Stephenson 2 4",
+    "St2-01",
+    "Stephenson 2 DFK 8"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl Stephenson 2 4": 0,
+    "St2-01": 0,
+    "Stephenson 2 DFK 8": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl Stephenson 2 4\" OR \"St2-01\" OR \"Stephenson 2 DFK 8\") OR abs:(\"Cl Stephenson 2 4\" OR \"St2-01\" OR \"Stephenson 2 DFK 8\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "cl-stephenson-2-5": {
+   "names": [
+    "Cl Stephenson 2 5",
+    "Stephenson 2 DFK 14"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl Stephenson 2 5": 0,
+    "Stephenson 2 DFK 14": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl Stephenson 2 5\" OR \"Stephenson 2 DFK 14\") OR abs:(\"Cl Stephenson 2 5\" OR \"Stephenson 2 DFK 14\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "cl-stephenson-2-9": {
+   "names": [
+    "Cl Stephenson 2 9",
+    "Stephenson 2 DFK 20"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl Stephenson 2 9": 0,
+    "Stephenson 2 DFK 20": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl Stephenson 2 9\" OR \"Stephenson 2 DFK 20\") OR abs:(\"Cl Stephenson 2 9\" OR \"Stephenson 2 DFK 20\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "cpd-52-9243": {
+   "names": [
+    "CPD -52°9243",
+    "CPD-52 9243",
+    "Hen 3-1138",
+    "IRAS 16031-5255"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "CPD -52°9243": 2,
+    "CPD-52 9243": 2,
+    "Hen 3-1138": 0,
+    "IRAS 16031-5255": 0
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"CPD -52°9243\" OR \"CPD-52 9243\" OR \"Hen 3-1138\" OR \"IRAS 16031-5255\") OR abs:(\"CPD -52°9243\" OR \"CPD-52 9243\" OR \"Hen 3-1138\" OR \"IRAS 16031-5255\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "cpd-75-116": {
+   "names": [
+    "CPD-75 116",
+    "IRAS 01432-7455",
+    "IRAS F01432-7455",
+    "LHA 115-S 65"
+   ],
+   "context": [
+    "S 65"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "S 65": "one letter and a number"
+   },
+   "name_hits": {
+    "CPD-75 116": 0,
+    "IRAS 01432-7455": 0,
+    "IRAS F01432-7455": 0,
+    "LHA 115-S 65": 2,
+    "S 65": 2
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"CPD-75 116\" OR \"IRAS 01432-7455\" OR \"IRAS F01432-7455\" OR \"LHA 115-S 65\") OR abs:(\"CPD-75 116\" OR \"IRAS 01432-7455\" OR \"IRAS F01432-7455\" OR \"LHA 115-S 65\") OR ((title:(\"S 65\") OR abs:(\"S 65\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "d33-j013333-2+303344-5": {
+   "names": [
+    "D33 J013333.2+303344.5",
+    "J013333.22+303343.4"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "D33 J013333.2+303344.5": 0,
+    "J013333.22+303343.4": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"D33 J013333.2+303344.5\" OR \"J013333.22+303343.4\") OR abs:(\"D33 J013333.2+303344.5\" OR \"J013333.22+303343.4\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "eps-peg": {
+   "names": [
+    "eps Peg"
+   ],
+   "context": [],
+   "left_out": {
+    "ePeg": "garbled by the text layer of 1994AJ....107..747G (eps Peg)"
+   },
+   "context_reasons": {},
+   "name_hits": {
+    "eps Peg": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"eps Peg\") OR abs:(\"eps Peg\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "eta-car": {
+   "names": [
+    "Eta Carinae",
+    "eta Car",
+    "η Car",
+    "η Carinae"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Eta Carinae": 92,
+    "eta Car": 92,
+    "η Car": 92,
+    "η Carinae": 92
+   },
+   "hits": 92,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Eta Carinae\" OR \"eta Car\" OR \"η Car\" OR \"η Carinae\") OR abs:(\"Eta Carinae\" OR \"eta Car\" OR \"η Car\" OR \"η Carinae\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "eta-per": {
+   "names": [
+    "eta Per"
+   ],
+   "context": [],
+   "left_out": {
+    "rj Per": "garbled by the text layer of 1994AJ....107..747G (eta Per)"
+   },
+   "context_reasons": {},
+   "name_hits": {
+    "eta Per": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"eta Per\") OR abs:(\"eta Per\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-1": {
+   "names": [
+    "FMR2006 1",
+    "[FMR2006] 1"
+   ],
+   "context": [
+    "F01"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F01": "one letter and a number"
+   },
+   "name_hits": {
+    "FMR2006 1": 0,
+    "[FMR2006] 1": 0,
+    "F01": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"FMR2006 1\" OR \"[FMR2006] 1\") OR abs:(\"FMR2006 1\" OR \"[FMR2006] 1\") OR ((title:(\"F01\") OR abs:(\"F01\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-10": {
+   "names": [
+    "[FMR2006] 10"
+   ],
+   "context": [
+    "F10"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F10": "one letter and a number"
+   },
+   "name_hits": {
+    "[FMR2006] 10": 0,
+    "F10": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"[FMR2006] 10\") OR abs:(\"[FMR2006] 10\") OR ((title:(\"F10\") OR abs:(\"F10\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-11": {
+   "names": [
+    "FMR2006 11",
+    "[FMR2006] 11"
+   ],
+   "context": [
+    "F11"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F11": "one letter and a number"
+   },
+   "name_hits": {
+    "FMR2006 11": 0,
+    "[FMR2006] 11": 0,
+    "F11": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"FMR2006 11\" OR \"[FMR2006] 11\") OR abs:(\"FMR2006 11\" OR \"[FMR2006] 11\") OR ((title:(\"F11\") OR abs:(\"F11\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-12": {
+   "names": [
+    "FMR2006 12",
+    "[FMR2006] 12"
+   ],
+   "context": [
+    "F12"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F12": "one letter and a number"
+   },
+   "name_hits": {
+    "FMR2006 12": 0,
+    "[FMR2006] 12": 0,
+    "F12": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"FMR2006 12\" OR \"[FMR2006] 12\") OR abs:(\"FMR2006 12\" OR \"[FMR2006] 12\") OR ((title:(\"F12\") OR abs:(\"F12\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-14": {
+   "names": [
+    "FMR2006 14",
+    "[FMR2006] 14"
+   ],
+   "context": [
+    "F14"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F14": "one letter and a number"
+   },
+   "name_hits": {
+    "FMR2006 14": 0,
+    "[FMR2006] 14": 0,
+    "F14": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"FMR2006 14\" OR \"[FMR2006] 14\") OR abs:(\"FMR2006 14\" OR \"[FMR2006] 14\") OR ((title:(\"F14\") OR abs:(\"F14\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-15": {
+   "names": [
+    "[FMR2006] 15"
+   ],
+   "context": [
+    "F15"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F15": "one letter and a number"
+   },
+   "name_hits": {
+    "[FMR2006] 15": 0,
+    "F15": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"[FMR2006] 15\") OR abs:(\"[FMR2006] 15\") OR ((title:(\"F15\") OR abs:(\"F15\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-2": {
+   "names": [
+    "[FMR2006] 2"
+   ],
+   "context": [
+    "F02"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F02": "one letter and a number"
+   },
+   "name_hits": {
+    "[FMR2006] 2": 0,
+    "F02": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"[FMR2006] 2\") OR abs:(\"[FMR2006] 2\") OR ((title:(\"F02\") OR abs:(\"F02\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-3": {
+   "names": [
+    "FMR2006 3",
+    "[FMR2006] 3"
+   ],
+   "context": [
+    "F03"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F03": "one letter and a number"
+   },
+   "name_hits": {
+    "FMR2006 3": 0,
+    "[FMR2006] 3": 0,
+    "F03": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"FMR2006 3\" OR \"[FMR2006] 3\") OR abs:(\"FMR2006 3\" OR \"[FMR2006] 3\") OR ((title:(\"F03\") OR abs:(\"F03\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-4": {
+   "names": [
+    "FMR2006 4",
+    "[FMR2006] 4"
+   ],
+   "context": [
+    "F04"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F04": "one letter and a number"
+   },
+   "name_hits": {
+    "FMR2006 4": 0,
+    "[FMR2006] 4": 0,
+    "F04": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"FMR2006 4\" OR \"[FMR2006] 4\") OR abs:(\"FMR2006 4\" OR \"[FMR2006] 4\") OR ((title:(\"F04\") OR abs:(\"F04\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-5": {
+   "names": [
+    "[FMR2006] 5"
+   ],
+   "context": [
+    "F05"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F05": "one letter and a number"
+   },
+   "name_hits": {
+    "[FMR2006] 5": 0,
+    "F05": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"[FMR2006] 5\") OR abs:(\"[FMR2006] 5\") OR ((title:(\"F05\") OR abs:(\"F05\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-6": {
+   "names": [
+    "[FMR2006] 6"
+   ],
+   "context": [
+    "F06"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F06": "one letter and a number"
+   },
+   "name_hits": {
+    "[FMR2006] 6": 0,
+    "F06": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"[FMR2006] 6\") OR abs:(\"[FMR2006] 6\") OR ((title:(\"F06\") OR abs:(\"F06\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-7": {
+   "names": [
+    "[FMR2006] 7"
+   ],
+   "context": [
+    "F07"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F07": "one letter and a number"
+   },
+   "name_hits": {
+    "[FMR2006] 7": 0,
+    "F07": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"[FMR2006] 7\") OR abs:(\"[FMR2006] 7\") OR ((title:(\"F07\") OR abs:(\"F07\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-8": {
+   "names": [
+    "[FMR2006] 8"
+   ],
+   "context": [
+    "F08"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F08": "one letter and a number"
+   },
+   "name_hits": {
+    "[FMR2006] 8": 0,
+    "F08": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"[FMR2006] 8\") OR abs:(\"[FMR2006] 8\") OR ((title:(\"F08\") OR abs:(\"F08\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fmr2006-9": {
+   "names": [
+    "[FMR2006] 9"
+   ],
+   "context": [
+    "F09"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F09": "one letter and a number"
+   },
+   "name_hits": {
+    "[FMR2006] 9": 0,
+    "F09": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"[FMR2006] 9\") OR abs:(\"[FMR2006] 9\") OR ((title:(\"F09\") OR abs:(\"F09\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "fz-per": {
+   "names": [
+    "FZ Per",
+    "HD 14330",
+    "IRAS 02174+5655"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "FZ Per": 0,
+    "HD 14330": 0,
+    "IRAS 02174+5655": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"FZ Per\" OR \"HD 14330\" OR \"IRAS 02174+5655\") OR abs:(\"FZ Per\" OR \"HD 14330\" OR \"IRAS 02174+5655\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "gcirs-18": {
+   "names": [
+    "BSD96 109",
+    "GCIRS 18"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BSD96 109": 0,
+    "GCIRS 18": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BSD96 109\" OR \"GCIRS 18\") OR abs:(\"BSD96 109\" OR \"GCIRS 18\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "gcirs-19": {
+   "names": [
+    "BSD96 108",
+    "GCIRS 19"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BSD96 108": 0,
+    "GCIRS 19": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BSD96 108\" OR \"GCIRS 19\") OR abs:(\"BSD96 108\" OR \"GCIRS 19\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "gcirs-22": {
+   "names": [
+    "BSD96 48",
+    "GCIRS 22"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BSD96 48": 0,
+    "GCIRS 22": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BSD96 48\" OR \"GCIRS 22\") OR abs:(\"BSD96 48\" OR \"GCIRS 22\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "gcirs-7": {
+   "names": [
+    "BSD96 66",
+    "GCIRS 7"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "BSD96 66": 0,
+    "GCIRS 7": 3
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"BSD96 66\" OR \"GCIRS 7\") OR abs:(\"BSD96 66\" OR \"GCIRS 7\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "gp-cas": {
+   "names": [
+    "GP Cas",
+    "HIP 12416",
+    "IRAS 02360+5922",
+    "IRC +60094"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "GP Cas": 0,
+    "HIP 12416": 0,
+    "IRAS 02360+5922": 0,
+    "IRC +60094": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"GP Cas\" OR \"HIP 12416\" OR \"IRAS 02360+5922\" OR \"IRC +60094\") OR abs:(\"GP Cas\" OR \"HIP 12416\" OR \"IRAS 02360+5922\" OR \"IRC +60094\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-117688": {
+   "names": [
+    "HD 117688",
+    "HD117688",
+    "HIP 66142",
+    "Hen 3-912",
+    "WR 55",
+    "WR55"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 117688": 4,
+    "HD117688": 4,
+    "HIP 66142": 0,
+    "Hen 3-912": 0,
+    "WR 55": 3,
+    "WR55": 0
+   },
+   "hits": 6,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 117688\" OR \"HD117688\" OR \"HIP 66142\" OR \"Hen 3-912\" OR \"WR 55\" OR \"WR55\") OR abs:(\"HD 117688\" OR \"HD117688\" OR \"HIP 66142\" OR \"Hen 3-912\" OR \"WR 55\" OR \"WR55\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-119796": {
+   "names": [
+    "HD 119796",
+    "V766 Cen"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 119796": 0,
+    "V766 Cen": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 119796\" OR \"V766 Cen\") OR abs:(\"HD 119796\" OR \"V766 Cen\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-144812": {
+   "names": [
+    "HD 144812",
+    "HD144812",
+    "HIP 79207",
+    "Hen 3-1147",
+    "IRAS 16063-4826"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 144812": 1,
+    "HD144812": 1,
+    "HIP 79207": 0,
+    "Hen 3-1147": 0,
+    "IRAS 16063-4826": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 144812\" OR \"HD144812\" OR \"HIP 79207\" OR \"Hen 3-1147\" OR \"IRAS 16063-4826\") OR abs:(\"HD 144812\" OR \"HD144812\" OR \"HIP 79207\" OR \"Hen 3-1147\" OR \"IRAS 16063-4826\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-168206": {
+   "names": [
+    "HD 168206",
+    "HIP 89769",
+    "Hen 3-1667",
+    "WR 113"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 168206": 1,
+    "HIP 89769": 0,
+    "Hen 3-1667": 0,
+    "WR 113": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 168206\" OR \"HIP 89769\" OR \"Hen 3-1667\" OR \"WR 113\") OR abs:(\"HD 168206\" OR \"HIP 89769\" OR \"Hen 3-1667\" OR \"WR 113\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-179821": {
+   "names": [
+    "AFGL 2343",
+    "AFGL2343",
+    "HD 179821",
+    "HIP 94496"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "AFGL 2343": 4,
+    "AFGL2343": 0,
+    "HD 179821": 12,
+    "HIP 94496": 0
+   },
+   "hits": 16,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"AFGL 2343\" OR \"AFGL2343\" OR \"HD 179821\" OR \"HIP 94496\") OR abs:(\"AFGL 2343\" OR \"AFGL2343\" OR \"HD 179821\" OR \"HIP 94496\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-211564": {
+   "names": [
+    "HD 211564",
+    "HD211564"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 211564": 2,
+    "HD211564": 2
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 211564\" OR \"HD211564\") OR abs:(\"HD 211564\" OR \"HD211564\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-211853": {
+   "names": [
+    "HD 211853",
+    "WR153ab"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 211853": 1,
+    "WR153ab": 1
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 211853\" OR \"WR153ab\") OR abs:(\"HD 211853\" OR \"WR153ab\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-219460b": {
+   "names": [
+    "HD 219460B",
+    "WR 157",
+    "WR157"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 219460B": 0,
+    "WR 157": 0,
+    "WR157": 2
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 219460B\" OR \"WR 157\" OR \"WR157\") OR abs:(\"HD 219460B\" OR \"WR 157\" OR \"WR157\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-268835": {
+   "names": [
+    "HD 268835",
+    "LHA 120-S 73",
+    "LHA120-S73"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 268835": 1,
+    "LHA 120-S 73": 2,
+    "LHA120-S73": 0
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 268835\" OR \"LHA 120-S 73\" OR \"LHA120-S73\") OR abs:(\"HD 268835\" OR \"LHA 120-S 73\" OR \"LHA120-S73\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-269006": {
+   "names": [
+    "HD 269006",
+    "LHA 120-S 155"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 269006": 0,
+    "LHA 120-S 155": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 269006\" OR \"LHA 120-S 155\") OR abs:(\"HD 269006\" OR \"LHA 120-S 155\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-269217": {
+   "names": [
+    "HD 269217",
+    "LHA 120-S 89",
+    "MWC 106"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 269217": 0,
+    "LHA 120-S 89": 0,
+    "MWC 106": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 269217\" OR \"LHA 120-S 89\" OR \"MWC 106\") OR abs:(\"HD 269217\" OR \"LHA 120-S 89\" OR \"MWC 106\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-269404": {
+   "names": [
+    "HD 269404",
+    "IRAS 05216-6753",
+    "IRAS05216-6753"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 269404": 0,
+    "IRAS 05216-6753": 1,
+    "IRAS05216-6753": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 269404\" OR \"IRAS 05216-6753\" OR \"IRAS05216-6753\") OR abs:(\"HD 269404\" OR \"IRAS 05216-6753\" OR \"IRAS05216-6753\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-269599s": {
+   "names": [
+    "HD 269599s"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 269599s": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 269599s\") OR abs:(\"HD 269599s\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-269662": {
+   "names": [
+    "HD 269662",
+    "LHA 120-S 116"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 269662": 0,
+    "LHA 120-S 116": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 269662\" OR \"LHA 120-S 116\") OR abs:(\"HD 269662\" OR \"LHA 120-S 116\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-269723": {
+   "names": [
+    "HD 269723"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 269723": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 269723\") OR abs:(\"HD 269723\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-269858": {
+   "names": [
+    "HD 269858",
+    "HD 269858f",
+    "LHA 120-S 128",
+    "MWC 511"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 269858": 0,
+    "HD 269858f": 0,
+    "LHA 120-S 128": 0,
+    "MWC 511": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 269858\" OR \"HD 269858f\" OR \"LHA 120-S 128\" OR \"MWC 511\") OR abs:(\"HD 269858\" OR \"HD 269858f\" OR \"LHA 120-S 128\" OR \"MWC 511\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-269953": {
+   "names": [
+    "HD 269953"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 269953": 2
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 269953\") OR abs:(\"HD 269953\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-313643": {
+   "names": [
+    "HD 313643",
+    "Hen 3-1577",
+    "IRAS 18017-2109",
+    "MR 82"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 313643": 0,
+    "Hen 3-1577": 0,
+    "IRAS 18017-2109": 0,
+    "MR 82": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 313643\" OR \"Hen 3-1577\" OR \"IRAS 18017-2109\" OR \"MR 82\") OR abs:(\"HD 313643\" OR \"Hen 3-1577\" OR \"IRAS 18017-2109\" OR \"MR 82\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-327083": {
+   "names": [
+    "HD 327083",
+    "He 3-1359",
+    "Hen 3-1359",
+    "IRAS 17117-4016",
+    "MWC 873"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 327083": 4,
+    "He 3-1359": 1,
+    "Hen 3-1359": 0,
+    "IRAS 17117-4016": 0,
+    "MWC 873": 0
+   },
+   "hits": 5,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 327083\" OR \"He 3-1359\" OR \"Hen 3-1359\" OR \"IRAS 17117-4016\" OR \"MWC 873\") OR abs:(\"HD 327083\" OR \"He 3-1359\" OR \"Hen 3-1359\" OR \"IRAS 17117-4016\" OR \"MWC 873\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-34664": {
+   "names": [
+    "HD 34664",
+    "LHA 120-S 22",
+    "MWC 105"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 34664": 0,
+    "LHA 120-S 22": 0,
+    "MWC 105": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 34664\" OR \"LHA 120-S 22\" OR \"MWC 105\") OR abs:(\"HD 34664\" OR \"LHA 120-S 22\" OR \"MWC 105\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-37836": {
+   "names": [
+    "HD 37836",
+    "LHA 120-S 124",
+    "MWC 121"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 37836": 1,
+    "LHA 120-S 124": 0,
+    "MWC 121": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 37836\" OR \"LHA 120-S 124\" OR \"MWC 121\") OR abs:(\"HD 37836\" OR \"LHA 120-S 124\" OR \"MWC 121\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-37974": {
+   "names": [
+    "HD 37974",
+    "LHA 120-S 127",
+    "MWC 123"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 37974": 1,
+    "LHA 120-S 127": 0,
+    "MWC 123": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 37974\" OR \"LHA 120-S 127\" OR \"MWC 123\") OR abs:(\"HD 37974\" OR \"LHA 120-S 127\" OR \"MWC 123\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-38489": {
+   "names": [
+    "HD 38489",
+    "IRAS 05406-6924",
+    "LHA 120-S 134",
+    "MWC 126"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 38489": 1,
+    "IRAS 05406-6924": 0,
+    "LHA 120-S 134": 1,
+    "MWC 126": 0
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 38489\" OR \"IRAS 05406-6924\" OR \"LHA 120-S 134\" OR \"MWC 126\") OR abs:(\"HD 38489\" OR \"IRAS 05406-6924\" OR \"LHA 120-S 134\" OR \"MWC 126\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-56925": {
+   "names": [
+    "HD 56925",
+    "HD56925",
+    "HIP 35378"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 56925": 11,
+    "HD56925": 11,
+    "HIP 35378": 0
+   },
+   "hits": 11,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 56925\" OR \"HD56925\" OR \"HIP 35378\") OR abs:(\"HD 56925\" OR \"HD56925\" OR \"HIP 35378\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-6884": {
+   "names": [
+    "HD 6884",
+    "HIP 5267",
+    "LHA 115-S 52"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 6884": 0,
+    "HIP 5267": 0,
+    "LHA 115-S 52": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 6884\" OR \"HIP 5267\" OR \"LHA 115-S 52\") OR abs:(\"HD 6884\" OR \"HIP 5267\" OR \"LHA 115-S 52\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-72754": {
+   "names": [
+    "HD 72754",
+    "MWC 194"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 72754": 1,
+    "MWC 194": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 72754\" OR \"MWC 194\") OR abs:(\"HD 72754\" OR \"MWC 194\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-86161": {
+   "names": [
+    "HD 86161",
+    "HIP 48617",
+    "Hen 3-342",
+    "WR 16",
+    "WR16"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 86161": 0,
+    "HIP 48617": 0,
+    "Hen 3-342": 0,
+    "WR 16": 3,
+    "WR16": 1
+   },
+   "hits": 4,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 86161\" OR \"HIP 48617\" OR \"Hen 3-342\" OR \"WR 16\" OR \"WR16\") OR abs:(\"HD 86161\" OR \"HIP 48617\" OR \"Hen 3-342\" OR \"WR 16\" OR \"WR16\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-87643": {
+   "names": [
+    "HD 87643",
+    "Hen 3-365",
+    "MWC 198"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 87643": 1,
+    "Hen 3-365": 0,
+    "MWC 198": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 87643\" OR \"Hen 3-365\" OR \"MWC 198\") OR abs:(\"HD 87643\" OR \"Hen 3-365\" OR \"MWC 198\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-89358": {
+   "names": [
+    "HD 89358",
+    "HIP 50368",
+    "Hen 3-396",
+    "WR 18"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 89358": 1,
+    "HIP 50368": 0,
+    "Hen 3-396": 0,
+    "WR 18": 2
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 89358\" OR \"HIP 50368\" OR \"Hen 3-396\" OR \"WR 18\") OR abs:(\"HD 89358\" OR \"HIP 50368\" OR \"Hen 3-396\" OR \"WR 18\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-90177": {
+   "names": [
+    "HD 90177",
+    "HR Car",
+    "MWC 202"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 90177": 0,
+    "HR Car": 5,
+    "MWC 202": 0
+   },
+   "hits": 5,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 90177\" OR \"HR Car\" OR \"MWC 202\") OR abs:(\"HD 90177\" OR \"HR Car\" OR \"MWC 202\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-92809": {
+   "names": [
+    "HD 92809",
+    "WR 23"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 92809": 2,
+    "WR 23": 1
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 92809\" OR \"WR 23\") OR abs:(\"HD 92809\" OR \"WR 23\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-94878": {
+   "names": [
+    "GG Car",
+    "GGCar",
+    "HD 94878",
+    "HIP 53444",
+    "MWC 215"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "GG Car": 2,
+    "GGCar": 0,
+    "HD 94878": 0,
+    "HIP 53444": 0,
+    "MWC 215": 0
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"GG Car\" OR \"GGCar\" OR \"HD 94878\" OR \"HIP 53444\" OR \"MWC 215\") OR abs:(\"GG Car\" OR \"GGCar\" OR \"HD 94878\" OR \"HIP 53444\" OR \"MWC 215\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-95435": {
+   "names": [
+    "HD 95435",
+    "Hen 3-542",
+    "WR 33"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 95435": 0,
+    "Hen 3-542": 0,
+    "WR 33": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 95435\" OR \"Hen 3-542\" OR \"WR 33\") OR abs:(\"HD 95435\" OR \"Hen 3-542\" OR \"WR 33\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hd-95687": {
+   "names": [
+    "HD 95687"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 95687": 2
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 95687\") OR abs:(\"HD 95687\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "hs80-b416": {
+   "names": [
+    "J013406.63+304147.8",
+    "[HS80] B416"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "J013406.63+304147.8": 0,
+    "[HS80] B416": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"J013406.63+304147.8\" OR \"[HS80] B416\") OR abs:(\"J013406.63+304147.8\" OR \"[HS80] B416\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "iras-00483-7347": {
+   "names": [
+    "IRAS 00483-7347",
+    "IRAS F00483-7347"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 00483-7347": 0,
+    "IRAS F00483-7347": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 00483-7347\" OR \"IRAS F00483-7347\") OR abs:(\"IRAS 00483-7347\" OR \"IRAS F00483-7347\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "iras-04530-6916": {
+   "names": [
+    "IRAS 04530-6916",
+    "IRAS F04530-6916",
+    "IRAS04530-6916"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 04530-6916": 1,
+    "IRAS F04530-6916": 0,
+    "IRAS04530-6916": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 04530-6916\" OR \"IRAS F04530-6916\" OR \"IRAS04530-6916\") OR abs:(\"IRAS 04530-6916\" OR \"IRAS F04530-6916\" OR \"IRAS04530-6916\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "iras-05346-6949": {
+   "names": [
+    "IRAS 05346-6949",
+    "IRAS05346-6949"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 05346-6949": 0,
+    "IRAS05346-6949": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 05346-6949\" OR \"IRAS05346-6949\") OR abs:(\"IRAS 05346-6949\" OR \"IRAS05346-6949\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "iras-18104-1755": {
+   "names": [
+    "IRAS 18104-1755",
+    "MFD2008 1"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 18104-1755": 0,
+    "MFD2008 1": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 18104-1755\" OR \"MFD2008 1\") OR abs:(\"IRAS 18104-1755\" OR \"MFD2008 1\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "iras-18576+0341": {
+   "names": [
+    "AFGL 2298",
+    "IRAS 18576+0341",
+    "RAFGL 2298"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "AFGL 2298": 1,
+    "IRAS 18576+0341": 0,
+    "RAFGL 2298": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"AFGL 2298\" OR \"IRAS 18576+0341\" OR \"RAFGL 2298\") OR abs:(\"AFGL 2298\" OR \"IRAS 18576+0341\" OR \"RAFGL 2298\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "iras-19040+0817": {
+   "names": [
+    "IRAS 19040+0817",
+    "MGE 042.0787+00.5084"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 19040+0817": 0,
+    "MGE 042.0787+00.5084": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 19040+0817\" OR \"MGE 042.0787+00.5084\") OR abs:(\"IRAS 19040+0817\" OR \"MGE 042.0787+00.5084\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "iras-19312+1950": {
+   "names": [
+    "IRAS 19312+1950",
+    "OH 055.371+00.185"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 19312+1950": 14,
+    "OH 055.371+00.185": 0
+   },
+   "hits": 14,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 19312+1950\" OR \"OH 055.371+00.185\") OR abs:(\"IRAS 19312+1950\" OR \"OH 055.371+00.185\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "iras-20298+4011": {
+   "names": [
+    "G79.29+0.46",
+    "IRAS 20298+4011"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "G79.29+0.46": 8,
+    "IRAS 20298+4011": 0
+   },
+   "hits": 8,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"G79.29+0.46\" OR \"IRAS 20298+4011\") OR abs:(\"G79.29+0.46\" OR \"IRAS 20298+4011\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "iras-f00486-7308": {
+   "names": [
+    "GM103",
+    "IRAS F00486-7308"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "GM103": 0,
+    "IRAS F00486-7308": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"GM103\" OR \"IRAS F00486-7308\") OR abs:(\"GM103\" OR \"IRAS F00486-7308\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "irc-+00389": {
+   "names": [
+    "IRAS 18513+0035",
+    "IRC +00389",
+    "MDI2009 GLIMPSE13 1",
+    "Mc13-5",
+    "RAFGL 2272"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 18513+0035": 0,
+    "IRC +00389": 0,
+    "MDI2009 GLIMPSE13 1": 0,
+    "Mc13-5": 0,
+    "RAFGL 2272": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 18513+0035\" OR \"IRC +00389\" OR \"MDI2009 GLIMPSE13 1\" OR \"Mc13-5\" OR \"RAFGL 2272\") OR abs:(\"IRAS 18513+0035\" OR \"IRC +00389\" OR \"MDI2009 GLIMPSE13 1\" OR \"Mc13-5\" OR \"RAFGL 2272\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "irc-+10420": {
+   "names": [
+    "IRAS 19244+1115",
+    "IRC +10420",
+    "IRC+10420",
+    "RAFGL 2390"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 19244+1115": 0,
+    "IRC +10420": 38,
+    "IRC+10420": 38,
+    "RAFGL 2390": 0
+   },
+   "hits": 38,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 19244+1115\" OR \"IRC +10420\" OR \"IRC+10420\" OR \"RAFGL 2390\") OR abs:(\"IRAS 19244+1115\" OR \"IRC +10420\" OR \"IRC+10420\" OR \"RAFGL 2390\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "irc-10414": {
+   "names": [
+    "GL 2139",
+    "IRAS 18204-1344",
+    "IRC -10414",
+    "IRC-10414",
+    "OH 017.55-00.13",
+    "OH 017.551-00.126",
+    "RAFGL 2139"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "GL 2139": 2,
+    "IRAS 18204-1344": 0,
+    "IRC -10414": 5,
+    "IRC-10414": 5,
+    "OH 017.55-00.13": 0,
+    "OH 017.551-00.126": 0,
+    "RAFGL 2139": 0
+   },
+   "hits": 7,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"GL 2139\" OR \"IRAS 18204-1344\" OR \"IRC -10414\" OR \"IRC-10414\" OR \"OH 017.55-00.13\" OR \"OH 017.551-00.126\" OR \"RAFGL 2139\") OR abs:(\"GL 2139\" OR \"IRAS 18204-1344\" OR \"IRC -10414\" OR \"IRC-10414\" OR \"OH 017.55-00.13\" OR \"OH 017.551-00.126\" OR \"RAFGL 2139\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "irc-10447": {
+   "names": [
+    "IRAS 18366-0603",
+    "IRC -10447",
+    "St2-03",
+    "Stephenson 2 DFK 2"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 18366-0603": 0,
+    "IRC -10447": 0,
+    "St2-03": 0,
+    "Stephenson 2 DFK 2": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 18366-0603\" OR \"IRC -10447\" OR \"St2-03\" OR \"Stephenson 2 DFK 2\") OR abs:(\"IRAS 18366-0603\" OR \"IRC -10447\" OR \"St2-03\" OR \"Stephenson 2 DFK 2\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "kk-per": {
+   "names": [
+    "HD 13136",
+    "IRAS 02068+5619",
+    "IRC +60074",
+    "KK Per"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 13136": 0,
+    "IRAS 02068+5619": 0,
+    "IRC +60074": 0,
+    "KK Per": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 13136\" OR \"IRAS 02068+5619\" OR \"IRC +60074\" OR \"KK Per\") OR abs:(\"HD 13136\" OR \"IRAS 02068+5619\" OR \"IRC +60074\" OR \"KK Per\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "kw-sgr": {
+   "names": [
+    "HD 316496",
+    "HIP 87433",
+    "IRAS 17488-2800",
+    "IRC -30326",
+    "KW Sgr",
+    "RAFGL 2017"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 316496": 0,
+    "HIP 87433": 0,
+    "IRAS 17488-2800": 0,
+    "IRC -30326": 0,
+    "KW Sgr": 3,
+    "RAFGL 2017": 0
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 316496\" OR \"HIP 87433\" OR \"IRAS 17488-2800\" OR \"IRC -30326\" OR \"KW Sgr\" OR \"RAFGL 2017\") OR abs:(\"HD 316496\" OR \"HIP 87433\" OR \"IRAS 17488-2800\" OR \"IRC -30326\" OR \"KW Sgr\" OR \"RAFGL 2017\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "l-pup": {
+   "names": [
+    "HD 62623",
+    "MWC 570"
+   ],
+   "context": [
+    "l Pup"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "l Pup": "led by a single Latin letter"
+   },
+   "name_hits": {
+    "HD 62623": 1,
+    "MWC 570": 0,
+    "l Pup": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 62623\" OR \"MWC 570\") OR abs:(\"HD 62623\" OR \"MWC 570\") OR ((title:(\"l Pup\") OR abs:(\"l Pup\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lam-vel": {
+   "names": [
+    "HD 78647",
+    "lam Vel"
+   ],
+   "context": [],
+   "left_out": {
+    "A Vel": "garbled by the text layer of 1994AJ....107..747G (lambda Vel); matched 'Vel' alone in the probe of 2026-11-04"
+   },
+   "context_reasons": {},
+   "name_hits": {
+    "HD 78647": 0,
+    "lam Vel": 2
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 78647\" OR \"lam Vel\") OR abs:(\"HD 78647\" OR \"lam Vel\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lggs-j004229-87+410551-8": {
+   "names": [
+    "J004229.87+410551.8",
+    "LGGS J004229.87+410551.8"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "J004229.87+410551.8": 1,
+    "LGGS J004229.87+410551.8": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"J004229.87+410551.8\" OR \"LGGS J004229.87+410551.8\") OR abs:(\"J004229.87+410551.8\" OR \"LGGS J004229.87+410551.8\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lggs-j013235-25+303017-7": {
+   "names": [
+    "J013235.25+303017.6",
+    "LGGS J013235.25+303017.7"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "J013235.25+303017.6": 0,
+    "LGGS J013235.25+303017.7": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"J013235.25+303017.6\" OR \"LGGS J013235.25+303017.7\") OR abs:(\"J013235.25+303017.6\" OR \"LGGS J013235.25+303017.7\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lggs-j013248-26+303950-4": {
+   "names": [
+    "J013248.26+303950.4",
+    "LGGS J013248.26+303950.4"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "J013248.26+303950.4": 0,
+    "LGGS J013248.26+303950.4": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"J013248.26+303950.4\" OR \"LGGS J013248.26+303950.4\") OR abs:(\"J013248.26+303950.4\" OR \"LGGS J013248.26+303950.4\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lggs-j013442-14+303216-0": {
+   "names": [
+    "J013442.14+303216.0",
+    "LGGS J013442.14+303216.0"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "J013442.14+303216.0": 0,
+    "LGGS J013442.14+303216.0": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"J013442.14+303216.0\" OR \"LGGS J013442.14+303216.0\") OR abs:(\"J013442.14+303216.0\" OR \"LGGS J013442.14+303216.0\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lha-115-s-18": {
+   "names": [
+    "LHA 115-S 18"
+   ],
+   "context": [
+    "S18"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "S18": "one letter and a number"
+   },
+   "name_hits": {
+    "LHA 115-S 18": 2,
+    "S18": 2
+   },
+   "hits": 4,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"LHA 115-S 18\") OR abs:(\"LHA 115-S 18\") OR ((title:(\"S18\") OR abs:(\"S18\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lha-115-s-6": {
+   "names": [
+    "LHA 115-S 6"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "LHA 115-S 6": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"LHA 115-S 6\") OR abs:(\"LHA 115-S 6\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lha-120-s-12": {
+   "names": [
+    "Hen S12",
+    "LHA 120-S 12",
+    "LHA120-S12"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Hen S12": 1,
+    "LHA 120-S 12": 1,
+    "LHA120-S12": 0
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Hen S12\" OR \"LHA 120-S 12\" OR \"LHA120-S12\") OR abs:(\"Hen S12\" OR \"LHA 120-S 12\" OR \"LHA120-S12\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lha-120-s-137": {
+   "names": [
+    "LHA 120-S 137"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "LHA 120-S 137": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"LHA 120-S 137\") OR abs:(\"LHA 120-S 137\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lha-120-s-35": {
+   "names": [
+    "IRAS 05273-6624",
+    "LHA 120-S 35"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 05273-6624": 0,
+    "LHA 120-S 35": 3
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 05273-6624\" OR \"LHA 120-S 35\") OR abs:(\"IRAS 05273-6624\" OR \"LHA 120-S 35\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lha-120-s-59": {
+   "names": [
+    "LHA 120-S 59"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "LHA 120-S 59": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"LHA 120-S 59\") OR abs:(\"LHA 120-S 59\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "lha-120-s-93": {
+   "names": [
+    "IRAS 05167-6825",
+    "LHA 120-S 93"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 05167-6825": 0,
+    "LHA 120-S 93": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 05167-6825\" OR \"LHA 120-S 93\") OR abs:(\"IRAS 05167-6825\" OR \"LHA 120-S 93\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ls-3982": {
+   "names": [
+    "HD 155603B",
+    "LS 3982",
+    "WR85"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 155603B": 0,
+    "LS 3982": 0,
+    "WR85": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 155603B\" OR \"LS 3982\" OR \"WR85\") OR abs:(\"HD 155603B\" OR \"LS 3982\" OR \"WR85\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ls-iv-+00-5": {
+   "names": [
+    "IRAS 18497+0056",
+    "LS IV +00 5",
+    "WR 122"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 18497+0056": 1,
+    "LS IV +00 5": 0,
+    "WR 122": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 18497+0056\" OR \"LS IV +00 5\" OR \"WR 122\") OR abs:(\"IRAS 18497+0056\" OR \"LS IV +00 5\" OR \"WR 122\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "mfd2010-5": {
+   "names": [
+    "MFD2010 5",
+    "[MFD2010] 5"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "MFD2010 5": 0,
+    "[MFD2010] 5": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"MFD2010 5\" OR \"[MFD2010] 5\") OR abs:(\"MFD2010 5\" OR \"[MFD2010] 5\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "mfd2010-6": {
+   "names": [
+    "MFD2010 6",
+    "[MFD2010] 6"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "MFD2010 6": 0,
+    "[MFD2010] 6": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"MFD2010 6\" OR \"[MFD2010] 6\") OR abs:(\"MFD2010 6\" OR \"[MFD2010] 6\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "mfd2010-8": {
+   "names": [
+    "MFD2010 8",
+    "[MFD2010] 8"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "MFD2010 8": 0,
+    "[MFD2010] 8": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"MFD2010 8\" OR \"[MFD2010] 8\") OR abs:(\"MFD2010 8\" OR \"[MFD2010] 8\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "mr-35": {
+   "names": [
+    "Hen 3-591",
+    "IRAS 11065-6026",
+    "MR 35",
+    "WRAY 15-751"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Hen 3-591": 0,
+    "IRAS 11065-6026": 0,
+    "MR 35": 0,
+    "WRAY 15-751": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Hen 3-591\" OR \"IRAS 11065-6026\" OR \"MR 35\" OR \"WRAY 15-751\") OR abs:(\"Hen 3-591\" OR \"IRAS 11065-6026\" OR \"MR 35\" OR \"WRAY 15-751\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "mr-80": {
+   "names": [
+    "IRAS 17590-2337",
+    "IRC -20417",
+    "MR 80",
+    "RAFGL 2048",
+    "Ve 2-45",
+    "WR104"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 17590-2337": 0,
+    "IRC -20417": 0,
+    "MR 80": 0,
+    "RAFGL 2048": 0,
+    "Ve 2-45": 2,
+    "WR104": 0
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 17590-2337\" OR \"IRC -20417\" OR \"MR 80\" OR \"RAFGL 2048\" OR \"Ve 2-45\" OR \"WR104\") OR abs:(\"IRAS 17590-2337\" OR \"IRC -20417\" OR \"MR 80\" OR \"RAFGL 2048\" OR \"Ve 2-45\" OR \"WR104\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "msx6c-g020-6156-00-0476": {
+   "names": [
+    "MSX6C G020.6156-00.0476",
+    "Mc8-03",
+    "OH 020.615-00.047"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "MSX6C G020.6156-00.0476": 0,
+    "Mc8-03": 0,
+    "OH 020.615-00.047": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"MSX6C G020.6156-00.0476\" OR \"Mc8-03\" OR \"OH 020.615-00.047\") OR abs:(\"MSX6C G020.6156-00.0476\" OR \"Mc8-03\" OR \"OH 020.615-00.047\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "msx6c-g020-6545-00-0562": {
+   "names": [
+    "MSX6C G020.6545-00.0562",
+    "Mc8-05"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "MSX6C G020.6545-00.0562": 0,
+    "Mc8-05": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"MSX6C G020.6545-00.0562\" OR \"Mc8-05\") OR abs:(\"MSX6C G020.6545-00.0562\" OR \"Mc8-05\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "msx6c-g026-0708-00-0208": {
+   "names": [
+    "MSX6C G026.0708-00.0208",
+    "St2-26"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "MSX6C G026.0708-00.0208": 0,
+    "St2-26": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"MSX6C G026.0708-00.0208\" OR \"St2-26\") OR abs:(\"MSX6C G026.0708-00.0208\" OR \"St2-26\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "msx6c-g026-1903-00-0876": {
+   "names": [
+    "MSX6C G026.1903-00.0876",
+    "St2-04",
+    "Stephenson 2 DFK 3"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "MSX6C G026.1903-00.0876": 0,
+    "St2-04": 0,
+    "Stephenson 2 DFK 3": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"MSX6C G026.1903-00.0876\" OR \"St2-04\" OR \"Stephenson 2 DFK 3\") OR abs:(\"MSX6C G026.1903-00.0876\" OR \"St2-04\" OR \"Stephenson 2 DFK 3\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "msx6c-g026-4700+00-0207": {
+   "names": [
+    "G26.47+0.02",
+    "MSX6C G026.4700+00.0207"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "G26.47+0.02": 2,
+    "MSX6C G026.4700+00.0207": 0
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"G26.47+0.02\" OR \"MSX6C G026.4700+00.0207\") OR abs:(\"G26.47+0.02\" OR \"MSX6C G026.4700+00.0207\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "msx6c-g033-8179-00-3008": {
+   "names": [
+    "MSX6C G033.8179-00.3008",
+    "Mc13-6"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "MSX6C G033.8179-00.3008": 0,
+    "Mc13-6": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"MSX6C G033.8179-00.3008\" OR \"Mc13-6\") OR abs:(\"MSX6C G033.8179-00.3008\" OR \"Mc13-6\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "mu-cep": {
+   "names": [
+    "Mu Cep",
+    "mu. Cep",
+    "µ Cep",
+    "µ Cephei"
+   ],
+   "context": [
+    "k Cep"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "k Cep": "led by a single Latin letter"
+   },
+   "name_hits": {
+    "Mu Cep": 25,
+    "mu. Cep": 25,
+    "µ Cep": 2,
+    "µ Cephei": 2,
+    "k Cep": 0
+   },
+   "hits": 26,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Mu Cep\" OR \"mu. Cep\" OR \"µ Cep\" OR \"µ Cephei\") OR abs:(\"Mu Cep\" OR \"mu. Cep\" OR \"µ Cep\" OR \"µ Cephei\") OR ((title:(\"k Cep\") OR abs:(\"k Cep\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "mwc-137": {
+   "names": [
+    "EM* MWC 137",
+    "MWC 137",
+    "MWC137"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "EM* MWC 137": 0,
+    "MWC 137": 6,
+    "MWC137": 1
+   },
+   "hits": 6,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"EM* MWC 137\" OR \"MWC 137\" OR \"MWC137\") OR abs:(\"EM* MWC 137\" OR \"MWC 137\" OR \"MWC137\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "mwc-300": {
+   "names": [
+    "EM* MWC 300",
+    "HIP 90617",
+    "IRAS 18267-0606",
+    "MWC 300"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "EM* MWC 300": 0,
+    "HIP 90617": 0,
+    "IRAS 18267-0606": 0,
+    "MWC 300": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"EM* MWC 300\" OR \"HIP 90617\" OR \"IRAS 18267-0606\" OR \"MWC 300\") OR abs:(\"EM* MWC 300\" OR \"HIP 90617\" OR \"IRAS 18267-0606\" OR \"MWC 300\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "mwc-349a": {
+   "names": [
+    "EM* MWC 349A",
+    "MWC 349A",
+    "MWC349A"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "EM* MWC 349A": 0,
+    "MWC 349A": 24,
+    "MWC349A": 7
+   },
+   "hits": 29,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"EM* MWC 349A\" OR \"MWC 349A\" OR \"MWC349A\") OR abs:(\"EM* MWC 349A\" OR \"MWC 349A\" OR \"MWC349A\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "my-cep": {
+   "names": [
+    "IRAS 22525+6033",
+    "IRC +60375",
+    "RAFGL 2987"
+   ],
+   "context": [
+    "MY Cep"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "MY Cep": "led by an ADS stopword (matched exactly)"
+   },
+   "name_hits": {
+    "IRAS 22525+6033": 0,
+    "IRC +60375": 0,
+    "RAFGL 2987": 0,
+    "MY Cep": 29
+   },
+   "hits": 29,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 22525+6033\" OR \"IRC +60375\" OR \"RAFGL 2987\") OR abs:(\"IRAS 22525+6033\" OR \"IRC +60375\" OR \"RAFGL 2987\") OR ((=title:\"MY Cep\" OR =abs:\"MY Cep\") abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ngc-7419-bnsw-a": {
+   "names": [
+    "Cl* NGC 7419 BNSW a",
+    "NGC 7419 BMD 921",
+    "NGC 7419 BNSW a"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* NGC 7419 BNSW a": 0,
+    "NGC 7419 BMD 921": 0,
+    "NGC 7419 BNSW a": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* NGC 7419 BNSW a\" OR \"NGC 7419 BMD 921\" OR \"NGC 7419 BNSW a\") OR abs:(\"Cl* NGC 7419 BNSW a\" OR \"NGC 7419 BMD 921\" OR \"NGC 7419 BNSW a\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ngc-7419-bnsw-c": {
+   "names": [
+    "Cl* NGC 7419 BNSW c",
+    "NGC 7419 BMD 696",
+    "NGC 7419 BNSW c"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* NGC 7419 BNSW c": 0,
+    "NGC 7419 BMD 696": 0,
+    "NGC 7419 BNSW c": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* NGC 7419 BNSW c\" OR \"NGC 7419 BMD 696\" OR \"NGC 7419 BNSW c\") OR abs:(\"Cl* NGC 7419 BNSW c\" OR \"NGC 7419 BMD 696\" OR \"NGC 7419 BNSW c\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ngc-7419-bnsw-d": {
+   "names": [
+    "Cl* NGC 7419 BNSW d",
+    "NGC 7419 BMD 435",
+    "NGC 7419 BNSW d"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* NGC 7419 BNSW d": 0,
+    "NGC 7419 BMD 435": 0,
+    "NGC 7419 BNSW d": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* NGC 7419 BNSW d\" OR \"NGC 7419 BMD 435\" OR \"NGC 7419 BNSW d\") OR abs:(\"Cl* NGC 7419 BNSW d\" OR \"NGC 7419 BMD 435\" OR \"NGC 7419 BNSW d\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ngc-7419-bnsw-e": {
+   "names": [
+    "Cl* NGC 7419 BNSW e",
+    "IRAS 22520+6031",
+    "NGC 7419 BMD 139",
+    "NGC 7419 BNSW e"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* NGC 7419 BNSW e": 0,
+    "IRAS 22520+6031": 0,
+    "NGC 7419 BMD 139": 0,
+    "NGC 7419 BNSW e": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* NGC 7419 BNSW e\" OR \"IRAS 22520+6031\" OR \"NGC 7419 BMD 139\" OR \"NGC 7419 BNSW e\") OR abs:(\"Cl* NGC 7419 BNSW e\" OR \"IRAS 22520+6031\" OR \"NGC 7419 BMD 139\" OR \"NGC 7419 BNSW e\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "nml-cyg": {
+   "names": [
+    "IRC +40448",
+    "NML Cyg",
+    "OH 080.8-01.9",
+    "RAFGL 2650"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRC +40448": 0,
+    "NML Cyg": 47,
+    "OH 080.8-01.9": 0,
+    "RAFGL 2650": 0
+   },
+   "hits": 47,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRC +40448\" OR \"NML Cyg\" OR \"OH 080.8-01.9\" OR \"RAFGL 2650\") OR abs:(\"IRC +40448\" OR \"NML Cyg\" OR \"OH 080.8-01.9\" OR \"RAFGL 2650\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "oh-025-284-00-156": {
+   "names": [
+    "FMR2006 13",
+    "OH 025.284-00.156"
+   ],
+   "context": [
+    "F13"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "F13": "one letter and a number"
+   },
+   "name_hits": {
+    "FMR2006 13": 0,
+    "OH 025.284-00.156": 0,
+    "F13": 2
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"FMR2006 13\" OR \"OH 025.284-00.156\") OR abs:(\"FMR2006 13\" OR \"OH 025.284-00.156\") OR ((title:(\"F13\") OR abs:(\"F13\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "oh-279-6-32-6": {
+   "names": [
+    "IRAS 05280-6910",
+    "IRAS 05280−6910",
+    "IRAS05280-6910",
+    "OH 279.6-32.6"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 05280-6910": 3,
+    "IRAS 05280−6910": 3,
+    "IRAS05280-6910": 0,
+    "OH 279.6-32.6": 0
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 05280-6910\" OR \"IRAS 05280−6910\" OR \"IRAS05280-6910\" OR \"OH 279.6-32.6\") OR abs:(\"IRAS 05280-6910\" OR \"IRAS 05280−6910\" OR \"IRAS05280-6910\" OR \"OH 279.6-32.6\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "omi01-cma": {
+   "names": [
+    "HD 50877",
+    "omi01 CMa"
+   ],
+   "context": [
+    "o 1 CMa"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "o 1 CMa": "led by a single Latin letter"
+   },
+   "name_hits": {
+    "HD 50877": 0,
+    "omi01 CMa": 0,
+    "o 1 CMa": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 50877\" OR \"omi01 CMa\") OR abs:(\"HD 50877\" OR \"omi01 CMa\") OR ((title:(\"o 1 CMa\") OR abs:(\"o 1 CMa\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "pmmr-41": {
+   "names": [
+    "PMMR 41"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "PMMR 41": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"PMMR 41\") OR abs:(\"PMMR 41\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "pz-cas": {
+   "names": [
+    "HIP 117078",
+    "IRAS 23416+6130",
+    "PZ Cas"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HIP 117078": 0,
+    "IRAS 23416+6130": 0,
+    "PZ Cas": 4
+   },
+   "hits": 4,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HIP 117078\" OR \"IRAS 23416+6130\" OR \"PZ Cas\") OR abs:(\"HIP 117078\" OR \"IRAS 23416+6130\" OR \"PZ Cas\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "rafgl-2179": {
+   "names": [
+    "IRAS 18289-1001",
+    "RAFGL 2179",
+    "WR 118",
+    "WR118"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 18289-1001": 0,
+    "RAFGL 2179": 0,
+    "WR 118": 2,
+    "WR118": 1
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 18289-1001\" OR \"RAFGL 2179\" OR \"WR 118\" OR \"WR118\") OR abs:(\"IRAS 18289-1001\" OR \"RAFGL 2179\" OR \"WR 118\" OR \"WR118\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "rho-cas": {
+   "names": [
+    "SUB Cas",
+    "rho Cas",
+    "ρ Cas"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "SUB Cas": 0,
+    "rho Cas": 11,
+    "ρ Cas": 11
+   },
+   "hits": 11,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"SUB Cas\" OR \"rho Cas\" OR \"ρ Cas\") OR abs:(\"SUB Cas\" OR \"rho Cas\" OR \"ρ Cas\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "rs-per": {
+   "names": [
+    "RS Per"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "RS Per": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"RS Per\") OR abs:(\"RS Per\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "s-dor": {
+   "names": [
+    "HD 35343",
+    "LHA 120-S 96",
+    "MWC 108"
+   ],
+   "context": [
+    "S Dor"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "S Dor": "led by a single Latin letter"
+   },
+   "name_hits": {
+    "HD 35343": 0,
+    "LHA 120-S 96": 0,
+    "MWC 108": 0,
+    "S Dor": 10
+   },
+   "hits": 10,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 35343\" OR \"LHA 120-S 96\" OR \"MWC 108\") OR abs:(\"HD 35343\" OR \"LHA 120-S 96\" OR \"MWC 108\") OR ((title:(\"S Dor\") OR abs:(\"S Dor\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "s-per": {
+   "names": [
+    "HD 14528"
+   ],
+   "context": [
+    "S Per"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "S Per": "led by a single Latin letter"
+   },
+   "name_hits": {
+    "HD 14528": 0,
+    "S Per": 20
+   },
+   "hits": 20,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 14528\") OR abs:(\"HD 14528\") OR ((title:(\"S Per\") OR abs:(\"S Per\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "sig-cma": {
+   "names": [
+    "sig CMa"
+   ],
+   "context": [],
+   "left_out": {
+    "<rCMa": "garbled by the text layer of 1994AJ....107..747G (sigma CMa); the star's correct names are searched"
+   },
+   "context_reasons": {},
+   "name_hits": {
+    "sig CMa": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"sig CMa\") OR abs:(\"sig CMa\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-1": {
+   "names": [
+    "Cl* Stephenson 2 DFK 1",
+    "IRAS 18363-0607",
+    "St2-18",
+    "Stephenson 2 DFK 1"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 1": 0,
+    "IRAS 18363-0607": 0,
+    "St2-18": 0,
+    "Stephenson 2 DFK 1": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 1\" OR \"IRAS 18363-0607\" OR \"St2-18\" OR \"Stephenson 2 DFK 1\") OR abs:(\"Cl* Stephenson 2 DFK 1\" OR \"IRAS 18363-0607\" OR \"St2-18\" OR \"Stephenson 2 DFK 1\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-10": {
+   "names": [
+    "Cl* Stephenson 2 DFK 10",
+    "St2-05",
+    "Stephenson 2 DFK 10"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 10": 0,
+    "St2-05": 0,
+    "Stephenson 2 DFK 10": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 10\" OR \"St2-05\" OR \"Stephenson 2 DFK 10\") OR abs:(\"Cl* Stephenson 2 DFK 10\" OR \"St2-05\" OR \"Stephenson 2 DFK 10\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-11": {
+   "names": [
+    "Cl* Stephenson 2 DFK 11",
+    "St2-02",
+    "Stephenson 2 DFK 11"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 11": 0,
+    "St2-02": 0,
+    "Stephenson 2 DFK 11": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 11\" OR \"St2-02\" OR \"Stephenson 2 DFK 11\") OR abs:(\"Cl* Stephenson 2 DFK 11\" OR \"St2-02\" OR \"Stephenson 2 DFK 11\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-13": {
+   "names": [
+    "Cl* Stephenson 2 DFK 13",
+    "Stephenson 2 DFK 13"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 13": 0,
+    "Stephenson 2 DFK 13": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 13\" OR \"Stephenson 2 DFK 13\") OR abs:(\"Cl* Stephenson 2 DFK 13\" OR \"Stephenson 2 DFK 13\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-17": {
+   "names": [
+    "Cl* Stephenson 2 DFK 17",
+    "Stephenson 2 DFK 17"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 17": 0,
+    "Stephenson 2 DFK 17": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 17\" OR \"Stephenson 2 DFK 17\") OR abs:(\"Cl* Stephenson 2 DFK 17\" OR \"Stephenson 2 DFK 17\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-21": {
+   "names": [
+    "Cl* Stephenson 2 DFK 21",
+    "Stephenson 2 DFK 21"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 21": 0,
+    "Stephenson 2 DFK 21": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 21\" OR \"Stephenson 2 DFK 21\") OR abs:(\"Cl* Stephenson 2 DFK 21\" OR \"Stephenson 2 DFK 21\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-23": {
+   "names": [
+    "Cl* Stephenson 2 DFK 23",
+    "Stephenson 2 DFK 23"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 23": 0,
+    "Stephenson 2 DFK 23": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 23\" OR \"Stephenson 2 DFK 23\") OR abs:(\"Cl* Stephenson 2 DFK 23\" OR \"Stephenson 2 DFK 23\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-26": {
+   "names": [
+    "Cl* Stephenson 2 DFK 26",
+    "Stephenson 2 DFK 26"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 26": 0,
+    "Stephenson 2 DFK 26": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 26\" OR \"Stephenson 2 DFK 26\") OR abs:(\"Cl* Stephenson 2 DFK 26\" OR \"Stephenson 2 DFK 26\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-27": {
+   "names": [
+    "Cl* Stephenson 2 DFK 27",
+    "Stephenson 2 DFK 27"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 27": 0,
+    "Stephenson 2 DFK 27": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 27\" OR \"Stephenson 2 DFK 27\") OR abs:(\"Cl* Stephenson 2 DFK 27\" OR \"Stephenson 2 DFK 27\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-29": {
+   "names": [
+    "Cl* Stephenson 2 DFK 29",
+    "Stephenson 2 DFK 29"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 29": 0,
+    "Stephenson 2 DFK 29": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 29\" OR \"Stephenson 2 DFK 29\") OR abs:(\"Cl* Stephenson 2 DFK 29\" OR \"Stephenson 2 DFK 29\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-30": {
+   "names": [
+    "Cl* Stephenson 2 DFK 30",
+    "Stephenson 2 DFK 30"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 30": 0,
+    "Stephenson 2 DFK 30": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 30\" OR \"Stephenson 2 DFK 30\") OR abs:(\"Cl* Stephenson 2 DFK 30\" OR \"Stephenson 2 DFK 30\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-31": {
+   "names": [
+    "Cl* Stephenson 2 DFK 31",
+    "Stephenson 2 DFK 31"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 31": 0,
+    "Stephenson 2 DFK 31": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 31\" OR \"Stephenson 2 DFK 31\") OR abs:(\"Cl* Stephenson 2 DFK 31\" OR \"Stephenson 2 DFK 31\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-4": {
+   "names": [
+    "Cl* Stephenson 2 DFK 4",
+    "St2-15",
+    "Stephenson 2 DFK 4"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 4": 0,
+    "St2-15": 0,
+    "Stephenson 2 DFK 4": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 4\" OR \"St2-15\" OR \"Stephenson 2 DFK 4\") OR abs:(\"Cl* Stephenson 2 DFK 4\" OR \"St2-15\" OR \"Stephenson 2 DFK 4\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-49": {
+   "names": [
+    "Cl* Stephenson 2 DFK 49",
+    "St2-11",
+    "Stephenson 2 DFK 49"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 49": 0,
+    "St2-11": 0,
+    "Stephenson 2 DFK 49": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 49\" OR \"St2-11\" OR \"Stephenson 2 DFK 49\") OR abs:(\"Cl* Stephenson 2 DFK 49\" OR \"St2-11\" OR \"Stephenson 2 DFK 49\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-5": {
+   "names": [
+    "Cl* Stephenson 2 DFK 5",
+    "St2-14",
+    "Stephenson 2 DFK 5"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 5": 0,
+    "St2-14": 0,
+    "Stephenson 2 DFK 5": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 5\" OR \"St2-14\" OR \"Stephenson 2 DFK 5\") OR abs:(\"Cl* Stephenson 2 DFK 5\" OR \"St2-14\" OR \"Stephenson 2 DFK 5\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-52": {
+   "names": [
+    "Cl* Stephenson 2 DFK 52",
+    "DFK 52",
+    "Stephenson 2 DFK 52"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 52": 0,
+    "DFK 52": 1,
+    "Stephenson 2 DFK 52": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 52\" OR \"DFK 52\" OR \"Stephenson 2 DFK 52\") OR abs:(\"Cl* Stephenson 2 DFK 52\" OR \"DFK 52\" OR \"Stephenson 2 DFK 52\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-72": {
+   "names": [
+    "Cl* Stephenson 2 DFK 72",
+    "Stephenson 2 DFK 72"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 72": 0,
+    "Stephenson 2 DFK 72": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 72\" OR \"Stephenson 2 DFK 72\") OR abs:(\"Cl* Stephenson 2 DFK 72\" OR \"Stephenson 2 DFK 72\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "stephenson-2-dfk-9": {
+   "names": [
+    "Cl* Stephenson 2 DFK 9",
+    "IRAS 18364-0605",
+    "St2-08",
+    "Stephenson 2 DFK 9"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Cl* Stephenson 2 DFK 9": 0,
+    "IRAS 18364-0605": 0,
+    "St2-08": 0,
+    "Stephenson 2 DFK 9": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Stephenson 2 DFK 9\" OR \"IRAS 18364-0605\" OR \"St2-08\" OR \"Stephenson 2 DFK 9\") OR abs:(\"Cl* Stephenson 2 DFK 9\" OR \"IRAS 18364-0605\" OR \"St2-08\" OR \"Stephenson 2 DFK 9\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "strs-234": {
+   "names": [
+    "StRS 234",
+    "Stephenson 2 DFK 15"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "StRS 234": 0,
+    "Stephenson 2 DFK 15": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"StRS 234\" OR \"Stephenson 2 DFK 15\") OR abs:(\"StRS 234\" OR \"Stephenson 2 DFK 15\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "su-per": {
+   "names": [
+    "HD 14469",
+    "IRAS 02185+5622",
+    "IRC +60086",
+    "SU Per"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 14469": 0,
+    "IRAS 02185+5622": 0,
+    "IRC +60086": 0,
+    "SU Per": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 14469\" OR \"IRAS 02185+5622\" OR \"IRC +60086\" OR \"SU Per\") OR abs:(\"HD 14469\" OR \"IRAS 02185+5622\" OR \"IRC +60086\" OR \"SU Per\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "sv-hv-1652": {
+   "names": [
+    "HV 1652",
+    "SV* HV 1652"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HV 1652": 0,
+    "SV* HV 1652": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HV 1652\" OR \"SV* HV 1652\") OR abs:(\"HV 1652\" OR \"SV* HV 1652\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "sv-hv-2084": {
+   "names": [
+    "HV 2084",
+    "IRAS F01082-7335",
+    "SV* HV 2084"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HV 2084": 0,
+    "IRAS F01082-7335": 0,
+    "SV* HV 2084": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HV 2084\" OR \"IRAS F01082-7335\" OR \"SV* HV 2084\") OR abs:(\"HV 2084\" OR \"IRAS F01082-7335\" OR \"SV* HV 2084\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "sv-hv-2255": {
+   "names": [
+    "IRAS 04581-7013",
+    "IRAS04581-7013",
+    "SV* HV 2255"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 04581-7013": 0,
+    "IRAS04581-7013": 0,
+    "SV* HV 2255": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 04581-7013\" OR \"IRAS04581-7013\" OR \"SV* HV 2255\") OR abs:(\"IRAS 04581-7013\" OR \"IRAS04581-7013\" OR \"SV* HV 2255\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "t-per": {
+   "names": [
+    "HD 14142",
+    "HIP 10829",
+    "IRAS 02157+5843"
+   ],
+   "context": [
+    "T Per"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "T Per": "led by a single Latin letter"
+   },
+   "name_hits": {
+    "HD 14142": 0,
+    "HIP 10829": 0,
+    "IRAS 02157+5843": 0,
+    "T Per": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 14142\" OR \"HIP 10829\" OR \"IRAS 02157+5843\") OR abs:(\"HD 14142\" OR \"HIP 10829\" OR \"IRAS 02157+5843\") OR ((title:(\"T Per\") OR abs:(\"T Per\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "uy-sct": {
+   "names": [
+    "IRAS 18248-1229",
+    "IRC -10422",
+    "RAFGL 2162",
+    "UY Sct"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 18248-1229": 0,
+    "IRC -10422": 0,
+    "RAFGL 2162": 0,
+    "UY Sct": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 18248-1229\" OR \"IRC -10422\" OR \"RAFGL 2162\" OR \"UY Sct\") OR abs:(\"IRAS 18248-1229\" OR \"IRC -10422\" OR \"RAFGL 2162\" OR \"UY Sct\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v403-per": {
+   "names": [
+    "HD14580",
+    "V403 Per"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD14580": 0,
+    "V403 Per": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD14580\" OR \"V403 Per\") OR abs:(\"HD14580\" OR \"V403 Per\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v4332-sgr": {
+   "names": [
+    "V4332 Sgr"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "V4332 Sgr": 18
+   },
+   "hits": 18,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"V4332 Sgr\") OR abs:(\"V4332 Sgr\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v460-car": {
+   "names": [
+    "HD 66342",
+    "V460 Car"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 66342": 0,
+    "V460 Car": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 66342\" OR \"V460 Car\") OR abs:(\"HD 66342\" OR \"V460 Car\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v466-cas": {
+   "names": [
+    "V466 Cas"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "V466 Cas": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"V466 Cas\") OR abs:(\"V466 Cas\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v481-sct": {
+   "names": [
+    "G24.73+0.69",
+    "IRAS 18311-0701",
+    "V481 Sct"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "G24.73+0.69": 2,
+    "IRAS 18311-0701": 0,
+    "V481 Sct": 0
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"G24.73+0.69\" OR \"IRAS 18311-0701\" OR \"V481 Sct\") OR abs:(\"G24.73+0.69\" OR \"IRAS 18311-0701\" OR \"V481 Sct\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v500-cas": {
+   "names": [
+    "V500 Cas",
+    "V500Cas"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "V500 Cas": 0,
+    "V500Cas": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"V500 Cas\" OR \"V500Cas\") OR abs:(\"V500 Cas\" OR \"V500Cas\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v509-cas": {
+   "names": [
+    "HD 217476",
+    "HIP 113561",
+    "HR 8752",
+    "V509 Cas"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 217476": 0,
+    "HIP 113561": 0,
+    "HR 8752": 4,
+    "V509 Cas": 2
+   },
+   "hits": 6,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 217476\" OR \"HIP 113561\" OR \"HR 8752\" OR \"V509 Cas\") OR abs:(\"HD 217476\" OR \"HIP 113561\" OR \"HR 8752\" OR \"V509 Cas\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v5102-sgr": {
+   "names": [
+    "GL 2103",
+    "IRAS 18135-1641",
+    "IRC -20454",
+    "OH 014.17-00.06",
+    "RAFGL 2103",
+    "V5102 Sgr"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "GL 2103": 1,
+    "IRAS 18135-1641": 0,
+    "IRC -20454": 0,
+    "OH 014.17-00.06": 0,
+    "RAFGL 2103": 0,
+    "V5102 Sgr": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"GL 2103\" OR \"IRAS 18135-1641\" OR \"IRC -20454\" OR \"OH 014.17-00.06\" OR \"RAFGL 2103\" OR \"V5102 Sgr\") OR abs:(\"GL 2103\" OR \"IRAS 18135-1641\" OR \"IRC -20454\" OR \"OH 014.17-00.06\" OR \"RAFGL 2103\" OR \"V5102 Sgr\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v602-car": {
+   "names": [
+    "HD 97671",
+    "IRAS 11113-5949",
+    "V602 Car"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 97671": 0,
+    "IRAS 11113-5949": 0,
+    "V602 Car": 4
+   },
+   "hits": 4,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 97671\" OR \"IRAS 11113-5949\" OR \"V602 Car\") OR abs:(\"HD 97671\" OR \"IRAS 11113-5949\" OR \"V602 Car\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "v838-mon": {
+   "names": [
+    "IRAS 07015-0346",
+    "V838 Mon"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 07015-0346": 0,
+    "V838 Mon": 42
+   },
+   "hits": 42,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 07015-0346\" OR \"V838 Mon\") OR abs:(\"IRAS 07015-0346\" OR \"V838 Mon\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "vlh96-a": {
+   "names": [
+    "VLH96 A",
+    "[VLH96] A"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "VLH96 A": 0,
+    "[VLH96] A": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"VLH96 A\" OR \"[VLH96] A\") OR abs:(\"VLH96 A\" OR \"[VLH96] A\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "vlh96-b": {
+   "names": [
+    "VLH96 B",
+    "[VLH96] B"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "VLH96 B": 0,
+    "[VLH96] B": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"VLH96 B\" OR \"[VLH96] B\") OR abs:(\"VLH96 B\" OR \"[VLH96] B\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "vx-sgr": {
+   "names": [
+    "HD 165674",
+    "HIP 88838",
+    "IRAS 18050-2213",
+    "IRC -20431",
+    "VX Sgr"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 165674": 0,
+    "HIP 88838": 0,
+    "IRAS 18050-2213": 0,
+    "IRC -20431": 3,
+    "VX Sgr": 71
+   },
+   "hits": 74,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 165674\" OR \"HIP 88838\" OR \"IRAS 18050-2213\" OR \"IRC -20431\" OR \"VX Sgr\") OR abs:(\"HD 165674\" OR \"HIP 88838\" OR \"IRAS 18050-2213\" OR \"IRC -20431\" OR \"VX Sgr\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "vy-cma": {
+   "names": [
+    "HD 58061",
+    "HIP 35793",
+    "VY CMa",
+    "VYCMa"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 58061": 1,
+    "HIP 35793": 0,
+    "VY CMa": 155,
+    "VYCMa": 3
+   },
+   "hits": 157,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 58061\" OR \"HIP 35793\" OR \"VY CMa\" OR \"VYCMa\") OR abs:(\"HD 58061\" OR \"HIP 35793\" OR \"VY CMa\" OR \"VYCMa\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "w-per": {
+   "names": [
+    "HD 237008",
+    "HIP 13262",
+    "IRAS 02469+5646",
+    "IRC +60097"
+   ],
+   "context": [
+    "W Per"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "W Per": "led by a single Latin letter"
+   },
+   "name_hits": {
+    "HD 237008": 0,
+    "HIP 13262": 0,
+    "IRAS 02469+5646": 0,
+    "IRC +60097": 0,
+    "W Per": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 237008\" OR \"HIP 13262\" OR \"IRAS 02469+5646\" OR \"IRC +60097\") OR abs:(\"HD 237008\" OR \"HIP 13262\" OR \"IRAS 02469+5646\" OR \"IRC +60097\") OR ((title:(\"W Per\") OR abs:(\"W Per\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wb92a-895": {
+   "names": [
+    "J004621.08+421308.2",
+    "[WB92a] 895"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "J004621.08+421308.2": 1,
+    "[WB92a] 895": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"J004621.08+421308.2\" OR \"[WB92a] 895\") OR abs:(\"J004621.08+421308.2\" OR \"[WB92a] 895\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "westerlund-1-w-20": {
+   "names": [
+    "Cl* Westerlund 1 W 20",
+    "Westerlund 1 W 20"
+   ],
+   "context": [
+    "W 20"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "W 20": "one letter and a number"
+   },
+   "name_hits": {
+    "Cl* Westerlund 1 W 20": 0,
+    "Westerlund 1 W 20": 0,
+    "W 20": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Westerlund 1 W 20\" OR \"Westerlund 1 W 20\") OR abs:(\"Cl* Westerlund 1 W 20\" OR \"Westerlund 1 W 20\") OR ((title:(\"W 20\") OR abs:(\"W 20\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "westerlund-1-w-237": {
+   "names": [
+    "Cl* Westerlund 1 W 237",
+    "Westerlund 1 W 237"
+   ],
+   "context": [
+    "W 237"
+   ],
+   "left_out": {},
+   "context_reasons": {
+    "W 237": "one letter and a number"
+   },
+   "name_hits": {
+    "Cl* Westerlund 1 W 237": 0,
+    "Westerlund 1 W 237": 0,
+    "W 237": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Cl* Westerlund 1 W 237\" OR \"Westerlund 1 W 237\") OR abs:(\"Cl* Westerlund 1 W 237\" OR \"Westerlund 1 W 237\") OR ((title:(\"W 237\") OR abs:(\"W 237\")) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "woh-g-64": {
+   "names": [
+    "IRAS 04553-6825",
+    "IRAS04553-6825",
+    "WOH G 64",
+    "WOH G64",
+    "WOHG64"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 04553-6825": 3,
+    "IRAS04553-6825": 2,
+    "WOH G 64": 0,
+    "WOH G64": 5,
+    "WOHG64": 0
+   },
+   "hits": 10,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 04553-6825\" OR \"IRAS04553-6825\" OR \"WOH G 64\" OR \"WOH G64\" OR \"WOHG64\") OR abs:(\"IRAS 04553-6825\" OR \"IRAS04553-6825\" OR \"WOH G 64\" OR \"WOH G64\" OR \"WOHG64\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "woh-s-71": {
+   "names": [
+    "IRAS 04553-6933",
+    "IRAS04553-6933",
+    "WOH S 71"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 04553-6933": 0,
+    "IRAS04553-6933": 0,
+    "WOH S 71": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 04553-6933\" OR \"IRAS04553-6933\" OR \"WOH S 71\") OR abs:(\"IRAS 04553-6933\" OR \"IRAS04553-6933\" OR \"WOH S 71\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wr-102c": {
+   "names": [
+    "WR 102c"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "WR 102c": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"WR 102c\") OR abs:(\"WR 102c\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wr-102ka": {
+   "names": [
+    "WR 102ka"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "WR 102ka": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"WR 102ka\") OR abs:(\"WR 102ka\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wr-112": {
+   "names": [
+    "IRAS 18136-1859",
+    "RAFGL 2104",
+    "WR 112",
+    "WR112"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 18136-1859": 0,
+    "RAFGL 2104": 0,
+    "WR 112": 1,
+    "WR112": 1
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 18136-1859\" OR \"RAFGL 2104\" OR \"WR 112\" OR \"WR112\") OR abs:(\"IRAS 18136-1859\" OR \"RAFGL 2104\" OR \"WR 112\" OR \"WR112\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wr-120-7": {
+   "names": [
+    "W-R 1503-160L",
+    "WR 120-7"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "W-R 1503-160L": 1,
+    "WR 120-7": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"W-R 1503-160L\" OR \"WR 120-7\") OR abs:(\"W-R 1503-160L\" OR \"WR 120-7\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wr-32": {
+   "names": [
+    "WR 32"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "WR 32": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"WR 32\") OR abs:(\"WR 32\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wr-48a": {
+   "names": [
+    "WR 48a",
+    "WR48a"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "WR 48a": 2,
+    "WR48a": 1
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"WR 48a\" OR \"WR48a\") OR abs:(\"WR 48a\" OR \"WR48a\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wr-60-6": {
+   "names": [
+    "WR 60-6",
+    "WR60-6"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "WR 60-6": 0,
+    "WR60-6": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"WR 60-6\" OR \"WR60-6\") OR abs:(\"WR 60-6\" OR \"WR60-6\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wr-91": {
+   "names": [
+    "WR 91"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "WR 91": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"WR 91\") OR abs:(\"WR 91\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wr-98a": {
+   "names": [
+    "IRAS 17380-3031",
+    "WR 98a",
+    "WR98a"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 17380-3031": 0,
+    "WR 98a": 2,
+    "WR98a": 0
+   },
+   "hits": 2,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 17380-3031\" OR \"WR 98a\" OR \"WR98a\") OR abs:(\"IRAS 17380-3031\" OR \"WR 98a\" OR \"WR98a\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wray-15-1656": {
+   "names": [
+    "IRAS 17126-3812",
+    "WR 85a",
+    "WRAY 15-1656"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "IRAS 17126-3812": 0,
+    "WR 85a": 0,
+    "WRAY 15-1656": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"IRAS 17126-3812\" OR \"WR 85a\" OR \"WRAY 15-1656\") OR abs:(\"IRAS 17126-3812\" OR \"WR 85a\" OR \"WRAY 15-1656\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wray-15-1676": {
+   "names": [
+    "Hen 3-1379",
+    "IRAS 17163",
+    "IRAS 17163-3907",
+    "WRAY 15-1676"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Hen 3-1379": 0,
+    "IRAS 17163": 3,
+    "IRAS 17163-3907": 3,
+    "WRAY 15-1676": 0
+   },
+   "hits": 3,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Hen 3-1379\" OR \"IRAS 17163\" OR \"IRAS 17163-3907\" OR \"WRAY 15-1676\") OR abs:(\"Hen 3-1379\" OR \"IRAS 17163\" OR \"IRAS 17163-3907\" OR \"WRAY 15-1676\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wray-15-406": {
+   "names": [
+    "Hen 3-298",
+    "IRAS 09350-5314",
+    "WRAY 15-406"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Hen 3-298": 1,
+    "IRAS 09350-5314": 0,
+    "WRAY 15-406": 0
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Hen 3-298\" OR \"IRAS 09350-5314\" OR \"WRAY 15-406\") OR abs:(\"Hen 3-298\" OR \"IRAS 09350-5314\" OR \"WRAY 15-406\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "wray-16-232": {
+   "names": [
+    "Hen 2-179",
+    "IRAS 16396-4555",
+    "WRAY 16-232"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "Hen 2-179": 0,
+    "IRAS 16396-4555": 0,
+    "WRAY 16-232": 1
+   },
+   "hits": 1,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"Hen 2-179\" OR \"IRAS 16396-4555\" OR \"WRAY 16-232\") OR abs:(\"Hen 2-179\" OR \"IRAS 16396-4555\" OR \"WRAY 16-232\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "xx-per": {
+   "names": [
+    "HD 12401",
+    "XX Per"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 12401": 0,
+    "XX Per": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 12401\" OR \"XX Per\") OR abs:(\"HD 12401\" OR \"XX Per\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "yz-per": {
+   "names": [
+    "HD 236979",
+    "HIP 12302",
+    "IRAS 02347+5649",
+    "YZ Per"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "HD 236979": 0,
+    "HIP 12302": 0,
+    "IRAS 02347+5649": 0,
+    "YZ Per": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"HD 236979\" OR \"HIP 12302\" OR \"IRAS 02347+5649\" OR \"YZ Per\") OR abs:(\"HD 236979\" OR \"HIP 12302\" OR \"IRAS 02347+5649\" OR \"YZ Per\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  },
+  "ztf-j184522-53-032226-2": {
+   "names": [
+    "2MASS J18452254-0322261",
+    "ZTF J184522.53-032226.2"
+   ],
+   "context": [],
+   "left_out": {},
+   "context_reasons": {},
+   "name_hits": {
+    "2MASS J18452254-0322261": 0,
+    "ZTF J184522.53-032226.2": 0
+   },
+   "hits": 0,
+   "query": "collection:astronomy doctype:article property:refereed year:1975-2026 -collection:earthscience (title:(\"2MASS J18452254-0322261\" OR \"ZTF J184522.53-032226.2\") OR abs:(\"2MASS J18452254-0322261\" OR \"ZTF J184522.53-032226.2\")) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+  }
+ },
+ "unique_hits": 796,
+ "new_hits": 496
+}

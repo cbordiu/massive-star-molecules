@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:28+00:00",
  "counts": {
-  "Q1": 12
+  "Q1": 12,
+  "Q2": 7
  },
  "hits": [
   {
@@ -24,9 +25,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-56925"
+   ]
   },
   {
    "bibcode": "1983A&A...120..113M",
@@ -43,9 +48,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "1983A&A...120..130M",
@@ -87,6 +96,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1983A&A...124L...4D",
+   "title": "The peculiar circumstellar envelope around IRC+10420.",
+   "year": 1983,
+   "authors": [
+    "Diamond, P. J.",
+    "Norris, R. P.",
+    "Booth, R. S."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "124",
+   "page": "L4",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
    "bibcode": "1983A&AS...54..229S",
    "title": "UV and visible spectrophotometry of nine LMC Wolf-Rayet stars.",
    "year": 1983,
@@ -105,6 +138,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1983ApJ...264L..65D",
+   "title": "SiO isotopic maser emission from VY Canis Majoris.",
+   "year": 1983,
+   "authors": [
+    "Deguchi, S.",
+    "Good, J.",
+    "Fan, Y."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "264",
+   "page": "L65",
+   "doi": "10.1086/183945",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1983ApJ...265..176H",
@@ -188,6 +245,79 @@
    "phase": 1
   },
   {
+   "bibcode": "1983MNRAS.203..125C",
+   "title": "Circumstellar silicon chemistry and the SiO maser.",
+   "year": 1983,
+   "authors": [
+    "Clegg, R. E. S.",
+    "van Ijzendoorn, L. J.",
+    "Allamandola, L. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "203",
+   "page": "125",
+   "doi": "10.1093/mnras/203.1.125",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1983MNRAS.203.1207F",
+   "title": "The infrared variability of OH 0739-14.",
+   "year": 1983,
+   "authors": [
+    "Feast, M. W.",
+    "Catchpole, R. M.",
+    "Whitelock, P. A."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "203",
+   "page": "1207",
+   "doi": "10.1093/mnras/203.4.1207",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1983MNRAS.205.1207W",
+   "title": "Circumstellar CO emission at 2.3 μm in BI Cru, He 3-1138 and He 3-1359.",
+   "year": 1983,
+   "authors": [
+    "Whitelock, P. A.",
+    "Feast, M. W.",
+    "Roberts, G."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "205",
+   "page": "1207",
+   "doi": "10.1093/mnras/205.4.1207",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "bi-cru",
+    "hd-327083"
+   ]
+  },
+  {
    "bibcode": "1983NInfo..52..107T",
    "title": "On the Nature of the Symbiotic Stars",
    "year": 1983,
@@ -247,5 +377,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

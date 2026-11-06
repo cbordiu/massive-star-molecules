@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:34:31+00:00",
  "counts": {
-  "Q1": 41
+  "Q1": 41,
+  "Q2": 15
  },
  "hits": [
   {
@@ -89,6 +90,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2000A&A...356...50C",
+   "title": "Photometric observations of the radio bright B[e]/X-ray binary CI Cam",
+   "year": 2000,
+   "authors": [
+    "Clark, J. S.",
+    "Miroshnichenko, A. S.",
+    "Larionov, V. M."
+   ],
+   "n_authors": 18,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "356",
+   "page": "50",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "ci-cam"
+   ]
   },
   {
    "bibcode": "2000A&A...357...61O",
@@ -189,9 +214,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-179821"
+   ]
   },
   {
    "bibcode": "2000A&A...360..227N",
@@ -251,9 +280,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0008293",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-20298+4011"
+   ]
   },
   {
    "bibcode": "2000A&A...362..310C",
@@ -358,6 +391,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2000AJ....119.3015P",
+   "title": "86 GHZ SIO Masers toward Mira",
+   "year": 2000,
+   "authors": [
+    "Phillips, R. B.",
+    "Boboltz, David A."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "119",
+   "page": "3015",
+   "doi": "10.1086/301376",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2000AJ....120.1963C",
@@ -478,9 +534,38 @@
    "doctype": "article",
    "arxiv": "astro-ph/9909037",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "my-cep"
+   ]
+  },
+  {
+   "bibcode": "2000ApJ...534..324K",
+   "title": "Atomic Carbon in the Envelopes of Carbon-rich Post-Asymptotic Giant Branch Stars",
+   "year": 2000,
+   "authors": [
+    "Knapp, G. R.",
+    "Crosas, M.",
+    "Young, K."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "534",
+   "page": "324",
+   "doi": "10.1086/308731",
+   "doctype": "article",
+   "arxiv": "astro-ph/9912496",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2000ApJ...537..178T",
@@ -518,9 +603,16 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "alf-sco",
+    "mu-cep",
+    "my-cep"
+   ]
   },
   {
    "bibcode": "2000ApJ...538L..51C",
@@ -584,6 +676,29 @@
    "phase": 1
   },
   {
+   "bibcode": "2000ApJ...540L..99T",
+   "title": "Water in Emission in the Infrared Space Observatory Spectrum of the Early M Supergiant Star μ Cephei",
+   "year": 2000,
+   "authors": [
+    "Tsuji, Takashi"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "540",
+   "page": "L99",
+   "doi": "10.1086/312879",
+   "doctype": "article",
+   "arxiv": "astro-ph/0008058",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori",
+    "mu-cep"
+   ]
+  },
+  {
    "bibcode": "2000ApJ...541..660H",
    "title": "On the Cosmic Origins of Carbon and Nitrogen",
    "year": 2000,
@@ -621,9 +736,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0007418",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2000ApJ...543..880S",
@@ -703,9 +822,60 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "2000ApJ...545..885L",
+   "title": "Observations of Molecular Hydrogen in the Carina Nebula",
+   "year": 2000,
+   "authors": [
+    "Lee, Dae-Hee",
+    "Min, Kyoung-Wook",
+    "Dixon, W. Van Dyke"
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "545",
+   "page": "885",
+   "doi": "10.1086/317834",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2000ApJ...545L.149B",
+   "title": "Rotation in the Envelope of an Evolved Star: Observations of the SIO Masers Toward NML Cygni",
+   "year": 2000,
+   "authors": [
+    "Boboltz, David A.",
+    "Marvel, Kevin B."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "545",
+   "page": "L149",
+   "doi": "10.1086/317895",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "2000KFNT...16..195G",
@@ -746,6 +916,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2000MNRAS.312..733J",
+   "title": "Wavelength dependence of angular diameters of M giants: an observational perspective",
+   "year": 2000,
+   "authors": [
+    "Jacob, A. P.",
+    "Bedding, T. R.",
+    "Robertson, J. G."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "312",
+   "page": "733",
+   "doi": "10.1046/j.1365-8711.2000.03169.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/9911076",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2000MNRAS.313..271P",
@@ -832,6 +1026,53 @@
    "phase": 1
   },
   {
+   "bibcode": "2000MNRAS.319...95B",
+   "title": "Unlocking the Keyhole: H<SUB>2</SUB> and PAH emission from molecular clumps in the Keyhole Nebula",
+   "year": 2000,
+   "authors": [
+    "Brooks, K. J.",
+    "Burton, M. G.",
+    "Rathborne, J. M."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "319",
+   "page": "95",
+   "doi": "10.1046/j.1365-8711.2000.03798.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0010154",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2000PASJ...52L..43N",
+   "title": "Detections of SiO and H_2O Masers in the Bipolar Nebula IRAS 19312+1950",
+   "year": 2000,
+   "authors": [
+    "Nakashima, Jun-ichi",
+    "Deguchi, Shuji"
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "52",
+   "page": "L43",
+   "doi": "10.1093/pasj/52.5.L43",
+   "doctype": "article",
+   "arxiv": "astro-ph/0010017",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
+  },
+  {
    "bibcode": "2000PASP..112.1446W",
    "title": "Digital Spectroscopy of O3-O5 and ON/OC Supergiants in Cygnus",
    "year": 2000,
@@ -851,5 +1092,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

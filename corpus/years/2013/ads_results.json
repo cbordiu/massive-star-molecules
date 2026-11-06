@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T20:30:07+00:00",
  "counts": {
-  "Q1": 43
+  "Q1": 43,
+  "Q2": 26
  },
  "hits": [
   {
@@ -24,9 +25,13 @@
    "doctype": "article",
    "arxiv": "1211.4156",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2013A&A...549A..28K",
@@ -45,9 +50,13 @@
    "doctype": "article",
    "arxiv": "1211.5149",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-94878"
+   ]
   },
   {
    "bibcode": "2013A&A...549A..57N",
@@ -111,6 +120,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2013A&A...550A..93G",
+   "title": "A new look at the long-period eclipsing binary V383 Scorpii",
+   "year": 2013,
+   "authors": [
+    "Gałan, C.",
+    "Tomov, T.",
+    "Kato, T."
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "550",
+   "page": "A93",
+   "doi": "10.1051/0004-6361/201117912",
+   "doctype": "article",
+   "arxiv": "1212.6223",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "my-cep"
+   ]
+  },
+  {
    "bibcode": "2013A&A...551A..71D",
    "title": "Carbon monoxide in the environs of the star WR 16",
    "year": 2013,
@@ -127,9 +160,13 @@
    "doctype": "article",
    "arxiv": "1212.1335",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-86161"
+   ]
   },
   {
    "bibcode": "2013A&A...551A.113K",
@@ -148,9 +185,37 @@
    "doctype": "article",
    "arxiv": "1301.4344",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2013A&A...553A..45B",
+   "title": "A non-LTE radiative transfer model to study ionized outflows and disks. The case of MWC349A",
+   "year": 2013,
+   "authors": [
+    "Báez-Rubio, A.",
+    "Martín-Pintado, J.",
+    "Thum, C."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "553",
+   "page": "A45",
+   "doi": "10.1051/0004-6361/201219889",
+   "doctype": "article",
+   "arxiv": "1307.3896",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2013A&A...553A..57M",
@@ -172,6 +237,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2013A&A...554A...6R",
+   "title": "Herschel far-infrared observations of the Carina Nebula complex. III. Detailed cloud structure and feedback effects",
+   "year": 2013,
+   "authors": [
+    "Roccatagliata, V.",
+    "Preibisch, T.",
+    "Ratzka, T."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "554",
+   "page": "A6",
+   "doi": "10.1051/0004-6361/201321081",
+   "doctype": "article",
+   "arxiv": "1303.5201",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2013A&A...554A..23M",
@@ -211,9 +300,15 @@
    "doctype": "article",
    "arxiv": "1305.6179",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ah-sco",
+    "kw-sgr",
+    "uy-sct"
+   ]
   },
   {
    "bibcode": "2013A&A...554A.104F",
@@ -253,9 +348,14 @@
    "doctype": "article",
    "arxiv": "1304.4800",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "alf-sco"
+   ]
   },
   {
    "bibcode": "2013A&A...557A..20V",
@@ -274,9 +374,14 @@
    "doctype": "article",
    "arxiv": "1307.0759",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mr-35",
+    "s-dor"
+   ]
   },
   {
    "bibcode": "2013A&A...558A..17O",
@@ -295,9 +400,39 @@
    "doctype": "article",
    "arxiv": "1308.2103",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "cpd-75-116",
+    "lha-120-s-35",
+    "mwc-137"
+   ]
+  },
+  {
+   "bibcode": "2013A&A...558A..82K",
+   "title": "Optical spectropolarimetry of V4332 Sagittarii",
+   "year": 2013,
+   "authors": [
+    "Kamiński, T.",
+    "Tylenda, R."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "558",
+   "page": "A82",
+   "doi": "10.1051/0004-6361/201321852",
+   "doctype": "article",
+   "arxiv": "1309.0635",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr",
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2013A&A...558A.132D",
@@ -316,9 +451,13 @@
    "doctype": "article",
    "arxiv": "1309.5202",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2013A&A...559A..69G",
@@ -358,9 +497,13 @@
    "doctype": "article",
    "arxiv": "1310.2400",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2013A&A...559L...8P",
@@ -379,9 +522,13 @@
    "doctype": "article",
    "arxiv": "1311.3444",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2013A&A...560A..16M",
@@ -441,9 +588,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "2013A&AT...28....1M",
@@ -463,6 +614,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2013AJ....146..148M",
+   "title": "The Age and Mass of the α Herculis Triple-star System from a MESA Grid of Rotating Stars with 1.3 &lt;= M/M <SUB>☉</SUB> &lt;= 8.0",
+   "year": 2013,
+   "authors": [
+    "Moravveji, Ehsan",
+    "Guinan, Edward F.",
+    "Khosroshahi, Habib"
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "146",
+   "page": "148",
+   "doi": "10.1088/0004-6256/146/6/148",
+   "doctype": "article",
+   "arxiv": "1308.1632",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
   },
   {
    "bibcode": "2013AdAst2013E..18P",
@@ -566,6 +741,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2013ApJ...764L...4J",
+   "title": "A New Radio Recombination Line Maser Object toward the MonR2 H II Region",
+   "year": 2013,
+   "authors": [
+    "Jiménez-Serra, I.",
+    "Báez-Rubio, A.",
+    "Rivilla, V. M."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "764",
+   "page": "L4",
+   "doi": "10.1088/2041-8205/764/1/L4",
+   "doctype": "article",
+   "arxiv": "1212.0792",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2013ApJ...765...51L",
@@ -709,9 +908,61 @@
    "doctype": "article",
    "arxiv": "1308.3580",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "pz-cas"
+   ]
+  },
+  {
+   "bibcode": "2013ApJ...777...89S",
+   "title": "The Parsec-scale Environment and the Evolutionary Status of MWC 349A",
+   "year": 2013,
+   "authors": [
+    "Strelnitski, Vladimir",
+    "Bieging, John H.",
+    "Hora, Joseph"
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "777",
+   "page": "89",
+   "doi": "10.1088/0004-637X/777/2/89",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
+   "bibcode": "2013ApJ...778...22A",
+   "title": "Sulfur Chemistry in the Envelope of VY Canis Majoris: Detailed Analysis of SO and SO<SUB>2</SUB> Emission",
+   "year": 2013,
+   "authors": [
+    "Adande, G. R.",
+    "Edwards, J. L.",
+    "Ziurys, L. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "778",
+   "page": "22",
+   "doi": "10.1088/0004-637X/778/1/22",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2013ApJS..208....4P",
@@ -751,9 +1002,13 @@
    "doctype": "article",
    "arxiv": "1309.7360",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2013AstL...39..306F",
@@ -817,6 +1072,52 @@
    "phase": 1
   },
   {
+   "bibcode": "2013CEAB...37..283C",
+   "title": "High Energy Interactions in Massive Binaries: An Application to a Most Mysterious Binary",
+   "year": 2013,
+   "authors": [
+    "Corcoran, M. F."
+   ],
+   "n_authors": 1,
+   "pub": "Central European Astrophysical Bulletin",
+   "volume": "37",
+   "page": "283",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2013CEAB...37..325B",
+   "title": "Photometric and Spectroscopic Evolution of the Red Nova V4332 Sgr",
+   "year": 2013,
+   "authors": [
+    "Barsukova, E. A.",
+    "Goranskij, V. P.",
+    "Valeev, A. F."
+   ],
+   "n_authors": 3,
+   "pub": "Central European Astrophysical Bulletin",
+   "volume": "37",
+   "page": "325",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
+  },
+  {
    "bibcode": "2013MNRAS.432.2731K",
    "title": "Uncovering multiple Wolf-Rayet star clusters and the ionized ISM in Mrk 178: the closest metal-poor Wolf-Rayet H II galaxy",
    "year": 2013,
@@ -854,9 +1155,37 @@
    "doctype": "article",
    "arxiv": "1303.2864",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "2013MNRAS.436.1708R",
+   "title": "Simultaneous VLBA polarimetric observations of the v = {1,2} J = 1-0 and v =1, J = 2-1 SiO maser emission towards VY CMa: maser morphology and pumping",
+   "year": 2013,
+   "authors": [
+    "Richter, L.",
+    "Kemball, A.",
+    "Jonas, J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "436",
+   "page": "1708",
+   "doi": "10.1093/mnras/stt1686",
+   "doctype": "article",
+   "arxiv": "1309.2260",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2013OAP....26...54G",
@@ -900,5 +1229,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

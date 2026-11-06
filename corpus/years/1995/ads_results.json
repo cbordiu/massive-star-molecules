@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T16:51:09+00:00",
  "counts": {
-  "Q1": 33
+  "Q1": 33,
+  "Q2": 15
  },
  "hits": [
   {
@@ -27,6 +28,31 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...293..594B",
+   "title": "Accurate radio positions of SiO masers.",
+   "year": 1995,
+   "authors": [
+    "Baudry, A.",
+    "Lucas, R.",
+    "Guilloteau, S."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "293",
+   "page": "594",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1995A&A...294..529H",
@@ -70,6 +96,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1995A&A...295L..39C",
+   "title": "Millimeter recombination lines toward η Carinae.",
+   "year": 1995,
+   "authors": [
+    "Cox, P.",
+    "Martin-Pintado, J.",
+    "Bachiller, R."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "295",
+   "page": "L39",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "1995A&A...298..445D",
    "title": "COMPTEL observations of Galactic ^26^Al emission.",
    "year": 1995,
@@ -91,6 +141,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1995A&A...299...69O",
+   "title": "Near-infrared spectroscopy of post-AGB stars.",
+   "year": 1995,
+   "authors": [
+    "Oudmaijer, R. D.",
+    "Waters, L. B. F. M.",
+    "van der Veen, W. E. C. J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "299",
+   "page": "69",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "hd-179821"
+   ]
+  },
+  {
    "bibcode": "1995A&A...299..503K",
    "title": "Spectral analyses of 25 Galactic Wolf-Rayet stars of the carbon sequence.",
    "year": 1995,
@@ -109,6 +183,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...299..583C",
+   "title": "The molecular gas content of the Keyhole nebula.",
+   "year": 1995,
+   "authors": [
+    "Cox, P.",
+    "Bronfman, L."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "299",
+   "page": "583",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "1995A&A...300...78E",
@@ -151,6 +248,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1995A&A...300..843T",
+   "title": "Hydrogen recombination β-lines in MWC 349.",
+   "year": 1995,
+   "authors": [
+    "Thum, C.",
+    "Strelnitski, V. S.",
+    "Martin-Pintado, J."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "300",
+   "page": "843",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "1995A&A...301...55O",
    "title": "Red supergiants as starburst tracers in galactic nuclei.",
    "year": 1995,
@@ -188,9 +309,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-211564"
+   ]
   },
   {
    "bibcode": "1995A&A...302..830S",
@@ -253,6 +378,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1995A&AT....8..227G",
+   "title": "Spectroscopy of Selected Pulsating Stars: the Anomalous Variable V351 CEP",
+   "year": 1995,
+   "authors": [
+    "Galazutdinov, G. A.",
+    "Klochkova, V. G."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomical and Astrophysical Transactions",
+   "volume": "8",
+   "page": "227",
+   "doi": "10.1080/10556799508203309",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "my-cep"
+   ]
   },
   {
    "bibcode": "1995AJ....110..116K",
@@ -337,6 +485,100 @@
    "phase": 1
   },
   {
+   "bibcode": "1995Ap&SS.224..281H",
+   "title": "The Physical and Chemical Properties of Circumstellar Envelopes",
+   "year": 1995,
+   "authors": [
+    "Huggins, P. J."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "224",
+   "page": "281",
+   "doi": "10.1007/BF00667859",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1995Ap&SS.224..469G",
+   "title": "The SiO Masers and Dust Shell of VX SGR",
+   "year": 1995,
+   "authors": [
+    "Greenhill, L. J.",
+    "Colomer, F.",
+    "Moran, J. M."
+   ],
+   "n_authors": 6,
+   "pub": "Astrophysics and Space Science",
+   "volume": "224",
+   "page": "469",
+   "doi": "10.1007/BF00667909",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "1995Ap&SS.224..521M",
+   "title": "Mid-Infrared Imaging Polarimetry and Circumstellar Magnetic Fields",
+   "year": 1995,
+   "authors": [
+    "Moore, T. J. T.",
+    "Smith, C. H.",
+    "Aitken, D. K."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "224",
+   "page": "521",
+   "doi": "10.1007/BF00667935",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "1995ApJ...438..250H",
+   "title": "10 Micron Spectroscopy of Young Stars in the rho Ophiuchi Cloud",
+   "year": 1995,
+   "authors": [
+    "Hanner, M. S.",
+    "Brooke, T. Y.",
+    "Tokunaga, A. T."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "438",
+   "page": "250",
+   "doi": "10.1086/175069",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mu-cep"
+   ]
+  },
+  {
    "bibcode": "1995ApJ...438..950C",
    "title": "On the Wind-powered Nebula NGC 2359 and the WN Star HD 56925",
    "year": 1995,
@@ -353,9 +595,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-56925"
+   ]
   },
   {
    "bibcode": "1995ApJ...439..604G",
@@ -436,9 +682,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "1995ApJ...448..426S",
@@ -460,6 +710,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1995ApJ...449..365G",
+   "title": "Interferometric Observations of the SiO Masers and Dust Shell of VX Sagittarii",
+   "year": 1995,
+   "authors": [
+    "Greenhill, L. J.",
+    "Colomer, F.",
+    "Moran, J. M."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "449",
+   "page": "365",
+   "doi": "10.1086/176060",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "1995ApJ...450..111D",
@@ -624,6 +898,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1995MNRAS.277L..67G",
+   "title": "Detection of SiO J=7-6 maser emission",
+   "year": 1995,
+   "authors": [
+    "Gray, M. D.",
+    "Ivison, R. J.",
+    "Yates, J. A."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "277",
+   "page": "L67",
+   "doi": "10.1093/mnras/277.1.L67",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1995Metic..30..209Z",
    "title": "Interstellar graphite in meteorites: Isotopic compositions and structural properties of single graphite grains from Murchison",
    "year": 1995,
@@ -682,5 +980,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

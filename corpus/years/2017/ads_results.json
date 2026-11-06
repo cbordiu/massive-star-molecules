@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:32:46+00:00",
  "counts": {
-  "Q1": 34
+  "Q1": 34,
+  "Q2": 18
  },
  "hits": [
   {
@@ -24,9 +25,13 @@
    "doctype": "article",
    "arxiv": "1610.01927",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-119796"
+   ]
   },
   {
    "bibcode": "2017A&A...597A..71S",
@@ -45,9 +50,14 @@
    "doctype": "article",
    "arxiv": "1611.07280",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car",
+    "s-dor"
+   ]
   },
   {
    "bibcode": "2017A&A...597A..99W",
@@ -66,9 +76,37 @@
    "doctype": "article",
    "arxiv": "1612.02510",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "wray-15-1676"
+   ]
+  },
+  {
+   "bibcode": "2017A&A...598A..53D",
+   "title": "Search for aluminium monoxide in the winds of oxygen-rich AGB stars",
+   "year": 2017,
+   "authors": [
+    "De Beck, E.",
+    "Decin, L.",
+    "Ramstedt, S."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "598",
+   "page": "A53",
+   "doi": "10.1051/0004-6361/201628928",
+   "doctype": "article",
+   "arxiv": "1611.05409",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2017A&A...599A..97H",
@@ -129,9 +167,13 @@
    "doctype": "article",
    "arxiv": "1704.02133",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2017A&A...603A..92V",
@@ -150,9 +192,13 @@
    "doctype": "article",
    "arxiv": "1703.02084",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2017A&A...603A.120V",
@@ -212,9 +258,13 @@
    "doctype": "article",
    "arxiv": "1709.06439",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mwc-137"
+   ]
   },
   {
    "bibcode": "2017AN....338..715S",
@@ -233,9 +283,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2017ARep...61..833T",
@@ -342,6 +396,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2017ApJ...837...53Z",
+   "title": "Angular Momentum in Disk Wind Revealed in the Young Star MWC 349A",
+   "year": 2017,
+   "authors": [
+    "Zhang, Qizhou",
+    "Claus, Brian",
+    "Watson, Linda"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "837",
+   "page": "53",
+   "doi": "10.3847/1538-4357/aa5ea9",
+   "doctype": "article",
+   "arxiv": "1702.02975",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "2017ApJ...842...79M",
    "title": "η Carinae's Dusty Homunculus Nebula from Near-infrared to Submillimeter Wavelengths: Mass, Composition, and Evidence for Fading Opacity",
    "year": 2017,
@@ -358,9 +436,37 @@
    "doctype": "article",
    "arxiv": "1706.05112",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2017ApJ...843...94N",
+   "title": "SOFIA/GREAT Discovery of Terahertz Water Masers",
+   "year": 2017,
+   "authors": [
+    "Neufeld, David A.",
+    "Melnick, Gary J.",
+    "Kaufman, Michael J."
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "843",
+   "page": "94",
+   "doi": "10.3847/1538-4357/aa7568",
+   "doctype": "article",
+   "arxiv": "1705.09672",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2017ApJ...843L...2C",
@@ -400,9 +506,13 @@
    "doctype": "article",
    "arxiv": "1708.02177",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-89358"
+   ]
   },
   {
    "bibcode": "2017ApJ...851...65D",
@@ -421,9 +531,37 @@
    "doctype": "article",
    "arxiv": "1710.05543",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "2017ApJ...851..136D",
+   "title": "MWC 349A and B Are Not Gravitationally Bound: New Evidence",
+   "year": 2017,
+   "authors": [
+    "Drew, P.",
+    "Strelnitski, V.",
+    "Smith, H. A."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "851",
+   "page": "136",
+   "doi": "10.3847/1538-4357/aa9987",
+   "doctype": "article",
+   "arxiv": "1711.06734",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2017AstL...43..265U",
@@ -544,9 +682,15 @@
    "doctype": "article",
    "arxiv": "1703.01236",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "rafgl-2179",
+    "wr-112",
+    "wr-48a"
+   ]
   },
   {
    "bibcode": "2017MNRAS.468.2482L",
@@ -648,9 +792,13 @@
    "doctype": "article",
    "arxiv": "1708.06372",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-sco"
+   ]
   },
   {
    "bibcode": "2017PASJ...69L...5F",
@@ -690,9 +838,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2017TJPh...41..367S",
@@ -709,9 +861,19 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-179821"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

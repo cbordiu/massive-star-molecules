@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-08T13:06:14+00:00",
  "counts": {
-  "Q1": 30
+  "Q1": 30,
+  "Q2": 29
  },
  "hits": [
   {
@@ -88,6 +89,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2005A&A...434.1029V",
+   "title": "The magnetic field around late-type stars revealed by the circumstellar H_2O masers",
+   "year": 2005,
+   "authors": [
+    "Vlemmings, W. H. T.",
+    "van Langevelde, H. J.",
+    "Diamond, P. J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "434",
+   "page": "1029",
+   "doi": "10.1051/0004-6361:20042488",
+   "doctype": "article",
+   "arxiv": "astro-ph/0501628",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "2005A&A...435..247P",
    "title": "Which massive stars are gamma-ray burst progenitors?",
    "year": 2005,
@@ -125,9 +150,159 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-92809"
+   ]
+  },
+  {
+   "bibcode": "2005A&A...436..317P",
+   "title": "Study of molecular layers in the atmosphere of the supergiant star μ Cep by interferometry in the K band",
+   "year": 2005,
+   "authors": [
+    "Perrin, G.",
+    "Ridgway, S. T.",
+    "Verhoelst, T."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "436",
+   "page": "317",
+   "doi": "10.1051/0004-6361:20042313",
+   "doctype": "article",
+   "arxiv": "astro-ph/0502415",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori",
+    "mu-cep",
+    "my-cep"
+   ]
+  },
+  {
+   "bibcode": "2005A&A...436..653M",
+   "title": "Properties of galactic B[e] supergiants. IV. Hen 3-298 and Hen 3-303",
+   "year": 2005,
+   "authors": [
+    "Miroshnichenko, A. S.",
+    "Bjorkman, K. S.",
+    "Grosso, M."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "436",
+   "page": "653",
+   "doi": "10.1051/0004-6361:20052726",
+   "doctype": "article",
+   "arxiv": "astro-ph/0503155",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "wray-15-406"
+   ]
+  },
+  {
+   "bibcode": "2005A&A...437..127L",
+   "title": "Variability of the H<SUB>2</SUB>O maser associated with the M-supergiant S Persei",
+   "year": 2005,
+   "authors": [
+    "Lekht, E. E.",
+    "Rudnitskij, G. M.",
+    "Mendoza-Torres, J. E."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "437",
+   "page": "127",
+   "doi": "10.1051/0004-6361:20052635",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "2005A&A...438..139S",
+   "title": "Abundance trends in kinematical groups of the Milky Way's disk",
+   "year": 2005,
+   "authors": [
+    "Soubiran, C.",
+    "Girard, P."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "438",
+   "page": "139",
+   "doi": "10.1051/0004-6361:20042390",
+   "doctype": "article",
+   "arxiv": "astro-ph/0503498",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
+   "bibcode": "2005A&A...439..651T",
+   "title": "V4332 Sagittarii revisited",
+   "year": 2005,
+   "authors": [
+    "Tylenda, R.",
+    "Crause, L. A.",
+    "Górny, S. K."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "439",
+   "page": "651",
+   "doi": "10.1051/0004-6361:20041581",
+   "doctype": "article",
+   "arxiv": "astro-ph/0412205",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr",
+    "v838-mon"
+   ]
+  },
+  {
+   "bibcode": "2005A&A...441.1099T",
+   "title": "On the progenitor of V838 Monocerotis",
+   "year": 2005,
+   "authors": [
+    "Tylenda, R.",
+    "Soker, N.",
+    "Szczerba, R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "441",
+   "page": "1099",
+   "doi": "10.1051/0004-6361:20042485",
+   "doctype": "article",
+   "arxiv": "astro-ph/0412183",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2005A&A...442..587V",
@@ -212,6 +387,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2005AJ....129..888S",
+   "title": "Opening the Treasure Chest: A Newborn Star Cluster Emerges from Its Dust Pillar in Carina",
+   "year": 2005,
+   "authors": [
+    "Smith, Nathan",
+    "Stassun, Keivan G.",
+    "Bally, John"
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "129",
+   "page": "888",
+   "doi": "10.1086/427249",
+   "doctype": "article",
+   "arxiv": "astro-ph/0411178",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2005AJ....130..126W",
    "title": "Hubble Space Telescope Imaging of the WR 38/WR 38a Cluster",
    "year": 2005,
@@ -231,6 +430,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2005AJ....130..853S",
+   "title": "Kinematic Structure of H<SUB>2</SUB> and [Fe II] in the Bipolar Planetary Nebula M2-9",
+   "year": 2005,
+   "authors": [
+    "Smith, Nathan",
+    "Balick, Bruce",
+    "Gehrz, Robert D."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "130",
+   "page": "853",
+   "doi": "10.1086/431253",
+   "doctype": "article",
+   "arxiv": "astro-ph/0504506",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2005AJ....130.1635K",
@@ -270,9 +493,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0507187",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2005ApJ...619..884F",
@@ -294,6 +521,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2005ApJ...627L.141B",
+   "title": "Near-Infrared Water Lines in V838 Monocerotis",
+   "year": 2005,
+   "authors": [
+    "Banerjee, D. P. K.",
+    "Barber, R. J.",
+    "Ashok, N. M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "627",
+   "page": "L141",
+   "doi": "10.1086/432442",
+   "doctype": "article",
+   "arxiv": "astro-ph/0506403",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2005ApJ...628..758K",
@@ -333,9 +584,16 @@
    "doctype": "article",
    "arxiv": "astro-ph/0504337",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "kw-sgr",
+    "mu-cep",
+    "my-cep",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2005ApJ...628L.123K",
@@ -396,9 +654,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0505353",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2005ApJ...631L..61Z",
@@ -419,6 +681,77 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2005ApJ...633..282N",
+   "title": "BIMA Array Observations of the Highly Unusual SiO Maser Source with a Bipolar Nebulosity IRAS 19312+1950",
+   "year": 2005,
+   "authors": [
+    "Nakashima, Jun-ichi",
+    "Deguchi, Shuji"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "633",
+   "page": "282",
+   "doi": "10.1086/444609",
+   "doctype": "article",
+   "arxiv": "astro-ph/0507191",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
+  },
+  {
+   "bibcode": "2005ApJ...634..436B",
+   "title": "SIMBA Observations of the Keyhole Nebula",
+   "year": 2005,
+   "authors": [
+    "Brooks, Kate J.",
+    "Garay, Guido",
+    "Nielbock, Markus"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "634",
+   "page": "436",
+   "doi": "10.1086/496875",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2005ApJ...634..476Y",
+   "title": "High-Mass Cloud Cores in the η Carinae Giant Molecular Cloud",
+   "year": 2005,
+   "authors": [
+    "Yonekura, Yoshinori",
+    "Asayama, Shin'ichiro",
+    "Kimura, Kimihiro"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "634",
+   "page": "476",
+   "doi": "10.1086/496869",
+   "doctype": "article",
+   "arxiv": "astro-ph/0508121",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2005ApJS..157...30B",
@@ -442,6 +775,76 @@
    "phase": 1
   },
   {
+   "bibcode": "2005ApJS..157..138N",
+   "title": "The Ultraviolet Spectrum of η Carinae: Investigation of the Ejecta Absorption",
+   "year": 2005,
+   "authors": [
+    "Nielsen, K. E.",
+    "Gull, T. R.",
+    "Vieira Kober, G."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "157",
+   "page": "138",
+   "doi": "10.1086/427437",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2005BAAA...48..103A",
+   "title": "Eta Carinae",
+   "year": 2005,
+   "authors": [
+    "Abraham, Z."
+   ],
+   "n_authors": 1,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "48",
+   "page": "103",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2005BAAA...48..302V",
+   "title": "The complex ISM towards the HII region Sh2-157",
+   "year": 2005,
+   "authors": [
+    "Vasquez, J.",
+    "Cappa, C. E.",
+    "Pineault, S."
+   ],
+   "n_authors": 3,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "48",
+   "page": "302",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "hd-219460b"
+   ]
+  },
+  {
    "bibcode": "2005BAAA...48..308D",
    "title": "12CO (J=1-0) images of the surroundings of three galactic Wolf-Rayet stars",
    "year": 2005,
@@ -460,6 +863,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2005BASI...33...81B",
+   "title": "Studies of the peculiar nova V4332 Sgr",
+   "year": 2005,
+   "authors": [
+    "Banerjee, Dipankar P. K."
+   ],
+   "n_authors": 1,
+   "pub": "Bulletin of the Astronomical Society of India",
+   "volume": "33",
+   "page": "81",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr",
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2005ChJAA...5..363Z",
@@ -502,6 +928,54 @@
    "phase": 1
   },
   {
+   "bibcode": "2005MNRAS.359..624R",
+   "title": "Infall and SiO emission in V838 Mon",
+   "year": 2005,
+   "authors": [
+    "Rushton, M. T.",
+    "Geballe, T. R.",
+    "Evans, A."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "359",
+   "page": "624",
+   "doi": "10.1111/j.1365-2966.2005.08936.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0502410",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
+   "bibcode": "2005MNRAS.360.1281R",
+   "title": "Spectral evolution of V838 Monocerotis in the optical and near-infrared in early 2002",
+   "year": 2005,
+   "authors": [
+    "Rushton, M. T.",
+    "Geballe, T. R.",
+    "Filippenko, A. V."
+   ],
+   "n_authors": 11,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "360",
+   "page": "1281",
+   "doi": "10.1111/j.1365-2966.2005.09115.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2005MNRAS.362..681V",
    "title": "An HI interstellar bubble surrounding WR85 and RCW118",
    "year": 2005,
@@ -518,9 +992,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0507481",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ls-3982"
+   ]
   },
   {
    "bibcode": "2005MNRAS.363..405H",
@@ -544,6 +1022,29 @@
    "phase": 1
   },
   {
+   "bibcode": "2005NewA...10..361J",
+   "title": "Possibility of measuring the width of narrow Fe II astrophysical laser lines in the vicinity of η Carinae by means of Brown-Twiss-Townes heterodyne correlation interferometry",
+   "year": 2005,
+   "authors": [
+    "Johansson, S.",
+    "Letokhov, V. S."
+   ],
+   "n_authors": 2,
+   "pub": "New Astronomy",
+   "volume": "10",
+   "page": "361",
+   "doi": "10.1016/j.newast.2005.01.003",
+   "doctype": "article",
+   "arxiv": "astro-ph/0501246",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2005NuPhA.758..234H",
    "title": "Rotating massive stars: Pre-SN models and stellar yields at solar metallicity",
    "year": 2005,
@@ -563,6 +1064,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2005NuPhA.758..304L",
+   "title": "s-Process Elements in the M Supergiant α Ori",
+   "year": 2005,
+   "authors": [
+    "Lundqvist, M.",
+    "Wahlgren, G. M."
+   ],
+   "n_authors": 2,
+   "pub": "Nuclear Physics A",
+   "volume": "758",
+   "page": "304",
+   "doi": "10.1016/j.nuclphysa.2005.05.054",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2005NuPhA.758..324R",
@@ -586,6 +1110,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2005PASJ...57..341K",
+   "title": "Time Variation of SiO Masers in VX Sagittarii over an Optically Quiescent Phase",
+   "year": 2005,
+   "authors": [
+    "Kamohara, Ryuichi",
+    "Deguchi, Shuji",
+    "Miyoshi, Makoto"
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "57",
+   "page": "341",
+   "doi": "10.1093/pasj/57.2.341",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "2005PASJ...57L..25D",
    "title": "Detection of SiO Maser Emission in V838 Mon",
    "year": 2005,
@@ -602,9 +1150,36 @@
    "doctype": "article",
    "arxiv": "astro-ph/0507363",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
+   "bibcode": "2005PhST..120...99J",
+   "title": "Stimulated Amplification under Spatially Nonhomogeneous Conditions: An Astrophysical Fe II Laser in the Vicinity of Eta Carinae",
+   "year": 2005,
+   "authors": [
+    "Johansson, S.",
+    "Letokhov, V."
+   ],
+   "n_authors": 2,
+   "pub": "Physica Scripta Volume T",
+   "volume": "120",
+   "page": "99",
+   "doi": "10.1088/0031-8949/2005/T120/015",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2005SSRv..119..215B",
@@ -627,5 +1202,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

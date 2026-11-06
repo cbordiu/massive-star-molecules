@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-06T07:06:31+00:00",
  "counts": {
-  "Q1": 34
+  "Q1": 34,
+  "Q2": 23
  },
  "hits": [
   {
@@ -24,9 +25,37 @@
    "doctype": "article",
    "arxiv": "0710.5225",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2008A&A...477..547K",
+   "title": "Clumpy photon-dominated regions in Carina. I. [C I] and mid-J CO lines in two 4'×4' fields",
+   "year": 2008,
+   "authors": [
+    "Kramer, C.",
+    "Cubick, M.",
+    "Röllig, M."
+   ],
+   "n_authors": 33,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "477",
+   "page": "547",
+   "doi": "10.1051/0004-6361:20077815",
+   "doctype": "article",
+   "arxiv": "0711.1320",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2008A&A...477..813K",
@@ -152,6 +181,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2008A&A...482..803K",
+   "title": "Extended CO emission in the field of the light echo of V838 Monocerotis",
+   "year": 2008,
+   "authors": [
+    "Kamiński, T."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "482",
+   "page": "803",
+   "doi": "10.1051/0004-6361:20079189",
+   "doctype": "article",
+   "arxiv": "0801.1689",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2008A&A...482..945G",
    "title": "Mass loss from late-type WN stars and its Z-dependence. Very massive stars approaching the Eddington limit",
    "year": 2008,
@@ -188,9 +239,13 @@
    "doctype": "article",
    "arxiv": "0803.3823",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "woh-g-64"
+   ]
   },
   {
    "bibcode": "2008A&A...486..165L",
@@ -251,9 +306,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "wr-91"
+   ]
   },
   {
    "bibcode": "2008A&A...486..971B",
@@ -272,9 +331,38 @@
    "doctype": "article",
    "arxiv": "0807.2476",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "wr-102c",
+    "wr-102ka"
+   ]
+  },
+  {
+   "bibcode": "2008A&A...487..413P",
+   "title": "First VLTI infrared spectro-interferometry on GCIRS 7. Characterizing the prime reference source for Galactic center observations at highest angular resolution",
+   "year": 2008,
+   "authors": [
+    "Pott, J.-U.",
+    "Eckart, A.",
+    "Glindemann, A."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "487",
+   "page": "413",
+   "doi": "10.1051/0004-6361:200809829",
+   "doctype": "article",
+   "arxiv": "0805.4408",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "gcirs-7"
+   ]
   },
   {
    "bibcode": "2008A&A...487.1055V",
@@ -314,9 +402,14 @@
    "doctype": "article",
    "arxiv": "0804.2367",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-179821",
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "2008A&A...489..713L",
@@ -401,6 +494,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2008Ap&SS.313..235A",
+   "title": "New Plateau de Bure observations of M 1─92; unveiling the core",
+   "year": 2008,
+   "authors": [
+    "Alcolea, Javier",
+    "Bujarrabal, Valentín",
+    "Neri, Roberto"
+   ],
+   "n_authors": 3,
+   "pub": "Astrophysics and Space Science",
+   "volume": "313",
+   "page": "235",
+   "doi": "10.1007/s10509-007-9621-6",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2008ApJ...672L..77H",
    "title": "The Submillimeter Spectrum of MnH and MnD (X<SUP>7</SUP>Σ<SUP>+</SUP>)",
    "year": 2008,
@@ -437,9 +554,39 @@
    "doctype": "article",
    "arxiv": "0711.4757",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "fmr2006-15",
+    "oh-025-284-00-156",
+    "rho-cas"
+   ]
+  },
+  {
+   "bibcode": "2008ApJ...677.1140W",
+   "title": "Submillimeter Array Imaging of the Maser Emission from the H30α Radio Recombination Line in MWC 349A",
+   "year": 2008,
+   "authors": [
+    "Weintroub, Jonathan",
+    "Moran, James M.",
+    "Wilner, David J."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "677",
+   "page": "1140",
+   "doi": "10.1086/529132",
+   "doctype": "article",
+   "arxiv": "0801.0608",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2008ApJ...679L..17C",
@@ -479,9 +626,84 @@
    "doctype": "article",
    "arxiv": "0804.0266",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-20298+4011"
+   ]
+  },
+  {
+   "bibcode": "2008ApJ...681.1574C",
+   "title": "VLBI Observations of SiO Masers around AH Scorpii",
+   "year": 2008,
+   "authors": [
+    "Chen, Xi",
+    "Shen, Zhi-Qiang"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "681",
+   "page": "1574",
+   "doi": "10.1086/588186",
+   "doctype": "article",
+   "arxiv": "0803.1690",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "ah-sco"
+   ]
+  },
+  {
+   "bibcode": "2008ApJ...684..618M",
+   "title": "Constraining Phosphorus Chemistry in Carbon- and Oxygen-Rich Circumstellar Envelopes: Observations of PN, HCP, and CP",
+   "year": 2008,
+   "authors": [
+    "Milam, S. N.",
+    "Halfen, D. T.",
+    "Tenenbaum, E. D."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "684",
+   "page": "618",
+   "doi": "10.1086/589135",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2008ApJ...688L..13K",
+   "title": "The Highly Unusual Chemical Composition of the Hercules Dwarf Spheroidal Galaxy",
+   "year": 2008,
+   "authors": [
+    "Koch, Andreas",
+    "McWilliam, Andrew",
+    "Grebel, Eva K."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "688",
+   "page": "L13",
+   "doi": "10.1086/595001",
+   "doctype": "article",
+   "arxiv": "0810.0710",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
   },
   {
    "bibcode": "2008ApJ...689..219K",
@@ -560,9 +782,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-117688"
+   ]
   },
   {
    "bibcode": "2008EPJST.156..257M",
@@ -603,6 +829,53 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2008MNRAS.390.1670N",
+   "title": "Measurements of CaII absorption, metals and dust in a sample of z ~= 1 DLAs and subDLAs",
+   "year": 2008,
+   "authors": [
+    "Nestor, Daniel B.",
+    "Pettini, Max",
+    "Hewett, Paul C."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "390",
+   "page": "1670",
+   "doi": "10.1111/j.1365-2966.2008.13857.x",
+   "doctype": "article",
+   "arxiv": "0808.2470",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
+   "bibcode": "2008NewA...13..569K",
+   "title": "Accretion onto the companion of Eta Carinae during the spectroscopic event. V: The infrared decline",
+   "year": 2008,
+   "authors": [
+    "Kashi, Amit",
+    "Soker, Noam"
+   ],
+   "n_authors": 2,
+   "pub": "New Astronomy",
+   "volume": "13",
+   "page": "569",
+   "doi": "10.1016/j.newast.2008.03.003",
+   "doctype": "article",
+   "arxiv": "0709.0090",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2008NewAR..52..419V",
@@ -659,9 +932,61 @@
    "doctype": "article",
    "arxiv": "0808.0641",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2008PASJ...60.1051U",
+   "title": "Japanese VLBI Network Observations of SiO Masers in the M-Type Giant IRC -10414",
+   "year": 2008,
+   "authors": [
+    "Ueda, Kosuke",
+    "Imai, Hiroshi",
+    "Deguchi, Shuji"
+   ],
+   "n_authors": 7,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "60",
+   "page": "1051",
+   "doi": "10.1093/pasj/60.5.1051",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-10414"
+   ]
+  },
+  {
+   "bibcode": "2008PASJ...60.1057M",
+   "title": "A Bipolar Outflow of the M-Type Giant IRC -10414 Traced by H<SUB>2</SUB>O Maser Emission",
+   "year": 2008,
+   "authors": [
+    "Maeda, Toshihisa",
+    "Imai, Hiroshi",
+    "Omodaka, Toshihiro"
+   ],
+   "n_authors": 36,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "60",
+   "page": "1057",
+   "doi": "10.1093/pasj/60.5.1057",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-10414"
+   ]
   },
   {
    "bibcode": "2008PASJ...60.1069N",
@@ -680,9 +1005,35 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "2008PhST..133a4003P",
+   "title": "MARCS model atmospheres",
+   "year": 2008,
+   "authors": [
+    "Plez, B."
+   ],
+   "n_authors": 1,
+   "pub": "Physica Scripta Volume T",
+   "volume": "133",
+   "page": "014003",
+   "doi": "10.1088/0031-8949/2008/T133/014003",
+   "doctype": "article",
+   "arxiv": "0810.2375",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2008RPPh...71i6901A",
@@ -705,5 +1056,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

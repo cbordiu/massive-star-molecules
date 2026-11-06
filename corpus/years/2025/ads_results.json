@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:34:21+00:00",
  "counts": {
-  "Q1": 62
+  "Q1": 62,
+  "Q2": 16
  },
  "hits": [
   {
@@ -275,9 +276,13 @@
    "doctype": "article",
    "arxiv": "2505.02643",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "2025A&A...700A..20M",
@@ -380,9 +385,13 @@
    "doctype": "article",
    "arxiv": "2507.11609",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "stephenson-2-dfk-52"
+   ]
   },
   {
    "bibcode": "2025A&A...702A..86D",
@@ -509,6 +518,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2025A&A...704A..62T",
+   "title": "Supergiant GCIRS 22 in the Milky Way nuclear star cluster: Revised alpha abundances",
+   "year": 2025,
+   "authors": [
+    "Thorsbro, B.",
+    "Khalidy, S.",
+    "Rich, R. M."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "704",
+   "page": "A62",
+   "doi": "10.1051/0004-6361/202556618",
+   "doctype": "article",
+   "arxiv": "2509.20075",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "gcirs-22"
+   ]
+  },
+  {
    "bibcode": "2025A&A...704A.341D",
    "title": "ATOMIUM: Continuum emission and evidence of dust enhancement from binary motion",
    "year": 2025,
@@ -567,9 +600,13 @@
    "doctype": "article",
    "arxiv": "2503.01995",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2025AJ....169..236R",
@@ -630,9 +667,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "oh-025-284-00-156"
+   ]
   },
   {
    "bibcode": "2025Ap.....68..490C",
@@ -717,6 +758,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2025ApJ...981...41F",
+   "title": "Considerations on the Origin of IRAS 19312+1950 Based on Long-term Maser Observations",
+   "year": 2025,
+   "authors": [
+    "Feng, Huan-Xue",
+    "Nakashima, Jun-ichi",
+    "Engels, D."
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "981",
+   "page": "41",
+   "doi": "10.3847/1538-4357/adae09",
+   "doctype": "article",
+   "arxiv": "2501.13769",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
+  },
+  {
    "bibcode": "2025ApJ...981...46K",
    "title": "The Structure of the Molecular Envelope of the Ring Nebula (NGC 6720)",
    "year": 2025,
@@ -780,6 +845,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2025ApJ...985....4L",
+   "title": "Chemical Components in the Virgo Overdensity and Hercules─Aquila Cloud: Hints of More than One Merger Event in GSE-like Debris",
+   "year": 2025,
+   "authors": [
+    "Liu, Haoyang",
+    "Du, Cuihua",
+    "Donlon, Thomas"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "985",
+   "page": "4",
+   "doi": "10.3847/1538-4357/adc8a8",
+   "doctype": "article",
+   "arxiv": "2504.01478",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2025ApJ...985..101S",
    "title": "JWST Observations of the Ring Nebula (NGC 6720). III. A Dusty Disk around Its Central Star",
    "year": 2025,
@@ -799,6 +888,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2025ApJ...985..186B",
+   "title": "The Magnetic Keys to Massive Star Formation: The Western η Carinae Giant Molecular Cloud",
+   "year": 2025,
+   "authors": [
+    "Barnes, Peter J.",
+    "Ryder, Stuart D.",
+    "Novak, Giles"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "985",
+   "page": "186",
+   "doi": "10.3847/1538-4357/adcedf",
+   "doctype": "article",
+   "arxiv": "2504.17842",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2025ApJ...987..203G",
@@ -927,6 +1040,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2025AstBu..80..551K",
+   "title": "B[e] star CI Cam: a High-Resolution Spectrum Atlas in the Range of 395─780 nm",
+   "year": 2025,
+   "authors": [
+    "Klochkova, V. G.",
+    "Miroshnichenko, A. S.",
+    "Komarova, V. N."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysical Bulletin",
+   "volume": "80",
+   "page": "551",
+   "doi": "10.1134/S1990341325600619",
+   "doctype": "article",
+   "arxiv": "2511.18067",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "ci-cam"
+   ]
+  },
+  {
    "bibcode": "2025FrASS..1257875Z",
    "title": "The unique chemistry in the envelopes of massive stars",
    "year": 2025,
@@ -941,9 +1078,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2025Galax..13...82Z",
@@ -961,9 +1103,14 @@
    "doctype": "article",
    "arxiv": "2507.15968",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2025MNRAS.537..186M",
@@ -984,6 +1131,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2025MNRAS.538.1963L",
+   "title": "On the origin of the Hercules group - I. Chemical signatures indicating the outer bar origin",
+   "year": 2025,
+   "authors": [
+    "Li, Yusen",
+    "Freeman, Kenneth",
+    "Jerjen, Helmut"
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "538",
+   "page": "1963",
+   "doi": "10.1093/mnras/staf392",
+   "doctype": "article",
+   "arxiv": "2411.19085",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
   },
   {
    "bibcode": "2025MNRAS.538.3177M",
@@ -1044,9 +1215,13 @@
    "doctype": "article",
    "arxiv": "2503.19961",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-144812"
+   ]
   },
   {
    "bibcode": "2025MNRAS.541.1628B",
@@ -1107,9 +1282,17 @@
    "doctype": "article",
    "arxiv": "2507.19249",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ba-1-558",
+    "ba-1-621",
+    "lggs-j004229-87+410551-8",
+    "s-dor",
+    "wb92a-895"
+   ]
   },
   {
    "bibcode": "2025MNRAS.543.1158A",
@@ -1168,9 +1351,13 @@
    "doctype": "article",
    "arxiv": "2509.23264",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "wray-16-232"
+   ]
   },
   {
    "bibcode": "2025MNRAS.544.2860D",
@@ -1231,9 +1418,13 @@
    "doctype": "article",
    "arxiv": "2503.05250",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2025PASJ...77..733T",
@@ -1294,5 +1485,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

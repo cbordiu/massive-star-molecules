@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:13:21+00:00",
  "counts": {
-  "Q1": 23
+  "Q1": 23,
+  "Q2": 9
  },
  "hits": [
   {
@@ -154,6 +155,53 @@
    "phase": 1
   },
   {
+   "bibcode": "2002A&A...394..975D",
+   "title": "A high-sensitivity OH 5-cm line survey in late-type stars",
+   "year": 2002,
+   "authors": [
+    "Desmurs, J.-F.",
+    "Baudry, A.",
+    "Sivagnanam, P."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "394",
+   "page": "975",
+   "doi": "10.1051/0004-6361:20021227",
+   "doctype": "article",
+   "arxiv": "astro-ph/0210144",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "2002A&A...395..161B",
+   "title": "Near infra-red spectroscopy of V838 Monocerotis",
+   "year": 2002,
+   "authors": [
+    "Banerjee, D. P. K.",
+    "Ashok, N. M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "395",
+   "page": "161",
+   "doi": "10.1051/0004-6361:20021243",
+   "doctype": "article",
+   "arxiv": "astro-ph/0210530",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
+  },
+  {
    "bibcode": "2002AJ....124.1625P",
    "title": "Multiwavelength Study of the Nebula Associated with the Galactic LBV Candidate HD 168625",
    "year": 2002,
@@ -191,9 +239,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0208040",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car"
+   ]
   },
   {
    "bibcode": "2002AcA....52...81N",
@@ -237,6 +289,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2002ApJ...567..391M",
+   "title": "Observations of H<SUB>3</SUB><SUP>+</SUP> in the Diffuse Interstellar Medium",
+   "year": 2002,
+   "authors": [
+    "McCall, B. J.",
+    "Hinkle, K. H.",
+    "Geballe, T. R."
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "567",
+   "page": "391",
+   "doi": "10.1086/338380",
+   "doctype": "article",
+   "arxiv": "astro-ph/0110674",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "rafgl-2179"
+   ]
+  },
+  {
    "bibcode": "2002ApJ...572..288E",
    "title": "An Infrared Ring Nebula around MSX5C G358.5391+00.1305: The True Nature of Suspected Planetary Nebula Wray 17-96 Determined via Direct Imaging and Spectroscopy",
    "year": 2002,
@@ -253,9 +329,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-20298+4011"
+   ]
   },
   {
    "bibcode": "2002ApJ...572L.147S",
@@ -337,9 +417,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0208287",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car"
+   ]
   },
   {
    "bibcode": "2002ApJ...578..335F",
@@ -379,9 +463,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "wr-48a"
+   ]
   },
   {
    "bibcode": "2002ApJ...581..258F",
@@ -403,6 +491,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2002MNRAS.331....7S",
+   "title": "Near-infrared and optical emission-line structure of the Keyhole Nebula in NGC 3372",
+   "year": 2002,
+   "authors": [
+    "Smith, Nathan"
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "331",
+   "page": "7",
+   "doi": "10.1046/j.1365-8711.2002.05067.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2002MNRAS.331..521C",
@@ -447,6 +557,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2002MNRAS.337.1252S",
+   "title": "Dissecting the Homunculus nebula around Eta Carinae with spatially resolved near-infrared spectroscopy",
+   "year": 2002,
+   "authors": [
+    "Smith, Nathan"
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "337",
+   "page": "1252",
+   "doi": "10.1046/j.1365-8711.2002.05966.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0211614",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2002PASP..114..602D",
    "title": "A New Look at the Evolution of Wolf-Rayet Central Stars of Planetary Nebulae",
    "year": 2002,
@@ -486,5 +618,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

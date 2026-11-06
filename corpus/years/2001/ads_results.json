@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:21:38+00:00",
  "counts": {
-  "Q1": 24
+  "Q1": 24,
+  "Q2": 25
  },
  "hits": [
   {
@@ -24,9 +25,36 @@
    "doctype": "article",
    "arxiv": "astro-ph/0011163",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-56925"
+   ]
+  },
+  {
+   "bibcode": "2001A&A...367..826J",
+   "title": "Probing the post-AGB nature of HD 179821. A new radio study of its circumstellar envelope",
+   "year": 2001,
+   "authors": [
+    "Josselin, E.",
+    "Lèbre, A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "367",
+   "page": "826",
+   "doi": "10.1051/0004-6361:20000496",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "hd-179821"
+   ]
   },
   {
    "bibcode": "2001A&A...367..983P",
@@ -66,9 +94,63 @@
    "doctype": "article",
    "arxiv": "astro-ph/0101125",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-269404",
+    "oh-279-6-32-6",
+    "woh-g-64"
+   ]
+  },
+  {
+   "bibcode": "2001A&A...368L..34C",
+   "title": "SiO emission from a huge, detached shell in IRC +10420",
+   "year": 2001,
+   "authors": [
+    "Castro-Carrizo, A.",
+    "Lucas, R.",
+    "Bujarrabal, V."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "368",
+   "page": "L34",
+   "doi": "10.1051/0004-6361:20010211",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "2001A&A...371.1012S",
+   "title": "Magnetic field structure in the outer OH maser envelope of VX Sagittarii",
+   "year": 2001,
+   "authors": [
+    "Szymczak, M.",
+    "Cohen, R. J.",
+    "Richards, A. M. S."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "371",
+   "page": "1012",
+   "doi": "10.1051/0004-6361:20010451",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2001A&A...374..936L",
@@ -90,6 +172,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2001A&A...375L...1V",
+   "title": "Circular polarization of circumstellar water masers around S Per",
+   "year": 2001,
+   "authors": [
+    "Vlemmings, W.",
+    "Diamond, P. J.",
+    "van Langevelde, H. J."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "375",
+   "page": "L1",
+   "doi": "10.1051/0004-6361:20010890",
+   "doctype": "article",
+   "arxiv": "astro-ph/0107070",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per"
+   ]
   },
   {
    "bibcode": "2001A&A...376..484J",
@@ -191,9 +297,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-56925"
+   ]
   },
   {
    "bibcode": "2001ARep...45..120C",
@@ -290,9 +400,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "rafgl-2179",
+    "wr-112"
+   ]
   },
   {
    "bibcode": "2001ApJ...551..764L",
@@ -316,6 +431,29 @@
    "phase": 1
   },
   {
+   "bibcode": "2001ApJ...551L.101S",
+   "title": "The Shocking Near-Infrared Spectrum of the Homunculus Nebula Surrounding η Carinae",
+   "year": 2001,
+   "authors": [
+    "Smith, Nathan",
+    "Davidson, Kris"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "551",
+   "page": "L101",
+   "doi": "10.1086/319846",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2001ApJ...553L.181R",
    "title": "Shocked Ammonia in the Wolf-Rayet Nebula NGC 2359",
    "year": 2001,
@@ -332,9 +470,37 @@
    "doctype": "article",
    "arxiv": "astro-ph/0104330",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-56925"
+   ]
+  },
+  {
+   "bibcode": "2001ApJ...555..405D",
+   "title": "Proper Motions of Dust Shells Surrounding NML Cygni",
+   "year": 2001,
+   "authors": [
+    "Danchi, W. C.",
+    "Green, W. H.",
+    "Hale, D. D. S."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "555",
+   "page": "405",
+   "doi": "10.1086/322237",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "2001ApJ...556..121K",
@@ -374,9 +540,37 @@
    "doctype": "article",
    "arxiv": "astro-ph/0103282",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-179821"
+   ]
+  },
+  {
+   "bibcode": "2001ApJ...557..844H",
+   "title": "The Infrared Continuum Spectrum of VY Canis Majoris",
+   "year": 2001,
+   "authors": [
+    "Harwit, Martin",
+    "Malfait, Koen",
+    "Decin, Leen"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "557",
+   "page": "844",
+   "doi": "10.1086/321684",
+   "doctype": "article",
+   "arxiv": "astro-ph/0109148",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2001ApJ...558..133M",
@@ -421,6 +615,54 @@
    "phase": 1
   },
   {
+   "bibcode": "2001ApJ...559..402G",
+   "title": "3 Year Monitoring of Millimeter-Wave Radio Recombination Lines from MWC 349",
+   "year": 2001,
+   "authors": [
+    "Gordon, M. A.",
+    "Holder, B. P.",
+    "Jisonna, L. J., Jr."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "559",
+   "page": "402",
+   "doi": "10.1086/322328",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
+   "bibcode": "2001ApJ...562..440D",
+   "title": "Near-Infrared Interferometric Images of the Hot Inner Disk surrounding the Massive Young Star MWC 349A",
+   "year": 2001,
+   "authors": [
+    "Danchi, W. C.",
+    "Tuthill, P. G.",
+    "Monnier, J. D."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "562",
+   "page": "440",
+   "doi": "10.1086/323530",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "2001ApJ...563..875M",
    "title": "First Detections of Molecular Gas Associated with the Wolf-Rayet Ring Nebula NGC 3199",
    "year": 2001,
@@ -435,9 +677,128 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-89358"
+   ]
+  },
+  {
+   "bibcode": "2001CRLJ...48...31I",
+   "title": "Stellar Evolution and Water Maser Emission",
+   "year": 2001,
+   "authors": [
+    "Imai, Hiroshi"
+   ],
+   "n_authors": 1,
+   "pub": "Communications Research Laboratory Journal",
+   "volume": "48",
+   "page": "31",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "2001CRLJ...48..173T",
+   "title": "Exploration of Solar Wind Acceleration Region Using Interplanetary Scintillation of Water Vapor Maser Source and Quasars",
+   "year": 2001,
+   "authors": [
+    "Tokumaru, Munetoshi",
+    "Yamauchi, Yohei",
+    "Kondo, Tetsuro"
+   ],
+   "n_authors": 3,
+   "pub": "Communications Research Laboratory Journal",
+   "volume": "48",
+   "page": "173",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "2001CRLRv..47...31I",
+   "title": "Stellar Evolution and Water Maser Emission",
+   "year": 2001,
+   "authors": [
+    "Imai, Hiroshi"
+   ],
+   "n_authors": 1,
+   "pub": "Communications Research Laboratory Review",
+   "volume": "47",
+   "page": "31",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "2001CRLRv..47..179T",
+   "title": "Exploration of Solar Wind Acceleration Region Using Interplanetary Scintillation of Water Vapor Maser Source and Quasars",
+   "year": 2001,
+   "authors": [
+    "Tokumaru, Munetoshi",
+    "Yamauchi, Yohei",
+    "Kondo, Tetsuro"
+   ],
+   "n_authors": 3,
+   "pub": "Communications Research Laboratory Review",
+   "volume": "47",
+   "page": "179",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "2001ChPhL..18..458J",
+   "title": "Does the Masing Gas Fall Inward VY CMa?",
+   "year": 2001,
+   "authors": [
+    "Jarken, Esimbek",
+    "Zheng, Xing-Wu"
+   ],
+   "n_authors": 2,
+   "pub": "Chinese Physics Letters",
+   "volume": "18",
+   "page": "458",
+   "doi": "10.1088/0256-307X/18/3/350",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2001MNRAS.325..257S",
@@ -456,9 +817,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0009156",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-92809"
+   ]
   },
   {
    "bibcode": "2001MNRAS.328..301G",
@@ -477,9 +842,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-179821",
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "2001MNRAS.328..527D",
@@ -501,6 +871,59 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2001PASJ...53..259I",
+   "title": "Snapshot VLBI Observations of SiO v=1 and v=2 (J=1 - 0) Maser Sources",
+   "year": 2001,
+   "authors": [
+    "Imai, Hiroshi",
+    "Miyoshi, Makoto",
+    "Ukita, Nobuharu"
+   ],
+   "n_authors": 10,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "53",
+   "page": "259",
+   "doi": "10.1093/pasj/53.2.259",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2001PASP..113..954W",
+   "title": "The Spectrum of VY Canis Majoris in 2000 February",
+   "year": 2001,
+   "authors": [
+    "Wallerstein, George",
+    "Gonzalez, Guillermo"
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "113",
+   "page": "954",
+   "doi": "10.1086/322920",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

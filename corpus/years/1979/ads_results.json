@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:48+00:00",
  "counts": {
-  "Q1": 7
+  "Q1": 7,
+  "Q2": 14
  },
  "hits": [
   {
@@ -29,6 +30,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1979A&A....73..346Y",
+   "title": "TiH in M type stars and sunspots.",
+   "year": 1979,
+   "authors": [
+    "Yerle, R."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "73",
+   "page": "346",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori",
+    "alf-sco"
+   ]
+  },
+  {
    "bibcode": "1979A&A....74...62C",
    "title": "Massive stars: evolution with mass-loss. II. Mass-loss in early phases, and evolutionary status of the transition Wolf Rayet stars.",
    "year": 1979,
@@ -50,6 +74,31 @@
    "phase": 1
   },
   {
+   "bibcode": "1979A&A....79..306B",
+   "title": "The role of plasma effects in generating high-velocity and symmetric spectral features in galactic masers.",
+   "year": 1979,
+   "authors": [
+    "Burdiuzha, V. V.",
+    "Charugin, V. M.",
+    "Tomozov, V. M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "79",
+   "page": "306",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1979AJ.....84.1200C",
    "title": "Wavelength dependence of polarization. XXXVI. Changes in polarization across TiO bands in cool stars.",
    "year": 1979,
@@ -65,9 +114,134 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mu-cep",
+    "my-cep"
+   ]
+  },
+  {
+   "bibcode": "1979ApJ...227..489F",
+   "title": "Carbon monoxide emission and the eta Carinae stage of nova NQ Vulpculae.",
+   "year": 1979,
+   "authors": [
+    "Ferland, G. J.",
+    "Lambert, D. L.",
+    "Netzer, H."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "227",
+   "page": "489",
+   "doi": "10.1086/156756",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "1979ApJ...227L..89R",
+   "title": "Stellar OH masers and magnetic fields: VLBI observations of U Orionis and IRC +10420.",
+   "year": 1979,
+   "authors": [
+    "Reid, M. J.",
+    "Moran, J. M.",
+    "Leach, R. W."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "227",
+   "page": "L89",
+   "doi": "10.1086/182873",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1979ApJ...228..771M",
+   "title": "High resolution OH maser observations of IRC +10420.",
+   "year": 1979,
+   "authors": [
+    "Mutel, R. L.",
+    "Benson, J. M.",
+    "Fix, J. D."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "228",
+   "page": "771",
+   "doi": "10.1086/156903",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1979ApJ...229L..87B",
+   "title": "The spatial structure of a new OH maser feature in IRC +10420.",
+   "year": 1979,
+   "authors": [
+    "Benson, J. M.",
+    "Claussen, M. J.",
+    "Fix, J. D."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "229",
+   "page": "L87",
+   "doi": "10.1086/182935",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1979ApJ...230L..47G",
+   "title": "The 8 micron band of silicon monoxide in the expanding cloud around VY Canis Majoris.",
+   "year": 1979,
+   "authors": [
+    "Geballe, T. R.",
+    "Beck, S. C.",
+    "Lacy, J. H."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "230",
+   "page": "L47",
+   "doi": "10.1086/182959",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1979ApJ...231..193D",
@@ -90,6 +264,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1979ApJ...231L..67M",
+   "title": "VLBI observations of SiO masers at a wavelength of 7 millimeters in late-type stars.",
+   "year": 1979,
+   "authors": [
+    "Moran, J. M.",
+    "Ball, J. A.",
+    "Hansen, S. S."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "231",
+   "page": "L67",
+   "doi": "10.1086/183006",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "1979ApJ...232..409H",
    "title": "Studies of luminous stars in nearby galaxies. III. Comments on the evolution of the most massive stars in the Milky Way and the Large Magellanic Cloud.",
    "year": 1979,
@@ -108,6 +306,53 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1979ApJ...233..119B",
+   "title": "Multibaseline VLBI observations of the 1612 MHz OH masers toward NML Cygni and VY Canis Majoris.",
+   "year": 1979,
+   "authors": [
+    "Benson, J. M.",
+    "Mutel, R. L."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "233",
+   "page": "119",
+   "doi": "10.1086/157372",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "1979ApJ...233L.135B",
+   "title": "Observations of CO circumstellar absorption in the 4.6 micron spectrum of Alpha Orionis.",
+   "year": 1979,
+   "authors": [
+    "Bernat, A. P.",
+    "Hall, D. N. B.",
+    "Hinkle, K. H."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "233",
+   "page": "L135",
+   "doi": "10.1086/183092",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "1979ApJ...234..154L",
@@ -130,6 +375,51 @@
    "phase": 1
   },
   {
+   "bibcode": "1979MNRAS.186...21M",
+   "title": "Narrow-band polarimetry of the Mira variable R Tri and the semi-regular variable µ Cep.",
+   "year": 1979,
+   "authors": [
+    "McLean, I. S."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "186",
+   "page": "21",
+   "doi": "10.1093/mnras/186.1.21",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mu-cep"
+   ]
+  },
+  {
+   "bibcode": "1979MNRAS.186..197C",
+   "title": "Time variations of stellar water masers.",
+   "year": 1979,
+   "authors": [
+    "Cox, G. G.",
+    "Parker, E. A."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "186",
+   "page": "197",
+   "doi": "10.1093/mnras/186.2.197",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1979MNRAS.186..831F",
    "title": "Spectral types of red supergiants in Magellanic Cloud clusters.",
    "year": 1979,
@@ -144,9 +434,19 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "my-cep"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

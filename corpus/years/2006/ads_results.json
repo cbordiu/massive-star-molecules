@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-06T08:01:02+00:00",
  "counts": {
-  "Q1": 40
+  "Q1": 40,
+  "Q2": 22
  },
  "hits": [
   {
@@ -66,9 +67,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0510486",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2006A&A...447..623M",
@@ -232,9 +237,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0606057",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2006A&A...456..549D",
@@ -253,9 +262,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0606299",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2006A&A...458..225V",
@@ -274,9 +287,38 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ag-car",
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2006A&A...460..245P",
+   "title": "The properties of V838 Monocerotis in 2002 November",
+   "year": 2006,
+   "authors": [
+    "Pavlenko, Ya. V.",
+    "van Loon, J. Th.",
+    "Evans, A."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "460",
+   "page": "245",
+   "doi": "10.1051/0004-6361:20065503",
+   "doctype": "article",
+   "arxiv": "astro-ph/0609225",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2006A&A...460..565I",
@@ -316,9 +358,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-10414",
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2006AJ....131..603S",
@@ -337,9 +384,19 @@
    "doctype": "article",
    "arxiv": "astro-ph/0510010",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mu-cep",
+    "my-cep",
+    "nml-cyg",
+    "rho-cas",
+    "s-per",
+    "v509-cas",
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2006AJ....132.1890B",
@@ -363,6 +420,29 @@
    "phase": 1
   },
   {
+   "bibcode": "2006AJ....132.2566G",
+   "title": "Circumstellar Atomic Hydrogen in Evolved Stars",
+   "year": 2006,
+   "authors": [
+    "Gérard, E.",
+    "Le Bertre, T."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "132",
+   "page": "2566",
+   "doi": "10.1086/508811",
+   "doctype": "article",
+   "arxiv": "astro-ph/0609022",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2006ApJ...636.1033C",
    "title": "An Ultraviolet to Mid-Infrared Study of the Physical and Wind Properties of HD 164270 (WC9) and Comparison to BD +30 3639 ([WC9])",
    "year": 2006,
@@ -379,9 +459,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0509343",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "fmr2006-1"
+   ]
   },
   {
    "bibcode": "2006ApJ...637..774C",
@@ -399,9 +483,37 @@
    "doctype": "article",
    "arxiv": "astro-ph/0510156",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "wr-98a"
+   ]
+  },
+  {
+   "bibcode": "2006ApJ...637.1040R",
+   "title": "Water Vapor on Betelgeuse as Revealed by TEXES High-Resolution 12 μm Spectra",
+   "year": 2006,
+   "authors": [
+    "Ryde, N.",
+    "Harper, G. M.",
+    "Richter, M. J."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "637",
+   "page": "1040",
+   "doi": "10.1086/498420",
+   "doctype": "article",
+   "arxiv": "astro-ph/0510177",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2006ApJ...638..183M",
@@ -423,6 +535,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2006ApJ...640..982C",
+   "title": "Inward Motions of the Compact SiO Masers around VX Sagittarii",
+   "year": 2006,
+   "authors": [
+    "Chen, Xi",
+    "Shen, Zhi-Qiang",
+    "Imai, Hiroshi"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "640",
+   "page": "982",
+   "doi": "10.1086/500168",
+   "doctype": "article",
+   "arxiv": "astro-ph/0512011",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2006ApJ...642..330L",
@@ -467,6 +603,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2006ApJ...644.1151S",
+   "title": "The Structure of the Homunculus. I. Shape and Latitude Dependence from H<SUB>2</SUB> and [Fe II] Velocity Maps of η Carinae",
+   "year": 2006,
+   "authors": [
+    "Smith, Nathan"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "644",
+   "page": "1151",
+   "doi": "10.1086/503766",
+   "doctype": "article",
+   "arxiv": "astro-ph/0602464",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2006ApJ...645..652R",
    "title": "Water Vapor on Supergiants: The 12 μm TEXES Spectra of μ Cephei",
    "year": 2006,
@@ -483,9 +641,14 @@
    "doctype": "article",
    "arxiv": "astro-ph/0603384",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mu-cep",
+    "my-cep"
+   ]
   },
   {
    "bibcode": "2006ApJ...645.1102L",
@@ -523,9 +686,15 @@
    "doctype": "article",
    "arxiv": "astro-ph/0603705",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "mu-cep",
+    "my-cep"
+   ]
   },
   {
    "bibcode": "2006ApJ...645L..41S",
@@ -544,9 +713,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0605543",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2006ApJ...645L..45S",
@@ -564,9 +737,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0606174",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2006ApJ...647L.139N",
@@ -605,9 +782,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/0607158",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "rho-cas"
+   ]
   },
   {
    "bibcode": "2006ApJ...652..889C",
@@ -630,6 +811,54 @@
    "phase": 1
   },
   {
+   "bibcode": "2006ApJ...652.1626F",
+   "title": "Evolution of the Circumstellar Molecular Envelope. I. A BIMA CO Survey of Evolved Stars",
+   "year": 2006,
+   "authors": [
+    "Fong, D.",
+    "Meixner, M.",
+    "Sutton, E. C."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "652",
+   "page": "1626",
+   "doi": "10.1086/508127",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "hd-179821"
+   ]
+  },
+  {
+   "bibcode": "2006ApJS..165..360K",
+   "title": "Time Monitoring Observations of SiO J = 2-1 and J = 3-2 Maser Emission toward Late-Type Stars",
+   "year": 2006,
+   "authors": [
+    "Kang, Jina",
+    "Cho, Se-Hyung",
+    "Kim, Hyun-Goo"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "165",
+   "page": "360",
+   "doi": "10.1086/504523",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "2006AstL...32..257D",
    "title": "Accretion of helium and metal-rich gas onto neutron stars and black holes at high luminosities",
    "year": 2006,
@@ -649,6 +878,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2006MNRAS.368.1087B",
+   "title": "A high-accuracy computed water line list",
+   "year": 2006,
+   "authors": [
+    "Barber, R. J.",
+    "Tennyson, J.",
+    "Harris, G. J."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "368",
+   "page": "1087",
+   "doi": "10.1111/j.1365-2966.2006.10184.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0601236",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2006MNRAS.368.1169P",
@@ -691,6 +944,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2006MNRAS.370.1991B",
+   "title": "[TiII] and [NiII] emission from the strontium filament of η Carinae",
+   "year": 2006,
+   "authors": [
+    "Bautista, M. A.",
+    "Hartman, H.",
+    "Gull, T. R."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "370",
+   "page": "1991",
+   "doi": "10.1111/j.1365-2966.2006.10624.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0606275",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2006MNRAS.371...38W",
@@ -832,5 +1109,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

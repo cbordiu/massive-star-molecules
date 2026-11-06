@@ -4,9 +4,81 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:30+00:00",
  "counts": {
-  "Q1": 11
+  "Q1": 11,
+  "Q2": 11
  },
  "hits": [
+  {
+   "bibcode": "1982A&A...108..412H",
+   "title": "An HII region near NML Cygnus.",
+   "year": 1982,
+   "authors": [
+    "Habing, H. J.",
+    "Goss, W. M.",
+    "Winnberg, A."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "108",
+   "page": "412",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "1982A&A...115..253B",
+   "title": "The angular diameter of Betelgeuse.",
+   "year": 1982,
+   "authors": [
+    "Balega, Iu.",
+    "Blazit, A.",
+    "Bonneau, D."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "115",
+   "page": "253",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1982Afz....18..375B",
+   "title": "The atmosphere of Canopus. I - Model of the atmosphere and distribution of the microturbulence",
+   "year": 1982,
+   "authors": [
+    "Boiarchuk, A. A.",
+    "Liubimkov, L. S."
+   ],
+   "n_authors": 2,
+   "pub": "Astrofizika",
+   "volume": "18",
+   "page": "375",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "rho-cas"
+   ]
+  },
   {
    "bibcode": "1982Ap&SS..85...17N",
    "title": "Stochastic Mass Loss Rate Fluctuations and Evolution of Massive Stars",
@@ -27,6 +99,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1982ApJ...252..616K",
+   "title": "Mass loss from evolved stars. I. Observations of 17 stars in the CO(2-1) line.",
+   "year": 1982,
+   "authors": [
+    "Knapp, G. R.",
+    "Phillips, T. G.",
+    "Leighton, R. B."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "252",
+   "page": "616",
+   "doi": "10.1086/159589",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1982ApJ...252..644B",
    "title": "International ultraviolet explorer observations of alf Sco.",
    "year": 1982,
@@ -41,9 +137,36 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-sco"
+   ]
+  },
+  {
+   "bibcode": "1982ApJ...253..199B",
+   "title": "VLBI observations of the main line OH masers in VY CMa.",
+   "year": 1982,
+   "authors": [
+    "Benson, J. M.",
+    "Mutel, R. L."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "253",
+   "page": "199",
+   "doi": "10.1086/159624",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1982ApJ...254..287S",
@@ -83,6 +206,104 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1982ApJ...256..189L",
+   "title": "Lithium in late-type giants. II. 31 M giants and supergiants.",
+   "year": 1982,
+   "authors": [
+    "Luck, R. E.",
+    "Lambert, D. L."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "256",
+   "page": "189",
+   "doi": "10.1086/159896",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1982ApJ...256L..55S",
+   "title": "Nearly simultaneous observations of vibrationally excited J=1-O, J=2-1,J=3-2, and J=4-3 SiO masers.",
+   "year": 1982,
+   "authors": [
+    "Schwartz, P. R.",
+    "Zuckerman, B.",
+    "Bologna, J. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "256",
+   "page": "L55",
+   "doi": "10.1086/183795",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1982ApJ...262..201R",
+   "title": "Observations of the first-overtone silicon monoxide bands in late-type stars.",
+   "year": 1982,
+   "authors": [
+    "Rinsland, C. P.",
+    "Wing, R. F."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "262",
+   "page": "201",
+   "doi": "10.1086/160411",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "my-cep",
+    "nml-cyg",
+    "s-per",
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1982ApJ...263..153C",
+   "title": "Stokes polarimetry of main-line OH emission from stellar masers.",
+   "year": 1982,
+   "authors": [
+    "Claussen, M. J.",
+    "Fix, J. D."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "263",
+   "page": "153",
+   "doi": "10.1086/160490",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "1982ApJ...263..207B",
@@ -164,6 +385,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1982MNRAS.198..385L",
+   "title": "The light and spectrum variations of VX Sgr, an exctremely cool supergiant.",
+   "year": 1982,
+   "authors": [
+    "Lockwood, G. W.",
+    "Wing, R. F."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "198",
+   "page": "385",
+   "doi": "10.1093/mnras/198.2.385",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "1982MNRAS.199P..15F",
    "title": "Ultraviolet spectra of planetary nebulae. VIII. The C/O abundance ratio in the ring nebula.",
    "year": 1982,
@@ -222,5 +466,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

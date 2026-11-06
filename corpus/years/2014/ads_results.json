@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T20:27:22+00:00",
  "counts": {
-  "Q1": 37
+  "Q1": 37,
+  "Q2": 24
  },
  "hits": [
   {
@@ -22,9 +23,14 @@
    "doctype": "article",
    "arxiv": "1310.7972",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2014A&A...562A..17E",
@@ -46,6 +52,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2014A&A...562A..71B",
+   "title": "Exploring the Milky Way stellar disk. A detailed elemental abundance study of 714 F and G dwarf stars in the solar neighbourhood",
+   "year": 2014,
+   "authors": [
+    "Bensby, T.",
+    "Feltzing, S.",
+    "Oey, M. S."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "562",
+   "page": "A71",
+   "doi": "10.1051/0004-6361/201322631",
+   "doctype": "article",
+   "arxiv": "1309.2631",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
   },
   {
    "bibcode": "2014A&A...562A..93C",
@@ -85,9 +115,13 @@
    "doctype": "article",
    "arxiv": "1401.6186",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-20298+4011"
+   ]
   },
   {
    "bibcode": "2014A&A...564A.122J",
@@ -193,6 +227,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2014A&A...568A..85P",
+   "title": "<ASTROBJ>GCIRS 7</ASTROBJ>, a pulsating M1 supergiant at the Galactic centre . Physical properties and age",
+   "year": 2014,
+   "authors": [
+    "Paumard, T.",
+    "Pfuhl, O.",
+    "Martins, F."
+   ],
+   "n_authors": 13,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "568",
+   "page": "A85",
+   "doi": "10.1051/0004-6361/201423991",
+   "doctype": "article",
+   "arxiv": "1406.5320",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "gcirs-7"
+   ]
+  },
+  {
    "bibcode": "2014A&A...569A..20M",
    "title": "Massive stars in the giant molecular cloud G23.3-0.3 and W41",
    "year": 2014,
@@ -275,6 +333,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2014A&A...571L...4B",
+   "title": "Origin of the ionized wind in MWC 349A",
+   "year": 2014,
+   "authors": [
+    "Báez-Rubio, A.",
+    "Martín-Pintado, J.",
+    "Thum, C."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "571",
+   "page": "L4",
+   "doi": "10.1051/0004-6361/201424389",
+   "doctype": "article",
+   "arxiv": "1410.6640",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "2014A&A...572A..17M",
    "title": "Properties of the CO and H<SUB>2</SUB>O MOLsphere of the red supergiant Betelgeuse from VLTI/AMBER observations",
    "year": 2014,
@@ -291,9 +373,13 @@
    "doctype": "article",
    "arxiv": "1408.2994",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2014A&A...572L...9R",
@@ -312,9 +398,13 @@
    "doctype": "article",
    "arxiv": "1409.5497",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2014A&A...572L..11G",
@@ -352,9 +442,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "wr-60-6"
+   ]
   },
   {
    "bibcode": "2014AJ....148...34F",
@@ -373,9 +467,13 @@
    "doctype": "article",
    "arxiv": "1405.4023",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-dor"
+   ]
   },
   {
    "bibcode": "2014AJ....148...62K",
@@ -415,9 +513,14 @@
    "doctype": "article",
    "arxiv": "1312.1836",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "amb2011-hii-3520",
+    "ba-1-47"
+   ]
   },
   {
    "bibcode": "2014ApJ...783...10S",
@@ -456,9 +559,13 @@
    "doctype": "article",
    "arxiv": "1401.8248",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-20298+4011"
+   ]
   },
   {
    "bibcode": "2014ApJ...785..100M",
@@ -482,6 +589,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2014ApJ...787L...8P",
+   "title": "Light Echoes from η Carinae's Great Eruption: Spectrophotometric Evolution and the Rapid Formation of Nitrogen-rich Molecules",
+   "year": 2014,
+   "authors": [
+    "Prieto, J. L.",
+    "Rest, A.",
+    "Bianco, F. B."
+   ],
+   "n_authors": 21,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "787",
+   "page": "L8",
+   "doi": "10.1088/2041-8205/787/1/L8",
+   "doctype": "article",
+   "arxiv": "1403.7202",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2014ApJ...789...94W",
    "title": "An Optical-Near-IR Study of a Triplet of Super Star Clusters in the Starburst Core of M82",
    "year": 2014,
@@ -498,9 +629,13 @@
    "doctype": "article",
    "arxiv": "1405.7543",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "as-320"
+   ]
   },
   {
    "bibcode": "2014ApJ...789L..41J",
@@ -522,6 +657,79 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2014ApJ...791...95A",
+   "title": "η Carinae Baby Homunculus Uncovered by ALMA",
+   "year": 2014,
+   "authors": [
+    "Abraham, Zulema",
+    "Falceta-Gonçalves, Diego",
+    "Beaklini, Pedro P. B."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "791",
+   "page": "95",
+   "doi": "10.1088/0004-637X/791/2/95",
+   "doctype": "article",
+   "arxiv": "1406.6297",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2014ApJ...794...41C",
+   "title": "An HST COS \"SNAPshot\" Spectrum of the K Supergiant λ Vel (K4Ib-II)",
+   "year": 2014,
+   "authors": [
+    "Carpenter, Kenneth G.",
+    "Ayres, Thomas R.",
+    "Harper, Graham M."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "794",
+   "page": "41",
+   "doi": "10.1088/0004-637X/794/1/41",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori",
+    "lam-vel"
+   ]
+  },
+  {
+   "bibcode": "2014AstBu..69...67B",
+   "title": "Evolution of red Nova V4332 Sagittarii remnant",
+   "year": 2014,
+   "authors": [
+    "Barsukova, E. A.",
+    "Goranskij, V. P.",
+    "Valeev, A. F."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysical Bulletin",
+   "volume": "69",
+   "page": "67",
+   "doi": "10.1134/S1990341314010076",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
   },
   {
    "bibcode": "2014AstL...40..800U",
@@ -564,6 +772,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2014JApA...35..539S",
+   "title": "Outward Motions of SiO Masers around VX Sgr",
+   "year": 2014,
+   "authors": [
+    "Su, J. B.",
+    "Shen, Z.-Q.",
+    "Chen, X."
+   ],
+   "n_authors": 4,
+   "pub": "Journal of Astrophysics and Astronomy",
+   "volume": "35",
+   "page": "539",
+   "doi": "10.1007/s12036-014-9280-2",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "2014MNRAS.437..532M",
    "title": "Herschel SPIRE and PACS observations of the red supergiant VY CMa: analysis of the molecular line spectra",
    "year": 2014,
@@ -580,9 +812,13 @@
    "doctype": "article",
    "arxiv": "1310.2947",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2014MNRAS.437..843G",
@@ -601,9 +837,16 @@
    "doctype": "article",
    "arxiv": "1310.2245",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "irc-10414",
+    "mu-cep",
+    "my-cep"
+   ]
   },
   {
    "bibcode": "2014MNRAS.438.3443H",
@@ -688,6 +931,102 @@
    "phase": 1
   },
   {
+   "bibcode": "2014MNRAS.441.2815V",
+   "title": "Chemical evolution of classical and ultra-faint dwarf spheroidal galaxies",
+   "year": 2014,
+   "authors": [
+    "Vincenzo, F.",
+    "Matteucci, F.",
+    "Vattakunnel, S."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "441",
+   "page": "2815",
+   "doi": "10.1093/mnras/stu710",
+   "doctype": "article",
+   "arxiv": "1404.2476",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
+   "bibcode": "2014MNRAS.442.1319B",
+   "title": "Do cement nanoparticles exist in space?",
+   "year": 2014,
+   "authors": [
+    "Bilalbegović, G.",
+    "Maksimović, A.",
+    "Mohaček-Grošev, V."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "442",
+   "page": "1319",
+   "doi": "10.1093/mnras/stu869",
+   "doctype": "article",
+   "arxiv": "1404.7392",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "2014MNRAS.442.3316S",
+   "title": "The three-dimensional structure of the Eta Carinae Homunculus",
+   "year": 2014,
+   "authors": [
+    "Steffen, W.",
+    "Teodoro, M.",
+    "Madura, T. I."
+   ],
+   "n_authors": 9,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "442",
+   "page": "3316",
+   "doi": "10.1093/mnras/stu1088",
+   "doctype": "article",
+   "arxiv": "1407.4096",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "2014MNRAS.443..828C",
+   "title": "The Aquarius comoving group is not a disrupted classical globular cluster<SUP>★</SUP>",
+   "year": 2014,
+   "authors": [
+    "Casey, A. R.",
+    "Keller, S. C.",
+    "Alves-Brito, A."
+   ],
+   "n_authors": 11,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "443",
+   "page": "828",
+   "doi": "10.1093/mnras/stu1031",
+   "doctype": "article",
+   "arxiv": "1309.3562",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2014MNRAS.443..947L",
    "title": "A K-band spectral mini-survey of Galactic B[e] stars",
    "year": 2014,
@@ -704,9 +1043,15 @@
    "doctype": "article",
    "arxiv": "1407.3900",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "bd+14-3887",
+    "ci-cam",
+    "mwc-137"
+   ]
   },
   {
    "bibcode": "2014MNRAS.443L..94L",
@@ -770,5 +1115,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

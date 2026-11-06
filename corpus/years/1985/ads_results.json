@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:18+00:00",
  "counts": {
-  "Q1": 7
+  "Q1": 7,
+  "Q2": 3
  },
  "hits": [
   {
@@ -110,6 +111,31 @@
    "phase": 1
   },
   {
+   "bibcode": "1985ApJ...290..660J",
+   "title": "The circumstellar H2O maser emission associated with four late-type stars.",
+   "year": 1985,
+   "authors": [
+    "Johnston, K. J.",
+    "Spencer, J. H.",
+    "Bowers, P. F."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "290",
+   "page": "660",
+   "doi": "10.1086/163023",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1985ApJ...292..148T",
    "title": "The young open cluster STOCK 16 : an example of star formation in an elephant trunk ?",
    "year": 1985,
@@ -129,6 +155,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1985ApJ...295L..21R",
+   "title": "An image reconstruction of alpha Orionis.",
+   "year": 1985,
+   "authors": [
+    "Roddier, F.",
+    "Roddier, C."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "295",
+   "page": "L21",
+   "doi": "10.1086/184530",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1985IrAJ...17..128L",
    "title": "Evolutionary Effects on the Surface Abundances of Early-Type Supergiants",
    "year": 1985,
@@ -146,6 +195,34 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1985PJAB...61..237F",
+   "title": "μ Cep as an Indicator of the Telluric H<SUB>2</SUB>O Lines in the Photographic Infrared Spectral Region",
+   "year": 1985,
+   "authors": [
+    "Fujita, Yoshio"
+   ],
+   "n_authors": 1,
+   "pub": "Proceedings of the Japan Academy, Series B",
+   "volume": "61",
+   "page": "237",
+   "doi": "10.2183/pjab.61.237",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mu-cep"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

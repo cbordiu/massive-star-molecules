@@ -4,9 +4,35 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:32:56+00:00",
  "counts": {
-  "Q1": 38
+  "Q1": 38,
+  "Q2": 17
  },
  "hits": [
+  {
+   "bibcode": "2018A&A...609A..25B",
+   "title": "Vibrationally excited water emission at 658 GHz from evolved stars",
+   "year": 2018,
+   "authors": [
+    "Baudry, A.",
+    "Humphreys, E. M. L.",
+    "Herpin, F."
+   ],
+   "n_authors": 9,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "609",
+   "page": "A25",
+   "doi": "10.1051/0004-6361/201731694",
+   "doctype": "article",
+   "arxiv": "1711.02350",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "ah-sco",
+    "vy-cma"
+   ]
+  },
   {
    "bibcode": "2018A&A...609A..67K",
    "title": "The close circumstellar environment of Betelgeuse. V. Rotation velocity and molecular envelope properties from ALMA",
@@ -24,9 +50,13 @@
    "doctype": "article",
    "arxiv": "1711.07983",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2018A&A...611A..75S",
@@ -70,6 +100,31 @@
    "phase": 1
   },
   {
+   "bibcode": "2018A&A...612A..48W",
+   "title": "Circumstellar ammonia in oxygen-rich evolved stars",
+   "year": 2018,
+   "authors": [
+    "Wong, K. T.",
+    "Menten, K. M.",
+    "Kamiński, T."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "612",
+   "page": "A48",
+   "doi": "10.1051/0004-6361/201731873",
+   "doctype": "article",
+   "arxiv": "1710.01027",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420",
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "2018A&A...612A.113T",
    "title": "Resolving the clumpy circumstellar environment of the B[e] supergiant LHA 120-S 35",
    "year": 2018,
@@ -86,9 +141,13 @@
    "doctype": "article",
    "arxiv": "1712.09759",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "lha-120-s-35"
+   ]
   },
   {
    "bibcode": "2018A&A...616A..28Q",
@@ -152,6 +211,31 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2018A&A...617A.129K",
+   "title": "Submillimeter-wave emission of three Galactic red novae: cool molecular outflows produced by stellar mergers",
+   "year": 2018,
+   "authors": [
+    "Kamiński, T.",
+    "Steffen, W.",
+    "Tylenda, R."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "617",
+   "page": "A129",
+   "doi": "10.1051/0004-6361/201833165",
+   "doctype": "article",
+   "arxiv": "1804.01610",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr",
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2018A&A...618A...2C",
@@ -275,6 +359,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2018ApJ...853...42S",
+   "title": "Dynamics of SiO Masers around VX Sgr",
+   "year": 2018,
+   "authors": [
+    "Su, J. B.",
+    "Shen, Z.-Q.",
+    "Chen, X."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "853",
+   "page": "42",
+   "doi": "10.3847/1538-4357/aaa12b",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "2018ApJ...853...79C",
    "title": "Evolutionary Models of Red Supergiants: Evidence for A Metallicity-dependent Mixing Length and Implications for Type IIP Supernova Progenitors",
    "year": 2018,
@@ -313,6 +421,31 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2018ApJ...856..169Z",
+   "title": "New Circumstellar Sources of PO and PN: The Increasing Role of Phosphorus Chemistry in Oxygen-rich Stars",
+   "year": 2018,
+   "authors": [
+    "Ziurys, L. M.",
+    "Schmidt, D. R.",
+    "Bernal, J. J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "856",
+   "page": "169",
+   "doi": "10.3847/1538-4357/aaafc6",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2018ApJ...857L..12M",
@@ -357,6 +490,29 @@
    "phase": 1
   },
   {
+   "bibcode": "2018ApJ...858..117K",
+   "title": "The Orientation of Eta Carinae and the Powering Mechanism of Intermediate-luminosity Optical Transients (ILOTS)",
+   "year": 2018,
+   "authors": [
+    "Kashi, Amit",
+    "Soker, Noam"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "858",
+   "page": "117",
+   "doi": "10.3847/1538-4357/aabee1",
+   "doctype": "article",
+   "arxiv": "1802.03339",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2018ApJ...859...14X",
    "title": "The Parallax of the Red Hypergiant VX Sgr with Accurate Tropospheric Delay Calibration",
    "year": 2018,
@@ -373,9 +529,13 @@
    "doctype": "article",
    "arxiv": "1804.00894",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2018ApJ...863..139T",
@@ -393,9 +553,61 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2018ApJ...867L...6B",
+   "title": "Evidence for the First Extragalactic Hydrogen Recombination Line Maser in NGC 253",
+   "year": 2018,
+   "authors": [
+    "Báez-Rubio, Alejandro",
+    "Martín-Pintado, Jesús",
+    "Rico-Villas, Fernando"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "867",
+   "page": "L6",
+   "doi": "10.3847/2041-8213/aae825",
+   "doctype": "article",
+   "arxiv": "1810.07213",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
+   "bibcode": "2018ApJ...869..157C",
+   "title": "The Advanced Spectral Library (ASTRAL): Reference Spectra for Evolved M Stars",
+   "year": 2018,
+   "authors": [
+    "Carpenter, Kenneth G.",
+    "Nielsen, Krister E.",
+    "Kober, Gladys V."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "869",
+   "page": "157",
+   "doi": "10.3847/1538-4357/aaf164",
+   "doctype": "article",
+   "arxiv": "1811.11865",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2018BSRSL..87..108K",
@@ -523,6 +735,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2018MNRAS.474.4988S",
+   "title": "A disrupted molecular torus around Eta Carinae as seen in <SUP>12</SUP>CO with ALMA",
+   "year": 2018,
+   "authors": [
+    "Smith, Nathan",
+    "Ginsburg, Adam",
+    "Bally, John"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "474",
+   "page": "4988",
+   "doi": "10.1093/mnras/stx3050",
+   "doctype": "article",
+   "arxiv": "1712.01362",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2018MNRAS.474L...1R",
    "title": "Convective-reactive nucleosynthesis of K, Sc, Cl and p-process isotopes in O-C shell mergers",
    "year": 2018,
@@ -606,6 +842,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2018MNRAS.477.4499A",
+   "title": "Herschel Planetary Nebula Survey (HerPlaNS). hydrogen recombination laser lines in Mz 3",
+   "year": 2018,
+   "authors": [
+    "Aleman, Isabel",
+    "Exter, Katrina",
+    "Ueta, Toshiya"
+   ],
+   "n_authors": 15,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "477",
+   "page": "4499",
+   "doi": "10.1093/mnras/sty966",
+   "doctype": "article",
+   "arxiv": "1805.06496",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "2018MNRAS.478.1218T",
    "title": "On the X-ray temperature of hot gas in diffuse nebulae",
    "year": 2018,
@@ -624,6 +884,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2018MNRAS.478.3467S",
+   "title": "Probing the 9.7 μm interstellar silicate extinction profile through the Spitzer/IRS spectroscopy of OB stars",
+   "year": 2018,
+   "authors": [
+    "Shao, Zhenzhen",
+    "Jiang, B. W.",
+    "Li, Aigen"
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "478",
+   "page": "3467",
+   "doi": "10.1093/mnras/sty1267",
+   "doctype": "article",
+   "arxiv": "1805.03598",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "wr-98a"
+   ]
   },
   {
    "bibcode": "2018MNRAS.479..536D",
@@ -710,6 +994,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2018MNRAS.481.4984M",
+   "title": "Pulsation-triggered dust production by asymptotic giant branch stars",
+   "year": 2018,
+   "authors": [
+    "McDonald, I.",
+    "De Beck, E.",
+    "Zijlstra, A. A."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "481",
+   "page": "4984",
+   "doi": "10.1093/mnras/sty2607",
+   "doctype": "article",
+   "arxiv": "1809.07965",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "2018MNRAS.481L..11B",
    "title": "A sextet of clusters in the Vela OB2 region revealed by Gaia",
    "year": 2018,
@@ -729,6 +1037,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2018NatCo...9.2534Y",
+   "title": "Astrometrically registered maps of H<SUB>2</SUB>O and SiO masers toward VX Sagittarii",
+   "year": 2018,
+   "authors": [
+    "Yoon, Dong-Hwan",
+    "Cho, Se-Hyung",
+    "Yun, Youngjoo"
+   ],
+   "n_authors": 11,
+   "pub": "Nature Communications",
+   "volume": "9",
+   "page": "2534",
+   "doi": "10.1038/s41467-018-04767-8",
+   "doctype": "article",
+   "arxiv": "1807.04455",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2018PAIJ....2..149Y",
@@ -789,5 +1121,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

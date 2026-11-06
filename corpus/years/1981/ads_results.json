@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:38+00:00",
  "counts": {
-  "Q1": 10
+  "Q1": 10,
+  "Q2": 11
  },
  "hits": [
   {
@@ -48,6 +49,31 @@
    "phase": 1
   },
   {
+   "bibcode": "1981A&A....95..386C",
+   "title": "Langmuir Scattering and High Velocity Features in Stellar Water Masers",
+   "year": 1981,
+   "authors": [
+    "Cohen, N. L.",
+    "Hohfeld, R. G.",
+    "Gorenstein, M. V."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "95",
+   "page": "386",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1981A&A....99...97M",
    "title": "The most massive stars evolving to red supergiants - Evolution with mass loss, WR stars as post-red supergiants and pre-supernovae",
    "year": 1981,
@@ -86,6 +112,77 @@
    "phase": 1
   },
   {
+   "bibcode": "1981AJ.....86..410W",
+   "title": "Positions of OH maser sources determined with the 100-m telescope.",
+   "year": 1981,
+   "authors": [
+    "Winnberg, A.",
+    "Terzides, Ch.",
+    "Matthews, H. E."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "86",
+   "page": "410",
+   "doi": "10.1086/112899",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "1981AJ.....86..897R",
+   "title": "Observations of stellar OH masers with the VLA.",
+   "year": 1981,
+   "authors": [
+    "Reid, M. J.",
+    "Moran, J. M.",
+    "Johnston, K. J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "86",
+   "page": "897",
+   "doi": "10.1086/112964",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1981AZh....58..106O",
+   "title": "The scandium abundance in M supergiants",
+   "year": 1981,
+   "authors": [
+    "Orlov, M. Ia.",
+    "Shavrina, A. V."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomicheskii Zhurnal",
+   "volume": "58",
+   "page": "106",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
    "bibcode": "1981ApJ...243..184S",
    "title": "The stellar wind bubble NGC 2359. I. CO, VLA, and optical observations.",
    "year": 1981,
@@ -102,9 +199,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-56925"
+   ]
+  },
+  {
+   "bibcode": "1981ApJ...243..769L",
+   "title": "VLBI observations of the water vapor masers in Cepheus A, S 252 a, Gl2789, GL 2139, CO 59.79+0.04, W 33 b, and U Orionis.",
+   "year": 1981,
+   "authors": [
+    "Lada, C. J.",
+    "Blitz, L.",
+    "Reid, M. J."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "243",
+   "page": "769",
+   "doi": "10.1086/158645",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-10414"
+   ]
   },
   {
    "bibcode": "1981ApJ...245..154K",
@@ -124,6 +249,53 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1981ApJ...248..542F",
+   "title": "The radial velocity of IRC +10420.",
+   "year": 1981,
+   "authors": [
+    "Fix, J. D."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "248",
+   "page": "542",
+   "doi": "10.1086/159179",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1981ApJ...248..638L",
+   "title": "Circumstellar shells of luminous supergiants. I. Carbon monoxide in rho CAS and HR 8752.",
+   "year": 1981,
+   "authors": [
+    "Lambert, D. L.",
+    "Hinkle, K. H.",
+    "Hall, D. N. B."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "248",
+   "page": "638",
+   "doi": "10.1086/159189",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "rho-cas",
+    "v509-cas"
+   ]
   },
   {
    "bibcode": "1981ApJ...250..116M",
@@ -146,6 +318,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1981ApJ...250..175K",
+   "title": "High-velocity gas in the Orion BN/KL region - Observations of the carbon monoxide /2-1/ and sulfur dioxide /13/1,13/-12/0,12/ lines",
+   "year": 1981,
+   "authors": [
+    "Knapp, G. R.",
+    "Phillips, T. G.",
+    "Redman, R. O."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "250",
+   "page": "175",
+   "doi": "10.1086/159360",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "1981ApJ...251..181J",
    "title": "Model for the circumstellar gas around alpha Orionis.",
    "year": 1981,
@@ -161,9 +357,35 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1981ChA&A...5..139Z",
+   "title": "A study of the maser source NML CYG",
+   "year": 1981,
+   "authors": [
+    "Zhou, Zhen-pu"
+   ],
+   "n_authors": 1,
+   "pub": "Chinese Astronomy and Astrophysics",
+   "volume": "5",
+   "page": "139",
+   "doi": "10.1016/0275-1062(81)90023-0",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "1981SSRv...28..227V",
@@ -205,5 +427,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

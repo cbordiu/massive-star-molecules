@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-16T16:46:02+00:00",
  "counts": {
-  "Q1": 15
+  "Q1": 15,
+  "Q2": 12
  },
  "hits": [
   {
@@ -25,6 +26,32 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1989A&A...210..225N",
+   "title": "HCN emission and nitrogen-bearing molecules in oxygen-rich circumstellar envelopes.",
+   "year": 1989,
+   "authors": [
+    "Nercessian, E.",
+    "Guilloteau, S.",
+    "Omont, A."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "210",
+   "page": "225",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vx-sgr",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1989A&A...213..127B",
@@ -67,6 +94,55 @@
    "phase": 1
   },
   {
+   "bibcode": "1989A&A...215L...9B",
+   "title": "A new circumstellar maser : 30SiO.",
+   "year": 1989,
+   "authors": [
+    "Barcia, A.",
+    "Alcolea, J.",
+    "Bujarrabal, V."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "215",
+   "page": "L9",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1989A&A...217L..13H",
+   "title": "Wave propagation in dusty cool stellar envelopes.",
+   "year": 1989,
+   "authors": [
+    "Havnes, O.",
+    "Hartquist, T. W.",
+    "Pilipp, W."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "217",
+   "page": "L13",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1989A&A...218..252B",
    "title": "Carbon monoxide emission from the ring nebula in Lyra.",
    "year": 1989,
@@ -107,6 +183,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1989A&A...223..237M",
+   "title": "Emission-line stars in the Magellanic Clouds : infrared spectroscopy of Be and Ofpe/WN9 stars.",
+   "year": 1989,
+   "authors": [
+    "McGregor, P. J.",
+    "Hyland, A. R.",
+    "McGinn, M. T."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "223",
+   "page": "237",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "lha-115-s-18"
+   ]
   },
   {
    "bibcode": "1989A&A...224L..17L",
@@ -170,6 +270,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1989AN....310.....G",
+   "title": "Physics and properties of interstellar matter related to the formation and evolution of stars; Proceedings of the JENA Conference, German Democratic Republic, May 2-7, 1988. Parts 1 &amp; 2",
+   "year": 1989,
+   "authors": [
+    "Guertler, Joachim",
+    "Henning, Thomas"
+   ],
+   "n_authors": 2,
+   "pub": "Astronomische Nachrichten",
+   "volume": "310",
+   "page": null,
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "1989AdSpR...9l.149S",
    "title": "The origin of cosmic rays as viewed from their source composition",
    "year": 1989,
@@ -205,9 +328,14 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-117688",
+    "hd-56925"
+   ]
   },
   {
    "bibcode": "1989ApJ...336..822K",
@@ -226,9 +354,60 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "1989ApJ...340..479B",
+   "title": "Envelope Structures and Optical/Radio Positions of Cool Stars",
+   "year": 1989,
+   "authors": [
+    "Bowers, P. F.",
+    "Johnston, K. J.",
+    "de Vegt, C."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "340",
+   "page": "479",
+   "doi": "10.1086/167411",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "1989ApJ...341L..91M",
+   "title": "Hot Water around Late-Type Stars: Detection of Two Millimeter-Wave Emission Lines from the nu 2 Vibrationally Excited State",
+   "year": 1989,
+   "authors": [
+    "Menten, Karl M.",
+    "Melnick, Gary J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "341",
+   "page": "L91",
+   "doi": "10.1086/185465",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1989ApJ...344L..13C",
@@ -247,9 +426,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "mr-80"
+   ]
+  },
+  {
+   "bibcode": "1989ChA&A..13...46Z",
+   "title": "Maser emission of SiO isotopes from stars and the pumping mechanism",
+   "year": 1989,
+   "authors": [
+    "Zhou, Zhen-Pu",
+    "Kaifu, N."
+   ],
+   "n_authors": 2,
+   "pub": "Chinese Astronomy and Astrophysics",
+   "volume": "13",
+   "page": "46",
+   "doi": "10.1016/0275-1062(89)90056-8",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1989GeCoA..53.3273Z",
@@ -309,6 +516,35 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1989PASP..101.1140L",
+   "title": "Ten-Micron Observations of Bright Circumstellar Shells---Spectral Properties and a Search for Extended Emission",
+   "year": 1989,
+   "authors": [
+    "Levan, Paul D.",
+    "Sloan, Gregory"
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "101",
+   "page": "1140",
+   "doi": "10.1086/132590",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mu-cep"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T16:54:21+00:00",
  "counts": {
-  "Q1": 35
+  "Q1": 35,
+  "Q2": 13
  },
  "hits": [
   {
@@ -27,6 +28,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1994A&A...281..451L",
+   "title": "A search for SiO, OH, CO and HCN radio emission from silicate-carbon stars.",
+   "year": 1994,
+   "authors": [
+    "Little-Marenin, I. R.",
+    "Sahai, R.",
+    "Wannier, P. G."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "281",
+   "page": "451",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "1994A&A...281L..93B",
@@ -147,9 +172,41 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1994AJ....107.1469D",
+   "title": "Characteristics of dust shells around 13 late-type stars.",
+   "year": 1994,
+   "authors": [
+    "Danchi, W. C.",
+    "Bester, M.",
+    "Degiacomi, C. G."
+   ],
+   "n_authors": 5,
+   "pub": "The Astronomical Journal",
+   "volume": "107",
+   "page": "1469",
+   "doi": "10.1086/116960",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her",
+    "alf-ori",
+    "alf-sco",
+    "vx-sgr",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1994Ap&SS.216...55M",
@@ -171,6 +228,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1994Ap&SS.216..241M",
+   "title": "Recent Optical Observations of Circumstellar and Interstellar Phenomena",
+   "year": 1994,
+   "authors": [
+    "Meaburn, J."
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "216",
+   "page": "241",
+   "doi": "10.1007/BF00982501",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "1994Ap&SS.216..281M",
@@ -254,6 +333,28 @@
    "phase": 1
   },
   {
+   "bibcode": "1994ApJ...421..314G",
+   "title": "The Nature of the Radio Recombination Line Emission from MWC 349A",
+   "year": 1994,
+   "authors": [
+    "Gordon, M. A."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "421",
+   "page": "314",
+   "doi": "10.1086/173649",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "1994ApJ...421..600K",
    "title": "The Bipolar Symmetry of Ring-like Planetary Nebulae: Molecular Hydrogen Emission from Halos",
    "year": 1994,
@@ -275,6 +376,54 @@
    "phase": 1
   },
   {
+   "bibcode": "1994ApJ...422..351L",
+   "title": "The Chromospheric Structure of the Cool Giant Star G Herculis",
+   "year": 1994,
+   "authors": [
+    "Luttermoser, Donald G.",
+    "Johnson, Hollis R.",
+    "Eaton, Joel"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "422",
+   "page": "351",
+   "doi": "10.1086/173730",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
+   "bibcode": "1994ApJ...422..626H",
+   "title": "High-Resolution 6450--24500 Angstrom Spectra of eta Carinae",
+   "year": 1994,
+   "authors": [
+    "Hamann, Fred",
+    "Depoy, D. L.",
+    "Johansson, Sveneric"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "422",
+   "page": "626",
+   "doi": "10.1086/173756",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "1994ApJ...424..181C",
    "title": "Chemical Evolution of the Solar Neighborhood with Yields Dependent on Metallicity",
    "year": 1994,
@@ -292,6 +441,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1994ApJ...424L.127H",
+   "title": "Neutral Carbon in the Circumstellar Envelope of alpha Orionis",
+   "year": 1994,
+   "authors": [
+    "Huggins, P. J.",
+    "Bachiller, R.",
+    "Cox, P."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "424",
+   "page": "L127",
+   "doi": "10.1086/187291",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "1994ApJ...425...72K",
@@ -393,9 +566,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1994ApJ...428L..29M",
+   "title": "Circular and Linear Polarization of the SiO Masers in VY Canis Majoris",
+   "year": 1994,
+   "authors": [
+    "McIntosh, G. C.",
+    "Predmore, C. Read",
+    "Patel, Nimesh A."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "428",
+   "page": "L29",
+   "doi": "10.1086/187385",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1994ApJ...429..710B",
@@ -502,6 +703,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1994ApJS...92..189B",
+   "title": "VLA Positions and Distributions of H 2O Masers Associated with 15 Mira and Semiregular Variables",
+   "year": 1994,
+   "authors": [
+    "Bowers, P. F.",
+    "Johnston, K. J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "92",
+   "page": "189",
+   "doi": "10.1086/191966",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "1994ApJS...95..517B",
    "title": "Formation and Evolution of Massive Stars",
    "year": 1994,
@@ -540,6 +764,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1994JKAS...27..133L",
+   "title": "Time Variation of SiO(v = 1, J = 2-1) Masers of Long Period Variables",
+   "year": 1994,
+   "authors": [
+    "Lee, Sang Gak",
+    "Kim, Eunhyeuk",
+    "Lee, Hyung Mok"
+   ],
+   "n_authors": 3,
+   "pub": "Journal of Korean Astronomical Society",
+   "volume": "27",
+   "page": "133",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mu-cep"
+   ]
   },
   {
    "bibcode": "1994MNRAS.268..821L",
@@ -681,9 +929,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "my-cep"
+   ]
   },
   {
    "bibcode": "1994PASP..106...25G",
@@ -725,5 +977,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

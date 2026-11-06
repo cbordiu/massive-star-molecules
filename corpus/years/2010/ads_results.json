@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:02:53+00:00",
  "counts": {
-  "Q1": 38
+  "Q1": 38,
+  "Q2": 21
  },
  "hits": [
   {
@@ -27,6 +28,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2010A&A...510A..80P",
+   "title": "The ISO Long Wavelength Spectrometer line spectrum of VY Canis Majoris and other oxygen-rich evolved stars",
+   "year": 2010,
+   "authors": [
+    "Polehampton, E. T.",
+    "Menten, K. M.",
+    "van der Tak, F. F. S."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "510",
+   "page": "A80",
+   "doi": "10.1051/0004-6361/200913310",
+   "doctype": "article",
+   "arxiv": "0912.1626",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2010A&A...510A.109R",
@@ -66,9 +91,13 @@
    "doctype": "article",
    "arxiv": "0911.4422",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2010A&A...515A..12C",
@@ -87,9 +116,13 @@
    "doctype": "article",
    "arxiv": "1003.1407",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2010A&A...515A..83T",
@@ -233,9 +266,87 @@
    "doctype": "article",
    "arxiv": "1005.2952",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2010A&A...521L...7M",
+   "title": "Herschel/HIFI deepens the circumstellar NH<SUB>3</SUB> enigma",
+   "year": 2010,
+   "authors": [
+    "Menten, K. M.",
+    "Wyrowski, F.",
+    "Alcolea, J."
+   ],
+   "n_authors": 26,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "521",
+   "page": "L7",
+   "doi": "10.1051/0004-6361/201015108",
+   "doctype": "article",
+   "arxiv": "1007.1413",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2010A&A...521L..51H",
+   "title": "Polarisation observations of VY Canis Majoris H<SUB>2</SUB>O 5<SUB>32</SUB>-4<SUB>41</SUB> 620.701 GHz maser emission with HIFI",
+   "year": 2010,
+   "authors": [
+    "Harwit, M.",
+    "Houde, M.",
+    "Sonnentrucker, P."
+   ],
+   "n_authors": 29,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "521",
+   "page": "L51",
+   "doi": "10.1051/0004-6361/201015042",
+   "doctype": "article",
+   "arxiv": "1007.0905",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2010A&A...522A..75K",
+   "title": "V4332 Sagittarii: a circumstellar disc obscuring the main object",
+   "year": 2010,
+   "authors": [
+    "Kamiński, T.",
+    "Schmidt, M.",
+    "Tylenda, R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "522",
+   "page": "A75",
+   "doi": "10.1051/0004-6361/201014406",
+   "doctype": "article",
+   "arxiv": "1007.0131",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr",
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2010A&A...523A..18D",
@@ -280,6 +391,31 @@
    "phase": 1
   },
   {
+   "bibcode": "2010A&A...524A..99S",
+   "title": "Outburst OH maser activity in the envelopes of S Persei and VX Sagittarii *",
+   "year": 2010,
+   "authors": [
+    "Szymczak, M.",
+    "Wolak, P.",
+    "Gérard, E."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "524",
+   "page": "A99",
+   "doi": "10.1051/0004-6361/201014810",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per",
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "2010AJ....139...68V",
    "title": "A Spitzer Space Telescope Far-Infrared Spectral Atlas of Compact Sources in the Magellanic Clouds. I. The Large Magellanic Cloud",
    "year": 2010,
@@ -296,9 +432,15 @@
    "doctype": "article",
    "arxiv": "0910.3339",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-37974",
+    "iras-04530-6916",
+    "oh-279-6-32-6"
+   ]
   },
   {
    "bibcode": "2010AJ....139.1553V",
@@ -339,6 +481,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2010Ap&SS.328..113M",
+   "title": "Investigating the semi-regular light variations of the bright M5 supergiant: α Herculis",
+   "year": 2010,
+   "authors": [
+    "Moravveji, E.",
+    "Guinan, E. F.",
+    "Wasatonic, R."
+   ],
+   "n_authors": 5,
+   "pub": "Astrophysics and Space Science",
+   "volume": "328",
+   "page": "113",
+   "doi": "10.1007/s10509-009-0261-x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
   },
   {
    "bibcode": "2010Ap&SS.329..151H",
@@ -400,6 +566,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2010ApJ...709..120M",
+   "title": "Galactic Cepheids with Spitzer. I. Leavitt Law and Colors",
+   "year": 2010,
+   "authors": [
+    "Marengo, M.",
+    "Evans, N. R.",
+    "Barmby, P."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "709",
+   "page": "120",
+   "doi": "10.1088/0004-637X/709/1/120",
+   "doctype": "article",
+   "arxiv": "0911.2470",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "my-cep"
+   ]
   },
   {
    "bibcode": "2010ApJ...709..597G",
@@ -477,9 +667,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2010ApJ...713..429J",
@@ -498,9 +692,13 @@
    "doctype": "article",
    "arxiv": "1003.4455",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-20298+4011"
+   ]
   },
   {
    "bibcode": "2010ApJ...714.1015S",
@@ -545,6 +743,54 @@
    "phase": 1
   },
   {
+   "bibcode": "2010ApJ...716..446S",
+   "title": "High-resolution Spectroscopy of Extremely Metal-poor Stars in the Least Evolved Galaxies: Leo IV",
+   "year": 2010,
+   "authors": [
+    "Simon, Joshua D.",
+    "Frebel, Anna",
+    "McWilliam, Andrew"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "716",
+   "page": "446",
+   "doi": "10.1088/0004-637X/716/1/446",
+   "doctype": "article",
+   "arxiv": "1001.3137",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
+   "bibcode": "2010ApJ...720L.102T",
+   "title": "Comparative Spectra of Oxygen-rich Versus Carbon-rich Circumstellar Shells: VY Canis Majoris and IRC +10216 at 215-285 GHz",
+   "year": 2010,
+   "authors": [
+    "Tenenbaum, E. D.",
+    "Dodd, J. L.",
+    "Milam, S. N."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "720",
+   "page": "L102",
+   "doi": "10.1088/2041-8205/720/1/L102",
+   "doctype": "article",
+   "arxiv": "1007.5149",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "2010ApJ...721..267A",
    "title": "Distance and Proper Motion Measurement of the Red Supergiant, S Persei, with VLBI H<SUB>2</SUB>O Maser Astrometry",
    "year": 2010,
@@ -561,9 +807,36 @@
    "doctype": "article",
    "arxiv": "1007.4874",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "2010ApJ...722L.100L",
+   "title": "Expanded Very Large Array Observations of the H66α and He66α Recombination Lines Toward MWC 349A",
+   "year": 2010,
+   "authors": [
+    "Loinard, Laurent",
+    "Rodríguez, Luis F."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "722",
+   "page": "L100",
+   "doi": "10.1088/2041-8205/722/1/L100",
+   "doctype": "article",
+   "arxiv": "1009.1910",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2010ApJ...723.1231M",
@@ -585,6 +858,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2010ApJS..190..348T",
+   "title": "The Arizona Radio Observatory 1 mm Spectral Survey of IRC +10216 and VY Canis Majoris (215-285 GHz)",
+   "year": 2010,
+   "authors": [
+    "Tenenbaum, E. D.",
+    "Dodd, J. L.",
+    "Milam, S. N."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "190",
+   "page": "348",
+   "doi": "10.1088/0067-0049/190/2/348",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2010ApJS..191..301A",
@@ -645,9 +942,36 @@
    "doctype": "article",
    "arxiv": "0912.0925",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-211564"
+   ]
+  },
+  {
+   "bibcode": "2010MNRAS.404.1545M",
+   "title": "On the 1.7μm FeII and other natural lasers",
+   "year": 2010,
+   "authors": [
+    "Messenger, Stephen J.",
+    "Strelnitski, Vladimir"
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "404",
+   "page": "1545",
+   "doi": "10.1111/j.1365-2966.2010.16385.x",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2010MNRAS.405.1976V",
@@ -666,9 +990,13 @@
    "doctype": "article",
    "arxiv": "1002.4612",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-211853"
+   ]
   },
   {
    "bibcode": "2010MNRAS.405.2113D",
@@ -795,5 +1123,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

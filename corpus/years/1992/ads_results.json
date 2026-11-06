@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-15T18:25:44+00:00",
  "counts": {
-  "Q1": 16
+  "Q1": 16,
+  "Q2": 9
  },
  "hits": [
   {
@@ -68,6 +69,31 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1992A&A...262..491L",
+   "title": "Interferometric observations of SiO V = 0 thermal emission from evolved stars.",
+   "year": 1992,
+   "authors": [
+    "Lucas, R.",
+    "Bujarrabal, V.",
+    "Guilloteau, S."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "262",
+   "page": "491",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1992A&A...264..105M",
@@ -150,6 +176,73 @@
    "phase": 1
   },
   {
+   "bibcode": "1992AJ....103.1346W",
+   "title": "CCD observations of additional interstellar lines in stars associated with the VELA remnant and ETA Carinae nebulosity.",
+   "year": 1992,
+   "authors": [
+    "Wallerstein, George",
+    "Gilroy, Kalpana K."
+   ],
+   "n_authors": 2,
+   "pub": "The Astronomical Journal",
+   "volume": "103",
+   "page": "1346",
+   "doi": "10.1086/116148",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "1992Ap&SS.192...53Y",
+   "title": "The Circumstellar Envelope of Vx-Sagittarii",
+   "year": 1992,
+   "authors": [
+    "Yu, Zhiyao"
+   ],
+   "n_authors": 1,
+   "pub": "Astrophysics and Space Science",
+   "volume": "192",
+   "page": "53",
+   "doi": "10.1007/BF00653259",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "1992ApJ...387..701G",
+   "title": "Time Variations in Millimeter-Wave Radio Recombination Lines from the Be Star MWC 349A",
+   "year": 1992,
+   "authors": [
+    "Gordon, M. A."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "387",
+   "page": "701",
+   "doi": "10.1086/171117",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "1992ApJ...390..536E",
    "title": "On the Chemodynamics of Wolf-Rayet Ring Nebulae: NGC 6888",
    "year": 1992,
@@ -190,6 +283,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1992ApJ...392..249N",
+   "title": "VLA Observations of 1612 and 1665 MHz OH Masers Associated with IRC +10420",
+   "year": 1992,
+   "authors": [
+    "Nedoluha, G. E.",
+    "Bowers, P. F."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "392",
+   "page": "249",
+   "doi": "10.1086/171423",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
    "bibcode": "1992ApJ...392..706S",
    "title": "Upper Limit to the Mass of Pulsationally Stable Stars with Uniform Chemical Composition",
    "year": 1992,
@@ -207,6 +323,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1992ApJ...392L..75J",
+   "title": "The Nature of Dust around the Post--Asymptotic Giant Branch Objects HD 161796 and HD 179821",
+   "year": 1992,
+   "authors": [
+    "Justtanont, K.",
+    "Barlow, M. J.",
+    "Skinner, C. J."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "392",
+   "page": "L75",
+   "doi": "10.1086/186429",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "hd-179821"
+   ]
   },
   {
    "bibcode": "1992ApJ...394..320S",
@@ -227,6 +367,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1992ApJ...401L.109C",
+   "title": "High-Excitation 29SiO and 30SiO Maser Emission",
+   "year": 1992,
+   "authors": [
+    "Cernicharo, J.",
+    "Bujarrabal, V."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "401",
+   "page": "L109",
+   "doi": "10.1086/186683",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1992ChA&A..16..284H",
@@ -306,9 +469,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "1992Metic..27Q.197A",
@@ -330,6 +497,36 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1992PASJ...44L.259M",
+   "title": "VLBI Observations of the Two SiO Maser Lines from MU Cephei",
+   "year": 1992,
+   "authors": [
+    "Miyoshi, Makoto",
+    "Morimoto, Masaki",
+    "Kawaguchi, Noriyuki"
+   ],
+   "n_authors": 15,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "44",
+   "page": "L259",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mu-cep"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

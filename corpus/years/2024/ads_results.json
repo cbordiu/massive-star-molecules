@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:55+00:00",
  "counts": {
-  "Q1": 62
+  "Q1": 62,
+  "Q2": 21
  },
  "hits": [
   {
@@ -24,9 +25,16 @@
    "doctype": "article",
    "arxiv": "2303.09385",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "mu-cep",
+    "my-cep",
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2024A&A...681A..30M",
@@ -66,9 +74,37 @@
    "doctype": "article",
    "arxiv": "2312.03467",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "2024A&A...682A.127S",
+   "title": "A bipolar structure and shocks surrounding the stellar-merger remnant V1309 Scorpii",
+   "year": 2024,
+   "authors": [
+    "Steinmetz, T.",
+    "Kamiński, T.",
+    "Schmidt, M."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "682",
+   "page": "A127",
+   "doi": "10.1051/0004-6361/202347818",
+   "doctype": "article",
+   "arxiv": "2308.14588",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v4332-sgr"
+   ]
   },
   {
    "bibcode": "2024A&A...683A..19G",
@@ -87,9 +123,41 @@
    "doctype": "article",
    "arxiv": "2312.12521",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "ah-sco",
+    "ck-car",
+    "kw-sgr",
+    "v460-car",
+    "v602-car"
+   ]
+  },
+  {
+   "bibcode": "2024A&A...683A.155P",
+   "title": "Hyperfine excitation of NH and ND by molecular hydrogen. Rate coefficients and astrophysical modeling",
+   "year": 2024,
+   "authors": [
+    "Pirlot Jankowiak, Paul",
+    "Lique, François",
+    "Goicoechea, Javier R."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "683",
+   "page": "A155",
+   "doi": "10.1051/0004-6361/202348865",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2024A&A...683A.218B",
@@ -379,9 +447,13 @@
    "doctype": "article",
    "arxiv": "2405.11019",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2024A&A...690A.113B",
@@ -421,9 +493,13 @@
    "doctype": "article",
    "arxiv": "2412.01921",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "woh-g-64"
+   ]
   },
   {
    "bibcode": "2024A&A...692A.223F",
@@ -442,9 +518,13 @@
    "doctype": "article",
    "arxiv": "2411.17561",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2024AJ....167...94H",
@@ -463,9 +543,13 @@
    "doctype": "article",
    "arxiv": "2401.14467",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2024AJ....168...53Y",
@@ -484,9 +568,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2024APh...16102976A",
@@ -508,6 +596,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2024AcA....74...69K",
+   "title": "On the Relations between Carriers of Interstellar Absorptions",
+   "year": 2024,
+   "authors": [
+    "Krełowski, J.",
+    "Strobel, A."
+   ],
+   "n_authors": 2,
+   "pub": "Acta Astronomica",
+   "volume": "74",
+   "page": "69",
+   "doi": "10.32023/0001-5237/74.1.4",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2024AcASn..65...40L",
@@ -628,9 +739,13 @@
    "doctype": "article",
    "arxiv": "2310.14603",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2024ApJ...962L...6K",
@@ -669,9 +784,13 @@
    "doctype": "article",
    "arxiv": "2311.16885",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2024ApJ...965...21K",
@@ -821,6 +940,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2024ApJ...969..113T",
+   "title": "Gas Kinematics and Dynamics of Carina Pillars: A Case Study of G287.76-0.87",
+   "year": 2024,
+   "authors": [
+    "Tung, Ngo-Duy",
+    "Tram, Le Ngoc",
+    "Soam, Archana"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal",
+   "volume": "969",
+   "page": "113",
+   "doi": "10.3847/1538-4357/ad3baa",
+   "doctype": "article",
+   "arxiv": "2404.02119",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "2024ApJ...971...87B",
    "title": "CHAOS. VIII. Far-ultraviolet Spectra of M101 and the Impact of Wolf─Rayet Stars",
    "year": 2024,
@@ -842,6 +985,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2024ApJ...971L...7M",
+   "title": "Imaging the Jet of MWC 349A with Resolved Radio Recombination Line Emission from ALMA",
+   "year": 2024,
+   "authors": [
+    "Martínez-Henares, Antonio",
+    "Zhang, Qizhou",
+    "Jiménez-Serra, Izaskun"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "971",
+   "page": "L7",
+   "doi": "10.3847/2041-8213/ad638d",
+   "doctype": "article",
+   "arxiv": "2407.13681",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "2024ApJ...971L..43R",
    "title": "PO and PN in the Envelope of VY Canis Majoris: Elucidating the Chemistry and Origin of Phosphorus",
    "year": 2024,
@@ -858,9 +1025,36 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2024ApJ...972...37T",
+   "title": "Al<SUB>2</SUB>O Photochemistry",
+   "year": 2024,
+   "authors": [
+    "Trabelsi, Tarek",
+    "Francisco, Joseph S."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "972",
+   "page": "37",
+   "doi": "10.3847/1538-4357/ad6603",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2024ApJ...973..120B",
@@ -921,9 +1115,14 @@
    "doctype": "article",
    "arxiv": "2408.02756",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "rho-cas"
+   ]
   },
   {
    "bibcode": "2024ApJ...974..194S",
@@ -1008,6 +1207,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2024MNRAS.527.7414P",
+   "title": "On the stability and pulsation in models of B[e] star MWC 137",
+   "year": 2024,
+   "authors": [
+    "Parida, Sugyan",
+    "Yadav, Abhay Pratap",
+    "Kraus, Michaela"
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "527",
+   "page": "7414",
+   "doi": "10.1093/mnras/stad3626",
+   "doctype": "article",
+   "arxiv": "2311.12549",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-137"
+   ]
+  },
+  {
    "bibcode": "2024MNRAS.527L..88D",
    "title": "Images of Betelgeuse with VLTI/MATISSE across the Great Dimming",
    "year": 2024,
@@ -1024,9 +1247,13 @@
    "doctype": "article",
    "arxiv": "2401.12404",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2024MNRAS.528.3392W",
@@ -1295,9 +1522,19 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "rho-cas"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

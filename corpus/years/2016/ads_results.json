@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T20:13:08+00:00",
  "counts": {
-  "Q1": 41
+  "Q1": 41,
+  "Q2": 13
  },
  "hits": [
   {
@@ -213,9 +214,13 @@
    "doctype": "article",
    "arxiv": "1605.09183",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "2016A&A...592A..76D",
@@ -234,9 +239,13 @@
    "doctype": "article",
    "arxiv": "1605.03077",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2016A&A...593A.112K",
@@ -255,9 +264,13 @@
    "doctype": "article",
    "arxiv": "1607.00152",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "hd-268835"
+   ]
   },
   {
    "bibcode": "2016A&A...595A..72M",
@@ -300,6 +313,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2016A&A...596A..96E",
+   "title": "On the properties of dust and gas in the environs of V838 Monocerotis",
+   "year": 2016,
+   "authors": [
+    "Exter, K. M.",
+    "Cox, N. L. J.",
+    "Swinyard, B. M."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "596",
+   "page": "A96",
+   "doi": "10.1051/0004-6361/201628235",
+   "doctype": "article",
+   "arxiv": "1608.08842",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2016Ap&SS.361...61D",
@@ -480,9 +517,13 @@
    "doctype": "article",
    "arxiv": "1604.07170",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
   },
   {
    "bibcode": "2016ApJ...826...27D",
@@ -501,9 +542,13 @@
    "doctype": "article",
    "arxiv": "1605.02211",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "wr-120-7"
+   ]
   },
   {
    "bibcode": "2016ApJ...826..129Y",
@@ -525,6 +570,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2016ApJ...828...51C",
+   "title": "On the Nature of the Enigmatic Object IRAS 19312+1950: A Rare Phase of Massive Star Formation?",
+   "year": 2016,
+   "authors": [
+    "Cordiner, M. A.",
+    "Boogert, A. C. A.",
+    "Charnley, S. B."
+   ],
+   "n_authors": 10,
+   "pub": "The Astrophysical Journal",
+   "volume": "828",
+   "page": "51",
+   "doi": "10.3847/0004-637X/828/1/51",
+   "doctype": "article",
+   "arxiv": "1607.00432",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
+  },
+  {
    "bibcode": "2016ApJ...833...48L",
    "title": "Spatial Distribution and Kinematics of the Molecular Material Associated with eta Carinae",
    "year": 2016,
@@ -541,9 +610,13 @@
    "doctype": "article",
    "arxiv": "1606.04575",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2016ApJ...833..133T",
@@ -603,6 +676,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2016BAAA...58..120T",
+   "title": "Exploring the circumstellar disk-like structure of the B[e] supergiant LHA 120-S 73",
+   "year": 2016,
+   "authors": [
+    "Torres, A. F.",
+    "Cidale, L.",
+    "Kraus, M."
+   ],
+   "n_authors": 7,
+   "pub": "Boletin de la Asociacion Argentina de Astronomia La Plata Argentina",
+   "volume": "58",
+   "page": "120",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "hd-268835"
+   ]
   },
   {
    "bibcode": "2016MNRAS.455..112G",
@@ -665,6 +762,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.457.2871E",
+   "title": "CK Vul: a smorgasbord of hydrocarbons rules out a 1670 nova (and much else besides)",
+   "year": 2016,
+   "authors": [
+    "Evans, A.",
+    "Gehrz, R. D.",
+    "Woodward, C. E."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "457",
+   "page": "2871",
+   "doi": "10.1093/mnras/stw352",
+   "doctype": "article",
+   "arxiv": "1512.02146",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2016MNRAS.458..491M",
@@ -770,6 +891,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2016MNRAS.461.2309R",
+   "title": "Simultaneous VLBA polarimetric observations of the v = {1,2} J = 1-0 and v = 1, J = 2-1 SiO maser emission towards VY CMa II: component-level polarization analysis",
+   "year": 2016,
+   "authors": [
+    "Richter, L.",
+    "Kemball, A.",
+    "Jonas, J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "461",
+   "page": "2309",
+   "doi": "10.1093/mnras/stw1302",
+   "doctype": "article",
+   "arxiv": "1605.09572",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "2016MNRAS.462.2995M",
    "title": "The mass-loss rates of red supergiants at low metallicity: detection of rotational CO emission from two red supergiants in the Large Magellanic Cloud",
    "year": 2016,
@@ -786,9 +931,15 @@
    "doctype": "article",
    "arxiv": "1608.01729",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "oh-279-6-32-6",
+    "vy-cma",
+    "woh-g-64"
+   ]
   },
   {
    "bibcode": "2016NewA...45...84H",
@@ -828,9 +979,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2016PASJ...68...78N",
@@ -853,5 +1008,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

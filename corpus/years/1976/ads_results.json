@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:52+00:00",
  "counts": {
-  "Q1": 7
+  "Q1": 7,
+  "Q2": 10
  },
  "hits": [
   {
@@ -23,9 +24,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "s-per"
+   ]
   },
   {
    "bibcode": "1976A&A....51...31M",
@@ -49,6 +54,29 @@
    "phase": 1
   },
   {
+   "bibcode": "1976Ap&SS..39L..19P",
+   "title": "Models of Cosmic Maser Sources",
+   "year": 1976,
+   "authors": [
+    "Pikelner, S. B.",
+    "Strelnitskii, V. S."
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "39",
+   "page": "L19",
+   "doi": "10.1007/BF00648350",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
    "bibcode": "1976ApJ...204..472S",
    "title": "Stellar evolution at high mass with semiconvective mixing according to the Schwarzschild criterion.",
    "year": 1976,
@@ -67,6 +95,78 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1976ApJ...204..775V",
+   "title": "The geometry of YY Canis Majoris derived from SiO maser lines.",
+   "year": 1976,
+   "authors": [
+    "van Blerkom, D.",
+    "Auer, L."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "204",
+   "page": "775",
+   "doi": "10.1086/154224",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1976ApJ...205..841G",
+   "title": "A lower limit on the surface <SUP>12</SUP>C/<SUP>13</SUP>C ratio in Alpha Orionis.",
+   "year": 1976,
+   "authors": [
+    "Gautier, T. N., III",
+    "Thompson, R. I.",
+    "Fink, U."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "205",
+   "page": "841",
+   "doi": "10.1086/154339",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1976ApJ...207..174L",
+   "title": "Digital image reconstruction applied to Alpha Orionis.",
+   "year": 1976,
+   "authors": [
+    "Lynds, C. R.",
+    "Worden, S. P.",
+    "Harvey, J. W."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "207",
+   "page": "174",
+   "doi": "10.1086/154481",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "1976ApJ...207..209L",
@@ -88,6 +188,101 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1976ApJ...207L.195G",
+   "title": "IRC +10420: a hot supergiant maser.",
+   "year": 1976,
+   "authors": [
+    "Giguere, P. T.",
+    "Woolf, N. J.",
+    "Webber, J. C."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "207",
+   "page": "L195",
+   "doi": "10.1086/182211",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1976ApJ...210..684H",
+   "title": "The <SUP>12</SUP>C/<SUP>13</SUP>C ratio in stellar atmospheres. VI. Five luminous cool stars.",
+   "year": 1976,
+   "authors": [
+    "Hinkle, K. H.",
+    "Lambert, D. L.",
+    "Snell, R. L."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "210",
+   "page": "684",
+   "doi": "10.1086/154875",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her",
+    "alf-ori",
+    "alf-sco"
+   ]
+  },
+  {
+   "bibcode": "1976MNRAS.174P..69K",
+   "title": "On the existence of symmetrical radial velocity structure in water vapour sources.",
+   "year": 1976,
+   "authors": [
+    "Knowles, S. H.",
+    "Batchelor, R. A."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "174",
+   "page": "69P",
+   "doi": "10.1093/mnras/174.1.69P",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1976PASA....3...55K",
+   "title": "Radial velocity structure in OH and H<SUB>2</SUB>O masers.",
+   "year": 1976,
+   "authors": [
+    "Knowles, S. H."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of Australia",
+   "volume": "3",
+   "page": "55",
+   "doi": "10.1017/S1323358000014648",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1976PASJ...28..199S",
@@ -143,9 +338,19 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

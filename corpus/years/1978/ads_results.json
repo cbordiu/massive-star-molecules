@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:49+00:00",
  "counts": {
-  "Q1": 6
+  "Q1": 6,
+  "Q2": 15
  },
  "hits": [
   {
@@ -29,6 +30,79 @@
    "phase": 1
   },
   {
+   "bibcode": "1978AJ.....83...32D",
+   "title": "New stellar water masers.",
+   "year": 1978,
+   "authors": [
+    "Dickinson, D. F.",
+    "Blair, G. N.",
+    "Davis, J. H."
+   ],
+   "n_authors": 4,
+   "pub": "The Astronomical Journal",
+   "volume": "83",
+   "page": "32",
+   "doi": "10.1086/112173",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1978AJ.....83..188N",
+   "title": "Airborne photometric observations between 1.25 and 3.25 µ of late-type stars.",
+   "year": 1978,
+   "authors": [
+    "Nordh, H. L.",
+    "Olofsson, S. G.",
+    "Augason, G. C."
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "83",
+   "page": "188",
+   "doi": "10.1086/112189",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her",
+    "alf-ori",
+    "alf-sco"
+   ]
+  },
+  {
+   "bibcode": "1978ApJ...219...95L",
+   "title": "CO observations of a molecular cloud complex associated with the bright rim near VY Canis Majoris.",
+   "year": 1978,
+   "authors": [
+    "Lada, C. J.",
+    "Reid, M. J."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "219",
+   "page": "95",
+   "doi": "10.1086/155758",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1978ApJ...219L..33B",
    "title": "Detection of molecular hydrogen emission from five planetary nebulae.",
    "year": 1978,
@@ -48,6 +122,148 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1978ApJ...220..229R",
+   "title": "Very long baseline interferometric observations of the hydroxyl masers in VY Canis Majoris.",
+   "year": 1978,
+   "authors": [
+    "Reid, M. J.",
+    "Muhleman, D. O."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "220",
+   "page": "229",
+   "doi": "10.1086/155898",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1978ApJ...220..516P",
+   "title": "Abundance gradients in the Galaxy derived from H II regions.",
+   "year": 1978,
+   "authors": [
+    "Peimbert, M.",
+    "Torres-Peimbert, S.",
+    "Rayo, J. F."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "220",
+   "page": "516",
+   "doi": "10.1086/155933",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
+   "bibcode": "1978ApJ...220L.113D",
+   "title": "Long-period variables: stellar and expansion velocities.",
+   "year": 1978,
+   "authors": [
+    "Dickinson, D. F.",
+    "Reid, M. J.",
+    "Morris, M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "220",
+   "page": "L113",
+   "doi": "10.1086/182647",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "1978ApJ...221..137F",
+   "title": "Accurate interferometer positions of H<SUB>2</SUB>O masers.",
+   "year": 1978,
+   "authors": [
+    "Forster, J. R.",
+    "Welch, W. J.",
+    "Wright, M. C. H."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "221",
+   "page": "137",
+   "doi": "10.1086/156011",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1978ApJ...221..854L",
+   "title": "Constraints on the properties of circumstellar shells from observations of thermal CO and SiO millimeter line emission.",
+   "year": 1978,
+   "authors": [
+    "Lambert, D. L.",
+    "Vanden Bout, P. A."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "221",
+   "page": "854",
+   "doi": "10.1086/156088",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1978ApJ...222..132R",
+   "title": "Observations of OH and H<SUB>2</SUB>O microwave maser emission from VY Canis Majoris.",
+   "year": 1978,
+   "authors": [
+    "Rosen, B. R.",
+    "Moran, J. M.",
+    "Reid, M. J."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "volume": "222",
+   "page": "132",
+   "doi": "10.1086/156129",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1978ApJ...223..244A",
@@ -70,6 +286,54 @@
    "phase": 1
   },
   {
+   "bibcode": "1978ApJ...223..835V",
+   "title": "Indications of circumstellar ring systems from SiO and H<SUB>2</SUB>O maser lines.",
+   "year": 1978,
+   "authors": [
+    "van Blerkom, D."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "223",
+   "page": "835",
+   "doi": "10.1086/156316",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1978ApJ...224..512S",
+   "title": "Detection of a weak maser emission pedestal associated with the SiO maser.",
+   "year": 1978,
+   "authors": [
+    "Snyder, L. E.",
+    "Dickinson, D. F.",
+    "Brown, L. W."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "224",
+   "page": "512",
+   "doi": "10.1086/156398",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1978ApJ...225..165L",
    "title": "Three southern hemisphere Of stars, HD 163758, HD 150958, and HD 152386. I. The lines in the blue region.",
    "year": 1978,
@@ -87,6 +351,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1978ApJ...225..482V",
+   "title": "The effect of an expanding dust cloud on radial velocity measurements.",
+   "year": 1978,
+   "authors": [
+    "van Blerkom, J.",
+    "van Blerkom, D."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "225",
+   "page": "482",
+   "doi": "10.1086/156508",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1978ApJS...36..217J",
@@ -108,6 +396,53 @@
    "phase": 1
   },
   {
+   "bibcode": "1978MNRAS.183..111C",
+   "title": "Time variations of the 22-GHz H<SUB>2</SUB>O maser emission spectrum of the star S Persei.",
+   "year": 1978,
+   "authors": [
+    "Cox, G. G.",
+    "Parker, E. A."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "183",
+   "page": "111",
+   "doi": "10.1093/mnras/183.2.111",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "1978MNRAS.185..771A",
+   "title": "The condensation of dust around eta Carinae.",
+   "year": 1978,
+   "authors": [
+    "Andriesse, C. D.",
+    "Donn, B. D.",
+    "Viotti, R."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "185",
+   "page": "771",
+   "doi": "10.1093/mnras/185.4.771",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
+  },
+  {
    "bibcode": "1978PASJ...30...21W",
    "title": "Model Study of the Sphericity Effects in Extended Atmospheres of Late-Type Stars",
    "year": 1978,
@@ -123,9 +458,19 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

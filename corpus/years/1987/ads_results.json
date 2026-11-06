@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-16T16:53:49+00:00",
  "counts": {
-  "Q1": 11
+  "Q1": 11,
+  "Q2": 10
  },
  "hits": [
   {
@@ -41,9 +42,62 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "alf-sco"
+   ]
+  },
+  {
+   "bibcode": "1987A&A...174...95D",
+   "title": "Interferometric observations of the H2O and OH maser emission from S Persei.",
+   "year": 1987,
+   "authors": [
+    "Diamond, P. J.",
+    "Johnston, K. J.",
+    "Chapman, J. M."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "174",
+   "page": "95",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "1987A&A...179..322D",
+   "title": "Optical and radio astrometry of four late-type stars with maser emission.",
+   "year": 1987,
+   "authors": [
+    "de Vegt, C.",
+    "Kleine, T.",
+    "Johnston, K. J."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "179",
+   "page": "322",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "1987A&A...182..243M",
@@ -64,6 +118,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1987A&A...188..131M",
+   "title": "A model for the intrinsic linear polarization of cool giant and supergiant stars.",
+   "year": 1987,
+   "authors": [
+    "Marcondes-Machado, J. A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "188",
+   "page": "131",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mu-cep",
+    "my-cep"
+   ]
   },
   {
    "bibcode": "1987AJ.....93.1137W",
@@ -168,6 +245,74 @@
    "phase": 1
   },
   {
+   "bibcode": "1987ApJ...312..290F",
+   "title": "Infrared Spectroscopy of IRC +10420",
+   "year": 1987,
+   "authors": [
+    "Fix, John D.",
+    "Cobb, Michael L."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "312",
+   "page": "290",
+   "doi": "10.1086/164872",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1987ApJ...313..400H",
+   "title": "CO in the Circumstellar Envelope of Alpha Orionis",
+   "year": 1987,
+   "authors": [
+    "Huggins, P. J."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "313",
+   "page": "400",
+   "doi": "10.1086/164977",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1987ApJ...315..305B",
+   "title": "Detection of H i Emission from the Circumstellar Envelope of Alpha Orionis",
+   "year": 1987,
+   "authors": [
+    "Bowers, P. F.",
+    "Knapp, G. R."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "315",
+   "page": "305",
+   "doi": "10.1086/165135",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
    "bibcode": "1987ApJ...317..163R",
    "title": "On the Chemical Homogeneity of the 30 Doradus H II Region and a Local Enrichment by Wolf-Rayet Stars",
    "year": 1987,
@@ -208,6 +353,81 @@
    "phase": 1
   },
   {
+   "bibcode": "1987ApJ...323..749J",
+   "title": "High-Excitation SiO Masers in Evolved Stars",
+   "year": 1987,
+   "authors": [
+    "Jewell, Philip R.",
+    "Dickinson, Dale F.",
+    "Snyder, Lewis E."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "323",
+   "page": "749",
+   "doi": "10.1086/165868",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1987MNRAS.225..491C",
+   "title": "Narrow polarized components in the OH 1612-MHz maser emission from supergiant OH-IR sources.",
+   "year": 1987,
+   "authors": [
+    "Cohen, R. J.",
+    "Downs, G.",
+    "Emerson, R."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "225",
+   "page": "491",
+   "doi": "10.1093/mnras/225.3.491",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420",
+    "nml-cyg",
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1987PASP...99..839P",
+   "title": "TiO molecular emission in the spectrum of VY Canis Majoris.",
+   "year": 1987,
+   "authors": [
+    "Phillips, John G.",
+    "Davis, Sumner P."
+   ],
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "99",
+   "page": "839",
+   "doi": "10.1086/132045",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1987QJRAS..28..217W",
    "title": "Wolf-Rayet stars : current status and major questions.",
    "year": 1987,
@@ -226,5 +446,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

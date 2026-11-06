@@ -4,9 +4,109 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:50+00:00",
  "counts": {
-  "Q1": 2
+  "Q1": 2,
+  "Q2": 12
  },
  "hits": [
+  {
+   "bibcode": "1977A&A....54..593B",
+   "title": "The supergiant OH stars S Per and AH Sco. Conditions for OH emission in circumstellar envelopes.",
+   "year": 1977,
+   "authors": [
+    "Baudry, A.",
+    "Le Squeren, A. M.",
+    "Lepine, J. R. D."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "54",
+   "page": "593",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "ah-sco",
+    "s-per"
+   ]
+  },
+  {
+   "bibcode": "1977AZh....54...48K",
+   "title": "Physical conditions in the atmospheres of M giants",
+   "year": 1977,
+   "authors": [
+    "Komarov, N. S.",
+    "Gladushina, N. A.",
+    "Mishenina, T. V."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomicheskii Zhurnal",
+   "volume": "54",
+   "page": "48",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
+   "bibcode": "1977ApJ...211..160M",
+   "title": "Very long baseline interferometric observations of OH masers associated with infrared stars.",
+   "year": 1977,
+   "authors": [
+    "Moran, J. M.",
+    "Ball, J. A.",
+    "Yen, J. L."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "211",
+   "page": "160",
+   "doi": "10.1086/154914",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1977ApJ...211..170W",
+   "title": "Optical velocities of stars with microwave maser emission. II. The supergiant sources.",
+   "year": 1977,
+   "authors": [
+    "Wallerstein, G."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "211",
+   "page": "170",
+   "doi": "10.1086/154915",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "pz-cas",
+    "s-per",
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
   {
    "bibcode": "1977ApJ...212..102S",
    "title": "Copernicus observations of distant unreddened stars. II. Line of sight to HD 50896.",
@@ -27,6 +127,102 @@
    "phase": 1
   },
   {
+   "bibcode": "1977ApJ...214...60R",
+   "title": "The structure of stellar hydroxyl masers.",
+   "year": 1977,
+   "authors": [
+    "Reid, M. J.",
+    "Muhleman, D. O.",
+    "Moran, J. M."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "214",
+   "page": "60",
+   "doi": "10.1086/155230",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "1977ApJ...214L..85M",
+   "title": "Angular diameter measurements of alpha Orionis, VY Canis Majoris, and IRC +10216 at 8.3, 10.2, and 11.1 micrometers.",
+   "year": 1977,
+   "authors": [
+    "McCarthy, D. W.",
+    "Low, F. J.",
+    "Howell, R."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "214",
+   "page": "L85",
+   "doi": "10.1086/182448",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1977ApJ...218..181F",
+   "title": "On the near-infrared excesses of very cool supergiants.",
+   "year": 1977,
+   "authors": [
+    "Fawley, W. M."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "218",
+   "page": "181",
+   "doi": "10.1086/155669",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "s-per",
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1977ApJ...218..687M",
+   "title": "Molecular emission from expanding envelopes around evolved stars. I. Nonmaser SiO emission lines.",
+   "year": 1977,
+   "authors": [
+    "Morris, M.",
+    "Alcock, C."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "218",
+   "page": "687",
+   "doi": "10.1086/155726",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1977MNRAS.180...37C",
    "title": "Wolf-Rayet stars - VII. Optical spectropolarimetry of WC9 stars.",
    "year": 1977,
@@ -42,9 +238,95 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "as-320",
+    "hd-313643",
+    "mr-80"
+   ]
+  },
+  {
+   "bibcode": "1977MNRAS.180..415B",
+   "title": "Observations of SiO masers at 43 GHz with the Parkes radio telescope.",
+   "year": 1977,
+   "authors": [
+    "Balister, M.",
+    "Batchelor, R. A.",
+    "Haynes, R. F."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "180",
+   "page": "415",
+   "doi": "10.1093/mnras/180.3.415",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1977PASP...89..391W",
+   "title": "A search for water-vapor absorption lines in maser stars.",
+   "year": 1977,
+   "authors": [
+    "Wallerstein, G.",
+    "Harrison, H.",
+    "Antonucci, R."
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "89",
+   "page": "391",
+   "doi": "10.1086/130137",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "pz-cas",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1977SvA....21...26K",
+   "title": "Physical conditions in the atmospheres of M giants",
+   "year": 1977,
+   "authors": [
+    "Komarov, N. S.",
+    "Gladushina, N. A.",
+    "Mishenina, T. V."
+   ],
+   "n_authors": 3,
+   "pub": "Soviet Astronomy",
+   "volume": "21",
+   "page": "26",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

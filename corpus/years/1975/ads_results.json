@@ -4,9 +4,34 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:53+00:00",
  "counts": {
-  "Q1": 4
+  "Q1": 4,
+  "Q2": 7
  },
  "hits": [
+  {
+   "bibcode": "1975A&A....40..233B",
+   "title": "On the nature of maser sources in infrared stars.",
+   "year": 1975,
+   "authors": [
+    "Burdiuzha, V. V.",
+    "Ruzmaikina, T. V."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "40",
+   "page": "233",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
+  },
   {
    "bibcode": "1975A&A....41...41S",
    "title": "Extended static stellar atmospheres. II. Location in the HR-diagram and some properties of extended atmosphere stars.",
@@ -48,6 +73,52 @@
    "phase": 1
   },
   {
+   "bibcode": "1975ApJ...196L..35R",
+   "title": "Very long baseline interferometric observations of OH/IR stars.",
+   "year": 1975,
+   "authors": [
+    "Reid, M. J.",
+    "Muhleman, D. O."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "196",
+   "page": "L35",
+   "doi": "10.1086/181738",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "1975ApJ...197L..69J",
+   "title": "Observations of circular polarization of the J = 2-1, ν = 1 transition of the SiO maser.",
+   "year": 1975,
+   "authors": [
+    "Johnson, D. R.",
+    "Clark, F. O."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "197",
+   "page": "L69",
+   "doi": "10.1086/181780",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
    "bibcode": "1975ApJ...199..166S",
    "title": "Patterns of convection in the evolution of massive stars.",
    "year": 1975,
@@ -65,6 +136,99 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1975ApJ...201L..29B",
+   "title": "Is there a maser in the silicon monoxide ground state?",
+   "year": 1975,
+   "authors": [
+    "Buhl, D.",
+    "Snyder, L. E.",
+    "Lovas, F. J."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "201",
+   "page": "L29",
+   "doi": "10.1086/181934",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1975MNRAS.170..447H",
+   "title": "Formation of molecular lines in stellar atmospheres.",
+   "year": 1975,
+   "authors": [
+    "Hinkle, K. H.",
+    "Lambert, D. L."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "170",
+   "page": "447",
+   "doi": "10.1093/mnras/170.3.447",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1975MNRAS.171..605C",
+   "title": "On the structure of hydroxyl maser sources.",
+   "year": 1975,
+   "authors": [
+    "Cook, A. H."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "171",
+   "page": "605",
+   "doi": "10.1093/mnras/171.3.605",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1975PASP...87..433H",
+   "title": "On the distances and velocities of M supergiants associated with OH and H<SUB>2</SUB>O emission sources.",
+   "year": 1975,
+   "authors": [
+    "Humphreys, R. M."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "87",
+   "page": "433",
+   "doi": "10.1086/129788",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "pz-cas",
+    "s-per",
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1975SvA....19..142V",
@@ -86,5 +250,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

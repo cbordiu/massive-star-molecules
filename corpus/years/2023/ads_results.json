@@ -4,9 +4,34 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:49+00:00",
  "counts": {
-  "Q1": 40
+  "Q1": 40,
+  "Q2": 15
  },
  "hits": [
+  {
+   "bibcode": "2023A&A...669A...9M",
+   "title": "Chromospheric activity and photospheric variation of α Ori during the great dimming event in 2020",
+   "year": 2023,
+   "authors": [
+    "Mittag, M.",
+    "Schröder, K.-P.",
+    "Perdelwitz, V."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "669",
+   "page": "A9",
+   "doi": "10.1051/0004-6361/202244924",
+   "doctype": "article",
+   "arxiv": "2211.04967",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
   {
    "bibcode": "2023A&A...669A..56Q",
    "title": "History of two mass loss processes in VY CMa. Fast outflows carving older ejecta",
@@ -24,9 +49,13 @@
    "doctype": "article",
    "arxiv": "2210.16135",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2023A&A...669A..76G",
@@ -45,9 +74,15 @@
    "doctype": "article",
    "arxiv": "2210.14940",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori",
+    "hd-95687",
+    "v602-car"
+   ]
   },
   {
    "bibcode": "2023A&A...669A..86D",
@@ -71,6 +106,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2023A&A...669A.121Q",
+   "title": "Molecules in the peculiar age-defying source IRAS 19312+1950",
+   "year": 2023,
+   "authors": [
+    "Qiu, Jian-Jie",
+    "Zhang, Yong",
+    "Nakashima, Jun-ichi"
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "669",
+   "page": "A121",
+   "doi": "10.1051/0004-6361/202244559",
+   "doctype": "article",
+   "arxiv": "2211.13640",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "iras-19312+1950"
+   ]
+  },
+  {
    "bibcode": "2023A&A...670A..13L",
    "title": "V838 Mon: A slow waking up of Sleeping Beauty?",
    "year": 2023,
@@ -87,9 +146,13 @@
    "doctype": "article",
    "arxiv": "2211.06629",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "v838-mon"
+   ]
   },
   {
    "bibcode": "2023A&A...671A..62Q",
@@ -253,9 +316,13 @@
    "doctype": "article",
    "arxiv": "2307.11851",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "iras-18576+0341"
+   ]
   },
   {
    "bibcode": "2023A&A...679A..36S",
@@ -298,6 +365,30 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2023A&A...679A.118S",
+   "title": "Probing cosmic ray escape from η Carinae",
+   "year": 2023,
+   "authors": [
+    "Steinmassl, S.",
+    "Breuhaus, M.",
+    "White, R."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "679",
+   "page": "A118",
+   "doi": "10.1051/0004-6361/202346483",
+   "doctype": "article",
+   "arxiv": "2309.03746",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "eta-car"
+   ]
   },
   {
    "bibcode": "2023A&A...679L...9V",
@@ -416,9 +507,13 @@
    "doctype": "article",
    "arxiv": "2212.01890",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2023ApJ...952...76M",
@@ -462,6 +557,30 @@
    "phase": 1
   },
   {
+   "bibcode": "2023ApJ...953L...6P",
+   "title": "Detection of a High-velocity Jet from MWC 349A Traced by Hydrogen Recombination Line Maser Emission",
+   "year": 2023,
+   "authors": [
+    "Prasad, Sirina",
+    "Zhang, Qizhou",
+    "Moran, James"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "953",
+   "page": "L6",
+   "doi": "10.3847/2041-8213/ace7ba",
+   "doctype": "article",
+   "arxiv": "2307.15050",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
+  },
+  {
    "bibcode": "2023ApJ...954L...1S",
    "title": "ALMA Reveals Hidden Morphologies in the Molecular Envelope of VY Canis Majoris",
    "year": 2023,
@@ -478,9 +597,37 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "2023ApJ...955..119M",
+   "title": "Modeling of the High-velocity Jet Powered by the Massive Star MWC 349A",
+   "year": 2023,
+   "authors": [
+    "Martínez-Henares, Antonio",
+    "Jiménez-Serra, Izaskun",
+    "Martín-Pintado, Jesús"
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "955",
+   "page": "119",
+   "doi": "10.3847/1538-4357/acebcd",
+   "doctype": "article",
+   "arxiv": "2308.16078",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "mwc-349a"
+   ]
   },
   {
    "bibcode": "2023ApJ...956...27M",
@@ -499,9 +646,13 @@
    "doctype": "article",
    "arxiv": "2305.09732",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "alf-ori"
+   ]
   },
   {
    "bibcode": "2023ApJ...959..100I",
@@ -541,9 +692,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2023ApJS..268...51L",
@@ -624,9 +779,41 @@
    "doctype": "article",
    "arxiv": "2306.10911",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "6-cas",
+    "hd-179821",
+    "hd-38489",
+    "lha-120-s-12",
+    "v509-cas"
+   ]
+  },
+  {
+   "bibcode": "2023Galax..11...80M",
+   "title": "A Mini Atlas of H-Band Spectra of Southern Symbiotic Stars",
+   "year": 2023,
+   "authors": [
+    "Marchiano, Paula Esther",
+    "Arias, María Laura",
+    "Kraus, Michaela"
+   ],
+   "n_authors": 7,
+   "pub": "Galaxies",
+   "volume": "11",
+   "page": "80",
+   "doi": "10.3390/galaxies11040080",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "bi-cru"
+   ]
   },
   {
    "bibcode": "2023INASR...8..230K",
@@ -831,5 +1018,11 @@
    ],
    "phase": 1
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }

@@ -4,7 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-16T16:55:18+00:00",
  "counts": {
-  "Q1": 11
+  "Q1": 11,
+  "Q2": 15
  },
  "hits": [
   {
@@ -26,6 +27,75 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1986A&A...159..166G",
+   "title": "Time variation of the H2O and SiO masers in late-type stars.",
+   "year": 1986,
+   "authors": [
+    "Gomez Balboa, A. M.",
+    "Lepine, J. R. D."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "159",
+   "page": "166",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "ah-sco",
+    "vx-sgr",
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1986A&A...161L..15M",
+   "title": "Comments on the hotspots model for the polarization of alpha Orionis.",
+   "year": 1986,
+   "authors": [
+    "Marcondes-Machado, J. A."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "161",
+   "page": "L15",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1986A&A...164..101W",
+   "title": "Titanium oxide emission in the spectrum of VY Canis Majoris in December 1983.",
+   "year": 1986,
+   "authors": [
+    "Wallerstein, G."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "164",
+   "page": "101",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1986A&AS...63..417W",
@@ -70,6 +140,30 @@
    "phase": 1
   },
   {
+   "bibcode": "1986AJ.....92..416S",
+   "title": "Monitoring observations of selected SIO maser sources at 7mm wavelength : 1977-1979.",
+   "year": 1986,
+   "authors": [
+    "Snyder, L. E.",
+    "Jewell, P. R.",
+    "Dinger, A. S."
+   ],
+   "n_authors": 5,
+   "pub": "The Astronomical Journal",
+   "volume": "92",
+   "page": "416",
+   "doi": "10.1086/114169",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1986ARA&A..24.....B",
    "title": "Annual review of astronomy and astrophysics. Volume 24",
    "year": 1986,
@@ -107,9 +201,60 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "my-cep"
+   ]
+  },
+  {
+   "bibcode": "1986ApJ...302L..23L",
+   "title": "New OH Observations of the Supergiant IRC +10420",
+   "year": 1986,
+   "authors": [
+    "Lewis, B. M.",
+    "Terzian, Y.",
+    "Eder, J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "302",
+   "page": "L23",
+   "doi": "10.1086/184629",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
+   "bibcode": "1986ApJ...304..394Z",
+   "title": "Carbon Monoxide Emission from Stars in the IRAS and Revised AFGL Catalogs. I. Mass Loss Driven by Radiation Pressure on Dust Grains",
+   "year": 1986,
+   "authors": [
+    "Zuckerman, B.",
+    "Dyck, H. M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "304",
+   "page": "394",
+   "doi": "10.1086/164173",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "1986ApJ...304..695P",
@@ -131,6 +276,100 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1986ApJ...306L..81W",
+   "title": "Detection of an OH/IR Star in the Large Magellanic Cloud",
+   "year": 1986,
+   "authors": [
+    "Wood, P. R.",
+    "Bessell, M. S.",
+    "Whiteoak, J. B."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "306",
+   "page": "L81",
+   "doi": "10.1086/184710",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "woh-g-64"
+   ]
+  },
+  {
+   "bibcode": "1986ApJ...307..261D",
+   "title": "On the Polarization of Alpha Orionis",
+   "year": 1986,
+   "authors": [
+    "Doherty, L. R."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "307",
+   "page": "261",
+   "doi": "10.1086/164412",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-ori"
+   ]
+  },
+  {
+   "bibcode": "1986ApJ...310..838A",
+   "title": "Physical conditions near red giant and supergiant stars : an interpretation of SiO VLBI maps.",
+   "year": 1986,
+   "authors": [
+    "Alcock, Charles",
+    "Ross, Randy R."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "310",
+   "page": "838",
+   "doi": "10.1086/164737",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "1986ApJ...310L..83N",
+   "title": "Refractory Grain Processing in Circumstellar Shells: Diagnostic Infrared Signatures",
+   "year": 1986,
+   "authors": [
+    "Nuth, Joseph A., III",
+    "Donn, Bertram",
+    "Nelson, Robert"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "310",
+   "page": "L83",
+   "doi": "10.1086/184786",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "irc-+10420",
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "1986JRASC..80..268U",
@@ -191,6 +430,53 @@
    "phase": 1
   },
   {
+   "bibcode": "1986MNRAS.220..377H",
+   "title": "Interpretation of delta V = 2 carbon monoxide lines in the spectrum of alpha Her.",
+   "year": 1986,
+   "authors": [
+    "Hoflich, P.",
+    "Lowe, R. P.",
+    "Moorhead, J."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "220",
+   "page": "377",
+   "doi": "10.1093/mnras/220.2.377",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "alf-her"
+   ]
+  },
+  {
+   "bibcode": "1986MNRAS.220..513C",
+   "title": "MERLIN observations of the circumstellar envelope of VX Sagittarius.",
+   "year": 1986,
+   "authors": [
+    "Chapman, J. M.",
+    "Cohen, R. J."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "220",
+   "page": "513",
+   "doi": "10.1093/mnras/220.3.513",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vx-sgr"
+   ]
+  },
+  {
    "bibcode": "1986MNRAS.220P..33H",
    "title": "CO in the planetary nebulae NGC 2346 and 6720.",
    "year": 1986,
@@ -228,6 +514,56 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1986PAZh...12..361I",
+   "title": "An unusual radio flare in the OH maser source VY Canis Majoris",
+   "year": 1986,
+   "authors": [
+    "Iudaeva, N. A."
+   ],
+   "n_authors": 1,
+   "pub": "Pisma v Astronomicheskii Zhurnal",
+   "volume": "12",
+   "page": "361",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
+  },
+  {
+   "bibcode": "1986PAZh...12..361Y",
+   "title": "Unusual burst of OH maser emission in the source VY CMa.",
+   "year": 1986,
+   "authors": [
+    "Yudaeva, N. A."
+   ],
+   "n_authors": 1,
+   "pub": "Pisma v Astronomicheskii Zhurnal",
+   "volume": "12",
+   "page": "361",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "q2_stars": [
+    "vy-cma"
+   ]
   }
- ]
+ ],
+ "phase2": {
+  "query_version": 5,
+  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
+  "run": "2026-11-06T09:25:19+00:00",
+  "record": "corpus/phase2/q2.json"
+ }
 }
