@@ -1,0 +1,15 @@
+{
+  "about": "Name rule of Q2 (docs/protocol.md, v9). Hand-kept decisions, each with its reason: names left out, and names searched only with a class term beyond those the rule finds by their form.",
+  "catalogues": ["HD", "HR", "HIP", "IRAS", "IRC", "AFGL", "RAFGL", "CRL", "MWC", "Hen", "WR", "OH", "V*", "*", "**", "NAME"],
+  "stopwords": ["a", "an", "and", "are", "as", "at", "be", "but", "by", "for", "if", "in", "into", "is", "it", "my", "no", "not", "of", "on", "or", "such", "that", "the", "their", "then", "there", "these", "they", "this", "to", "was", "will", "with"],
+  "left_out": {
+    "<rCMa": "garbled by the text layer of 1994AJ....107..747G (sigma CMa); the star's correct names are searched",
+    "ePeg": "garbled by the text layer of 1994AJ....107..747G (eps Peg)",
+    "rj Per": "garbled by the text layer of 1994AJ....107..747G (eta Per)",
+    "A Vel": "garbled by the text layer of 1994AJ....107..747G (lambda Vel); matched 'Vel' alone in the probe of 2026-11-04",
+    "a Ori": "garbled Greek letter (alpha Ori); matched 'Ori' alone in the probe of 2026-11-04 (3,458 hits)"
+  },
+  "context": {
+    "Antares": "also the ANTARES neutrino telescope (probe of 2026-11-04)"
+  }
+}

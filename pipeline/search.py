@@ -12,13 +12,24 @@ their version live in pipeline/queries.json (docs/protocol.md).
 Re-running a year overwrites its identification files only with --force,
 because screening decisions refer to them.
 
+Phase 2 (--phase 2): Q2 for every star in pipeline/stars.json over the years of
+`Q2_years`, with the names the name rule gives (q2_names; hand-kept decisions in
+pipeline/q2_names.json). Each name's hit count is taken on its own. The
+per-star record (names, names searched only with a class term, names left out
+and why, hit counts, exact strings) goes to corpus/phase2/q2.json and
+query.md. Hits are added to their year's files: a new hit with `phase: 2`, a
+phase-1 hit gains `Q2` in its queries and keeps its decisions. Nothing already
+in a year is removed or changed otherwise, so screening resumes on the new hits.
+
 Usage:
     python pipeline/search.py --year 2025 [--force]
+    python pipeline/search.py --phase 2 [--force]
 """
 
 import argparse
 import datetime as dt
 import json
+import re
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -28,6 +39,9 @@ from progress import log
 ROOT = Path(__file__).resolve().parent.parent
 YEARS = ROOT / "corpus" / "years"
 QUERIES = ROOT / "pipeline" / "queries.json"
+STARS = ROOT / "pipeline" / "stars.json"
+NAME_RULES = ROOT / "pipeline" / "q2_names.json"
+PHASE2 = ROOT / "corpus" / "phase2"
 FIELDS = "bibcode,title,abstract,year,doi,identifier,author,pub,volume,page,doctype,citation_count"
 
 
@@ -49,11 +63,168 @@ def ads(query: str) -> list[dict]:
             return docs
 
 
+def hit_record(d: dict, phase: int) -> dict:
+    """A hit as stored in ads_results.json, with its abstract (moved to abstracts.json before writing)."""
+    return {
+        "bibcode": d["bibcode"], "title": (d.get("title") or [""])[0],
+        "abstract": d.get("abstract", ""), "year": int(d["year"]),
+        "authors": d.get("author", [])[:3], "n_authors": len(d.get("author", [])),
+        "pub": d.get("pub"), "volume": d.get("volume"), "page": (d.get("page") or [None])[0],
+        "doi": (d.get("doi") or [None])[0], "doctype": d.get("doctype"),
+        "arxiv": next((i.split(":", 1)[1] for i in d.get("identifier", []) if i.lower().startswith("arxiv:")), None),
+        "queries": [], "phase": phase,
+    }
+
+
+# ---------- phase 2: name queries ----------
+
+def q2_names(star: dict, rules: dict) -> dict:
+    """The name rule (docs/protocol.md, v9): {"names": [...], "context": [...], "left_out": {name: reason}}.
+    `context` names are searched only together with a class term; `names` holds the others."""
+    simbad = {star.get("simbad_id") or ""} | {a for a in star.get("aliases", []) if a.split()[0] in rules["catalogues"]}
+    raw = set(star.get("names_seen", [])) | {star.get("name") or ""} | simbad
+    clean = {re.sub(r"\s+", " ", re.sub(r"^(NAME|V\*|\*\*|\*)\s+", "", n)).strip() for n in raw}
+    clean.discard("")
+    left_out = {n: rules["left_out"][n] for n in clean if n in rules["left_out"]}
+    keep = sorted(clean - set(left_out))
+    context = [n for n in keep if context_reason(n, rules)]
+    return {"names": [n for n in keep if n not in context], "context": context, "left_out": left_out,
+            "context_reasons": {n: context_reason(n, rules) for n in context}}
+
+
+def context_reason(name: str, rules: dict) -> str | None:
+    """Why ADS cannot search `name` as a phrase on its own, or None."""
+    if name in rules["context"]:
+        return rules["context"][name]
+    words = name.split()
+    if re.fullmatch(r"[A-Za-z]\s?\d+[A-Za-z]?", name):
+        return "one letter and a number"
+    if len(words) > 1 and len(words[0]) == 1 and words[0].isascii() and words[0].isalpha():
+        return "led by a single Latin letter"
+    if len(words) > 1 and words[0].lower() in rules["stopwords"]:
+        return "led by an ADS stopword (matched exactly)"
+    return None
+
+
+def name_clause(names: list[str], rules: dict) -> str:
+    """title/abs phrases; a name led by a stopword is matched exactly, so the stopword is kept."""
+    exact = [n for n in names if n.split()[0].lower() in rules["stopwords"] and len(n.split()) > 1]
+    plain = " OR ".join('"' + n.replace('"', "") + '"' for n in names if n not in exact)
+    parts = ([f"title:({plain}) OR abs:({plain})"] if plain else []) + [f'=title:"{n}" OR =abs:"{n}"' for n in exact]
+    return " OR ".join(parts)
+
+
+def q2_query(Q: dict, names: list[str], context: list[str], rules: dict) -> str | None:
+    """Q2 for one star over Q["Q2_years"]; None when the star has no name to search."""
+    parts = ([name_clause(names, rules)] if names else []) + \
+            ([f"(({name_clause(context, rules)}) {Q['Q2_class']})"] if context else [])
+    if not parts:
+        return None
+    flt = Q["filter"].format(year=Q["Q2_years"])
+    return f"{flt} {Q['Q2_filter']} ({' OR '.join(parts)}) {Q['Q2_topic']}"
+
+
+def merge_phase2(results: dict, abstracts: dict, docs: list[dict], stars_of: dict[str, list[str]]) -> int:
+    """Add Q2 hits to one year's results in place; returns the number of new hits."""
+    have = {h["bibcode"]: h for h in results["hits"]}
+    new = 0
+    for d in docs:
+        h = have.get(d["bibcode"])
+        if h is None:
+            h = hit_record(d, 2)
+            abstracts[h["bibcode"]] = h.pop("abstract")
+            results["hits"].append(h)
+            have[h["bibcode"]] = h
+            new += 1
+        if "Q2" not in h.setdefault("queries", []):
+            h["queries"].append("Q2")
+        h["q2_stars"] = sorted(set(h.get("q2_stars", [])) | set(stars_of[d["bibcode"]]))
+    results["hits"].sort(key=lambda h: h["bibcode"])
+    results["counts"]["Q2"] = sum(1 for h in results["hits"] if "Q2" in h["queries"])
+    return new
+
+
+def phase2(force: bool) -> None:
+    Q = json.loads(QUERIES.read_text())
+    rules = json.loads(NAME_RULES.read_text())
+    record = PHASE2 / "q2.json"
+    if record.exists() and not force:
+        log("search", f"phase 2 already run ({record.relative_to(ROOT)}); use --force to run it again "
+                      "(hits already added stay, decisions are kept)")
+        return
+    PHASE2.mkdir(parents=True, exist_ok=True)
+    run = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    stars = json.loads(STARS.read_text())
+    out = {"query_version": Q["version"], "protocol": Q["protocol"], "run": run, "years": Q["Q2_years"], "stars": {}}
+    docs_by_bib, stars_of = {}, {}
+    for i, s in enumerate(stars, 1):
+        n = q2_names(s, rules)
+        q = q2_query(Q, n["names"], n["context"], rules)
+        name_hits = {}
+        for name in n["names"] + n["context"]:
+            alone = q2_query(Q, [name] if name in n["names"] else [], [name] if name in n["context"] else [], rules)
+            name_hits[name] = count(alone)
+        docs = ads(q) if q else []
+        for d in docs:
+            docs_by_bib[d["bibcode"]] = d
+            stars_of.setdefault(d["bibcode"], []).append(s["id"])
+        out["stars"][s["id"]] = {**n, "name_hits": name_hits, "hits": len(docs), "query": q}
+        log("search", f"Q2 {i}/{len(stars)} {s['id']}: {len(docs)} hits")
+
+    by_year: dict[int, list[dict]] = {}
+    for d in docs_by_bib.values():
+        by_year.setdefault(int(d["year"]), []).append(d)
+    total_new = 0
+    for year, docs in sorted(by_year.items()):
+        ydir = YEARS / str(year)
+        if not (ydir / "ads_results.json").exists():
+            raise SystemExit(f"{year}: Q2 returned hits for a year phase 1 has not searched")
+        results = json.loads((ydir / "ads_results.json").read_text())
+        abstracts = json.loads((ydir / "abstracts.json").read_text()) if (ydir / "abstracts.json").exists() else {}
+        new = merge_phase2(results, abstracts, docs, stars_of)
+        results["phase2"] = {"query_version": Q["version"], "protocol": Q["protocol"], "run": run,
+                             "record": "corpus/phase2/q2.json"}
+        (ydir / "abstracts.json").write_text(json.dumps(abstracts, indent=1, ensure_ascii=False))
+        (ydir / "ads_results.json").write_text(json.dumps(results, indent=1, ensure_ascii=False))
+        with (ydir / "query.md").open("a") as f:
+            f.write(f"\n## Phase 2\n\nQ2 run {run}, query version {Q['version']} (per-star strings and names: "
+                    f"`corpus/phase2/q2.json`). Hits in {year}: {len(docs)}, of which {new} new.\n")
+        total_new += new
+        log("search", f"{year}: {len(docs)} Q2 hits, {new} new")
+
+    out["unique_hits"], out["new_hits"] = len(docs_by_bib), total_new
+    record.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    lines = [f"# Phase 2: name queries (Q2)", "",
+             f"Run {run} (NASA ADS API). Query version {Q['version']}; protocol: {Q['protocol']}. Years {Q['Q2_years']}.", "",
+             f"Stars: {len(stars)}. Unique hits: **{len(docs_by_bib)}**, of which **{total_new}** not returned by phase 1.", "",
+             "Template (names split by the name rule; a part with no names is left out):", "", "```",
+             Q["filter"].format(year=Q["Q2_years"]) + " " + Q["Q2"], "```", "",
+             "| Star | Hits | Names | Searched with a class term | Left out |", "|---|---:|---|---|---|"]
+    for sid, r in out["stars"].items():
+        with_hits = lambda names: ", ".join(f"{n} ({r['name_hits'][n]})" for n in names)
+        lines.append(f"| {sid} | {r['hits']} | {with_hits(r['names'])} | {with_hits(r['context'])} | {', '.join(r['left_out'])} |")
+    (PHASE2 / "query.md").write_text("\n".join(lines) + "\n")
+    log("search", f"phase 2: {len(docs_by_bib)} unique hits, {total_new} new -> {PHASE2.relative_to(ROOT)}")
+
+
+def count(q: str | None) -> int:
+    if not q:
+        return 0
+    url = "https://api.adsabs.harvard.edu/v1/search/query?" + urllib.parse.urlencode({"q": q, "fl": "bibcode", "rows": 0})
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token()}"})
+    return json.load(urllib.request.urlopen(req, timeout=60))["response"]["numFound"]
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--year", type=int, required=True)
+    ap.add_argument("--year", type=int)
+    ap.add_argument("--phase", type=int, choices=[1, 2], default=1)
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
+    if args.phase == 2:
+        return phase2(args.force)
+    if args.year is None:
+        ap.error("--year is required for phase 1")
 
     out = YEARS / str(args.year)
     if (out / "ads_results.json").exists() and not args.force:
@@ -73,15 +244,7 @@ def main() -> None:
         docs = ads(q)
         counts[qid] = len(docs)
         for d in docs:
-            h = hits.setdefault(d["bibcode"], {
-                "bibcode": d["bibcode"], "title": (d.get("title") or [""])[0],
-                "abstract": d.get("abstract", ""), "year": int(d["year"]),
-                "authors": d.get("author", [])[:3], "n_authors": len(d.get("author", [])),
-                "pub": d.get("pub"), "volume": d.get("volume"), "page": (d.get("page") or [None])[0],
-                "doi": (d.get("doi") or [None])[0], "doctype": d.get("doctype"),
-                "arxiv": next((i.split(":", 1)[1] for i in d.get("identifier", []) if i.lower().startswith("arxiv:")), None),
-                "queries": [], "phase": 1,
-            })
+            h = hits.setdefault(d["bibcode"], hit_record(d, 1))
             h["queries"].append(qid)
         log("search", f"{qid}: {len(docs)} hits")
 

@@ -216,8 +216,9 @@ abs:(molecul* OR "CO" OR "carbon monoxide" OR SiO OR HCN OR HNC OR "HCO+" OR "N2
      OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO)
 ```
 
-Q2, per object (phase 2), for every star studied by an included paper, with
-its names split by the name rule below into `<names>` and `<context names>`
+Q2, per object (phase 2), for every star studied by an included paper, over
+the years of phase 1 (1975–2026; `Q2_years`, one query per star with
+`year:1975-2026`), with its names split by the name rule below into `<names>` and `<context names>`
 (a part with no names is left out):
 ```
 collection:astronomy doctype:article property:refereed year:Y -collection:earthscience
@@ -418,7 +419,8 @@ where it serves as the known-item recall test.
   keeps the query simple and its recall auditable.
 - `ring nebula` also matches planetary nebulae. These are screened out as
   `EX-TARGET` rather than excluded in the query.
-- The year range of phase 2 is not yet fixed. Q1 misses most papers on
+- Q2 runs over 1975–2026, the years of phase 1 (decided 2026-11-06). Whether it
+  should reach back further is not yet decided. Q1 misses most papers on
   well-known stars before about 2000 (v8), and the first circumstellar
   detections predate 1975, so phase 2 may need to reach back further than
   phase 1 does.
