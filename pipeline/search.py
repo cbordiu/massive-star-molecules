@@ -30,6 +30,8 @@ import argparse
 import datetime as dt
 import json
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -50,13 +52,25 @@ def token() -> str:
     return os.environ.get("ADS_DEV_KEY") or (Path.home() / ".ads" / "dev_key").read_text().strip()
 
 
+def get(url: str) -> dict:
+    """One ADS API response, retried with backoff on server errors and timeouts."""
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token()}"})
+    for wait in (5, 15, 45, 120, None):
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=60))["response"]
+        except (urllib.error.URLError, TimeoutError) as e:
+            if wait is None or (isinstance(e, urllib.error.HTTPError) and e.code < 500 and e.code != 429):
+                raise
+            log("search", f"ADS: {e}; retrying in {wait} s")
+            time.sleep(wait)
+
+
 def ads(query: str) -> list[dict]:
     docs, start = [], 0
     while True:
         url = "https://api.adsabs.harvard.edu/v1/search/query?" + urllib.parse.urlencode(
             {"q": query, "fl": FIELDS, "rows": 200, "start": start, "sort": "bibcode asc"})
-        req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token()}"})
-        resp = json.load(urllib.request.urlopen(req))["response"]
+        resp = get(url)
         docs += resp["docs"]
         start += len(resp["docs"])
         if not resp["docs"] or start >= resp["numFound"]:
@@ -211,8 +225,7 @@ def count(q: str | None) -> int:
     if not q:
         return 0
     url = "https://api.adsabs.harvard.edu/v1/search/query?" + urllib.parse.urlencode({"q": q, "fl": "bibcode", "rows": 0})
-    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token()}"})
-    return json.load(urllib.request.urlopen(req, timeout=60))["response"]["numFound"]
+    return get(url)["numFound"]
 
 
 def main() -> None:
