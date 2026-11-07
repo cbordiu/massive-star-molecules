@@ -42,3 +42,26 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 22 | 2001ApJ...558L..35H | Far Ultraviolet Spectroscopic Explorer Observations of a Supernova Remnant in th | A exclude EX-ISM; B exclude EX-TARGET | The O VI λ1038 line is contaminated by H<SUB>2</SUB> absorption but is present. | agree |  |
 | 23 | 2001MNRAS.325..257S | Chemical abundances and winds of massive stars in M31: a B-type supergiant and a | A exclude EX-NOMOL; B exclude EX-NOMOL | A wind analysis of this early B-type supergiant reveals a mass-loss rate of | agree |  |
 | 24 | 2001MNRAS.328..527D | SwSt 1: an O-rich planetary nebula around a C-rich central star | A exclude EX-TARGET; B exclude EX-TARGET | SwSt 1: an O-rich planetary nebula around a C-rich central star | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (12)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 25 | 2001A&A...367..826J | Probing the post-AGB nature of HD 179821. A new radio study of its circumstellar | A include IN; B include IN | We present here new high sensitivity radio observations of HD 179821 in the circumstellar 12CO and 13CO lines. We also report the new detection of HCO+ in this  | agree |  |
+| 26 | 2001A&A...368L..34C | SiO emission from a huge, detached shell in IRC +10420 | A include IN; B include IN | We present observations of the v=0 J=2-1 thermal emission of SiO from the very luminous evolved star IRC +10420, performed with the Plateau de Bure interferomet | agree |  |
+| 27 | 2001A&A...371.1012S | Magnetic field structure in the outer OH maser envelope of VX Sagittarii | **maser** A exclude EX-MASER; B exclude EX-MASER | The OH 1612 MHz maser transition from the supergiant star VX Sgr has been imaged in all Stokes parameters using MERLIN. | agree |  |
+| 28 | 2001A&A...375L...1V | Circular polarization of circumstellar water masers around S Per | **maser** A exclude EX-MASER; B exclude EX-MASER | We present the first circular polarization measurements of circumstellar H<SUB>2</SUB>O masers. | agree |  |
+| 29 | 2001ApJ...551L.101S | The Shocking Near-Infrared Spectrum of the Homunculus Nebula Surrounding η Carin | A include IN; B include IN | reveal emission from molecular hydrogen for the first time in this object | agree |  |
+| 30 | 2001ApJ...555..405D | Proper Motions of Dust Shells Surrounding NML Cygni | **split** **maser** A exclude EX-NOMOL; B exclude EX-MASER | Assuming the radial outflow velocity can be derived from Doppler-measured velocities of masers surrounding the star | agree |  |
+| 31 | 2001ApJ...557..844H | The Infrared Continuum Spectrum of VY Canis Majoris | **split** A maybe MAYBE; B exclude EX-NOMOL | We combine spectra of VY CMa obtained with the short- and long-wavelength spectrometers, SWS and LWS, on the Infrared Space Observatory | agree |  |
+| 32 | 2001CRLJ...48...31I | Stellar Evolution and Water Maser Emission | **maser** A exclude EX-MASER; B exclude EX-MASER | water masers around the supergiant star S Per and the continuum source KR 143 | agree |  |
+| 33 | 2001CRLRv..47...31I | Stellar Evolution and Water Maser Emission | **maser** A exclude EX-MASER; B exclude EX-MASER | The phase-referencing technique using the fast antenna-switching method has been applied to a pair of water masers around the supergiant star S Per | agree |  |
+| 34 | 2001ChPhL..18..458J | Does the Masing Gas Fall Inward VY CMa? | **maser** A exclude EX-MASER; B exclude EX-MASER | The water maser emission from the unusual supergiant, VY CMa, has been observed with the Urumqi 25 m radio telescope. | agree |  |
+| 35 | 2001PASJ...53..259I | Snapshot VLBI Observations of SiO v=1 and v=2 (J=1 - 0) Maser Sources | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | We have made snapshot VLBI observations of SiO masers of the J=1-0 transition at two vibrational levels v=1 and v=2 using the Kashima-Nobeyama Interferometer (K | agree |  |
+| 36 | 2001PASP..113..954W | The Spectrum of VY Canis Majoris in 2000 February | A include IN; B include IN | with low-lying atomic lines as well as the molecules TiO and ScO in emission | agree |  |

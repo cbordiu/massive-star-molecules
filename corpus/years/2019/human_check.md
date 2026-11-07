@@ -37,3 +37,15 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 17 | 2019MNRAS.483..887D | The surface abundances of red supergiants at core collapse | A exclude EX-THEORY; B exclude EX-THEORY | Using existing and new evolutionary calculations for red supergiants (RSGs), we show that the predictions for the terminal surface [C/N] ratio is correlated wit | agree |  |
 | 18 | 2019MNRAS.489.4497Y | Chemical evolution of HC<SUB>3</SUB>N in dense molecular clouds | A exclude EX-TARGET; B exclude EX-TARGET | We investigated the chemical evolution of HC<SUB>3</SUB>N in six dense molecular clouds | agree |  |
 | 19 | 2019NatAs...3..434F | A hybrid envelope-stripping mechanism for massive stars from supernova nebular s | A exclude EX-TARGET; B exclude EX-TARGET | an analysis of late-time nebular spectra of SESNe is presented | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 20 | 2019MNRAS.490.1570B | The peculiar chemistry of the inner ejecta of Eta Carina | A include IN; B include IN | We investigated continuum and molecular line emission of four species (CO, HCN, H<SUP>13</SUP>CN, and HCO<SUP>+</SUP>) at 0.8 mm in the inner region around η Ca | agree |  |

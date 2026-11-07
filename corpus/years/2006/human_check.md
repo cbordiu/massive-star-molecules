@@ -41,3 +41,18 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 21 | 2006NewAR..50..484M | <SUP>26</SUP>Al production from γ <SUP>2</SUP>-Velorum: Point source or diffuse  | A exclude EX-THEORY; B exclude EX-THEORY | Based on a simple model considering the formation of a bubble at 20 pc around γ<SUP>2</SUP>-Velorum | agree |  |
 | 22 | 2006PNAS..10312274Z | Interstellar Chemistry Special Feature: The chemistry in circumstellar envelopes | A exclude EX-CITED; B exclude EX-CITED | recent studies of VY Canis Majoris have resulted in the identification of HCO<SUP>+</SUP>, SO<SUB>2</SUB>, and even NaCl in this object | agree |  |
 | 23 | 2006RvMA...19..101H | Stellar evolution of massive stars at very low metallicities (With 10 Figures) | A exclude EX-THEORY; B exclude EX-THEORY | we computed pre--supernova evolution models, explosion models and the related nucleosynthesis | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (4)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 24 | 2006ApJ...637.1040R | Water Vapor on Betelgeuse as Revealed by TEXES High-Resolution 12 μm Spectra | A include IN; B include IN | The spectra clearly show absorption features of water vapor and OH. | agree |  |
+| 25 | 2006ApJ...640..982C | Inward Motions of the Compact SiO Masers around VX Sagittarii | **maser** A exclude EX-MASER; B exclude EX-MASER | VLBA) observations of 43 GHz v=1, J=1-0 SiO masers in the circumstellar envelope of the M-type semiregular variable star VX Sgr | agree |  |
+| 26 | 2006ApJ...644.1151S | The Structure of the Homunculus. I. Shape and Latitude Dependence from H<SUB>2</ | A include IN; B include IN | resolving the nebula into a very thin outer shell seen in H<SUB>2</SUB> and a warmer, thicker inner layer seen in [Fe II] | agree |  |
+| 27 | 2006ApJS..165..360K | Time Monitoring Observations of SiO J = 2-1 and J = 3-2 Maser Emission toward La | **maser** A exclude EX-MASER; B exclude EX-MASER | Time Monitoring Observations of SiO J = 2-1 and J = 3-2 Maser Emission toward Late-Type Stars | agree |  |

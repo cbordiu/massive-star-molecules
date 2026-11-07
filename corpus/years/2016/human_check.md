@@ -40,3 +40,17 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 20 | 2016MNRAS.458.3968P | Chemistry and kinematics of red supergiant stars in the young massive cluster NG | A exclude EX-PHOT; B exclude EX-NOMOL | Stellar parameters including metallicity are estimated using the J-band analysis technique | agree |  |
 | 21 | 2016MNRAS.459.2992K | Spatially resolved integral field spectroscopy of the ionized gas in IZw18 | A exclude EX-TARGET; B exclude EX-TARGET | We present a detailed 2D study of the ionized ionized interstellar medium (ISM) of IZw18 using new Potsdam Multi-Aperture Spectrophotometer-integral field unit  | agree |  |
 | 22 | 2016NewA...48....1S | Very low probability of detection of TiH<SUB>2</SUB> molecule in a cosmic object | A exclude EX-THEORY; B exclude EX-TARGET | we have discussed that the probability of detection of TiH<SUB>2</SUB> in a cosmic object is very low | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (3)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 23 | 2016A&A...596A..96E | On the properties of dust and gas in the environs of V838 Monocerotis | **split** A maybe MAYBE; B exclude EX-TARGET | We fit the far-infrared lines of CO arising from the point source, from an extended environment around V838 Mon. | agree |  |
+| 24 | 2016BAAA...58..120T | Exploring the circumstellar disk-like structure of the B[e] supergiant LHA 120-S | A include IN; B include IN | the first-overtone bands of CO for the inner border of the molecular disk | agree |  |
+| 25 | 2016MNRAS.461.2309R | Simultaneous VLBA polarimetric observations of the v = {1,2} J = 1-0 and v = 1,  | **maser** A exclude EX-MASER; B exclude EX-MASER | component-level comparison of the polarized v = 1 J = 1-0, v = 2 J = 1-0 and v = 1 J = 2-1 SiO maser emission towards the supergiant star VY CMa | agree |  |

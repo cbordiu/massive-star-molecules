@@ -43,3 +43,17 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 23 | 2017MNRAS.468.2482L | Searching for globular cluster-like abundance patterns in young massive clusters | A exclude EX-TARGET; B exclude EX-TARGET | We use J-band integrated spectra of three young (7-40 Myr) clusters in NGC 4038 to look for Al variations indicative of MPs. | agree |  |
 | 24 | 2017MNRAS.471.3529S | The planetary nebula IC 4776 and its post-common-envelope binary central star | A exclude EX-TARGET; B exclude EX-TARGET | The planetary nebula IC 4776 and its post-common-envelope binary central star | agree |  |
 | 25 | 2017MNRAS.471.3599A | Young LMC clusters: the role of red supergiants and multiple stellar populations | A exclude EX-PHOT; B exclude EX-TARGET | exhibit concave continua and prominent molecular bands which deviate significantly from the predictions of single stellar population (SSP) models | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (3)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 26 | 2017A&A...598A..53D | Search for aluminium monoxide in the winds of oxygen-rich AGB stars | **split** A include IN; B exclude EX-TARGET | We present definite detections of one rotational transition of AlO for o Cet and R Aqr | agree | needs full text assessment (verify source nature) |
+| 27 | 2017ApJ...837...53Z | Angular Momentum in Disk Wind Revealed in the Young Star MWC 349A | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | We present Submillimeter Array (SMA) observations of the young star MWC 349A in the H26α and H30α recombination lines. | agree | needs full text assessment |
+| 28 | 2017ApJ...843...94N | SOFIA/GREAT Discovery of Terahertz Water Masers | **maser** A exclude EX-MASER; B include IN | We report the discovery of water maser emission at frequencies above 1 THz. | agree |  |

@@ -26,3 +26,19 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 6 | 1980Ap&SS..67...61C | Type-I and Type-II Supernovae and the Neutrino Mechanism of Thermonuclear Explos | A exclude EX-THEORY; B exclude EX-TARGET | Type-I and Type-II Supernovae and the Neutrino Mechanism of Thermonuclear Explosion of Degenerate Carbon / Oxygen Stellar Cores | agree |  |
 | 7 | 1980EnTR.....Q...1. | The evolution of massive stars and the origin of the elements | A exclude EX-THEORY; B exclude EX-THEORY | Models of 15 and 25 solar masses are examined with regard to pre-supernova evolution and structure, core collapse, and shock-wave formation. | agree |  |
 | 8 | 1980MNRAS.193..333L | Spectra of red supergiant variables in the SMC. | A exclude EX-PHOT; B exclude EX-PHOT | Spectra of eight bright red variables in the SMC show that five are M stars, one shows no strong molecular bands, and two are carbon stars. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (5)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 9 | 1980AJ.....85....9A | First observations with the Effelsberg radio telescope at 7mm wavelength. I - Te | A maybe MAYBE; B include IN | Spectra of J 1 0 transitions of SiO from the supergiant VX Sgr are presented to illustrate the capabilities of the telescope. | agree |  |
+| 10 | 1980AJ.....85..724M | A study of broad-line OH emission sources : OH 231.8+4.2, VY CMa and M1-92. | **maser** A exclude EX-MASER; B include IN | A study of broad-line OH emission sources : OH 231.8+4.2, VY CMa and M1-92. | agree |  |
+| 11 | 1980ApJ...240L.159M | Infrared observations of circumstellar ammonio in OH/IR supergiants. | A include IN; B include IN | Ammonia has been detected in the circumstellar envelopes of VY Canis Majoris, VX Sagittarii, and IRC +10420 | agree |  |
+| 12 | 1980ApJ...242L..25K | Detection of CO emission at 1.3 millimeters from the Betelgeuse circumstellar sh | A include IN; B include IN | Detection of CO emission at 1.3 millimeters from the Betelgeuse circumstellar shell. | agree |  |
+| 13 | 1980PASP...92..183W | Additional radial velocities of maser stars and related M supergiants. | A maybe MAYBE; B maybe MAYBE | radial velocities of the K I resonance lines on 4 A/mm spectrograms strengthen the correlation between the circumstellar absorption lines and the violet edge of | overturn | no molecular detections |

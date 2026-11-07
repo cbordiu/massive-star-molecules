@@ -51,3 +51,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | # | Bibcode | Title | Screening | Quote | Verdict | Note |
 |---|---|---|---|---|---|---|
 | 22 | 2021ApJ...914..117T | SOFIA FEEDBACK Survey: Exploring the Dynamics of the Stellar Wind-Driven Shell o | A maybe MAYBE; B include IN | making the Wolf-Rayet star WR 20a a likely candidate responsible for the shell's reacceleration | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 23 | 2021BAAA...62..104A | High-resolution, near-infrared observations of B[e] supergiants | A include IN; B include IN | we present GEMINI/IGRINS spectra of CD-57 3107 and HD 62 623 and the physical parameters of their molecular disks obtained from detailed modeling of their CO ba | agree |  |
+| 24 | 2021MNRAS.505..963D | Spectroscopic signatures of the vanishing natural coronagraph of Eta Carinae | **split** A exclude EX-NOMOL; B maybe MAYBE | The coronagraph primarily suppresses the stellar continuum, to a lesser extent the wind lines, and not the circumstellar emission lines. | overturn | no molecular detections |

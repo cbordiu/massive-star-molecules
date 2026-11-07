@@ -47,3 +47,21 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 27 | 2012MNRAS.423..925A | 'Distance mapping' and the 3D structure of BD +30° 3639 | A exclude EX-TARGET; B exclude EX-TARGET | BD +30° 3639 is a member of a group of uncommon planetary nebulae with Wolf-Rayet central star | agree |  |
 | 28 | 2012MNRAS.423.3049G | Metallicity effects on cosmic Type Ib/c supernovae and gamma-ray burst rates | A exclude EX-THEORY; B exclude EX-TARGET | we computed SN Ib/c rates in galaxies of different morphological types (ellipticals, spirals and irregulars) | agree |  |
 | 29 | 2012MNRAS.424.2358P | Stellar evolution of massive stars with a radiative α-Ω dynamo | A exclude EX-THEORY; B exclude EX-THEORY | We have adapted our one-dimensional stellar rotation code, ROSE, to model the poloidal and toroidal magnetic field strengths | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (7)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 30 | 2012A&A...538A...6W | VLTI/AMBER observations of the binary B[e] supergiant HD 327083 | A include IN; B include IN | 13 | agree | verify; weird quote |
+| 31 | 2012A&A...543A..77W | AMBER and CRIRES observations of the binary sgB[e] star HD 327083: evidence of a | A include IN; B include IN | the CO bandhead emission of HD 327083 originates in a circumbinary Keplerian disc | agree |  |
+| 32 | 2012A&A...548A..72C | Observational constraints for the circumstellar disk of the B[e] star CPD-52 924 | A include IN; B include IN | The study of CO first overtone bandhead evidences a disk structure in Keplerian rotation. | agree |  |
+| 33 | 2012AJ....144...36O | CARMA CO(J = 2 - 1) Observations of the Circumstellar Envelope of Betelgeuse | A include IN; B include IN | We report radio interferometric observations of the <SUP>12</SUP>C<SUP>16</SUP>O 1.3 mm J = 2 - 1 emission line in the circumstellar envelope of the M supergian | agree |  |
+| 34 | 2012ApJ...749L...4L | Molecules in η Carinae | A include IN; B include IN | We report the detection toward η Carinae of six new molecules, CO, CN, HCO<SUP>+</SUP>, HCN, HNC, and N<SUB>2</SUB>H<SUP>+</SUP> | agree |  |
+| 35 | 2012BAAA...55..155T | Spectroscopic study of the B[e] supergiant LHA 120-S 35 | A include IN; B include IN | The near infrared spectra show strong CO band emission. This is the first detection of molecular emission in this peculiar star. | agree |  |
+| 36 | 2012MNRAS.427L..80T | Discovery of Raman-scattered lines in the massive luminous emission-line star LH | A maybe MAYBE; B maybe MAYBE | molecular emission bands of CO and TiO in the optical and infrared regions | agree |  |

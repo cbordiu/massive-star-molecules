@@ -41,3 +41,24 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 21 | 2004MNRAS.354..575R | On the origin of fluorine in the Milky Way | A exclude EX-THEORY; B exclude EX-TARGET | We present a model for the chemical evolution of fluorine in the Milky Way using a semi-analytic multizone chemical evolution model. | agree |  |
 | 22 | 2004OAP....17..109V | Abundances of r-PROCESS Elements in the Photosphere of Red Supergiant Star PMMR2 | A exclude EX-NOMOL; B exclude EX-NOMOL | Detailed analysis of chemical abundances determined from high-resolution CCD-spectrogram of supergiant star PMMR23 (K5 I) in SMC is presented. | agree |  |
 | 23 | 2004PASP..116.1135H | Molecular Hydrogen Kinematics and Structure in the Ring Nebula | A exclude EX-TARGET; B exclude EX-TARGET | This paper presents the radial velocity structure of the molecular hydrogen distribution in the Ring Nebula (NGC 6720). | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (10)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 24 | 2004A&A...421.1149O | Warm water vapor envelope in the supergiants α Ori and α Her and its effects on  | A include IN; B include IN | The angular diameters as well as the high-resolution spectra of α Ori and α Her obtained in the 11 μm region can be reproduced by a warm water vapor envelope | agree |  |
+| 25 | 2004ApJ...607..460L | 0.8-13 Micron Spectroscopy of V838 Monocerotis and a Model for Its Emission | A maybe MAYBE; B maybe MAYBE | The later spectra showed absorption by gaseous H<SUB>2</SUB>O, CO, AlO, TiO, SiO, SO<SUB>2</SUB>, OH, VO, and SH | agree |  |
+| 26 | 2004ApJ...608..480B | Ground-State SiO Maser Emission toward Evolved Stars | **maser** A exclude EX-MASER; B exclude EX-MASER | We have made the first unambiguous detection of vibrational ground-state maser emission from <SUP>28</SUP>SiO toward six evolved stars. | agree |  |
+| 27 | 2004ApJ...610..427Z | Observations of Water Vapor Outflow from NML Cygnus | A include IN; B include IN | We report new observations of the far-infrared and submillimeter water vapor emission of NML Cygnus based on data gathered with the Infrared Space Observatory | agree |  |
+| 28 | 2004MNRAS.348...34E | First polarimetric images of NML Cyg at 1612 and 1665 MHz | **maser** A exclude EX-MASER; B exclude EX-MASER | MERLIN interferometric observations of this object were obtained in 1993 October in full polarization, at 1612 and 1665 MHz. | agree |  |
+| 29 | 2004MNRAS.351L..15S | The systemic velocity of Eta Carinae<SUP>*</SUP> | A include IN; B include IN | High-resolution spectra of molecular hydrogen in the Homunculus nebula allow for the first direct measurement of the systemic velocity of η Carinae. | agree |  |
+| 30 | 2004MNRAS.355.1348M | Asymptotic giant branch superwind speed at low metallicity | **maser** A exclude EX-MASER; B exclude EX-MASER | a survey for OH maser emission at 1612 MHz from dust-enshrouded asymptotic giant branch (AGB) stars and supergiants in the Large Magellanic Cloud (LMC) and the  | agree | needs full text assessment |
+| 31 | 2004PASJ...56..193N | Study of the Bipolar Nebula IRAS 19312+1950. I. Mapping Observations | **split** A include IN; B exclude EX-TARGET | We conclude that IRAS 19312+1950 is an AGB/post-AGB star that evolved from a massive progenitor. | overturn | no massive star related |
+| 32 | 2004PASJ...56..475S | First mm-VLBI Observations between the TRAO 14-m and the NRO 45-m Telescopes: Ob | **maser** A exclude EX-MASER; B exclude EX-MASER | successful detections of SiO v = 1, J = 2 - 1 maser emissions from VY CMa and Orion KL in 2001 June | agree |  |
+| 33 | 2004PASJ...56.1083D | Study of the Bipolar Nebula IRAS 19312+1950. II. Circumstellar Chemistry | **split** A maybe MAYBE; B exclude EX-TARGET | IRAS 19312+1950 is an exotic mass-losing evolved star embedded in a low-mass (∼ M<SUB>odot</SUB>) dark cloud | overturn | not a massive star |

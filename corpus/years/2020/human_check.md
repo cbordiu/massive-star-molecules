@@ -48,3 +48,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | # | Bibcode | Title | Screening | Quote | Verdict | Note |
 |---|---|---|---|---|---|---|
 | 19 | 2020MNRAS.499.5269G | Eta carinae and the homunculus: far infrared/submillimetre spectral lines detect | A include IN; B include IN | We have identified transitions from [O I], H I, and 18 separate light C- and O-bearing molecules including CO, CH, CH<SUP>+</SUP>, and OH | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 20 | 2020A&A...638A..17O | SiO maser astrometry of the red transient V838 Monocerotis | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | multiepoch observations with the Very Long Baseline Array of SiO maser emission in the v = 1, J = 1-0 transition at 43 GHz from the remnant of the red nova V838 | agree |  |
+| 21 | 2020RAA....20..192S | Observational characteristics of SiO masers around VX Sgr | **maser** A exclude EX-MASER; B exclude EX-MASER | SiO maser VLBA observations toward VX Sgr are performed at five epochs, and lots of maser spots are obtained. | agree |  |

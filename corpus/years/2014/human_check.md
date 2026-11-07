@@ -41,3 +41,18 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 21 | 2014MNRAS.439..157K | Photometric and spectroscopic studies of star-forming regions within Wolf-Rayet  | A exclude EX-TARGET; B exclude EX-TARGET | We present a study of the properties of star-forming regions within a sample of seven Wolf-Rayet (WR) galaxies. | agree |  |
 | 22 | 2014MNRAS.441..964R | Feedback from winds and supernovae in massive stellar clusters - II. X-ray emiss | A exclude EX-THEORY; B exclude EX-TARGET | The X-ray emission from a simulated massive stellar cluster is investigated. | agree |  |
 | 23 | 2014RAA....14..979D | The influences of convective overshooting and semiconvection on the chemical evo | A exclude EX-THEORY; B exclude EX-THEORY | The influences of the turbulent diffusion process on chemical evolution and other quantities of the stellar structure are shown in the present paper. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (4)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 24 | 2014ApJ...787L...8P | Light Echoes from η Carinae's Great Eruption: Spectrophotometric Evolution and t | A include IN; B include IN | the spectra show strong molecular transitions of CN at &gt;~ 6800 Å | agree |  |
+| 25 | 2014ApJ...794...41C | An HST COS "SNAPshot" Spectrum of the K Supergiant λ Vel (K4Ib-II) | A include IN; B include IN | The λ Vel spectrum shows fluorescent Fe II, Cr II, and H<SUB>2</SUB> emission similar to that observed in the M supergiant α Ori, but more numerous well-defined | agree |  |
+| 26 | 2014JApA...35..539S | Outward Motions of SiO Masers around VX Sgr | **maser** A exclude EX-MASER; B exclude EX-MASER | Outward Motions of SiO Masers around VX Sgr | agree |  |
+| 27 | 2014MNRAS.442.3316S | The three-dimensional structure of the Eta Carinae Homunculus | A include IN; B include IN | new ESO Very Large Telescope/X-Shooter observations of the H<SUB>2</SUB> λ = 2.121 25 μm emission line | agree |  |

@@ -47,3 +47,20 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 27 | 2011MNRAS.414.1667G | Carbon chemistry in Galactic bulge planetary nebulae | A exclude EX-TARGET; B exclude EX-TARGET | Galactic bulge planetary nebulae show evidence of mixed chemistry with emission from both silicate dust and polycyclic aromatic hydrocarbons (PAHs). | agree |  |
 | 28 | 2011MNRAS.416.1456O | Early magnetic B-type stars: X-ray emission and wind properties | A exclude EX-TARGET; B exclude EX-TARGET | We present a comprehensive study of X-ray emission by, and wind properties of, massive magnetic early B-type stars. | agree |  |
 | 29 | 2011MNRAS.418.2532S | The spectroscopic properties of the nebulae around seven Galactic and LMC Wolf-R | A exclude EX-NOMOL; B exclude EX-NOMOL | The far-red [C I] lines were detected from NGC 3199 | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (6)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 30 | 2011A&A...532A.138T | High-resolution optical spectroscopy of V838 Monocerotis in 2009 | A include IN; B include IN | We argue that the most negative radial velocity components seen in the resonance atomic lines and in the low-excitation molecular bands were formed in the eject | agree |  |
+| 31 | 2011AJ....141..202A | Penetrating the Homunculus—Near-Infrared Adaptive Optics Images of Eta Carinae | A include IN; B include IN | outlined by bright Brγ and H<SUB>2</SUB> emission and light scattered by dust | agree |  |
+| 32 | 2011ApJ...728..149V | Magnetic Fields in Evolved Stars: Imaging the Polarized Emission of High-frequen | A include IN; B include IN | Additionally, emission from the SO 5<SUB>5</SUB>-4<SUB>4</SUB> line was imaged for both sources. | agree |  |
+| 33 | 2011ApJ...743...36P | Circumstellar Ion-Molecule Chemistry: Observations of HCO<SUP>+</SUP> in the Env | A include IN; B include IN | HCO<SUP>+</SUP> was detected toward the supergiant NML Cyg and the asymptotic giant branch (AGB) stars IK Tau, TX Cam, and W Hya in at least two transitions. | agree |  |
+| 34 | 2011ApJ...743L...8A | Discovery of a Giant, Highly Collimated Jet from Sanduleak's Star in the Large M | A maybe MAYBE; B maybe MAYBE | Here we report on the discovery of a giant, highly collimated jet from Sanduleak's star in the Large Magellanic Cloud (LMC). | agree |  |
+| 35 | 2011JApA...32..261S | Pumping Mechanisms for SiO Masers around VX Sgr | **maser** A exclude EX-MASER; B exclude EX-MASER | Pumping Mechanisms for SiO Masers around VX Sgr | agree |  |

@@ -46,3 +46,17 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 26 | 2003MNRAS.345..365G | Very high resolution profiles of four diffuse interstellar bands | A exclude EX-ISM; B exclude EX-ISM | observed towards the reddened supergiant HD 24398, a line of sight free of Doppler splitting | agree |  |
 | 27 | 2003PASP..115..170S | Molecular Hydrogen in the Ring Nebula: Clumpy Photodissociation Regions | A exclude EX-TARGET; B exclude EX-TARGET | Comparison of the Ring Nebula H<SUB>2</SUB> emission with a younger PN, NGC 2346, and an older PN, the Helix Nebula | agree |  |
 | 28 | 2003PASP..115..342S | The Mysterious Ring in the Open Cluster NGC 3572: Planetary Nebula or Photoevapo | A exclude EX-TARGET; B exclude EX-TARGET | it is either a strange planetary nebula or (more probably) a young photoevaporating globule left over from the molecular cloud that formed the cluster | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (3)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 29 | 2003A&A...412..767R | Search for molecular emission from V838 Monocerotis | **split** A maybe MAYBE; B exclude EX-TARGET | We present a search for <SUP>12</SUP>CO and SiO emission in V838 Mon. | agree |  |
+| 30 | 2003AsUAI...2...65D | Sorveglianza spettroscopica di stelle variabili luminose | **split** A exclude EX-PHOT; B maybe MAYBE | we systematically study γ Cas, β Lyr and α Ori between 400 and 1000 nm. | overturn | no molecular detections |
+| 31 | 2003MNRAS.343.1054E | V838 Mon: an L supergiant? | **split** A maybe MAYBE; B exclude EX-PHOT | with deep water bands and other spectral signatures normally associated with very late L and T brown dwarfs | agree | needs full text assessment |

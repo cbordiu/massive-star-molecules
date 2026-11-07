@@ -48,3 +48,24 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 28 | 2005NuPhA.758..234H | Rotating massive stars: Pre-SN models and stellar yields at solar metallicity | A exclude EX-THEORY; B exclude EX-THEORY | We present a new set of stellar yields obtained from rotating stellar models at solar metallicity covering the massive star range (9-120 M<SUB>☉</SUB>). | agree |  |
 | 29 | 2005NuPhA.758..324R | The Evolution of Fluorine in Galactic Systems | A exclude EX-THEORY; B exclude EX-TARGET | We present a model for the chemical evolution of fluorine in the Milky Way using a semi-analytic multi-zone chemical evolution model. | agree |  |
 | 30 | 2005SSRv..119..215B | Late Stages of Stellar Evolution | A exclude EX-TARGET; B exclude EX-TARGET | Many molecular and solid state features, including crystalline silicates and the rotational lines of water vapour, were detected for the first time in the spect | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (10)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 31 | 2005A&A...434.1029V | The magnetic field around late-type stars revealed by the circumstellar H_2O mas | **maser** A exclude EX-MASER; B exclude EX-MASER | circular polarization, due to Zeeman splitting, of the H2O masers around the Mira variable stars U Her and U Ori and the supergiant VX Sgr | agree |  |
+| 32 | 2005A&A...436..317P | Study of molecular layers in the atmosphere of the supergiant star μ Cep by inte | A include IN; B include IN | A layer model shows that a stellar photosphere of angular diameter 14.11±0.60 mas is surrounded by a molecular layer of diameter 18.56±0.26 mas | agree |  |
+| 33 | 2005A&A...436..653M | Properties of galactic B[e] supergiants. IV. Hen 3-298 and Hen 3-303 | A include IN; B include IN | The double-peaked CO line profiles, found in the infrared spectrum of Hen 3-298, along with the optical line profiles suggest that the star is surrounded by a r | agree |  |
+| 34 | 2005A&A...437..127L | Variability of the H<SUB>2</SUB>O maser associated with the M-supergiant S Perse | **maser** A exclude EX-MASER; B exclude EX-MASER | We present the results from observing the circumstellar maser emission of the M-type supergiant S Per in the 6{16}-5{23} water-vapour line at 1.35 cm. | agree |  |
+| 35 | 2005ApJ...627L.141B | Near-Infrared Water Lines in V838 Monocerotis | **split** A maybe MAYBE; B exclude EX-TARGET | the water features arise from a cool, ~750-900 K, region around V838 Mon that appears to be gradually cooling with time | agree | needs full text asssessment |
+| 36 | 2005ApJS..157..138N | The Ultraviolet Spectrum of η Carinae: Investigation of the Ejecta Absorption | A include IN; B include IN | The high-velocity H<SUB>2</SUB> lines dominate great parts of the spectrum with over 800 identified transitions from energy levels up to 30,000 cm<SUB>-1</SUB>. | agree |  |
+| 37 | 2005BAAA...48..302V | The complex ISM towards the HII region Sh2-157 | A maybe MAYBE; B include IN | The HI and CO emission distributions reveal two neutral structures associated with SG13, which were probably created by the action of the stellar winds from the | overturn | no single massive star |
+| 38 | 2005MNRAS.359..624R | Infall and SiO emission in V838 Mon | A include IN; B include IN | the spectrum also revealed strong and variable SiO first overtone emission | agree |  |
+| 39 | 2005MNRAS.360.1281R | Spectral evolution of V838 Monocerotis in the optical and near-infrared in early | **split** A maybe MAYBE; B exclude EX-TARGET | bands of CO and circumstellar H<SUB>2</SUB>O in the near-infrared | agree |  |
+| 40 | 2005PASJ...57..341K | Time Variation of SiO Masers in VX Sagittarii over an Optically Quiescent Phase | **maser** A exclude EX-MASER; B exclude EX-MASER | The time variation of SiO masers in a semi-regular variable, VX Sgr, was investigated in the period between 1994 and 2004 | agree |  |

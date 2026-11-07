@@ -41,3 +41,20 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 21 | 2008ApJS..174..158S | The Abundances of Light Neutron-Capture Elements in Planetary Nebulae. II. s-Pro | A exclude EX-TARGET; B exclude EX-TARGET | We present the results of a large-scale survey of neutron(n)-capture elements in Galactic planetary nebulae (PNe) | agree |  |
 | 22 | 2008MNRAS.386.1464R | A deep X-ray observation of M82 with XMM-Newton | A exclude EX-TARGET; B exclude EX-TARGET | A deep X-ray observation of M82 with XMM-Newton | agree |  |
 | 23 | 2008NewAR..52..419V | Mass loss and the evolution of massive stars | A exclude EX-THEORY; B exclude EX-THEORY | We present the results of mass-loss predictions for hot stars. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (6)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 24 | 2008A&A...487..413P | First VLTI infrared spectro-interferometry on GCIRS 7. Characterizing the prime  | A maybe MAYBE; B maybe MAYBE | the photosphere of the supergiant is enshrouded by a molecular and dusty envelope | agree | needs full text assessment |
+| 25 | 2008Ap&SS.313..235A | New Plateau de Bure observations of M 1─92; unveiling the core | **split** A exclude EX-TARGET; B maybe MAYBE | New Plateau de Bure observations of M 1─92; unveiling the core | overturn | no massive star |
+| 26 | 2008ApJ...681.1574C | VLBI Observations of SiO Masers around AH Scorpii | **maser** A exclude EX-MASER; B exclude EX-MASER | first Very Long Baseline Array (VLBA) observations of v = 1, J = 1-0 SiO masers at 43 GHz in the circumstellar envelope of the M-type semiregular supergiant var | agree |  |
+| 27 | 2008ApJ...684..618M | Constraining Phosphorus Chemistry in Carbon- and Oxygen-Rich Circumstellar Envel | A include IN; B include IN | PN was also observed toward VY Canis Majoris (VY CMa), an oxygen-rich supergiant star. | agree |  |
+| 28 | 2008PASJ...60.1051U | Japanese VLBI Network Observations of SiO Masers in the M-Type Giant IRC -10414 | **maser** A exclude EX-MASER; B exclude EX-MASER | We present two-epoch maps of SiO masers (v = 1 and v = 2, J = 1--0) associated with the M-type star IRC-10414 | agree |  |
+| 29 | 2008PASJ...60.1057M | A Bipolar Outflow of the M-Type Giant IRC -10414 Traced by H<SUB>2</SUB>O Maser  | **maser** A exclude EX-MASER; B exclude EX-MASER | We report on results of five-epoch VLBI observations of H<SUB>2</SUB>O maser emission in the M-type star IRC -10414 | agree |  |

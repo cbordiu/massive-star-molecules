@@ -37,3 +37,16 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 17 | 2015PASJ...67..116P | Constraints on the minor merging and star formation history of the Wolf-Rayet ga | A exclude EX-TARGET; B exclude EX-TARGET | Constraints on the minor merging and star formation history of the Wolf-Rayet galaxy NGC 5430 through observations | agree |  |
 | 18 | 2015PKAS...30..145K | Near-Infrared Spectroscopy of Young Galactic Supernova Remnants | A exclude EX-TARGET; B exclude EX-TARGET | Young Galactic supernova remnants (SNRs) are where we can observe closely the supernova (SN) ejecta and its interaction with circumstellar/interstellar medium. | agree |  |
 | 19 | 2015PKAS...30..159D | Physical and Chemical Properties of Planetary Nebulae with WR-type Nuclei | A exclude EX-TARGET; B exclude EX-TARGET | optical spectroscopic measurements of emission lines for a sample of Galactic planetary nebulae with Wolf-Rayet (WR) stars | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 20 | 2015PASJ...67...35A | The Very precise Echelle SpectroPolarimeter on the Araki telescope (VESPolA) | A include IN; B include IN | We observed polarization profiles across the Hα and He lines, as well as the TiO absorption bands, which indicate a complex spatial distribution and velocity fi | agree |  |
+| 21 | 2015PASJ...67...95N | Methanol observation of IRAS 19312+1950: A possible new type of class I methanol | **split** A maybe MAYBE; B exclude EX-TARGET | detected six lines including four thermal lines and two class I maser lines | agree | needs full text assessment |

@@ -77,3 +77,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | # | Bibcode | Title | Screening | Quote | Verdict | Note |
 |---|---|---|---|---|---|---|
 | 21 | 2025AJ....169..230H | The Infrared-bright SW Knots in the Complex Ejecta of VY CMa | A include IN; B include IN | we combine the proper motions from the Hubble Space Telescope images, and infrared fluxes from 2 to 12 μm with the <SUP>12</SUP>CO images from ALMA | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 22 | 2025ApJ...981...41F | Considerations on the Origin of IRAS 19312+1950 Based on Long-term Maser Observa | **maser** A exclude EX-MASER; B exclude EX-MASER | We conducted long-term monitoring of SiO, H<SUB>2</SUB>O, and OH maser emissions using single-dish radio telescopes. | agree |  |
+| 23 | 2025AstBu..80..551K | B[e] star CI Cam: a High-Resolution Spectrum Atlas in the Range of 395─780 nm | A maybe MAYBE; B maybe MAYBE | B[e] star CI Cam: a High-Resolution Spectrum Atlas in the Range of 395─780 nm | agree | needs full text assessment (unclear source nature) |

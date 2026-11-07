@@ -56,3 +56,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | # | Bibcode | Title | Screening | Quote | Verdict | Note |
 |---|---|---|---|---|---|---|
 | 22 | 2024MNRAS.528L..38D | Infrared spectroscopy of SWIFT J0850.8-4219: identification of the second red su | A exclude EX-PHOT; B exclude EX-PHOT | Based on i) the strength of the <SUP>12</SUP>CO(2,0) band, ii) strong CN bandheads and absent TiO bandheads at ≈1.1 µm | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 23 | 2024A&A...683A.155P | Hyperfine excitation of NH and ND by molecular hydrogen. Rate coefficients and a | A maybe MAYBE; B include IN | simple radiative transfer models of the NH emission seen toward the Orion Bar and the ejecta of the η Carinae binary star | agree |  |

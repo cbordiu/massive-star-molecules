@@ -42,3 +42,17 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 22 | 2013MNRAS.432.2731K | Uncovering multiple Wolf-Rayet star clusters and the ionized ISM in Mrk 178: the | A exclude EX-TARGET; B exclude EX-TARGET | New integral field spectroscopy (IFS) has been obtained for the nearby metal-poor Wolf-Rayet (WR) galaxy Mrk 178 | agree |  |
 | 23 | 2013MNRAS.432L..61R | e-MERLIN resolves betelgeuse at λ 5cm: hotspots at 5 r{sstarf}. | A exclude EX-NOMOL; B exclude EX-CITED | We imaged the red supergiant Betelgeuse at 0.06-0.18 arcsec resolution, using e-Multi-Element Radio-Linked Interferometer Network (e-MERLIN) at 5.5-6.0 GHz | agree |  |
 | 24 | 2013PASP..125..335L | Indicators of Mass in Spherical Stellar Atmospheres | A exclude EX-THEORY; B exclude EX-THEORY | We computed spherical model atmospheres for red giants and for red supergiants holding L<SUB>⋆</SUB> and R<SUB>⋆</SUB> constant | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (3)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 25 | 2013ApJ...777...89S | The Parsec-scale Environment and the Evolutionary Status of MWC 349A | **split** A maybe MAYBE; B exclude EX-ISM | One of the related objects is an elongated, cold molecular cloud, ~1 pc in size, adjacent to MWC 349A in projection and having the same radial velocity | agree | needs full text assessment |
+| 26 | 2013ApJ...778...22A | Sulfur Chemistry in the Envelope of VY Canis Majoris: Detailed Analysis of SO an | A include IN; B include IN | The spectra were primarily obtained from the Arizona Radio Observatory (ARO) 1 mm spectral survey of VY CMa, conducted with the Submillimeter Telescope | agree |  |
+| 27 | 2013MNRAS.436.1708R | Simultaneous VLBA polarimetric observations of the v = {1,2} J = 1-0 and v =1, J | **maser** A exclude EX-MASER; B exclude EX-MASER | milliarcsecond-scale comparison of the polarized component-level v = 1 J = 1-0, v = 2 J = 1-0 and v = 1 J = 2-1 SiO maser emission towards the supergiant star V | agree |  |

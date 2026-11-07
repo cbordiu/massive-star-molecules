@@ -37,3 +37,21 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 17 | 2018MNRAS.473.4566P | Tidal interaction, star formation and chemical evolution in blue compact dwarf g | A exclude EX-TARGET; B exclude EX-TARGET | The optical spectroscopic and radio interferometric H I 21 cm-line observations of the blue compact dwarf galaxy Mrk 22 are presented. | agree |  |
 | 18 | 2018MNRAS.476.3793K | O/H-N/O: the curious case of NGC 4670 | A exclude EX-TARGET; B exclude EX-TARGET | integral field spectroscopic (IFS) observations from Gemini Multi-Object Spectrograph North (GMOS-N) of a group of four H II regions | agree |  |
 | 19 | 2018MNRAS.477.1086H | Circumnuclear star formation in Mrk 42 mapped with Gemini Near-infrared Integral | A exclude EX-TARGET; B exclude EX-TARGET | Circumnuclear star formation in Mrk 42 mapped with Gemini Near-infrared Integral Field Spectrograph | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (7)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 20 | 2018A&A...609A..25B | Vibrationally excited water emission at 658 GHz from evolved stars | A include IN; B include IN | Five Asymptotic Giant Branch (AGB) stars and one supergiant (AH Sco) are new detections. | agree |  |
+| 21 | 2018A&A...612A..48W | Circumstellar ammonia in oxygen-rich evolved stars | A include IN; B include IN | We detected NH<SUB>3</SUB> inversion and rotational emission in all four targets. | agree |  |
+| 22 | 2018ApJ...853...42S | Dynamics of SiO Masers around VX Sgr | **maser** A exclude EX-MASER; B exclude EX-MASER | We performed Very Long Baseline Array (VLBA) observations of SiO masers (v=1,v=2,J=1\to 0) toward VX Sgr from 2006 July to 2008 August. | agree |  |
+| 23 | 2018ApJ...856..169Z | New Circumstellar Sources of PO and PN: The Increasing Role of Phosphorus Chemis | A include IN; B include IN | A similar set of lines has been observed toward the supergiant NML Cyg | agree |  |
+| 24 | 2018ApJ...869..157C | The Advanced Spectral Library (ASTRAL): Reference Spectra for Evolved M Stars | A maybe MAYBE; B include IN | It includes identifications of the significant atomic and molecular emission and absorption features | agree | needs full text assessment |
+| 25 | 2018MNRAS.474.4988S | A disrupted molecular torus around Eta Carinae as seen in <SUP>12</SUP>CO with A | A include IN; B include IN | We present Atacama Large Millimeter Array (ALMA) observations of <SUP>12</SUP>CO 2-1 emission from circumstellar material around the massive star Eta Carinae (η | agree |  |
+| 26 | 2018NatCo...9.2534Y | Astrometrically registered maps of H<SUB>2</SUB>O and SiO masers toward VX Sagit | **maser** A exclude EX-MASER; B exclude EX-MASER | Astrometrically registered maps of H<SUB>2</SUB>O and SiO masers toward VX Sagittarii | agree |  |

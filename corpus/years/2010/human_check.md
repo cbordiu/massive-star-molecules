@@ -42,3 +42,21 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 22 | 2010ApJ...714.1015S | A Multiwavelength Study of Star Formation in the Vicinity of Galactic H II Regio | A exclude EX-TARGET; B exclude EX-TARGET | star formation in Sh 2-100 region might have been induced by an expanding H I shell | agree |  |
 | 23 | 2010ApJ...714L..26T | A Runaway Wolf-Rayet Star as the Origin of <SUP>26</SUP>Al in the Early Solar Sy | A exclude EX-THEORY; B exclude EX-THEORY | We then show that this SLR likely originated in a Wolf-Rayet star that escaped from its parent cluster and interacted with a neighboring molecular cloud. | agree |  |
 | 24 | 2010MNRAS.407..133S | Star clusters in the Sh2-132 complex: clues about the connection between embedde | A exclude EX-NOMOL; B exclude EX-TARGET | Finally, we have searched for star clusters around the two known Wolf-Rayet stars in the complex. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (7)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 25 | 2010A&A...510A..80P | The ISO Long Wavelength Spectrometer line spectrum of VY Canis Majoris and other | A include IN; B include IN | We present line fluxes for the unblended H<SUB>2</SUB>O and CO lines, and present detections of several possible ν<SUB>2</SUB>=1 vibrationally excited water lin | agree |  |
+| 26 | 2010A&A...521L...7M | Herschel/HIFI deepens the circumstellar NH<SUB>3</SUB> enigma | A include IN; B include IN | toward VY CMa, OH 26.5+0.6, IRC+10420, and IK Tau | agree |  |
+| 27 | 2010A&A...521L..51H | Polarisation observations of VY Canis Majoris H<SUB>2</SUB>O 5<SUB>32</SUB>-4<SU | **maser** A exclude EX-MASER; B include IN | We report the first astronomical detection to date of H<SUB>2</SUB>O maser emission at 620.701 GHz. | agree |  |
+| 28 | 2010A&A...524A..99S | Outburst OH maser activity in the envelopes of S Persei and VX Sagittarii * | **maser** A exclude EX-MASER; B exclude EX-MASER | Full-polarization spectra at 1612 and 1667 MHz were obtained with the Nançay radio telescope | agree |  |
+| 29 | 2010Ap&SS.328..113M | Investigating the semi-regular light variations of the bright M5 supergiant: α H | **split** A maybe MAYBE; B exclude EX-NOMOL | Investigating the semi-regular light variations of the bright M5 supergiant: α Herculis | overturn | no molecular detections |
+| 30 | 2010ApJ...720L.102T | Comparative Spectra of Oxygen-rich Versus Carbon-rich Circumstellar Shells: VY C | A include IN; B include IN | In VY CMa, 128 emission features were detected arising from 18 different molecules | agree |  |
+| 31 | 2010ApJS..190..348T | The Arizona Radio Observatory 1 mm Spectral Survey of IRC +10216 and VY Canis Ma | A include IN; B include IN | In VY CMa, 130 distinct molecular lines were detected, 14 of which cannot be identified | agree |  |

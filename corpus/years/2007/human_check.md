@@ -40,3 +40,22 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 20 | 2007ApJS..168..100W | An X-Ray Census of Young Stars in the Massive Southern Star-forming Complex NGC  | A exclude EX-TARGET; B exclude EX-TARGET | We present the first high spatial resolution X-ray study of the massive star-forming region NGC 6357, obtained in a 38 ks Chandra/ACIS observation. | agree |  |
 | 21 | 2007PhRvC..76b5805M | Thermal effects on nuclear symmetry energy with a momentum-dependent effective i | A exclude EX-THEORY; B exclude EX-TARGET | we calculate the symmetry energy as a function of the temperature for various values of the baryon density by applying a momentum-dependent effective interactio | agree |  |
 | 22 | 2007RMxAA..43..243M | The Neutral Counterpart of an Uncatalogued Nebula and a Probable Interstellar Bu | A exclude EX-ISM; B exclude EX-ISM | CO observations at radio wavelengths, and far and mid IR data, allowed us to detect molecular gas and interstellar dust associated with the structures. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (8)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 23 | 2007A&A...467..269G | Infrared spectroscopy of carbon monoxide in V838 Monocerotis during 2002-2006 | A maybe MAYBE; B include IN | We report spectra of the overtone and fundamental bands of CO in the eruptive variable V838 Mon, which trace the recent evolution of the star and allow its ejec | agree |  |
+| 24 | 2007A&A...474..229B | Multi-component absorption lines in the HST spectra of α Scorpii B | A maybe MAYBE; B maybe MAYBE | We present HST/GHRS observation of α Sco B (B2.5 V) showing numerous absorption lines that arises from matter being ejected by the supergiant primary. | agree | needs full text assessment |
+| 25 | 2007A&A...474..585M | Eclipse of the B3V companion and flaring of emission lines in V838 Monocerotis | **split** A exclude EX-TARGET; B maybe MAYBE | a sharp central reversal at the same velocity as one of the CO radio emission components | overturn | no molecular detections |
+| 26 | 2007A&A...475..569K | Observations of V838 Monocerotis in the CO rotational transitions | **split** A exclude EX-ISM; B maybe MAYBE | An emission has been detected at the position of the object in the <SUP>12</SUP>CO J = 2 →1 and J = 3→2 transitions. | agree |  |
+| 27 | 2007ApJ...655..911S | The Structure of the Homunculus. II. Modeling the Physical Conditions in η Carin | **split** A include IN; B exclude EX-THEORY | including the stratification of infrared H<SUB>2</SUB> and [Fe II] emission seen in data obtained with the Phoenix spectrograph on Gemini South | overturn | modelling |
+| 28 | 2007ApJ...666L..29T | Identification of Phosphorus Monoxide (X<SUP>2</SUP>Π<SUB>r</SUB>) in VY Canis M | A include IN; B include IN | A new interstellar molecule, PO (X<SUP>2</SUP>Π<SUB>r</SUB>), has been detected toward the envelope of the oxygen-rich supergiant star VY Canis Majoris (VY CMa) | agree |  |
+| 29 | 2007ApJ...666L.101S | Excited-State OH Main-Line Masers in AU Geminorum and NML Cygni | **maser** A exclude EX-MASER; B exclude EX-MASER | We present Very Large Array (VLA) observations of the 1665, 1667, and excited-state 4750 MHz main-line OH transitions in AU Gem | agree |  |
+| 30 | 2007ApJ...668L.131M | Oxygen-rich Mass Loss with a Pinch of Salt: NaCl in the Circumstellar Gas of IK  | A include IN; B include IN | Five rotational transitions of NaCl at 1 and 2 mm were detected toward VY CMa and three 1 mm lines were observed toward IK Tau | agree |  |

@@ -38,3 +38,19 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 18 | 2022MNRAS.516.4164L | A new reference catalogue for the very metal-poor Universe: +150 OB stars in Sex | A exclude EX-NOMOL; B exclude EX-NOMOL | we have assembled a low-resolution (R ~ 1000) spectroscopic collection of more than 150 OB stars in the 1/10 Z<SUB>☉</SUB> galaxy Sextans A | agree |  |
 | 19 | 2022MNRAS.516.4269K | Chemical properties of the central part of the Galactic nuclear stellar disc. Ab | A exclude EX-TARGET; B exclude EX-NOMOL | This paper is a revised abundance analysis of four yellow supergiant stars Cepheids which are located in the Galactic nucleus. | agree |  |
 | 20 | 2022Univ....8..465R | The C/M Ratio of AGB Stars in the Local Group Galaxies | A exclude EX-TARGET; B exclude EX-TARGET | The number ratio of carbon-rich to oxygen-rich asymptotic giant branch (AGB) stars (the so-called C/M ratio) is closely related to the evolution environment of  | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (5)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 21 | 2022ApJ...933..175G | Eta Carinae: An Evolving View of the Central Binary, Its Interacting Winds and I | A include IN; B include IN | increased ionization of the multiple shells within the Homunculus and photodestruction of H<SUB>2</SUB> | agree |  |
+| 22 | 2022ApJ...935...76Z | Catching the Butterfly and the Homunculus of η Carinae with ALMA | A include IN; B include IN | Atacama Large Millimeter/submillimeter Array CO(3-2) observations with a high angular resolution (~0.″15) | agree |  |
+| 23 | 2022Galax..10...41L | Follow-Up of Extended Shells around B[e] Stars | A maybe MAYBE; B maybe MAYBE | Besides imaging in Hα and selected nebular lines, we utilize long-slit and 3D spectral observations across the nebulae to derive their physical properties. | agree | needs full text assessment |
+| 24 | 2022MNRAS.517...47A | Telluric absorption lines in the ALMA spectra of η Car | A include IN; B include IN | we explore three different sets of ALMA archive data of η Car, including high resolution (0.065 arcsec × 0.043 arcsec) observations recently published by our gr | agree |  |
+| 25 | 2022PNAOJ..16....1T | Radial Velocity Variation of the 2.3-μm CO Band of α Orionis | A maybe MAYBE; B maybe MAYBE | radial velocity variation of the 2.3-μm (4330 cm−1) carbon monoxide absorption lines | agree | needs full text assessment |

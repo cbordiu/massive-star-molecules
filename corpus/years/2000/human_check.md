@@ -32,3 +32,17 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 12 | 2000ApJ...545..205S | The Young Starburst Nucleus of the Wolf-Rayet LINER Galaxy NGC 6764 | A exclude EX-TARGET; B exclude EX-TARGET | Near-infrared (NIR) K-band imaging spectroscopy of the central 8" (1.3 kpc) in the Wolf-Rayet LINER galaxy NGC 6764 | agree |  |
 | 13 | 2000KFNT...16..195G | Wolf-Rayet galaxies | A exclude EX-TARGET; B exclude EX-TARGET | The modern state of the investigations of the Wolf-Rayet galaxies is reviewed. | agree |  |
 | 14 | 2000MNRAS.318...77H | The optical spectrum of the planetary nebula NGC 6543 | A exclude EX-TARGET; B exclude EX-TARGET | The optical spectrum of the planetary nebula NGC 6543 | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (3)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 15 | 2000ApJ...540L..99T | Water in Emission in the Infrared Space Observatory Spectrum of the Early M Supe | A include IN; B include IN | We report a detection of water in emission in the spectrum of the M2 supergiant star μ Cephei (M2 Ia) observed by the Short-Wavelength Spectrometer on board Inf | agree |  |
+| 16 | 2000ApJ...545L.149B | Rotation in the Envelope of an Evolved Star: Observations of the SIO Masers Towa | **maser** A exclude EX-MASER; B exclude EX-MASER | We present the first images of the SiO masers toward NML Cyg observed using the Very Long Baseline Array. | agree |  |
+| 17 | 2000MNRAS.319...95B | Unlocking the Keyhole: H<SUB>2</SUB> and PAH emission from molecular clumps in t | A include IN; B include IN | we have made images of the region in H<SUB>2</SUB> 1-0 S(1) (2.122-μm) emission and polycyclic aromatic hydrocarbon (PAH) emission at 3.29μm | overturn | no massive stars |

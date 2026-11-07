@@ -41,3 +41,26 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 21 | 2002MNRAS.332..879C | The dual dust chemistries of planetary nebulae with [WCL] central stars | A exclude EX-TARGET; B exclude EX-TARGET | The dual dust chemistries of planetary nebulae with [WCL] central stars | agree |  |
 | 22 | 2002PASP..114..602D | A New Look at the Evolution of Wolf-Rayet Central Stars of Planetary Nebulae | A exclude EX-TARGET; B exclude EX-TARGET | we construct a speculative scenario for the evolution of Wolf-Rayet central stars of planetary nebulae | agree |  |
 | 23 | 2002POBeo..73..181N | Red supergiants in M31: extinction, metallicities and gas-to-dust ratio | A exclude EX-ISM; B exclude EX-ISM | The derived individual extinctions and pencil beams values from three different gas maps (Westerbork HI, VLA HI and IRAM CO (1→0)-line survey) were used to obta | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (3)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 24 | 2002A&A...394..975D | A high-sensitivity OH 5-cm line survey in late-type stars | **maser** A exclude EX-MASER; B exclude EX-MASER | We have undertaken a comprehensive search for 5-cm excited OH maser emission from evolved stars | agree |  |
+| 25 | 2002MNRAS.331....7S | Near-infrared and optical emission-line structure of the Keyhole Nebula in NGC 3 | A maybe MAYBE; B maybe MAYBE | Molecular clumps in the region are also discussed. | overturn | no massive stars |
+| 26 | 2002MNRAS.337.1252S | Dissecting the Homunculus nebula around Eta Carinae with spatially resolved near | A include IN; B include IN | Molecular hydrogen traces cool gas and dust in the polar lobes, while [FeII] blankets their inner surfaces. | agree |  |
+
+### Excluded by both screeners: sample top-up, 2 more for 18 of 18 (seed 2002)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 27 | 2002A&A...395..161B | Near infra-red spectroscopy of V838 Monocerotis | A exclude EX-TARGET; B exclude EX-TARGET | The spectra also show the strong presence of the first and second overtone <SUP>12</SUP>CO bands seen in the K and H bands. | agree |  |
+| 28 | 2002ApJ...567..391M | Observations of H<SUB>3</SUB><SUP>+</SUP> in the Diffuse Interstellar Medium | A exclude EX-ISM; B exclude EX-ISM | Surprisingly large column densities of H<SUB>3</SUB><SUP>+</SUP> have been detected using infrared absorption spectroscopy in seven diffuse cloud sight lines | agree |  |
