@@ -1,9 +1,15 @@
 # TODO
 
-Open work, as of 2026-10-03. The long-term plan is in README "Roadmap".
+Open work, as of 2026-11-06. The long-term plan is in README "Roadmap".
 
 ## Discovery, by year
 
+- [ ] **1975–1980** (extracted 2026-11-06, 38 of 39 papers): 1980AcASn..21..211Z (OH 1612 MHz
+  maser in NML Cyg) has no PDF from ADS or the publisher; add one to `corpus/pdf/` by hand, then
+  `extract.py --year 1980 --only 1980AcASn..21..211Z`.
+- [ ] **2000–2026** (extracted 2026-11-06/07): 37 papers have no PDF (no arXiv version, publisher
+  download refused; `extractions/failed/`). Add them to `corpus/pdf/` and re-run their years.
+- [ ] **2009:** finish the human check (20/27 rows), then extract.
 - [ ] **2024:** extract the two maser papers (2024A&A...688A.143M, 2024AJ....168...53Y).
 - [ ] **2017:** human check (25 rows), then extract.
 - [ ] **2016:** human check (22 rows), then extract.
@@ -21,6 +27,15 @@ Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios
   `o 1 CMa`, `ePeg`, `rj Per`, `A Vel`, `<rCMa` (probably ο¹ CMa, ε Peg, η Per, λ Vel, σ CMa;
   check against the paper). Give each a `simbad_query` in `pipeline/star_overrides.json` before
   `promote.py` runs, or it makes unresolved stars with ids from the garbled names.
+- [ ] **Star names from 1975–1980** (promote, 2026-11-06; CDS Sesame was timing out):
+  1975ApJ...197L..69J writes `NML Cygni` (also "NML Cygnus"), which made a second star
+  `nml-cygni` beside `nml-cyg`; 1978AJ.....83...32D's `OH 31.1 - 0.2`, `OH 32.8 - 0.3`,
+  `OH 43.8 - 0.1` (H2O detections) did not resolve, and may be out of scope (the paper says
+  OH 43.8-0.1 is "if stellar"; it may be an H II region). Decide each, then add a
+  `simbad_query` override or drop the star, and re-run `promote.py`.
+- [ ] **Star names from 2000–2026** (promote, 2026-11-07): 2018ApJ...869..157C writes `αOri`
+  (id `ori`) and 2022MNRAS.517...47A writes `𝜂 Car` with a mathematical-italic eta (id `car`);
+  they need `simbad_query` overrides (α Ori, η Car).
 - [ ] **Stars looked up while CDS Sesame was down (2026-10-27):** 24 stars in
   `pipeline/stars.json` carry `"sesame": "vizier.cfa.harvard.edu"` (resolved on, or not found
   on, the CfA mirror, which may lag CDS). Once CDS answers, re-resolve them: drop them from
@@ -36,6 +51,11 @@ Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios
   2026-10-29 for all 22 included scans, atlas OCR and publisher OCR (`docs/ocr-audit-2026-10-29/`).
   Open questions from it are listed there: ranges over a whole sample attached to each star, the
   NGC 2359 clouds, and limits on undetected lines in maser records.
+- [ ] **Independent audit of the 1975–1980 OCR'd scans** (OCR'd 2026-11-06 with
+  `--continue-on-soft-render-error`; Ghostscript and poppler renders of page 1 match): the
+  included ones, 1977A&A....54..593B, 1978ApJ...220L.113D, 1980AJ.....85..724M, checked on the
+  scan as in `docs/ocr-audit-2026-10-29/`; the two excluded, 1975A&A....40..233B (theory) and
+  1976PASA....3...55K (target), only for their eligibility decision.
 
 ## Later
 
